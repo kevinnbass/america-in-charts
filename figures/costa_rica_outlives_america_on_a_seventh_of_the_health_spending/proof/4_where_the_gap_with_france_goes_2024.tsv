@@ -1,0 +1,8 @@
+purpose	america_usd_ppp	france_usd_ppp	difference	cents_of_each_extra_dollar
+treatment: curative and rehabilitative care (HC1HC2) and ancillary services such as lab tests and scans (HC4)	10087.7	4399.9	5687.8	77.0
+pharmaceuticals and other medical non-durable goods (HC51)	1752.0	851.1	900.9	12.2
+running and financing the system (HC7)	1094.5	378.0	716.5	9.7
+prevention (HC6)	490.1	196.7	293.5	4.0
+long-term care (HC3)	1144.9	1163.2	-18.3	-0.2
+other medical goods (HC5 without HC51)	254.0	444.1	-190.1	-2.6
+all health spending	14823.1	7432.9	7390.2	100.0

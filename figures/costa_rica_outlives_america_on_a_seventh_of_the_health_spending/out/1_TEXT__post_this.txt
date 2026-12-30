@@ -1,0 +1,49 @@
+People in Costa Rica live almost two years longer than Americans, and they spend a seventh as much on health care [1,2].
+
+America spent $14,823 a person in 2024.
+
+Costa Rica spent $2,058, and that's with the difference in local prices already evened out.
+
+The OECD, the club of mostly rich countries, has both numbers for 43 other countries.
+
+In 29 of them people live longer than we do.
+
+Every one of them pays less.
+
+Overdoses, guns and car crashes are part of the reason the British outlive us. The biggest single cause is heart disease and stroke, Johns Hopkins found [3].
+
+Look at an American woman who makes it to 65, the age when Medicare starts.
+
+In 1980 she had about as many years ahead of her as a French woman of that age [2].
+
+Of all the countries with numbers for that year, only Canada and Iceland did better.
+
+Today 24 of them do better, and the French woman gets almost three years more than the American.
+
+France spends half as much on health care as we do.
+
+Of every dollar we pay on top of what France pays, 77 cents goes to treatment: hospitals, doctors, lab tests, scans [4].
+
+Drugs and supplies from the pharmacy are 12 cents.
+
+We don't even go to the doctor more often than the French.
+
+The average American went 3.6 times in 2023. The average French person went 5.3 times [5].
+
+We pay double for fewer visits.
+
+In 2024 Medicare, Medicaid and the other government programs alone spent $7,487 per American [6].
+
+France spent $7,433 a person on everything, public and private together [1].
+
+Our government already spends enough to pay for the whole French system.
+
+Then we pay for a second one, and we still die younger than people in Costa Rica.
+
+References
+[1] OECD, "Health expenditure and financing", read Dec. 30, 2026. Dollars per person at purchasing power, all countries, 2024: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA/.A.EXP_HEALTH.USD_PPP_PS._T.._T._T._T...V?startPeriod=2024&endPeriod=2024&format=csvfilewithlabels
+[2] OECD, "Life expectancy", read Dec. 30, 2026. At birth and at 65, by country, 1960 to 2024: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_STAT@DF_LE/all?format=csvfilewithlabels
+[3] Johns Hopkins Bloomberg School of Public Health, "A Tale of Two Countries: The Life Expectancy Gap Between the United States and the United Kingdom", December 2024. Pages 6 and 7: https://americanhealth.jhu.edu/sites/default/files/2024-12/2024%20Life%20Expectancy%20Report.pdf
+[4] OECD, "Health expenditure and financing", read Dec. 30, 2026. America and France by purpose, 2024: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA/USA+FRA.A.EXP_HEALTH.USD_PPP_PS._T..HC1HC2+HC4+HC51+HC7._T._T...V?startPeriod=2024&endPeriod=2024&format=csvfilewithlabels
+[5] OECD, "Consultations", read Dec. 30, 2026. Visits to doctors per person: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_PROC@DF_CONSULT/all?startPeriod=2008&format=csvfilewithlabels
+[6] OECD, "Health expenditure and financing", read Dec. 30, 2026. American government programs and social insurance, 2024: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA/USA.A.EXP_HEALTH.USD_PPP_PS.HF11+HF121.._T._T._T...V?startPeriod=2024&endPeriod=2024&format=csvfilewithlabels

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Costa Rica outlives America on a seventh of the health spending
+
+![Life expectancy at birth against health spending per person, 44 countries, one line each, 1970 to 2024. In 2024 Costa Rica stands at 80.9 years and $2,058, France at 83.0 years and $7,433, America at 79.0 years and $14,823, far to the right of all others and below 29 of them.](figures/costa_rica_outlives_america_on_a_seventh_of_the_health_spending/CARD.png)
+
+In 2024 people in Costa Rica lived 80.9 years and Americans 79.0, on $2,058 and $14,823 of health spending a person. 44 countries, 1970 to 2024. Against it: heart disease, overdoses, guns and car crashes make up much of the gap, and the numbers don't show which way of paying for health care is better.
+
+Folder: [figures/costa_rica_outlives_america_on_a_seventh_of_the_health_spending/](figures/costa_rica_outlives_america_on_a_seventh_of_the_health_spending/) · [LIMITS](figures/costa_rica_outlives_america_on_a_seventh_of_the_health_spending/LIMITS.md)
+
 #### Two out of three people now live where too few babies are born to replace the parents
 
 ![Share of the world's people who live in countries with fewer than 2.1 births per woman, every year from 1950 to 2023: one in 25 in 1960, two out of three in 2023.](figures/two_out_of_three_people_live_where_births_are_below_replacement/CARD.png)
@@ -156,6 +164,22 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### American girls were getting sadder for eight years before Covid
+
+![Percent of American high school students who felt sad or hopeless for two weeks or more, every second year from 1999 to 2025. Girls: 36% in 1999 and 2011, 47% in 2019, 57% in 2021, 43% in 2025. Boys: 21% in 1999 and 2011, 29% in 2021, 24% in 2025. A dashed line marks Covid in 2020.](figures/american_girls_were_getting_sadder_for_eight_years_before_covid/CARD.png)
+
+The share of high school girls who say they felt persistently sad or hopeless rose for years before Covid, from 36% in 2011 to 47% in 2019. Against it: the largest single step came across Covid, and the share has fallen since 2021.
+
+Folder: [figures/american_girls_were_getting_sadder_for_eight_years_before_covid/](figures/american_girls_were_getting_sadder_for_eight_years_before_covid/) · [LIMITS](figures/american_girls_were_getting_sadder_for_eight_years_before_covid/LIMITS.md)
+
+#### At 567 American schools, most graduates earn less than the typical worker who stopped at high school
+
+![Every dot is one school that takes federal student aid, placed by the share of its graduates who earn more than the typical worker with only high school, five years after graduating. Most graduates earn less at 391 of 448 beauty schools and at 176 of 3,273 other schools.](figures/at_567_schools_most_graduates_earn_less_than_high_school_graduates/CARD.png)
+
+At 567 of 3,721 schools that take federal student aid, most working graduates who had that aid earn less five years later than the typical worker aged 25 to 34 who stopped at high school. 391 of the 567 are beauty schools. Against it: beauty schools teach mostly women, and against women's pay alone it is 434 schools; tips that nobody reported are missing.
+
+Folder: [figures/at_567_schools_most_graduates_earn_less_than_high_school_graduates/](figures/at_567_schools_most_graduates_earn_less_than_high_school_graduates/) · [LIMITS](figures/at_567_schools_most_graduates_earn_less_than_high_school_graduates/LIMITS.md)
+
 #### The first class after the court ended race in admissions: Johns Hopkins fell. Yale held.
 
 ![Black share of freshmen at Yale and Johns Hopkins, 1980 to 2024: in the first class after the ruling Hopkins fell from 9.8 to 3.5 percent, Yale went from 9.5 to 9.6](figures/the_first_class_after_the_race_ruling_johns_hopkins_fell_yale_held/CARD.png)
@@ -225,6 +249,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### China emits more CO2 than America and the European Union combined
+
+![Yearly CO2 emissions from 1970 to 2024, two lines. China rises from 0.9 to 13.1 billion tons and passes America and the EU combined in 2010. America and the EU together stand at 8.1 in 1970, 9.5 in 2000 and 7.1 in 2024.](figures/china_emits_more_co2_than_america_and_the_eu_combined/CARD.png)
+
+China emits more CO2 than America and the European Union combined, also when every country is charged for what it buys. Against it: an American still emits more than a Chinese person, and over the whole record America and the EU have each emitted more.
+
+Folder: [figures/china_emits_more_co2_than_america_and_the_eu_combined/](figures/china_emits_more_co2_than_america_and_the_eu_combined/) · [LIMITS](figures/china_emits_more_co2_than_america_and_the_eu_combined/LIMITS.md)
 
 #### Italy was no richer per person in 2019 than in 2000
 
