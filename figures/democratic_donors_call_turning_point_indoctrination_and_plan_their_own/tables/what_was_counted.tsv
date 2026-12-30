@@ -1,0 +1,12 @@
+what	in the plan	in the memo	rule
+words in the whole document	3986	7349	everything between spaces, from the first line to the last, without the menus
+Turning Point	2	3	the letters anywhere, any capitals
+PragerU	2	5	the letters anywhere, any capitals
+indoctrinat	1	0	the letters anywhere, any capitals; so indoctrinate and indoctrination both count
+inspir	3	5	the letters anywhere, any capitals; so inspire, inspiring and inspiration all count
+influencer	1	3	the letters anywhere, any capitals
+meme	11	0	the letters anywhere, any capitals
+right-wing	11	10	the letters anywhere, any capitals
+progressive	11	14	the letters anywhere, any capitals
+replicate	1	0	the letters anywhere, any capitals
+copy	0	1	the letters anywhere, any capitals

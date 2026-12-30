@@ -1,0 +1,14 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	made Dec. 30, 2026	8827a1035b76bf89a79b4e779ecf783d97eb65cb92afb32f3a2825874101942e
+Table, the ads in the philippines	tables/the_ads_in_the_philippines.tsv	the_ads_in_the_philippines.tsv	made Dec. 30, 2026	b1d104bcaf2ca2c1611b52ce9a7de3f98e1f87de0a642ed64bb438f118c9017b
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	made Dec. 30, 2026	deec9fe00cb248b0310f4bf51725f158369d76727f983344009076d0b5a8e5ed
+Written testimony, Saad B. Omer, House Subcommittee on Oversight and Investigations	https://docs.house.gov/meetings/IF/IF02/20210526/112684/HHRG-117-IF02-Wstate-OmerS-20210526-U1.pdf	omer_u1.pdf	May 26, 2021	397a8864f2b2a600b12c3419568756a7e05c73b7ef1e58d7dfd32c3d2f75a72f
+Written testimony, Saad B. Omer, House Subcommittee on Oversight and Investigations, its text	https://docs.house.gov/meetings/IF/IF02/20210526/112684/HHRG-117-IF02-Wstate-OmerS-20210526-U1.pdf	omer_u1.raw.txt	May 26, 2021	a59aded53e1f438f7ded22c1ce5c48a57e4ea35e8078a7dea26ab63f3168d093
+Vaccine Messaging Guide	https://www.unicef.org/media/93661/file/Vaccinemessagingguide.pdf	unicef_guide.pdf	December 2020	e00e734aece01e88e146d05c740be23585d5b1b8e34197461e11f37fa076d9d8
+Vaccine Messaging Guide, its text	https://www.unicef.org/media/93661/file/Vaccinemessagingguide.pdf	unicef_guide.raw.txt	December 2020	e4620c25c4ebdfc823669157c128d52e85a794241361d896152d0e41455ab58a
+Vaccine Messaging Guide, newer edition	https://www.unicef.org/media/138031/file/VaccineMessagingGuide.pdf	unicef_guide_2023.pdf	no day printed; the file was made on March 16, 2023	5f9d98320e48293b3ba71a914369830f12c23e5d5399a088c832ef52c9755e2d
+Vaccine Messaging Guide, newer edition, its text	https://www.unicef.org/media/138031/file/VaccineMessagingGuide.pdf	unicef_guide_2023.raw.txt	no day printed; the file was made on March 16, 2023	58a28078bd92d49bd9d278a04fa48eaa595190597148be6b15607a72421b90f6
+Building Confidence in Routine Immunization in the Philippines	https://www.unicef.org/philippines/building-confidence-routine-immunization-philippines	unicef_phil.html	ads of July and August 2021	cdb7592e417f4dff16db4626f716b183d164e51c942b01e372f8ac0be209ba86
+Building Confidence in Routine Immunization in the Philippines, its text	https://www.unicef.org/philippines/building-confidence-routine-immunization-philippines	unicef_phil.txt	ads of July and August 2021	9d246de3af70d902d3a883b962bb36ac29285db8f3f00cf56fb642f2b4ab42c9
+Republic Act No. 10152 of the Philippines	https://www.lawphil.net/statutes/repacts/ra2011/ra_10152_2011.html	ra10152.html	2011	ea4a89104a6f4f4a53224d299aae513ead43b2b67ca0a2488b6f2bda07a6b2b1
+Republic Act No. 10152 of the Philippines, its text	https://www.lawphil.net/statutes/repacts/ra2011/ra_10152_2011.html	ra10152.txt	2011	f340ecdc165f034ad640ada887c6b3c1dd795be487a2fe93cef1a786d388461d

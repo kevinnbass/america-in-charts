@@ -1,0 +1,12 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	4fab8e85d0dfd94f5bb555906c33ebae8b112abfe7ae2b90c46aba96cee6e090
+Table, money	tables/money.tsv	money.tsv	2026-12-30	bb04691b251c7cf0ee1923dd2dae4df2257f60c5a8648f9727962bead41399ca
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	b375ebf9ee97ab30ff5c5384f90d8c64addfc9423a722c2a273f229064d9ee22
+Table, the memos own count	tables/the_memos_own_count.tsv	the_memos_own_count.tsv	2026-12-30	3dfeee5756e0939ae02a5df250b5e95b4e762317c0c90e2d5ca3a30ff8eca90f
+National Immigration Forum Action Fund: the memo with the news stories behind it, PDF	https://forumtogether.org/wp-content/uploads/2015/04/092313-BBBwinsAugust-EIT-Radio-Ads-Clips-PLUS-MEMO.pdf	nif_radio_clips_memo.pdf	2013-09-12	ff604ceb63f2248635df350a145ec275de606b5e156519cf76d6db2f0cd17cbd
+The same file as text, with The New York Times on pages 47 and 48	https://forumtogether.org/wp-content/uploads/2015/04/092313-BBBwinsAugust-EIT-Radio-Ads-Clips-PLUS-MEMO.pdf	nif_radio_clips_memo.txt	2013-09-12	46dc5f5713f08bc4437f4965829cb9b62576dfb30d0126b45db6b0d0b4057b07
+CQ Roll Call: Recess Agenda: No Time to Play, on the website of Rep. Robert Aderholt	https://aderholt.house.gov/media-center/in-the-news/cq-roll-call-recess-agenda-no-time-play	rollcall_aderholt.txt	2013-08-05	13422bd9e13130d91035291270a598fc1f1a3b5b24060be2863dd1b2aff1ceac
+The Ford Foundation: Tax return for 2019, grants paid	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202023189349104072_public.xml	ford_202023189349104072.xml	2019-12-31	e0f37b4906a9a22ed6a909bd5cf767e0cacdf2cf14ae6b7d3102ddb73383f250
+The Ford Foundation: Tax return for 2020, grants paid	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202123199349107292_public.xml	ford_202123199349107292.xml	2020-12-31	28341ac5e604f0637626714f2608e5b3bef0a6294c1bba1f8a177f4fecf8c9e2
+The Ford Foundation: Tax return for 2021, grants paid	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202203199349101880_public.xml	ford_202203199349101880.xml	2021-12-31	a089d4f3acfa477693619d394ecf0d56fcb3630e0eaa87df763c061e64f918e4
+National Immigration Forum Action Fund: Tax return for 2013	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201402829349301650_public.xml	nifaf_2013.xml	2012-12-31	edaeedc2c8dd61e37c42017ef47ffba7fa70a43469a187f9ee8ed64c51bfb848

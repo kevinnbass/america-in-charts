@@ -1,0 +1,18 @@
+document	address	file	day	sha256
+Table, gift to united for democracy	tables/gift_to_united_for_democracy.tsv	gift_to_united_for_democracy.tsv	Dec. 30, 2026	01d8b77884b3058c98e406204b91970ce0af40f192d69cda97b8a4bc7a75b594
+Table, gifts of united for democracy	tables/gifts_of_united_for_democracy.tsv	gifts_of_united_for_democracy.tsv	Dec. 30, 2026	0e7bb26055f9f4921b0f0474b82fe7a4a2e9025acb9538a1e33d3f891aca779e
+Table, money of the pac	tables/money_of_the_pac.tsv	money_of_the_pac.tsv	Dec. 30, 2026	a11d2d901d5bd56a58f71d47988f82ddb02d43258f8b36b1bb4264daea280175
+Table, quotations	tables/quotations.tsv	quotations.tsv	Dec. 30, 2026	84e34adb450b05ae540ad18afcb21af9d804803047028995da7e11f278baba9d
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	Dec. 30, 2026	562a11186d90d1345967e207df429bbe538f367253579292612f74687944b2d2
+Hands Off My Porn, website, saved page	https://handsoffmyporn.com	homp_site.html	Dec. 30, 2026	94243a482adb5ee8dd6a9b5676e30ecae9f34d63f8aec55e761c39e2042ba1fc
+Hands Off My Porn, website, text	https://handsoffmyporn.com	homp_site.txt	Dec. 30, 2026	401fd61dc2cd09b779105955552bad8e7e281687f9cd94dae174a08d7d5262c6
+Shorty Awards, entry, text	https://shortyawards.com/17th/handsoffmyporn	shorty_17th_handsoffmyporn.txt	Dec. 30, 2026	f17b95a3bd6ae732925873954c7fe6219c4ec4330299565045c0fe717203436c
+Catalyst Campaigns, case study, text	https://catalystcampaigns.com/hands-off-my-porn/	catalyst_homp.txt	Dec. 30, 2026	9088a9a04f929dd6c9326cc8bfd86a19d0c163b1052118f8df1c0cb68d5a6858
+The Workers Circle, release, text	https://www.circle.org/news/unitedfordemocracy	circle_ufd.txt	Dec. 30, 2026	d462968e6da53de23a368509650a3cb723669fe2f540dffef86f26c993d87391
+NPR at OPB, text	https://www.opb.org/article/2024/11/05/meet-the-democrats-using-porn-ads-to-convince-trump-voters-to-stay-home/	opb_ftw.txt	Dec. 30, 2026	dc99cc0ffcf3a01e5d899e34b4f965c4c8186eb3e2cf9986c0960910592f25f5
+FEC, summary of the PAC	https://www.fec.gov/files/bulk-downloads/2024/webk24.zip	fec_auc_summary.json	Dec. 30, 2026	5833ca6186f253f0baba1e34d742d4d93929a8374395cb4212dff6e73a5fd33a
+FEC, big receipts of the PAC	https://www.fec.gov/data/committee/C00703082/?cycle=2024	fec_auc_receipts.tsv	Dec. 30, 2026	1855547bfbc280c9a86bdfac2f7a962613087a564b1907aec59e0855d78abe3c
+FEC, ad spending of the PAC	https://www.fec.gov/data/committee/C00703082/?cycle=2024	fec_auc_expenditures.tsv	Dec. 30, 2026	b4b5f64709cad44abd051021e023724ac64c6ca78f1e76895e2ce59d4dc93e26
+FEC, other payments to the agency	https://www.fec.gov/files/bulk-downloads/2024/oppexp24.zip	fec_auc_agency_other_payments.tsv	Dec. 30, 2026	28908a81c62e011e795be161ee83bffc9348c59f06ae15aa78c29e6777e938a2
+FEC, the loan	https://www.fec.gov/files/bulk-downloads/2024/indiv24.zip	fec_auc_loan.tsv	Dec. 30, 2026	f766c0f33fee97bebb3ddaa5b2482713c70f7fd2ec07f986f2cd1aac9b552895
+IRS, lists of grants in tax returns	https://projects.propublica.org/nonprofits/organizations/931395796	gifts_lake.tsv	Dec. 30, 2026	55d3d04a9682a5bf749730e325dbcd76bd5350ea51d7a80288038354860378d6

@@ -1,0 +1,13 @@
+document	address	file	day	sha256
+Table, against 35 republicans	tables/against_35_republicans.tsv	against_35_republicans.tsv	2026-12-30	5b4e72671c3e19cb185fe239a2f0884421003ba0099394c64e808aff151384e8
+Table, for the outsiders	tables/for_the_outsiders.tsv	for_the_outsiders.tsv	2026-12-30	1add22a065baecd516ac03b3167220dae3c229ce52914a8736ac2d89b3373d3d
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	0414dc57bb15e7af96b4a3aa81efc99136410bee34e6a5a58625dddcaa78943e
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	a54efdf2798422525284d5a78146733106fb2c3734cc97bec3bb0ae597bc0309
+The Nevada Independent, on Lynn Chapman	https://thenevadaindependent.com/article/lynn-chapman-says-shes-not-a-spoiler-dems-are-still-boosting-her-in-northern-nevadas-house-race	nvi_chapman.txt	2026-12-30	d123fae7770f6604aa5e99696e628a66e3e0e8988515023d8a36364175ad733e
+The Nevada Independent, on Lynn Chapman, the page itself	https://thenevadaindependent.com/article/lynn-chapman-says-shes-not-a-spoiler-dems-are-still-boosting-her-in-northern-nevadas-house-race	nvi_chapman.html	2026-12-30	cb5738a2077fee752d53102ed5f85669a92df9e43dfa9fed3dae914e2f563161
+The Nevada Independent, on the result	https://thenevadaindependent.com/article/oh-shit-we-won-inside-the-perfect-storm-that-flipped-nevadas-only-gop-house-seat	nvi_won.txt	2026-12-30	092ac2cbe81a12b05dd4c1b51d04218fd2160316a9a41ab2426f0ecba94daee0
+The Nevada Independent, on who paid	https://thenevadaindependent.com/article/flippos-finances-dark-money-spending-and-other-nevada-midterm-mysteries-solved	nvi_solved.txt	2026-12-30	92bbffef90fc5cc3d3d9d3e60a29182d2b053b967bfbffe5951c2941e817653f
+Sludge, "The Dark Money Spoiler Network With Ties to Major Democratic Funders"	https://readsludge.com/2026/12/08/the-dark-money-spoiler-network-with-ties-to-major-democratic-funders/	sludge.txt	2026-12-30	ebfa21b372418e19d3ac330333b601a7943b3ef7aff7efab876aa82174a86a34
+Reason, on Alaska	https://reason.com/2026/12/16/both-parties-meddled-in-alaskas-elections-to-trick-the-other-sides-voters/	reason.txt	2026-12-30	9e14e540d03edd73ed84e286daeeb2d9e5d1c4b255736e44d312ef268c1179f0
+Federal Election Commission, spending of Our Heritage Matters (C00963736)	https://www.fec.gov/data/committee/C00963736/	fec_our_heritage_matters_spending.csv	2026-12-30	32161f0655fa6b316c3d6c8507e975ddcf534f2cfdcd86d1b1ca998f876b6a40
+Federal Election Commission, summary file of PACs	https://www.fec.gov/files/bulk-downloads/2026/webk26.zip	fec_pac_summary_dec27.csv	2026-12-30	df1a93669aea137fec58e73cc6c5b13892150adc579969e5abe8ddb68489a649

@@ -1,0 +1,15 @@
+document	address	file	day	sha256
+Impetus Fund, tax return, July 2020 to June 2021	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202211339349309306_public.xml	202211339349309306.xml	signed 2022-05-13	72084212a6136faf5720fb1b6c95c4f2f12b0d2c58b591087038faa557e5f0db
+Impetus Fund, tax return, July 2021 to June 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202301329349306635_public.xml	202301329349306635.xml	signed 2023-05-12	9b8b500fbf26b419b5d53608b98656f998ba0165455d377e670373c6de29efd7
+Impetus Fund, tax return, July 2022 to June 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202421359349313417_public.xml	202421359349313417.xml	signed 2024-05-09	a98096d76f44c00dd0d7ccf18c0b5be5cd49f9d328e58aea2d6bd83bed242356
+Impetus Fund, tax return, July 2023 to June 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501359349313380_public.xml	202501359349313380.xml	signed 2025-05-14	c1c2daec3c9a5eb6ffe5cba3cc3b4c547b0ea76ad04ff665e5b7f267e533881c
+Impetus Fund, tax return, July 2024 to June 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202611359349308346_public.xml	202611359349308346.xml	signed 2026-05-14	05f6b66123f1e77d414b5d8ef1262d812443a0697b91f6f65fd3a0cda1faf634
+Defending Democracy Together, tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202443189349301774_public.xml	ddt_2023.xml	signed 2024-11-05	35752f48ed85688f9b5f752658fc095295c910333488102da0d8e768077e97e9
+Voice of America, "Conservative Group Aims to Persuade Republicans to Support Ukraine"	https://www.voanews.com/a/conservative-group-aims-to-persuade-republicans-to-support-ukraine/7227138.html	voa_rfu.html	2023-08-16, updated 2023-09-05	04073c4ba0fb2b3f17a7cfc205dd3a085637875277ff70391b931fec7d0bdf34
+Republicans for Ukraine, GOP Congressional Report Card	https://gopforukraine.com/ukraine-report-card/	rfu_report.html	updated 2024-04-22	0fd4440210bfc94c1f6ede035a78a0e94998cbd116aa292b0de211f4e3362277
+Sludge, "The Dark Money Web Behind the Biden-Harris Campaign Is Finally Coming Into View"	https://readsludge.com/2026/07/13/the-dark-money-web-behind-the-biden-harris-campaign-is-finally-coming-into-view/	sludge.html	2026-07-13	f882e0b6f6f33a5696df5f8e1d85aae5a8d35ccd60ca66020119862e00283b16
+Table, every grant of the fund	tables/every_grant_of_the_fund.tsv	every_grant_of_the_fund.tsv	2026-12-30	43843c2c41185549ca485a6ca6cb8b07dde24f7398c3f9ed28f3cb1f2f7bf7fd
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	be22c6cfefcb10f998020545c4fbd47018b5c18d358233d7236eed6f33819f2a
+Table, receivers of the fund	tables/receivers_of_the_fund.tsv	receivers_of_the_fund.tsv	2026-12-30	2b8c34d93c3a7268a9d1e3358537978cea047ae7c93f92c5e52ad101aa4d90cb
+Table, report card grades	tables/report_card_grades.tsv	report_card_grades.tsv	2026-12-30	742a2b267ad6c2cae8a621e2ce7f24d65ca282ad90eaf2162c122a95a64a4125
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	f46ac4c24135185df4be6e4aec8d71e36360581d3c54dc0d4862297c30aeac27

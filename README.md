@@ -190,6 +190,94 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Bill Gates's son studied "Right Wing Extremism" and gave Democrats $6.6 million
+
+![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 that same month to the super PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went in 2025 and 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/CARD.png)
+
+The Afghanistan War Commission printed in October 2024 that its analyst Rory Gates was finishing a dissertation on psychological warfare and brainwashing with a focus on Right Wing Extremism in America. That month he gave $3,000,000 to the super PAC for Kamala Harris, and from January 2025 on $6,622,700 to Democrats and groups that work for them. With every gift, all receivers and what the two largest spent. Against it: the words are the commission's, about a dissertation, not an attack on the right; he gave to Republicans, too; government workers may give; $615,000 went to groups not counted for a party.
+
+Folder: [figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/](figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/) · [LIMITS](figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/LIMITS.md)
+
+#### The "true conservative" on your YouTube was paid for by the left
+
+![A cut-out of the Washington Free Beacon on YouTube ads touting Chase Oliver as a "true conservative", beside the figure 98%. Below, the money of the PAC Civic Truth Action: $4.35 million from Evidence for Impact and $1.9 million from the Sixteen Thirty Fund go in, $3.24 million for Chase Oliver and $2.98 million for Randall Terry come out. Then $48.45 million from Evidence for Impact to Future Forward, the Alaska mailer of 2026 on Gerald Heikes, and the days of the gifts and the votes.](figures/the_true_conservative_on_your_youtube_was_paid_for_by_the_left/CARD.png)
+
+Civic Truth Action, the PAC behind YouTube ads for a true conservative in the last two weeks before the 2024 election, got $6,250,000 of its $6,395,000 from Evidence for Impact and the Sixteen Thirty Fund: every gift, every line of spending for Chase Oliver and Randall Terry, the $48,450,000 of Evidence for Impact for Future Forward, and Right for Alaska in 2026. Against it: Republicans do this to Democrats, too, with five PACs and nearly $8.3 million; the Sixteen Thirty Fund gave less than half in Alaska; nobody shows that the Harris campaign was behind it; the biggest giver was known before the vote; the candidates were real and the ads legal.
+
+Folder: [figures/the_true_conservative_on_your_youtube_was_paid_for_by_the_left/](figures/the_true_conservative_on_your_youtube_was_paid_for_by_the_left/) · [LIMITS](figures/the_true_conservative_on_your_youtube_was_paid_for_by_the_left/LIMITS.md)
+
+#### Porn stars campaigned against conservatives. A left-wing group paid the PAC.
+
+![Two passages cut out of the website of Hands Off My Porn: the ones you should worry about are the right wing conservatives working to end the porn industry; we must stop these zealots. Beside them $650,000, the sum that the PAC got from United for Democracy. Below, each gift and each ad payment on its day in October 2024, the PAC's money as a bar, 90% of it from United for Democracy, and what the ad agency told an awards jury.](figures/porn_stars_campaigned_against_conservatives_a_left_wing_group_paid_the_pac/CARD.png)
+
+United for Democracy, a group whose founding members include the American Federation of Teachers and Planned Parenthood Action Fund, gave $650,000 to Artists United for Change, the PAC behind the 2024 campaign Hands Off My Porn: 90% of all that the PAC took in. With every gift and ad payment by day, the words of the campaign's website and of its entry for the Shorty Awards. Against it: Project 2025 does call for outlawing pornography; the performers weren't paid, the agency says; the money went to the PAC, and the tax return says only POLITICAL; a founding member is not the giver; the website is quoted as it read on December 30, 2026.
+
+Folder: [figures/porn_stars_campaigned_against_conservatives_a_left_wing_group_paid_the_pac/](figures/porn_stars_campaigned_against_conservatives_a_left_wing_group_paid_the_pac/) · [LIMITS](figures/porn_stars_campaigned_against_conservatives_a_left_wing_group_paid_the_pac/LIMITS.md)
+
+#### Democrats told their allies to show Republican women a conservative spoiler
+
+![A passage from The Nevada Independent with one sentence of the House Democrats' web page marked: Republican women voters need to see ads on YouTube, streaming, and Meta. Below, the ad of a PAC that called the third candidate a true conservative for Congress, beside $252,122. At the bottom, three bars, $4.5 million for 26 outsiders, $4.0 million against Republicans and $0 against Democrats, and a list of the 35 Republicans.](figures/democrats_told_their_allies_to_show_republican_women_a_conservative_spoiler/CARD.png)
+
+The campaign arm of the House Democrats wrote on a public web page that Republican women voters need to see ads about a race in Nevada with a third candidate, Lynn Chapman. A PAC, Our Heritage Matters, ran ads for her as a true conservative for Congress. It spent $8,519,675 in 18 states: $4,484,838 for 26 outsiders and $4,034,182 against 35 Republicans, with every name and sum, and nothing against Democrats. Against it: the Republicans' campaign arm did the same in Alaska; the PAC's two givers are dark money groups, and no document here shows that Democrats paid it; Chapman did about as well as in 2024.
+
+Folder: [figures/democrats_told_their_allies_to_show_republican_women_a_conservative_spoiler/](figures/democrats_told_their_allies_to_show_republican_women_a_conservative_spoiler/) · [LIMITS](figures/democrats_told_their_allies_to_show_republican_women_a_conservative_spoiler/LIMITS.md)
+
+#### Democratic donors call Turning Point indoctrination and plan their own
+
+![A paragraph cut out of Movement Voter's plan. Marked are the words indoctrinate grade-school children into right-wing authoritarianism, and scouting, seeding, and scaling progressive alternatives to Turning Point and PragerU. Beside it: at least 5 to 10 million dollars for this and four other jobs online by the end of 2026; its PAC took in 52.9 million dollars for the 2024 election and 24 million since January 2025. Below, what the plan says of the right beside what it wants for its own side, and a line from a memo to donors: Influencer Schools, right-wing example Turning Point USA.](figures/democratic_donors_call_turning_point_indoctrination_and_plan_their_own/CARD.png)
+
+Movement Voter, a group that raises money to elect Democrats, says in its Plan to win the media war that Turning Point USA and PragerU indoctrinate grade-school children into right-wing authoritarianism, and wants progressive alternatives to Turning Point and PragerU. With both passages cut out of the documents, every quotation with its place, and the money. Against it: the $5 million to $10 million is a plan for five kinds of work, with no split and no payment shown; the plan says that its goal is not to replicate right-wing approaches; the charge is about what is taught, not about reaching the young; Open Society's $650,000 for Gen-Z for Change is not tied to this plan.
+
+Folder: [figures/democratic_donors_call_turning_point_indoctrination_and_plan_their_own/](figures/democratic_donors_call_turning_point_indoctrination_and_plan_their_own/) · [LIMITS](figures/democratic_donors_call_turning_point_indoctrination_and_plan_their_own/LIMITS.md)
+
+#### Bill Gates's son put money behind all nine Senate seats Democrats flipped
+
+![Nine rows, one for each Senate seat that Democrats took from a Republican in 2026, with the winner, the Republican who held the seat and Rory Gates's gift of $7,000 or $3,500. Below, $7,272,700 in large figures with four bars: HMP, Lone Star Rising PAC, 74 candidates and 21 other groups. A line cut out of Inside Elections has the words Bill Gates' son, Rory Gates marked. Then the names of 22 Democrats who took a House seat that a Republican had held, and a sentence cut out of Ballotpedia on Texas and 1988.](figures/bill_gatess_son_put_money_behind_all_nine_senate_seats_democrats_flipped/CARD.png)
+
+Democrats took nine Senate seats from Republicans in 2026, and Rory Gates, Bill Gates's son, gave to the campaign or the joint fund of all nine winners: every seat with the winner, the Republican who held it and the gift, and all $7,272,700 that he gave for the elections of 2026. Against it: the nine gifts were small, $45,500 together; he gave to a Republican, too, Thomas Massie; he backed losers as well, 13 of his 74 candidates didn't win; two of the nine gifts went to joint funds; the results are from Wikipedia's tables.
+
+Folder: [figures/bill_gatess_son_put_money_behind_all_nine_senate_seats_democrats_flipped/](figures/bill_gatess_son_put_money_behind_all_nine_senate_seats_democrats_flipped/) · [LIMITS](figures/bill_gatess_son_put_money_behind_all_nine_senate_seats_democrats_flipped/LIMITS.md)
+
+#### Group behind Republicans for Ukraine took $2 million from a pro-Biden fund
+
+![The plan of the Ukraine ads in the words of the campaign's strategy director, cut out of a Voice of America article; four figures on the campaign; and all 17 receivers of the Impetus Fund, with $56,851,537 for Future Forward USA Action and $2,000,000 for Defending Democracy Together.](figures/group_behind_republicans_for_ukraine_took_2_million_dollars_from_a_pro_biden_fund/CARD.png)
+
+Defending Democracy Together, the group behind Republicans for Ukraine, took $2,000,000 from the Impetus Fund in two gifts. The same fund gave $56,851,537 to Future Forward USA Action, the nonprofit behind the outside spending for Biden and Harris in 2024. With the strategy director's words on permission structures, all 17 receivers of the fund in five tax returns, and the 218 House Republicans on the campaign's report card. Against it: the gifts name no project; the fund's tax returns say that its grants may not be used to support or oppose any candidate; the leaders are conservatives themselves; the fund gave to many; most of the money for that nonprofit came in the year of the 2020 election.
+
+Folder: [figures/group_behind_republicans_for_ukraine_took_2_million_dollars_from_a_pro_biden_fund/](figures/group_behind_republicans_for_ukraine_took_2_million_dollars_from_a_pro_biden_fund/) · [LIMITS](figures/group_behind_republicans_for_ukraine_took_2_million_dollars_from_a_pro_biden_fund/LIMITS.md)
+
+#### Carnegie studied Turning Point, then told foundations to fund influencers
+
+![Passages cut out of a guide by the Carnegie Endowment. It says that a military veteran, music influencer or Fortnite streamer might mention economic fairness or democracy while devoting only seconds to each, and that philanthropists might support such creators with a stipend. Beside it: $500,000 from the Ford Foundation in 2025 to launch Carnegie's new media pilot program. Below, what Turning Point did and what Carnegie tells funders, side by side in quotations.](figures/carnegie_studied_turning_point_then_told_foundations_to_fund_influencers/CARD.png)
+
+A guide by the Carnegie Endowment of September 2026 takes apart how Turning Point USA built its influencers, and suggests that philanthropists support creators who share their values, with a stipend among other things. Ford gave Carnegie $500,000 in 2025 to launch a new media pilot program. Every quotation with its document and page, and Ford's three gifts to Carnegie of that year. Against it: the guide calls disclosure key; Ford's grant isn't tied to the guide; it studies the left as well, with Zohran Mamdani's campaign; it says that its case studies are not endorsements; the influencers would keep control of their message.
+
+Folder: [figures/carnegie_studied_turning_point_then_told_foundations_to_fund_influencers/](figures/carnegie_studied_turning_point_then_told_foundations_to_fund_influencers/) · [LIMITS](figures/carnegie_studied_turning_point_then_told_foundations_to_fund_influencers/LIMITS.md)
+
+#### Two foundations that fund abortion groups paid for evangelicals' politics course
+
+![Two foundations that fund abortion groups paid for evangelicals' politics course. Panel 1, cut out of the Packard Foundation's website: "for core support for The After Party, a project to support healthy political engagement and democratic values amongst American Christians and evangelicals". Below it: $600,000 from Packard, approved in 2024, $500,000 from the Hewlett Foundation, paid in 2023 and 2024, $1,100,000 together. Panel 2: on Packard's grant list Abortion Action Missouri Foundation has three grants, $950,000; Hewlett paid Planned Parenthood groups $3,861,200 in the same two years, each gift with a bar, blue for work abroad or the international federation. Panel 3, one group, Redeeming Babel: 2021 the COVID shot, $20,000; 2023 and 2024 politics, $1,100,000; 2025 the climate, $118,785.](figures/two_foundations_that_fund_abortion_groups_paid_for_evangelicals_politics_course/CARD.png)
+
+The Packard Foundation approved $600,000 in 2024 and the Hewlett Foundation paid $500,000 in 2023 and 2024 for The After Party, a video course on politics for churches and small groups. Packard's purpose, cut out of its website: healthy political engagement and democratic values amongst American Christians and evangelicals. On the same grant list Abortion Action Missouri Foundation has $950,000; Hewlett paid Planned Parenthood groups $3,861,200 in the same two years, every gift listed, $1,250,000 of it for abortion work in Francophone West Africa. Against it: the group says that it alone decides what is in the course and that it is for Christians on the left and the right; $3,250,000 of the Planned Parenthood money is for work abroad or went to the international federation; Packard's money is approved, not shown as paid.
+
+Folder: [figures/two_foundations_that_fund_abortion_groups_paid_for_evangelicals_politics_course/](figures/two_foundations_that_fund_abortion_groups_paid_for_evangelicals_politics_course/) · [LIMITS](figures/two_foundations_that_fund_abortion_groups_paid_for_evangelicals_politics_course/LIMITS.md)
+
+#### An immigration group recruited conservatives for more than 65 town halls
+
+![Lines cut out of a memo of the National Immigration Forum Action Fund, September 12, 2013. The goal: to provide conservative support for Republican members of Congress by attending Town Halls. The count: Recruited conservative leaders to attend over 65 Town Halls. Below, what Roll Call and The New York Times wrote about it, the income of the action fund, $155,714 in 2012 and $2,237,043 in 2013, and $300,000 from the Ford Foundation from 2019 to 2021.](figures/an_immigration_group_recruited_conservatives_for_more_than_65_town_halls/CARD.png)
+
+A memo of the National Immigration Forum Action Fund, September 12, 2013: its goal was to provide conservative support for Republican members of Congress by attending Town Halls, and its network recruited conservative leaders to attend over 65 Town Halls. With the lines cut out of the memo, what Roll Call and The New York Times wrote, the action fund's income ($155,714 in 2012, $2,237,043 in 2013) and $300,000 from the Ford Foundation from 2019 to 2021. Against it: they were real conservatives with their own opinion; opponents of the bill called their people to town halls as well; The New York Times saw little effect in Washington; it was no secret, Roll Call wrote about it that August; the number is the group's own; the income paid for all its work, and Ford's money came six years later.
+
+Folder: [figures/an_immigration_group_recruited_conservatives_for_more_than_65_town_halls/](figures/an_immigration_group_recruited_conservatives_for_more_than_65_town_halls/) · [LIMITS](figures/an_immigration_group_recruited_conservatives_for_more_than_65_town_halls/LIMITS.md)
+
+#### Yale scientist to Congress: use "liberty" to persuade conservatives on the shot
+
+![Two lines cut out of a testimony to Congress: conservative men are particularly hesitant to vaccinate against COVID-19, and messages that emphasize liberty are likely to be useful in persuading conservatives. Below, two lines out of a guide of Yale and UNICEF, the scientist's list of who paid for the research, with the CDC, the Gates Foundation and Facebook on it, and the results of four kinds of ads in the Philippines, one of them on liberty.](figures/a_yale_scientist_told_congress_to_use_liberty_to_persuade_conservatives/CARD.png)
+
+In written testimony of May 26, 2021, Yale's head of global health told a House subcommittee that messages about liberty are likely to be useful in persuading conservatives on the COVID-19 vaccine. With the lines for liberty and purity from the guide that the institute wrote with UNICEF, the list of who paid for the research, the CDC, the Gates Foundation and Facebook among them, the results of four kinds of ads in the Philippines, and every quotation with its document. Against it: the Philippine ads were for children's routine vaccines and not for conservatives; vaccines protect children; liberty is only one of the values in the guide; it was open advice, one recommendation among seven, and the guide speaks of hesitant parents.
+
+Folder: [figures/a_yale_scientist_told_congress_to_use_liberty_to_persuade_conservatives/](figures/a_yale_scientist_told_congress_to_use_liberty_to_persuade_conservatives/) · [LIMITS](figures/a_yale_scientist_told_congress_to_use_liberty_to_persuade_conservatives/LIMITS.md)
+
 #### Guide tells factory bosses: "Use a male voice" on conservative men
 
 ![Two pieces cut out of page 28 of the guide and marked. The first: Have a predominantly male and conservative community? Use a male voice. The second: a campaign of above-urinal signs could share research on observed cases of erectile dysfunction. Below, the test behind the advice and four more passages.](figures/a_guide_told_factory_bosses_to_use_a_male_voice_on_conservative_men/CARD.png)

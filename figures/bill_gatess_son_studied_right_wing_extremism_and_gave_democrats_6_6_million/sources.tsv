@@ -1,0 +1,17 @@
+paper	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	933ee28b6a409e7d555f7358bf9bff3cdcfa2e9f4867ac370ddd60a6e975ad24
+Table, all receivers	tables/receivers_2025_2026.tsv	receivers_2025_2026.tsv	2026-12-30	908a8d7c93346d9a1532d78d474f7ba1c99e9afea3988ef98aa80ca76676a0ac
+Table, every gift	tables/every_gift_2025_2026.tsv	every_gift_2025_2026.tsv	2026-12-30	ba00a17c65a41b13201f891e30d120d6a6c886d032e79278c52cb0f972f1ad0e
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	943dac2a4485c9f6572b68b8815a276f8625562ee4c1953ae5e5dc911253f9b6
+Afghanistan War Commission, Interim Report 2024	https://www.afghanistanwarcommission.senate.gov/wp-content/uploads/2024/10/AWC_IR24_Full-Layout_FINAL_10-15-24.pdf	awc_ir2024.pdf	2024-10-15	b9949cb660080c0ede96276bc2c5dab1ea1c26dca8a7cb7da1b5e248ee4c5dbf
+Afghanistan War Commission, Interim Report 2026	https://www.afghanistanwarcommission.senate.gov/wp-content/uploads/2026/08/AWC-Interim_Report_2026-FINAL.pdf	awc_ir2026.pdf	2026-08-20	28c917833fcbd1c59f51bd0f41b6c4fa69f02a621866cdc2b643e50b1fc0a912
+HMP, the House Majority PAC	https://www.thehousemajoritypac.com/	hmp.html	2026-12-30	387d7f938443dd7cf9b7ef1fe1aaf083f291f526456f541421b39eabd306583d
+Inside Elections	https://insideelections.com/untangling-the-democratic-dark-money-web-funding-independent-candidates/	insideelections.html	2026-08-07	26e47a8f23b9384919e7d1b7d26dcad502728fc41ad0951fe464d4962658096b
+Code of Federal Regulations, 5 CFR 734.208	https://www.law.cornell.edu/cfr/text/5/734.208	cfr_5_734_208.html	2026-12-30	06e1f81652b9bcabaeb0cdc35749c24a40bc6bfa6fe409c123a5080dc5d43f48
+VnExpress, report on Bill Gates's son	https://e.vnexpress.net/news/business/companies/journey-of-billionaire-bill-gates-s-only-son-from-lavish-estate-to-low-key-life-4756808.html	vnexpress_rory_gates.html	2024-06-14	4d3cdf01eec4462a6f18736ddf967d63fc7cfdec68094c5f59c5dad562169eb0
+Federal Election Commission, gifts of Rory Gates, 2025 and 2026, all lines	https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip	fec_rory_gates_2025_2026_all_lines.csv	2026-12-20	7da1ed29d989641b40757e75d0feea3371093ce32792685f259690767964d662
+Federal Election Commission, gifts of Rory Gates, 2023 and 2024, all lines	https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=gates%2C+rory&two_year_transaction_period=2024	fec_rory_gates_2023_2024_all_lines.csv	2026-12-30	f0e0547fa51c423ef27c44c527c13fdf60f4bbcaf9225e6bcab38019865dd4dc
+Federal Election Commission, committees and candidates with party	https://www.fec.gov/files/bulk-downloads/2026/cn26.zip	fec_receivers_and_party_2026.csv	2026-12-27	1d4d2fc46d495bfab6065f8c8ef64ab54fe8bfdeddb17ac10fa2d3f1b7e07710
+Federal Election Commission, spending of the receivers for and against candidates	https://www.fec.gov/data/independent-expenditures/	fec_spending_by_receiver_2026.csv	2026-12-22	c5606b6abe84b4c973f7adb6c84ec825fdd67859e256efb2db955d7a6c0591d8
+Federal Election Commission, spending of Lone Star Rising PAC	https://www.fec.gov/data/committee/C00918268/?cycle=2026	fec_lone_star_rising_all_reports_of_spending.csv	2026-12-30	e3cf8618d797142e7a6a6b1169b1c0b682907a193bd043a4c5d26f9471ea71ec
+Federal Election Commission, spending of FF PAC in 2024	https://www.fec.gov/data/committee/C00669259/?cycle=2024	fec_ff_pac_2024_spending_by_side.txt	2026-12-30	0a83d41b072772b1bd93b7838be6419cd277133dafef002366779d049a37201c

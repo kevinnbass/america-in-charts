@@ -1,0 +1,22 @@
+document	address	file	day	sha256
+Table	tables/gifts_to_the_two_pacs.tsv	gifts_to_the_two_pacs.tsv	2026-12-30	0d7805cd7462b97dab0bd8fa697fafab5df39cc30be096722d706caf920555d4
+Table	tables/grants_of_evidence_for_impact.tsv	grants_of_evidence_for_impact.tsv	2026-12-30	36b25a2219bf2cecab763b928f8f9af47a22023c6b697df19b422314e4283a5a
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	8505092dfe0363755559310cb401152ea2ee59bf03f938cbc7cfbd79fb3776b6
+Table	tables/spending_of_the_two_pacs.tsv	spending_of_the_two_pacs.tsv	2026-12-30	eb5e3d5f1a145662091e02f8f1c59f8909ecc03e125935319e0473a8d6c304a0
+Table	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	ef4a790508536c7eb0540f95c869cba8bced1151e581e53f305238d34698d6e5
+Federal Election Commission, Civic Truth Action, gifts	https://www.fec.gov/data/committee/C00883827/?cycle=2024	fec_civic_truth_action_gifts.csv	2026-12-30	38cc0f30d56a70220aa48b42bc220e6b217ae8add2206815ec063f917d9cc392
+Federal Election Commission, Civic Truth Action, spending	https://www.fec.gov/data/committee/C00883827/?cycle=2024	fec_civic_truth_action_spending.csv	2026-12-30	cd15a2697fdc5b5b93c1345d5e51a9bf20639d98224d06155895c03b4176e050
+Federal Election Commission, Civic Truth Action, summary	https://www.fec.gov/data/committee/C00883827/?cycle=2024	fec_pac_summary_2024.csv	2026-12-30	0d5eafe69c7628aa79d3aca38c226f8f86b039f0db2d4397910a094a7f576d45
+Federal Election Commission, Right for Alaska, gifts	https://www.fec.gov/data/committee/C00944611/?cycle=2026	fec_alaska_gifts.csv	2026-12-30	afd6825a14eb125c7bcabc15a6b1de8024e3c2e626a1e2be69c61955ba3cca82
+Federal Election Commission, Right for Alaska, spending	https://www.fec.gov/data/committee/C00944611/?cycle=2026	fec_alaska_spending.csv	2026-12-30	af92cc1c9e02eebdf65bc7c7008ec6ab98f2a2732f40920bbb2ded13c82d7d54
+Internal Revenue Service, tax return of Evidence for Impact, file 202641359349308404	https://apps.irs.gov/pub/epostcard/990/xml/2026/	irs_990_evidence_for_impact_and_civic_truth.csv	2026-12-30	b2ce9af7508e491862da2a63ecb35787a70f3f6a9ff47b102244d1d4a2cf6588
+Washington Free Beacon, Oct. 25, 2024	https://freebeacon.com/elections/kamala-harris-campaign-attorney-marc-elias-linked-to-swing-state-ads-boosting-libertarian-candidate/	fb_oliver.txt	2026-12-30	1978e61af2c40e76009a03ebd1bdcf0b6ab89bf289e3a2954842b6813a0d4e33
+Washington Free Beacon, Oct. 25, 2024, the page of the cut-out	https://freebeacon.com/elections/kamala-harris-campaign-attorney-marc-elias-linked-to-swing-state-ads-boosting-libertarian-candidate/	fb_oliver.html	2026-12-30	d52a0239d811f8c64b070daa8f89d5eeb3e7465d03fac273f95f48598fcde2ca
+Washington Free Beacon, Oct. 30, 2024	https://freebeacon.com/elections/inside-the-shadowy-dem-network-propping-up-rfk-libertarians-and-an-anti-abortion-activist-to-pull-votes-from-trump/	fb_civic.txt	2026-12-30	f4547243af924e09bfd19acbd96592e576a73f83573249a9f6003f8ed9a52fc0
+Reason, Dec. 16, 2026	https://reason.com/2026/12/16/both-parties-meddled-in-alaskas-elections-to-trick-the-other-sides-voters/	reason.txt	2026-12-30	9e14e540d03edd73ed84e286daeeb2d9e5d1c4b255736e44d312ef268c1179f0
+Reason, Dec. 16, 2026, the page of the cut-out	https://reason.com/2026/12/16/both-parties-meddled-in-alaskas-elections-to-trick-the-other-sides-voters/	reason.html	2026-12-30	6b2a9d2d20ddf4053db4062c847a4fa82597cec41001203d09dc4730f48ebf76
+Wikipedia, "Chase Oliver"	https://en.wikipedia.org/wiki/Chase_Oliver	wiki_oliver.txt	2026-12-30	4727244fc34edd1207e58366b0be8b8df5470ba33bbdf34bfea06dee7d680fc4
+Wikipedia, "Randall Terry"	https://en.wikipedia.org/wiki/Randall_Terry	wiki_terry.txt	2026-12-30	5ac27c39d6694df811cc820a473d84b3cc289e79a896110c91f334026973a21a
+Wikipedia, "Future Forward PAC"	https://en.wikipedia.org/wiki/Future_Forward_PAC	wiki_ff.txt	2026-12-30	5271cd2650d4fd760d4a7f83dab66ac5ddbadb3d8bf92fc0dc32a879092e124d
+Campaign Legal Center, Dec. 2, 2026	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.txt	2026-12-30	1cf014f822130db6ab3b6aada0f25f788e7d65dc4b86ed86a6eaec0443ee73d4
+Campaign Legal Center, Dec. 2, 2026, the report as printed	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.pdf	2026-12-30	18fd3e50793d76a1c52ecf682d14b630bd1a8cd4df0c7b3465f1c2cc843a08ae
