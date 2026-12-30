@@ -1,0 +1,19 @@
+paper	address	file	day	sha256
+Table, all 103 brand lines	tables/all_103_brand_lines.tsv	all_103_brand_lines.tsv	2026-12-30	9c33efc823b29cb632b05f80ec29224bd5733ac504a2c11a474c0233781ee54e
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	dfc1a24ac8e1da96644d18540dce5d9a0a87b0809ded6b25810d4ab482fa88af
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	48ff50411668cec7df503e29347aa54d45961ec5a1281ebde1e7a7cb01c60dc0
+Table, who paid into the fund 2022	tables/who_paid_into_the_fund_2022.tsv	who_paid_into_the_fund_2022.tsv	2026-12-30	862c99e3054d5a791ad8027b2fb99526a93523bd5c7bea1fbe57beee0da983e3
+Table, would you vote for a maga republican	tables/would_you_vote_for_a_maga_republican.tsv	would_you_vote_for_a_maga_republican.tsv	2026-12-30	1661acdae2c95547308f3424860e0134e68985bf56713780793c22180b00eae2
+AFT Solidarity 527, IRS Form 8872	https://forms.irs.gov/app/pod/basicSearch/search	aft_8872_136426.pdf	2026-12-30	a8ee4dce2e0cacdb61889b35e770f9aca19bbfc058fac8fbaa945cb61fa70815
+Center for American Progress Action Fund, slides GOP Branding Project	https://www.americanprogressaction.org/wp-content/uploads/sites/3/2022/04/GOP-Branding-Project-04.25.22.pdf	gop_branding_project_20220425.pdf	2026-12-30	32072c167383c76721a571724fca67b684837e9b08f669ad7df57542de589f3d
+Center for American Progress Action Fund, web page on the project	https://www.americanprogressaction.org/article/communicating-a-consistent-republican-brand/	p92362.html	2026-12-30	97603e59e439f86ca151b411ed3f3979fa5d5088cea4170559e9245e402648cc
+Center for American Progress Action Fund, tax return for 2022	https://apps.irs.gov/app/eos/	capaction_990_2022.xml	2026-12-30	7a98caf64e5e68e6a04835aa0e7e3be7219590d409b18711fa84d5e8a25e03d0
+Joe Biden, remarks at the White House	https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/05/04/remarks-by-president-biden-on-economic-growth-jobs-and-deficit-reduction/	2022-05-04.html	2026-12-30	8c2f46d2fdd9441b37e53679597a0e8bd44c3064f49a52156ab849fc7884454b
+Joe Biden, remarks in Philadelphia	https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/09/01/remarks-by-president-bidenon-the-continued-battle-for-the-soul-of-the-nation/	2022-09-01.html	2026-12-30	a8f28734428e494273f25c83166340921e3070328f5a464c74260663cb48adb5
+Washington Examiner, news article	https://www.washingtonexaminer.com/?p=1094876	washingtonexaminer.html	2026-12-30	f90c99b7e212cc4f8aa68656e6f82fb535839fb73ef572bf98a6506eafaa9587
+AFSCME Working Families Fund, IRS Form 8872	https://forms.irs.gov/app/pod/basicSearch/search	afscme_8872_138907.pdf	2026-12-30	ef1dc5e6cc11c4718810cb54425ec3debaaf174c6018bc30c31f30081d09ff0b
+American Federation of Teachers, constitution, 2020	https://www.aft.org/sites/default/files/aftconstitution2020.pdf	constitution2020.pdf	2026-12-30	da4f68a415b05d3ae68a74d7254f49c729faaec653004b893383687373b5ecad
+American Federation of Teachers, about page, the president	https://www.aft.org/about	about.html	2026-12-30	6e4919bc5339542456807338fe61707dcdaeb5050d2032eb0f939e4d718c709e
+IRS file of all Forms 8872, gifts to AFT Solidarity 527 in 2022	https://forms.irs.gov/app/pod/dataDownload/dataDownload	aft_527_schedule_a_2022.tsv	2026-12-30	fa5fe09a6f83442de4a13d6faa98b2037ace69b441c7a397bf147a6ea9b52256
+IRS file of all Forms 8872, purposes with brand	https://forms.irs.gov/app/pod/dataDownload/dataDownload	brand_lines_export.tsv	2026-12-30	7ed3433224cd2f3c48c66710140fb89322b67be915bda9c972235a48922012ba
+IRS file of all Forms 8872, number of entries	https://forms.irs.gov/app/pod/dataDownload/dataDownload	whole_set_count.txt	2026-12-30	86cdad9a7c0be65e885347ae8a5f0ba001ad5a83725a4b2bb8d116fd5014dee1

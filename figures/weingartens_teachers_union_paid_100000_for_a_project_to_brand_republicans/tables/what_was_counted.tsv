@@ -1,0 +1,8 @@
+what	number	rule
+payments reported by political funds	7889199	entries in Schedule B of all Forms 8872 in the IRS file, dated January 2001 to May 2026; a second load of the same file is taken out, a payment reported again on a later form is not
+purpose has a word that begins with "brand"	103	any upper or lower case; "rebranding" and "Hildebrand" are not in it
+of these, "brand" is part of a person's name	48	read one by one
+of these, branding or a brand, no side named	54	read one by one
+of these, a side is named beside it	1	GOP, Republican, conservative, MAGA, Democrat, Dems, liberal or progressive in the same purpose
+payments, when one that stands on several forms counts once	7506278	same fund, receiver, dollars, day and purpose; repeats within one form are kept
+entries of ActBlue Non-Federal alone	6437521	one fund, which passes on small donations

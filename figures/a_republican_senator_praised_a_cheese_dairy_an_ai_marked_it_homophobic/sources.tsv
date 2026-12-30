@@ -1,0 +1,18 @@
+paper	address	file	day	sha256
+Table, marks by label and party	tables/marks_by_label_and_party.tsv	marks_by_label_and_party.tsv	2026-12-30	406e633234348378fadff2e6888c28a42d07112193272f2e981f01da6843e658
+Table, phrases on the card	tables/phrases_on_the_card.tsv	phrases_on_the_card.tsv	2026-12-30	1d3433633486d8a240579218c32c2a70b83f6ebbb1d33c9af3ce04a84ab94949
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	6f21dac932785606dec3813b6f736818af2e44b9d72fd446a71a9440b5f8e4fb
+Table, the 337 phrases	tables/the_337_phrases.tsv	the_337_phrases.tsv	2026-12-30	ab641badab52c77ac9b9b0950fe60a208df444d7deab691d7f3af366fbc57b55
+Table, the two senators	tables/the_two_senators.tsv	the_two_senators.tsv	2026-12-30	ce41acd67dd7f1884da55116b706d4d15cde230e923362dd003f74ef7475ba03
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	352218bd3004760fbdbe73510089e1f447f6659cec60bf55f78fbe82c1bd3357
+Congressional Record, page S3553	https://www.govinfo.gov/content/pkg/CREC-2017-06-15/html/CREC-2017-06-15-pt1-PgS3553-3.htm	CREC-2017-06-15-pt1-PgS3553-3.htm	2017-06-15	7f8199e21360bdd696e3f5883c481b7020b9674b7689d7cdbabe5a8d2d7ea586
+Congressional Record, page S3553, as printed	https://www.govinfo.gov/content/pkg/CREC-2017-06-15/pdf/CREC-2017-06-15-pt1-PgS3553-3.pdf	CREC-2017-06-15-pt1-PgS3553-3.pdf	2017-06-15	b933048e6a6f435e29ab25843ca0c763a3d2d803374af4b9c7944805b36d2301
+Congressional Record, page S161	https://www.govinfo.gov/content/pkg/CREC-2021-01-27/html/CREC-2021-01-27-pt1-PgS161.htm	CREC-2021-01-27-pt1-PgS161.htm	2021-01-27	c35e1f647b10b206d077ac56340d0bcd66c1c13766cf9764f1b7ca6deca92f7f
+The list of phrases	https://github.com/juliamendelsohn/dogwhistles/blob/main/data/glossary.tsv	glossary.tsv	read 2026-12-30	4b997f1fe1ad59cc04b01c44f48c2e01c64f6cfa5ab403173f60b3f3c6539759
+The list of phrases, as a PDF	https://github.com/juliamendelsohn/dogwhistles/blob/main/data/glossary.pdf	glossary.pdf	read 2026-12-30	64bebafb5a087f88bc51c7941640bad0743f045c7a20aa99557d79f2a445b819
+From Dogwhistles to Bullhorns	https://aclanthology.org/2023.acl-long.845.pdf	mendelsohn_acl2023.pdf	2023-07	052b4aa20453da2379493fc4b36de11d8cc323bace5a88feddc9d3836693fafd
+Silent Signals, Loud Impact	https://aclanthology.org/2024.acl-long.675.pdf	silent_signals_acl2024.pdf	2024-08	9e371d2f523cf95105f2feea1d8fe64a615f054866d5fe8e3809a6448238f2cb
+The collection Silent Signals	https://huggingface.co/datasets/SALT-NLP/silent_signals	silent_signals.parquet	read 2026-12-30	3158b9582457942f2b655d770523aca2204efde3383ef5a104721a3b18503c77
+The page of the collection	https://huggingface.co/datasets/SALT-NLP/silent_signals	huggingface_page_20261230.html	read 2026-12-30	46611d8badabb28084992f09249e2da924ba99d95cdcd0320c7d26d2a82e889e
+Supreme Court, West Virginia v. B. P. J.	https://www.supremecourt.gov/opinions/25pdf/609us2r68_hgci.pdf	scotus_609us2r68.pdf	2026-06-30	01f535bb75413730b77fcbddab4eabbcb7bb540c779cffa7626609593a06c7ee
+Allen Institute for AI, About us	https://allenai.org/about	ai2_about.html	read 2026-12-30	63e3392e9c7100f3cd2c048bb94b70c84d80c26b484999acca58153e44da7ed8

@@ -1,0 +1,13 @@
+what	number	of	rule	file
+phrases in the file	337	337	rows without the header	glossary.tsv
+examples from a Republican politician or the party	99	337	the name in the column on the speaker, by a list of names; office holders, candidates, campaigns and the party; not relatives, advisers or press secretaries	glossary.tsv
+examples from a Democrat	15	337	the same rule; one of them is Tulsi Gabbard, in the message on leaving the party	glossary.tsv
+examples from others who are named	121	337	all other names	glossary.tsv
+examples without a name	102	337	the column says Anonymous	glossary.tsv
+phrases whose source is RationalWiki	179	337	RationalWiki in the column Source or Link	glossary.tsv
+phrases labeled anti-liberal	7	337	column Persona/In-Group	glossary.tsv
+phrases labeled anti-conservative	0	337	column Persona/In-Group; the row above shows that the search finds such labels	glossary.tsv
+marked passages	16258	16258	all rows	silent_signals.parquet
+marked passages from Congress	3335	16258	rows with a chamber	silent_signals.parquet
+of these, by Republicans	1761	3335	field party is R	silent_signals.parquet
+of these, by Democrats	1464	3335	field party is D	silent_signals.parquet

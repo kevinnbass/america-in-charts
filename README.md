@@ -182,6 +182,22 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Weingarten's teachers' union paid $100,000 for a project to brand Republicans
+
+![The union's form for the IRS with the purpose GOP Branding Project marked, page 24 of the group's slides with Potential Dog-Whistle for OUR base marked, and a chart of how the group's messages turned voters against a MAGA Republican.](figures/weingartens_teachers_union_paid_100000_for_a_project_to_brand_republicans/CARD.png)
+
+The political fund of Randi Weingarten's teachers' union paid $100,000 on October 5, 2022 to the Center for American Progress Action Fund, and wrote the purpose on its IRS form: GOP Branding Project. Slides of the same title, from April 2022, list a Potential Dog-Whistle for OUR base among the promising aspects of the MAGA brand. Against it: the form names no part of the project and the slides are five months older than the payment; Biden used the words for a plan of Rick Scott and said that not even the majority of Republicans are MAGA Republicans; the research and Biden's label were told in May 2022; the payment is legal and was reported.
+
+Folder: [figures/weingartens_teachers_union_paid_100000_for_a_project_to_brand_republicans/](figures/weingartens_teachers_union_paid_100000_for_a_project_to_brand_republicans/) · [LIMITS](figures/weingartens_teachers_union_paid_100000_for_a_project_to_brand_republicans/LIMITS.md)
+
+#### A Republican senator praised a cheese dairy. An AI marked it homophobic.
+
+![A senator's sentence cut out of the Congressional Record, with the words service, tradition, and family values marked, and beside it the AI's label, homophobic. Below, seven phrases of the list behind it with the hidden meanings that it gives them, from school choice to save women's sports. At the bottom, who says the list's examples: 99 Republicans, 15 Democrats.](figures/a_republican_senator_praised_a_cheese_dairy_an_ai_marked_it_homophobic/CARD.png)
+
+GPT-4 marked a senator's praise for a family cheese dairy "homophobic", because of the words "family values", in a collection by researchers at Georgia Tech and Stanford, with the list of 337 phrases and hidden meanings behind it, the speakers of its examples (99 Republicans, 15 Democrats) and every mark in Congress by label and party. Against it: the AI marked Democrats, too, 1,464 passages against 1,761; the list's authors say that most of its terms have harmless meanings that may be more common; 85.3% of 400 checked answers were right; no document shows a company training on it.
+
+Folder: [figures/a_republican_senator_praised_a_cheese_dairy_an_ai_marked_it_homophobic/](figures/a_republican_senator_praised_a_cheese_dairy_an_ai_marked_it_homophobic/) · [LIMITS](figures/a_republican_senator_praised_a_cheese_dairy_an_ai_marked_it_homophobic/LIMITS.md)
+
 #### $39.9 million to build a climate movement on the right
 
 ![Title: $39.9 million to build a climate movement on the right. Panel 1, cut out of a page for donors by Founders Pledge, marked: "shape conservative media narratives about climate change" and "important red states". Panel 2, one square for each grant of DEPLOY/US: in 2020 to 2023, 41 of 44 grants have the word "climate" in their purpose; in 2024 and 2025, 0 of 58. Panel 3: Founders Pledge gave DEPLOY/US $875,000 in 2023, $8,925,000 in 2024 and $23,809,976 in 2025. Beside it the twelve groups that got over $1 million from DEPLOY/US in 2024 and 2025, among them the American Conservation Coalition, $1,927,500, and the Evangelical Environmental Network, $1,182,500. The foot: these are real conservatives, groups on the left get about ten times as much, all of it is public, and the returns don't say why the word went.](figures/39_million_dollars_to_build_a_climate_movement_on_the_right/CARD.png)
