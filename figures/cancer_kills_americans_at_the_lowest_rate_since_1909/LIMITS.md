@@ -1,0 +1,16 @@
+# Limits
+- **The early years.** In 1900 the count covered 26% of the population, in 1920 81%, and all states from 1933. A cancer that a doctor missed isn't in any year's count. Every missed cancer makes a rate too low.
+- **One point.** 2024 (139.4) and 1909 (138.1) are 1.3 apart. The lowest years between them are 1911 (140.4) and 2023 (141.8). The standard error of 2024 is 0.2.
+- **Newer numbers.** For the twelve months ending in September 2025 the provisional rate is 137.6. That would be the lowest since 1908 (134.5). The card stops at 2024, the last full year in the file.
+- **The year of the peak.** The National Center for Health Statistics has 1990 (216.0) ahead of 1991 (215.2). The National Cancer Institute has 1991 (215.16) ahead of 1990 (215.09). Many reports say 1991. The fall is 35% from either year.
+- **Another start year.** From 1971 the rate is down 30%, from 1950 28%. From 1900 it is up 21%.
+- **Two counts.** The Institute uses other population estimates. Its rate differs by at most 3.3 in any year from 1975 to 2024, and by 0.3 in 2024. In its count 2024 is the lowest year too.
+- **Coding.** The rules for naming a cause of death changed several times since 1900. Steps between single years can come from that.
+- **Adjusted for age** means the rate of a population with a fixed age mix, that of the year 2000. The long file states this for the years after 1998; its earlier rates come from historical tables. Without the adjustment the rate of 2024 is 182.3, because the country is older.
+- **Without lung cancer** is one rate minus the other. Both use the same age mix, so they can be subtracted.
+- **51.4%** counts lung cancer alone, from 1970 to 2022. The study subtracts the deaths that happened from the deaths it expected. It is a share of deaths avoided, not of the fall in the rate since 1990. Other cancers caused by smoking are not in it.
+- **The five-cancer model** covers breast, cervix, colon and rectum, lung and prostate, less than half of all cancer deaths, from 1975 to 2020. Its numbers are estimates and rounded, so the five cancers add up to 5.91 million and not 5.94. HPV vaccination and lung cancer screening were not in wide use in those years.
+- **The report of 1964** used animal, clinical and tissue studies too. The seven studies provided the committee with results for men only.
+- **Two counts of deaths in 1964.** The 37,391 deaths are 26,223 of cigarette smokers and 11,168 of nonsmokers, from all causes (Table 19, page 102). The deaths listed study by study add up to 65,023 (Table 1, page 83). In four studies the smokers are current smokers of cigarettes only; the other three include former smokers.
+- **Not every line falls.** Deaths from cancer of the colon and rectum under age 50 went from 1.67 per 100,000 in 1991 to 1.94 in 2024, in the Institute's count.
+- **Cause.** A falling rate doesn't show by itself why it falls. It can't be split here into research, prevention, screening and treatment for all cancers.

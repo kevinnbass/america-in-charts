@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Cancer kills Americans at the lowest rate since 1909
+
+![Cancer deaths per 100,000 Americans adjusted for age, 1900 to 2024: 138 in 1909, 216 in 1990, 139 in 2024](figures/cancer_kills_americans_at_the_lowest_rate_since_1909/CARD.png)
+
+Deaths from cancer per 100,000 Americans, adjusted for age, every year from 1900 to 2024: 138 in 1909, 216 in 1990, 139 in 2024. With men and women, lung cancer and children apart. Against it: the number of deaths still rose, and 8 of 10 deaths avoided in five cancers come from prevention and screening.
+
+Folder: [figures/cancer_kills_americans_at_the_lowest_rate_since_1909/](figures/cancer_kills_americans_at_the_lowest_rate_since_1909/) · [LIMITS](figures/cancer_kills_americans_at_the_lowest_rate_since_1909/LIMITS.md)
+
 #### Since 2007 homelessness fell 42% in Florida and rose 31% in California
 
 ![Change since 2007 in the number of homeless people counted each January. Florida first rises to plus 20% in 2010, then falls to minus 42% in 2025, from 48,069 to 27,888 people. California falls to minus 18% in 2014, then rises to plus 31% in 2025, from 138,986 to 181,934 people. A band from July 2018 to June 2023 marks the nearly $24 billion that California set aside for homelessness and housing.](figures/homelessness_fell_42_percent_in_florida_and_rose_31_percent_in_california_since_2007/CARD.png)
@@ -257,6 +265,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Most of Congress had served in the military. By 2025: 18%.
+
+![Share who had served in the military: 74% of the House and 79% of the Senate in 1973, 18% and 18% in 2025; 20% of adults in 1970, 6% in 2025](figures/most_of_congress_had_served_in_the_military_and_now_it_is_18_percent/CARD.png)
+
+The share of the House and the Senate that had served in the military, every Congress from 1945 to 2025, beside the share of all adults. Against it: the whole country has fewer veterans, 20% of adults in 1970 and 6% in 2025.
+
+Folder: [figures/most_of_congress_had_served_in_the_military_and_now_it_is_18_percent/](figures/most_of_congress_had_served_in_the_military_and_now_it_is_18_percent/) · [LIMITS](figures/most_of_congress_had_served_in_the_military_and_now_it_is_18_percent/LIMITS.md)
 
 #### China emits more CO2 than America and the European Union combined
 

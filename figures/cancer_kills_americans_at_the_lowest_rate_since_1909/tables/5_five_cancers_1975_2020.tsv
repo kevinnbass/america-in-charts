@@ -1,0 +1,6 @@
+cancer	deaths_avoided	deaths_without_any_intervention	percent_prevention_and_screening	percent_treatment
+lung	3450000	9200000	98	2
+breast	1000000	2710000	25	75
+colon and rectum	940000	3450000	79	21
+prostate	360000	1010000	56	44
+cervix	160000	370000	100	0
