@@ -1,0 +1,14 @@
+what was searched	words	ads	rule
+all titles	conservative	3	the letters stand anywhere in the title; capitals don't count
+all titles	progressive	0	the letters stand anywhere in the title; capitals don't count
+all titles	liberal	0	the letters stand anywhere in the title; capitals don't count
+all titles	republican	2	the letters stand anywhere in the title; capitals don't count
+all titles	democrat	6	the letters stand anywhere in the title; capitals don't count
+all titles	policy	2061	the letters stand anywhere in the title; capitals don't count
+full text of all ads	of the right only	213	any word for a side, by the two word lists in build/count.py; words like "liberal arts" and "progressive experience" are taken out first
+full text of all ads	of the left only	476	any word for a side, by the two word lists in build/count.py; words like "liberal arts" and "progressive experience" are taken out first
+full text of all ads	of both sides	95	any word for a side, by the two word lists in build/count.py; words like "liberal arts" and "progressive experience" are taken out first
+PhRMA's ads	all of them	47	PhRMA is the organization in the ad
+PhRMA's ads for its alliance team	all of them	6	PhRMA is the organization in the ad; "Alliance" in the title
+PhRMA's ads for its alliance team	of the right	1	PhRMA is the organization in the ad; "Alliance" in the title; any word for a side, by the two word lists in build/count.py; words like "liberal arts" and "progressive experience" are taken out first
+PhRMA's ads for its alliance team	of the left	0	PhRMA is the organization in the ad; "Alliance" in the title; any word for a side, by the two word lists in build/count.py; words like "liberal arts" and "progressive experience" are taken out first
