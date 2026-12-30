@@ -1,0 +1,12 @@
+paper	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	938d0dc96e1ffb6aaeb7ed36f221cecba162a96da0d5328f78e7a657f75c3655
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	c416709afac04b39c064557c780fa5a9b78abe6f857f252411d93bcdba204570
+Table, the grant	tables/the_grant.tsv	the_grant.tsv	2026-12-30	b77724328b5b4704b6a276466e4bd8883c6c1bff9bcf07c614ff0ea8bada56ce
+Story Strategy Group, the report	https://www.storystrategy.co/s/EngagingYoungMenBeforeExtremistsDo_FinalReport-hx9c.pdf	ssg_report.pdf	2025-04-16	800e9ebb86dac3dd15894810ffdc6e367dbab91ac8aecc4402ca0c31fa0da06f
+Story Strategy Group, the report, its text	https://www.storystrategy.co/s/EngagingYoungMenBeforeExtremistsDo_FinalReport-hx9c.pdf	ssg_report_pages.txt	2025-04-16	59ac8e638765bb59431535be17e84d106819ef76fdd05458ded98f35daf90635
+Worthy Strategy Group, the earlier report	https://worthystrategygroup.com/wp-content/uploads/Political-Violence-and-Young-Men-Report-Worthy-Strategy-Group-FINAL.pdf	worthy_report.pdf	2024-04	3312aa46f1b34801f6b3d2c668fca35b06a6cd80b1b477ca3284f7e01ec59cfd
+Worthy Strategy Group, the earlier report, its text	https://worthystrategygroup.com/wp-content/uploads/Political-Violence-and-Young-Men-Report-Worthy-Strategy-Group-FINAL.pdf	worthy_report_pages.txt	2024-04	c4b44b7fb60dd2e96df673136801b9ab670fbc221ba831d7b2b82d35a0b7651f
+The Persuasion Engine, case study	https://www.thepersuasionengine.com/news/ai-talks-with-lonely-hearts	tpe_case.txt	2025-07-15	bf54d8cf966b47b743567836496c6d34863b554a006a54a5bb1eab9798ca9a35
+Freedom Together Foundation, Form 990-PF for 2024	https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip	irs_freedom_together_2024.xml	2025-11-17	149b6b0a26d60e25fada28e9e7e3176603e1203115b78f9fc20c001a4f1efd01
+The JPB Foundation, Form 990-PF for 2023	https://apps.irs.gov/pub/epostcard/990/xml/2024/2024_TEOS_XML_11A.zip	irs_jpb_2023.xml	2024-11-13	6c633408ec654f282663ac29c8681705f5290ece803136d7e52027fc6fcd3ad7
+Freedom Together Foundation, Who We Are	https://www.freedomtogether.org/who-we-are/	ftf_who.txt	2026	b66eeeede51f27638e87f3859e495da32130ff97f671d2acbd2eabb5566dfa2b

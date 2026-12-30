@@ -144,6 +144,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Italy was no richer per person in 2019 than in 2000
+
+![Output per person in America and Italy, every year from 1970 to 2025, against the year 2000. In 2019 America stands at plus 26%, Italy at 0%. In 2025 America stands at plus 40%, Italy at plus 9%.](figures/italy_was_no_richer_per_person_in_2019_than_in_2000/CARD.png)
+
+After inflation, output per person in Italy was 0.2% lower in 2019 than in 2000; in America it was 26% higher. By 2025 America was up 40% on 2000 and Italy 9%. Every year from 1970, from the OECD's own file. It holds for Italy alone: the European Union as a whole grew about as much per person as America from 2000 to 2019.
+
+Folder: [figures/italy_was_no_richer_per_person_in_2019_than_in_2000/](figures/italy_was_no_richer_per_person_in_2019_than_in_2000/) · [LIMITS](figures/italy_was_no_richer_per_person_in_2019_than_in_2000/LIMITS.md)
+
 #### Prices and poverty in Argentina, before and under Milei
 
 ![Argentina: the rise of prices month by month from 2017 to November 2026, 12.8% in November 2023 and 1.5% in November 2026, and the official poverty rate for every half-year since 2016.](figures/prices_and_poverty_in_argentina_before_and_under_milei/CARD.png)
@@ -213,6 +221,38 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### "We're adrift from traditional values" is on a slide about "toxic beliefs"
+
+![One slide of a study, with our red marks. Its headline: Also heard: My (toxic) opinions are valid. Under it a chart with five beliefs: My life is on track; My life would have been better in the past; Men have it harder than women; We're adrift from traditional values; We'd be stronger with less focus on equality. The line below: This pattern holds across toxic beliefs. Under the slide the sum, $725,000, paid by the Freedom Together Foundation; page 45 of the same study, on a video that decreased belief in our democratic system and institutions, with two bars below zero; and two more lines from the same project.](figures/were_adrift_from_traditional_values_is_on_a_slide_about_toxic_beliefs/CARD.png)
+
+The Freedom Together Foundation, with $4.07 billion at the end of 2024, paid Story Strategy Group $725,000 for a project to reach and persuade teen boys and young men. Page 42 of the firm's report of April 16, 2025 has the headline Also heard: My (toxic) opinions are valid, five beliefs, among them We're adrift from traditional values and Men have it harder than women, and the line This pattern holds across toxic beliefs. By page 45 one of the project's test videos decreased belief in our democratic system and institutions. Against it: the slide doesn't say which of the five are the toxic ones, and My life is on track is on it, too; the chatbot said that it was an AI bot, and the young man agreed with it; the firm made the video to test this effect and lists it under unintended consequences; the study was on men of 18 to 24, not on boys; the aim was to prevent radicalization and violence; the report advises Listen, Don't Pathologize.; its views are the firm's, not the funders'.
+
+Folder: [figures/were_adrift_from_traditional_values_is_on_a_slide_about_toxic_beliefs/](figures/were_adrift_from_traditional_values_is_on_a_slide_about_toxic_beliefs/) · [LIMITS](figures/were_adrift_from_traditional_values_is_on_a_slide_about_toxic_beliefs/LIMITS.md)
+
+#### An "electgop" PAC spent $3.75 million to beat a Republican senator
+
+![A passage from a report of the Campaign Legal Center, with "more conservative than Sullivan" and "only rank Gerald Heikes" marked. Below, the start of the PAC's email address, electgop4usa, beside $3,754,011. In the middle, a time line of gifts and spending in October 2026. At the bottom, two groups of bars: $5,082,850 from the Sixteen Thirty Fund to Western Futures Fund, and $9,000,000 from American Opportunity Action to the Democrats' Senate super PAC. In the foot: Peltola won in the first count with 50.14 percent.](figures/an_electgop_pac_spent_3_75_million_dollars_to_beat_a_republican_senator/CARD.png)
+
+A PAC whose email address begins with electgop4usa spent $3,754,011 in Alaska's Senate election of November 2026, half against Republican Senator Dan Sullivan and half for another Republican, Gerald Heikes. $3.9 million came from Western Futures Fund, a Wyoming nonprofit that has taken $5,082,850 since 2021 from the liberal Sixteen Thirty Fund, and $250,000 from American Opportunity Action, which gave $9 million in 2026 to the Democrats' Senate super PAC. In the primary the Sixteen Thirty Fund gave $990,000 to another PAC, Right for Alaska, that was for Heikes and against Sullivan. With every gift and every payment. Against it: the Republicans' Senate fund did it, too, with $650,000; the Wyoming fund isn't a Democratic group on paper, and no filing ties its 2026 money to the Sixteen Thirty Fund; it didn't decide the seat, Peltola won in the first count with 50.14 percent, 12,561 votes ahead, and Heikes got 6,107.
+
+Folder: [figures/an_electgop_pac_spent_3_75_million_dollars_to_beat_a_republican_senator/](figures/an_electgop_pac_spent_3_75_million_dollars_to_beat_a_republican_senator/) · [LIMITS](figures/an_electgop_pac_spent_3_75_million_dollars_to_beat_a_republican_senator/LIMITS.md)
+
+#### A $104,172 federal grant asked if religious conservatives raise the divorce rate
+
+![A $104,172 federal grant asked if religious conservatives raise the divorce rate. Three award records of the National Science Foundation, lines cut out and marked, each with its sum. 2009, $104,172: why states with larger proportions of religious conservatives have higher divorce rates. 1998, $122,939, the same researcher: mothers' failure to achieve wages on par with fathers, and women's decisions to prioritize mothering. 2008, $221,535: Does the Environmental Movement Matter? Below, the 21 award records with the word liberals, 16 studies with year and sum; not one mentions marriage or divorce.](figures/a_104172_dollar_federal_grant_asked_if_religious_conservatives_raise_the_divorce_rate/CARD.png)
+
+The National Science Foundation awarded $104,172 in 2009 for a study of why states with larger proportions of religious conservatives have higher divorce rates, and $122,939 in 1998, to the same researcher, for one on conservative churches and mothers' pay. In 2008 it awarded money, $221,535 with what was added in 2009, for Does the Environmental Movement Matter? Three records cut out and marked, and all 21 award records with the word liberals; not one mentions marriage or divorce. Against it: conservatives stands in 19 records, about as often; the divorce plan says that its answer can help policies designed to strengthen marriage; the researcher's article of 2014 explains the higher risk by early families and lower incomes.
+
+Folder: [figures/a_104172_dollar_federal_grant_asked_if_religious_conservatives_raise_the_divorce_rate/](figures/a_104172_dollar_federal_grant_asked_if_religious_conservatives_raise_the_divorce_rate/) · [LIMITS](figures/a_104172_dollar_federal_grant_asked_if_religious_conservatives_raise_the_divorce_rate/LIMITS.md)
+
+#### Washington funded three studies of the far right among troops and cops
+
+![The Pentagon and Homeland Security awarded $649,478 for them. Panel 1, three titles cut out of the spending records. The veterans, Air Force, $99,838: right wing extremist organization propaganda, individuals with military service. The troops, Navy, $175,000: comparing far right and jihadi 'insider threats' within the US military. The cops, Homeland Security, $374,640: insider threats in US law enforcement, far-right groups. Panel 2, the plan of the police study: survey 2,000 law enforcement agencies, ask about social media policies, survey officers in six agencies, training materials. Panel 3, grants of the two departments that name a side since 2008: the far right 4, the far left 0. Panel 4, two Justice Department awards: $1,126,189, first signed in 2020, for a study of five far-right terrorist groups, and $506,497, signed in 2022, for a study of left-wing and environmental attacks. Foot: all three studies came after January 6; all sums are awards.](figures/washington_funded_three_studies_of_the_far_right_among_troops_and_cops/CARD.png)
+
+The Pentagon and Homeland Security awarded $649,478 for three studies of the far right: among veterans (Air Force, University of Chicago, $99,838), troops (Navy, Georgia State University, $175,000) and cops (Homeland Security, University of Massachusetts Lowell, $374,640). No grant of the two departments in the spending records since 2008 names the far left. With the three titles, the plan of the police study, every quotation and every grant that names a side. Against it: the article about veterans means by insurrectionist sentiments support for pro-Trump anti-democratic violence, asked in a survey; the Justice Department awarded $506,497 in 2022 for a study of left-wing and environmental attacks, beside $1,126,189 for one of five far-right terrorist groups; all three were signed after January 6, 2021, and the university names that day as the reason; the titles speak of extremists, not of conservatives; the Navy's study compares the far right with jihadis; the count is of the descriptions in the records, not of the full applications or of contracts; the sums are awards, not payments.
+
+Folder: [figures/washington_funded_three_studies_of_the_far_right_among_troops_and_cops/](figures/washington_funded_three_studies_of_the_far_right_among_troops_and_cops/) · [LIMITS](figures/washington_funded_three_studies_of_the_far_right_among_troops_and_cops/LIMITS.md)
 
 #### A terrorism class for bankers put peaceful voters on its pyramid
 

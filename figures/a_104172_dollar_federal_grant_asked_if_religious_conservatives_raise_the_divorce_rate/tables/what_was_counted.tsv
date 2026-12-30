@@ -1,0 +1,8 @@
+what	count	rule
+records with the word "liberals"	21	whole word in title or abstract, all years, answer of the award search on December 30, 2026
+records with the word "conservatives"	19	whole word in title or abstract, all years, answer of the award search on December 30, 2026; the divorce study stands in it twice, because it moved
+records with both words	13	award numbers that stand in both lists
+of the "liberals" records, with marriage or divorce	0	any word with divorc, marri or marital in title or abstract
+of the "conservatives" records, with marriage or divorce	2	the same rule; both are the divorce study
+dollars for the divorce study	104172	the yearly sums of awards 1003960 and 0920228; the second has $0
+dollars for the study of the environmental movement	221535	$65,535 for Drexel University and $156,000 for Ohio State University

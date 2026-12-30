@@ -1,0 +1,20 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	fccc6e359dc38f9737a966f18376aa179d795c33d3b9800e68854bdef45e29df
+Table, the three grants	tables/the_three_grants.tsv	the_three_grants.tsv	2026-12-30	1d42a3c754406c2f52ffbc8abab69ece873ce02023451b5d65065aa10ea3f393
+Table, grants that name a side	tables/grants_that_name_a_side.tsv	grants_that_name_a_side.tsv	2026-12-30	9bd9d1e7c4fddd325f435faa0b8b266f04d57c86fba6de9c5f311162ecfcccfc
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	29d8400f4ca6c744452388faebf23d13ac4ba05807207157c753bde85d0af5c1
+USAspending, award FA95502210256	https://www.usaspending.gov/award/ASST_NON_FA95502210256_097	usa_ASST_NON_FA95502210256_097.json	2026-12-30	dbc69404f14274b86d40296aa369bcb67d42fef834abab3ede030b085525e7e4
+USAspending, award N000142212777	https://www.usaspending.gov/award/ASST_NON_N000142212777_097	usa_ASST_NON_N000142212777_097.json	2026-12-30	92ebeb0942795ba1444043fb8865ae6abbbfa264f2c831c278b44b8253065021
+USAspending, award 21STFRG00018	https://www.usaspending.gov/award/ASST_NON_21STFRG00018_070	usa_ASST_NON_21STFRG00018_070.json	2026-12-30	69c9a9ece07375624593b93f0c1c49b8c3848496cd0d42a5ea3ca9e6de0a4df5
+USAspending, award 23STFRG00022	https://www.usaspending.gov/award/ASST_NON_23STFRG00022_070	usa_ASST_NON_23STFRG00022_070.json	2026-12-30	0699e3b2520d5415a8cb23381503a27c68ce268d1ee2d36f2172f8507e0914c2
+USAspending, award FA95502110328	https://www.usaspending.gov/award/ASST_NON_FA95502110328_097	usa_ASST_NON_FA95502110328_097.json	2026-12-30	795ce5efc4fad00ef3fd1243a4d1b9af78de97fcea75e6f361be71b61f1c6956
+USAspending, award 15PNIJ22GG01120DOMR	https://www.usaspending.gov/award/ASST_NON_15PNIJ22GG01120DOMR_015	usa_ASST_NON_15PNIJ22GG01120DOMR_015.json	2026-12-30	47f3accdd5b51bc4d1fa7bd607f1cc3ab4ed561d0742cdfa4035e50af7698e7b
+USAspending, award 2020ZACX0003	https://www.usaspending.gov/award/ASST_NON_2020ZACX0003_015	usa_ASST_NON_2020ZACX0003_015.json	2026-12-30	368195bbe8c5d4d131322777961480847a1a7d1df9a5f39047c840d101aad735
+USAspending, award 2009IJCX0006	https://www.usaspending.gov/award/ASST_NON_2009IJCX0006_015	usa_ASST_NON_2009IJCX0006_015.json	2026-12-30	853433d67779269e087f3c7466193f247687e0c70fd88ffa75151db541e832bf
+USAspending, award 2020ZACX0001	https://www.usaspending.gov/award/ASST_NON_2020ZACX0001_015	usa_ASST_NON_2020ZACX0001_015.json	2026-12-30	a419246da083f7a591da0704927b273cdb28df56cae828dc38f61536070d7761
+USAspending, award N000142612507	https://www.usaspending.gov/award/ASST_NON_N000142612507_097	usa_ASST_NON_N000142612507_097.json	2026-12-30	17f4b82620b8d22ada9d5b372b8868b0141fe154cd4522a83ba0bbd05aaf0ef1
+Criminology Faculty Get Grants to Study Domestic Terrorism, Speech Threats	https://www.uml.edu/News/stories/2022/Terrorism-Grants.aspx	uml_grants.html	2026-12-30	f67a58070a2d9529d76ed0b6ac53312166f06f50746731ea76ba755d7e1775db
+Summary of the article in the Journal of Conflict Resolution	https://cpost.uchicago.edu/publications/understanding_the_impact_of_military_service_on_support_for_insurrection_in_the_united_states/	cpost_military.html	2026-12-30	55fdeeec199e932f425ffe53f1b6b5d8c05e66891da14acb26e6f43a22269d28
+Record of the article, with the number of the Air Force grant	https://api.openalex.org/works/doi:10.1177/00220027241267216	oa_jcr.json	2026-12-30	a80be5befd846adde9387932129c9ac426664b38807370927adee6933dd3c23a
+USAspending, live search, both sides	https://www.usaspending.gov/search	usaspending_live_search_both_sides.json	2026-12-30	58845b0f2a6f150c6d7a04154175f897c90021af4847e516bea87bc14dceaf0b
+USAspending, bulk files, both sides	https://www.usaspending.gov/download_center/award_data_archive	usaspending_bulk_files_both_sides.json	2026-12-30	da7d5af80f7104dda78081b42cc765b6cd324f509fc057140a3927907c0dd8dd

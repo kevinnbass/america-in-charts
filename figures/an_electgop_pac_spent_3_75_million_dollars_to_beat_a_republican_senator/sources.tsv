@@ -1,0 +1,18 @@
+document	address	file	day	sha256
+Table, gifts to the pac	tables/gifts_to_the_pac.tsv	gifts_to_the_pac.tsv	2026-12-30	361fc0e8f97fb9360645187e54f03b2f960e1f8ecd1f4443ecec410f31609a44
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	2a8c57e29e25c90af2be65125ae93b9a76cf49d5c2f817e1608ad0aaab9ad1ba
+Table, spending of the pac	tables/spending_of_the_pac.tsv	spending_of_the_pac.tsv	2026-12-30	7552191acffb01e624bd1c381b354eb94059bbbfa6f3f9aa38888122ed3cdb11
+Table, the other pac in the primary	tables/the_other_pac_in_the_primary.tsv	the_other_pac_in_the_primary.tsv	2026-12-30	93ab415c236de882ab0fb6d4284f5860fe7fe09a77be994b8ed54a8b5c5e877a
+Table, what ties the donors to the left	tables/what_ties_the_donors_to_the_left.tsv	what_ties_the_donors_to_the_left.tsv	2026-12-30	41d77826ab646058846f23a8fe5dda4e3129d0cb16e89082ff9c1a5119a1d40d
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	cf55821b8a327c25048df47654bc9d22489cd2d350930d389d67f203b2788fbd
+Campaign Legal Center, "Pop-up Super PACs in the 2026 Election", Dec. 2, 2026, its words	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.txt	2026-12-30	1cf014f822130db6ab3b6aada0f25f788e7d65dc4b86ed86a6eaec0443ee73d4
+The same report as a PDF	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.pdf	2026-12-30	18fd3e50793d76a1c52ecf682d14b630bd1a8cd4df0c7b3465f1c2cc843a08ae
+Federal Election Commission, Alaska Values PAC (C00960633), report filed Dec. 3, 2026	https://www.fec.gov/data/committee/C00960633/?cycle=2026	fec_alaska_values_pac.csv	2026-12-30	d09a60e3a50c637edc5b6318549d0d01d5f5d6c6040590890ba50b93a9f3b0ae
+Federal Election Commission, Right for Alaska (C00944611), gifts	https://www.fec.gov/data/committee/C00944611/?cycle=2026	fec_right_for_alaska_gifts.csv	2026-12-30	ff4a826aff129483ce72aa8221405556a755915a4746d302daa31146ad260352
+Federal Election Commission, Right for Alaska (C00944611), spending	https://www.fec.gov/data/committee/C00944611/?cycle=2026	fec_right_for_alaska_spending.csv	2026-12-30	083ae1a6c6de27bd84ec839155e745e86e9d2a159027c52d38c5a9f60d346296
+Federal Election Commission, Right for Alaska (C00944611), totals	https://www.fec.gov/data/committee/C00944611/?cycle=2026	fec_right_for_alaska_totals.csv	2026-12-30	a99e63b0f0829b2866e59c9ebc5f1cfeab5a2166e271bf96cb4eea707d653a26
+Internal Revenue Service, tax returns with grants to the groups	https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip	irs_gifts_to_the_three_groups.csv	2026-12-30	7a9976d306d296b81604d29ec748f60202075eb01e3e8487b2663a8583f403f7
+Internal Revenue Service, sums on the groups’ tax returns	https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip	irs_returns_of_the_groups.csv	2026-12-30	a90c2be43a45625e2c5250bcb747a85adb87273b3a8243a5c198330ca075a65c
+Federal Election Commission, SMP (C00484642), gifts of 2026	https://www.fec.gov/data/committee/C00484642/?cycle=2026	fec_smp_gifts_2026.csv	2026-12-30	3547bcdd13acda98d70131d0d39007a006c4426452aa1801bd032efd85ec5845
+Federal Election Commission, SMP (C00484642), spending in Senate races, 2020 and 2022	https://www.fec.gov/data/independent-expenditures/?committee_id=C00484642	fec_smp_spending_2020_2022.csv	2026-12-30	a362adeb5fcd34b1b634dcac98bc5de6c5609b8f5b9d3a96029cd470de4fb569
+Wikipedia, 2026 United States Senate election in Alaska, official results	https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska	wiki_alaska.txt	2026-12-30	4b9560fe3c7b66ea790de369f8ebb4099817031ccb27f64c7f6634484b3ba124

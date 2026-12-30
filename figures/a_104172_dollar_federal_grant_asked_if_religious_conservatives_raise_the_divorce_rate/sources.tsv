@@ -1,0 +1,14 @@
+paper	address	file	day	sha256
+Table, awards	tables/awards.tsv	awards.tsv	2026-12-30	8fa6e438b26607cef1019b1bdc5eda9af80b8a89e22cfaf7ab44ab871eb1765e
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	ddac3300a2dd5f47d8426579eccf261bb125a19260e9c41106d44b849ae9ce4b
+Table, records with the two words	tables/records_with_the_two_words.tsv	records_with_the_two_words.tsv	2026-12-30	711d069b2f4cdf5877ab1083dd3d54cb0a7d473443b0380aab5241441111312a
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	3df6d11e2127a792b47894ebfec03dcd39a95844842c8e7ab601745527d0ad45
+National Science Foundation, award 1003960	https://www.nsf.gov/awardsearch/showAward?AWD_ID=1003960	nsf_1003960.json	2026-12-30	ef9052eaba1665cdf9e114766f5075bbecd8afee8f31c2266fea9e8539e6422a
+National Science Foundation, award 0920228	https://www.nsf.gov/awardsearch/showAward?AWD_ID=0920228	nsf_0920228.json	2026-12-30	93ad4951ebda9bb141c56216d20fc01019a0fba6068cca3a7f8a9a8f13091a98
+National Science Foundation, award 9807611	https://www.nsf.gov/awardsearch/showAward?AWD_ID=9807611	nsf_9807611.json	2026-12-30	84244e46ab46238106dd59b0c7a01907ea2ffb5a9ad07204b227596fb176da78
+National Science Foundation, award 0819423	https://www.nsf.gov/awardsearch/showAward?AWD_ID=0819423	nsf_0819423.json	2026-12-30	ce32a7c46aa383103783a198c78fa2a005eba20e8f38c27ca065508ff73dd6fb
+National Science Foundation, award 0819412	https://www.nsf.gov/awardsearch/showAward?AWD_ID=0819412	nsf_0819412.json	2026-12-30	2328d2ece12118f7b5265ccdde2db5a6c879b0b4888545d66153d0c8acd1442a
+National Science Foundation, award search for "liberals"	https://api.nsf.gov/services/v1/awards.json?keyword=%22liberals%22	nsf_search_liberals.json	2026-12-30	4873a4a59e1bbb6f79a0eb2bca40e0c35ede91166a4bd2b3bd596dcd3ec1845a
+National Science Foundation, award search for "conservatives"	https://api.nsf.gov/services/v1/awards.json?keyword=%22conservatives%22	nsf_search_conservatives.json	2026-12-30	22597c914d4b26285c800afd6b055c00f8afdca1adb8157bc85b965a5ca4299c
+American Journal of Sociology, summary, from the OpenAlex record	https://doi.org/10.1086/674703	oa_divorce.json	2026-12-30	e3154123ba6a29fc9a8af988325b1564d74c18c13998d93d96b20c9ac1bb4800
+Institute for Family Studies	https://ifstudies.org/blog/findings-on-red-and-blue-divorce-are-not-exactly-black-and-white	ifs.html	2026-12-30	f2bbcb6e607480e0ac4d8dc62f8e116799554b543a9638ffd10822aa499a1a93
