@@ -99,13 +99,13 @@ def check():
     ok('README.md, the rows of the three tables', have, want)
     q = {x[0]: x[1] for x in csv.reader(tables()['3_twelve_months_ending_provisional.tsv'].split('\n'), delimiter='\t') if x}
     low = sorted((r[y], y) for y in range(1910, 2024)); at = lambda y: f'{r[y]:.1f}'
-    said = {'README.md': [f'In 2024 cancer killed {at(2024)} of every 100,000', f'since 1909 ({at(1909)}) was lower', f'rose to {at(1990)} in 1990 and has fallen {-fall(r[1990], r[2024]):.0f}% since', f"provisional rate is {q['2025 Q3']}.",
+    said = {'README.md': [f'In 2024 cancer killed {at(2024)} of every 100,000', f'since 1909 ({at(1909)}) was lower', f'rose to {at(1990)} in 1990 and had fallen {-fall(r[1990], r[2024]):.0f}% by 2024', f"provisional rate is {q['2025 Q3']}.",
             f"there were {k['1'][1975][1]:,} cancer deaths in 1975 and {k['1'][2024][1]:,} in 2024", f'In 1900 the rate was {at(1900)}', 'makes up 41% of the fall', f'the rate still fell {-fall(o[1991], o[2024]):.0f}%',
             'accounted for 51.4% of the estimated', '60.1% for men, 42.7% for women', '5.94 million deaths from five cancers', '4.75 million of them, or 80%', 'about 1,123,000 men in seven studies', 'included 37,391 deaths'],
         'LIMITS.md': [f'2024 ({at(2024)}) and 1909 ({at(1909)}) are {r[2024] - r[1909]:.1f} apart', f'are {low[0][1]} ({low[0][0]:.1f}) and {low[1][1]} ({low[1][0]:.1f})', f"provisional rate is {q['2025 Q3']}", f'since 1908 ({at(1908)})',
             f'1990 ({at(1990)}) ahead of 1991 ({at(1991)})', f"1991 ({a['1'][1991][0]:.2f}) ahead of 1990 ({a['1'][1990][0]:.2f})", f'From 1971 the rate is down {-fall(r[1971], r[2024]):.0f}%, from 1950 {-fall(r[1950], r[2024]):.0f}%. From 1900 it is up {fall(r[1900], r[2024]):.0f}%',
             f'at most {max(gap.values()):.1f} in any year from 1975 to 2024, and by {gap[2024]:.1f} in 2024', f'the rate of 2024 is {crude}', '37,391 deaths are 26,223 of cigarette smokers and 11,168 of nonsmokers', 'add up to 5.91 million and not 5.94'],
-        'ALT.txt': [f'starts at {r[1900]:.0f} in 1900, passes {r[1909]:.0f} in 1909 and climbs to {r[1990]:.0f} in 1990', f'to {r[2024]:.0f} in 2024', f'Down {-fall(r[1990], r[2024]):.0f}% since the peak of 1990']}
+        'ALT.txt': [f'starts at {r[1900]:.0f} in 1900, passes {r[1909]:.0f} in 1909 and climbs to {r[1990]:.0f} in 1990', f'to {r[2024]:.0f} in 2024', f'Down {-fall(r[1990], r[2024]):.0f}% from 1990 to 2024']}
     for n, x in said.items(): ok(f'selected figures in the sentences of {n}', [w for w in x if w not in page[n]], [])
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 

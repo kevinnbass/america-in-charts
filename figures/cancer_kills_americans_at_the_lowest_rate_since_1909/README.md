@@ -1,6 +1,6 @@
-# Cancer kills Americans at the lowest rate since 1909
+# Cancer's death rate fell to its lowest since 1909
 
-In 2024 cancer killed 139.4 of every 100,000 Americans, adjusted for age. No year since 1909 (138.1) was lower. The rate rose to 216.0 in 1990 and has fallen 35% since.
+In 2024 cancer killed 139.4 of every 100,000 Americans, adjusted for age. No year since 1909 (138.1) was lower. The rate rose to 216.0 in 1990 and had fallen 35% by 2024.
 
 ![Cancer deaths per 100,000 Americans adjusted for age, 1900 to 2024: 138 in 1909, 216 in 1990, 139 in 2024](CARD.png)
 
@@ -80,7 +80,7 @@ The second reads a folder with the original downloads, under the names in `sourc
 By hand: open the first address, choose Cancer, and look for years below 139.4.
 
 ## What speaks against a big reading
-- In 1900 the rate was 114.8, lower than today. From 1900 to 1909 every year was below 2024.
+- In 1900 the rate was 114.8, lower than in 2024. From 1900 to 1909 every year was below 2024.
 - Before 1933 the records covered only part of the country: 26% of the population in 1900, 81% in 1920.
 - More people die of cancer each year than in 1991, because there are more people and more old people.
 - The study of 2025 links most of the decline in lung cancer mortality to less smoking. Smoking also causes other cancers.

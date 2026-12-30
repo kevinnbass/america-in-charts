@@ -6,7 +6,7 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
-#### Cancer kills Americans at the lowest rate since 1909
+#### Cancer's death rate fell to its lowest since 1909
 
 ![Cancer deaths per 100,000 Americans adjusted for age, 1900 to 2024: 138 in 1909, 216 in 1990, 139 in 2024](figures/cancer_kills_americans_at_the_lowest_rate_since_1909/CARD.png)
 

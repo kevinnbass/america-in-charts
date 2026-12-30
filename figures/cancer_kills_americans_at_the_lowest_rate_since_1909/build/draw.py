@@ -18,7 +18,7 @@ def card(out, bars=False):
     x = L
     for ch in 'CANCER DEATHS IN THE UNITED STATES, 1900 TO 2024': d.text((x, 105), ch, font=font('i', 72, 600), fill=MUTE); x += d.textlength(ch, font=font('i', 72, 600)) + 8
     assert x < R; d.rectangle([L, 218, R, 221], fill=LINE)
-    title = ['Cancer kills Americans at', 'the lowest rate since 1909']; z = 236
+    title = ['Cancer’s death rate fell', 'to its lowest since 1909']; z = 236
     while max(d.textlength(s, font=font('n', z, 650)) for s in title) > R - L: z -= 2
     for k, s in enumerate(title): t(L, 275 + k * int(z * 1.07), s, z, wt=650, k='n')
     y = 275 + 2 * int(z * 1.07) + 45; t(L, y, 'Deaths a year per 100,000 people, adjusted for age', 90, INK2)
@@ -41,7 +41,7 @@ def card(out, bars=False):
     else: t(X(1909) + 45, Y(now) + 150, '138', 150, INK, 700, 'ls'); t(X(1909) + 45, Y(now) + 246, 'in 1909', 88, INK, 600, 'ls')
     for q in (1900, 1930, 1960, 1990, 2024): b = q in (1990, 2024); t(X(q), Y0 + 46, str(q), 80, INK if b else MUTE, 700 if b else 400, 'ma')
     d.rectangle([L, 3010, R, 3013], fill=LINE)
-    t(L, 3050, 'Down 35% since the peak of 1990.', 84, wt=600)
+    t(L, 3050, 'Down 35% from 1990 to 2024.', 84, wt=600)
     t(L, 3163, 'Before 1933 the records covered only part of the U.S.', 72, MUTE)
     b = t(L, 3258, 'Source: National Center for Health Statistics, data.cdc.gov.', 72, MUTE)
     im = im.crop((0, 0, W, int(b[3]) + 95)); assert im.size[1] <= 1.2 * W, im.size; im.save(out, optimize=True); print(out, im.size, 'title size', z); return im
