@@ -1,0 +1,24 @@
+words	side	titles that have them
+conservative	right	1
+Republican	right	0
+right-wing	right	0
+far-right	right	2
+alt-right	right	0
+Trump	right	4
+MAGA	right	0
+GOP	right	0
+white supremacy	right	1
+evangelical	right	0
+liberal	left	0
+Democrat	left	0
+left-wing	left	0
+far-left	left	0
+antifa	left	0
+Biden	left	0
+Harris	left	0
+progressive	left	0
+Clinton	left	0
+socialist	left	0
+Black Lives Matter	left	0
+Obama	control	1
+health	control	22

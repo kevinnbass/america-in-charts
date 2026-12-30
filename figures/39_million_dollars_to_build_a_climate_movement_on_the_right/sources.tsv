@@ -1,0 +1,23 @@
+document	address	file	day	sha256
+Table, all 102 grants of deploy us	tables/all_102_grants_of_deploy_us.tsv	all_102_grants_of_deploy_us.tsv	2026-12-30	ee1789f18c00798f46f447c36e8c2394f9ccbb4523c90c3f62ab750056f3c283
+Table, founders pledge to deploy us	tables/founders_pledge_to_deploy_us.tsv	founders_pledge_to_deploy_us.tsv	2026-12-30	89d898656fba52e4c481da91759ea9af496d61ea8697d755784d6f014e42e818
+Table, grants with climate in the purpose	tables/grants_with_climate_in_the_purpose.tsv	grants_with_climate_in_the_purpose.tsv	2026-12-30	b1357cf38abe878f1c98b9fcf6982ba2e271fee117991c3ea2992b18fce1c08e
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	5bb8ff84b2c967ae48d3fff8cc1c9724a82560927c2fbf61eda18388a0a45ffc
+Table, who got the grants 2024 and 2025	tables/who_got_the_grants_2024_and_2025.tsv	who_got_the_grants_2024_and_2025.tsv	2026-12-30	2a870b0964839f9c5b72d6c53e682497a9f959796680d779a85ba9969009405f
+Founders Pledge, page for donors on DEPLOY/US	https://www.founderspledge.com/research/deploy-us	fp_research_deploy-us.html	June 6, 2024	253f749f6855f882ae5b4b1d47cd3337a8ab879c55cdef14615a5609bacf800e
+Founders Pledge, Reducing climate change	https://impact.founderspledge.com/2024/reducing-climate-change	fpi_2024_reducing-climate-change.html	2024	ae32a573a8d118282d69547b621f5d9abf372cdeb81228ec7f9eec536a0b496b
+Founders Pledge, Research	https://www.founderspledge.com/research	fp_research.html	read on Dec. 30, 2026	d8a6fce259300bba4fc48d45bd5866920f3fe4cc603fd83dfa1ca71a13669b18
+DEPLOY/US, Our Work	https://www.deployus.org/our-work	dus_our-work.html	read on Dec. 30, 2026	3a99fa6133234f74d956fb9bb9b7f8a8147b68768dbfd78f5a32683773b575f6
+DEPLOY/US, Latest Updates	https://www.deployus.org/latest-updates	dus_latest-updates.html	Sept. 17, 2026	d1b44c4df37d1b2d88ae11b0d44a91dc54431fd0ca09acf6b02a3c2a4f38caca
+DEPLOY/US, tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202432119349300783_public.xml	irs_202432119349300783.xml	2023	c5d33fdc0013260426583b7020ca8708bee7887eb679f6bd4fb12aae2690445c
+DEPLOY/US, tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202622039349301012_public.xml	irs_202622039349301012.xml	2025	40ee309a9a2e4b889cb09927fad74888bec5f05a9e6e7e8e1b65320b27ef5680
+DEPLOY/US, tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202532099349300028_public.xml	irs_202532099349300028.xml	2024	eb989bfe57048f8a1739004bc354f4ff1e9fe762e43c98041a9a5adcc2bbb952
+Evangelical Environmental Network, Statement on Development	https://creationcare.org/who-we-are/statement-on-development.html	een_statement_dev.html	read on Dec. 30, 2026	813eb77334cfa686fe1714ddb216763bf933d097f4503dc1afdfb91ed988d298
+Evangelical Environmental Network, Mission & History	https://creationcare.org/who-we-are/mission.html	een_mission.html	read on Dec. 30, 2026	a7aa2e5479fa130b33977fd2537f3f38b2e91c1c38289a020b238a62ab229f36
+American Conservation Coalition, About	https://acc.eco/about/	acc_384cd5.html	read on Dec. 30, 2026	9263e15dcb8c644176bf123186a97c4fe725ad5246ec44f5ee62fb2d56a2d752
+DEPLOY/US, tax return for 2020	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202122099349301752_public.xml	irs_202122099349301752.xml	2020	f740c2687ca26955d8f0b8d69ed7a001db61fcb16052faabc58045a324a10f28
+DEPLOY/US, tax return for 2021	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202241239349302904_public.xml	irs_202241239349302904.xml	2021	d5db3bb3e86592e5a6ceb7d6bc0f465d8c9b597600a9fbb2904122e2cd7f8a1a
+DEPLOY/US, tax return for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202311719349300506_public.xml	irs_202311719349300506.xml	2022	c939c4b862a948e1fda9dacc99007391c2939f9800e4a9b4fb72022ac4c2007a
+Founders Pledge, Inc., tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202402359349100515_public.xml	irs_202402359349100515.xml	2023	f71263bae41325eccb9569e96a19796c9d0e53dc9682cc7deae992721fb33e2a
+Founders Pledge, Inc., tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202523079349303352_public.xml	irs_202523079349303352.xml	2024	91c4a60523ac38af081f638fddee13f65f4e9d73fc0b91e317881fcb3dadd546
+Founders Pledge, Inc., tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623179349307632_public.xml	irs_202623179349307632.xml	2025	10348dba3dff23de9c1f8dbe2a614c9f0c557d32c6b63e090964f249ebc88924

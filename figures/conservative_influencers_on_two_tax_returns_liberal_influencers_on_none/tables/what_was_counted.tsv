@@ -1,0 +1,12 @@
+what	count	rule
+gift lines in the electronic tax returns	24,931,515	every line of gifts in returns that were sent in from November 8, 2016 to November 26, 2026
+of these, in amended returns	939,555	the return is marked as amended, so a gift can stand twice
+influencers	175	the word anywhere in the purpose, any capitals; this shows that the search finds the word
+influencer or influencers	223	the same with the singular; all of these lines were read
+conservative influencers	2	the words next to each other in the purpose, any capitals, one influencer or several; both by Unite America
+liberal influencers	0	the words next to each other in the purpose, any capitals, one influencer or several
+progressive influencers	0	the words next to each other in the purpose, any capitals, one influencer or several
+Democratic influencers	0	the words next to each other in the purpose, any capitals, one influencer or several
+Republican influencers	0	the words next to each other in the purpose, any capitals, one influencer or several
+right, by the looser rule	3	influencer and a word for the political right anywhere in one purpose
+left, by the looser rule	2	influencer and a word for the political left anywhere in one purpose; "democratic discourse" and "nonpartisan" are no side

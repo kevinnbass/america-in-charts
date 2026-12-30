@@ -1,0 +1,6 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	0546e5d307d25a9d1cd5b37ed9ea18743304b60614e6e568e71113e204b50c98
+Table, the four wordings	tables/the_four_wordings.tsv	the_four_wordings.tsv	2026-12-30	15aaef059914b55811199d7c021bcdff59bbf1d572c42faf0f2fe75bdb341d6f
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	2956d2796ad330edd6cf363346d107f47a40ca3b9e9b220aa86ab10e1dd1f5ea
+National Science Foundation, award 1430781, University of Washington, with plan and report	https://api.nsf.gov/services/v1/awards/1430781.json	nsf_api_1430781_as_the_reader_sees_it.json	2026-12-30	e8b9dd992526126f367be79da7f18e1ab3e8e24a2ef2d1b191d5fb470a15786e
+National Science Foundation, award 1647191, University of Michigan, with plan and report	https://api.nsf.gov/services/v1/awards/1647191.json	nsf_api_1647191.json	2026-12-30	6dfe6a1dcbe3988233746c1b3a44d52c8cfaaf607a434cb04b0ba7969a1b1906

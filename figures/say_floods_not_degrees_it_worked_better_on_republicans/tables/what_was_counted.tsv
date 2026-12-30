@@ -1,0 +1,9 @@
+what	number	rule	where
+Dollars awarded	638,187	the field fundsObligatedAmt; the record shows no payments	https://api.nsf.gov/services/v1/awards/1430781.json
+First day of the award	2014-09-15	the field startDate	https://api.nsf.gov/services/v1/awards/1430781.json
+Last day of the award	2018-08-31	the field expDate	https://api.nsf.gov/services/v1/awards/1430781.json
+Times the report says "conservative" or "conservatives"	4	whole words in the full text of the report, capitals or not	https://api.nsf.gov/services/v1/awards/1430781.json
+Times the report says "Republican" or "Republicans"	1	whole words in the full text of the report, capitals or not	https://api.nsf.gov/services/v1/awards/1430781.json
+Times the report says "liberal" or "liberals"	0	whole words in the full text of the report, capitals or not	https://api.nsf.gov/services/v1/awards/1430781.json
+Times the report says "Democrat" or "Democrats"	0	whole words in the full text of the report, capitals or not	https://api.nsf.gov/services/v1/awards/1430781.json
+Times the report says "skeptics"	1	whole words in the full text of the report, capitals or not	https://api.nsf.gov/services/v1/awards/1430781.json

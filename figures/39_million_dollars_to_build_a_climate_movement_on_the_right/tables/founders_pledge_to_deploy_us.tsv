@@ -1,0 +1,4 @@
+year	recipient as the return prints it	dollars	address
+2023	DEPLOY-US INC	875000	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202402359349100515_public.xml
+2024	DEPLOYUS	8925000	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202523079349303352_public.xml
+2025	DEPLOYUS	23809976	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623179349307632_public.xml
