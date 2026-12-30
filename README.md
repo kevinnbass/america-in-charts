@@ -64,6 +64,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### More American men aged 25 to 29 live with their parents than with a wife
+
+![Men aged 25 to 29 living with a wife and with their parents, 1970 to 2026: 75 and 11 percent in 1970, 23 and 28 percent in 2026](figures/more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/CARD.png)
+
+Men aged 25 to 29 in America who live with a wife and who live with their parents, 1970 to 2026: 75% and 11% in 1970, 23% and 28% in 2026. Against it: at 25 to 34 wives still lead, and with unmarried partners 38% live as a couple.
+
+Folder: [figures/more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/](figures/more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/) · [LIMITS](figures/more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/LIMITS.md)
+
 #### Men are now rarer in college than women were in 1972
 
 ![Men's and women's share of all college students, 1947 to 2024: women 43 percent in 1972, men 42 percent in 2024, the lines cross in 1979](figures/men_are_now_rarer_in_college_than_women_were_in_1972/CARD.png)

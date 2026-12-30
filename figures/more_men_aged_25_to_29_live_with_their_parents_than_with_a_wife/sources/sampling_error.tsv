@@ -1,0 +1,277 @@
+year	group	what	percent	standard_error
+2020	men 25-29	child of householder	27.73	1.16
+2020	men 25-29	child of householder, no spouse	27.21	1.17
+2020	men 25-29	spouse	23.25	0.72
+2020	men 25-29	gap parents minus spouse	3.96	1.58
+2020	men 25-29	unmarried partner	14.69	0.62
+2020	men 25-29	at home and partner, no spouse	0.38	0.09
+2020	men 25-29	of those without spouse: at home	35.45	1.43
+2020	men 25-29	of those at home: employed	65.87	1.79
+2020	men 25-29	of those at home: in school	13.73	1.24
+2020	men 25-29	wife	22.94	0.72
+2020	men 25-29	gap parents minus wife	4.27	1.57
+2020	men 25-29	of those out of school: child of householder, no spouse	26.65	1.17
+2020	men 25-29	of those out of school: spouse	23.08	0.78
+2020	men 25-29	of those out of school: gap parents minus spouse	3.57	1.63
+2020	men 25-29	of those at home: full-time schedule	53.57	1.85
+2020	women 25-29	child of householder	17.70	0.66
+2020	women 25-29	child of householder, no spouse	17.03	0.64
+2020	women 25-29	spouse	33.02	0.77
+2020	women 25-29	gap parents minus spouse	-15.99	1.17
+2020	women 25-29	unmarried partner	18.34	0.71
+2020	women 25-29	at home and partner, no spouse	0.21	0.08
+2020	women 25-29	of those without spouse: at home	25.42	0.88
+2020	women 25-29	of those at home: employed	72.31	1.80
+2020	women 25-29	of those at home: in school	16.98	1.62
+2020	women 25-29	of those out of school: child of householder, no spouse	16.08	0.65
+2020	women 25-29	of those out of school: spouse	34.72	0.82
+2020	women 25-29	of those out of school: gap parents minus spouse	-18.64	1.19
+2020	women 25-29	of those at home: full-time schedule	56.98	2.06
+2020	men 25-34	child of householder	22.04	0.79
+2020	men 25-34	child of householder, no spouse	21.32	0.79
+2020	men 25-34	spouse	34.25	0.56
+2020	men 25-34	gap parents minus spouse	-12.93	1.14
+2020	men 25-34	unmarried partner	13.46	0.40
+2020	men 25-34	at home and partner, no spouse	0.35	0.07
+2020	men 25-34	of those without spouse: at home	32.43	1.11
+2020	men 25-34	of those at home: employed	65.63	1.49
+2020	men 25-34	of those at home: in school	11.07	0.90
+2020	men 25-34	wife	33.75	0.55
+2020	men 25-34	gap parents minus wife	-12.43	1.12
+2020	men 25-34	of those out of school: child of householder, no spouse	20.79	0.79
+2020	men 25-34	of those out of school: spouse	34.33	0.63
+2020	men 25-34	of those out of school: gap parents minus spouse	-13.53	1.20
+2020	men 25-34	of those at home: full-time schedule	53.55	1.52
+2020	women 25-34	child of householder	13.41	0.41
+2020	women 25-34	child of householder, no spouse	12.84	0.40
+2020	women 25-34	spouse	43.09	0.53
+2020	women 25-34	gap parents minus spouse	-30.25	0.76
+2020	women 25-34	unmarried partner	15.18	0.44
+2020	women 25-34	at home and partner, no spouse	0.19	0.05
+2020	women 25-34	of those without spouse: at home	22.57	0.67
+2020	women 25-34	of those at home: employed	69.95	1.50
+2020	women 25-34	of those at home: in school	15.25	1.23
+2020	women 25-34	of those out of school: child of householder, no spouse	11.93	0.41
+2020	women 25-34	of those out of school: spouse	44.73	0.57
+2020	women 25-34	of those out of school: gap parents minus spouse	-32.80	0.79
+2020	women 25-34	of those at home: full-time schedule	55.30	1.76
+2020	all 25-34	child of householder	17.75	0.48
+2020	all 25-34	child of householder, no spouse	17.11	0.48
+2020	all 25-34	spouse	38.64	0.48
+2020	all 25-34	gap parents minus spouse	-21.53	0.81
+2020	all 25-34	unmarried partner	14.32	0.38
+2020	all 25-34	at home and partner, no spouse	0.27	0.04
+2020	all 25-34	of those without spouse: at home	27.89	0.72
+2020	all 25-34	of those at home: employed	67.25	1.02
+2020	all 25-34	of those at home: in school	12.64	0.75
+2020	all 25-34	of those out of school: child of householder, no spouse	16.39	0.49
+2020	all 25-34	of those out of school: spouse	39.49	0.52
+2020	all 25-34	of those out of school: gap parents minus spouse	-23.10	0.84
+2020	all 25-34	of those at home: full-time schedule	54.21	1.09
+2022	men 25-29	child of householder	23.98	1.16
+2022	men 25-29	child of householder, no spouse	23.35	1.15
+2022	men 25-29	spouse	23.45	0.73
+2022	men 25-29	gap parents minus spouse	-0.10	1.62
+2022	men 25-29	unmarried partner	18.42	0.72
+2022	men 25-29	at home and partner, no spouse	0.41	0.11
+2022	men 25-29	of those without spouse: at home	30.50	1.40
+2022	men 25-29	of those at home: employed	67.89	1.67
+2022	men 25-29	of those at home: in school	12.04	1.12
+2022	men 25-29	wife	23.12	0.72
+2022	men 25-29	gap parents minus wife	0.23	1.60
+2022	men 25-29	of those out of school: child of householder, no spouse	23.07	1.20
+2022	men 25-29	of those out of school: spouse	23.45	0.77
+2022	men 25-29	of those out of school: gap parents minus spouse	-0.38	1.69
+2022	men 25-29	of those at home: full-time schedule	57.26	1.68
+2022	women 25-29	child of householder	16.90	0.69
+2022	women 25-29	child of householder, no spouse	16.45	0.68
+2022	women 25-29	spouse	32.63	0.81
+2022	women 25-29	gap parents minus spouse	-16.17	1.20
+2022	women 25-29	unmarried partner	20.28	0.69
+2022	women 25-29	at home and partner, no spouse	0.25	0.08
+2022	women 25-29	of those without spouse: at home	24.42	0.97
+2022	women 25-29	of those at home: employed	75.67	1.78
+2022	women 25-29	of those at home: in school	17.94	1.71
+2022	women 25-29	of those out of school: child of householder, no spouse	15.45	0.68
+2022	women 25-29	of those out of school: spouse	34.01	0.87
+2022	women 25-29	of those out of school: gap parents minus spouse	-18.56	1.24
+2022	women 25-29	of those at home: full-time schedule	59.87	2.19
+2022	men 25-34	child of householder	18.73	0.76
+2022	men 25-34	child of householder, no spouse	18.26	0.76
+2022	men 25-34	spouse	34.37	0.57
+2022	men 25-34	gap parents minus spouse	-16.12	1.13
+2022	men 25-34	unmarried partner	16.69	0.50
+2022	men 25-34	at home and partner, no spouse	0.27	0.06
+2022	men 25-34	of those without spouse: at home	27.82	1.08
+2022	men 25-34	of those at home: employed	67.05	1.36
+2022	men 25-34	of those at home: in school	9.75	0.80
+2022	men 25-34	wife	34.00	0.56
+2022	men 25-34	gap parents minus wife	-15.74	1.12
+2022	men 25-34	of those out of school: child of householder, no spouse	17.97	0.77
+2022	men 25-34	of those out of school: spouse	34.43	0.62
+2022	men 25-34	of those out of school: gap parents minus spouse	-16.46	1.19
+2022	men 25-34	of those at home: full-time schedule	56.76	1.44
+2022	women 25-34	child of householder	12.39	0.42
+2022	women 25-34	child of householder, no spouse	11.87	0.42
+2022	women 25-34	spouse	42.54	0.58
+2022	women 25-34	gap parents minus spouse	-30.67	0.79
+2022	women 25-34	unmarried partner	16.85	0.43
+2022	women 25-34	at home and partner, no spouse	0.19	0.05
+2022	women 25-34	of those without spouse: at home	20.67	0.71
+2022	women 25-34	of those at home: employed	72.84	1.49
+2022	women 25-34	of those at home: in school	15.10	1.28
+2022	women 25-34	of those out of school: child of householder, no spouse	11.09	0.41
+2022	women 25-34	of those out of school: spouse	43.91	0.62
+2022	women 25-34	of those out of school: gap parents minus spouse	-32.82	0.82
+2022	women 25-34	of those at home: full-time schedule	57.27	1.76
+2022	all 25-34	child of householder	15.56	0.44
+2022	all 25-34	child of householder, no spouse	15.07	0.44
+2022	all 25-34	spouse	38.45	0.52
+2022	all 25-34	gap parents minus spouse	-23.38	0.80
+2022	all 25-34	unmarried partner	16.77	0.42
+2022	all 25-34	at home and partner, no spouse	0.23	0.04
+2022	all 25-34	of those without spouse: at home	24.48	0.67
+2022	all 25-34	of those at home: employed	69.35	1.11
+2022	all 25-34	of those at home: in school	11.88	0.75
+2022	all 25-34	of those out of school: child of householder, no spouse	14.55	0.45
+2022	all 25-34	of those out of school: spouse	39.14	0.55
+2022	all 25-34	of those out of school: gap parents minus spouse	-24.59	0.84
+2022	all 25-34	of those at home: full-time schedule	56.96	1.17
+2025	men 25-29	child of householder	23.28	1.11
+2025	men 25-29	child of householder, no spouse	22.75	1.11
+2025	men 25-29	spouse	23.46	0.86
+2025	men 25-29	gap parents minus spouse	-0.72	1.64
+2025	men 25-29	unmarried partner	17.06	0.77
+2025	men 25-29	at home and partner, no spouse	0.53	0.12
+2025	men 25-29	of those without spouse: at home	29.72	1.36
+2025	men 25-29	of those at home: employed	71.60	1.64
+2025	men 25-29	of those at home: in school	10.54	1.10
+2025	men 25-29	wife	23.07	0.86
+2025	men 25-29	gap parents minus wife	-0.33	1.63
+2025	men 25-29	of those out of school: child of householder, no spouse	22.44	1.14
+2025	men 25-29	of those out of school: spouse	23.40	0.89
+2025	men 25-29	of those out of school: gap parents minus spouse	-0.96	1.65
+2025	men 25-29	of those at home: full-time schedule	59.46	1.93
+2025	women 25-29	child of householder	17.44	0.71
+2025	women 25-29	child of householder, no spouse	16.89	0.69
+2025	women 25-29	spouse	31.72	0.86
+2025	women 25-29	gap parents minus spouse	-14.83	1.24
+2025	women 25-29	unmarried partner	18.02	0.72
+2025	women 25-29	at home and partner, no spouse	0.23	0.08
+2025	women 25-29	of those without spouse: at home	24.73	0.98
+2025	women 25-29	of those at home: employed	70.31	2.00
+2025	women 25-29	of those at home: in school	16.66	1.52
+2025	women 25-29	of those out of school: child of householder, no spouse	16.00	0.76
+2025	women 25-29	of those out of school: spouse	33.06	0.94
+2025	women 25-29	of those out of school: gap parents minus spouse	-17.06	1.39
+2025	women 25-29	of those at home: full-time schedule	57.56	2.10
+2025	men 25-34	child of householder	19.22	0.75
+2025	men 25-34	child of householder, no spouse	18.79	0.75
+2025	men 25-34	spouse	32.80	0.66
+2025	men 25-34	gap parents minus spouse	-14.01	1.21
+2025	men 25-34	unmarried partner	14.80	0.47
+2025	men 25-34	at home and partner, no spouse	0.36	0.07
+2025	men 25-34	of those without spouse: at home	27.96	1.02
+2025	men 25-34	of those at home: employed	70.98	1.34
+2025	men 25-34	of those at home: in school	9.34	1.00
+2025	men 25-34	wife	32.10	0.63
+2025	men 25-34	gap parents minus wife	-13.31	1.19
+2025	men 25-34	of those out of school: child of householder, no spouse	18.41	0.77
+2025	men 25-34	of those out of school: spouse	33.01	0.66
+2025	men 25-34	of those out of school: gap parents minus spouse	-14.60	1.22
+2025	men 25-34	of those at home: full-time schedule	58.57	1.41
+2025	women 25-34	child of householder	13.63	0.42
+2025	women 25-34	child of householder, no spouse	13.11	0.41
+2025	women 25-34	spouse	41.21	0.62
+2025	women 25-34	gap parents minus spouse	-28.10	0.83
+2025	women 25-34	unmarried partner	15.83	0.45
+2025	women 25-34	at home and partner, no spouse	0.16	0.04
+2025	women 25-34	of those without spouse: at home	22.30	0.68
+2025	women 25-34	of those at home: employed	68.59	1.60
+2025	women 25-34	of those at home: in school	13.41	1.13
+2025	women 25-34	of those out of school: child of householder, no spouse	12.45	0.43
+2025	women 25-34	of those out of school: spouse	42.54	0.62
+2025	women 25-34	of those out of school: gap parents minus spouse	-30.09	0.84
+2025	women 25-34	of those at home: full-time schedule	56.63	1.66
+2025	all 25-34	child of householder	16.44	0.49
+2025	all 25-34	child of householder, no spouse	15.96	0.49
+2025	all 25-34	spouse	36.99	0.59
+2025	all 25-34	gap parents minus spouse	-21.02	0.93
+2025	all 25-34	unmarried partner	15.31	0.42
+2025	all 25-34	at home and partner, no spouse	0.26	0.04
+2025	all 25-34	of those without spouse: at home	25.33	0.70
+2025	all 25-34	of those at home: employed	70.00	1.00
+2025	all 25-34	of those at home: in school	11.02	0.75
+2025	all 25-34	of those out of school: child of householder, no spouse	15.47	0.50
+2025	all 25-34	of those out of school: spouse	37.72	0.59
+2025	all 25-34	of those out of school: gap parents minus spouse	-22.26	0.93
+2025	all 25-34	of those at home: full-time schedule	57.77	1.09
+2026	men 25-29	child of householder	27.96	1.22
+2026	men 25-29	child of householder, no spouse	27.54	1.23
+2026	men 25-29	spouse	23.44	0.88
+2026	men 25-29	gap parents minus spouse	4.10	1.84
+2026	men 25-29	unmarried partner	14.79	0.80
+2026	men 25-29	at home and partner, no spouse	0.44	0.12
+2026	men 25-29	of those without spouse: at home	35.97	1.45
+2026	men 25-29	of those at home: employed	72.94	1.94
+2026	men 25-29	of those at home: in school	13.45	1.48
+2026	men 25-29	wife	22.99	0.84
+2026	men 25-29	gap parents minus wife	4.55	1.79
+2026	men 25-29	of those out of school: child of householder, no spouse	26.71	1.31
+2026	men 25-29	of those out of school: spouse	23.37	0.95
+2026	men 25-29	of those out of school: gap parents minus spouse	3.34	1.95
+2026	men 25-29	of those at home: full-time schedule	59.62	2.04
+2026	women 25-29	child of householder	20.65	0.87
+2026	women 25-29	child of householder, no spouse	20.12	0.87
+2026	women 25-29	spouse	31.43	0.87
+2026	women 25-29	gap parents minus spouse	-11.31	1.41
+2026	women 25-29	unmarried partner	16.91	0.80
+2026	women 25-29	at home and partner, no spouse	0.27	0.10
+2026	women 25-29	of those without spouse: at home	29.34	1.20
+2026	women 25-29	of those at home: employed	74.10	1.95
+2026	women 25-29	of those at home: in school	15.67	1.54
+2026	women 25-29	of those out of school: child of householder, no spouse	19.41	0.85
+2026	women 25-29	of those out of school: spouse	32.42	0.95
+2026	women 25-29	of those out of school: gap parents minus spouse	-13.01	1.45
+2026	women 25-29	of those at home: full-time schedule	55.34	2.12
+2026	men 25-34	child of householder	20.21	0.83
+2026	men 25-34	child of householder, no spouse	19.82	0.83
+2026	men 25-34	spouse	33.65	0.68
+2026	men 25-34	gap parents minus spouse	-13.83	1.27
+2026	men 25-34	unmarried partner	14.34	0.54
+2026	men 25-34	at home and partner, no spouse	0.32	0.07
+2026	men 25-34	of those without spouse: at home	29.87	1.15
+2026	men 25-34	of those at home: employed	72.89	1.55
+2026	men 25-34	of those at home: in school	11.17	1.11
+2026	men 25-34	wife	33.11	0.66
+2026	men 25-34	gap parents minus wife	-13.29	1.25
+2026	men 25-34	of those out of school: child of householder, no spouse	19.16	0.86
+2026	men 25-34	of those out of school: spouse	33.66	0.70
+2026	men 25-34	of those out of school: gap parents minus spouse	-14.50	1.32
+2026	men 25-34	of those at home: full-time schedule	60.79	1.60
+2026	women 25-34	child of householder	15.63	0.54
+2026	women 25-34	child of householder, no spouse	15.16	0.54
+2026	women 25-34	spouse	40.92	0.60
+2026	women 25-34	gap parents minus spouse	-25.76	0.91
+2026	women 25-34	unmarried partner	15.08	0.53
+2026	women 25-34	at home and partner, no spouse	0.24	0.07
+2026	women 25-34	of those without spouse: at home	25.66	0.87
+2026	women 25-34	of those at home: employed	70.74	1.65
+2026	women 25-34	of those at home: in school	13.05	1.18
+2026	women 25-34	of those out of school: child of householder, no spouse	14.58	0.53
+2026	women 25-34	of those out of school: spouse	42.07	0.67
+2026	women 25-34	of those out of school: gap parents minus spouse	-27.49	0.95
+2026	women 25-34	of those at home: full-time schedule	54.09	1.81
+2026	all 25-34	child of householder	17.92	0.55
+2026	all 25-34	child of householder, no spouse	17.49	0.55
+2026	all 25-34	spouse	37.29	0.59
+2026	all 25-34	gap parents minus spouse	-19.80	0.95
+2026	all 25-34	unmarried partner	14.71	0.50
+2026	all 25-34	at home and partner, no spouse	0.28	0.05
+2026	all 25-34	of those without spouse: at home	27.88	0.81
+2026	all 25-34	of those at home: employed	71.95	1.16
+2026	all 25-34	of those at home: in school	11.99	0.83
+2026	all 25-34	of those out of school: child of householder, no spouse	16.88	0.56
+2026	all 25-34	of those out of school: spouse	37.84	0.63
+2026	all 25-34	of those out of school: gap parents minus spouse	-20.96	0.98
+2026	all 25-34	of those at home: full-time schedule	57.86	1.28

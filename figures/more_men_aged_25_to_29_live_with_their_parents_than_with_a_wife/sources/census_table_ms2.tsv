@@ -1,0 +1,104 @@
+row	column_1	column_2	column_3
+1	Table with row headers in column A, and column headers in rows 8 through 9.		
+2	Table MS-2. Estimated Median Age at First Marriage, by Sex: 1890 to Present		
+4	More information on confidentiality protection, methodology, sampling and nonsampling error, and definitions is available in the Technical Documentation found at <https://www2.census.gov/programs-surveys/cps/techdocs/cpsmar26.pdf>. Information about methods to calculate measures of statistical uncertainty (standard errors and margins of error) for 2026 Current Population Survey Annual Social and Economic Supplement (CPS ASEC) estimates is included in the Source and Accuracy Statement, found in Appendix G of the Technical Documentation.		
+8		Men's median age at first marriage1	Women's median age at first marriage1
+9	Year		
+10	2026t	30.5	28.6
+11	2025t	30.8	28.4
+12	2024	30.2	28.6
+13	2023	30.2	28.4
+14	2022	30.1	28.2
+15	2021r	30.3	28.6
+16	2021	30.4	28.6
+17	2020	30.5	28.1
+18	2019	29.8	28
+19	2018	29.8	27.8
+20	2017	29.5	27.4
+21	2016	29.5	27.4
+22	2015	29.2	27.1
+23	2014s	29.3	27
+24	2013	29	26.6
+25	2012	28.6	26.6
+26	2011r	28.4	26.4
+27	2011	28.7	26.5
+28	2010	28.2	26.1
+29	2009	28.1	25.9
+30	2008	27.6	25.9
+31	2007	27.5	25.6
+32	2006	27.5	25.5
+33	2005	27.1	25.3
+34	2004	27.4	25.3
+35	2003	27.1	25.3
+36	2002	26.9	25.3
+37	2001	26.9	25.1
+38	2000	26.8	25.1
+39	1999	26.9	25.1
+40	1998	26.7	25
+41	1997	26.8	25
+42	1996	27.1	24.8
+43	1995	26.9	24.5
+44	1994	26.7	24.5
+45	1993	26.5	24.5
+46	1992	26.5	24.4
+47	1991	26.3	24.1
+48	1990	26.1	23.9
+49	1989	26.2	23.8
+50	1988	25.9	23.6
+51	1987	25.8	23.6
+52	1986	25.7	23.1
+53	1985	25.5	23.3
+54	1984	25.4	23
+55	1983	25.4	22.8
+56	1982	25.2	22.5
+57	1981	24.8	22.3
+58	1980	24.7	22
+59	1979	24.4	22.1
+60	1978	24.2	21.8
+61	1977	24	21.6
+62	1976	23.8	21.3
+63	1975	23.5	21.1
+64	1974	23.1	21.1
+65	1973	23.2	21
+66	1972	23.3	20.9
+67	1971	23.1	20.9
+68	1970	23.2	20.8
+69	1969	23.2	20.8
+70	1968	23.1	20.8
+71	1967	23.1	20.6
+72	1966	22.8	20.5
+73	1965	22.8	20.6
+74	1964	23.1	20.5
+75	1963	22.8	20.5
+76	1962	22.7	20.3
+77	1961	22.8	20.3
+78	1960	22.8	20.3
+79	1959	22.5	20.2
+80	1958	22.6	20.2
+81	1957	22.6	20.3
+82	1956	22.5	20.1
+83	1955	22.6	20.2
+84	1954	23	20.3
+85	1953	22.8	20.2
+86	1952	23	20.2
+87	1951	22.9	20.4
+88	1950	22.8	20.3
+89	1949	22.7	20.3
+90	1948	23.3	20.4
+91	1947	23.7	20.5
+92	1940 Census	24.3	21.5
+93	1930 Census	24.3	21.3
+94	1920 Census	24.6	21.2
+95	1910 Census	25.1	21.6
+96	1900 Census	25.9	21.9
+97	1890 Census	26.1	22
+99	Source: U.S. Census Bureau, Decennial Censuses, 1890 to 1940, and Current Population Survey, March and Annual Social and Economic Supplements (CPS-ASEC; DMS number P-7534374, DRB approval number CBDRB-FY27-SEHSD003-011), 1947 to 2026.		
+103	Note: Estimates are weighted.		
+104	r Revised based on population from the most recent decennial census.		
+105	s The 2014 CPS ASEC included redesigned questions for income and health insurance coverage. All of the approximately 98,000 addresses were selected to receive the improved set of health insurance coverage items. The improved income questions were implemented using a split panel design. Approximately 68,000 addresses were selected to receive a set of income questions similar to those used in the 2013 CPS ASEC. The remaining 30,000 addresses were selected to receive the redesigned income questions. The source of data for this table is the CPS ASEC sample of 98,000 addresses.		
+112	t Due to the implementation of the vintage population estimates, changes in the estimates between this year and the previous year reflect both demographic change and methodological updates.		
+115	1 Starting in 2019, estimates for marriages include same-sex married couples.		
+118	FOR FURTHER INFORMATION contact:		
+119	Fertility and Family Statistics Branch		
+120	(telephone left out)		
+122	Internet Release Date: November 2026		
