@@ -190,6 +190,30 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### A firm Bernie Sanders paid scores 210 million voters for "right_wing_conspiracy"
+
+![Page 76 of the firm's guide, cut out and marked: the score Conspiracy Believer, the hurricane question, who counts as a believer, and the inside name q_right_wing_conspiracy_possible_aw. Below, the firm's test in ten groups and who paid the firm.](figures/a_firm_bernie_sanders_paid_scores_210_million_voters_for_right_wing_conspiracy/CARD.png)
+
+HaystaqDNA, a data firm that Bernie Sanders's campaigns for 2016 and 2020 paid $3,548,312.39, scores the roughly 210 million voters on L2's voter file. In its poll, whoever called it unlikely that two hurricanes were artificially created counted as a believer. The score is labeled Conspiracy Believer, its inside name is q_right_wing_conspiracy_possible_aw, and the guide sets a flag for the top 10 percent. With page 76 of the guide, the firm's test, all 300 inside names and 42 payers. Against it: the inside name says possible; Trump's 2016 campaign used the firm's models, too, through another company; Sanders's payments were for 2016 and 2020 and the guide is of August 2025; ten of the 42 payers have no party in the file; the count of payers ends in spring 2026.
+
+Folder: [figures/a_firm_bernie_sanders_paid_scores_210_million_voters_for_right_wing_conspiracy/](figures/a_firm_bernie_sanders_paid_scores_210_million_voters_for_right_wing_conspiracy/) · [LIMITS](figures/a_firm_bernie_sanders_paid_scores_210_million_voters_for_right_wing_conspiracy/LIMITS.md)
+
+#### Biden's White House kept citing a Facebook score that hit right-wing Breitbart
+
+![Cut-outs from Facebook's notes and an e-mail of 2021. April 14: the White House's digital director is nervous that tools like NEQ score have been pulled back. April 23: a document he sends wants a score like it for health posts. June 15: also interested outside of COVID in promotion of good information. Below, which sites the score made more and less visible, and two who did research for the document.](figures/bidens_white_house_kept_citing_a_facebook_score_that_hit_breitbart/CARD.png)
+
+Biden's White House brought up Facebook's hidden quality score for news sites, News Ecosystem Quality or NEQ, three times in 2021: on April 14, April 23 and June 15, the third time with an interest outside of COVID. With every quotation, every page of the House appendix that names the score, the sites that it made more and less visible after the 2020 election, and the 11 payments of a super PAC for Biden to GQR, one of the firms whose research the April document used. Against it: the score hit Occupy Democrats on the left as well; the White House did not endorse the document; the super PAC's money is not shown to have paid for the research; the document is about health posts; no order and no return of the score is shown; the June notes do not say for whom the alarm bells ring.
+
+Folder: [figures/bidens_white_house_kept_citing_a_facebook_score_that_hit_breitbart/](figures/bidens_white_house_kept_citing_a_facebook_score_that_hit_breitbart/) · [LIMITS](figures/bidens_white_house_kept_citing_a_facebook_score_that_hit_breitbart/LIMITS.md)
+
+#### Americans for Family Values' biggest grant went to Americans for Contraception
+
+![Arrows with sums between Americans for Family Values and three receivers: $1,075,000 to Americans for Contraception and $100,000 back, $850,000 to the Good Neighbor Fund and $1,000,000 back, $250,000 to Her Campus Media. Beside them, three marked lines of the tax return. Below, two tax returns with the same address, president and executive director. A bar shows $3,907,432 of $6,548,432 from the Hopewell Fund. Two passages: the group's words to creators, and the Carnegie Endowment on its Butterfly Collective.](figures/americans_for_family_values_biggest_grant_went_to_americans_for_contraception/CARD.png)
+
+Americans for Family Values gave its biggest grant, $1,075,000 in 2025, to Americans for Contraception. The two groups have the same president, the same executive director and the same address, and $3,907,432 of the $6,548,432 that the family values group took in came from the Hopewell Fund. Money also came the other way: $1,000,000 from the Good Neighbor Fund, which has the same president, and $100,000 from the contraception group. With five sums and their directions, the marked lines of the tax returns, all four grants, and every quotation. Against it: the returns are public, gifts among groups with one president are legal, and no document says why the money went around; the group's website speaks of all families, and it named itself as sponsor of a TV segment; Her Campus calls the Butterfly Collective its own, and the return says only community outreach programming of the $250,000; the Good Neighbor Fund's money for the evangelical PAC is from 2024, before the family values group was founded.
+
+Folder: [figures/americans_for_family_values_biggest_grant_went_to_americans_for_contraception/](figures/americans_for_family_values_biggest_grant_went_to_americans_for_contraception/) · [LIMITS](figures/americans_for_family_values_biggest_grant_went_to_americans_for_contraception/LIMITS.md)
+
 #### Stacey Abrams's group gave $13.5 million to a nonprofit courting evangelicals
 
 ![Three passages of a press release of August 3, 2022, with the words inform and mobilize 30 million evangelicals, voting for pro-democracy political leaders, in key states where evangelicals are especially vulnerable to radicalization, and up to a third of evangelicals hold anti-democratic political sentiments marked. Below, $13,483,900 in large figures and four bars with Fair Fight Action's gifts from 2020 to 2023 beside everything else that the nonprofit received. The last panel is a passage of the campaign's report, with 1,300 alt-right and Christian websites and Was Judas the First Christian Nationalist marked.](figures/stacey_abramss_group_gave_13_5_million_to_a_nonprofit_courting_evangelicals/CARD.png)

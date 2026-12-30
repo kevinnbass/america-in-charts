@@ -1,0 +1,10 @@
+what	number	rule
+inside names in the guide	300	every line of the guide that begins "Internal Haystaq Model Name:"; 12 of them only say that they turn another score around
+inside names with right_wing	2	the words right_wing or rightwing in the name; it is one name, printed for the score and for the same score turned around
+inside names with left_wing	0	the words left_wing or leftwing in the name
+committees that reported paying Haystaq	42	Federal Election Commission bulk files of operating expenditures, election cycles 2016 to 2026 as in the 2026 file of that spring, payee name with HAYSTAQ; one committee id counts once
+of them registered as Democratic	31	party in the FEC committee files
+of them registered as independent	1	party in the FEC committee files
+of them with no party given	10	party in the FEC committee files
+of them registered as Republican	0	party in the FEC committee files
+dollars, Sanders's two campaigns for president	3548312.39	Bernie 2016 (12 payments, October 2015 to May 2016) and Bernie 2020 (15 payments, April 2019 to April 2020)

@@ -1,0 +1,12 @@
+paper	address	file	day	sha256
+Table, all 300 inside names	tables/all_300_inside_names.tsv	all_300_inside_names.tsv	2026-12-30	313aa62c31de148515481396938becd5eca6598edbde6384ca5671877b7c8d5c
+Table, all 42 payers	tables/all_42_payers.tsv	all_42_payers.tsv	2026-12-30	560b911ea03af10653e79e97bc223136adda18e5177953023b4c3c9a86c84e67
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	4314ed1157a1c84a4f1d201263d3f816319835376a3ccf9758e4d69bb6ed9040
+Table, the test on page 76	tables/the_test_on_page_76.tsv	the_test_on_page_76.tsv	2026-12-30	faaea4a6073fd645964d9588f1a5273a6beb43fa600ddf87f4b73f03bd583511
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	c58b8f3f34057697f76b49764d7f84ef6b27b41313655fc4207c58c252d4ec50
+haystaq guide 2025	https://www.l2-data.com/wp-content/uploads/2025/08/L2-National-Models-User-Guide-2025-compressed.pdf	haystaq_guide_2025.pdf	August 2025	34e68388990179c53a81ba59796e760544f198a97f25eba208385af8b2e28088
+haystaq guide 2025	https://www.l2-data.com/wp-content/uploads/2025/08/L2-National-Models-User-Guide-2025-compressed.pdf	haystaq_guide_2025.txt	August 2025, the text of the PDF	41092ac1c8437e520ff9af6f3761a04c06f65913bd8cc18e919a40fd45aacbf0
+fec payments to haystaq	https://www.fec.gov/data/disbursements/?data_type=processed&recipient_name=haystaq	fec_payments_to_haystaq.tsv	bulk files read Dec. 30, 2026; the 2026 file is of spring 2026	b3e116431c704e38e84f3033a29807da03b75279fc26dff6a7d6f5ee6497394c
+l2 new updated	https://l2-data.com/new-and-updated-l2haystaqdna-models-are-available/	l2_new_updated.html	January 9, 2018	fee0b2c3db803d96a5c95d08ead122130f6ed79e5a7a15100e3d934842029f25
+l2 unlocking	https://l2-data.com/unlocking-precision-targeting-l2-haystaqdna-issue-behavioral-models/	l2_unlocking.html	saved Dec. 30, 2026	720add60202b3a2163a180712c4758fd04b3e0a670470e81c2c03236037a6d93
+sciam strasma	https://blogs.scientificamerican.com/guest-blog/are-statistics-still-useful-in-politics1/	sciam_strasma.html	2016	4e7066e1c227a9d8355f02082df96e8423138d426e54805afcf27cba7c8397f3
