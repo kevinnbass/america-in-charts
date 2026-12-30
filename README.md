@@ -92,6 +92,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### In 1923 half of new prisoners had already been locked up before
+
+![Percent of prisoners locked up before, 20 official counts from 1923 to 2016. 1923: 50.5 percent. Lowest 43 percent in 1927, highest 79 percent in 2016, when the questions were new](figures/in_1923_half_of_new_prisoners_had_already_been_locked_up_before/CARD.png)
+
+Of the people sent to prison in the first half of 1923 whose past was known, 50.5 percent had already been locked up. In 16 of 20 national counts from 1923 to 2016 it was most of them. What speaks against a big reading: the past of about one in four was not known in 1923, the way of counting changed over the years, so the counts show no trend, and they do not show why people come back.
+
+Folder: [figures/in_1923_half_of_new_prisoners_had_already_been_locked_up_before/](figures/in_1923_half_of_new_prisoners_had_already_been_locked_up_before/) · [LIMITS](figures/in_1923_half_of_new_prisoners_had_already_been_locked_up_before/LIMITS.md)
+
 #### Half the people sent to state prison had been arrested nine times or more
 
 ![One hundred people sent to state prison in 2014, each with the number of arrests: 5 with one, 44 with two to eight, 51 with nine or more, 5 of these with 31 or more](figures/half_of_new_state_prisoners_had_been_arrested_nine_times_or_more/cards/2_ONE_HUNDRED_PEOPLE.png)

@@ -1,0 +1,8 @@
+Passage used on this page, word for word, not the whole report.
+From: Margaret Werner Cahalan, "Historical Corrections Statistics in the United States, 1850-1984", Bureau of Justice Statistics, NCJ 102529, December 1986.
+Whole report: https://bjs.ojp.gov/content/pub/pdf/hcsus5084.pdf
+sha256 of the full copy that I read: 22d4e0380a71af0f50fba01586f59761162ae67581526a963d36bf7b6ba6ad42
+Its tables 3-29 (page 62) and 6-21 (page 166) stand beside this file as pictures.
+
+Page 53 (sheet 68 of the PDF):
+"After 1939, information was given sporadically on the prior commitments of those released rather than those received. This figure was similar to that on those received, for example about 60 percent in 1940."

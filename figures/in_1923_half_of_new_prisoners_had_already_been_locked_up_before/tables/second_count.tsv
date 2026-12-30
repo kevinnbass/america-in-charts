@@ -1,0 +1,38 @@
+result	what	first_way	second_way
+OK	1923: card / once + twice + three times or more	50.5	50.5
+OK	1923: card / Cahalan table 3-29 (rounded)	50.5	51
+OK	1923: twice or more, added / printed in the text of page 279	19.3	19.3
+OK	1926: Cahalan / the book of 1930, page 283	44	44.4
+OK	1926: only jails + prisons or reformatories	44.4	44.4
+OK	1926: total lies between women and men	44	32 to 45
+OK	1927: total lies between women and men	43	25 to 44
+OK	1928: total lies between women and men	56	53 to 57
+OK	1929: total lies between women and men	60	42 to 61
+OK	1930: total lies between women and men	54	33 to 56
+OK	1936: total lies between women and men	56	34 to 58
+OK	1979, sent: 94,134 of 153,465 men	61.3	61.3
+OK	1974: printed 64 / own report, 122,135 of 187,487	64	65.1
+OK	1979, inside: 175,473 of 274,564	63.9	63.9
+OK	1986: 100 less none / juvenile only + adult only + both	61.9	61.9
+OK	1991: 100 less none / juvenile only + adult only + both	59.6	59.6
+OK	2004: groups 1, 2-4, 5-9, 10 or more over all five groups	54.2	54.2
+OK	2016: groups 1, 2-4, 5-9, 10 or more added	79.2	79.2
+OK	2016: 100 less none	79.2	79.2
+OK	1979, inside: 175,473 and 63.9	read by eye	found in the text layer
+OK	1974: the same in 1979 as in 1974, 64 percent	read by eye	found in the text layer
+OK	1979, sent: 61.3 percent	read by eye	found in the text layer
+OK	1991: none 40.4	read by eye	found in the text layer
+OK	New York 2021: 7,996 + 12,721 of 34,405	60.2	60.2
+OK	1890: 18,763 men + 2,991 women of 82,329	26.4	26.4
+OK	1923: lowest share if every unknown was a first-timer	37	37.1
+OK	1923: highest share if no unknown was a first-timer	64	63.6
+OK	1923: percent with a known past, 14,018 of 19,083	73	73.5
+OK	1940: about 60 percent of those released	read by eye	found in the text layer
+OK	1960: 49 percent of felony prisoners	read by eye	found in the text layer
+OK	2016: the report's own warning on older years, page 26	read by eye	found in the text layer
+OK	counts under half	4	4
+OK	people sent	14	14
+OK	counts above half	16	16
+OK	all counts	20	20
+OK	lowest count	43	43
+OK	highest count	79.2	79.2

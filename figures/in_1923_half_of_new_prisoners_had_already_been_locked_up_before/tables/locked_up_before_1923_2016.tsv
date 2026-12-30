@@ -1,0 +1,21 @@
+year	crowd	percent_locked_up_before	percent_first_time	who	source_file	place
+1923	sent to prison	50.5	49.5	men and women, first six months	best_1930_p279.jpg	first table, page 279 (also Cahalan, table 3-29: 51)
+1926	sent to prison	44	56	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1927	sent to prison	43	57	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1928	sent to prison	56	44	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1929	sent to prison	60	40	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1930	sent to prison	54	46	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1932	sent to prison	53	47	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1933	sent to prison	52	48	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1934	sent to prison	57	43	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1935	sent to prison	54	46	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1936	sent to prison	56	44	men and women	cahalan_p62_table_3-29.png	table 3-29, page 62
+1937	sent to prison	49	51	men only	cahalan_p62_table_3-29.png	table 3-29, page 62
+1938	sent to prison	49	51	men only	cahalan_p62_table_3-29.png	table 3-29, page 62
+1979	sent to prison	61.3	38.7	men only, state prisons	admitted_1979_ncj96501.pdf	figure 2, page 4
+1974	inside on one day	64	36	state prisons	survey_1979_ncj80697.pdf	text, page 2
+1979	inside on one day	63.9	36.1	state prisons	survey_1979_ncj80697.pdf	table, page 2
+1986	inside on one day	61.9	38.1	state prisons	survey_1986_ncj109926.pdf	table 4, page 4
+1991	inside on one day	59.6	40.4	state prisons	survey_1991_ncj145864.pdf	table 7
+2004	inside on one day	54.2	45.8	state prisons	survey_2004_ncj222984.pdf	appendix table 17, page 22
+2016	inside on one day	79.2	20.8	state prisons, new questionnaire	survey_2016_ncj255037.pdf	table 6, page 10

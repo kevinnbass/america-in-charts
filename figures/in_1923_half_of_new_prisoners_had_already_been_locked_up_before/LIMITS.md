@@ -1,0 +1,18 @@
+# Limits
+- **Two crowds.** People sent to prison in a year and people inside on one day are different. Long sentences pile up inside.
+- **No trend.** The way of counting changed between the years. Between 1974 and 2004, asked by interview, the share fell from 64% to 54%. On 2016 the report itself warns, under "Comparisons across surveys" (page 26), that "other revisions to the 2016 SPI questionnaire will affect comparisons to prior survey years". It names the questions on criminal history (tables 5 through 7) and gives only 2016 estimates for them. The 79% is in table 6.
+- **1923 covers those whose past was known**, 14,018 of 19,083. If all the others were first-timers the share is 37%, if none was it's 64%.
+- **How many were unknown from 1926 to 1938** isn't in the 1986 report.
+- **1937, 1938 and the 1979 entries are men only.** 1979 is an estimate from interviews with men inside, not a count at the gate.
+- **1931 is missing, and I found no national count that asks the same for 1939 to 1973.** Two that come near are left out:
+  - 1940: about 60% of the people released from prison had been committed before (the 1986 report, running text, page 53). That is people going out, not in.
+  - 1960: 49% of the felons in state prisons had been in an adult felony institution before. That is a narrower question. Four states are missing (Florida, Georgia, Pennsylvania, Virginia), and the report itself doubts that the rest "provide a true picture". Federal Bureau of Prisons, "Characteristics of State Prisoners, 1960" (NCJ 356), page 39: https://www.ojp.gov/pdffiles1/Digitization/356NCJRS.pdf
+- **I haven't seen the Census Bureau's yearbooks themselves.** The numbers come from two books that reprint them. They agree for 1923 (50.5 and 51) and 1926 (44.4 and 44).
+- **The 1986 report has slips.** Its text says about 65 percent for 1923, against 51 in its own table. The book of 1930 has 50.5 in two tables, so 50.5 stands. The 1935 split by sex can't be right. I use the totals in the table.
+- **1974 has two values:** 64% in the bulletin of 1982, 65.1% from the table of the survey's own report. I show the first.
+- **1986 has two values:** 61.9% in its own report. A later report prints 37% first-timers, which makes 63%.
+- **Locked up** means jail, workhouse, prison or youth institution. It doesn't mean arrested, and it doesn't mean prison alone. For 1927 to 1938 the 1986 report says only "prior commitment", so I assume the same places for those years.
+- **The oldest number is not on the card.** In 1890, 26% of the people in prisons and jails (21,754 of 82,329) had served an earlier term that the officials knew of. It counts people inside, prisons and jails together. The census says the true number was higher.
+- **Federal prisons alone** have a longer row, 1895 to 1984 (`tables/federal_prisons_known_before_1895_1984.tsv`). It counts what officials knew. It goes from 9% to 67% and back to 43%, with changing groups and up to 48% unknown.
+- **I found nothing national after 2016.** New York alone: 59.1% inside in 2015, 60.2% in 2021, adult terms only.
+- **No cause.** The counts don't show why people come back.
