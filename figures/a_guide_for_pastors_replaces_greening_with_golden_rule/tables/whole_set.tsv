@@ -1,0 +1,11 @@
+what was counted	words	times	rule
+the guide, all 21 pages	climate change	66	whole text of the PDF, notes and list of sources too, capital letters ignored, line breaks read as spaces
+the sample sermon, pages 16 and 17, without the margin	climate change	2	read by eye and found by program
+the margin of the sample sermon	climate change	2	all on pages 16 and 17, less the two of the sermon
+the guide, all 21 pages	left-wing	1	the same as in line 1
+the guide, all 21 pages	right-wing	0	the same as in line 1
+the guide, all 21 pages	Republican	0	the same as in line 1
+the guide, all 21 pages	green team	2	the same as in line 1
+the table on page 11	words to embrace	9	rows of the table
+the table on page 11	words to replace	12	every line in the Replace column; "Vulnerable, poor" and "Stop/mitigate/slow down climate change" count as one each
+the report of 2015	the group's messages	13	rows of the table on page 38, less the two of the other side

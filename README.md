@@ -180,6 +180,32 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
+### Who wants to change your mind
+
+#### A MacArthur-funded guide keeps climate sermons from sounding left-wing
+
+![The guide's own table of words, page 11, with three columns: Embrace, Replace, Because. Marked: Golden Rule instead of Greening, because "green" tends to have a left-wing connotation; Damage to the climate instead of Climate change and Global warming, because this term can seem politicized to others. Below, step 2, begin with scripture, and step 4, "Assume the realities—don't argue the science", $6.55 million from MacArthur to the group behind the guide, and 121,600 congregations by the group's own claim.](figures/a_guide_for_pastors_replaces_greening_with_golden_rule/CARD.png)
+
+A guide for pastors by the Washington group ecoAmerica, 2016, tells them which words to use in a sermon on climate: "Golden Rule" and not "greening", because "green" tends "to have a left-wing connotation". The MacArthur Foundation helped pay for it and awarded the group $6.55 million in four grants, 2011 to 2017. With the table, two of its steps for a sermon, every quotation with its page, and the test on voters of 2015. What speaks against a big reading: no document shows a sum for this guide; the guide says "climate change" 66 times itself, twice in the sample sermon; ministers helped with it, and it is public; the group wrote for other audiences, too; in its own test the messages for believers did worst of its messages among all voters; the guide is from 2016.
+
+Folder: [figures/a_guide_for_pastors_replaces_greening_with_golden_rule/](figures/a_guide_for_pastors_replaces_greening_with_golden_rule/) · [LIMITS](figures/a_guide_for_pastors_replaces_greening_with_golden_rule/LIMITS.md)
+
+#### Google's guide warns you off an argument before you hear it
+
+![A box from page 8 of the guide, headed EXAMPLE: HUMANS AND CLIMATE CHANGE, with one passage marked: warning people to be skeptical of those who seek to cast doubt on the scientific consensus, without necessarily debating the facts of this specific claim about a petition. Beside it the three steps of prebunking and one of its goals. Below, a line from page 20: consider partnering with a group or creator that has a stronger relationship with that audience.](figures/google_guide_warns_you_off_an_argument_before_you_hear_it/CARD.png)
+
+A guide of 2022 by Cambridge University, Jigsaw (a team at Google) and the BBC's charity on "prebunking": a warning and a weak dose of a claim before people are convinced. Its climate example is "warning people to be skeptical of those who seek to cast doubt on the scientific consensus", "without necessarily debating the facts of this specific claim about a petition". With every passage and its page. What speaks against a big reading: (1) the petition is the guide's example of a false claim, and nobody here says that it is right; (2) "without necessarily debating the facts" is about that one claim, elsewhere the guide asks for a refutation grounded in specific facts and for openness about sources; (3) the guide is by three, and Google's part is a team called Jigsaw; (4) the ads were a study of videos on manipulation tricks, published in 2022, and people got better at spotting them.
+
+Folder: [figures/google_guide_warns_you_off_an_argument_before_you_hear_it/](figures/google_guide_warns_you_off_an_argument_before_you_hear_it/) · [LIMITS](figures/google_guide_warns_you_off_an_argument_before_you_hear_it/LIMITS.md)
+
+#### $24.7 million to make Republican voters feel allowed to drop Trump
+
+![The card. On top a line of a tax return: RVAT was designed to create permission structures for Republican voters not to support Trump. Beside it: $24.7 million in 2020, the cost of the project. Below, five gifts of Reid Hoffman's nonprofit in the same year: $4,000,000 for financially insecure voters, $1,000,000 for testimonials from Republicans, $500,000 for conservative voters, $300,000 for evangelical communities, $250,000 for rural voters. No tax return ties the $1,000,000 to the videos.](figures/videos_designed_to_create_permission_structures_for_republican_voters/CARD.png)
+
+The group behind Republican Voters Against Trump told the IRS that the project "was designed to create permission structures for Republican voters not to support Trump". It cost $24.7 million in 2020. With the line of the tax return, five gifts of Reid Hoffman's nonprofit in the same year for financially insecure voters, Republicans, conservative voters, evangelical communities and rural voters, and the eight gifts to the group found in 210,358 returns. What speaks against a big reading: (1) the group was run by people from the right, and the people in the videos were real; (2) no return says that Hoffman's $1 million was for those videos; (3) the $10,050,000 of the Sixteen Thirty Fund went to the group, and its purpose line doesn't name the project; (4) the $24.7 million is what the project cost, not the sum of these gifts; (5) groups on the right speak to Democrats, too; (6) the co-founder said on PBS before the election what the videos were for.
+
+Folder: [figures/videos_designed_to_create_permission_structures_for_republican_voters/](figures/videos_designed_to_create_permission_structures_for_republican_voters/) · [LIMITS](figures/videos_designed_to_create_permission_structures_for_republican_voters/LIMITS.md)
+
 ## Where the numbers come from
 
 - **Official series first:** the Bureau of Justice Statistics, the Census Bureau, the National Center for Education Statistics, the CDC, the FBI and offices like them. The files are saved with the day they were opened and a checksum.

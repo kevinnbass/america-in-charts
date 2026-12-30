@@ -1,0 +1,4 @@
+paper	address	file	day	sha256
+Table, passages	tables/passages.tsv	passages.tsv	2026-12-30	ad84216c66144dbe89f4624244352aa83bd6db215127a665dcae7ec3fcc7fb43
+Table, whole guide counts	tables/whole_guide_counts.tsv	whole_guide_counts.tsv	2026-12-30	065f5b4c6de78102f5e2b5c4110973bf2a8e320561c47d56d56477fa8d7999b7
+A Practical Guide to Prebunking Misinformation, 2022	https://prebunking.withgoogle.com/docs/A_Practical_Guide_to_Prebunking_Misinformation.pdf	google_prebunking_guide.pdf	2026-12-30	bf62cdec585ed3a9877031b44d63841d8c495878e33de3e537e48b2efb2ff363
