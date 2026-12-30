@@ -296,6 +296,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### A PAC called "Our Heritage Matters" attacked 35 Republicans and no Democrat
+
+![A bar chart of all 35 Republicans whom the PAC Our Heritage Matters attacked, with the dollars spent against each, from $848,021 against Roger Marshall of Kansas to $23,141 against Mike Beltran of Florida. Beside it in large figures: 35 Republicans, 0 Democrats. A cut-out of an article: the mailers say Ciscomani "prioritizes Mexico over America". Below, the donors "Patriotic Duty Initiative", "Defund the Radicals" and "Stop China Now", and the sum $1,773,765, which stands in two tax returns.](figures/a_pac_called_our_heritage_matters_attacked_35_republicans_and_no_democrat/CARD.png)
+
+Our Heritage Matters, a PAC registered 19 days before the election of November 2026, spent $8,517,027 in 35 races: against 35 Republicans, for 26 third candidates, against no Democrat. Every race with its dollars, the two donors named a month later, the like in 20 races of 2024, and the chain of tax returns behind the donors. Against it: Republican groups do the same, with $2,600,000 in Ohio; the PAC's treasurer has worked for Republican parties and its address is that of Utah's Republican Party; nothing shows that the money decided a race; whose money it was isn't public; that two sums of $1,773,765 match is our arithmetic.
+
+Folder: [figures/a_pac_called_our_heritage_matters_attacked_35_republicans_and_no_democrat/](figures/a_pac_called_our_heritage_matters_attacked_35_republicans_and_no_democrat/) · [LIMITS](figures/a_pac_called_our_heritage_matters_attacked_35_republicans_and_no_democrat/LIMITS.md)
+
 #### "We're adrift from traditional values" is on a slide about "toxic beliefs"
 
 ![One slide of a study, with our red marks. Its headline: Also heard: My (toxic) opinions are valid. Under it a chart with five beliefs: My life is on track; My life would have been better in the past; Men have it harder than women; We're adrift from traditional values; We'd be stronger with less focus on equality. The line below: This pattern holds across toxic beliefs. Under the slide the sum, $725,000, paid by the Freedom Together Foundation; page 45 of the same study, on a video that decreased belief in our democratic system and institutions, with two bars below zero; and two more lines from the same project.](figures/were_adrift_from_traditional_values_is_on_a_slide_about_toxic_beliefs/CARD.png)

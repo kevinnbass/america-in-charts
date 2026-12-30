@@ -1,0 +1,29 @@
+document	address	file	day	sha256
+Table	tables/chain_of_documents.tsv	chain_of_documents.tsv	2026-12-30	3031c14eea2cbb5681b8a5eaf4925a5a15e6193d3378064cb1242b592f6951c7
+Table	tables/donors.tsv	donors.tsv	2026-12-30	ecb2a9a4f0284dbb856a73e3a93935fc32b8e728ad5abdc5c96751106da58640
+Table	tables/lines_left_out.tsv	lines_left_out.tsv	2026-12-30	26df76b2708bfd992be60b12b7976235a08430fdd6be83ecd11e5da8947012f7
+Table	tables/lines_put_in_their_race.tsv	lines_put_in_their_race.tsv	2026-12-30	b40c6a5dc8b53eac0da85d49f0d29145519e086de17d3b5f6da289e5af64b366
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	e356f8e082f8bda45dcbe0748642714939a894499b37a0e0620b44d08cf4e882
+Table	tables/races_2024.tsv	races_2024.tsv	2026-12-30	f2af06310c3bb37d740402bc9525b1c0c51dcb3f8b545ac2f79b44053e68a2b4
+Table	tables/races_2026.tsv	races_2026.tsv	2026-12-30	2d823e1f9ef49f0c3d53f250c16af08414c359eb4dff41c624e198abf1e81830
+Table	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	fb845ee7292c5868149547c3a7f3471464c18e81fa9a50bb882d579daedc4d8b
+The Arizona Republic, Nov. 2, 2026, as reprinted by the National Republican Congressional Committee	https://nrcc.org/2026/11/03/democrats-again-send-racist-voter-suppression-mailers-targeting-juan-ciscomani/	nrcc_20261103.txt	2026-11-02	60792ecb210f262a96443eb942ce2e313ee9754ad05dac02707fa97e25391138
+The Arizona Republic, Nov. 2, 2026, as reprinted by the National Republican Congressional Committee, the saved page	https://nrcc.org/2026/11/03/democrats-again-send-racist-voter-suppression-mailers-targeting-juan-ciscomani/	nrcc_20261103.html	2026-11-02	62d60086c57a4e8622bff955d0fa76db820e4f56f8f8b25f6e10bccfd47c72ed
+Raw Story, Nov. 13, 2026, on what CNN found	https://www.rawstory.com/vicious-midterm-blitz-ambushed-republicans-from-the-right-and-phantom-groups-vanished/	rawstory.txt	2026-11-13	09358e72fe30966cd0d87c24e9793755ac069268d89620c7b6a283a8585ee192
+The Nevada Independent, October 2026	https://thenevadaindependent.com/article/lynn-chapman-says-shes-not-a-spoiler-dems-are-still-boosting-her-in-northern-nevadas-house-race	nvindy_chapman.txt	2026-10	706bdd9beacc74921635e48e99a53d00b497a63d2ee4aec8f86e7606ac91ae22
+WOSU, Oct. 23, 2026	https://www.wosu.org/politics-government/2026-10-23/ohio-democrats-fund-mailer-promoting-libertarian-candidate-while-republicans-fund-socialist	wosu.txt	2026-10-23	7509a78119c9fded5c61506d66fcbfdbd5506789c1297d405c137be53361d72e
+FEC, Our Heritage Matters, report no. 2059149	https://www.fec.gov/data/committee/C00963736/?cycle=2026	raw_2059149.fec	2026-12-03	f5f3d8ec2f0bd99ae8665182954b5a9158e6c413c7387528ebdc004a43860e2a
+the same report, its 778 spending lines	https://www.fec.gov/data/committee/C00963736/?cycle=2026	ohm_report_2059149_spending_lines.tsv	2026-12-03	cd88a7c948a548d739057c0c42f79ef0c1a1c56562aefaba14aebabff873c096
+the same report, its gifts	https://www.fec.gov/data/committee/C00963736/?cycle=2026	ohm_report_2059149_donors.tsv	2026-12-03	d72b9545107ceb1910fc7e00af6cf6d6d037b8c60705d09453462f85bbf31817
+FEC, Our Heritage Matters, statement of organization no. 2025551	https://www.fec.gov/data/committee/C00963736/?cycle=2026	raw_F1_ohm_2025551.fec	2026-10-15	c2bad3f0115dc65d826dc5f9f8ed067f2bbf7bbd7dbf36c5a6841df4f0b39ac8
+FEC, Save Western Culture, its gift	https://www.fec.gov/data/committee/C00891135/?cycle=2024	swc_a.json	2024-10-17	47b307e602c446c5d15180ae71a3dc226612e749f3127e6d1ad1bceb7e10d28e
+FEC, Save Western Culture, its spending	https://www.fec.gov/data/committee/C00891135/?cycle=2024	swc_e.json	2024	e255710f9c38bd33c1a177da6c6c29ccaead74453d51ba200337d559541b490d
+South Carolina's election commission, count of November 2026	https://www.enr-scvotes.org/SC/127300/web.345435/#/summary	sc_2026_summary.json	2026-11	77cc4a21ff8b86f21ff033da300751a3d89ce337f1e1fc23e43f857a2e25158f
+FEC, Enough Promises Ohio, report no. 2038055	https://www.fec.gov/data/committee/C00962563/?cycle=2026	raw_2038055.fec	2026-10-22	5996c1ca41f6fd7605c92db6d891c00bf0e2972f2d16dac3f8ae2b2d5791dc0a
+FEC, Enough Promises Ohio, report no. 2057770	https://www.fec.gov/data/committee/C00962563/?cycle=2026	raw_2057770.fec	2026-12-03	d59e6957810a3d69e34e8c3ef984240b64689b27cca6e9ca09158055c6c2366c
+Stop China Now, Form 990 for 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202543159349305959.xml	2024	a3569cb19482f9f79f688dabc865d228d2daae5326f856a6aa2951c04044a021
+Stop China Now, Form 990 for 2025	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202633189349303358.xml	2025	ac0f313d0472a08624dae6d51f9f9e2a2fc684e6c11beaa4f80919806a0dc1df
+Defund the Radicals, Form 990 for 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202523159349306367.xml	2024	b2b5319c610383de21934250d5c810cbac5152577296451e4a7b10d0546f181e
+Defund the Radicals, Form 990 for 2025	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202623209349327817.xml	2025	b6ba3fc3706a65ca211be041889c0a3e43eccc51196b6cd03d44b08ffe82d7b3
+Protect Our Families, Form 990 for 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202503219349306370.xml	2024	f2d3fa9b33e26010dc89c5a5cb5a599d7503b214a961f2d6e30d9ef64540fa74
+Third Way, Form 990 for 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	irs_202533159349301588.xml	2024	c27c54495427697ab0068648fd11b6d958e988429a18c8f998d92323468c0453
