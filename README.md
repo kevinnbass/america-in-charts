@@ -182,6 +182,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Biden's health department tested which Republican could get you vaccinated
+
+![The line of the form, cut out: Political arguments for getting vaccinated. Under it the question, and the five arguments: 96% of Republican senators, Mitch McConnell, Donald Trump, Trump's Operation Warp Speed, and ten Republican doctors in Congress. None of the five quotes a Democrat. Below, the second test: one third read one sentence on side effects, one third another, one third nothing.](figures/bidens_health_department_tested_which_republican_could_get_you_to_take_the_covid_shot/CARD.png)
+
+The form of the US health department's weekly COVID poll, July 2021, has a question it calls "Political arguments for getting vaccinated": five arguments, all resting on Republicans (96% of Republican senators, Mitch McConnell, Donald Trump, Operation Warp Speed, ten Republican doctors in Congress), for people without the shot. With the second test, three groups by lot and two sentences on side effects, and a count in all 266 documents of the file. Against it: the Republicans had said it in public; everybody without the shot was to get the question, whatever their party; every campaign tests its messages; three earlier forms of the same poll asked the same kind of thing about President Biden and Vice President Harris; no results, and no document at hand shows an ad with these lines.
+
+Folder: [figures/bidens_health_department_tested_which_republican_could_get_you_to_take_the_covid_shot/](figures/bidens_health_department_tested_which_republican_could_get_you_to_take_the_covid_shot/) · [LIMITS](figures/bidens_health_department_tested_which_republican_could_get_you_to_take_the_covid_shot/LIMITS.md)
+
 #### Canada paid $6,000 for a lesson on right-wing messaging
 
 ![The plan of the lesson, cut out of the contract. During the session: Explanation of right wing messaging/Maslow's hierarchy of needs, 20 minutes. Right-wing message analysis of the Ambassador's recent TV interviews, 20 minutes. Interview prep with conservative slant, 20 minutes. Beside it: $6,000, paid on April 16, 2025. Below, what the firm said about its later chief executive in 2019, and the eight clients it trained: only Canada's filing names the right, and only Canada paid.](figures/canada_paid_6000_dollars_for_a_lesson_on_right_wing_messaging/CARD.png)

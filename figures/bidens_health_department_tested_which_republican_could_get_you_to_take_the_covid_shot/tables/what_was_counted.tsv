@@ -1,0 +1,8 @@
+words	documents that have them	times	rule
+Republican	1	5	capital or small letters, also inside a longer word
+Democrat	0	0	capital or small letters, also inside a longer word
+Trump	1	5	capital or small letters, also inside a longer word
+McConnell	1	2	capital or small letters, also inside a longer word
+Biden	21	36	capital or small letters, also inside a longer word
+COVID	260	8270	the same rule; a control that has to be found
+zebra crossing	0	0	the same rule; a control that must not be found
