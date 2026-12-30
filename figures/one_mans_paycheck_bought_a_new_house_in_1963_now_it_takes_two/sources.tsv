@@ -1,0 +1,28 @@
+file	address	day_saved	sha256	note
+build/src/acsdt1y2025-b19113.dat	https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b19113.dat	2026-12-30	090bf098e994c62a046079a2b38c0b86f264091c00db935296b90e40b89b546d	
+build/src/acsdt1y2025-b25077.dat	https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat	2026-12-30	7ab895b182348af2e79cb31e45717be5fdcc38ab1e1ad959cb4e0e7e9393b772	
+build/src/coh_values_unadj.txt	https://www2.census.gov/programs-surveys/decennial/tables/time-series/coh-values/values-unadj.txt	2026-12-30	5fbabee6743983f4f39b61c6e42cc9a5727c2266173344ec3fc0381b06a221b6	
+build/src/h10ar.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-households/h10ar.xlsx	2026-12-30	fe3041e6445323518e6919b02d82461c15777037391108d23420b094f17d1d53	
+build/src/hpi_at_us_and_census.csv	https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_us_and_census.csv	2026-12-30	90b6fc366e25466f58c5b29e7d5deac8fecc65fdddf5eaf1cb36ab72c1cdefba	
+build/src/median_square_feet_sold.tsv	https://www.census.gov/construction/chars/xls/soldsquarefeet_cust.xls	2026-12-30	6d7ed0f6ca74cb8a370e5209dbdeaafe674f0f28e865cc3a00858c278b02e99e	taken from sheet SoldMedAvgSF of soldsquarefeet_cust.xls
+build/src/newressales.pdf	https://www.census.gov/construction/nrs/pdf/newressales.pdf	2026-12-30	f88081d80ca481f6e7b35f8b6fcf3877172cd3514baacf1fa0371770d7cc8a75	
+build/src/newressales.xlsx	https://www.census.gov/construction/nrs/xls/newressales.xlsx	2026-12-30	06316902b93dca6c8af71f0a32f295ee59413cebfe2c3f32620778983dba1c9f	
+build/src/p08ar.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-people/p08ar.xlsx	2026-12-30	3211133ed86115ad7f5e294f5da771c0a3055e456c5b6d0834c4520ffbf7ff78	
+build/src/p38ar.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-people/p38ar.xlsx	2026-12-30	a53f7702965beb53c19fc6550d8f8cdac52e6b95603892bdd59d7b3c2c8ae41d	
+build/src/p43ar.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-people/p43ar.xlsx	2026-12-30	614d43ea8dd1574d2620f5d3e890b8f3be13664c8982922e531c3a77e0bc0536	
+build/src/pmms_weekly.xlsx	https://www.freddiemac.com/pmms/docs/historicalweeklydata.xlsx	2026-12-30	40ab6d818bc55480d64f3bc731a71ed3821a4dedefcfc9fbe853e7a04c636ce8	
+build/src/price_cust.xlsx	https://www.census.gov/construction/nrs/xls/price_cust.xlsx	2026-12-30	a14e5aec7b675f60850771e2e8c5a3817babe99bba4c18fe3e6425885db74048	
+build/src/price_sold_cust.xlsx	https://www.census.gov/construction/nrs/xls/price_sold_cust.xlsx	2026-12-30	9b48bfe97fa5e6c9b654eea90017b7d29502dc660f15db0d15d41cd3aa6bcfd3	
+build/src/soldsquarefeet_cust.xls	https://www.census.gov/construction/chars/xls/soldsquarefeet_cust.xls	2026-12-30	b3e24b4beef8026c423ecad7b438d2eb0985f0b13751c06c5087aa09304cd34e	
+build/src/state2.csv	https://www2.census.gov/programs-surveys/decennial/tables/time-series/historical-income-states/state2.csv	2026-12-30	f0200a0d6c922547ac24ba59f8d17d24ef35d6e72fbdbfb01f117d696fe54eba	
+build/src/usprice_annual_older_copy.tsv	https://www.census.gov/construction/nrs/xls/usprice_cust.xls	2026-12-30	d873893bac05375680a58df3e7907ceb6a6fcc04dc0c33c9a51ed00db8b59755	taken from sheet Price Ann of usprice_cust.xls, used for the second count only
+build/src/usprice_cust.xls	https://www.census.gov/construction/nrs/xls/usprice_cust.xls	2026-12-30	08161fe065709e9cd8da71b4326b11c5b3e0e108174a335639fbf178ad18d69f	
+not included	https://www2.census.gov/programs-surveys/ahs/1985/AHS%201985%20National%20PUF%20v2.0%20CSV.zip	2026-12-30	98c73a6429c2f9eea486a9ec6b5cac35c5c46aa5a975eb2e12b9c73abe467f36	for build/ahs_age.py
+not included	https://www2.census.gov/programs-surveys/ahs/1995/AHS%201995%20National%20PUF%20v2.1%20CSV.zip	2026-12-30	1b71f5291cf3bfabf2a3285478a0dbf26523ab415eed2907bd3606c0d24067e2	for build/ahs_age.py
+not included	https://www2.census.gov/programs-surveys/ahs/2001/AHS%202001%20National%20PUF%20v2.0%20Flat%20CSV.zip	2026-12-30	5c09541692b6d3ca5ae22114302adf4b08e035da79752b3a3adeb5967936b856	for build/ahs_age.py
+not included	https://www2.census.gov/programs-surveys/ahs/2023/AHS%202023%20National%20PUF%20v1.1%20CSV.zip	2026-12-30	720aaa18198f23f1d25b19630ba97105394f653f32acf6e3f907235bd2d73ac0	for build/ahs_age.py
+not included	https://www2.census.gov/programs-surveys/ahs/2001/AHS%202001%20National%20Value%20Labels%20Package.zip	2026-12-30	deeef6889f45ccf4dc0afbc22893525bee178dfb3c825ebff560c6b61fafe4d8	for build/ahs_age.py
+not included	https://www2.census.gov/programs-surveys/ahs/2023/AHS%202023%20Value%20Labels%20Package.zip	2026-12-30	03e0d170728d81ccd12c942985b6c809fbeae123096f2bbe23ab6d7f33ab217d	for build/ahs_age.py
+not included	https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/09/The-State-of-Homelessness-in-America.pdf	2026-12-30	305e71ff9ac648b53a079530db7ccfb5f71c8e4b6901a1aeddd8943451dde7a1	read for the text
+not included	https://bidenwhitehouse.archives.gov/cea/written-materials/2021/09/01/alleviating-supply-constraints-in-the-housing-market/	2026-12-30	2beae83d5ff48bdafa25e93bc112fc6a62a3f0f2ab16657b881e4eeb0768bb96	read for the text
+not included	https://www.census.gov/housing/hvs/data/histtab14.xlsx	2026-12-30	9ebe7c51e6c8e3120fc8ef69eb7f40c9b9391ff191fe2c120c2b7a89e87e63cb	read for the text
