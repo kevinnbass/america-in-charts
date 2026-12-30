@@ -1,0 +1,16 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	dadf4ff19d5d7ff3548d0b96a42f6cff32a5cbd3af896a3f2ddbdc7c43131db6
+Table, the two grants	tables/the_two_grants.tsv	the_two_grants.tsv	2026-12-30	af979be4ef5e9d58d61ee1a287b414f079e09dff5c0be26623d2b7f4fc458b9b
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	403a43f9a5537f047aff4bcdddbe164e04b17cc69ad87f7fbafa1e40c1e98a8f
+USAspending, the grant of 2022, data service	https://api.usaspending.gov/api/v2/awards/ASST_NON_NA22OAR4690649_013/	award_NA22OAR4690649_013.json	2026-12-30	401582089ddcecbbd5ee14465bfd19e6c3e129f9b22e25753716d6fa0a8be44a
+USAspending, the grant of 2022, public page	https://www.usaspending.gov/award/ASST_NON_NA22OAR4690649_013	award_page_rendered.html	2026-12-30	728b94344344b8702984d72407d0eec4bf03c32f21f422457636ce50bde245ab
+USAspending, the grant of 2023, data service	https://api.usaspending.gov/api/v2/awards/ASST_NON_NA23OAR4690623_013/	award_NA23OAR4690623_013.json	2026-12-30	1319dd0233ad52232e7cb1be00e008bc47a5cb5d5b49847aca849ec64ae00501
+USAspending, the grant in Escondido	https://api.usaspending.gov/api/v2/awards/ASST_NON_NH28CE003065_075/	award_NH28CE003065.json	2026-12-30	b3cfd285479973b42819c8143e3ea80c282dcb39c29a94629f7889065fcce278
+USAspending, the grant in West Linn	https://api.usaspending.gov/api/v2/awards/ASST_NON_NH28CE003475_075/	award_NH28CE003475.json	2026-12-30	ce60c674c517e16931eb9d10df8424fbbbc59633aa54ddc0e4d5cd7fcc2b944b
+Lloyd Doggett, requests for community projects, fiscal 2022	https://doggett.house.gov/fy22-community-project-funding-requests	doggett_fy22_requests.txt	2026-12-30	fc19591fc5c53ec57c569c05f218164b7104c3bd7ea866097d3a15a6417fffc5
+The Austin Chronicle, June 2022	https://www.austinchronicle.com/news/2022-06-24/doggett-unveils-funding-for-water-resource-research	chron_2022.txt	2026-12-30	4e8b7203398cb9969bc5a8d1a07b8b3620c2b5025c3767ec43659f1bbcd53d94
+KUT, June 21, 2022, on Doggett's website	https://doggett.house.gov/media/in-the-news/kut-worried-how-climate-change-will-affect-water-texas-these-researchers-want	doggett_kut.txt	2026-12-30	b02f8b014904aa2d4e3115f319e4c08543c877a6198b7dacfbb5dff771710ad9
+Texas State University, March 31, 2022	https://news.txst.edu/inside-txst/2022/congressional-appropriations-bill.html	txst_approps.txt	2026-12-30	35d232683b79e19a20c78fd8d2675194a1e7aa1a26cab310fcf21b1efed9c026
+USAspending, keyword searches	https://api.usaspending.gov/api/v2/search/spending_by_award/	keyword_searches.json	2026-12-30	e778c63b700fd2e1117331793abe158587b076391be934242c37201014a0d940
+USAspending, the hits in all grant files, fiscal 2008 to 2026	https://www.usaspending.gov/download_center/award_data_archive	lake_rows.tsv.gz	2026-12-30	edb7b5c6fe36e7701edac2287edbf36dd9e7a3027658d216e4ea78c1bf7cfda6
+The files searched, with their rows	https://www.usaspending.gov/search	lake_files_searched.tsv	2026-12-30	428c23cd96bce4b1abc9017a5b4441daa618d2de1e2babc160efb0813f031334

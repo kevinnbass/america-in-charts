@@ -1,0 +1,11 @@
+what	number	rule	document
+Viewers of the show who were asked	488	as the study page gives it	usc_trans.html
+Of them, viewers who saw the episode	391	as the study page gives it	usc_trans.html
+Of them, viewers who saw only an earlier episode	97	488 less 391; only viewers of the episode or of one of the two before it could take part	usc_trans.html
+Minutes of the storyline	11	as the study page gives it	usc_trans.html
+Dollars awarded by the CDC on three grants	3767667	the total obligation of the three records, added up	three grant records
+Dollars in the single entries from July 2008 on	3452925	39 entries of the same three grants in the yearly files of USAspending.gov, doubled rows taken out, added up; entries before July 2008 are not in them	cdc_tx.txt
+Dollars of the first grant before July 2008	314742	the difference between the two sums	three grant records and cdc_tx.txt
+Times the study page says "conservative" or "conservatism"	4	every place in the body of the article	usc_trans.html
+Times the study page says "liberal"	1	every place in the body of the article	usc_trans.html
+Times the study page says "disgust"	2	every place in the body of the article	usc_trans.html

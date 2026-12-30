@@ -1,0 +1,18 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	da1d6c5b58fd7f1a200d605e582c194d36dea72eb4114e23ed2eeaecbd4725ef
+Table, gifts by name	tables/gifts_by_name.tsv	gifts_by_name.tsv	2026-12-30	8da5bd73a4f17d96e7c0741684039ceaf14a24104d4d752620151a487b644e64
+Table, ten tax returns counted	tables/ten_tax_returns_counted.tsv	ten_tax_returns_counted.tsv	2026-12-30	29348e37b77511464e7bc797ade073dbb6db1a72a0ae946268d948d093c08242
+Ford Foundation, tax return for 2016	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201743179349102474_public.xml	201743179349102474_public.xml	2026-12-30	4e7577f4ea2bd15be38a5d027924d9570741553eb28786cbc352f435da77ec5f
+Ford Foundation, tax return for 2017	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201803209349100025_public.xml	201803209349100025_public.xml	2026-12-30	fc877dfddaaa2ccf9942253b5ac072dfb33fa3b90ab186a988c1550d31ff28ef
+Ford Foundation, tax return for 2018	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201913199349101266_public.xml	201913199349101266_public.xml	2026-12-30	b087342d808430c6d10393965303e1246ecc8eedfb7de7704faba9ed29b8d6aa
+Ford Foundation, tax return for 2019	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202023189349104072_public.xml	202023189349104072_public.xml	2026-12-30	e0f37b4906a9a22ed6a909bd5cf767e0cacdf2cf14ae6b7d3102ddb73383f250
+Ford Foundation, tax return for 2020	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202123199349107292_public.xml	202123199349107292_public.xml	2026-12-30	28341ac5e604f0637626714f2608e5b3bef0a6294c1bba1f8a177f4fecf8c9e2
+Ford Foundation, tax return for 2021	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202203199349101880_public.xml	202203199349101880_public.xml	2026-12-30	a089d4f3acfa477693619d394ecf0d56fcb3630e0eaa87df763c061e64f918e4
+Ford Foundation, tax return for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202343199349104934_public.xml	202343199349104934_public.xml	2026-12-30	9ef564221000ae81e2e01f0635cd8662b159cc057df5ccc7fcd5fb50b0e1c2e9
+Ford Foundation, tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202423199349105557_public.xml	202423199349105557_public.xml	2026-12-30	841b4c41953640c68f2d567d40282f82cf7b7935f2e1cf60b446401054173cb6
+Ford Foundation, tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513219349106006_public.xml	202513219349106006_public.xml	2026-12-30	1b338cfb40e7f400072fe093eaea34870b0d805bf0bb84e10ba596bec0ac931a
+Ford Foundation, tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202633209349106333_public.xml	202633209349106333_public.xml	2026-12-30	86c49144fd6485a4076096104f6757eb84219e0f77fe165a4863b79189b791c3
+Project 21:12, home page	https://www.project2112.org/	p2112.html	2026-12-30	474b879a795482bf8c3f8a42a2f7bdda20cda0c00ad160c9cf1e11f2652767a6
+Project 21:12, About the Project	https://www.project2112.org/about.html	p_about.html	2026-12-30	e9d83c5cdb7e36aa332b73822fcff2839243df53b228e1edcda55a90a18bfc54
+Project 21:12, Donate	https://www.project2112.org/donate.html	p_donate.html	2026-12-30	2900fe8ef31e39ad1206b20308b4a9eb845cd0009d469662c5b56d1069ac45b5
+Project 21:12, invitation to Grand Rapids	https://actionnetwork.org/events/grand-rapids-april-2026-meet-up	p_gr.html	2026-12-30	8ee1a82525ab7eb6005dcc08473fd55ee8762bd457b9305725e43839104a605f

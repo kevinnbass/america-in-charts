@@ -1,0 +1,13 @@
+document	address	file	day read	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	7dd844b698d14a13432f0c48f45c7fe14c0603d90f29a40c38519dff75b5f4b9
+Table, the four studies	tables/the_four_studies.tsv	the_four_studies.tsv	2026-12-30	dc671034b80141c817f8e89521d9498c8ecc8b4c2bee7c02fe6d00bbdf78b4b9
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	d47db2250f744d43e7337d858d6c9b493c6c07fa003d8ab4763fea45c74e7f43
+NIH project database, R01CE003267	https://reporter.nih.gov/project-details/10163492	nih_R01CE003267.json	2026-12-30	5a0a8229ae05aad41619c625e683f684dea26fc3531ca9628a57c04915540a81
+NIH project database, R01CE003289	https://reporter.nih.gov/project-details/10163032	nih_R01CE003289.json	2026-12-30	f6e052225a279a731156217843a2261d1bc5635627186ced82065e70e84533bd
+NIH project database, IK1CX002370	https://reporter.nih.gov/project-details/10369508	nih_IK1CX002370.json	2026-12-30	a5fb07f13237c09f4cc0d170a1a96dcc18fa5ccbdccc3f0a748ac5bb8945e59f
+NIH project database, K18MH135466	https://reporter.nih.gov/project-details/10811214	nih_K18MH135466.json	2026-12-30	188de9b7a6c07736523fbbb107fd6607317da65d25ae20e058836117f3a82e73
+American Medical Association, Q&A: How public health approach to gun violence is breaking barriers	https://www.ama-assn.org/public-health/injury-violence-prevention/qa-how-public-health-approach-gun-violence-breaking	ama.html	2026-12-30	367e815ca932041e1ecc48aa400d905616c1e124f7a827bd5c393f154c82c42a
+USAspending, award R01CE003267	https://www.usaspending.gov/award/ASST_NON_R01CE003267_075	usa_R01CE003267.json	2026-12-30	57e6b77f7541afa867aa54327cbb43592d1a6bf832705b0f7c8a28c5692a9daf
+USAspending, award R01CE003289	https://www.usaspending.gov/award/ASST_NON_R01CE003289_075	usa_R01CE003289.json	2026-12-30	69eec5efd80b902e584e8d7d594efc7cccbe1f845809b9e1d86f56a2397c959e
+NIH project page 10163492, opened in a browser	https://reporter.nih.gov/project-details/10163492	nih_page_10163492.txt	2026-12-30	fc51ab6d51c2654f37f5844f7a2b9730946b3cc05497b90ea77879fcc78d61c1
+NIH project page 10369508, opened in a browser	https://reporter.nih.gov/project-details/10369508	nih_page_10369508.txt	2026-12-30	6e441e0f4c19627f404b3651f1649f9ff37449873ff7d3ca866da3880e69e6a2

@@ -1,0 +1,11 @@
+document	address	file	day	sha256
+National Science Foundation, award 1917993, record with abstract and project outcomes report	https://www.nsf.gov/awardsearch/showAward?AWD_ID=1917993	nsf_award_1917993.json	saved 2026-12-30	208a703f98549be1b9ac46e47790269355e0d1297c297ab0220bc6885cb865e9
+Broockman and Kalla, study, December 15, 2023	https://osf.io/preprints/osf/jrw26	osf_jrw26.pdf	saved 2026-12-30	075732e6295cede89bdace2b5dd1b1275e113845f7bbffcce70171ed4871d7a2
+Yale News, April 13, 2022	https://news.yale.edu/2022/04/13/partisan-media-cable-viewers-shift-attitudes-after-changing-channel	yale_news.html	saved 2026-12-30	824ac90344f8602d1fb38e50023d402ce2b9335d9640e31dfe388486ef15b509
+AdExchanger, November 17, 2020	https://www.adexchanger.com/politics/how-bidens-rebels-blew-up-trumps-death-star/	adexchanger_biden.html	saved 2026-12-30	8c04dba7c705b38546ab6a5d79a3bb4baa7d8197db51f2f89766469241a635b6
+Federal Election Commission, bulk file of operating expenditures 2020, payments of Biden for President to Bully Pulpit Interactive	https://docquery.fec.gov/cgi-bin/forms/C00703975/1458940/	fec_biden_for_president_to_bully_pulpit_2020.tsv	saved 2026-12-30	55f8ad8936e7ae0eb9ea7297aaaa28d0f4d804955a57bb848a092f096ad313a1
+National Science Foundation, the three kinds of project reports	https://nsf.gov/awards/report-your-outcomes	nsf_report_your_outcomes.html	saved 2026-12-30	e10633faf6a11c20b6c609ffb7064cd8c9f2f1677ad74bdbe099c0db08419268
+Table	tables/how_304_were_found.tsv	how_304_were_found.tsv	made 2026-12-30	441016b7e667f1e150324fb96453fa901a4e39b9f928598e445637d1145f9a4d
+Table	tables/payments_to_the_company.tsv	payments_to_the_company.tsv	made 2026-12-30	a75279468316ee3dd0fe39f41b383b6fc244229492b13b78a35f603a7591b2e7
+Table	tables/quotations.tsv	quotations.tsv	made 2026-12-30	36c96b74da5f55f5a4641ba808822bba43b9346a7dd7e0589cbe57c97ce3146c
+Table	tables/what_was_counted.tsv	what_was_counted.tsv	made 2026-12-30	f166f282e81a9f55418f0271aa0f4aa032d9a101bd932b51fb63b25a7be4a088

@@ -1,0 +1,10 @@
+side	word	times in the plan	times in the five memos	rule
+the right	conservative	26	18	\bconservatives?\b
+the right	Republican	10	0	\brepublicans?\b
+the right	evangelical	38	15	\bevangelicals?\b
+the right	Trump	20	2	\btrump\b
+the left	liberal	4	0	\bliberals?\b
+the left	progressive	2	0	\bprogressives?\b
+the left	Democrat	0	0	\bdemocrat(?:s|ic)?\b
+the left	Clinton	2	0	\bclinton\b
+no side	moderate	7	5	\bmoderates?\b

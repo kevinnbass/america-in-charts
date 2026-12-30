@@ -1,0 +1,11 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	628a21c222907afbf0f09f9f0f19710c3d31ff948f7ba5141a1349cf9d73b848
+Table, grants	tables/grants.tsv	grants.tsv	2026-12-30	347bad32cc6c720c2d0722507b72716d4cbc1ef91340ba853ff4453f3debdd28
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	055317b5006fa73a0d37b6cad220f1b4ed721da603628dcd2e613006c799daf8
+Article by the researchers	https://annenberg.usc.edu/node/55671	usc_trans.html	2017-08-08	95cd8b3a7a9b394918c9583d72529ec57c2398ccb19fdd797e8d4d3019b6f49e
+Press release	https://annenberg.usc.edu/node/55681	usc_release.html	2017-08-10	a2ae3616a29d59f104a932bdc49f80f6153d0105002b8d440e5c14495d4b5d3f
+About Us, Hollywood, Health & Society	https://hollywoodhealthandsociety.org/about-us	hhs_about.html	read 2026-12-30	c187a2a3cb22d491888ea8ca6a20b39a009c8c1284d6cfd1bfa22d736e179914
+Grant U38HM000205	https://www.usaspending.gov/award/ASST_NON_U38HM000205_075	U38HM000205.json	read 2026-12-30	986eb9eb064b41e81b617fcc8a0021d1673177f045d35cdb9ffcd945a504d4ad
+Grant U38CD001391	https://www.usaspending.gov/award/ASST_NON_U38CD001391_075	U38CD001391.json	read 2026-12-30	0b4bb84e0a570809448d6a23a1564e9a6568099d88d8d5b4c96402c70dd9a40d
+Grant NU38CD001391	https://www.usaspending.gov/award/ASST_NON_NU38CD001391_075	NU38CD001391.json	read 2026-12-30	c48ef3a2528f4a9de0ec51a8fb4f13d3c23d7fe407c2668bcad5247f5cbb07c1
+Single entries of the three grants	https://www.usaspending.gov	cdc_tx.txt	2008 to 2019	e613427bc3f10e678c0ff970c36cb9fcb68d917d7fefab36698e7a1ccc7fbfbe

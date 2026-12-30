@@ -1,0 +1,11 @@
+what	number	rule	where
+Dollars awarded, the three studies with a sum	4,420,981.17	the three sums added; awarded, not shown as paid	tables/the_four_studies.tsv
+Studies with no sum in the record	1	the project of the Department of Veterans Affairs; the field for the sum is empty	https://reporter.nih.gov/project-details/10369508
+4-H clubs in the study	50	"fifty" in the plan, "50" in the interview	https://reporter.nih.gov/project-details/10163492
+Young people whom 4-H reaches	nearly 6 million	printed in the plan; the study itself is about 50 clubs	https://reporter.nih.gov/project-details/10163492
+Yearly rows for Brown in the NIH database, added	1,952,492	four rows; USAspending has the later total, $1,947,425.30, and we use that one	https://reporter.nih.gov/project-details/10163492
+Times "Republican(s)" stands in the four plans	0	summary and public statement of each plan, capitals or not; in none of them	the four project pages
+Times "conservative(s)" stands in the four plans	0	summary and public statement of each plan, capitals or not; in none of them	the four project pages
+Times "gun control" stands in the four plans	1	summary and public statement of each plan, capitals or not; in Department of Veterans Affairs, Southeast Louisiana	the four project pages
+Times "gun owner(s) or firearm owner(s)" stands in the four plans	5	summary and public statement of each plan, capitals or not; in Brown University, University of Colorado, Department of Veterans Affairs, Southeast Louisiana, University of Michigan	the four project pages
+Times "suicide(s)" stands in the four plans	27	summary and public statement of each plan, capitals or not; in Brown University, University of Colorado, Department of Veterans Affairs, Southeast Louisiana, University of Michigan	the four project pages
