@@ -1,0 +1,26 @@
+paper	address	file	day	sha256
+Table	tables/five_names_of_the_left.tsv	five_names_of_the_left.tsv	2026-12-30	05a02c432005ac371565b843fb395386c4e06b67ec7ad913238517b3ffe7f6fa
+Table	tables/montana_hunters_22_gifts.tsv	montana_hunters_22_gifts.tsv	2026-12-30	5f279506d0fdc2a82589448d8962c213dc65deeeba2934d73aed7e9542d834c7
+Table	tables/montana_hunters_gifts_by_state.tsv	montana_hunters_gifts_by_state.tsv	2026-12-30	c64c8aeb91af1335d0cff452f8d377b80deef9dfa4da19f0044d0d7a2fe41710
+Table	tables/principled_patriots_19_races.tsv	principled_patriots_19_races.tsv	2026-12-30	dd730d855d45b97a7e008cd452fcaa871b01577bbd5de98f5a6f7ee07e4bdb3c
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	a09c34829c7f25df8600a19e421a4d2306689f4f728097d3410efbaebcb341d8
+Table	tables/the_16_pacs.tsv	the_16_pacs.tsv	2026-12-30	f0ee218a4abd9082e3386ba62f76fb4dd54e578abb69077fbbc05d510ad6a33f
+Table	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	494a9c92a10bd88c1c60d6fe73e982c3f3efe6f259fe60b219fa739e28e9fc61
+Federal Election Commission, bulk files, the PACs counted	https://www.fec.gov/data/browse-data/?tab=bulk-data	pacs_across_their_name.tsv	2026-12-30	39d4292d5b7dc1f8091b1c1403c903d43d7159708d237d353d349be2646f41b7
+Federal Election Commission, bulk files, five names of the left	https://www.fec.gov/data/browse-data/?tab=bulk-data	left_names_right_side.tsv	2026-12-30	de126a4fa0464037cd24bdc8770991c9890077a0988cc90f924a0d0d34bb6fcf
+Federal Election Commission, bulk files, spending line by line	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_independent_spending.tsv	2026-12-30	3edd54103cc45e3ffbc245915e3c579a8c6307d2c30c16a2b2cbd1c5549115db
+Federal Election Commission, bulk files, spending with the kind of election	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_spending_with_election_type.csv	2026-12-30	301134eb5a407545f95602b90b797450b4f12609b8a86d30afc32c91db8edcbb
+Federal Election Commission, bulk files, gifts of $1,000 and more	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_gifts_1000_and_more.tsv	2026-12-30	a89f6debdde79380becdd2987f509073349a32dd8d93c2d196b213cc13284484
+Federal Election Commission, bulk files, committees	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_committee_list_2026.csv	2026-12-30	e52137f4f7c2d8bca5e00fac88f3e7820e375c01a7faf8fa4ce2416bba94f4bd
+Federal Election Commission, Montana Hunters and Anglers Leadership Fund	https://www.fec.gov/data/committee/C00493262/?cycle=2024	fec_C00493262.html	2026-12-30	7859b4ec423f778c64622f97f55fbfeb3754b97d61083ccb40951ee390c4bf8c
+Federal Election Commission, Montana Hunters and Anglers Leadership Fund, 22 gifts	https://www.fec.gov/data/committee/C00493262/?cycle=2024	fec_montana_all_gifts.csv	2026-12-30	114b518b8c72ee0f13670c764b8d9c2944736775a754d8b8bb6baa08220c4f40
+Federal Election Commission, Principled Patriots PAC	https://www.fec.gov/data/committee/C00960781/	fec_C00960781.html	2026-12-30	331a0822ce2323d13833c5d4be0b22ff8117c622a4c2336f941eda215a6fc1e5
+Federal Election Commission, Building America	https://www.fec.gov/data/committee/C00890392/?cycle=2024	fec_independent_spending.tsv	2026-12-30	3edd54103cc45e3ffbc245915e3c579a8c6307d2c30c16a2b2cbd1c5549115db
+Federal Election Commission, Rural Freedom Network	https://www.fec.gov/data/committee/C00647966/	fec_C00647966.html	2026-12-30	afc2239a36bb23d22ed683e1af6a3d1c03093f473b71b7ce4e88fc0894e8e390
+Federal Election Commission, Rural Freedom Network, gifts	https://www.fec.gov/data/committee/C00647966/	fec_rural_freedom_all_gifts.csv	2026-12-30	326b21e09c5c56728b0cb5c5e42554aedcf1420d982fd468479840d5527f1306
+Wikipedia, "Republican Accountability"	https://en.wikipedia.org/wiki/Republican_Accountability	wikipedia_republican_accountability.txt	2026-12-30	8541219f97d6c469a7be3b0002ece3288670bbf9379980f1563b99df70633e59
+Washington Free Beacon, Oct. 22, 2026	https://freebeacon.com/democrats/abdul-el-sayeds-treasurer-behind-super-pac-pushing-third-party-libertarian-as-true-conservative-in-michigan-senate-race/	freebeacon_20261022.txt	2026-12-30	dbed06e063f3a38cb4d40152e216562fb94792045825d00b09c43a9ea867fd27
+Washington Free Beacon, the page of the cut-out	https://freebeacon.com/democrats/abdul-el-sayeds-treasurer-behind-super-pac-pushing-third-party-libertarian-as-true-conservative-in-michigan-senate-race/	fb.html	2026-12-30	5497063b3eeaac5c6ea6808d91a6baa8f743e5b6bcfd36ca8808523b30141d24
+ProPublica in High Country News, Jan. 7, 2013	https://www.hcn.org/articles/in-montana-dark-money-helped-democrats-hold-a-key-senate-seat/	hcn_2012.txt	2026-12-30	525667c4881ef1c030572efbf3be505ce531495bb12e0f9113cb59646870ca4f
+Campaign Legal Center, Dec. 2, 2026	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.txt	2026-12-30	1cf014f822130db6ab3b6aada0f25f788e7d65dc4b86ed86a6eaec0443ee73d4
+Campaign Legal Center, the report as printed	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.pdf	2026-12-30	18fd3e50793d76a1c52ecf682d14b630bd1a8cd4df0c7b3465f1c2cc843a08ae

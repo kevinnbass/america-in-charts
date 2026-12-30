@@ -190,6 +190,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Patriots, Hunters, Republicans: 16 PACs spent $51 million helping Democrats
+
+![Bars for 16 PACs with words like patriot, hunter, veteran or Republican in their names. The Republican Accountability PAC spent $40.4 million, the other 15 spent $11.1 million. Below, the gifts to the Montana hunters by state, with $712,500 from New York and $10,000 from Montana, and a cut-out of the Washington Free Beacon on the texts of Principled Patriots PAC. At the bottom, five PACs with names from the left that raised $7.3 million.](figures/patriots_hunters_republicans_16_pacs_spent_51_million_dollars_helping_democrats/CARD.png)
+
+16 PACs with words like patriot, veteran, hunter, rural, conservative or Republican in their names spent $51,469,942 for Democrats or against Republicans in the elections of 2022, 2024 and 2026: every PAC with its largest giver, the 22 gifts to the Montana hunters by state, and the 19 races of Principled Patriots PAC. Against it: Republicans who oppose Trump started the largest one, which spent $40.4 million of it; the right does the same, five PACs with names from the left raised $7.3 million; the Libertarian ads in Montana are from 2012; the count shows what the PACs did, not that the left paid all 16.
+
+Folder: [figures/patriots_hunters_republicans_16_pacs_spent_51_million_dollars_helping_democrats/](figures/patriots_hunters_republicans_16_pacs_spent_51_million_dollars_helping_democrats/) · [LIMITS](figures/patriots_hunters_republicans_16_pacs_spent_51_million_dollars_helping_democrats/LIMITS.md)
+
 #### A firm Bernie Sanders paid scores 210 million voters for "right_wing_conspiracy"
 
 ![Page 76 of the firm's guide, cut out and marked: the score Conspiracy Believer, the hurricane question, who counts as a believer, and the inside name q_right_wing_conspiracy_possible_aw. Below, the firm's test in ten groups and who paid the firm.](figures/a_firm_bernie_sanders_paid_scores_210_million_voters_for_right_wing_conspiracy/CARD.png)
