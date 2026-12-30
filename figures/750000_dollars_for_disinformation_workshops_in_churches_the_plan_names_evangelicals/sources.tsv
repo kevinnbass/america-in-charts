@@ -1,0 +1,8 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	7d76ede59ebc51e3b2ebd3e36279ccb59f0aaccd335b5acfab30a7e6b19bdfd3
+Table, two grants	tables/two_grants.tsv	two_grants.tsv	2026-12-30	998df5bc57f0b5debb57c559c0f63e9a00594c187e1aeb633524399ca11a6c63
+Table, whole set	tables/whole_set.tsv	whole_set.tsv	2026-12-30	4e9a883fbd1dc9d0c8fc433ee1fe0e9e76914027e22aec92e02f082efa9cdd09
+International Center for Religion & Diplomacy, Application to Homeland Security, EMW-2022-GR-APP-00054, received May 16, 2022	https://www.brennancenter.org/sites/default/files/2024-02/EMW-GR-APP-00054%20International%20Center%20for%20Religion%20and%20Diplomacy.pdf	ICRD_application_2022.pdf	2026-12-30	88d6f4d254ce2074ae578d6e2abfdbc4dc9125dc827cfa43e8a5739d6b00c185
+Search for Common Ground, Application to Homeland Security, EMW-2021-GR-APP-00047, received May 18, 2021	https://www.brennancenter.org/sites/default/files/2024-02/EMW-2021-GR-APP-00047%20-%20Search%20for%20Common%20Ground.pdf	Search_application_2021.pdf	2026-12-30	bb07354486a8fa29a7611e764f7fa55c70105bf72730ea0dc7f1d9bc9bbcc11f
+USAspending, grant EMW-2022-GR-00054	https://www.usaspending.gov/award/ASST_NON_EMW-2022-GR-00054_070	award_EMW-2022-GR-00054.json	2026-12-30	72909ed46ac9137f82fc917e45b3331ba6d9fad4f27fb31327d33bf4364681ad
+USAspending, grant EMW-2021-GR-00047	https://www.usaspending.gov/award/ASST_NON_EMW-2021-GR-00047_070	award_EMW-2021-GR-00047.json	2026-12-30	fabc376c0fca7daafe0816dea6bd3e070ba9f7c59481190bb712cde3abd5d636

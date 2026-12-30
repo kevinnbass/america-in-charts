@@ -2,7 +2,7 @@
 
 **That it was a campaign.** UNTWIST was a research project. No document here shows that somebody spoke to voters to change their vote.
 
-**That a party used the recommendations,** or changed its program because of them. We did not read the finished handbook.
+**That a party used the recommendations,** or changed its program because of them. The documents here don't name one that did.
 
 **That a voter came back.** The project's documents here give no such result.
 

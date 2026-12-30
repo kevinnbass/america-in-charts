@@ -1,0 +1,10 @@
+document	address	file	day	sha256
+Table, political media names	tables/political_media_names.tsv	political_media_names.tsv	2026-12-30	200ea3e131d802f933413163898c2dc138f6033ccd2eafb152ca1c2f2fe0818e
+Table, politics shelf 43 names	tables/politics_shelf_43_names.tsv	politics_shelf_43_names.tsv	2026-12-30	5851a4599df512a8c96331baa44d22625c7339489f489cc6337447f544959745
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	a22297c7d1bf605aed20c9931ada1f8812d32ab913d7f4b839c44792177b826d
+Table, words counted in the whole list	tables/words_counted_in_the_whole_list.tsv	words_counted_in_the_whole_list.tsv	2026-12-30	afcccb1e00aef8ea4f471e521ac2724763123e13ff7e662c72bf7ee724dfa659
+The list: Xandr's file of May 2021, as saved by The Markup	https://github.com/the-markup/xandr-audience-segments	data_marketplace_public_segments_pricing_05212021.csv	2021-05-24	ca04692dd847d013911bd663e2e7604bf1eb3ef85ceb18621af6cef3836190bf
+The page of the saved list	https://github.com/the-markup/xandr-audience-segments	github_readme.html	read 2026-12-30	f6ea2f8ac223c2f3f17d5fcf143632a7d6103e1211a3258cd4a1d682ff9fac99
+The Markup, article	https://themarkup.org/privacy/2023/06/08/from-heavy-purchasers-of-pregnancy-tests-to-the-depression-prone-we-found-650000-ways-advertisers-label-you	markup_20230608.html	2023-06-08	889fe352d44460c584832ff24774c7dab93666c5edc35015f4c2ea04bf6c1efb
+Wolfie Christl, page on the file	https://wolfie.crackedlabs.org/en/xandrfile	wolfie_xandrfile.html	2023-07-26	e9fdbd582f723d91527db6a22d4a5c64829c8b4f04cd07fdfe32338e264d71c2
+DSPolitical, home page	https://dspolitical.com/	dspolitical.html	read 2026-12-30	f25001d60d9b3a5479cc12e130e219a60440708fd53f4357999e6f6711f1900c

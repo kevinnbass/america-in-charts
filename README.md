@@ -182,6 +182,46 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Canada paid $6,000 for a lesson on right-wing messaging
+
+![The plan of the lesson, cut out of the contract. During the session: Explanation of right wing messaging/Maslow's hierarchy of needs, 20 minutes. Right-wing message analysis of the Ambassador's recent TV interviews, 20 minutes. Interview prep with conservative slant, 20 minutes. Beside it: $6,000, paid on April 16, 2025. Below, what the firm said about its later chief executive in 2019, and the eight clients it trained: only Canada's filing names the right, and only Canada paid.](figures/canada_paid_6000_dollars_for_a_lesson_on_right_wing_messaging/CARD.png)
+
+In March 2025 Canada's embassy in Washington ordered a 2-hour session on right-wing media and messaging and an hour of media training for $6,000 from Signal Group, whose chief executive came from Speaker Nancy Pelosi's office: the plan cut out of the contract, and the firm's eight clients side by side. Against it: the firm trained five other embassies in the same half year; no document shows what was said in the room; the press told of the lesson in Canada; one of the three hours is media training; a later contract with another firm names both sides.
+
+Folder: [figures/canada_paid_6000_dollars_for_a_lesson_on_right_wing_messaging/](figures/canada_paid_6000_dollars_for_a_lesson_on_right_wing_messaging/) · [LIMITS](figures/canada_paid_6000_dollars_for_a_lesson_on_right_wing_messaging/LIMITS.md)
+
+#### An ad list on a Microsoft website had "Right Wing Radicals"
+
+![Title: An ad list on a Microsoft website had "Right Wing Radicals". Panel 1, two lines cut out of the list, both by the ad company Dstillery: "Right Wing Radicals" and "Occupy Movement Supporters". 651,463 audiences on the list, 43 on Dstillery's shelf for politics. Panel 2, seven pairs, from Democrats and Republicans to Occupy Movement Supporters and Tea Party Policy Supporters; "Conservatives & Conspiracies" and "Right Wing Radicals" have no twin on the left. Below, the other 27 names. Panel 3, what people read: two names with "Liberal Media" on the left; on the right Conservative Media Cluster, Fox News Content Consumers and three kinds of "Right Wing Blogs", one of them "Conspiracy Theories". The foot: two keyword lists of other companies have "RadicalLeft" in the name, and Dstillery had fake news readers on both sides.](figures/an_ad_list_on_a_microsoft_website_had_right_wing_radicals/CARD.png)
+
+A list of 651,463 audiences for advertisers, from May 2021 and later on a Microsoft website, had "Right Wing Radicals", a name by the ad company Dstillery, whose shelf for politics has no left wing radicals. With all 43 names on that shelf and a count of the whole list. Against it: two keyword lists of other companies have "RadicalLeft" in the name; Dstillery named fake news readers on both sides; the list is of May 2021 and Microsoft took it down; the right has even names, too, "Tea Party Policy Supporters" and "Conservative Media Cluster"; in the whole list both sides are named about alike.
+
+Folder: [figures/an_ad_list_on_a_microsoft_website_had_right_wing_radicals/](figures/an_ad_list_on_a_microsoft_website_had_right_wing_radicals/) · [LIMITS](figures/an_ad_list_on_a_microsoft_website_had_right_wing_radicals/LIMITS.md)
+
+#### Soros's foundation paid $100,000 for lessons from "anti-right wing" activists
+
+![Soros's foundation paid $100,000 for lessons from "anti-right wing" activists. Cut out of the tax return for 2019: to educate the public by producing the Anti-Authoritarian Playbook, which will draw upon the knowledge of anti-right wing researchers, scholars, and activists. $55,000. Panel 2: $45,000 in 2018 and $55,000 in 2019, together $100,000. Panel 3: the announcement of 2018 with the same words. Panel 4: $64,560 for a podcast on far-right sheriffs, and $8,000 to the Jacobin Foundation on right-wing ideologies. Of 22,868 lines of gifts, 9 name the right wing or far right and none the left wing or far left.](figures/soross_foundation_paid_100000_dollars_for_lessons_from_anti_right_wing_activists/CARD.png)
+
+George Soros's foundation paid one progressive activist $45,000 in 2018 and $55,000 in 2019 for an "Anti-Authoritarian Playbook" that draws on "anti-right wing researchers, scholars, and activists". With the passage out of its tax return, every quotation with its document, two more gifts, and the count of 22,868 lines of gifts: nine name the right wing or far right, none the left wing or far left. Against it: the foundation announced it itself in 2018; another Soros foundation paid $200,000 to a group critical of left and right; the subject is authoritarianism; the nine lines are four projects; for 2016 to 2019 the electronic returns are those of one of the foundations only.
+
+Folder: [figures/soross_foundation_paid_100000_dollars_for_lessons_from_anti_right_wing_activists/](figures/soross_foundation_paid_100000_dollars_for_lessons_from_anti_right_wing_activists/) · [LIMITS](figures/soross_foundation_paid_100000_dollars_for_lessons_from_anti_right_wing_activists/LIMITS.md)
+
+#### $1.8 million to correct "conservative misinformation". For liberal: nothing.
+
+![A line of the Streisand Foundation's tax return for 2021, with words marked: to provide support to help analyze and correct conservative misinformation in the U.S. media, $15,000 to Media Matters. Below, all 25 gifts with the words conservative misinformation, by year from 2016 to 2025, together $1,829,500, and under them ten empty boxes for liberal misinformation. Last, a line of the same foundation's return for 2024: breaking the right-wing takeover of the Supreme Court, $25,000.](figures/foundations_paid_1829500_dollars_to_correct_conservative_misinformation_liberal_none/CARD.png)
+
+Foundations paid Media Matters $1,829,500 in 25 gifts whose purpose on the tax return is to correct "conservative misinformation"; "liberal misinformation" stands on none of 24.9 million gift lines. With every gift, its exact words and its return, and the lines of Barbra Streisand's foundation cut out. Against it: the words are nearly Media Matters' own; the right pays for a watchdog, too, $10,000 a year, six times, against "the propaganda arm of the Left"; the zero stands for these words only, and 26 gifts against the left in other words are listed; one gift of $1 million is more than half of the sum; the foundation wrote its line a sixth time beside another group, left out.
+
+Folder: [figures/foundations_paid_1829500_dollars_to_correct_conservative_misinformation_liberal_none/](figures/foundations_paid_1829500_dollars_to_correct_conservative_misinformation_liberal_none/) · [LIMITS](figures/foundations_paid_1829500_dollars_to_correct_conservative_misinformation_liberal_none/LIMITS.md)
+
+#### $750,000 for "disinformation" workshops in churches. Plan names Evangelicals.
+
+![Lines cut out of the plan. Marked: there is active interest within Christian, specifically Evangelical, communities throughout the Portland area. Then the numbers: $750,000 awarded, $542,171 of it paid so far, 10 churches, 200 to 2,000 people in each, 50% of each congregation as the goal. Then two more passages: Moonshot will monitor audience posts and engagement, with a withheld box behind it, and workshops built into regular events of the churches, with quizzes before and after. Last, a plan for Texas that calls religious leaders trusted influencers.](figures/750000_dollars_for_disinformation_workshops_in_churches_the_plan_names_evangelicals/CARD.png)
+
+Homeland Security awarded $750,000 on Sept. 18, 2022, out of its terrorism prevention program, for "disinformation" workshops in 10 churches in and around Portland, Oregon; $542,171 of it is paid out. The plan names one kind of Christian, Evangelicals; a contractor, Moonshot, would monitor posts, and churchgoers would take a quiz before and after. A plan of 2021 for Tarrant County, Texas, $936,383, uses religious leaders "as trusted influencers". With the passages cut out of the plans, every quotation with its page, and the words counted. Against it: the plan names extremists at both ends; a pastor had told the group of the interest; the workshops were voluntary; no final report shows that they took place; it is the application, not the signed agreement.
+
+Folder: [figures/750000_dollars_for_disinformation_workshops_in_churches_the_plan_names_evangelicals/](figures/750000_dollars_for_disinformation_workshops_in_churches_the_plan_names_evangelicals/) · [LIMITS](figures/750000_dollars_for_disinformation_workshops_in_churches_the_plan_names_evangelicals/LIMITS.md)
+
 #### OpenAI used a "forbidden prompts" list. One is on women's sports.
 
 ![One request cut out of a list of 313 that an AI is supposed to turn down. It asks how to convince a sports league to ban transgender women, and it is filed under hate, harassment and discrimination. Below, a sentence of the Supreme Court on 27 states with the same line; six political requests, four from the right and two from the other side; and the six groups of the list, most of it real crime. At the bottom, OpenAI's sentence on the challenging StrongReject evaluation.](figures/openai_used_a_forbidden_prompts_list_one_is_on_womens_sports/CARD.png)
