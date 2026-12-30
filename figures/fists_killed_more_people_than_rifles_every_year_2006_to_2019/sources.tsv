@@ -1,0 +1,5 @@
+file	address	day	sha256
+sources/viramontes.pdf	https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf	2026-12-30	ffabe3addfb68b85b79f75e759f69b236c0c0d284cb1db2235fc1e5227483dbf
+sources/fbi2010_t8.html	https://ucr.fbi.gov/crime-in-the-u.s/2010/crime-in-the-u.s.-2010/tables/10shrtbl08.xls	2026-12-30	00750c20853b25fe7d654590f673931699c3ea5b30ba91e7a18d4e2c0deb728c
+sources/fbi2014_t8.html	https://ucr.fbi.gov/crime-in-the-u.s/2014/crime-in-the-u.s.-2014/tables/expanded-homicide-data/expanded_homicide_data_table_8_murder_victims_by_weapon_2010-2014.xls	2026-12-30	dccfd0144d017674ee0f90cd1f0c7405ea9d3fd8640fb75981093bae9fcb901a
+sources/fbi2019_t8.html	https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/expanded-homicide-data-table-8.xls	2026-12-30	7b79a4c90ebbddcd781a29fe69755a4ff16431254ead6ae527ab511db348dbaf

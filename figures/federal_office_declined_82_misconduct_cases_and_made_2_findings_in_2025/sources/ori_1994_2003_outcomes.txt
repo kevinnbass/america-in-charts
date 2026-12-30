@@ -1,0 +1,14 @@
+Number of research misconduct findings
+
+Over the 10 years, 259 investigations resulted in 133 findings of research misconduct (51 percent) and 126
+findings of no misconduct (49 percent). For misconduct findings, the annual average was 13, the median 13.5 and
+the range 8-24. For the no misconduct findings, the average was 13, the median 12 and the range 4-22.
+
+Table 5: Outcomes of research misconduct investigations, 1994-2003.
+
+ Outcome          1994     1995      1996   1997   1998       1999     2000   2001   2002   2003     Total      %
+ Misconduct           11        24     16     14      9         12        8     14     13     12          133   51
+ No                   15        17     22     15     12         12        7      4     10     12          126   49
+ misconduct
+ Total                26        41     38     29     21         24       15     18     23     24           25   100
+

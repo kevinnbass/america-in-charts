@@ -1,0 +1,15 @@
+# Limits
+- "Declined" is no secret verdict of innocence and none of fraud. The office gives as reasons weak evidence, no jurisdiction, misconduct without significance, or measures by the university that were enough. How many of the 82 fall under each is not published.
+- Misconduct means faked or falsified data, or plagiarism. A declined case is one person or matter, not one paper.
+- That an institution had found misconduct is printed for declined cases. For the 2 findings it is not said, so we do not write "2 of 84".
+- An institution is mostly a university, but it can also be a hospital, an institute or a company. The report doesn't say how many of the 82 are universities.
+- Since the rule of 2024 no words forbid an institution to publish its own findings. Whether the office itself could publish the 82 without names under today's rule, we did not have a lawyer check.
+- 2025 had many closures: 127 cases against 80 in 2024. Some were opened in earlier years. Part of the 82 may be an old pile being cleared.
+- 2006 to 2021, 2024 and 2025 are calendar years. 2022 and 2023 are fiscal years, from October. October to December 2021 is therefore in two rows, and October to December 2023 in none.
+- The 2022 report's outcomes add up to 41 closed cases, its note says 42. A footnote says one person was found to have committed misconduct in two cases. We print its 9.
+- An older chart by the office shows 125 findings for 2006 to 2015. The table of 2022, used here, adds up to 124. Single years differ by up to two.
+- For 1998 to 2005 we found findings but no count of declined cases. The count for 1993 to 1997 comes from a study with different words, and five more findings of those years fell on appeal or were withdrawn.
+- The cancer screen reads titles and abstracts only. It finds paper mills, not a doctored image from a good laboratory. Its authors: if one paper in ten were truly from a mill, about 30% of the flagged ones would be false alarms. Country means the first author's address. The 2% is as printed; the American total is not printed.
+- No count shows what share of all papers is fake. That the "90%" is false rests on what the program it speaks of did find.
+- A retraction can follow an honest error. Young papers have had less time to be retracted. The retraction table grows daily; ours is of December 30, 2026.
+- The words of the NIH director are read at CASRAI, not in his post.

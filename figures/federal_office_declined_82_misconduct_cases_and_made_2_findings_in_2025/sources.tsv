@@ -1,0 +1,22 @@
+file_here	address	day_read	sha256_of_the_original
+sources/ori_report_2025_outcomes.txt, build/report_2025_page4.png	https://ori.hhs.gov/sites/default/files/2026-08/2025%20ORI%20Annual%20Report_final.pdf	2026-12-30	c79ee3cfe8db66d94455aa5e07b5d7d62f303499a40ceb9389df2435d6a3fd93
+sources/ori_report_2024_outcomes.txt	https://ori.hhs.gov/sites/default/files/2025-12/CY%202024%20ORI%20Annual%20Report_final.pdf	2026-12-30	47aeed3f4c9e8578d5a43b4d6bc5aae3966b9b9f0f614c81104b663baf8cf40e
+sources/ori_report_2023_outcomes.txt	https://ori.hhs.gov/sites/default/files/2024-06/FY%202023%20ORI%20Annual%20Report_FINAL_0.pdf	2026-12-30	5d30aae94308c7eff49b187e177b55384dbf99fbe4a0e8607de25eb522b3db53
+sources/ori_report_2022_outcomes.txt	https://ori.hhs.gov/sites/default/files/2023-02/FY22%20ORI%20Annual%20Report_FINAL_0.pdf	2026-12-30	99a1d939da5bc6e33ef90665ccadec2328d3ba3b0b37e31d206395a1b5dec5ae
+sources/ori_report_2021_outcomes.txt	https://ori.hhs.gov/sites/default/files/2022-07/FY2021%20ORI%20Annual%20Report.pdf	2026-12-30	e187ee75354ac244d65048f9cd768ef2af001364496bfba09f83f61b2a4fb351
+sources/ori_report_2020_outcomes.txt	https://ori.hhs.gov/sites/default/files/2022-07/ORI%20FY%202020%20Annual%20Report%20%28ver%201.1%29_0.pdf	2026-12-30	47f0b48e7144889673cf296b0e30d445097720532119e7b003fe50dd79f637dd
+sources/ori_case_stats_2006_2021.jpg	https://ori.hhs.gov/sites/default/files/inline-images/case%20stats%2002092022.jpg	2026-12-30	c56ed187488877da158d841796671e1a87476f510cc7d47671fb31ac25c72dbc
+sources/ori_case_closures_text.txt	https://ori.hhs.gov/blog/ori-case-closures	2026-12-30	45e73f3e8e945945807eaf2b82b6008628d6e9e07e92be7d7a48364ee6a22e4b
+sources/ori_1993_1997_disposition.txt	https://ori.hhs.gov/sites/default/files/misconduct_investigations_1993_1997_0.pdf	2026-12-30	c6d89628ae492b3f88597f6381a62b50ac31ca165ebebd65dacb3d7768b084b3
+sources/ori_1994_2003_outcomes.txt	https://ori.hhs.gov/sites/default/files/Investigations1994-2003-2.pdf	2026-12-30	83c7851a0031fe8913b72076c219f2e373e8b5bbb54db7e0352e9498f8f2f1de
+tables/findings_1993_2005.tsv (2004)	https://ori.hhs.gov/images/ddblock/vol13_no2.pdf	2026-12-30	978d6ea80240f47bafee25140727d314beec5850cd7f8f5d5e672ba422183dcf
+tables/findings_1993_2005.tsv (2005)	https://ori.hhs.gov/images/ddblock/vol14_no2.pdf	2026-12-30	ce0d4deed87f0f45d23a69b47b2c42bd93e47d38365eeb3c8f8b665f033f244a
+sources/bmj_2026_screening.txt	https://pmc.ncbi.nlm.nih.gov/articles/PMC12853418/	2026-12-30	617c78470c4fb709c87161e5453fb805210646e14071a5480225ccdd5dde9de1
+sources/casrai_nih_director.txt	https://casrai.org/news/nih-refer-fraud-allegations-ori-ai-screens-2026	2026-12-30	823bde9c6c479f6c046fe7bd6a52cceb14b7ecc32d67e6e2fe3f0c410d95c292
+tables/retractions_by_year.tsv	https://api.labs.crossref.org/data/retractionwatch	2026-12-30	8bb1c5992869f4d18a333d5c62d9ac407aef2238a47c2096d2393a9cf5a896f4
+sources/abstracts.txt	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.1128/mBio.00809-16	2026-12-30	6a50096373636f77fd91a0ae88b31c0b72bef64c691f3be5bc6e0235cf673873
+sources/abstracts.txt	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.7554/eLife.02956	2026-12-30	442cc5527833be6671d4010bba3a0850a1e332f82a49a7a9e0fc8806db0de026
+sources/abstracts.txt	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.1073/pnas.1212247109	2026-12-30	07bda3b1e8f2d3574b90e64e8d52835e19a593668903fbcfa4115753be531781
+sources/abstracts.txt	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.1371/journal.pone.0005738	2026-12-30	2f5706ca8c91260eacb33a287395799df1c2defef59f131bb10c484306c90715
+tables/pubmed_articles_and_retractions.tsv	https://www.ebi.ac.uk/europepmc/webservices/rest/search (SRC:MED, PUB_TYPE "Journal Article", PUB_YEAR, with and without PUB_TYPE "Retracted Publication")	2026-12-30	counts only
+README.md (the rule of 2024)	https://www.govinfo.gov/content/pkg/FR-2024-09-17/html/2024-20814.htm	2026-12-30	90ccb134d10a918ce62ac92c72c5ac75a3e6607ee4a8afc6b5fd9156fb75b828

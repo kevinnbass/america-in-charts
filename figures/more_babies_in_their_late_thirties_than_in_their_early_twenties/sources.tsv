@@ -1,0 +1,24 @@
+file	address	day	sha256
+build/source/yt7u-eiyg.csv	https://data.cdc.gov/resource/yt7u-eiyg.csv?$limit=50000	2026-12-30	678be244f16fb4f6f054acb6ad466b40ca8af5ea9d3b9dcc0c3ecc796a49685a
+build/source/daba-4vfq.csv	https://data.cdc.gov/resource/daba-4vfq.csv?$limit=50000	2026-12-30	013b1b6c85fa6e8d6f70d702e252be815015ede9da56a43110ee7078621caad8
+build/source/isx2-c2ii.csv	https://data.cdc.gov/resource/isx2-c2ii.csv?$limit=50000	2026-12-30	a8c0fa7123c0ff0db993d2a3642f420e089e4bb06901a72bb358e6aa057d97db
+build/source/e6fc-ccez.csv	https://data.cdc.gov/resource/e6fc-ccez.csv?$limit=50000	2026-12-30	21e456d5d253d4c4d5a639894c2a62b1309e75713057fe076ddafb77c35a1733
+build/source/uy5v_natality.csv	https://data.cdc.gov/resource/uy5v-d493.csv?race_and_hispanic_origin=All%20races%20and%20origins&$limit=100000	2026-12-30	3c4a359087e39d0a4cfafbd8722e5a17942b320eb788975da007dedcf5c4b982
+build/source/nc-est2025-agesex-res.csv	https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv	2026-12-30	6436d4f6972d415caf14cb20776807bc031fc9f1bfc9d6ff26055d592a2b0230
+build/source/pe-11-1957.csv	https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1957.csv	2026-12-30	281d4a5cfad6a8dc371d5edb5d6f090c6087d123b9900d27c3a3e48cffb53e5f
+build/source/pe-11-1970.csv	https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1970.csv	2026-12-30	059362b1ab796dd6656422b791652c6ffeacd9e9537e7ce45822c1bf61d00671
+build/source/pe-11-1977.csv	https://www2.census.gov/programs-surveys/popest/tables/1900-1980/national/asrh/pe-11-1977.csv	2026-12-30	169184d77cf7ee05ba82601f9f2aeb64b087518e5f2606725977da61b9ce8609
+build/source/ms2.xls	https://www2.census.gov/programs-surveys/demo/tables/families/time-series/marital/ms2.xls	2026-12-30	7a834ba39780b7e119d45788824adeb49a6c07844a69011efd8a29d6260adceb
+build/source/state_rates_2024.tsv (read by program from Table 6)	https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf	2026-12-30	98d6288b7bf7d231f4ff0405ec9959b1324f987419d6f4ff29ad98ed4c9bff30
+not in this folder: nvsr75-02.pdf	https://web.archive.org/web/20260901040828id_/https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf	2026-12-30	f43f8d957dec2b972d2cd2e235ff88cc8cfe03d2e09f38458867aaf077991696
+not in this folder: db556.htm	https://web.archive.org/web/20260725212051id_/https://www.cdc.gov/nchs/products/databriefs/db556.htm	2026-12-30	46f2c9cd234b9edc99d5440dd6d8c6d0eeccc987145ae962dfc5c48b89796082
+not in this folder: db571.htm	https://web.archive.org/web/20261021201407id_/https://www.cdc.gov/nchs/products/databriefs/db571.htm	2026-12-30	9d06c0c5a8eba395e034b7b96acb74f525bc00821fc32305631cbcac2007ed5c
+not in this folder: UserGuide2025.pdf	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/DVS/natality/UserGuide2025.pdf	2026-12-30	6bebb300e2ab0e3fec7293c468e44f8f187233833e4962fa1d824745c79430d8
+not in this folder: Nat1970.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat1970.zip	2026-12-30	328d6fca738794820591b61c820057926c5984f04cd03dab758a9ccc0483d9d2
+not in this folder: Nat2019us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2019us.zip	2026-12-30	453080600d044766d4549d7ade90b06ae03d6f415844288dbbfd66f7765312b1
+not in this folder: Nat2020us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2020us.zip	2026-12-30	0a4d0b50c89a65e83dd94086480ad32150da31be3a67fe528eb9fbb426b92a97
+not in this folder: nat2021us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/nat2021us.zip	2026-12-30	3dea777017a63afce07f9da1b022142b94067b752ebd2d16af4da07291b2ae19
+not in this folder: nat2022us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/nat2022us.zip	2026-12-30	d0b5c283e695e928c51f94aa55b02ed70c6a319bfb09eb95a994728d48416adc
+not in this folder: Nat2023us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2023us.zip	2026-12-30	4474daab3475af096397e26ed5fdb541b1df59ee9b555fc0b31db84c44d83663
+not in this folder: Nat2024us.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2024us.zip	2026-12-30	8ce1c61bc055b3327311985f918db5387ea6a1ed7d34b367afe30f468b92225a
+not in this folder: Nat2025US.zip (counts in build/source/record_counts.tsv)	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2025US.zip	2026-12-30	f5de5435144780919d00d73f508bfb2d5ac1589817a7e6f9173e6a5065368d88
