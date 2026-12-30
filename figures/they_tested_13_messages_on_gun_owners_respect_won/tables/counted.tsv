@@ -1,0 +1,10 @@
+what	number	rule
+messages	13	Five in the first experiment, six in the second, two in the third, the statistics included; the study says thirteen in total
+messages with no significant change	5	Experiments 1 and 2: no row in Tables 3 and 4
+messages that raised support for background checks	0	Experiments 1 and 2: rows on universal background checks with a coefficient above zero
+messages that lowered support for background checks	2	The same rows with a coefficient below zero
+activities raised by the respect message	8	Table 5, single activities with a row for the respect script and a p value under 0.05
+activities asked about	9	The nine engagement questions under Measures
+gun owners in the test	1550	Table 1, follow-up survey
+Republicans among them	840	Table 1, follow-up survey
+Democrats among them	389	Table 1, follow-up survey

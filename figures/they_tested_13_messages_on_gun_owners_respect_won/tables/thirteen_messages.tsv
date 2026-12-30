@@ -1,0 +1,14 @@
+message	experiment	about	who read it	significant changes in Tables 3 to 5
+1A	first	Belonging	one of five groups, by chance	up: Engagement score (0.17)
+1B	first	Reciprocity	one of five groups, by chance	down: Universal background checks (-0.07); up: Domestic violence prohibitions (0.09); up: Risk prohibitions (0.07); up: Stand-your-ground (0.09)
+1C	first	Freedom	one of five groups, by chance	down: Universal background checks (-0.06); up: May issue laws (0.07)
+1D	first	Care	one of five groups, by chance	no significant change
+1E	first	Loyalty	one of five groups, by chance	up: Domestic violence prohibitions (0.13); up: Risk prohibitions (0.11); up: Engagement score (0.33)
+2A	second	Background checks, written for the first group	387 gun owners, sorted by reasons and habits	no significant change
+2B	second	Background checks, written for the second group	403 gun owners, sorted by reasons and habits	no significant change
+2C	second	Background checks, written for the third group	237 gun owners, sorted by reasons and habits	up: Risk prohibitions (0.09)
+2D	second	Background checks, written for the fourth group	130 gun owners, sorted by reasons and habits	no significant change
+2E	second	Background checks, written for the fifth group	223 gun owners, sorted by reasons and habits	up: Domestic violence prohibitions (0.06); up: Risk prohibitions (0.08); down: Engagement score (-0.15)
+2F	second	Background checks, written for the sixth group	170 gun owners, sorted by reasons and habits	no significant change
+3, statistics	third	Facts and numbers on gun violence	25% of the gun owners, by chance	the comparison for the respect message
+3, respect	third	Respect for the decision to own a gun	75% of the gun owners, by chance	more willing to do eight of nine things; the ninth is giving money

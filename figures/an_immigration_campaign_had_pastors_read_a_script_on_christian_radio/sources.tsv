@@ -1,0 +1,11 @@
+document	address	file	day	sha256
+Table, grants 2013	tables/grants_2013.tsv	grants_2013.tsv	2026-12-30	32394f88695517ef2f75ee87672de23a1ec901e544e0bfa99a119eb66cf977c1
+Table, polls 2013	tables/polls_2013.tsv	polls_2013.tsv	2026-12-30	0ffbce390f8e16fd773952e1f2ae990ee463f0abdcf52d490c9e85b07d3b8fef
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	d708e10df67d86284fc06c88b319985d8adffcb282e2d6b7348c6551845c273b
+Table, whole set	tables/whole_set.tsv	whole_set.tsv	2026-12-30	08959ce8de094b083cecaa4330a69c70641fd0e5434c18df87d8b999e0816035
+National Immigration Forum Action Fund, Plan "Cultivate and Mobilize 1,000 Conservative Activists per Target District", draft, January 19, 2017	https://immigrationforum.org/wp-content/uploads/2017/03/Digital-Strategy-Memo-011917-Ext.pdf	nif_memo_20170119.pdf	2026-12-30	4fff9fcc27bfdf30549446a254aae52b90f4b4a9ccae364865fa7d8e8548244e
+The Christian Post, News report, December 6, 2013	https://www.christianpost.com/news/evangelical-immigration-table-ad-campaign-asks-supporters-to-pray-for-boehner.html	cp_boehner.html	2026-12-30	02ec68195c3e48466aa12728a3d549fc3569351d82ca94e614e6c2182d3a9557
+The Christian Post, News report, June 25, 2013	https://www.christianpost.com/news/national-immigration-forum-answers-questions-about-soros-chamber-of-commerce-funding-for-evangelical-immigration-table.html	cp_whopaid.html	2026-12-30	62d8e49ca0a83cea43dbe82e8e4fa56ed4da95a82bae8af7a468d57cd4bfc2ac
+The Christian Post, News report on the professor's study, 2014	https://www.christianpost.com/news/evangelical-ads-changed-attitudes-on-immigration-study-finds.html	cp_study.html	2026-12-30	af904bb038acb1d89f5bb310393c18ad416e77819d385f803ce21c6846fbaf6a
+Evangelical Immigration Table, Press release, August 20, 2013	https://evangelicalimmigrationtable.com/press-release-the-evangelical-immigration-tables-historic-radio-ad-buy/	eit_historic_buy.html	2026-12-30	c655c32b8abd3df69a1b1983d8d486c841a9f21aa60778f10906f4f1d9ef4fa0
+National Immigration Forum, tax return for 2013, IRS file 201442829349300714	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201442829349300714_public.xml	nif_2013.xml	2026-12-30	b2dcb5e9146b54f8b6e4bc4ae842d3553ba9230c57f36efa7f236e0c7106c71c

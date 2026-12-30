@@ -1,0 +1,12 @@
+file	address	what	day	sha256
+nih_page.html	https://reporter.nih.gov/project-details/10164551	National Institutes of Health, project database	awarded Sept. 18, 2020	5a4e44c277f13fa0db8fb4e4c8848bb0bbe20b6df1474cf88fd9e1fa572f1856
+pmc10167763.html	https://pmc.ncbi.nlm.nih.gov/articles/PMC10167763	The Gerontologist, "Cars, Guns, Aging, and “Giving Up the Keys”"	Nov. 16, 2022	34c5414e15284538eb09238d5f593e03f0a307bcbfe53d8f17fdce70ee40e65b
+flp_about.html	https://firearmlifeplan.org/about/	Firearm Life Plan, page "About"	read Dec. 30, 2026	e31dd06e81a23688d1d102a8660bfe002cbd5334aa8c886829b7ff26479a9f0c
+kff_newoldage.html	https://kffhealthnews.org/aging/new-old-age-guns-firearms-safety-dementia-weapons-suicide/	KFF Health News, "When a Gun Owner Shows Early Signs of Dementia"	Nov. 10, 2026	172e59619d6224f5aee57d1b9b920d917b13aaf3b9b22c9e75df10af7cea0274
+flp_toolkit.pdf	https://firearmlifeplan.org/wp-content/uploads/2022/01/Firearm-Life-Plan-Toolkit.pdf	Firearm Life Plan Toolkit	2022, no day given	b39edfbf3e3a2e6280416663dd0ba5bdce7cce075a253ab82d605df62add1bed
+pmc10089957.html	https://pmc.ncbi.nlm.nih.gov/articles/PMC10089957	Journal of the American Geriatrics Society, study of healthcare providers	Dec. 22, 2022	7570807ac985621ef8003d60fbe1775659126857cbabb9f092184639dbe6f99e
+nih_count.json	https://api.reporter.nih.gov/v2/projects/search	National Institutes of Health, answers to the five searches	Dec. 30, 2026	8666881ba1c0e76066509b3fba0b0bf44a41cd7adb8d32417b032ff8d2de9a00
+quotations.tsv	tables/quotations.tsv	Table, quotations	Dec. 30, 2026	0ae66c0c9d2a594967723edf546497c72e2b021ceee9b7a9eb028ed935edd1e3
+the_13_interviewed.tsv	tables/the_13_interviewed.tsv	Table, the 13 interviewed	Dec. 30, 2026	0066b301d3d0d0efb50cc2ebbbe5bd75e03da34797559c7338d8f8f8bd92ff5d
+the_award.tsv	tables/the_award.tsv	Table, the award	Dec. 30, 2026	934e4aff4d712d9b0938f527c5c3f1d7ec612607b7202cf9e5839187f0cb2b56
+words_in_the_nih_database.tsv	tables/words_in_the_nih_database.tsv	Table, words in the nih database	Dec. 30, 2026	0da476eb05ad8d0513e06f36ae9aae6b55d940cc8dbf40ae88bd76634bdcb3cd
