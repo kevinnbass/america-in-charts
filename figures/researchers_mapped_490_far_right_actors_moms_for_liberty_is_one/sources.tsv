@@ -1,0 +1,13 @@
+document	address	file	day of the document	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	42fddb198a956e097afee0184ebe02070671450382dcab7c2ea267b6c1ee84e0
+Table, counts	tables/counts.tsv	counts.tsv	2026-12-30	407a8212d33b7ceca6eef28628d30d3fbb5199de652ea77972f1b6ed0c34bc60
+Table, money	tables/money.tsv	money.tsv	2026-12-30	effb84b7f763f8d8640b792b4221b88e986820c3e7e7833f6647d08b071b6682
+Conference abstract, American Educational Research Association	https://convention2.allacademic.com/one/aera/aera26/online_program_direct_link/view_paper/2275508/	aera_2275508.html	2026-04-09	a8cdb1aa13872563ca24a9aad0d9b4aabd90bac6215adfc9949b4c708e6a2ee2
+Session abstract, American Educational Research Association	https://convention2.allacademic.com/one/aera/aera26/online_program_direct_link/view_session/2275506/	aera_2275506.html	2026-04-09	20c31dfca152c5c1190bf0a24e78f00c0edb5428359153f163fd59e2af741153
+Conference abstract, Comparative and International Education Society	https://convention2.allacademic.com/one/cies/cies26/online_program_direct_link/view_paper/2290702/	cies_2290702.html	2026-03-31	c36a9ea557fddaac6b89abcb44970831a92709b64836ca5a151ba1caffa6b700
+Conference abstract, American Sociological Association	https://convention2.allacademic.com/one/asa/asa26/online_program_direct_link/view_paper/2323605/	asa_2323605.html	2026-08-10	3d73257ecb4455e0f7dc00a9aa487140da86fa2f61afb7ac241e980a3d2851fd
+Report, National Education Policy Center	https://nepc.colorado.edu/sites/default/files/publications/PM%20Jabbar.pdf	nepc_memo.txt	2025-11	f429874e0287bebc428bf490383e42b97c04906adb6c633e88949dd9f1c22da9
+Tax return (Form 990-PF), year to March 31, 2026	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip	202642939349100734_public.xml	2026-10-20	80a1d6034823ec87fe4257f971ff37c3c15b46bfdab1803fcecc0469e454adb2
+University website, 2025 funding awards	https://rossier.usc.edu/faculty-research/awards-achievements/	usc_awards.html	2025	63c13941f60bfba81776d64d4c3c16b47e8c09b42d04000154309933c354c5d7
+University website, news	https://www.uwb.edu/ias/news/2024/10/01/joe-ferrare-receives-spencer-foundation-vision-grant	uwb.html	2024-10-01	d7ff5677b3b09d1b93203fa5053c07f200b9b8f8cce7ba0a6b92b6d7759eceb0
+The same report as a PDF	https://nepc.colorado.edu/sites/default/files/publications/PM%20Jabbar.pdf	nepc_memo.pdf	2025-11	4ffa9e57deb4ac1f753eb8b295d30543106088bbb88e8eaaae052fd827edd5d7

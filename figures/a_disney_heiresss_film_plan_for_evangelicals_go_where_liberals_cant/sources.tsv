@@ -1,0 +1,9 @@
+paper	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	693203245fb3423553901621131a80da0fbf53fe95f7f2fdcd87fb7e91980294
+Table, stars	tables/stars.tsv	stars.tsv	2026-12-30	c5a432abf363f375b023a0e119bcb19567f2873ffb79c6312baebef41382a857
+Table, words in the report	tables/words_in_the_report.tsv	words_in_the_report.tsv	2026-12-30	e2ca55090bb6949ceb1d7320e6af1b4bf46a27bde4159b0e87f9c991b9476f68
+Table, grants	tables/grants.tsv	grants.tsv	2026-12-30	b67e541758f880da1581492a7be7e29e71fb323c017986f5f06f1a4f987e86d4
+Peace is Loud, The Armor of Light Impact Report	https://peaceisloud.org/wp-content/uploads/TAOL-Impact-Report.pdf	taol_impact.pdf	2017-08-15 (day of the file)	c32c9e74f008bd4dde6be934fdc8e3de69565c1314e901ef07f56d3fe42a3f84
+Wikipedia, Abigail Disney	https://en.wikipedia.org/wiki/Abigail_Disney	wiki_disney.html	2026-12-30 (read)	a59fbdb23fa943589cd803ea4ce2566f5a5ab651394a8661d83b5782709041c4
+PBS, Independent Lens, The Armor of Light	https://www.pbs.org/independentlens/documentaries/the-armor-of-light/	pbs_armor.html	2026-12-30 (read)	1ba99e4b4553e0e425aac68e019f73fd427747626d4ca0858ac73c279b8b212a
+Everytown for Gun Safety Support Fund, two grants out of its tax returns for 2021 and 2022	https://apps.irs.gov/pub/epostcard/990/xml/	everytown_rows.tsv	2026-12-30 (read)	944f51e26340d74a5c7f4eb15233f2c26651c5e4f6ee59391cc23a707abf7208

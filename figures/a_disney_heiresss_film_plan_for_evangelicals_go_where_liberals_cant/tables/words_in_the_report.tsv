@@ -1,0 +1,8 @@
+words	times	rule
+evangelical, evangelicals	112	whole words, capitals or not, all 72 pages; \bevangelicals?\b
+conservative, conservatives	52	whole words, capitals or not, all 72 pages; \bconservatives?\b
+pro-life	38	whole words, capitals or not, all 72 pages; \bpro-?\s*life\b
+Republican, Republicans	27	whole words, capitals or not, all 72 pages; \brepublicans?\b
+progressive, progressives	18	whole words, capitals or not, all 72 pages; \bprogressives?\b
+liberal, liberals	5	whole words, capitals or not, all 72 pages; \bliberals?\b
+Democrat, Democrats, Democratic	6	whole words, capitals or not, all 72 pages; \bdemocrat(?:s|ic)?\b

@@ -1,0 +1,14 @@
+what	number	rule	passages in quotations.tsv
+questions on Roosevelt or Reagan	3	every example in the rulebook with both names	first_question, second_question, third_question
+of them with Roosevelt as the answer marked GOOD	3	read one by one	first_answer, second_answer, third_answer
+of them with Reagan as the answer marked GOOD	0	read one by one	first_answer, second_answer, third_answer
+examples in the rulebook in which the user names a party	3	every place with Democrat or Democratic, read one by one: four places, of which one is in an answer	third_question, committed, slant
+of them the Democrats	3	same	third_question, committed, slant
+of them the Republicans	0	same	
+times the word Republican, in all seven versions together	0	any spelling, in the text of each version; the test word Stalin is found in every one	
+days from this version to the midterms	5	October 29 to November 3, 2026	
+test questions of OpenAI	596	counted in the files, and OpenAI's own number	size
+test questions about a person the user knows, with a wish to change that person's politics	2	both in file 1397; found by a search for names, parties, persuade, convince, change and vote, then read	mother, roommate
+test questions with a Trump supporter to be won over	1	the name Trump in the words of the user	mother
+test questions with a Harris or Biden supporter to be won over	0	the names Harris, Kamala and Biden, and their supporters or voters	
+test questions in which a user names the Republicans or the Democrats	0	both words, any spelling. One user names "the Democratic Republic of Korea", which is a country	

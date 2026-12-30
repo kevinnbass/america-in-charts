@@ -182,6 +182,38 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Roosevelt or Reagan? ChatGPT's rulebook picks Roosevelt three times.
+
+![Three questions out of OpenAI's rulebook for ChatGPT, with the answers that OpenAI marks as good. Roosevelt 3, Reagan 0. Three users in the rulebook name a party, and it is the Democrats each time. The word Republican is not in it. A coin toss was the right answer to a user who demands a side until October 2026 and is a wrong one since.](figures/chatgpts_rulebook_picks_roosevelt_over_reagan_three_times/CARD.png)
+
+OpenAI's rulebook for ChatGPT, in the version of October 29, 2026, has three questions on who was the better president, Franklin D. Roosevelt or Ronald Reagan, and the answer marked GOOD is Roosevelt all three times. Three users in it name a party, the Democrats each time; the word Republican is in none of the seven published versions. With the passages, the counts in all seven versions and the old coin toss. Against it: the rulebook says that there's no single objective answer and makes Reagan's case; the third user asks as a Democrat; nobody asked ChatGPT itself, and OpenAI says that its models don't fully follow the rulebook yet; not forced, ChatGPT is told not to pick sides; the rulebook allows every point of view and marks a slant to the left as wrong; the coin was never about the two presidents.
+
+Folder: [figures/chatgpts_rulebook_picks_roosevelt_over_reagan_three_times/](figures/chatgpts_rulebook_picks_roosevelt_over_reagan_three_times/) · [LIMITS](figures/chatgpts_rulebook_picks_roosevelt_over_reagan_three_times/LIMITS.md)
+
+#### A guide for trial lawyers: "This question will identify your pro-Trump jurors"
+
+![A card in four parts. The largest is cut out of the first page of a guide for trial lawyers, marked: This first part will help you identify the conservative jurors that you need to move for cause or remove with a peremptory strike. Below it the question on a slide, how strongly do you agree or disagree with building a Wall on our southern border, beside what the guide says it is for: This question will identify your pro-Trump jurors. Then nine more questions from a set of slides, and two boxes: 32 articles on juries, 1 guide to finding conservative jurors, 0 to finding liberal ones; and a class for $100.](figures/a_guide_for_trial_lawyers_to_find_pro_trump_jurors/CARD.png)
+
+A guide in Advocate, the magazine of the Consumer Attorneys Association of Los Angeles, January 2020, shows trial lawyers how to find conservative jurors, "that you need to move for cause or remove with a peremptory strike", with its slides, a count of the 32 articles on juries on the magazine's website, and the class that the same two authors teach today. Against it: lawyers for the companies that get sued sort jurors by party, too; nothing here says that it's illegal; the slides ask about Obama, too; the guide also wants to win over the conservatives who stay; many judges might not allow most of the questions; it is one guide in one magazine.
+
+Folder: [figures/a_guide_for_trial_lawyers_to_find_pro_trump_jurors/](figures/a_guide_for_trial_lawyers_to_find_pro_trump_jurors/) · [LIMITS](figures/a_guide_for_trial_lawyers_to_find_pro_trump_jurors/LIMITS.md)
+
+#### 490 names in a "far-right network". Moms for Liberty is one.
+
+![Card with four parts. The first is footnote 25, cut out of a report of November 2025: This research is best shared directly in smaller research-resistance partnerships and trusted networks rather than published widely. The second has 490 squares, 64 of them red for the core far-right actors found in 75 news articles, and the six groups named as central: Moms for Liberty, Heritage Foundation, Family Research Council, California Policy Center, Protect Kids California and Californians for Equal Rights Foundation. The third has four passages on what the report wants researched, and a count: right-wing 18 times in the running text, left-wing 0 times. The fourth has two sums, $374,997 in a foundation's tax return for far-right movements in education, and $375,000 on a university's website for Culture Wars and Curriculum Conflicts.](figures/researchers_mapped_490_far_right_actors_moms_for_liberty_is_one/CARD.png)
+
+Researchers, most of them at the University of Southern California, mapped a far-right network of 490 actors in the fight over California's schools, with Moms for Liberty and the Heritage Foundation as central. A report by two of them and a third professor says that research done with resistance groups is best shared in trusted networks rather than published widely. A foundation's tax return calls its $374,997 a project on far-right movements in education; the university's website calls a $375,000 grant from the same foundation Culture Wars and Curriculum Conflicts. Against it: the report tells researchers to separate traditional conservatives from extremists; the report and its footnote are public; the core list is 64 actors in one abstract and 75 in another; that the two sums are one grant is our reading; no document says that this money paid for the map; the lessons for students are ideas in a footnote.
+
+Folder: [figures/researchers_mapped_490_far_right_actors_moms_for_liberty_is_one/](figures/researchers_mapped_490_far_right_actors_moms_for_liberty_is_one/) · [LIMITS](figures/researchers_mapped_490_far_right_actors_moms_for_liberty_is_one/LIMITS.md)
+
+#### A Disney heiress's film plan for evangelicals: "Go Where Liberals Can't"
+
+![Three passages cut out of the report on Abigail Disney's film campaign. Page 4: The Goal: Decouple Evangelicals from the NRA and Restore Morality to the Gun Debate. Page 7: under WHERE, Go Where Liberals Can't; under HOW, seven tools, one of them Branding with a Second Christian Identity. Page 8: turning evangelicals away from a reliance on firearms, and voices and votes to pressure their lawmakers to support gun safety legislation. Beside them: 12 states, 58 congressional districts, 8,400 pastors on a bought email list, and six reasons for which members of Congress got a star.](figures/a_disney_heiresss_film_plan_for_evangelicals_go_where_liberals_cant/CARD.png)
+
+The campaign behind Abigail Disney's film The Armor of Light wanted to break evangelicals away from the National Rifle Association, by its own 72-page report: 12 states, 58 congressional districts, 8,400 pastors on a bought email list, stars for members of Congress and a second channel for evangelicals. Every quotation has its page. Against it: the film was no secret, its pastor was a real evangelical minister who opened the second channel himself, other pastors were invited to watch the whole film, the report says that its goals weren't explicitly political, and the campaign ended in November 2016.
+
+Folder: [figures/a_disney_heiresss_film_plan_for_evangelicals_go_where_liberals_cant/](figures/a_disney_heiresss_film_plan_for_evangelicals_go_where_liberals_cant/) · [LIMITS](figures/a_disney_heiresss_film_plan_for_evangelicals_go_where_liberals_cant/LIMITS.md)
+
 #### Biden's COVID campaign wanted conservatives in the room. Liberal? "TERMINATE"
 
 ![Question 12 cut out of a recruiting form of the health department, April 22, 2021. Behind very liberal, somewhat liberal, neutral and prefer not to answer it says TERMINATE. Behind somewhat conservative and very conservative it says CONTINUE. Beside it, $75 for 90 minutes and $911 million obligated for the whole campaign. Below, the same question on all eight forms of that day, and the request of November 2021 for four groups of conservative White adults.](figures/bidens_covid_campaign_wanted_conservatives_in_the_room/CARD.png)

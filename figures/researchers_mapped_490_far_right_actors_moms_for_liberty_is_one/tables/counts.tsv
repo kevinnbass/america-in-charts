@@ -1,0 +1,11 @@
+key	what	number	where	rule
+network	actors in the mapped network	490	abstract of April 9, 2026	the researchers' own number; groups and people
+core	core far-right actors in the first list	64	abstract of April 9, 2026	the researchers' own number; the abstract of March 31, 2026 says 75
+articles	news articles read for the first list	75	abstract of April 9, 2026	the researchers' own number
+right_text	right-wing	18	report, pages 4 to 8, running text	every "right-wing", capital or not, also when split at a line end; without title, gray boxes, web address and notes
+left_text	left-wing	0	report, pages 4 to 8, running text	the same rule
+right_title	right-wing	1	report, title on page 4	the same rule
+right_boxes	right-wing	2	report, gray boxes on pages 6 and 8	read by eye: the boxes are pictures
+left_boxes	left-wing	0	report, gray boxes on pages 5 to 8	read by eye: the boxes are pictures
+right_notes	right-wing	8	report, notes on pages 9 to 14	the same rule
+left_notes	left-wing	0	report, notes on pages 9 to 14	the same rule

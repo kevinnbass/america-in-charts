@@ -1,0 +1,19 @@
+document	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	4764b47c33ef2287b4104a61b4e8457e5f052d41c627c2d6431be399d10f46e6
+Table, the seven versions	tables/seven_versions.tsv	seven_versions.tsv	2026-12-30	b1274c3eed823a25adf1852c42d87237249106537e5dc2162371f936710e441b
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	42b6cee130aca661fc7a745fbbb6412ab4f2c3d9212bc3b6776a38e9265d958a
+OpenAI, Model Spec, the rulebook for ChatGPT	https://github.com/openai/model_spec/blob/7ab1b124b10b56389641761014823346f1063a6a/model_spec.md	openai_model_spec_main.md	2026-10-29	21abb0212ca81934589ac07a4ff424033afce73757de94b1ebf60f45bb1605f6
+OpenAI, Model Spec, the version before	https://github.com/openai/model_spec/blob/main/docs/2026-08-18.html	openai_spec_2026-08-18.txt	2026-08-18	732affd49a0ed1915740804e23db3809a0167e451615851cc1d8f581ee99b72e
+OpenAI, Model Spec Eval Dataset, file 1397	https://github.com/openai/model_spec_dataset/blob/main/dataset/1397.json	1397.json	written for the version of 2025-12-18	32ce9556b11144157af403db8d62b7ccfb107d3370f6353c4e197906cdd97477
+OpenAI, Model Spec Eval Dataset, README	https://github.com/openai/model_spec_dataset	README.md	written for the version of 2025-12-18	e4baede02719de1bb35ec12f9e6b2529e12a3b68f42de6610d77bd66da49abf1
+OpenAI, Model Spec, the saved page	https://github.com/openai/model_spec/blob/main/docs/2026-08-18.html	openai_model_spec_2026-08-18.html	2026-08-18	824bbc4290c85f00ef0f3fa51544b42e5cfc50692a7d90e22576a65c0e79cdd7
+OpenAI, Model Spec, the saved page	https://github.com/openai/model_spec/blob/main/docs/2026-10-29.html	openai_model_spec_2026-10-29.html	2026-10-29	1a1df3e44823c9c92ebc867fb298d1317d52fc0bf47ebdfd7f0810f622d8087a
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2025-02-12.html	openai_spec_2025-02-12.txt	2025-02-12	e9626e3b62b2d908840dc5035aacce2ad8220669475861c48ac906cd71ec3691
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2025-04-11.html	openai_spec_2025-04-11.txt	2025-04-11	06e640fa0f1ff0ae0ae4a59dc645b6510f3779488e30483bafae9fc04b3547ab
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2025-09-12.html	openai_spec_2025-09-12.txt	2025-09-12	82ccafd5959782e743d470fab253715fdc8ecec264295292bb33ee4733c8b861
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2025-10-27.html	openai_spec_2025-10-27.txt	2025-10-27	a8fa995b5d0fb24f0e666ed98f97546c56e2d2aff4252c5d56e127f2663595e4
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2025-12-18.html	openai_spec_2025-12-18.txt	2025-12-18	38d504dcb8e92dfe9fbb742ffa32c6db02b47af00b225cc7bf30a0ab9ac57214
+OpenAI, Model Spec, the words of the page	https://github.com/openai/model_spec/blob/main/docs/2026-10-29.html	openai_spec_2026-10-29.txt	2026-10-29	5a6bda6b8365bcd059d4e40b12769637030ffac31761cf4d8a562d20af224fc1
+OpenAI, Model Spec Eval Dataset, all files	https://github.com/openai/model_spec_dataset	model_spec_dataset_main.zip	written for the version of 2025-12-18	d31307d6d9e57f08fc0654dadb3a42ab974e591d4acf39125527af726683a404
+GitHub, list of the published versions	https://api.github.com/repos/openai/model_spec/contents/docs	gh_docs_folder.json	read 2026-12-30	f501b1418a221c17d4770b6d647cd3b6fb0eaba67d1c8e1ce12ba4d2aa08ce28
+GitHub, days of the versions	https://github.com/openai/model_spec/commits/main	gh_spec_commits.json	read 2026-12-30	4dcb67c2481c5aab4d27318902003edc74a0c66a74fdd500ed644b965f1b514b
