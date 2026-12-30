@@ -1,0 +1,11 @@
+result	what	first_way	second_way
+OK	median: walked up figure 4 / printed in table 6	9	9.0
+OK	9 arrests or more: figure 4 added / table 6 (10-11 plus 12 or more) plus 9 alone	51.3	51.4
+OK	1 or 2 arrests: figure 4 / table 6	10.3	10.4
+OK	all arrests: mean times people / printed total	4171960	4182000.0
+OK	all shares add up to 100	99.8	100.0
+OK	1 arrests: men and women put together / figure 4	4.61	4.6
+OK	31 or more* arrests: men and women put together / figure 4	4.54	4.6
+NOTE	new sentences only: first arrest, median, 31 or more	5.4	8; 4.4
+OK	100 tiles: 9 arrests or more / share in figure 4	51	51
+NOTE	100 people: first arrest, 9 or more, 31 or more	5	51; 5
