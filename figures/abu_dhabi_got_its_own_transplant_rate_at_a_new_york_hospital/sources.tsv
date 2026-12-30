@@ -1,0 +1,12 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	1d97ce1056af001777a33f2521402d6ae03d85de9c6f6f7bbb8c28307f4e9f72
+Table, price list	tables/price_list.tsv	price_list.tsv	2026-12-30	30b0ac36c55414d12b1abc07585ed6715ee5417ee7508c484ba5382d37d84a39
+Table, kidney list removals	tables/kidney_list_removals.tsv	kidney_list_removals.tsv	2026-12-30	43cc061aa16d1d4acb53d657e013770e0d972f8321e68065dc5865ad419ad24d
+Table, all organ lists	tables/all_organ_lists.tsv	all_organ_lists.tsv	2026-12-30	45e9096cd91fafd025098bde6721f6863586267b320b0f26aead70cd6d9a84a0
+House Ways and Means, majority staff report	https://waysandmeans.house.gov/wp-content/uploads/2026/12/FINAL-OPO-Staff-Report-with-HRSA-Memo-12.28.26.pdf	wm_report_full.pdf	2026-12-29	87c9168afa53e4bc1ca5ed6079f9c4594864de8ee1f4b51ec08a4e43c6df3693
+The same report, its text	https://waysandmeans.house.gov/wp-content/uploads/2026/12/FINAL-OPO-Staff-Report-with-HRSA-Memo-12.28.26.pdf	wm_report_full.txt	2026-12-29	2fe76ed1dbdabaa9bde9b0a7a7c20a0d02625b6369b96244e279121f3921134c
+House Ways and Means, release	https://waysandmeans.house.gov/2026/12/29/committee-report-details-ways-and-means-investigation-exposing-patient-safety-failures-and-broken-trust-in-organ-procurement-system/	wm_release.txt	2026-12-29	e577321342be82cd1ef919080da24317f75495343a201e06832c3656e8b0277b
+The committee’s letters of January 2026	https://waysandmeans.house.gov/wp-content/uploads/2026/01/Letters-Combined.pdf	wm_letters_202601.pdf	2026-01-27	a4623b2db8797f810cd942ad8f5ad8387d23fed12101a9cc4aa164dc74af8dfd
+The same letters, their text	https://waysandmeans.house.gov/wp-content/uploads/2026/01/Letters-Combined.pdf	wm_letters_202601.txt	2026-01-27	5ad2307b2bede82c7efd7eb379fada2f3eb5d815d5ef86a954bb5ef220016862
+HRSA, removals from the waiting list, the rows of Montefiore	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx	hrsa_montefiore_waitlist_removals.tsv	2026-05-18	5e9f473e32cce70ad0727964e0c3a75b9044953660bb5294840c4fbf773d46fe
+The Express Gazette	https://www.express-gazette.com/health/house-report-says-bronx-hospital-struck-organ-transplant-deal-with-abu-dhabi-341255	www.express-gazette.com.html	2026-12-30	fbe5ee0248559bdb0b4fc37886d33b99fd77f606026e90e42538ec6db8961597

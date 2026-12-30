@@ -128,6 +128,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Abu Dhabi got its own transplant rate at a New York hospital
+
+![On top, cut out of the House committee's letter: a former financial coordinator for transplants at Montefiore on patients who had been waiting their turn, "and then someone from Kuwait would come and jump the line". Panel 1, the contract's price list: a hospital stay is paid at 400% of Medicare's rate; organ acquisition and implant costs at 50% of what Montefiore bills. Panel 2: the national transplant network prohibits contracts with foreign agencies or governments for the transplant of non-U.S. residents. Panel 3, bars: why 2,040 names came off Montefiore's kidney list, January 2021 to January 2026; 198 had died, 231 were too sick, 927 got an organ from a donor who had died. The foot: the contract covers all care; the report names no American who lost an organ through it; no paper links the 198 to the contract; Montefiore says that a federal review found no violations.](figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/CARD.png)
+
+Montefiore, a tax-exempt hospital in the Bronx, signed a contract in 2019 to treat the patients that Abu Dhabi sends, at 400% of Medicare's rate for a hospital stay and 50% of its bill for acquiring and implanting an organ: the price list cut out of the House report, every quotation with its page, and why 2,040 names came off the hospital's kidney list. Against it: the contract covers all care, not only transplants; no American is shown to have lost an organ through it; the hospital says that a federal review found no violations; the Saudi draft is unsigned.
+
+Folder: [figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/](figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/) · [LIMITS](figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/LIMITS.md)
+
 #### China makes more electricity than America, the EU and India combined
 
 ![China's electricity since 1980 as a line. It rises above the stacked areas of America, the EU and India in 2023. In 2025: China 10,696, America 4,523, the EU 2,754, India 2,062 billion kilowatt-hours](figures/china_makes_more_electricity_than_america_the_eu_and_india_combined/CARD.png)
@@ -181,6 +189,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### Stacey Abrams's group gave $13.5 million to a nonprofit courting evangelicals
+
+![Three passages of a press release of August 3, 2022, with the words inform and mobilize 30 million evangelicals, voting for pro-democracy political leaders, in key states where evangelicals are especially vulnerable to radicalization, and up to a third of evangelicals hold anti-democratic political sentiments marked. Below, $13,483,900 in large figures and four bars with Fair Fight Action's gifts from 2020 to 2023 beside everything else that the nonprofit received. The last panel is a passage of the campaign's report, with 1,300 alt-right and Christian websites and Was Judas the First Christian Nationalist marked.](figures/stacey_abramss_group_gave_13_5_million_to_a_nonprofit_courting_evangelicals/CARD.png)
+
+Fair Fight Action, the group that Stacey Abrams founded, gave the nonprofit Public Democracy America $13,483,900 from 2020 to 2023, and in August 2022 the nonprofit helped to launch a campaign to inform and mobilize 30 million evangelicals. With each year's gift beside all that the nonprofit received, the plan and the ads in the campaign's own words. Against it: the gifts are general support, and the nonprofit's tax returns don't name the campaign; an evangelical minister led it; it called itself nonpartisan; Abrams had resigned as chair in December 2021; the nonprofit did other work, too.
+
+Folder: [figures/stacey_abramss_group_gave_13_5_million_to_a_nonprofit_courting_evangelicals/](figures/stacey_abramss_group_gave_13_5_million_to_a_nonprofit_courting_evangelicals/) · [LIMITS](figures/stacey_abramss_group_gave_13_5_million_to_a_nonprofit_courting_evangelicals/LIMITS.md)
 
 #### Robert Reich's group told a jury: "Trump voters moved 7.8 points"
 
