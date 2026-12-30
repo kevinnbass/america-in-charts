@@ -182,6 +182,30 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Robert Reich's group told a jury: "Trump voters moved 7.8 points"
+
+![Title: Robert Reich's group told a jury: "Trump voters moved 7.8 points". Panel 1, cut out of the award entry, words marked: even current Trump voters moved 7.8 points towards "increased", when asked about immigration. Panel 2, bars, points by the groups' own count. Video on immigration: Trump voters 7.8, viewers of 55 and older 18.5. Video on prices: right-leaning viewers in Pennsylvania 17.4, "Biden defectors" in Wisconsin 19.2; 5 points are "considered a success". Panel 3, cut out of the entry: politically important "purple" geographies; inoculate them against disinformation. Panel 4: MoveOn gave the two groups $2,510,000 in the tax years 2017 to 2025. The foot: the video was public and persuades "with facts alone", says the entry; the entries give no number of people tested; the tax returns name neither video.](figures/robert_reichs_group_told_a_jury_trump_voters_moved_7_8_points/CARD.png)
+
+Inequality Media, the group that Robert Reich co-founded, told the jury of the Shorty Impact Awards of 2024 that after one video even current Trump voters moved 7.8 points towards more immigration. With all seven results in points from the entries of the group and its sister group, 26 quotations with their addresses and 14 gifts from tax returns. Against it: the video uses facts and was public; the number is the group's, without the size of the sample; the gifts are not for this video; the 17.4 points in Pennsylvania belong to another video of the sister group; the entry gives no day for the test.
+
+Folder: [figures/robert_reichs_group_told_a_jury_trump_voters_moved_7_8_points/](figures/robert_reichs_group_told_a_jury_trump_voters_moved_7_8_points/) · [LIMITS](figures/robert_reichs_group_told_a_jury_trump_voters_moved_7_8_points/LIMITS.md)
+
+#### An ad agency invented a patriotic brand to get conservatives vaccinated
+
+![Title: An ad agency invented a patriotic brand to get conservatives vaccinated. Four panels, the first three cut out of the agency's entry for the Shorty Awards. 1: "To encourage vaccinations in conservative regions, we needed a message that resonated with a conservative audience." 2: a brand asking Americans to fight for their country and "bare arms", modeled on popular military brands, with support sought from conservative influencers and right-wing media outlets, "even a few Russian bots". 3: "Sadly, we didn’t move the needle on vaccinations", but it made "some people really, really mad". 4: the work was "pro-bono", for free, and the entry was one of nine finalists in Non-Profit, all nine listed. The foot: the brand raised money for the CDC Foundation, and the line on the bots may be a joke.](figures/an_ad_agency_invented_a_patriotic_brand_to_get_conservatives_vaccinated/CARD.png)
+
+The ad agency Fitzco created a patriotic brand, Delta Variant Force, to encourage COVID-19 vaccinations in conservative regions. Its entry for the Shorty Awards says that it needed a message that resonated with a conservative audience, that it modeled the look on popular military brands, and that it asked conservative influencers and right-wing media outlets for support, even a few Russian bots. With three passages cut out of the entry, every quotation with its address, and the nine finalists of its category. Against it: it was free work, and the brand raised money for a charity, the CDC Foundation; the bots may be a joke of the entry; the entry says itself that it failed; its reason was that Republicans were more likely to die from the virus.
+
+Folder: [figures/an_ad_agency_invented_a_patriotic_brand_to_get_conservatives_vaccinated/](figures/an_ad_agency_invented_a_patriotic_brand_to_get_conservatives_vaccinated/) · [LIMITS](figures/an_ad_agency_invented_a_patriotic_brand_to_get_conservatives_vaccinated/LIMITS.md)
+
+#### An abortion-rights ad borrowed the right's anger at mask mandates
+
+![A picture from a Kansas TV ad of 2022: a face-mask sign on a shop door, and across it the words another government mandate. Below, an organizer's sentence on a conservative-friendly talking point, the sum of $6,790,854 paid to one ad firm, a gold prize, and what the campaigns of Obama and Biden paid the same firm.](figures/an_abortion_rights_ad_borrowed_the_rights_anger_at_mask_mandates/CARD.png)
+
+The first TV ad of the campaign for abortion rights in Kansas, 2022, shows a mask sign with the words another government mandate and doesn't mention abortion. With every quotation, the $6,790,854 paid to the ad firm GMMB, its gold prize, and what Obama's and Biden's campaigns paid the same firm. Against it: the campaign says that its words did best with progressives, too; the organizer who spoke of a conservative-friendly talking point meant the talks at the door; the gold is for the whole TV campaign; the reports don't say who made the ad with the mask sign; the sums aren't the firm's profit.
+
+Folder: [figures/an_abortion_rights_ad_borrowed_the_rights_anger_at_mask_mandates/](figures/an_abortion_rights_ad_borrowed_the_rights_anger_at_mask_mandates/) · [LIMITS](figures/an_abortion_rights_ad_borrowed_the_rights_anger_at_mask_mandates/LIMITS.md)
+
 #### One fund paid 88% of the bill for "Evangelicals for Harris"
 
 ![Three lines of the Good Neighbor Fund's tax return, with the name Evangelicals for a Better Future, the sum 2015000 and the purpose POLITICAL marked. Below, a bar: $1,960,000 of the PAC's $2,214,383 of 2024 came from the fund. A time line has the fund's four gifts and the PAC's four payments for Harris ads. A list has the fund's eight gifts, with the PAC on top. Two tax returns name Liz Jaff. The last panel is a passage from a charity's meeting notes on mobilizing evangelicals.](figures/one_fund_paid_88_percent_of_the_bill_for_evangelicals_for_harris/CARD.png)

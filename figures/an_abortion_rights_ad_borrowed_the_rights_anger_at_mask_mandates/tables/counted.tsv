@@ -1,0 +1,9 @@
+what	number	rule	place
+Payments of Obama for America to GMMB	409	all rows with the payee GMMB INC in the bulk file of operating expenditures; no row is a memo entry	Federal Election Commission, 2012 election
+Dollars of these payments	389,579,862.84	the same rows, added up	Federal Election Commission, 2012 election
+Part of it marked "media buy"	386,680,264.98	the same rows, purpose "media buy"	Federal Election Commission, 2012 election
+Payments of Biden for President to GMMB	61	all rows with the payee GMMB INC in the bulk file of operating expenditures; no row is a memo entry	Federal Election Commission, 2020 election
+Dollars of these payments (Biden)	203,656,365.39	the same rows, added up	Federal Election Commission, 2020 election
+Lines with GMMB as payee in the Kansas report	2	all lines that begin with GMMB: $6,790,854.23 for TV and radio ads, $903.01 for travel	report of Feb. 15, 2023, PDF pages 241 and 242
+Prizes that name GMMB in the 2023 winners book	8	every GMMB on the pages of winners, one of them shared with another firm	winners book, pages 13 to 27
+Of these, for the Kansas ballot fight	1	the title right above GMMB names Kansas	winners book, page 14

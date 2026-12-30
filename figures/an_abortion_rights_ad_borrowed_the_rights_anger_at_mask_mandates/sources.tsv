@@ -1,0 +1,17 @@
+document	address	file	day	sha256
+Table: counted	tables/counted.tsv	counted.tsv	2026-12-30	fe989d09c6ec878972fe8d3f85dd1b4c2f4cc542b87ef10dd4f97cee2e9de400
+Table: crops	tables/crops.tsv	crops.tsv	2026-12-30	f5a13c85b2ba4f71b9637fc43d96c6b855494c8e171b994fbe7befe68a11c35b
+Table: payments to gmmb	tables/payments_to_gmmb.tsv	payments_to_gmmb.tsv	2026-12-30	1e679b5a8410feec89f9dfb457399af56ab77289a1e567fc2c55597870641c25
+Table: quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	45915baf71eb74549b8c92df9a8bea9c7d4a1fe9374a7c8837913c1a7d12aebc
+Marketing Brew, on the messages of Kansans for Constitutional Freedom	https://www.marketingbrew.com/stories/2022/08/16/the-ads-that-encouraged-kansans-to-vote-no-on-restricting-abortion	mbrew.txt	2022-08-16	8abe42ce52c947638eb79f1ad3b436e812e665beff2c1f8b02dc9e173ffbc0bf
+Collaborative on Media and Messaging for Health and Social Policy, on the ads in Kansas, text	https://commhsp.org/2022-campaign-advertising-highlights-references-to-abortion-in-ads-reveals-anti-government-messaging-on-both-sides/	commhsp.txt	2022-10	a58b621a0774d13fd67b6c93e1dd143f3e4b9aa001d7cd36c7dcfa0d9ace5271
+Collaborative on Media and Messaging for Health and Social Policy, on the ads in Kansas, figure 2, four pictures from the ads	https://commhsp.org/wp-content/uploads/2022/10/COMM_abortion_102022_figure2-1024x653.png	figure2.png	2022-10	1ab51ea57dd664d6e7bb4337125c4149a9e31f52b47fb103c0c0237503d354fe
+Washington Monthly, "The Ads That Won the Kansas Abortion Referendum"	https://washingtonmonthly.com/2022/08/05/the-ads-that-won-the-kansas-abortion-referendum/	washmonthly.txt	2022-08-05	4eb3e5006020f5c1bc6e36b8d890119a8fd7e6e218ad4bd903b12b426762d143
+KFF Health News, Morning Briefing, quoting the Washington Post, text	https://kffhealthnews.org/morning-briefing/thursday-august-4-2022/	kff.txt	2022-08-04	d83f07983d29d8895ed4a9becdea13539aeab940cc1bd5e702532b1fca9456a8
+KFF Health News, the same item drawn in a browser and marked	https://kffhealthnews.org/morning-briefing/thursday-august-4-2022/	kff_drawn.png	2026-12-30	a7c00b534d45fba3617d454222322af35730c1d29d5aedf6c210d45ba13c0357
+Kansans for Constitutional Freedom, report to the state of Kansas	https://www.kansas.gov/ethics/CFAScanned/ConstitutionalBallot/2022/202202/constfreedom_2302.pdf	kcf_2302.pdf	2023-02-15	a35fa834e19a41f0370982e4a4e35a08f8f699fa17e4f3865434380b8af06e41
+The same report, its text	https://www.kansas.gov/ethics/CFAScanned/ConstitutionalBallot/2022/202202/constfreedom_2302.pdf	kcf_2302.txt	2023-02-15	848f6dfc38497b682c456f993feeaa42f88ba757632e19bbf6772433e6431e0c
+Obama for America and Biden for President, payments to GMMB, added up by purpose	https://www.fec.gov/data/disbursements/?committee_id=C00703975&recipient_name=GMMB	gmmb_fec_lake.tsv	2012 and 2020 elections	5a0b22cd428edcc74079956906093a4de7402af942351512e2d810fd167edd57
+American Association of Political Consultants, 2023 Pollie Awards, winners book	https://theaapc.org/wp-content/uploads/2023/04/FINAL-REVISED-AAPC_2023_WinnersBook.pdf	2023.pdf	2023	0619476a0971f02ac8e2c0c60ddb64fe5421311f3008b8ce6a29a493d3ba881c
+The same book, its text	https://theaapc.org/wp-content/uploads/2023/04/FINAL-REVISED-AAPC_2023_WinnersBook.pdf	2023.txt	2023	8b6c486b01bc73690647c3bccdbf90de1f0a234d03c65e894a3aab2626e1d05c
+The same book, picture of page 14	https://theaapc.org/wp-content/uploads/2023/04/FINAL-REVISED-AAPC_2023_WinnersBook.pdf	winners-14.png	2023	d7962f1ee8aef8d80c18ed848c5f3406303ee02b1c95a3eea4b9b3f74b35c34f

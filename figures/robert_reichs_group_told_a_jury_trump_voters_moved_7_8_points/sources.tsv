@@ -1,0 +1,13 @@
+document	address	file	day	sha256
+Table	tables/gifts.tsv	gifts.tsv	made 2026-12-30	6549422fdbc27e37dfb6480235f179b0accac8682f48a08b5b2785542765d115
+Table	tables/quotations.tsv	quotations.tsv	made 2026-12-30	0caf3e0edc050b43ff7b02f37ae0070831cacb4e9b1873f6e56f7be980656fac
+Table	tables/scores.tsv	scores.tsv	made 2026-12-30	8e000586f7d9a0ce802353d0db99a5fa6e6befd653ea95483d4004b6fbfbbed2
+Shorty Awards, winners of the 9th Shorty Impact Awards	https://shortyawards.com/9th-impact/	9th-impact_winners.html	saved 2026-12-30	c8ecd119ecaaa3f47899aed951aa716ae8f5e73abc5423f06d7615f8ca803797
+Inequality Media, About	https://www.inequalitymedia.org/about	reich_about.html	saved 2026-12-30	15979572b0ec9336e9ff4d6966ef1aec2d09f0357e4ff03acb42de2fc3bc3ac7
+Tax returns of MoveOn.org Civic Action and the Mertz Gilmore Foundation, lists of grants, 14 rows out of the IRS files	https://www.irs.gov/charities-non-profits/form-990-series-downloads	reich_gifts_lake.tsv	saved 2026-12-30	8c8168b4591936423b444734e6a0515a89a66995b4dfb5ad8e752ca81b6f382c
+Inequality Media, The Truth About Immigrants and the Economy, the video with its words	https://www.inequalitymedia.org/explainers/v/the-truth-about-immigrants-and-the-economy	reich_video.html	saved 2026-12-30	fa6aa1221ea208b9d2fb2f2240375bb22a075c1a20993690d65c7a356b552b79
+Shorty Awards, Winners Unveiled for 9th Annual Shorty Impact Awards	https://shortyawards.com/shorttake/winners-unveiled-for-9th-annual-shorty-impact-awards/	shorty_9th_winners_news.html	saved 2026-12-30	7785647afa78a95f2407ef03a8fd58a08f157229157be782e77f1b220d9a230b
+Inequality Media, Award entry, "Robert Reich & W. Kamau Bell: A Tale of Two Tickets"	https://shortyawards.com/4th-socialgood/inequality-media-spreading-truth-empowering-action	shorty_reich_2019.txt	saved 2026-12-30	c76b308e814dcfc0cdb535de954fdda9ee0f8c172e1d4922720829a64c2d6864
+Inequality Media, Award entry, "Why Does Flying Suck So Much?"	https://shortyawards.com/9th-impact/why-does-flying-suck-so-much	shorty_reich_flying.html	saved 2026-12-30	0372d7dddfc6df8b42d75ced9b56a71d198817c084d296076cb000b03fa4ae4a
+Inequality Media Civic Action, Award entry, "Is it Inflation? Or Greedflation?"	https://shortyawards.com/9th-impact/is-it-inflation-or-greedflation	shorty_reich_greedflation.html	saved 2026-12-30	27810ce1d2e006ce961bcc532ae591818ab402e111ef8c48d67b07453aceee80
+Inequality Media, Award entry, "The Truth About Immigrants and the Economy"	https://shortyawards.com/9th-impact/immigration-is-good-for-the-economy	shorty_reich_immigration.html	saved 2026-12-30	f2eb94252bf517219a2c125c695849bea1a9ae15d6e5ff22876e31cc188e765b
