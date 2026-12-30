@@ -1,0 +1,8 @@
+document	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	c9141706d260efeb8d75beccaa01bc08d0186b69b17fe612bf36854d10d96cca
+Table, the five groups	tables/the_five_groups.tsv	the_five_groups.tsv	2026-12-30	19f8e22298c485a3f805e0da27a97f3bb49171ef2d9ea847c90a7660cae8f592
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	0c91c61a5314353800df57bc8858e154756ec4c938e88aa5287374ce1ed06545
+C+C, award entry, Public Relations Society of America; opened again Dec. 30, 2026	https://www.prsa.org/docs/default-source/conference-and-awards/anvil-awards-documents/case-study-sample-pdfs-2022/18a32753-sa.pdf	prsa_case.pdf	saved 2022-02-28	0b4d870a35e0bc09004d321c1b5e5a8b9e04f47d420cf8397d17690f39038da0
+The same, its text	https://www.prsa.org/docs/default-source/conference-and-awards/anvil-awards-documents/case-study-sample-pdfs-2022/18a32753-sa.pdf	prsa_case.pdf.txt	saved 2022-02-28	2af705408bbe7d6719629ea8ff5383740d8663d98fbd58767bf76ef240ffe8c1
+Washington State Department of Health and C+C, presentation for the Bull's-Eye Award; opened again Dec. 30, 2026	https://www.immunizationmanagers.org/content/uploads/2022/09/Washington-Bulls-Eye-Award-Presentation-2022-2.pdf	wa_bullseye2.pdf	August 2022	f15447d795a8181b4c7d1e107895213981626ca26ba8b5d715664d2cf09cf82f
+The same, its text	https://www.immunizationmanagers.org/content/uploads/2022/09/Washington-Bulls-Eye-Award-Presentation-2022-2.pdf	wa_bullseye2.raw.txt	August 2022	8d81d0e1feb9d4372f81cdd5ad3ef19b10ef626293ab562d05e5f115371218db

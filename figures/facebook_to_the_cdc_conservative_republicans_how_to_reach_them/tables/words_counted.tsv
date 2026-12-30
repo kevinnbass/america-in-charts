@@ -1,0 +1,7 @@
+words	places	printed pages	pages searched	rule
+conservative, conservatives, Republican, Republicans, GOP, right-wing, right-of-center	4	134, 138, 140, 154	51	each place in the notes counts once; "Conservative Republicans" is one place
+Democrat, Democrats, Democratic	0		51	each place in the notes counts once; "Conservative Republicans" is one place
+liberal, liberals	0		51	each place in the notes counts once; "Conservative Republicans" is one place
+progressive, progressives	0		51	each place in the notes counts once; "Conservative Republicans" is one place
+left-wing, leftist, left-of-center	0		51	each place in the notes counts once; "Conservative Republicans" is one place
+vaccin (control: every word with it, in the 43 pages with text)	113		43	every hit counts

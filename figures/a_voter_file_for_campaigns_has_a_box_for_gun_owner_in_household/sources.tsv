@@ -1,0 +1,9 @@
+document	address	file	day	sha256
+Table	tables/all_299_entries.tsv	all_299_entries.tsv	2026-12-30	bbec5881749a142a27baa265642cc4a7e3aa96f6f7153511a500675b9632c2d0
+Table	tables/counted.tsv	counted.tsv	2026-12-30	679f8e2299e425b17005057c03daea0cf577c7e3861c57a4b51be2bf4e3f2cf7
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	3077a80a4cf1397c3bd9f579d256a3861ed8c5076e13eeb52ccacc67d859bfc0
+L2, Home page	https://www.l2-data.com/	l2_home.html	2026-12-30	0a5906e26170e8c6e55e732361d1e90b4309da48cf2198090a163cd6690a433b
+L2, Voter Data Dictionary	https://www.l2-data.com/datamapping/voter-data-dictionary/	l2_dictionary.html	2026-12-30	3b358cfc54dcc18bb7ab09ddf0a226822fcac1e03b5f27d7c873655a7a5afc79
+L2, DataMapping	https://l2-data.com/datamapping/	l2_dm.html	2026-12-30	b4a5aa576aab565172595d623e7c7036abd49f23f25630c1e58a8aa274eac93e
+L2, Why Us	https://l2-data.com/why-us/	l2_why.html	2026-12-30	da7b009ff36a51409194d88cf2487bafebb593ec208b5aa8cc030175ab5353a2
+L2, Opt out	https://www.l2-data.com/optout1-667457/	l2_optout.html	2026-12-30	37cb46ae4bc6b943402e00edee8c7944fa6b1ef391ddb42af0627f4680e27362

@@ -1,0 +1,6 @@
+letters	times	pages of the file	rule
+conservativ	5	34, 123	any word that contains these letters, capitals or not, in the text layer of all 222 pages
+liberal	0	-	any word that contains these letters, capitals or not, in the text layer of all 222 pages
+progressiv	0	-	any word that contains these letters, capitals or not, in the text layer of all 222 pages
+democrat	0	-	any word that contains these letters, capitals or not, in the text layer of all 222 pages
+household	4	24, 34, 36, 95	any word that contains these letters, capitals or not, in the text layer of all 222 pages

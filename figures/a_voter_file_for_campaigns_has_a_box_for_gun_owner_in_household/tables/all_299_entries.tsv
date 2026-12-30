@@ -1,0 +1,300 @@
+number	part of the list	entry
+1	INDIVIDUAL DATA	First Name
+2	INDIVIDUAL DATA	Middle Name
+3	INDIVIDUAL DATA	Last Name
+4	INDIVIDUAL DATA	LALVOTERID (L2 Unique ID)
+5	INDIVIDUAL DATA	Residence Family ID
+6	INDIVIDUAL DATA	Mailing Family ID
+7	INDIVIDUAL DATA	Voters State Voter ID
+8	INDIVIDUAL DATA	Voters County Voter ID
+9	INDIVIDUAL DATA	House Number
+10	INDIVIDUAL DATA	Prefix Direction
+11	INDIVIDUAL DATA	Street Name
+12	INDIVIDUAL DATA	Suffix Direction
+13	INDIVIDUAL DATA	Street Designator
+14	INDIVIDUAL DATA	Apartment Number
+15	INDIVIDUAL DATA	Residence City
+16	INDIVIDUAL DATA	Mailing Address
+17	INDIVIDUAL DATA	Mailing Extra Address
+18	INDIVIDUAL DATA	Mailing City
+19	INDIVIDUAL DATA	Mailing State
+20	INDIVIDUAL DATA	Mailing Zip Code
+21	INDIVIDUAL DATA	Mailing Zip Plus4
+22	INDIVIDUAL DATA	Landline Telephone
+23	INDIVIDUAL DATA	Cell phone
+24	INDIVIDUAL DATA	Email Address (Extra Cost)
+25	INDIVIDUAL DATA	Absentee Types
+26	INDIVIDUAL DATA	Age
+27	INDIVIDUAL DATA	County Ethnic Description
+28	INDIVIDUAL DATA	Individual Ethnic Categories
+29	INDIVIDUAL DATA	Broad Ethnic Groupings
+30	INDIVIDUAL DATA	Hispanic Country Origin
+31	INDIVIDUAL DATA	Language
+32	INDIVIDUAL DATA	Marital Status
+33	INDIVIDUAL DATA	Veteran
+34	INDIVIDUAL DATA	Business Owner or Owner in Household
+35	INDIVIDUAL DATA	Occupation Group
+36	INDIVIDUAL DATA	Occupation of Person
+37	INDIVIDUAL DATA	Union Membership Likely
+38	INDIVIDUAL DATA	Likely Recent Employer
+39	INDIVIDUAL DATA	Likely Recent Employer- Executive Leve
+40	INDIVIDUAL DATA	l Likely Recent Employer- Executive Department
+41	INDIVIDUAL DATA	Likely Recent Employer- Title at Company
+42	INDIVIDUAL DATA	Registration Status (Active vs. Inactive)
+43	INDIVIDUAL DATA	Likely Religion
+44	MOVERS	Years Living at the Same Address
+45	MOVERS	Moved Within State to a New Congressional District
+46	MOVERS	Moved Within State to a New County
+47	MOVERS	Moved Within State to a New State House District
+48	MOVERS	Moved Within State to a New State Legislative District
+49	MOVERS	Moved Within State to a New State Senate District
+50	MOVERS	Voters Moved-From Date
+51	MOVERS	State From Which Voter Moved
+52	MOVERS	Voter Party Affiliation in Previous State
+53	MOVERS	% Performance in Even Year Generals and Primaries Combined in Previous State
+54	MOVERS	% Performance in Even Year Generals in Previous State
+55	MOVERS	% Performance in Even Year Primaries in Previous State
+56	MOVERS	% Performance in Minor Elections in Previous State
+57	MOVERS	Designated Market Area (DMA)
+58	MOVERS	Combined Statistical Areas (CSA)
+59	MOVERS	Core-Based Statistical Areas (CBSA)
+60	MOVERS	Metropolitan Statistical Area (MSA)
+61	MOVERS	Time Zone
+62	MOVERS	Urban/Suburban/Rural Classification
+63	LIFESTYLE AND WEALTH DATA	Automobile Ownership / Purchase Interest
+64	LIFESTYLE AND WEALTH DATA	Motorcycle Make/Model
+65	LIFESTYLE AND WEALTH DATA	Property Land Square Footage
+66	LIFESTYLE AND WEALTH DATA	Property Type
+67	LIFESTYLE AND WEALTH DATA	Home Purchase Date/Year
+68	LIFESTYLE AND WEALTH DATA	Home Est. Current Retail Market Value
+69	LIFESTYLE AND WEALTH DATA	Home Est. Current Value Range
+70	LIFESTYLE AND WEALTH DATA	Home Est. Tax Assessed Value
+71	LIFESTYLE AND WEALTH DATA	Home Mortgage Amount / Range
+72	LIFESTYLE AND WEALTH DATA	Dwelling Type
+73	LIFESTYLE AND WEALTH DATA	Handicap Accessible
+74	LIFESTYLE AND WEALTH DATA	Home Square Footage
+75	LIFESTYLE AND WEALTH DATA	Homeowner Probability Model
+76	LIFESTYLE AND WEALTH DATA	Number of Bedrooms/Rooms
+77	LIFESTYLE AND WEALTH DATA	Small Home Office
+78	LIFESTYLE AND WEALTH DATA	Home Swimming Pool
+79	LIFESTYLE AND WEALTH DATA	CRA Income Classification
+80	LIFESTYLE AND WEALTH DATA	Code Credit Rating
+81	LIFESTYLE AND WEALTH DATA	Est. Income Amount / Range
+82	LIFESTYLE AND WEALTH DATA	Household Net Worth
+83	LIFESTYLE AND WEALTH DATA	Household Number Lines Of Credit
+84	LIFESTYLE AND WEALTH DATA	Presence Of Gold Plat/Premium/ Upscale Retail CC
+85	LIFESTYLE AND WEALTH DATA	Broader Living
+86	LIFESTYLE AND WEALTH DATA	Career Improvement
+87	LIFESTYLE AND WEALTH DATA	Career Interest
+88	LIFESTYLE AND WEALTH DATA	Christian Families
+89	LIFESTYLE AND WEALTH DATA	Country or Urban Club Member
+90	LIFESTYLE AND WEALTH DATA	Do-It-Yourselfers-Typical-Choice
+91	LIFESTYLE AND WEALTH DATA	Do-It-Yourself Lifestyle- Committed Choice
+92	LIFESTYLE AND WEALTH DATA	Focus on Home Living
+93	LIFESTYLE AND WEALTH DATA	Focus on Investment Opportunities
+94	LIFESTYLE AND WEALTH DATA	Focus on Professional Advancement
+95	LIFESTYLE AND WEALTH DATA	Focus on Self-Improvement
+96	LIFESTYLE AND WEALTH DATA	Focus on Wealth-Living
+97	LIFESTYLE AND WEALTH DATA	High Tech Living
+98	LIFESTYLE AND WEALTH DATA	Middle America Common Living
+99	LIFESTYLE AND WEALTH DATA	Religious Inspiration
+100	LIFESTYLE AND WEALTH DATA	Sporty Living
+101	LIFESTYLE AND WEALTH DATA	Upscale Artsy Living
+102	LIFESTYLE AND WEALTH DATA	Value Hunting Living
+103	LIFESTYLE AND WEALTH DATA	Working Woman
+104	LIFESTYLE AND WEALTH DATA	Area Median Home Value
+105	LIFESTYLE AND WEALTH DATA	Census Median Household Income
+106	LIFESTYLE AND WEALTH DATA	Median Years of Education in Neighborhood
+107	LIFESTYLE AND WEALTH DATA	State Income Decile
+108	LIFESTYLE AND WEALTH DATA	Educational Attainment by Area
+109	LIFESTYLE AND WEALTH DATA	Social Ranking Index by Area
+110	TELEPHONES	Phone Number Available
+111	TELEPHONES	Landline Confidence Code
+112	TELEPHONES	Cell Phone Confidence Code
+113	TELEPHONES	Do Not Call
+114	AREA SELECTION	State
+115	AREA SELECTION	School Districts
+116	AREA SELECTION	Unified School District
+117	AREA SELECTION	College Board District
+118	AREA SELECTION	Judicial Districts
+119	AREA SELECTION	Congressional District
+120	AREA SELECTION	OLD Congressional Districts
+121	AREA SELECTION	State Senate District
+122	AREA SELECTION	OLD State Senate Districts
+123	AREA SELECTION	State House District
+124	AREA SELECTION	OLD State House Districts
+125	AREA SELECTION	Counties
+126	AREA SELECTION	FIPS
+127	AREA SELECTION	Precinct/Voting District
+128	HOUSEHOLD DEMOGRAPHICS	Age by Gender in Household
+129	HOUSEHOLD DEMOGRAPHICS	Count of Persons in Household
+130	HOUSEHOLD DEMOGRAPHICS	Disabled in Household
+131	HOUSEHOLD DEMOGRAPHICS	Generations in Household
+132	HOUSEHOLD DEMOGRAPHICS	Presence of Children
+133	HOUSEHOLD DEMOGRAPHICS	Senior Adult in Household
+134	HOUSEHOLD DEMOGRAPHICS	Young Adult in Household
+135	HOUSEHOLD DEMOGRAPHICS	Arts and Antiques
+136	HOUSEHOLD DEMOGRAPHICS	Food and Wine
+137	HOUSEHOLD DEMOGRAPHICS	Movies
+138	HOUSEHOLD DEMOGRAPHICS	Music
+139	HOUSEHOLD DEMOGRAPHICS	Photography
+140	HOUSEHOLD DEMOGRAPHICS	Stamps
+141	HOUSEHOLD DEMOGRAPHICS	Books and Magazines
+142	HOUSEHOLD DEMOGRAPHICS	Miscellaneous
+143	HOUSEHOLD DEMOGRAPHICS	Children Orientation
+144	HOUSEHOLD DEMOGRAPHICS	Clothing Purchases
+145	HOUSEHOLD DEMOGRAPHICS	Gender Specific Merchandise
+146	HOUSEHOLD DEMOGRAPHICS	Interest in Invest Active in Household
+147	HOUSEHOLD DEMOGRAPHICS	Interest in Invest Stock Securities in Household
+148	HOUSEHOLD DEMOGRAPHICS	Interest in Investing Finance Grouping in Household
+149	HOUSEHOLD DEMOGRAPHICS	Interest in Investments Foreign in Household
+150	HOUSEHOLD DEMOGRAPHICS	Interest in Investments in Household
+151	HOUSEHOLD DEMOGRAPHICS	Interest in Investments Personal in Household
+152	HOUSEHOLD DEMOGRAPHICS	Interest in Investments Real estate in Household
+153	HOUSEHOLD DEMOGRAPHICS	Interest in Sweepstakes in Household
+154	HOUSEHOLD DEMOGRAPHICS	Gun Owner Concealed Permit in Household
+155	HOUSEHOLD DEMOGRAPHICS	Gun Owner in Household
+156	HOUSEHOLD DEMOGRAPHICS	Interest in Cosmetic in Household
+157	HOUSEHOLD DEMOGRAPHICS	Interest in Jewelry in Household
+158	HOUSEHOLD DEMOGRAPHICS	Interest in Dieting and Weightloss in Household
+159	HOUSEHOLD DEMOGRAPHICS	Interest in Exercise and Aerobics in Household
+160	HOUSEHOLD DEMOGRAPHICS	Interest in Running and Jogging in Household
+161	HOUSEHOLD DEMOGRAPHICS	Interest in Exercise for Health (General in Household)
+162	HOUSEHOLD DEMOGRAPHICS	Interest in Exercise Very Strong in Household
+163	HOUSEHOLD DEMOGRAPHICS	Interest in Health and Beauty in Household
+164	HOUSEHOLD DEMOGRAPHICS	Interest in Due to Medical Issue in Household
+165	HOUSEHOLD DEMOGRAPHICS	Interest in Smoking in Household
+166	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting (General) in Household
+167	HOUSEHOLD DEMOGRAPHICS	Interest in Coins in Household
+168	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting Extremely Strong (General) in Household
+169	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting Military Memorabilia in Household
+170	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting Sports Memorabilia in Household
+171	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting Very Strong in Household
+172	HOUSEHOLD DEMOGRAPHICS	Interest in Collecting Very Strong in Household
+173	HOUSEHOLD DEMOGRAPHICS	Interest in Crafts in Household
+174	HOUSEHOLD DEMOGRAPHICS	Interest in Crafts Purchasing in Household
+175	HOUSEHOLD DEMOGRAPHICS	Interest in Sewing Knitting Needlework in Household
+176	HOUSEHOLD DEMOGRAPHICS	Interest in Woodworking in Household
+177	HOUSEHOLD DEMOGRAPHICS	Interest in Games Board Puzzles in Household
+178	HOUSEHOLD DEMOGRAPHICS	Interest in Games PC Games in Household
+179	HOUSEHOLD DEMOGRAPHICS	Interest in Games Video in Household
+180	HOUSEHOLD DEMOGRAPHICS	Interest in Gaming (General) in Household
+181	HOUSEHOLD DEMOGRAPHICS	Interest in Casinos and Gambling in Household
+182	HOUSEHOLD DEMOGRAPHICS	Extreme Interest in Automobile Work in Household
+183	HOUSEHOLD DEMOGRAPHICS	Interest in Auto Work in Household
+184	HOUSEHOLD DEMOGRAPHICS	Interest in Autoparts and Accessories Buying in Household
+185	HOUSEHOLD DEMOGRAPHICS	Interest in Cooking in Household
+186	HOUSEHOLD DEMOGRAPHICS	Interest in Cooking is Very Strong in Household
+187	HOUSEHOLD DEMOGRAPHICS	Interest in Farming Supply Purchases in Household
+188	HOUSEHOLD DEMOGRAPHICS	Interest in Gardening in Household
+189	HOUSEHOLD DEMOGRAPHICS	Interest in House Plants in Household
+190	HOUSEHOLD DEMOGRAPHICS	Interest in High End Appliances Purchaser in Household
+191	HOUSEHOLD DEMOGRAPHICS	Interest in Home Decorating Very Strong in Household
+192	HOUSEHOLD DEMOGRAPHICS	Interest in Home Furnishings Purchases in Household
+193	HOUSEHOLD DEMOGRAPHICS	Interest in Home Improvement (General) in Household
+194	HOUSEHOLD DEMOGRAPHICS	Mail Order Buyer in Household
+195	HOUSEHOLD DEMOGRAPHICS	Mail Solicitation Responder in Household
+196	HOUSEHOLD DEMOGRAPHICS	Online Buyer in Household
+197	HOUSEHOLD DEMOGRAPHICS	Interest in Cats in Household
+198	HOUSEHOLD DEMOGRAPHICS	Interest in Dogs in Household
+199	HOUSEHOLD DEMOGRAPHICS	Multiple Pets in Household
+200	HOUSEHOLD DEMOGRAPHICS	General Outdoor
+201	HOUSEHOLD DEMOGRAPHICS	Hunting, Camping and Hiking
+202	HOUSEHOLD DEMOGRAPHICS	Water Sports
+203	HOUSEHOLD DEMOGRAPHICS	Baseball
+204	HOUSEHOLD DEMOGRAPHICS	Basketball
+205	HOUSEHOLD DEMOGRAPHICS	Football
+206	HOUSEHOLD DEMOGRAPHICS	General Sports
+207	HOUSEHOLD DEMOGRAPHICS	Golf
+208	HOUSEHOLD DEMOGRAPHICS	Hockey
+209	HOUSEHOLD DEMOGRAPHICS	Racing
+210	HOUSEHOLD DEMOGRAPHICS	Skiing
+211	HOUSEHOLD DEMOGRAPHICS	Soccer
+212	HOUSEHOLD DEMOGRAPHICS	Tennis
+213	HOUSEHOLD DEMOGRAPHICS	Interest in Aviation Interest in Household
+214	HOUSEHOLD DEMOGRAPHICS	Interest in Computer Science in Household
+215	HOUSEHOLD DEMOGRAPHICS	Interest in Computers for Business in Household
+216	HOUSEHOLD DEMOGRAPHICS	Interest in Consumer Electronics in Household
+217	HOUSEHOLD DEMOGRAPHICS	Interest in Electronics for Showing Movies in Household
+218	HOUSEHOLD DEMOGRAPHICS	Interest in Science and Space in Household
+219	HOUSEHOLD DEMOGRAPHICS	Interest in Cruise Ship Travel in Household
+220	HOUSEHOLD DEMOGRAPHICS	Interest in Domestic Travel in Household
+221	HOUSEHOLD DEMOGRAPHICS	Interest in General Travel in Household
+222	HOUSEHOLD DEMOGRAPHICS	Interest in International Travel in Household
+223	HOUSEHOLD DEMOGRAPHICS	Interest in Luggage Purchaser in Household
+224	HOUSEHOLD DEMOGRAPHICS	Interest in Travel Grouping in Household
+225	HOUSEHOLD DEMOGRAPHICS	Household English Language Proficiency
+226	HOUSEHOLD DEMOGRAPHICS	Residence Household Gender Description
+227	HOUSEHOLD DEMOGRAPHICS	Residence Household Parties Description
+228	HOUSEHOLD DEMOGRAPHICS	Residence Families Count of Voters in Household
+229	HOUSEHOLD DEMOGRAPHICS	African American Professional in Household
+230	MISCELLANEOUS DISTRICTS	4H Livestock District
+231	MISCELLANEOUS DISTRICTS	Airport District
+232	MISCELLANEOUS DISTRICTS	Board of Education District
+233	MISCELLANEOUS DISTRICTS	Cemetery District
+234	MISCELLANEOUS DISTRICTS	Community Council District/Subdistrict
+235	MISCELLANEOUS DISTRICTS	Community Facilities District/Subdistrict
+236	MISCELLANEOUS DISTRICTS	Community Service District/Subdistrict
+237	MISCELLANEOUS DISTRICTS	Conservation District/Subdistrict
+238	MISCELLANEOUS DISTRICTS	County Water District/Subdistrict
+239	MISCELLANEOUS DISTRICTS	Emergency Communication 911 District/Subdistrict
+240	MISCELLANEOUS DISTRICTS	Fire District
+241	MISCELLANEOUS DISTRICTS	Fire Protection District/Subdistrict
+242	MISCELLANEOUS DISTRICTS	Hospital District/Subdistrict
+243	MISCELLANEOUS DISTRICTS	Irrigation District/Subdistrict
+244	MISCELLANEOUS DISTRICTS	Land Commission
+245	MISCELLANEOUS DISTRICTS	Library District/Subdistrict
+246	MISCELLANEOUS DISTRICTS	Metro Service District/Subdistrict
+247	MISCELLANEOUS DISTRICTS	Metropolitan Water District
+248	MISCELLANEOUS DISTRICTS	Municipal Advisory Council District
+249	MISCELLANEOUS DISTRICTS	Municipal Utility District/Subdistricts
+250	MISCELLANEOUS DISTRICTS	Municipal Water District/Subdistrict
+251	MISCELLANEOUS DISTRICTS	Native American Districts/Subdistricts
+252	MISCELLANEOUS DISTRICTS	Park District/Subdistrict
+253	MISCELLANEOUS DISTRICTS	Public Utility District/Subdistrict
+254	MISCELLANEOUS DISTRICTS	Rapid Transit District/Subdistrict
+255	MISCELLANEOUS DISTRICTS	Resource Conservation District
+256	MISCELLANEOUS DISTRICTS	River Water District
+257	MISCELLANEOUS DISTRICTS	Sanitary District/Subdistrict
+258	MISCELLANEOUS DISTRICTS	Soil and Water District/At large
+259	MISCELLANEOUS DISTRICTS	Storm Water District
+260	MISCELLANEOUS DISTRICTS	Unincorporated District
+261	MISCELLANEOUS DISTRICTS	Water Conservation District/Subdistrict
+262	MISCELLANEOUS DISTRICTS	Water Replacement District/Subdistrict
+263	MISCELLANEOUS DISTRICTS	Weed District
+264	VOTING HISTORY	Voter History
+265	VOTING HISTORY	Voting Frequency
+266	VOTING HISTORY	Early Voting Historical
+267	VOTING HISTORY	Voting Performance
+268	VOTING HISTORY	Voting Early or Absentee Primary(s)
+269	VOTING HISTORY	Voting Early or Absentee General Election(s)
+270	CONTRIBUTIONS	Donates by Mail
+271	CONTRIBUTIONS	Animal Welfare Donor
+272	CONTRIBUTIONS	Arts and Culture Donor
+273	CONTRIBUTIONS	Donor Charitable Causes
+274	CONTRIBUTIONS	Childrens Causes Donor
+275	CONTRIBUTIONS	Political Conservative Donor
+276	CONTRIBUTIONS	Environmental Causes Donor
+277	CONTRIBUTIONS	Health Institution Donor
+278	CONTRIBUTIONS	International Aid Donor
+279	CONTRIBUTIONS	Political Liberal Donor
+280	CONTRIBUTIONS	Local Community Charity Donor
+281	CONTRIBUTIONS	Local Environmental Causes Donor
+282	CONTRIBUTIONS	Religious Causes Donor
+283	CONTRIBUTIONS	Veterans Causes Donor
+284	CONTRIBUTIONS	FEC Federal Donor Ideology
+285	CONTRIBUTIONS	FEC Average Donation / Range
+286	CONTRIBUTIONS	FEC Last Donation Date
+287	CONTRIBUTIONS	FEC Number of Donations
+288	CONTRIBUTIONS	FEC Primary Recipient of Contributions
+289	DIGITAL MARKETING	Mobile Ad IDs Available
+290	DIGITAL MARKETING	IP Addresses Available
+291	CENSUS DATA	Employment Status
+292	CENSUS DATA	Commuting To Work
+293	CENSUS DATA	Occupation
+294	CENSUS DATA	Industry
+295	CENSUS DATA	Class Of Worker
+296	CENSUS DATA	Income And Benefits- Households
+297	CENSUS DATA	Income and Benefits- Families
+298	CENSUS DATA	Health Insurance Coverage
+299	CENSUS DATA	Below Poverty Level
