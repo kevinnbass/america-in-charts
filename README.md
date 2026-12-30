@@ -32,6 +32,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Work and money
 
+#### Interest on the debt now costs more than the whole military
+
+![Net interest and national defense, 1940 to 2026, after inflation: $1,052 billion against $965 billion in 2026](figures/interest_on_the_debt_now_costs_more_than_the_whole_military/CARD.png)
+
+In fiscal 2026 net interest on the national debt cost $1,052 billion and the military $965 billion, the third year in a row. In each of the 88 years from 1936 to 2023 the military cost more than net interest. What speaks against a big reading: gross interest had passed the military in most years of the 1990s, veterans' benefits are a separate $416 billion, and the White House plan for 2027 puts the military ahead again.
+
+Folder: [figures/interest_on_the_debt_now_costs_more_than_the_whole_military/](figures/interest_on_the_debt_now_costs_more_than_the_whole_military/) · [LIMITS](figures/interest_on_the_debt_now_costs_more_than_the_whole_military/LIMITS.md)
+
 #### About 1 in 10 workers in America was born abroad in 1994. Now it is about 1 in 5.
 
 ![Share of all employed people in America who were born abroad, every year from 1994 to 2026: 9.6 to 19.2 percent](figures/one_in_ten_workers_born_abroad_in_1994_now_one_in_five/CARD.png)
@@ -49,6 +57,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Men are now the minority of new law, medical and dental graduates
+
+![Women's share of law, medical and dental degrees, 1950 to 2024: 5, 8 and 1 percent in 1970, 56, 54 and 55 percent in 2024](figures/men_are_now_the_minority_of_new_law_medical_and_dental_graduates/CARD.png)
+
+In 1970 men earned 95 percent of the law degrees, 92 percent of the medical and 99 percent of the dental degrees. In 2024 women earned 56, 54 and 55 percent. What speaks against a big reading: fewer men apply, and those who apply to law and dental schools get in at least as often as women; at the medical schools of 1970 it was the same with the women; and men are still most of the working lawyers and doctors.
+
+Folder: [figures/men_are_now_the_minority_of_new_law_medical_and_dental_graduates/](figures/men_are_now_the_minority_of_new_law_medical_and_dental_graduates/) · [LIMITS](figures/men_are_now_the_minority_of_new_law_medical_and_dental_graduates/LIMITS.md)
 
 #### Spending per pupil is up 160 percent since 1971. Reading at 13 is up one point.
 

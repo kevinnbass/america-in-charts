@@ -1,0 +1,7 @@
+Line chart titled "Interest on the debt now costs more than the whole military." It shows U.S. net interest and national defense, in billions of dollars a year after inflation, for the fiscal years 1940 to 2026.
+
+The black line is the military. It peaks at about $1,215 billion in World War II (1945), falls to $102 billion in 1948, and rises again for Korea ($520 billion, 1953), Vietnam ($603 billion, 1968), Reagan ($705 billion, 1989), and Iraq and Afghanistan ($1,023 billion, 2010). It ends at $965 billion in 2026.
+
+The red line is net interest. It starts at $17 billion in 1940, climbs to $468 billion in 1996, drops to $263 billion in 2003, and is at $428 billion in 2021. Then it shoots up, passes the military in 2024 and ends at $1,052 billion in 2026.
+
+Below the chart: Fiscal 2026: $1.05 trillion for net interest, $965 billion for the military. In 2026 dollars, by the budget's price index. Veterans' benefits, $416 billion, are a separate line. Source: White House budget office, tables 3.1 and 10.1; Treasury for 2026.

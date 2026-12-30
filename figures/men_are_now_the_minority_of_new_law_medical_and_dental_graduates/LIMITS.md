@@ -1,0 +1,14 @@
+# Limits
+- **Applicants.** The three applicant counts come from different years: law 2013 to 2024, dentistry fall 2022, medicine 2024-25. Law counts who was admitted, dentistry who enrolled. Medicine's shares, 56.8% of applicants and 55.1% of those who started, come from a trade magazine that reports the medical colleges' count. We couldn't open the original table.
+- An admission rate says nothing about grades or test scores. It doesn't prove that men and women were judged alike.
+- **Applicants in 1970.** Medicine, 1970-71: 24,987 people applied, 2,734 of them women (10.9%). 11,500 were accepted, 1,297 of them women (11.3%). That is 47.4% of the women and 45.9% of the men. In 1965-66 women were 9.0% of the applicants and 8.9% of those accepted. For law and dental schools we found no such count for the country. At Harvard in 1970 the Law School admitted 17% of the men and 17% of the women who applied, the Medical School 8% of the men and 12% of the women.
+- Equal rates don't prove equal treatment. Women who were told that they had no chance may not have applied, and those who did may have had better grades.
+- **Men in dentistry** didn't fall steadily: 3,684 in 1970, 5,187 in 1976, 2,330 in 1994, 3,055 in 2024. That is 31% more than in 1994.
+- **Men in law and medicine** are more than in 1970: law 14,115 then and 16,990 in 2024, medicine 7,615 and 9,461. Law had its most men in 1977, 26,447.
+- **Medicine is the M.D.** With osteopathic degrees women had 49.4% in 2021, 50.5% in 2022 and 53.1% in 2024.
+- **Two laws.** Title IX, of June 23, 1972, covers admissions to professional schools with federal money, for men and women alike. For admissions it began one year later, and it exempts some religious and military schools. Seven months earlier, on November 18, 1971, section 799A had already tied federal health money for medical, dental and other health schools to a promise not to discriminate by sex in admissions. So 1972 wasn't the first such law for medicine and dentistry.
+- **Cause.** Nothing here proves that the laws caused the change. Women's share of bachelor's degrees went from 43.1% in 1970 to 58.3% in 2024, so part of the gap starts before these schools.
+- **Two sources joined in 2022.** For 2021, the year in both, they differ by less than 0.2 points in each field. The 2024 file is the first release and can still be revised.
+- **Missing years.** The printed table has no odd years before 1964, no 1967 and no law before 1956. The lines run straight across the gaps.
+- **Lawyers by age include judges**, because the public file doesn't separate them. In 2024 men were 75% of those 65 and older, women 54% of those under 35.
+- The Census numbers are samples. Margins for 2025 stand in `tables/4_people_at_work_2025.tsv`.

@@ -1,0 +1,6 @@
+Table 1 | U.S. Dental Admissions Information for First-time, First-year Enrollees—Class Entering Fall 2022
+GENDER AND RACE*/ETHNICITY
+   Applicants   Percent of Total Applicants   First-time, First-year Enrollees   Percent of Total Enrollees
+ Total   11,180   6,328
+ Men   4,697   42.0%   2,747   43.4%
+ Women   6,471   57.9%   3,577   56.5%

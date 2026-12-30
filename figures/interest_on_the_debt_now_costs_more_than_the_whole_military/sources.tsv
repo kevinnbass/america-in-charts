@@ -1,0 +1,14 @@
+file	address	day_saved	sha256
+build/src/avg_interest_rates.json	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates?filter=security_desc:eq:Total%20Interest-bearing%20Debt&page%5Bsize%5D=1000&sort=record_date	2026-12-30	2fc150c7f0447187a34c13ddb1befc227de4ec77478e27a35dc5601995ec325d
+build/src/census_y457_463_read_from_scan.tsv	typed in from hist_stats_chY.pdf, pages 1114 and 1115 (series Y 457-463)	2026-12-30	d89595e7cf9f8557e46a698c4db6c5330b513a38b02c63010edc706cf94cd38a
+build/src/census_y466_471_read_from_scan.tsv	typed in from hist_stats_chY.pdf, page 1115 (series Y 466-471, 1916 to 1939)	2026-12-30	072de8ff46364ed792bbd66a61220aa6513b6f28d191016e7a0d77c18cb1e0ff
+build/src/debt_to_penny.json	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:in:(2026-09-30,2025-09-30,2026-12-28)	2026-12-30	6d5782852e7286699b5e4db44de5b71c3e964923113a21b4c513d275c7bc3a93
+build/src/hist_stats_chY.pdf	https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p2-chY.pdf	2026-12-30	b24886badeabd00af3d8e8831701730618a1edb170a7966ec5549f5bc5daf1f7
+build/src/historical_debt.json	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_outstanding?page%5Bsize%5D=1000&sort=record_date	2026-12-30	3a5644ef2660dabffe967673a8dcb171641c90f3de5950058e5153f53474d501
+build/src/mts_2026_09.pdf	https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf	2026-12-30	fcabeccdc7052960ffe8ec2c8a539aed9c1f49d47aedc2cbee39d50f0585e7db
+build/src/mts_table_9.json	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=classification_desc:in:(National%20Defense,Net%20Interest,Total)&page%5Bsize%5D=5000&sort=record_date	2026-12-30	44996f77ad62b860346857a0617af50746b3d2d7b2a4a23381286bb585d9bdb4
+build/src/mts_table_9_sept.json	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:in:(2026-09-30,2025-09-30)&page%5Bsize%5D=500	2026-12-30	93e933d85edd0c65cb41317e2700887eb8f332ab923fcae178fe89582b65bbb7
+build/src/omb_hist03z1.xlsx	https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z1_fy2027.xlsx	2026-12-30	47864b5078698919c3237038ad7296fb7aeb62f6942c3d8acccf98ad0a7122f7
+build/src/omb_hist07z1.xlsx	https://www.whitehouse.gov/wp-content/uploads/2026/04/hist07z1_fy2027.xlsx	2026-12-30	c3cfce645fe7e4eb9beeb46a970e2b0b30301f02f03f3e5461e9950538641ff9
+build/src/omb_hist10z1.xlsx	https://www.whitehouse.gov/wp-content/uploads/2026/04/hist10z1_fy2027.xlsx	2026-12-30	a96b9aba7ece50daf1c04d26a8036dd758be47da825a31869df3ab450cb1bd53
+build/src/omb_hist03z2.xlsx	https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z2_fy2027.xlsx	2026-12-30	78100f3efb1a6b08d675b24af173a57359e47dce103a2f1499d905a4bbba06ce

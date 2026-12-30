@@ -1,0 +1,6 @@
+Association of American Medical Colleges, "Table 1: Medical Students, Selected Years, 1965-2008"
+https://www.kff.org/wp-content/uploads/sites/2/2011/02/table01_2008.pdf
+Two rows, columns Applicants and Accepted Applicants: total, women, women as percent of total
+
+1965-66    18,703    1,676    9.0%      9,012      799     8.9%
+1970-71    24,987    2,734   10.9%     11,500    1,297    11.3%
