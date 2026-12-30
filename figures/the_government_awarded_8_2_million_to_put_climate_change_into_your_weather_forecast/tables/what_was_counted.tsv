@@ -1,0 +1,14 @@
+what	number	rule	where
+Dollars awarded, four grants	8,211,884	the field fundsObligatedAmt of each record, added; awarded, not shown as paid	tables/the_four_grants.tsv
+Climate stories on the air in 2014	69	printed in the final report on the third grant	https://api.nsf.gov/services/v1/awards/1422431.json
+Climate stories on the air in 2018	1,771	printed in the final report on the third grant	https://api.nsf.gov/services/v1/awards/1422431.json
+Weathercasters in the program at the end of the third grant, August 2019	784	printed in the final report on the third grant	https://api.nsf.gov/services/v1/awards/1422431.json
+Share of U.S. media markets with at least one of them	88%	printed in the final report on the third grant	https://api.nsf.gov/services/v1/awards/1422431.json
+Times as many stories in 2018 as in 2014	25.7	1,771 divided by 69; the report prints an increase of 2,566%, its two numbers give 2,467%	our division
+Stories in 2021, a wider count	5,672	printed in the final report on the fourth grant, which gives 879 for 2017; another count, not set beside the 1,771	https://api.nsf.gov/services/v1/awards/1713450.json
+People in the test of 2013	746	394 in Greenville plus 352 in Columbia	https://api.crossref.org/works/10.1175/wcas-d-12-00051.1
+Times the word "undecided" stands in the four descriptions and three final reports	1	whole words, capitals or not, in the seven texts together	the four award records
+Times the word "reject" stands in the four descriptions and three final reports	1	whole words, capitals or not, in the seven texts together	the four award records
+Times the word "conservative" stands in the four descriptions and three final reports	0	whole words, capitals or not, in the seven texts together	the four award records
+Times the word "republican" stands in the four descriptions and three final reports	0	whole words, capitals or not, in the seven texts together	the four award records
+Times the word "republicans" stands in the four descriptions and three final reports	0	whole words, capitals or not, in the seven texts together	the four award records

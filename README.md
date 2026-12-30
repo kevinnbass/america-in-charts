@@ -182,6 +182,22 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Biden's health department asked Americans about "vaccinated-only" sections
+
+![A sentence cut out of the poll form of June 2021, on whether it is fair for businesses or events to have special "vaccinated-only" sections. Beside it, $911 million obligated for the whole ad campaign. Below, the nine places where people might be required to be vaccinated, and the sentences of September 2021 on who is to blame, with two sentences from the other side.](figures/bidens_health_department_asked_americans_about_vaccinated_only_sections/CARD.png)
+
+The US health department's weekly COVID poll of June 2021 asked people if it is fair to have vaccinated-only sections, and in which of nine places, planes, restaurants and schools among them, people should have to be vaccinated. With the forms of July, August and September 2021 (private gatherings, The unvaccinated are to blame), all the lists word for word, and a count in all 266 documents of the file. Against it: asking isn't proposing, and the forms speak of rules that others had made; the other side was on the forms, too (None of the above, Getting vaccinated is a personal choice); the White House had ruled out a federal passport; no results; the $911 million was obligated for the whole ad campaign, the first order in August 2020.
+
+Folder: [figures/bidens_health_department_asked_americans_about_vaccinated_only_sections/](figures/bidens_health_department_asked_americans_about_vaccinated_only_sections/) · [LIMITS](figures/bidens_health_department_asked_americans_about_vaccinated_only_sections/LIMITS.md)
+
+#### $8.2 million to put climate change into your weather forecast
+
+![Panel 1, two passages cut out of the second grant: opportunities to help weathercasters who are still undecided reach a conclusion consistent with scientific consensus; and a conflict analysis and resolution process for those who reject it. Awarded: $8.2 million in four grants, 2009, 2010, 2014 and 2017. Below, why them: a well-respected source of scientific information; and what changed in them: substantial increases in science-based views. Panel 2, one dot a story: 69 climate stories on the air in 2014, 1,771 in 2018; 784 weathercasters in 2019, in 88% of TV markets. Panel 3, the university's test, 746 people: who liked the weathercaster moved toward the message, who didn't moved away, on all viewers together no effect; strongest among politically conservative viewers. Foot: the graphics were free, the plan was for interested weathercasters, and no limits on political activity were broken.](figures/the_government_awarded_8_2_million_to_put_climate_change_into_your_weather_forecast/CARD.png)
+
+The National Science Foundation awarded George Mason University $8,211,884 in four grants from 2009 to 2017 to get climate change into local TV weather and news. One grant wanted opportunities to help undecided weathercasters reach a conclusion consistent with scientific consensus and a conflict analysis and resolution process for those who rejected it. Climate stories by the weathercasters in the program went from 69 in 2014 to 1,771 in 2018. With every quotation, the four grants and the test on 746 viewers. Against it: the foundation's investigation found that no limits on political activity were broken; the test of 2013 had no effect on all viewers together, though later tests found one; the graphics were free and the plan was for interested weathercasters; the grants name no party; the fourth grant was for other journalists, too; the sum is awarded, not shown as paid.
+
+Folder: [figures/the_government_awarded_8_2_million_to_put_climate_change_into_your_weather_forecast/](figures/the_government_awarded_8_2_million_to_put_climate_change_into_your_weather_forecast/) · [LIMITS](figures/the_government_awarded_8_2_million_to_put_climate_change_into_your_weather_forecast/LIMITS.md)
+
 #### Facebook to the government, 2021: "Conservative Republicans – how to reach them"
 
 ![A passage cut out of page 154 of Facebook's notes of a call with the CDC. Facebook: Conservative Republicans – how to reach them. Would love to know if we're on the right track. The CDC: Absolutely think you are, you're asking the right questions. Below, the 51 pages of notes: 4 places name conservatives or Republicans, 0 name Democrats, liberals or progressives.](figures/facebook_to_the_cdc_conservative_republicans_how_to_reach_them/CARD.png)

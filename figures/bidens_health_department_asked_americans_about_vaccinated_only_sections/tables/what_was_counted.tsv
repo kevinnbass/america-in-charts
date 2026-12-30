@@ -1,0 +1,10 @@
+words	documents that have them	times	rule
+vaccinated-only	4	8	capital or small letters, also inside a longer word
+should be required to be fully vaccinated	3	3	capital or small letters, also inside a longer word
+private indoor and outdoor gatherings	2	4	capital or small letters, also inside a longer word
+to blame for where we are at	2	2	capital or small letters, also inside a longer word
+hard to empathize	2	4	capital or small letters, also inside a longer word
+personal choice	6	12	capital or small letters, also inside a longer word
+unconstitutional	4	8	capital or small letters, also inside a longer word
+COVID	260	8270	the same rule; a control that has to be found
+zebra crossing	0	0	the same rule; a control that must not be found

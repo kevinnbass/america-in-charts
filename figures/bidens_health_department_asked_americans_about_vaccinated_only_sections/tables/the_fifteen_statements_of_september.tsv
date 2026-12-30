@@ -1,0 +1,16 @@
+number	exact words	address
+1	At this point, I find it hard to empathize with unvaccinated people. [Show if beh1_cet_r = 1 or 2]	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+2	The unvaccinated are to blame for where we are at in the pandemic right now.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+3	Getting vaccinated is a personal choice.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+4	At this point, preventing serious illness or death is the main goal of getting vaccinated.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+5	I am worried about getting COVID-19.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+6	At this point, I do not see a “return to normal” happening any time soon.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+7	Unvaccinated people are the reason there are now more dangerous COVID-19 variants.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+8	I would prefer to take my chances getting COVID-19 than take my chances with the COVID-19 vaccines. [Show if beh1_cet_r = 0 or -99]	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+9	Because of breakthrough infections, it is not worth getting a COVID-19 vaccine.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+10	Because of all the COVID-19 variants, it is not worth getting a COVID-19 vaccine.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+11	I am sick of being told I should get vaccinated. [Show if beh1_cet_r = 0 or -99]	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+12	Unvaccinated people are putting young children and immunocompromised people at risk.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+13	Because we now have lots of treatments for COVID-19 it is not worth getting a COVID-19 vaccine.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+14	I regret getting a COVID-19 vaccine. [Show if beh1_cet_r = 1 or 2]	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501
+15	Unvaccinated people are putting an unnecessary strain on our medical system.	https://www.reginfo.gov/public/do/DownloadDocument?objectID=132641501

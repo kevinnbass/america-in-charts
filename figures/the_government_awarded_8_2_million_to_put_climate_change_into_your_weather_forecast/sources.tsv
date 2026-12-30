@@ -1,0 +1,13 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	6addc3fd5287ca13794319e33b0943c94094aad5fee62905422248db801230c3
+Table, the four grants	tables/the_four_grants.tsv	the_four_grants.tsv	2026-12-30	98e365dbb69de749503629404b89084f27598e3781574530dcbe2138abe30215
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	b5fb2a4d8863c3ae9623799c7e0c4a6d85982f83da4f5df2a90b79941f8c9647
+National Science Foundation, award 0917566	https://api.nsf.gov/services/v1/awards/0917566.json	nsf_award_0917566.json	2026-12-30	ae518f993c0cba0d0bd4fedac086f50b3c38dc36bfe1326d062c0391507c9b47
+National Science Foundation, award 1043235	https://api.nsf.gov/services/v1/awards/1043235.json	nsf_award_1043235.json	2026-12-30	8b29d935d4348fd6d67324a7f7ecc569eca338a94e147f33a110d5a1966048f3
+National Science Foundation, award 1422431	https://api.nsf.gov/services/v1/awards/1422431.json	nsf_award_1422431.json	2026-12-30	ee65a4200e00b400fc575e6880c98aed579432ff07e7738366cd76a01a79cb56
+National Science Foundation, award 1713450	https://api.nsf.gov/services/v1/awards/1713450.json	nsf_award_1713450.json	2026-12-30	bdcce0d2109724966ca148424dd81d93b9f1c7d3c7d8127651e2d1fc38a0f439
+If They Like You, They Learn from You, Weather, Climate, and Society, summary	https://api.crossref.org/works/10.1175/wcas-d-12-00051.1	crossref_if_they_like_you.json	2026-12-30	61f7ca05807f748a67a4f34f9875a052be586eb1e01b25c4c6924aae2cef4881
+Localized Climate Reporting by TV Weathercasters ..., Bulletin of the American Meteorological Society, summary	https://api.crossref.org/works/10.1175/bams-d-19-0079.1	crossref_feygina2020.json	2026-12-30	44feca844e33009cdbf72a727ba07848c0d292813d89f028ca1c0a16cf8ef89b
+Letter to the inspector general of the National Science Foundation	https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-paul-lankford-and-inhofe-call-for-investigation-at-the-national-science-foundation	cruz_2018_letter.html	2026-12-30	fa8fbf655505b04c778552e3d5988e6a373cf8c29fb8d98f564c42d19d70854f
+GOP Senators Tried to Squash Climate Training for Meteorologists	https://www.ourdailyplanet.com/story/gop-senators-tried-to-squash-climate-training-for-meteorologists/	ourdailyplanet_2019.html	2026-12-30	2bcbb41e1c3de7da8e21b42286e81e1c3cb23f4fa5b09c2f244b2d6d4d9c9852
+Award page 1043235, opened in a browser	https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1043235	award_page_1043235_live.txt	2026-12-30	3d50cad086b33285fdeffabac54b7c143321de67f4bb20ee4050c0e658a1d20c
