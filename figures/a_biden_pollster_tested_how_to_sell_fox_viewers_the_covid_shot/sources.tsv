@@ -1,0 +1,9 @@
+paper	address	file	day	sha256
+Table, messages and groups	tables/messages_and_groups.tsv	messages_and_groups.tsv	2026-12-30	7176d304461917ce75c232bfb125cb93e775a0e63ca0dff95bffce07f9a0c3e9
+Table, payments 39	tables/payments_39.tsv	payments_39.tsv	2026-12-30	dbe41bd323b15fd8d6f8745ef6b93236dae468cf5ed7f1094236604b07a203e1
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	9cbd9690bd26c3bb8827279d84b0a1181825b27a918f65a74e2e6bda2608a0db
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	c8b89e58ae3340fc4e984e50a4f6279be612244b4d156450ac4362a883d84163
+Civis Analytics, press release, 2021-05-11	https://www.prnewswire.com/news-releases/new-civis-analytics-research-identifies-most-persuasive-covid-19-vaccine-messaging-for-uncertain-americans-301288990.html	civis_prn_spring.html	2026-12-30	09039fe6c03f51f6791a588cb5921ceb2ac7a1099e13ca1dc5d51f204bb9fb53
+Made to Save, a campaign of Civic Nation, impact report, PDF page 45, 2022-05	https://madetosave.org/wp-content/uploads/2022/05/Made-to-Save_Impact_Report_FINAL.pdf	madetosave_impact.pdf	2026-12-30	0e128f3e24f728b526772fc48defdb3390201c5551235b2e4cd9d782633f1d3b
+Joe Biden, remarks, official text, DCPD-202100725, 2021-09-09	https://www.govinfo.gov/content/pkg/DCPD-202100725/html/DCPD-202100725.htm	dcpd_202100725.html	2026-12-30	bc6edae06e20e55a0f09694f73c881b36e47f72f2706583bfeb4e86ce2163f66
+Biden for President, reports to the Federal Election Commission, the 39 payments to Civis Analytics; the address is the report with the largest ones	https://docquery.fec.gov/cgi-bin/forms/C00703975/1481223/	fec_biden_for_president_to_civis_2019_2020.tsv	2026-12-30	a973f74486228552646b1593bc2758f3edfd476e43df3820cd448c5d73ba53a7

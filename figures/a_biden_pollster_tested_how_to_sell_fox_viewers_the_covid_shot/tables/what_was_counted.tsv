@@ -1,0 +1,14 @@
+what	count	rule
+payments of the campaign to the firm	39	Biden for President to Civis Analytics, June 14, 2019 to Dec. 31, 2020, each transaction number once
+dollars	2241360	sum of the 39 payments
+dollars for polling	1916000	sum of the payments with the purpose POLLING
+payments for polling	14	the same rows
+messages tested	6	the six names in the release
+groups with a plus number	13	each group in the two "especially effective" lines; the averages for everybody are left out
+"Republicans"	2	counted in the press release from its first line to "SOURCE", footnote included
+"Fox News"	1	counted in the press release from its first line to "SOURCE", footnote included
+"MSNBC"	1	counted in the press release from its first line to "SOURCE", footnote included
+"Democrats"	0	counted in the press release from its first line to "SOURCE", footnote included
+"White House"	0	counted in the press release from its first line to "SOURCE", footnote included
+"Biden"	0	counted in the press release from its first line to "SOURCE", footnote included
+days from the release to the remarks	121	May 11 to Sept. 9, 2021

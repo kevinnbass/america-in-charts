@@ -182,6 +182,46 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### One fund paid 88% of the bill for "Evangelicals for Harris"
+
+![Three lines of the Good Neighbor Fund's tax return, with the name Evangelicals for a Better Future, the sum 2015000 and the purpose POLITICAL marked. Below, a bar: $1,960,000 of the PAC's $2,214,383 of 2024 came from the fund. A time line has the fund's four gifts and the PAC's four payments for Harris ads. A list has the fund's eight gifts, with the PAC on top. Two tax returns name Liz Jaff. The last panel is a passage from a charity's meeting notes on mobilizing evangelicals.](figures/one_fund_paid_88_percent_of_the_bill_for_evangelicals_for_harris/CARD.png)
+
+The PAC behind Evangelicals for Harris raised $2,214,383 in 2024, and $1,960,000 of it (88.5%) came from the Good Neighbor Fund, whose president was also president of Americans for Contraception. With the days of the gifts and the ads, all eight gifts of the fund, and who gave to it. Against it: a Baptist minister founded the campaign, and evangelical leaders supported it; the founder said that the money came from a mix of Christians and others; the $350,000 of Coefficient Giving's political arm came in 2025 and was for foreign aid; the idea of mobilizing evangelicals came from a guest of a meeting years earlier, and no document joins it to the campaign.
+
+Folder: [figures/one_fund_paid_88_percent_of_the_bill_for_evangelicals_for_harris/](figures/one_fund_paid_88_percent_of_the_bill_for_evangelicals_for_harris/) · [LIMITS](figures/one_fund_paid_88_percent_of_the_bill_for_evangelicals_for_harris/LIMITS.md)
+
+#### A Biden pollster tested how to sell Fox viewers the COVID shot
+
+![A Biden pollster tested how to sell Fox viewers the COVID shot. Panel 1, press release of Civis Analytics, May 2021: "Personal Decision" positioned vaccination as a person's individual choice, and it was especially effective with Republicans (+6 points) and people that watch Fox News (+8 points). Beside it: $2,241,360 from Joe Biden's campaign to the firm by the end of 2020, $1,916,000 of it for polling. Panel 2, bars for every group: "Personal Decision" and "Getting Back to Normal" (MSNBC +7); three messages were "ineffective", one was most likely to backfire. Panel 3, Joe Biden in September 2021: "This is not about freedom or personal choice". 17 million health care workers and all federal employees of the executive branch would have to get the shot; companies with 100 or more workers would have to demand the shot or a weekly test.](figures/a_biden_pollster_tested_how_to_sell_fox_viewers_the_covid_shot/CARD.png)
+
+Civis Analytics, which had been paid $2,241,360 by Joe Biden's campaign, tested six messages for the COVID shot on 4,215 Americans in spring 2021. Personal Decision, the shot as a person's individual choice, added 8 points among people who watch Fox News and 6 among Republicans. Four months later Biden said: This is not about freedom or personal choice. With the cut-out passages, every group with its number, all 39 payments and every quotation. Against it: Republicans were one of six groups; the firm's release doesn't mention the White House; workers in companies could be tested every week instead; MSNBC viewers were looked at as well; the points are about what people said, and the Delta variant came in between.
+
+Folder: [figures/a_biden_pollster_tested_how_to_sell_fox_viewers_the_covid_shot/](figures/a_biden_pollster_tested_how_to_sell_fox_viewers_the_covid_shot/) · [LIMITS](figures/a_biden_pollster_tested_how_to_sell_fox_viewers_the_covid_shot/LIMITS.md)
+
+#### The group behind Republican Voters Against Trump paid Biden's ad agency
+
+![The payment of $896,146 for advertising, cut out of the tax return of Defending Democracy Together for 2021, with the names that the group works under; a trade publication that calls Bully Pulpit Interactive Biden's ad agency; and the five highest-paid contractors of the group in 2021 and 2023.](figures/the_group_behind_republican_voters_against_trump_paid_bidens_ad_agency/CARD.png)
+
+Defending Democracy Together, Bill Kristol's group, which also works as Republican Voters Against Trump, paid Bully Pulpit Interactive $896,146 for advertising in 2021. AdExchanger calls that agency Biden's ad agency, and Biden's campaign paid it $41.4 million in 2020. With the payment cut out of the tax return, 33 payments of the campaign, and the group's five highest-paid contractors in 2021 and 2023, Fox News among them. Against it: the people behind the group come from the right and say so; the return doesn't say which ads the agency worked on; an agency takes many customers; the payment came after the election.
+
+Folder: [figures/the_group_behind_republican_voters_against_trump_paid_bidens_ad_agency/](figures/the_group_behind_republican_voters_against_trump_paid_bidens_ad_agency/) · [LIMITS](figures/the_group_behind_republican_voters_against_trump_paid_bidens_ad_agency/LIMITS.md)
+
+#### A PAC that backs Democrats funded the fight against Idaho's conservatives
+
+![A group called Defend and Protect Idaho says on its home page that it is dedicated to combating political extremism in Idaho. Its largest donation: $350,000 from Way Back PAC in Wyoming. Below, 13 bars: the group spent $482,554 against 13 Republicans, from $97,875 against Dan Foreman to $2,974 against Karey Hanks. Seven lost. Then the PAC's checks to candidates for Congress: 15 Democrats, 4 independents, no Republican. Its biggest giver: Western Futures Fund, $2,200,000. That fund got $2,750,000 in 2024 from the Sixteen Thirty Fund. At the foot: groups from other states spent money for the conservatives, too, and 45% of the group's money came from Idaho.](figures/a_pac_that_backs_democrats_funded_the_fight_against_idahos_conservatives/CARD.png)
+
+Way Back PAC, which gave to 15 Democrats, 4 independents and no Republican running for Congress, gave $350,000 to Defend and Protect Idaho, the largest donation the group got. The group spent $482,554 against 13 candidates in the Republican primary of May 19, 2026, for Idaho's legislature; seven lost. With every candidate, the votes, the 19 receivers and the PAC's largest giver. Against it: groups from other states spent more than $1 million for the conservatives; 45% of the group's money came from Idaho; no document shows that one gift paid for the next; the three biggest targets won.
+
+Folder: [figures/a_pac_that_backs_democrats_funded_the_fight_against_idahos_conservatives/](figures/a_pac_that_backs_democrats_funded_the_fight_against_idahos_conservatives/) · [LIMITS](figures/a_pac_that_backs_democrats_funded_the_fight_against_idahos_conservatives/LIMITS.md)
+
+#### Climate movie nights to "hold Republican representatives accountable"
+
+![The card. Largest: the marked sentence of the film company's head of campaigns on holding Republican representatives accountable. Below: 9 state house districts, over 30 events in a year, 8 Republican legislators came, over $2 million for the film's campaign in all places. Then the case study's list of five lawmakers with "a Republican" marked five times, how it kept score, the vote of one lawmaker, and "direct pressure on specific legislators".](figures/climate_movie_nights_to_hold_republican_representatives_accountable/CARD.png)
+
+The film company Exposure Labs took Chasing Coral to nine state house districts in South Carolina, over 30 events in a year; its head of campaigns wrote that it was able to hold Republican representatives accountable, and the case study names five lawmakers, all Republicans, with every quotation, the votes and a word count. Against it: nobody voted against the 2019 act and Republicans sponsored it; the $2 million is the budget of the whole campaign, not of South Carolina; it was all in the open; only the filmmakers' side credits the tour; a local group led the work, and other films were shown, too.
+
+Folder: [figures/climate_movie_nights_to_hold_republican_representatives_accountable/](figures/climate_movie_nights_to_hold_republican_representatives_accountable/) · [LIMITS](figures/climate_movie_nights_to_hold_republican_representatives_accountable/LIMITS.md)
+
 #### How schools get a "conservative, tax-sensitive" town to vote yes
 
 ![Sentences cut out of a consultant's web page, side by side. Fallbrook, $76 million in school bonds: predominantly conservative, tax-sensitive community; without increasing the existing tax rate. Hemet, $225 million: conservative-leaning, tax-sensitive community; without raising local tax rates. Below, Fallbrook in time: the old school tax ends in 2030, the new bonds run until 2063. Then Hemet's ballot: a court had No-Tax-Rate-Increase replaced with Rate-Extension. At the foot, the dissenting judge: Measure I does not raise tax rates.](figures/how_schools_get_a_conservative_tax_sensitive_town_to_vote_yes/CARD.png)
