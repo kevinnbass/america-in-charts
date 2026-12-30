@@ -89,7 +89,7 @@ def draw():
     t(x2, y+274, f'${bern/100:,.0f}', 170, 700, RUST, serif=True, width=w2)
     t(x2, y+362, 'Sanders’s two campaigns for president', 54, 600, width=w2)
     t(x2, y+430, 'for the elections of 2016 and 2020', 50, 500, SEC)
-    t(x2, y+556, f'All {len(C)} payers in federal reports, 2015 to spring 2026', 54, 700, width=w2)
+    t(x2, y+556, f'All {len(C)} payers in federal reports, 2015 to 2025', 54, 700, width=w2)
     yy = y+646
     for lab, key in (('Democratic', 'Democratic'), ('No party given', 'none given'), ('Independent', 'independent'), ('Republican', 'Republican')):
         n = sum(r['party in the FEC file'] == key for r in C)

@@ -54,7 +54,7 @@ The guide says that a third of the answers was kept back to test each score. The
 
 ## Who paid the firm
 
-42 federal campaigns and committees reported payments to Haystaq, in the Federal Election Commission's files from the 2016 election cycle to spring 2026: 31 are registered as Democratic, 1 as independent (Sanders's Senate campaign), 10 have no party in the file, and none is registered as Republican. The eight that paid the most:
+42 federal campaigns and committees reported payments to Haystaq, in the Federal Election Commission's files, for the years 2015 to 2025: 31 are registered as Democratic, 1 as independent (Sanders's Senate campaign), 10 have no party in the file, and none is registered as Republican. The eight that paid the most:
 
 | Committee | Party in the file | Payments | Dollars |
 | --- | --- | ---: | ---: |
