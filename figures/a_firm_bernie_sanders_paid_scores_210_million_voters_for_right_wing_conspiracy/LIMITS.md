@@ -14,6 +14,6 @@
 
 **What "possible", "aw" and "q" stand for.** The guide prints the inside name without explaining it.
 
-**All payers up to today.** The count of 42 ends with the payments of 2025. In 2026 ten more committees that aren't among the 42 reported paying Haystaq, in the Commission's file of December 27, 2026. Seven of them are registered as Democratic, one as independent, two have no party in the file, and none is registered as Republican.
+**All payers up to today.** The count of 42 comes from the reports on operating expenses and ends with the payments of 2025. Two more groups, VoteVets and Grassroots North Shore, name Haystaq in their reports on independent spending. In 2026 ten more committees that aren't among the 42 reported paying Haystaq, in the Commission's file of December 27, 2026. Seven of them are registered as Democratic, one as independent, two have no party in the file, and none is registered as Republican.
 
 **More than the chart prints.** The ten numbers of the test are whole numbers on a picture on page 76, without the number of people behind them.

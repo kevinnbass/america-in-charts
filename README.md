@@ -182,6 +182,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### El Salvador's murder rate fell from the highest in the world to below America's in eight years
+
+![Murders a year for every 100,000 people in El Salvador and America, 1994 to 2024. El Salvador stands at 108 in 2015, the highest in the world, and at 5.1 in 2023, below America's 5.8.](figures/el_salvadors_murder_rate_fell_from_highest_in_the_world_to_below_americas/CARD.png)
+
+In 2015 El Salvador had 107.6 murders for every 100,000 people, the highest rate of the 134 countries and territories with a UN figure and 22 times America's. In 2023 it had 5.1 and America 5.8. Both countries year by year from 1994 to 2024. Against it: 88% of the fall was done before the mass arrests of 2022, and the numbers don't say what caused it.
+
+Folder: [figures/el_salvadors_murder_rate_fell_from_highest_in_the_world_to_below_americas/](figures/el_salvadors_murder_rate_fell_from_highest_in_the_world_to_below_americas/) · [LIMITS](figures/el_salvadors_murder_rate_fell_from_highest_in_the_world_to_below_americas/LIMITS.md)
+
 #### In 1923 half of new prisoners had already been locked up before
 
 ![Percent of prisoners locked up before, 20 official counts from 1923 to 2016. 1923: 50.5 percent. Lowest 43 percent in 1927, highest 79 percent in 2016, when the questions were new](figures/in_1923_half_of_new_prisoners_had_already_been_locked_up_before/CARD.png)

@@ -89,7 +89,7 @@ def draw():
     t(x2, y+274, f'${bern/100:,.0f}', 170, 700, RUST, serif=True, width=w2)
     t(x2, y+362, 'Sanders’s two campaigns for president', 54, 600, width=w2)
     t(x2, y+430, 'for the elections of 2016 and 2020', 50, 500, SEC)
-    t(x2, y+556, f'All {len(C)} payers in federal reports, 2015 to 2025', 54, 700, width=w2)
+    t(x2, y+556, f'{len(C)} payers by party, 2015 to 2025', 54, 700, width=w2)
     yy = y+646
     for lab, key in (('Democratic', 'Democratic'), ('No party given', 'none given'), ('Independent', 'independent'), ('Republican', 'Republican')):
         n = sum(r['party in the FEC file'] == key for r in C)
@@ -98,7 +98,7 @@ def draw():
             d.rectangle((x2+440, yy-46, x2+440+n*26, yy+6), fill=MUTE)
         t(x2+440+n*26+(24 if n else 0), yy, str(n), 60, 750)
         yy += 92
-    t(x2, base+128, 'By party. The independent is Sanders’s Senate campaign.', 48, 500, SEC, width=w2)
+    t(x2, base+128, 'From spending reports. The independent: Sanders’s Senate campaign.', 48, 500, SEC, width=w2)
     y = base+180
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, col in (

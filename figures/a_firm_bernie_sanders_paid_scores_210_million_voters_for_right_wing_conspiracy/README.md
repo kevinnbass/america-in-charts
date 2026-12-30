@@ -69,7 +69,7 @@ The guide says that a third of the answers was kept back to test each score. The
 | NINA TURNER FOR US | Democratic | 9 | $59,335.10 |
 | NEED TO IMPEACH | none given | 2 | $48,414.31 |
 
-[All 42, with their sums](tables/all_42_payers.tsv). [The payments at the Federal Election Commission](https://www.fec.gov/data/disbursements/?data_type=processed&recipient_name=haystaq).
+[The 42, with their sums](tables/all_42_payers.tsv). They come from the reports on operating expenses. Two more groups name Haystaq in their reports on independent spending: VoteVets, $3,681.26 in December 2020, and Grassroots North Shore, $206.11 in August and September 2024 ([the reports](https://www.fec.gov/data/independent-expenditures/?data_type=processed&payee_name=haystaq)). Neither has a party in the file. [The payments at the Federal Election Commission](https://www.fec.gov/data/disbursements/?data_type=processed&recipient_name=haystaq).
 
 ## What was counted
 

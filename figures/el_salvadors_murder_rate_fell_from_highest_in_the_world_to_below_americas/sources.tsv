@@ -1,0 +1,6 @@
+file	address	day	sha256
+proof/unodc_rates.csv	https://data.unodc.org/datareport/hom-victim?submitted=1&indicator%5B0%5D=Victims%20of%20intentional%20homicide&dimension%5B0%5D=Total&age%5B0%5D=Total&sex%5B0%5D=Total&unitofmeasurement%5B0%5D=Rate%20per%20100%2C000%20population&year_start=2003&year_end=2024&limit=100&download=csv	2026-12-30	0ba51b872a7aadfb77f0e65e9c4013cc3ed50ad961087701208a7df6ce16d0e8
+proof/unodc_counts.csv	https://data.unodc.org/datareport/hom-victim?submitted=1&indicator%5B0%5D=Victims%20of%20intentional%20homicide&dimension%5B0%5D=Total&age%5B0%5D=Total&sex%5B0%5D=Total&unitofmeasurement%5B0%5D=Counts&year_start=2003&year_end=2024&limit=100&download=csv	2026-12-30	50591d25897036568d2a6e12da495686a787003fe8c5018b0bf25c57d86f52d4
+proof/wb_homicide_4.json	https://api.worldbank.org/v2/country/SLV;USA;HND;GTM/indicator/VC.IHR.PSRC.P5?format=json&per_page=500	2026-12-30	6104aafef2fed6b1ce54a7f45ad8deacaf900fabbe649d5fbfb061cf0352bcad
+proof/wb_homicide_all.json	https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.P5?format=json&per_page=20000	2026-12-30	65f757ce4759ef19909ab3a88cb04748995f74a6b9df625581f0590a612977f8
+proof/wb_pop.json	https://api.worldbank.org/v2/country/SLV;USA/indicator/SP.POP.TOTL?format=json&per_page=200	2026-12-30	2e59bdd77287485b4d11f1e0d19b4cc854baa7edb0cd254a4a9a82e58497ef19
