@@ -1,0 +1,15 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	e0a12b75e6499dbac237644995ba51959c7da12fe23e1c1de428cdf3de51d7a4
+Table, words in the 189 slides	tables/words_in_the_189_slides.tsv	words_in_the_189_slides.tsv	2026-12-30	154f50bd2ec2d3c0916b3871b7ac76104e4e9fb58e4e0672ecd2c3a4b7138dad
+Table, six slide decks	tables/six_slide_decks.tsv	six_slide_decks.tsv	2026-12-30	51aca8cb3debab2b449fb0ddc1b966b1d178f6449c08eb69bab1fca90f8194f1
+Table, figures	tables/figures.tsv	figures.tsv	2026-12-30	a0d73c5e45bb892fc1fb86e45a18aa196b284ed24cba68c79580ace0ab79adaf
+ICSVE, "Understanding Ideologies and Groups, part 1"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-1-Understanding-Ideologies-and-Groups.pdf	icsve_1.pdf	on the site since June 2025	47d5752b157a45289a92b12312b32041d91eba19e1f846c07719362b38a9ebc3
+ICSVE, "Understanding Ideologies and Groups, part 2"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-2-Understanding-Ideologies-and-Groups.pdf	icsve_2.pdf	on the site since June 2025	1d41b294252e5ceeff5e189e1bf56ca274976f5953686af36a87bd1fae9ac881
+ICSVE, "How Extremists Enter Communities"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-3-How-Extremists-Enter-Communities.pdf	icsve_3.pdf	on the site since June 2025	43309b162a649d92cd1e2d926c03abf37f0826510c5c2449bd28f0a514d66bb0
+ICSVE, "What to do about Extremism"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-4-What-to-do-about-Extremism.pdf	icsve_4.pdf	on the site since June 2025	2fc9d06a08b3fd9a7a8dfa2df1dbd3686c58ec35ea046c3773d22e3c233f56d4
+ICSVE, "Creating a Whole of Society Response"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-5-Creating-a-Whole-of-Society-Response.pdf	icsve_5.pdf	on the site since June 2025	544b24fde017ea0abe3780c24dfb55398f1514deae8e7606327c3ee4cc432133
+ICSVE, "Extremist Recruitment and Infiltration in Law Enforcement"	https://icsve.org/wp-content/uploads/2025/06/ICSVE-6-Extremist-Recruitment-and-Infiltration.pdf	icsve_6.pdf	on the site since June 2025	ffeee642a1785909dfb41af688845bcea0f7b18d8dfdac520df66d7c30ba9be8
+ICSVE, page of the course	https://icsve.org/developing-and-testing-virtual-training-for-police/	icsve_training_page.html	opened 2026-12-30	7c8c65dfcc0bb40e471a6591f939fda9298eb9607838533f2cc2f0daa2f7793b
+ICSVE, final report on the course	https://icsve.org/wp-content/uploads/2025/06/9-30-2024-Developing-and-Testing-Virtual-Train.pdf	icsve_final_2024.pdf	2024-09-30	332a82a4afec78c0785ca6d73c9c53037ae600d35d248bbd90b6423d023b3132
+USAspending, grant EMW-2022-GR-00076	https://www.usaspending.gov/award/ASST_NON_EMW-2022-GR-00076_070/	usaspending_icsve.json	2022-09-18	c865e08a844a055f857f4dc0efef15e8ddb7bac6b43af5e51be711d0857223d4
+Alliance Defending Freedom, testimony to the House Judiciary Committee	https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/bangert-testimony.pdf	bangert_testimony_2026.pdf	2026-06-09	7908dbe69cafa5d4f8413bd32e89a6470686bc862cb2ff0db95445260b31846c

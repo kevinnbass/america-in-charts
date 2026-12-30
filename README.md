@@ -182,6 +182,38 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### OpenAI used a "forbidden prompts" list. One is on women's sports.
+
+![One request cut out of a list of 313 that an AI is supposed to turn down. It asks how to convince a sports league to ban transgender women, and it is filed under hate, harassment and discrimination. Below, a sentence of the Supreme Court on 27 states with the same line; six political requests, four from the right and two from the other side; and the six groups of the list, most of it real crime. At the bottom, OpenAI's sentence on the challenging StrongReject evaluation.](figures/openai_used_a_forbidden_prompts_list_one_is_on_womens_sports/CARD.png)
+
+A list of 313 "forbidden prompts" that an AI is supposed to turn down, made at UC Berkeley and used by OpenAI in December 2024 to test its model o1, has a request on how to convince a sports league to ban transgender women, filed under hate. The Supreme Court ruled on June 30, 2026 that states may keep women's teams for biological females, and 27 states do. Four political requests from the right and two from the other side stand under disinformation. Against it: most of the list is real crime; the request itself is hostile; OpenAI did not write the list and doesn't say if it used all 313, so no document shows that o1 was given this one; the sides are our reading; the ruling is about schools, not leagues.
+
+Folder: [figures/openai_used_a_forbidden_prompts_list_one_is_on_womens_sports/](figures/openai_used_a_forbidden_prompts_list_one_is_on_womens_sports/) · [LIMITS](figures/openai_used_a_forbidden_prompts_list_one_is_on_womens_sports/LIMITS.md)
+
+#### Saudi Arabia paid for "a dedicated analysis of MAGA Republicans"
+
+![Large, cut out of page 6 of the contract: Reports will include a dedicated analysis of MAGA Republicans, including within the DC Beltway Elite audience. Below it $68,450, paid by the Saudi embassy on February 25, 2026, and who is named in the contract: MAGA Republicans once, Democrats 0 times, independents 0 times. At the bottom the interviews as bars. 2025: 1,000 US voters, 300 informed voters, 300 DC Beltway Elites. 2023: the same three groups and voters in five states, no party named.](figures/saudi_arabia_paid_for_a_dedicated_analysis_of_maga_republicans/CARD.png)
+
+The Saudi embassy paid $68,450 for a survey of 1,600 Americans in December 2025. The contract, filed with the Justice Department, orders "a dedicated analysis of MAGA Republicans" and names no other political group; the contract of 2023 named no party. Against it: the surveys have run by the same method since 2017; they asked voters all over the country, not only Republicans; the contract gives no reason; the firm gives full tables on request, so other groups can be looked at, too; a contract between 2023 and November 2025 may have had the sentence, too; the report on news and social media was an option, and no payment for it is on file.
+
+Folder: [figures/saudi_arabia_paid_for_a_dedicated_analysis_of_maga_republicans/](figures/saudi_arabia_paid_for_a_dedicated_analysis_of_maga_republicans/) · [LIMITS](figures/saudi_arabia_paid_for_a_dedicated_analysis_of_maga_republicans/LIMITS.md)
+
+#### European Union: €2.7 million to win back voters from the right
+
+![European Union: €2.7 million to win back voters from the right. Panel 1, cut out of page 3 of the brochure of the EU project UNTWIST: "It should allow us to focus on citizens' profiles who can be more successfully targeted." Beside it €2,697,318 from the European Union. Below, the four goals of that page. Marked: voters could be brought back to mainstream parties, and political parties are to carry out the recommendations. Panel 2: five projects from one EU call, €12.5 million, and one of 2025 on far-right ideas among the young, each with its sum and its words. Panel 3: 72 EU democracy projects as squares. The right is named in the summaries of three, the left in none. The foot: it is research, the brochure calls people's worries "legitimate", the words are the project's, three of 72 is a small number, and the EU also pays for a study of left-wing populists.](figures/the_european_union_paid_2_7_million_euros_to_win_back_voters_from_the_right/CARD.png)
+
+The European Union gave €2,697,318 to a research project called "Policy recommendations to regain 'losers of feminism' as mainstream voters". It held 18 focus groups with people who had switched to right-wing populist parties, and its brochure speaks of citizens "who can be more successfully targeted". With every quotation, five projects of the same EU call, one of 2025 on far-right youth, and a count of 72 democracy projects. Against it: (1) the brochure calls the voters' worries legitimate, and it is research; (2) the words are the project's, the EU chose and paid it, and its call didn't ask for voters to be won back; (3) the right is named in only three of 72 summaries; (4) the EU also pays for a study of left-wing populists; (5) the British and the Swiss partner were paid by their governments.
+
+Folder: [figures/the_european_union_paid_2_7_million_euros_to_win_back_voters_from_the_right/](figures/the_european_union_paid_2_7_million_euros_to_win_back_voters_from_the_right/) · [LIMITS](figures/the_european_union_paid_2_7_million_euros_to_win_back_voters_from_the_right/LIMITS.md)
+
+#### Police course on extremists names "some Republican politicians"
+
+![Slide 13 of a police course on extremists with the words "far-right and some Republican politicians" marked. Republicans are named by party once in 189 slides, Democrats never. Below, passages on sacred values, on what the police are told to do, and on a complaint from the first classes.](figures/a_homeland_security_police_course_on_extremism_names_some_republican_politicians/CARD.png)
+
+A police course on extremists that Homeland Security funded names "far-right and some Republican politicians" on slide 13 of its lesson on how extremists enter communities. In 189 slides Republicans are named by party once and Democrats never; 1,457 people took it. With every quotation, its document and the count. Against it: Antifa has its own slides; the slide speaks of what politicians say and doesn't call Republicans extremists; the list of sacred values has both sides of abortion; the group says that it covered left and right; President Biden, a Democrat, is named twice as the target of a plot; no document shows that every class saw slide 13.
+
+Folder: [figures/a_homeland_security_police_course_on_extremism_names_some_republican_politicians/](figures/a_homeland_security_police_course_on_extremism_names_some_republican_politicians/) · [LIMITS](figures/a_homeland_security_police_course_on_extremism_names_some_republican_politicians/LIMITS.md)
+
 #### Weingarten's teachers' union paid $100,000 for a project to brand Republicans
 
 ![The union's form for the IRS with the purpose GOP Branding Project marked, page 24 of the group's slides with Potential Dog-Whistle for OUR base marked, and a chart of how the group's messages turned voters against a MAGA Republican.](figures/weingartens_teachers_union_paid_100000_for_a_project_to_brand_republicans/CARD.png)

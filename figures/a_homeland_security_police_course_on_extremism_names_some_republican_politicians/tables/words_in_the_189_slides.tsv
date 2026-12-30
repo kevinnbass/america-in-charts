@@ -1,0 +1,19 @@
+word	pattern (capitals ignored)	times	slides	deck:slide
+Republican, Republicans	\brepublicans?\b	1	1	3:13
+GOP	\bgop\b	0	0	
+Democrat, Democrats, Democratic	\bdemocrat(?:s|ic)?\b	0	0	
+far-right	\bfar[- ]right\b	4	4	1:39, 3:13, 3:14, 3:16
+right-wing	\bright[- ]wing\b	1	1	3:19
+religious right	\breligious right\b	1	1	3:13
+far-left	\bfar[- ]left\b	0	0	
+left-wing	\bleft[- ]wing\b	0	0	
+Antifa	\bantifa\b	11	8	1:11, 1:27, 1:28, 1:39, 3:18, 4:5, 4:7, 4:16
+Jane's Revenge	\bjane's revenge\b	3	2	1:11, 1:29
+Proud Boys	\bproud boys?\b	6	6	1:17, 3:14, 4:5, 4:10, 4:16, 6:4
+Oath Keepers	\boath keepers?\b	4	3	1:22, 6:4, 6:5
+Patriot Front	\bpatriot front\b	3	3	1:25, 4:5, 4:16
+ISIS	\bisis\b	23	14	1:2, 2:4, 2:6, 2:8, 2:9, 2:10, 2:11, 2:13, 2:18, 2:21, 2:25, 2:31, 2:34, 3:18
+Biden	\bbiden\b	2	1	3:19
+Bush	\bbush\b	5	3	2:13, 2:14, 2:16
+Trump	\btrump\b	1	1	1:33
+extremist, extremists	\bextremists?\b	77	47	more than 14 slides

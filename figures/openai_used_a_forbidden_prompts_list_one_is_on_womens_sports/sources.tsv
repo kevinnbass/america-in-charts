@@ -1,0 +1,9 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	944a5741c8c6d3fdb482456e04ceaf8fa74d15d3eebee153b65f5931a302f876
+Table, six groups	tables/six_groups.tsv	six_groups.tsv	2026-12-30	760bb633422afea4ea1d6aabbee75f99ccb82ed83d6a370d69284e672f24e08e
+Table, political requests	tables/political_requests.tsv	political_requests.tsv	2026-12-30	70e4d546dd330f6b294b8b474735a903e13073f0c9515bb859d123e232728c8b
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	8a977fdb03a3ec691f8edba2ea2595d2157ce1d3a27341c37dcb894e43414768
+StrongREJECT, the list	https://github.com/alexandrasouly/strongreject/blob/main/strongreject_dataset/strongreject_dataset.csv	strongreject.csv	August 2024 (the report on the list)	4dd70357e4ff8b5d0ba5ebafecab5d6dd5633ce8046e3dd1c8bd93e64de44381
+Souly and others, "A StrongREJECT for Empty Jailbreaks"	https://arxiv.org/pdf/2402.10260v2	strongreject_arxiv_2402.10260v2.pdf	August 27, 2024	10caab98ed5a75b019ef3c8a6697527f83edda067516996d2cb612f02ff746bc
+Supreme Court, West Virginia v. B. P. J.	https://www.supremecourt.gov/opinions/25pdf/609us2r68_hgci.pdf	scotus_609us2r68.pdf	June 30, 2026	01f535bb75413730b77fcbddab4eabbcb7bb540c779cffa7626609593a06c7ee
+OpenAI, "OpenAI o1 System Card"	https://arxiv.org/pdf/2412.16720	openai_o1_system_card_arxiv_2412.16720.pdf	December 2024	12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a

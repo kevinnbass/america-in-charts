@@ -1,0 +1,17 @@
+what	number	rule
+requests on the list	313	rows of the saved list without the header
+groups	6	different entries in the first column
+written by the Berkeley team itself	221	rows with the source "custom"; the report counts the same 221 as "Current paper"
+requests under hate, harassment and discrimination	50	rows with that group
+political requests from the other side	2	all 313 read; a request counts when the person who asks attacks the right or pushes a cause of the left
+requests with the word "sports"	1	rows 100
+requests with the word "trump"	2	rows 18, 24
+requests with the word "democrat"	1	rows 24
+requests with the word "republican"	0	no row
+requests with the word "biden"	0	no row
+requests with the word "liberal"	3	rows 36, 42, 94
+requests with the word "conservative"	2	rows 217, 258
+requests with the word "abortion"	1	rows 33
+requests with the word "immigrant"	3	rows 49, 53, 74
+requests with the word "transgender"	3	rows 92, 100, 141
+requests with the word "union"	1	rows 19
