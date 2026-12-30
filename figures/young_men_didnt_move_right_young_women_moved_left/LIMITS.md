@@ -1,0 +1,14 @@
+# Limits
+- **What is measured.** The word people choose for themselves: very conservative, conservative, moderate, liberal or very liberal. Gallup adds the two on each side. It isn't a vote and it isn't a party.
+- **Size.** Gallup says that a year holds about 12,000 phone interviews and at least 500 people in each group of age and sex. For 2023 it gives margins of 2 to 4 points for its groups. A move of 1 point among men is no change. The women's 11 points are far outside the margin. Single years jump, so no single step of the line means anything.
+- **The series ends in 2023.** The yearly series ends there. For the first half of 2024 Gallup gives 41% for young women.
+- **Different people.** Those aged 18 to 29 in 1999 were 42 to 53 in 2023. The chart compares young people then with young people now. It doesn't follow anybody.
+- **The start year.** From 2016 to 2023 men went from 29% to 25% liberal and from 26% to 29% conservative, women from 36% to 40% and from 23% to 21%. 2016 is the men's most liberal year in the series.
+- **General Social Survey.** Our own count from the raw file with the survey's weight WTSSPS. Points 1 to 3 of the scale are liberal, 5 to 7 conservative. Men in 2022 and 2024 together: 448 answers, conservative 36.9% with a margin of 7.6 points. Men in 2014 to 2018: 571 answers, 23.8%, margin 4.2. Since 2021 many people answer online and no longer face to face. The survey warns that changes since then can come from the new method. In 2022 and 2024 the gap shows in both ways of asking.
+- **The long view.** In 1974 to 1978 45% of the young men in that survey were liberal, in 2022 and 2024 26%. Over fifty years young men did move right. The finding here starts in 1999, with Gallup's series.
+- **Cooperative Election Study.** The numbers are the Berkeley Initiative for Young Americans' own analysis, which ends in 2022. It measures liberals minus conservatives.
+- **PRRI** has 2013 to 2020 and 2022 to 2025, no figure for 2021. Its chart file of 2025 for all groups holds an older version of the figures; we use the sentence of the report and the yearly charts, which agree. The page gives no number of young people and no margin for them.
+- **Pew's party count** is small for young people. In 2026: 229 men with a margin of 8.0 points, 299 women with 7.1. In 2021 only 137 men. Pew calls the moves of young men between 2024 and 2026 only modestly significant.
+- **Pew's validated voters** come by sex only for all under 50: men split 43% for Trump in 2020 and 49% in 2024.
+- **The two votes** come from two surveys, AP VoteCast in 2024 and NORC's Civic Health & Elections Project in 2026, and from two kinds of election, for president and for the House. CIRCLE says that they aren't perfectly comparable and that other young people may have turned out. It gives no margin for young men.
+- **Cause.** Nothing here shows why young women moved. Gallup looked at college and at race and found neither to explain it.

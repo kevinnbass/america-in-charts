@@ -1,0 +1,15 @@
+# Limits
+- **One home a child.** Table CH-1 counts children under 18 by the parent they live with at the time of the survey. It doesn't measure legal custody. A child who changes homes each week is counted in one of them.
+- **Widowed parents are in it.** "One parent at home" includes children whose other parent has died: 20% in 1970, 5% in 2023. Without them the mother's share is 92% in 1970 and 83% in 2023, so the finding stands. Every year to 2023: `tables/3_without_widowed_parents_1960_2023.tsv`. The tables by marital status used here run to 2023.
+- **Some parents are married and only away.** The table also counts homes where one spouse lives elsewhere, for work or in the military.
+- **The break in 2007.** Before 2007 the survey pointed to one parent only. A child who lived with both unmarried parents was counted with one. For 2007 the table prints both ways: fathers 15.7% the old way, 12.5% the new way. We use the new one. New questions came in 2019 as well. The rise since 1970 is therefore not measured with one ruler.
+- **Start years.** Fathers had 12% in 1960, 9% in 1970, 7% in 1976, 13% in 1993, 19% in 2026. The rise differs by start year. The finding, 4 of 5 with the mother, doesn't: the mother's share was between 81% and 93% in every year.
+- **1961 to 1967** are missing in the table. The card runs straight across.
+- **2026 is rounded** by the Census Bureau to four digits, and the population base changed in 2025 and 2026.
+- **The parents' count** (P60-285) covers children under 21 and also parents who have married again. Two parents who share a child can both be in it.
+- **By age** the split is much the same: with the father were 16% of the children under 6 and 18% of those from 12 to 17, in 2023.
+- **Shared custody, 13% to 34%,** is what divorced parents with a child at home told the Census Bureau from 1995 on, sorted by the year of the divorce. Both parents of a shared child can answer, which lifts the share. An earlier report by the same authors with a wider sample had 12% and 25%.
+- **California** covers two counties. The number is the researcher's own round figure in an interview. The study is published as the book "Dividing the Child" (1992).
+- **Nebraska** is one state. "Settled" was read from the files: a parenting plan or agreement before the final order. Settled doesn't mean both were content.
+- **The experiment** ran in one unnamed state court system. The numbers are those of the university's account and the journal's abstract.
+- **Law degrees** stand beside the fathers' share as two dated facts. Nothing here says that one caused the other.

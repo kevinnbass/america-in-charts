@@ -38,6 +38,40 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
+### Men and women
+
+#### Young men didn't move right. Young women moved left.
+
+![Share of Americans aged 18 to 29 who call themselves liberal, 1999 to 2023: men 24 to 25 percent, women 29 to 40 percent](figures/young_men_didnt_move_right_young_women_moved_left/CARD.png)
+
+From 1999 to 2023 the share who call themselves liberal went from 29% to 40% among women under 30, and from 24% to 25% among men under 30. Every year, from Gallup. Against it: two other surveys disagree in part, young men picked Trump by 56% in 2024 and a House Democrat by 59% in 2026, and party is another question than ideology.
+
+Folder: [figures/young_men_didnt_move_right_young_women_moved_left/](figures/young_men_didnt_move_right_young_women_moved_left/) · [LIMITS](figures/young_men_didnt_move_right_young_women_moved_left/LIMITS.md)
+
+#### The pay gap is 3 cents without children and 27 cents with them
+
+![What women earn for every dollar men earn, 1997 to 2025: 90 cents then and 97 now without children, 65 then and 73 now for mothers and fathers](figures/the_pay_gap_is_3_cents_without_children_and_27_cents_with_them/CARD.png)
+
+In 2025 women without children at home earned 97 cents for every dollar of men without children, and mothers 73 cents for every dollar of fathers: full-time work, ages 25 to 44, our count from the Census Bureau's files, every year from 1997. Against it: a larger Census survey says 94 and 75 cents, women without children have more degrees (among graduates the gap is 12 cents), and an experiment found that employers called mothers back less often.
+
+Folder: [figures/the_pay_gap_is_3_cents_without_children_and_27_cents_with_them/](figures/the_pay_gap_is_3_cents_without_children_and_27_cents_with_them/) · [LIMITS](figures/the_pay_gap_is_3_cents_without_children_and_27_cents_with_them/LIMITS.md)
+
+#### Men are rarer in elementary teaching than women in engineering
+
+![Two lines, 1960 to 2021. Women's share of engineering degrees rises from 0.4 to 23 percent. Men's share of elementary school teachers goes from 14 percent in 1961 to 16 in 1971 and 11 in 2021](figures/men_are_rarer_in_elementary_teaching_than_women_in_engineering/CARD.png)
+
+Men are 11% of the teachers in public elementary schools; women earn 23% of the engineering degrees. In 1971 it was 16% and 1%. From the Department of Education's tables, with the law of 1980 for women in science, the bill of 2026 for men as teachers and an experiment with 6,000 made-up resumes. Against it: teachers at work stand beside new graduates (women are 15% of working engineers), women's share was rising before the law, and the experiment found no bias against men.
+
+Folder: [figures/men_are_rarer_in_elementary_teaching_than_women_in_engineering/](figures/men_are_rarer_in_elementary_teaching_than_women_in_engineering/) · [LIMITS](figures/men_are_rarer_in_elementary_teaching_than_women_in_engineering/LIMITS.md)
+
+#### When parents live apart, 4 of 5 children live with their mother
+
+![Children with one parent at home, by parent, 1960 to 2026: 91 percent with the mother in 1970, 81 percent in 2026](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/CARD.png)
+
+When American parents live apart, 81% of the children lived with their mother in 2026 and 19% with their father; in 1970 it was 91% and 9%. Every year from 1960, from the Census Bureau's own table. With what judges decide and what parents ask for in Nebraska and California. Against it: most cases are settled without a judge, shared custody grew from 13% to 34% of divorces, about 5% of these children have a parent who died, and since 2007 unmarried couples count as two parents.
+
+Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
+
 ### Work and money
 
 #### Boomers own half of America. Everybody born since 1981 owns 11%

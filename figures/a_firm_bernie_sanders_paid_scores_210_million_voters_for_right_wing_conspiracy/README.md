@@ -8,6 +8,8 @@ HaystaqDNA scores the roughly 210 million voters on the voter file of a company 
 
 Sanders's campaigns for the elections of 2016 and 2020 reported paying the firm $3,548,312.39 from October 2015 to April 2020. The guide with this score is of August 2025.
 
+The Democratic National Committee paid the firm $40,743.36 on November 18, 2026. Its report gives the purpose as "ONLINE FUNDRAISING" ([the payment at the Federal Election Commission](https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00010603&recipient_name=haystaq), read on December 30, 2026).
+
 ## The words of the documents
 
 | What | Exact words | Document and place | Day |

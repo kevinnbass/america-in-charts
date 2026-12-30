@@ -1,0 +1,16 @@
+# Limits
+- **"Without children" means no child of one's own under 18 in the home.** It includes parents whose children are grown or live with the other parent. The survey does not ask men whether they ever had a child.
+- **Full time** is 35 hours a week or more for 50 weeks or more, paid vacation and sick leave included, as in table P-40. Pay is earnings before tax from jobs and self-employment.
+- **Middle pay** is the median, found inside steps of $2,500, as the Census Bureau describes it. People often answer in round numbers, so medians jump.
+- **Margins.** From the Census Bureau's 160 replicate weights for 2025, 90% margins: 97.0 plus or minus 5.5, 73.0 plus or minus 3.0, the distance between them 24.0 plus or minus 6.3. Single years of the upper line run from 90 to 99. Most of the jumps from year to year are the sample.
+- **The larger survey** gives 93.6 and 74.7 for 2024. It names a woman's own children, but not a man's. A father there is a householder, a spouse or a partner in a home with the householder's child under 18. Counting only householders and spouses as fathers gives 94.0 and 72.6. Counting by the home alone, for men and women alike, gives 92.6 and 75.8.
+- **Ages 25 to 44** were chosen because most parents of children under 18 are in them. At 45 to 54 the gap without children was 15 cents in 2025, at 35 to 44 it was 10, at 25 to 34 it was 1.
+- **Parents are older**: 36.8 years on average for fathers and 36.6 for mothers, against 33.0 for men and 32.7 for women without children. With the same mix of ages the numbers are 94 and 71 cents in 2025.
+- **Degrees.** With a bachelor's degree or more: 88 cents without children, 70 with. Without one: 89 and 69. Both are lower than 97 because women without children more often have the degree.
+- **Fathers and men without children are different people.** Men with better pay are more likely to marry and have children. The 21% is a difference between groups, not what a child adds.
+- **The couples' study** counts all pay, part-time work and years with none included, so its gap is far wider than the one for full-time work. It covers first births from 1980 to 2011. Its authors write that timing may make the effect look larger than it is. It is a research paper, not an official Census Bureau statistic.
+- **The experiment** is from 2007, for marketing and business jobs advertised in one large Northeastern city. The 2.1 is 6.6% against 3.1%. In the same experiment women without children were called back more often than equally qualified men without children.
+- **States** are samples of 2020 to 2024 in dollars of 2024. New York's 102.3 has a margin of about 1.7 cents, California's 100.2 about 0.7, by our own resampling. Small states have wider ones: Wyoming rests on 731 women without children.
+- **Two halves in 2014.** That year the Census Bureau asked with an old and a new form. Both halves are added up here for 2013. Table P-40 prints them apart (78.3 and 77.6); ours together is 77.9.
+- **Parents before 2019.** The older files name one parent of a child. We take that parent's spouse as the other. Unmarried fathers in the home can be missed in those years.
+- The files before 1998 are not on the Census Bureau's site in this form, so the split by children starts with pay in 1997. Table P-40 goes back to 1960, when it was 60.7 cents.
