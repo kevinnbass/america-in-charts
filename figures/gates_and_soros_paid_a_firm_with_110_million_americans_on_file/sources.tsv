@@ -1,0 +1,24 @@
+paper	address	file	day	sha256
+Table, money in the tax returns	tables/money_in_the_tax_returns.tsv	money_in_the_tax_returns.tsv	2026-12-30	82410cd52bfa2369a897d47d90016f94d94a35adf17954cf65e87284b018dfed
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	3e8feb6840150ca7e7bee32902834ad73d289b46288a9189c1a6ade326a1f7a5
+Table, sums by receiver and payer	tables/sums_by_receiver_and_payer.tsv	sums_by_receiver_and_payer.tsv	2026-12-30	f3176b9bb5adb90adff7e49fae4b2ab1de910b1e7e002ce95617a962a891762b
+Public Democracy, Data Storefront, slide 3	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide3.jpeg	2026-12-30	432bb110922b31c43e8bc3eae437d7b5bf7b5763f72d7ca34f7bf5c717ee6d93
+Public Democracy, Data Storefront, slide 6	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide6.jpeg	2026-12-30	a0241db39385ced0d9cf1dfcf18a8a7327a33636711fc07916eeb36989992106
+Public Democracy, Data Storefront, slide 8	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide8.jpeg	2026-12-30	ae2c1c26d8ae315eee255ab961f1c345296f6e1f32f1c5fc6c9cb4ba922e94fb
+Public Democracy, Data Storefront, slide 9	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide9.jpeg	2026-12-30	e44095bd30515d44f6546594c0e2731618813de341966b0e5d62dca3b61af5bb
+Public Democracy, Data Storefront, slide 11	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide11.jpeg	2026-12-30	723802150227eed95e3d69302b2c9aef87b31a3985751b094dbe60497435a65d
+Public Democracy, Data Storefront, slide 12	https://www.publicdemocracy.io/pd-liveramp-storefront	slides/Slide12.jpeg	2026-12-30	ef7c0fe4463c87f03ce6d1e27b966d0c220b89d825a0b05b1cd5ce915a9ec0f5
+Public Democracy, Data Storefront, words typed off the slides	https://www.publicdemocracy.io/pd-liveramp-storefront	SLIDES_READ_BY_EYE.txt	2026-12-30	31e1ea234c87a74654ef2629107ff3f7779b01f9d79789eba2664df7c921a825
+Public Democracy, Data Storefront, words of slides 6 and 11	https://www.publicdemocracy.io/pd-liveramp-storefront	SLIDES_6_AND_11_READ_BY_EYE.txt	2026-12-30	af50d2f3602ac2d3ff5906355bb19d19212f163b0c013296c6b683ea5d1ec492
+Public Democracy America, return for 2020	https://apps.irs.gov/pub/epostcard/990/xml/2021/2021_TEOS_XML_01A.zip	202143069349302069.xml	2026-12-30	08a10711c2d30cb6f7df9c0bf607078cb09811bdc8d890f3c013b274b6418211
+Open Society Policy Center, return for 2022	https://apps.irs.gov/pub/epostcard/990/xml/2023/2023_TEOS_XML_11A.zip	202303199349322785.xml	2026-12-30	64af3336b3aa3b9f2f0dd9537ce993f61a0ab567c8dd3a15d61d09d23cdf06b9
+Open Society Action Fund, return for 2023	https://apps.irs.gov/pub/epostcard/990/xml/2024/2024_TEOS_XML_11A.zip	202433199349319003.xml	2026-12-30	fa845fd142dba6af3214dd4d4b17efaef5a351b998653a1103e820ad9046336f
+Gates Foundation, return for 2025	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11D.zip	202613179349103631.xml	2026-12-30	258daad3ce958cde7c9da20411aecbccf63f1d40da57b0ec549173f98a44e892
+Coefficient Giving Action Fund, return for 2025	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip	202623209349325787.xml	2026-12-30	82bf9ea14e0add05ea8ee086e5b26a6db4a38fff1d87b679de818f51acd0c2ec
+Good Ventures Foundation, return for July 2024 to June 2025	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip	202641359349102829.xml	2026-12-30	59e3f50b90315655ea928fe9074de3efba9dc402da3d385d34feaec10e040df8
+Public Democracy, Our Story	https://www.publicdemocracy.io/our-story	pdio_our-story.txt	2026-12-30	4d3ec364d6013b2a645c3ff638b1f5c5d274a19403691e0cd471c82891afe9de
+Public Democracy Action, Nevada Green Pastors	https://www.publicdemocracyaction.org/nevada-green-pastors	pdact_nevada-green-pastors.txt	2026-12-30	1ceff2d48ec44e1749abb3ce414b74cd0d91b630311002af5bb4f6eed72d6c67
+Public Democracy Action, Securing Funding for Foreign Aid	https://www.publicdemocracyaction.org/securing-funding-for-foreign-aid	pdact_securing-funding-for-foreign-aid.txt	2026-12-30	095c7b4676f3644c6ed33a88f1fc5cbe210f5befd3873a9cb789966cb2691143
+Gates Foundation, grant INV-093789	https://www.gatesfoundation.org/about/committed-grants/2025/10/inv-093789	gates_inv-093789.txt	2026-12-30	2dc355f8358903d509d5b60918ba9074451bb5ed3029ec5f804682ac632d6135
+Gates Foundation, grant INV-108687	https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-108687	gates_inv-108687.txt	2026-12-30	4b477817ae8b14d47289bcc467cefe2241ad0f34e814869a4c5b07f2f8d82b20
+Anthropic, announcement of its Series A	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	an_124.txt	2026-12-30	72ebd4dae93392cb3a5cdbc55c94f5f2e33afc2d07b40ab64ba048b2c69ca487

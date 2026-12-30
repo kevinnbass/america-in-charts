@@ -1,0 +1,25 @@
+document	address	file	day	sha256
+Table	tables/gifts_of_the_two_groups.tsv	gifts_of_the_two_groups.tsv	2026-12-30	8f887f5ec710f10896ae3c5c74a32fa12cdd4a1afb4ade1b737536970dc7a6ee
+Table	tables/grants_by_american_opportunity_action_2025.tsv	grants_by_american_opportunity_action_2025.tsv	2026-12-30	6c945ec87bc53d8012ecc51a855d96f8794fab70b590d4b72fea125f263702e7
+Table	tables/grants_to_american_opportunity_action_2025.tsv	grants_to_american_opportunity_action_2025.tsv	2026-12-30	df020984e485338f647ce26b2267c482273420cc5ab87fd9e1ce6decad7f0167
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	1bc99ed3169425cea34e42234f9c55591c22f4de559a5d25d22c8faf7bded3c8
+Table	tables/spending_of_buckeye_freedom.tsv	spending_of_buckeye_freedom.tsv	2026-12-30	dccb3be1edb4b0bae97a4a647c3d3d26b15cfbaa2c60acb3fd2d3cc19bbd9a5f
+Table	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	06ef376fe7e449a1c4795099242b23b7768b7bc9352e9b4058c31e57d16e7df3
+Federal Election Commission, Buckeye Freedom PAC, reports	https://www.fec.gov/data/committee/C00963017/?cycle=2026	fec_buckeye_freedom_pac.csv	2026-12-30	c4aa0a8396c73b7375fc21d082cd96715ee9705eb2ee171d9be58b57cb9fb32f
+Federal Election Commission, Buckeye Freedom PAC, overview	https://www.fec.gov/data/committee/C00963017/?cycle=2026	fec_page.txt	2026-12-30	0bc71d0419569a9d944ed2197578156eca83b8c094e5b4ce79d3e7422d37e496
+Federal Election Commission, SMP, gifts of the two groups in 2026	https://www.fec.gov/data/committee/C00484642/?cycle=2026	fec_smp_gifts_2026.csv	2026-12-30	3547bcdd13acda98d70131d0d39007a006c4426452aa1801bd032efd85ec5845
+Federal Election Commission, Enough Promises Ohio, reports	https://www.fec.gov/data/committee/C00962563/?cycle=2026	fec_enough_promises_ohio.csv	2026-12-30	c0ab074fa6cca399c9260ee4bca16f6ac98bd8953e83e2b553454988b885d226
+Internal Revenue Service, 2025 grants, file 202643199349301839 and others	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11B.zip	irs_gifts_to_the_three_groups.csv	2026-12-30	7a9976d306d296b81604d29ec748f60202075eb01e3e8487b2663a8583f403f7
+Internal Revenue Service, 2025 grants, file 202603199349303175	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11C.zip	irs_gifts_to_the_three_groups.csv	2026-12-30	7a9976d306d296b81604d29ec748f60202075eb01e3e8487b2663a8583f403f7
+Internal Revenue Service, 2025 returns, file 202633169349303613	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip	irs_returns_of_the_groups.csv	2026-12-30	a90c2be43a45625e2c5250bcb747a85adb87273b3a8243a5c198330ca075a65c
+Internal Revenue Service, 2025 grants of American Opportunity Action, file 202633169349303613	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip	irs_gifts_by_american_opportunity_action_2025.csv	2026-12-30	d3255fae0de859f355e83e65af32d9d93d44ce536ec5bee7a74e00fb52989bb6
+The Washington Sun, Oct. 31, 2026	https://www.washingtonsun.com/influence/super-pacs-third-party-candidates-funding	wsun.txt	2026-12-30	af60c3133bc0faf5f6e9e2d0fa901624620bb8bc784b7c839c7bd33213a84654
+The Washington Sun, Oct. 31, 2026, the page of the cut-out	https://www.washingtonsun.com/influence/super-pacs-third-party-candidates-funding	wsun.html	2026-12-30	7386b9aafa58fd9af13d4cca8b92d9fdd359fb9debc5da9f3a867cef5bed2710
+Campaign Legal Center, Dec. 2, 2026, page 25	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.txt	2026-12-30	1cf014f822130db6ab3b6aada0f25f788e7d65dc4b86ed86a6eaec0443ee73d4
+Campaign Legal Center, Dec. 2, 2026, page 25, the report of the cut-out	https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf	clc_popup_super_pacs_20261202.pdf	2026-12-30	18fd3e50793d76a1c52ecf682d14b630bd1a8cd4df0c7b3465f1c2cc843a08ae
+Wikipedia, "Senate Majority PAC"	https://en.wikipedia.org/wiki/Senate_Majority_PAC	wiki_smp.txt	2026-12-30	b14fa0f82cc352a17fe57136ad42aa0a4bfc4bed6b186a3124821b47feb47cc1
+Wikipedia, "2026 United States Senate special election in Ohio"	https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio	wiki_ohio.txt	2026-12-30	cd6197c377289fc27e495e4bb9ba22550fdc4195a2acdeba085c539b220d29f3
+InfluenceWatch, "Fund for Policy Reform"	https://www.influencewatch.org/non-profit/fund-for-policy-reform/	iw_fpr.txt	2026-12-30	d9fbbf62bab40139a8f0b801687dff6cdcb50f3150dd148bb2b7de9f1c2bf7df
+Harvard Gazette, October 2024	https://news.harvard.edu/gazette/story/2024/10/why-do-election-polls-seem-to-have-such-a-mixed-track-record/	gazette.txt	2026-12-30	7bd2dc16b9ee5117379e78ab3d3d1708f2a2a46f2eb903c059f85440e330f516
+Harvard Institute of Politics, "John Anzalone"	https://iop.harvard.edu/fellows/john-anzalone	hks_anzalone.txt	2026-12-30	d30d3e9aae114a46144f109b1a3b8033d449430f75bda886bdb4d3f5f3f2008e
+WOSU, Oct. 23, 2026	https://www.wosu.org/politics-government/2026-10-23/ohio-democrats-fund-mailer-promoting-libertarian-candidate-while-republicans-fund-socialist	wosu.txt	2026-12-30	7509a78119c9fded5c61506d66fcbfdbd5506789c1297d405c137be53361d72e
