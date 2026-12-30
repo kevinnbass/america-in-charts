@@ -1,0 +1,72 @@
+Council of Economic Advisers, The Long-Term Decline in Prime-Age Male Labor Force Participation, June 2016, pages 2 to 4, text of the saved file
+
+•   Participation among prime-age men peaked in 1954, declined only slightly until the mid-
+    1960s, and then began to decline in earnest in the decade between 1965 and 1975. Since
+    then, participation has fallen persistently, with sharper declines in recessionary periods that
+    were not fully reversed in the subsequent expansions.
+•   Since 1965, the prime-age male labor force participation rate has fallen by an average of 0.16
+    percentage point each year, totaling an 8.3 percentage-point decline as of May 2016.
+•   The United States has had the second largest decrease in prime-age male participation among
+    members of the Organisation for Economic Co-operation and Development (OECD) since
+    1990; today, the United States has the third lowest labor force participation rate in this group.
+
+The fall in participation for prime-age men has largely been concentrated among those with a
+high school degree or less, and participation rates have declined more steeply for black men.
+
+•   Participation rates by educational attainment, previously quite similar, have diverged since
+    the 1960s. In 1964, 98 percent of prime-age men with a college degree or more participated
+    in the workforce, compared to 97 percent of men with a high school degree or less. In 2015,
+    the rate for college-educated men had fallen slightly to 94 percent while the rate for men
+    with a high school degree or less had plummeted to 83 percent.
+•   Lower rates of labor force participation have affected all races and ethnicities, although
+    participation has declined most steeply and remains lowest for prime-age black men.
+•   Participation at nearly every age has fallen for nearly every consecutive cohort of men,
+    meaning that falling participation among prime-age men is largely a function of lower
+    participation at all ages rather than shocks at a particular age or for a particular birth cohort.
+
+
+                                                  2
+Reductions in labor supply—in other words, prime-age men choosing not to work for a given
+set of labor market conditions—explain relatively little of the long-run trend.
+
+•   Less than a quarter of prime-age men who are not in the workforce have a working spouse,
+    and that figure has actually decreased during the last 50 years.
+•   The data suggest that public assistance can explain very little of the decline in labor force
+    participation rates for prime-age men:
+       o Social Security Disability Insurance (SSDI) receipt has increased by 2 percentage points
+            since 1967 compared to a 7.5 percentage-point decline in prime-age male labor force
+            participation rates over that period. Moreover, not all of this increase in SSDI causally
+            lowers participation. CEA analysis finds that increasing SSDI receipt can explain at
+            most 0.5 percentage point of the decline over this period, under a counterfactual
+            scenario that likely provides an upper-bound estimate.
+       o Other government programs, such as Temporary Assistance for Needy Families
+            (TANF) and the Supplemental Nutrition Assistance Program (SNAP) have become
+            increasingly hard to access for those out of work and especially those without
+            children.
+•   Nearly 36 percent of prime-age men not in the labor force lived in poverty in 2014—casting
+    doubt on the hypothesis that nonparticipation represents a choice enabled by other personal
+    means or income sources.
+
+In contrast, reductions in the demand for labor, especially for lower-skilled men, appear to be
+an important component of the decline in prime-age male labor force participation.
+
+•   Participation has fallen particularly steeply for less-educated men at the same time as their
+    wages have dropped relative to more-educated men, consistent with a decline in demand.
+        o In recent decades, less-educated Americans have suffered a reduction in their wages
+            relative to other groups. From 1975 until 2014, relative wages for those with a high
+            school degree fell from over 80 percent of the amount earned by workers with at least
+            a college degree to less than 60 percent.
+•   CEA analysis using State-level wage data suggests that when the returns to work for those at
+    the bottom of the wage distribution are particularly low, more prime-age men choose not to
+    participate in the labor force:
+        o The correlation is strongest at the bottom of the wage distribution: at the 10th
+            percentile, a $1,000 increase in annual wages, or a roughly $0.50 increase in hourly
+            wages for a full-time, full-year worker, is associated with a 0.13 percentage-point
+            increase in the State participation rate for prime-age men.
+•   This reduction in demand, as reflected in lower wages, could reflect the broader evolution of
+    technology, automation, and globalization in the U.S. economy.
+
+
+
+
+                                                 3

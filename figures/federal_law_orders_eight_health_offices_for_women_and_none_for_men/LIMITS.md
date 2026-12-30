@@ -1,0 +1,15 @@
+# Limits
+- **What counts as an office.** A section of the U.S. Code that creates an office with "Women's Health" or "Men's Health" in its name. Left out: the Associate Administrator for Women's Services at the mental health agency (42 U.S.C. 290aa(f)), a post; the Center for Women Veterans (38 U.S.C. 318), which isn't only about health; advisory and coordinating committees; offices that agencies opened without a law.
+- **"Orders."** "There is established" and "shall establish" count as an order. "May establish" doesn't.
+- **Kennedy's nine** are offices in his department, with or without a law. Our eight are laws: seven in his department and one at Veterans Affairs.
+- **One law isn't in the Code file yet:** Public Law 119-155. The House's table of changed sections shows that it touches none of the nine.
+- **Which offices still work.** For CDC, the Agency for Healthcare Research and Quality, the Health Resources and Services Administration and the Indian Health Service we have no page of 2026. The five sections of 2010 authorized money only through 2014; Congress can still pay for them, and the sections stand.
+- **The men's office at the Indian Health Service.** The law allows it since March 23, 2010. Whether it was ever opened isn't settled.
+- **The years 1992 and 2010.** The women's office at the Indian Health Service began in 1992 with "There is established"; the law of 2010 changed that to "shall establish". Some offices were at work before a law named them. The chart counts laws.
+- **Old life expectancy numbers.** Before 1933 the count covers only the states that registered deaths. The early years jump up and down.
+- **Three sources in one line.** 1900 to 2018 is one CDC file, 2019 to 2024 the CDC's life tables, 2025 the CDC's Data Brief 581 as two reports print it. The numbers of 2025 are the ones that these two reports print. For 2010 and 2018 file and life tables agree to the tenth.
+- **The widest gap** is 7.8 years, in 1975 and in 1979.
+- **The gap** is the difference of two numbers rounded to a tenth.
+- **American Indian and Alaska Native men** lived to 67.8 in 2024, the women to 74.6. These are people who are not Hispanic.
+- **Nuns and monks.** The study covers Bavaria from 1890 to 1995 and measures remaining life at young adult ages. It isn't a count for the United States.
+- **Bills.** Each of the 17 texts orders an Office of Men's Health in the Health Department. There may be others under a title that names neither men nor health. The last steps are as of June 18, 2026, for S. 5113 as of July 23, 2026.

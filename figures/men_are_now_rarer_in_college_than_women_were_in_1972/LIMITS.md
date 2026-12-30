@@ -1,0 +1,15 @@
+# Limits
+- **The date.** Title IX was signed on June 23, 1972. The 43.1% is the count of that fall. In the fall before, 1971, women were 41.8%, a little less than men in 2024.
+- **Before 1947.** The yearly table starts in 1947. In 1929-30 women were 44% of students. Men were the majority in every tenth year from 1869-70 to 1939-40. The war years stand in neither table, so nothing here says that 1979 was the first time ever.
+- **Men below 43.1%.** That holds for 2003 to 2011 and for 2018 to 2024. From 2012 to 2017 men were slightly above it.
+- **Two tables.** 2024 comes from table 306.10, which prints thousands with one decimal. It is provisional. For 2023 it gives men the same 42.4% as table 303.10.
+- **What counts as a college.** Through 1995 the table counts institutions of higher education, later all colleges that give degrees and take part in federal student aid. That adds some 2-year colleges. Other ways to count 2023 give men 41.7% to 43.0%: `tables/5_other_ways_to_count_fall_2023.tsv`.
+- **Missing years.** The table has no 1958, 1960 and 1962. The lines run straight across the gaps. The scale of the card runs from 22 to 73 percent.
+- **High school graduates** are those of public schools, with estimates for Arizona. Equal numbers don't mean equal rates: in 2022 5.5% of men and 4.4% of women aged 16 to 24 had left school without a diploma.
+- **In college by October** comes from a sample. Standard errors for 2024: 2.5 points for girls, 2.9 for boys. The boys' rise from 1972 to 2024 is inside that error, the girls' isn't. It includes people who passed an equivalency test.
+- **Applications aren't people.** One person can send many. The file covers 1,814 colleges with entry requirements in the 50 states and D.C., and only applications that gave a sex. Open colleges aren't in it: only 13 public 2-year colleges are.
+- **Acceptance.** The colleges accepted 55.5% of the men's applications and 60.5% of the women's. 1,097 colleges accepted a larger share of the women, 339 a larger share of the men. Grades, courses and the choice of college aren't in the file, so it can't show or rule out unequal treatment.
+- **What the law covers.** For admissions, title IX reaches vocational, professional and graduate schools and public undergraduate colleges. Private undergraduate colleges are exempt there. It protects men and women alike.
+- **Cause.** Nothing here proves that the law caused the change. Women's share had been rising since 1956.
+- **The survey** of October 2021 asked 9,676 adults. The two numbers are for those without a bachelor's degree who weren't enrolled, of all ages.
+- **The paper** of 2006 is cited by its published abstract. It covers the classes of 1957, 1972 and 1992, not today's.

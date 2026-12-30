@@ -1,0 +1,67 @@
+file	address	opened	sha256	what
+xml_uscAll@119-162not155.zip	https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_uscAll@119-162not155.zip	2026-12-30	8f51ac316a793c2a532ade2bbd9895cbe85e3fee2c53154c0000cac516ffa91a	the whole U.S. Code as of December 17, 2026
+usc_classification_119_2nd.html	https://uscode.house.gov/classification/tbl119pl_2nd.html	2026-12-30	84f6884169842b134a4ef7d17003181bc756ba90e5efad99946bcfcb42c8e222	which sections the newest laws change
+cdc_w9j2_ggv5_1900_2018.csv	https://data.cdc.gov/resource/w9j2-ggv5.csv?$limit=5000	2026-12-30	2ec78b86f7d1af167d64efb08f9f796ed0098107426bc532672805df25d3e3f9	life expectancy by sex 1900 to 2018
+fox5ny_2026_12.html	https://www.fox5ny.com/news/living-longer-us-life-expectancy-hit-another-record-high-last-year	2026-12-30	a6484cdc5e30d9a3a1774f3dbf5164349a18832736c1eb716f65d18f92a674d0	life expectancy 2025, first report
+que_2026_12_databrief581.html	https://que.com/america-just-hit-a-record-79-3-years-and-the-gains-came-from-fewer-overdoses-not-a-longevity-breakthrough/	2026-12-30	470a81d325c3aade6153541861fca89fc5b007925eddc29a0b82b74c95648b79	life expectancy 2025, second report, names NCHS Data Brief 581
+luy_2003_repec.html	https://ideas.repec.org/a/bla/popdev/v29y2003i4p647-676.html	2026-12-30	89b1e99429d0605a6bd665499dd7901ae0e7487c52a5c8b547e46ea59786641f	abstract of the study of nuns and monks
+luy_2003_crossref.json	https://api.crossref.org/works/10.1111/j.1728-4457.2003.00647.x	2026-12-30	645d2faaace1845cdbdcb60469b463c07823ff1d7b693df55a80178967e09a6c	the same abstract from the publisher
+eo_14437_womens_health_2026.pdf	https://www.govinfo.gov/content/pkg/FR-2026-10-22/pdf/2026-21666.pdf	2026-12-30	f3e6e50b0a224065cc5851205a25a7f0f76b19b401ac9be385a3609042f51afa	Executive Order 14437
+plaw_119_75.html	https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm	2026-12-30	19a5a1381da28fc6f7b69f60f69ab42ffeebdf333964225f53fcd667e89d36a1	Public Law 119-75, money for the NIH office
+marshall_kennedy_2025_05.html	https://www.marshall.senate.gov/newsroom/press-releases/secretary-kennedy-to-senator-marshall-during-help-committee-hearing-were-going-to-make-hhs-accountable-to-the-american-people/	2026-12-30	4156fe289a475e69748a4f9a4bbf7513858ebf704b6e554bf3eb210746e1e684	Kennedy on nine offices
+rev_senate_2025_05.html	https://www.rev.com/transcripts/senate-hearing-on-hhs-2026-budget-request	2026-12-30	32a41debd2b02e9e183307371e26fed5ccdeee1e722886efc2962f811b95eb01	the same words in a transcript
+fda_womens_health.html	https://www.fda.gov/consumers/womens-health	2026-12-30	f5f9f107dfa85168f916710fe93d8e79f9a709d6458b3446ab01c40923df5af4	the FDA office in 2026
+womenshealth_gov.html	https://womenshealth.gov/	2026-12-30	523a2255c9581028bfef1f963dfeb9b0d9474c28fa8f44d1b2bd6f0389bb4513	the Health Department office in 2026
+va_womens_health.html	https://www.womenshealth.va.gov/	2026-12-30	fd2c5ae1c135329b7fe0c88331253204306f3c6559342417de18ffeeacb90961	the Veterans Affairs office
+s1790_2009.html	https://www.govinfo.gov/content/pkg/BILLS-111s1790rs/html/BILLS-111s1790rs.htm	2026-12-30	e16ca808e01752c0ae9affd5170fa83fd1d63f4fffa58a9d287aa3806f7c4641	S. 1790 of 2009, where the men's office comes from
+aibm_hr7602.html	https://aibm.org/policy/state-of-mens-health-act-2026-a-quick-explainer/	2026-12-30	9ddedbd754c58dbbb389cbcf70e5e34b144bbcc38ede8283e5b149a43ee493e1	a count of the earlier bills by others
+cornell_25_1621v.html	https://www.law.cornell.edu/uscode/text/25/1621v	2026-12-30	3aa9fa522ae00fd21975dddafcc65c12756a0f331896c6b53ab29859e2539941	the section on a page to read
+cornell_42_237a.html	https://www.law.cornell.edu/uscode/text/42/237a	2026-12-30	a2a3d528e62123fc9b5d6739ea7f9e6437f08982c16931fd66de6d6b4e7a1af2	the section on a page to read
+cornell_42_242s.html	https://www.law.cornell.edu/uscode/text/42/242s	2026-12-30	d00cc51c3c59c64c173725430b391408d1091ed390ee82b3a70d33da74c1a66d	the section on a page to read
+cornell_42_287d.html	https://www.law.cornell.edu/uscode/text/42/287d	2026-12-30	2fa11ede4e4785b1fef7a53f7b52c82308e3855037983e3a5668f3fbca4ac06e	the section on a page to read
+cornell_42_299b-24a.html	https://www.law.cornell.edu/uscode/text/42/299b-24a	2026-12-30	54c6a7fab31c098994fd4f50a0fcfad840fc72ee942ff570a37e18f843ae6bb7	the section on a page to read
+cornell_42_914.html	https://www.law.cornell.edu/uscode/text/42/914	2026-12-30	7cbe8a2ee105f7d2cbeb8a03771d39275a8b3851b497d676690e330ab1911dce	the section on a page to read
+cornell_21_399b.html	https://www.law.cornell.edu/uscode/text/21/399b	2026-12-30	ade2a8500a734e100b3cbbf2bfb9cc784596861edc5bd9c960cefc48517d2a67	the section on a page to read
+cornell_38_7310.html	https://www.law.cornell.edu/uscode/text/38/7310	2026-12-30	ad06b4628783c8fc520249de383c5569b025998edae3833d0dc22ac1f2e229b2	the section on a page to read
+cornell_42_289a-2.html	https://www.law.cornell.edu/uscode/text/42/289a-2	2026-12-30	ca4f8a5864386181e8647d6b813a8a6ae196f6e686aed339c7cbc53426a6990c	the section on a page to read
+bills/106hr4653ih.html	https://www.govinfo.gov/content/pkg/BILLS-106hr4653ih/html/BILLS-106hr4653ih.htm	2026-12-30	06bd94af8e5546e7dc1cd837e6d0c86e525e28af139e9a92bd44115dea91591d	bill text
+bills/106s2925is.html	https://www.govinfo.gov/content/pkg/BILLS-106s2925is/html/BILLS-106s2925is.htm	2026-12-30	923ed9cb0415c63f3cefbe788759980c3955d72578a020b4c13f9da6cf813d99	bill text
+bills/107hr632ih.html	https://www.govinfo.gov/content/pkg/BILLS-107hr632ih/html/BILLS-107hr632ih.htm	2026-12-30	2043d93a89dc72138f49b0573d8a8fb57110a2bb7b4f85c287f32cada6d33de2	bill text
+bills/107s2616is.html	https://www.govinfo.gov/content/pkg/BILLS-107s2616is/html/BILLS-107s2616is.htm	2026-12-30	fad3884dcb9d1e86ba500bc213c12bb73e5535641d667f2894e3e3e715cec98f	bill text
+bills/108hr1734ih.html	https://www.govinfo.gov/content/pkg/BILLS-108hr1734ih/html/BILLS-108hr1734ih.htm	2026-12-30	54269e18eca2eb1ed2449f63654fa55dd3355f5784e22e7c68ee434a262c45b7	bill text
+bills/108s1028is.html	https://www.govinfo.gov/content/pkg/BILLS-108s1028is/html/BILLS-108s1028is.htm	2026-12-30	b7a5eac4799011ee743d896a30ee3482f7b527e598363c2c7dd93204f6455aa0	bill text
+bills/109hr457ih.html	https://www.govinfo.gov/content/pkg/BILLS-109hr457ih/html/BILLS-109hr457ih.htm	2026-12-30	3ce29ec74ac0c4b3888048841917b9b150905b57563553ab2d2339d0211c8796	bill text
+bills/109hr5624ih.html	https://www.govinfo.gov/content/pkg/BILLS-109hr5624ih/html/BILLS-109hr5624ih.htm	2026-12-30	ac81d6280e02bb49fe058e5840fca6c3d861c1a5c291b11910065cd90b3e7183	bill text
+bills/109s228is.html	https://www.govinfo.gov/content/pkg/BILLS-109s228is/html/BILLS-109s228is.htm	2026-12-30	92b562f3cf13dc94a7ee68151b12efdfb2157270fc5190a6877220120a51f525	bill text
+bills/110hr1440ih.html	https://www.govinfo.gov/content/pkg/BILLS-110hr1440ih/html/BILLS-110hr1440ih.htm	2026-12-30	6f155fd3e5b6206369eadd9ed1d8296479aa3d94a214e16c83c97b067a21bad1	bill text
+bills/110hr789ih.html	https://www.govinfo.gov/content/pkg/BILLS-110hr789ih/html/BILLS-110hr789ih.htm	2026-12-30	c1249fee60fe5ecb38501521ac5ca9773dc84d1eda00568e92a7895e9597fbde	bill text
+bills/110s640is.html	https://www.govinfo.gov/content/pkg/BILLS-110s640is/html/BILLS-110s640is.htm	2026-12-30	a599a06af67cb24d41b1f2d02daca52d7130c7be7622abf5a94327cc02791bf0	bill text
+bills/111hr2115ih.html	https://www.govinfo.gov/content/pkg/BILLS-111hr2115ih/html/BILLS-111hr2115ih.htm	2026-12-30	6592466f5ca1aa0bda2237600e695176f66ff206bcc72c25a6b94836790e9da4	bill text
+bills/117hr5986ih.html	https://www.govinfo.gov/content/pkg/BILLS-117hr5986ih/html/BILLS-117hr5986ih.htm	2026-12-30	ea4ca65abfa274057fde060977f897752b49edb3723e3c5cfcff186eb72fed48	bill text
+bills/118hr4182ih.html	https://www.govinfo.gov/content/pkg/BILLS-118hr4182ih/html/BILLS-118hr4182ih.htm	2026-12-30	3686a206a5464ae2feb87b3e40c1cdc5914f2bb4c8bfa4103ee396f40574706c	bill text
+bills/119hr6680ih.html	https://www.govinfo.gov/content/pkg/BILLS-119hr6680ih/html/BILLS-119hr6680ih.htm	2026-12-30	2c30569267cf3deca41f483ceac7c016fb6393e4bee0974a4d255623a414d67d	bill text, read and not counted: it orders no office
+bills/119hr7602ih.html	https://www.govinfo.gov/content/pkg/BILLS-119hr7602ih/html/BILLS-119hr7602ih.htm	2026-12-30	63b256ee70e4b4c364e7f47227b585f64aba21928d6bd9d495d9f2b5471cf4b2	bill text
+bills/119s5113is.html	https://www.govinfo.gov/content/pkg/BILLS-119s5113is/html/BILLS-119s5113is.htm	2026-12-30	b928534cd2325d4f15c28efcded907becfaee6e08facb2581a46467ddd599fd4	bill text
+lifetables/health_us_2017_table015.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/Health_US/hus17tables/table015.xlsx	2026-12-30	b36fd167dda33b95142ae83ef1ded391505804fb9c0533dc0ef6a5ce70b00e7f	life expectancy in a printed table, for comparison
+lifetables/nvsr_63_07_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/63_07/Table02.xlsx	2026-12-30	cf6604562d79049bf9d388b1a6d6a934e487ce8c08ccb218e42f7254afd5ca2e	CDC life table
+lifetables/nvsr_63_07_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/63_07/Table03.xlsx	2026-12-30	8935b323379a84b4848c211e11c7449ab0ff2a88ae28225c1673ec624ab5c394	CDC life table
+lifetables/nvsr_69-12_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/69-12/Table02.xlsx	2026-12-30	927e3bf671de5cd0afb2539fa049e5c00c5a1fbc88f3aac136148587d047c520	CDC life table
+lifetables/nvsr_69-12_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/69-12/Table03.xlsx	2026-12-30	f8d1e04c3cfb2c26de715e85918e7162240dc696d06543bde4d23590b776550c	CDC life table
+lifetables/nvsr_70-19_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/70-19/Table02.xlsx	2026-12-30	0f039922cf41bb31c296d08aa9fdc13b07fa994ec36a4238dc79557a9d6d0da7	CDC life table
+lifetables/nvsr_70-19_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/70-19/Table03.xlsx	2026-12-30	cc812d34519cfa8c21be4ced51813d529aea292e59272eb354dd0e11ee68ff74	CDC life table
+lifetables/nvsr_71-01_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/71-01/Table02.xlsx	2026-12-30	07e8f1646296dc17735d0fc578f1558a97bbe2c9e1f7d2b96481d30c57dd51c8	CDC life table
+lifetables/nvsr_71-01_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/71-01/Table03.xlsx	2026-12-30	87b1d8d8fb013b810e58fe6444682c1efd28d5c9468952ebc1e36efa6dfe81a8	CDC life table
+lifetables/nvsr_72-12_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/72-12/Table02.xlsx	2026-12-30	7da17d79c395e230a7c72bb43f844635671af4a0db726629d19a8eede59ca13e	CDC life table
+lifetables/nvsr_72-12_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/72-12/Table03.xlsx	2026-12-30	e681e11c6927f11b864b3330fef4ddcdc784bcdab15bb0f9c7169c2465e87fda	CDC life table
+lifetables/nvsr_74-02_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-02/Table02.xlsx	2026-12-30	3b4be1cd02973474d59a30a3cceb0fe8bae88add78ff478b79ca7c9105b2e227	CDC life table
+lifetables/nvsr_74-02_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-02/Table03.xlsx	2026-12-30	d00c7ddf1b945918c67126f03f77a89e8ea9168500195e94679b4ab43ed412ed	CDC life table
+lifetables/nvsr_74-06_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-06/Table02.xlsx	2026-12-30	80dda2d2a8109e7c1221c6dd5f6adcda75b819f383088e6aca05eec5a9e31015	CDC life table
+lifetables/nvsr_74-06_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/74-06/Table03.xlsx	2026-12-30	15b2dfe31dbefdeba17ca2d26d8684c821d18ca4a74252b57623299ecc15e8d6	CDC life table
+lifetables/nvsr_75-05_Table07.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/table07.xlsx	2026-12-30	6a16330d620aeba0facb5c0ce915156b1e1f417bb3f873b78d8a4f811798bf7f	CDC life table
+lifetables/nvsr_75-05_Table08.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table08.xlsx	2026-12-30	4785f94a2cd56b4c2f96f6726611d9a863ab2aa808801f25bf3018b5f4be6a54	CDC life table
+lifetables/nvsr_75-05_Table09.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table09.xlsx	2026-12-30	092b0c19584e55e57ed3727a9f069f0f8eee50d1ef33ce53531ae4a23a0d74f0	CDC life table
+lifetables/nvsr_75-05_Table10.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table10.xlsx	2026-12-30	496774e02f6fb9036ff2c3322481a9210f273a462e9a28be5c5fe5fdfbd76ef0	CDC life table
+lifetables/nvsr_75-05_Table11.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table11.xlsx	2026-12-30	bef2476e1053765cd5c4f2d562b1c15fd3d862a35f046fabe44c987cca910811	CDC life table
+lifetables/nvsr_75-05_Table12.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table12.xlsx	2026-12-30	556ba95efc2f7313bb05289263563b1c8b44f4c41ee7155422b2e5f1c11c73f5	CDC life table
+lifetables/nvsr_75-05_table02.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table02.xlsx	2026-12-30	f7908e92f47f6250308d671abb0a30b74f86aa5d3e6d402a5d092054ed8a5ea0	CDC life table
+lifetables/nvsr_75-05_table03.xlsx	https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/75-05/Table03.xlsx	2026-12-30	3024d85dc0566dfad80a4ea76dc988694f7a276a6f15e6b2316ad5e9cf5477ef	CDC life table

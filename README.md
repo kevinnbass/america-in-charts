@@ -40,6 +40,46 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Men are now rarer in college than women were in 1972
+
+![Men's and women's share of all college students, 1947 to 2024: women 43 percent in 1972, men 42 percent in 2024, the lines cross in 1979](figures/men_are_now_rarer_in_college_than_women_were_in_1972/CARD.png)
+
+In the fall of 2024 men were 42.3% of America's college students; in the fall of 1972, the year of Title IX, women were 43.1%. Every fall from 1947, from the Department of Education's tables; the lines cross in 1979. Against it: more men are in college than in 1972 (8.3 million after 5.2 million), the gap is 20 years old, and in 2021 a third of the men without a degree said that they just didn't want to finish.
+
+Folder: [figures/men_are_now_rarer_in_college_than_women_were_in_1972/](figures/men_are_now_rarer_in_college_than_women_were_in_1972/) · [LIMITS](figures/men_are_now_rarer_in_college_than_women_were_in_1972/LIMITS.md)
+
+#### Federal law orders eight health offices for women and none for men
+
+![Top: years that women outlive men, 2.0 in 1900, 7.8 in 1979, 5.0 in 2025. Bottom: health offices that federal law orders, eight for women since 2021, none for men](figures/federal_law_orders_eight_health_offices_for_women_and_none_for_men/CARD.png)
+
+The U.S. Code orders eight health offices for women and none for men; one law allows an office for American Indian men. All eight with their sections and years, beside the years that women outlived men, every year from 1900 to 2025 (5.0 in 2025). Against it: women had been left out of studies, the gap was 7.8 years in 1979, long before the first of these offices, and nothing here says that a missing office causes the gap.
+
+Folder: [figures/federal_law_orders_eight_health_offices_for_women_and_none_for_men/](figures/federal_law_orders_eight_health_offices_for_women_and_none_for_men/) · [LIMITS](figures/federal_law_orders_eight_health_offices_for_women_and_none_for_men/LIMITS.md)
+
+#### Boys are 66 percent of top math scorers and 39 percent of A students
+
+![Boys' share of top math scorers and of A students in math, 1990 to 2024: 66 percent and 39 percent in 2019](figures/boys_are_66_percent_of_top_math_scorers_and_39_percent_of_a_students/CARD.png)
+
+In 2019 boys were 66% of the students at the top level of the national math test in 12th grade, and 39% of the graduates with an A average in math. From the Department of Education's test and transcript studies since 1990, with 15,120 students of one federal study: the same math score, and math grades a quarter point apart. Against it: the top level is 3% of the students, girls lead in reading, and the grade gap of younger children all but vanishes once teachers' ratings of behavior are counted.
+
+Folder: [figures/boys_are_66_percent_of_top_math_scorers_and_39_percent_of_a_students/](figures/boys_are_66_percent_of_top_math_scorers_and_39_percent_of_a_students/) · [LIMITS](figures/boys_are_66_percent_of_top_math_scorers_and_39_percent_of_a_students/LIMITS.md)
+
+#### 6.7 million men in their prime have no job and aren't looking
+
+![Share of American men aged 25 to 54 with no job, 1955 to 2026: not looking 2.6 percent in 1955 and 10.5 percent in 2026, looking 3.1 and 3.3 percent](figures/millions_of_men_in_their_prime_have_no_job_and_arent_looking/CARD.png)
+
+In January to November 2026, 6.7 million American men aged 25 to 54 had no job and weren't looking for one: 10.5% of them, after 2.6% in 1955. Every year, counted three ways, with what the men say they do and the 38 countries of the OECD side by side. Against it: the share was higher in 2014 and 2020, 44% are ill or disabled, only 16% want a job or might, and two official reports read the cause in opposite ways.
+
+Folder: [figures/millions_of_men_in_their_prime_have_no_job_and_arent_looking/](figures/millions_of_men_in_their_prime_have_no_job_and_arent_looking/) · [LIMITS](figures/millions_of_men_in_their_prime_have_no_job_and_arent_looking/LIMITS.md)
+
+#### Work kills eleven men for every woman in America
+
+![People killed at work each year, 1992 to 2024: men from 5,774 to 4,657, women from 443 to 413](figures/work_kills_eleven_men_for_every_woman_in_america/CARD.png)
+
+In 2024 work killed 4,657 men and 413 women in the United States, eleven men for every woman. Men were 93% of the dead in 1992, the first year of the count, and 92% in 2024. Every year from the Census of Fatal Occupational Injuries. Against it: men work 55 of every 100 hours and hold 96% of the jobs in construction and mining, and in 2024 work killed 1,117 fewer men than in 1992.
+
+Folder: [figures/work_kills_eleven_men_for_every_woman_in_america/](figures/work_kills_eleven_men_for_every_woman_in_america/) · [LIMITS](figures/work_kills_eleven_men_for_every_woman_in_america/LIMITS.md)
+
 #### Young men didn't move right. Young women moved left.
 
 ![Share of Americans aged 18 to 29 who call themselves liberal, 1999 to 2023: men 24 to 25 percent, women 29 to 40 percent](figures/young_men_didnt_move_right_young_women_moved_left/CARD.png)

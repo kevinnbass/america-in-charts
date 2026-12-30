@@ -1,0 +1,15 @@
+# Limits
+- **One count, several printings.** All deaths come from the Census of Fatal Occupational Injuries of the Bureau of Labor Statistics, which began with 1992. The numbers stand in the places that `tables/1_killed_at_work_1992_2024.tsv` names for each year. The bureau's figures are cited from these printings.
+- **Years reckoned from a printed share.** For 1993, 1996, 1998, 1999, 2000 and 2019 the source prints women's share with one decimal. The split can be off by about three deaths.
+- **2001** is what is left of the bureau's own total of 106,194 men for 1992 to 2011 after the other 19 years. It can be off by about 15.
+- **2021 and 2023.** For 2021 one report first printed 446 women, a later one 448. We use 448. In 2023 the men are the total less the women, and a few deaths without a recorded sex may be among them.
+- **2013** has one death without a sex.
+- **Sept. 11, 2001.** The yearly totals leave out the people killed at work in the attacks, as the bureau's do.
+- **What counts as a death at work.** Accidents, murders, suicides and overdoses at work. In 2024 there were 470 murders and 263 suicides. Deaths from illnesses caused by work aren't in it.
+- **Workers' shares** are for people 20 and older, because the printed table has teenagers without their sex.
+- **Hours.** Usual hours a week times the people who worked in 2024, ages 16 to 64. Weeks worked in the year aren't in it. With these hours men died 9.2 times as often as women in 2024. The institute's own rates for 1998 to 2022 give more than nine times. The bureau's rates for 2011 were 5.7 for men and 0.7 for women for each 100,000 full-time workers.
+- **Choice.** The paper of 2004 says how much the risk of death explains of the different jobs of men and women, about one quarter. It doesn't say how much of the gap in deaths is choice. The number is from its abstract.
+- **Same job, same risk?** These counts don't show whether a man and a woman in the same job die equally often.
+- **The summary.** The text of the bureau's release for 2024, as reprinted by a safety association, has one sentence on the sex of the dead: "Women accounted for 8.1 percent (413) of all worker fatalities but 15.3 percent (72) of fatalities due to homicides in 2024." The words men and male aren't in that text. The bureau does publish the number of men, in its tables.
+- **Vietnam.** 58,220 is the number of American military dead in the National Archives' file, 8 of them women.
+- The newest year in these sources is 2024.

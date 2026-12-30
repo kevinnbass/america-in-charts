@@ -1,0 +1,16 @@
+# Limits
+- **2026 is eleven months,** January to November. 2025 is also eleven months: there was no survey in October 2025. The other years have twelve. Nothing is seasonally adjusted.
+- **"Not looking"** means no job in the week of the survey and no active search in the four weeks before, or not free to start. Some of these men looked earlier.
+- **Who is counted:** civilians in households. Men in prison, in other institutions and in uniform are in neither the number nor the total. An older official table that counts men in institutions and soldiers too gives 96.5%, 96.9% and 95.1% in the labor force in 1955 for the ages 25 to 34, 35 to 44 and 45 to 54. That makes 3.8% outside it, not 2.6% (our sum).
+- **The first year is 1955** because the OECD file starts there. The White House report of 2016 puts the peak of men's participation in 1954.
+- **The survey was changed** several times. The Economic Report of the President names "particularly notable changes" in 15 years, 1994 among them. The share went from 7.4% in 1993 to 8.3% in 1994, and a part of that step can come from the new survey.
+- **New population figures** come into the survey every January. In January 2026 the number of all men aged 25 to 54 fell from 65.4 million to 63.9 million in one month. The number not looking fell with it, from 7.0 to 6.6 million. So the share is the better measure.
+- **Ill or disabled** is what the men, or somebody in their household, say. It adds two answers of the survey: "disabled" as the reason for being out of the labor force (2,455,000) and "disabled" or "ill" as the best description of the situation (456,000). It is no medical finding.
+- **A second survey question gives nearly the same order.** Of the 6.66 million men this age who did not work at all in 2025, 40% named illness or disability as the main reason, 14% taking care of home, 12% school, 11% that they could not find work and 11% retirement (`tables/5_no_work_in_all_of_2025.tsv`). Some of these men were looking for work.
+- **"Want a job"** counts yes, maybe and it depends.
+- **Schooling:** in 1964 most men had a high school degree or less, now 37% of this age do. Today's group is smaller and not the same kind of group. The 1964 number, 97% in the labor force, is the White House report's.
+- **Cause isn't settled.** The White House economists of 2016 and the committee Republicans of 2021 read the same decline in opposite ways. Both are quoted on the page.
+- **The pain survey** was an online panel of 571 men, not an official survey. Pain medication includes aspirin and the like. Nearly two thirds of those who took any took a prescription drug.
+- **Raw files and official totals** differ by up to 20,000 men in a single month, because the Census Bureau changes some ages in the public file for privacy. The yearly means differ by less than 1 in 1,000.
+- **Sample:** about 16,000 men this age answer each month, about 1,700 of them neither working nor looking.
+- **Countries** ask in their own surveys and define schooling, service and institutions a little differently. Turkey, Finland, America and Italy lie within 0.3 points, so the sixth place can change from year to year.
