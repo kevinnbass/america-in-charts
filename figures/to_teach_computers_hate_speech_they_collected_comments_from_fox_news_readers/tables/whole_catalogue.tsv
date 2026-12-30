@@ -1,0 +1,124 @@
+number	language	collection	address	document opened	names a political side	political site or forum it took from
+1	Albanian	Detecting Abusive Albanian	https://arxiv.org/abs/2107.13592	yes	none	none found
+2	Arabic	Let-Mi: An Arabic Levantine Twitter Dataset for Misogynistic Language	https://arxiv.org/abs/2103.10195	yes	none	none found
+3	Arabic	Are They our Brothers? Analysis and Detection of Religious Hate Speech in the Arabic Twittersphere	https://ieeexplore.ieee.org/document/8508247	no	not known	not known
+4	Arabic	Multilingual and Multi-Aspect Hate Speech Analysis (Arabic)	https://arxiv.org/abs/1908.11049	yes	both	none found
+5	Arabic	L-HSAB: A Levantine Twitter Dataset for Hate Speech and Abusive Language	https://www.aclweb.org/anthology/W19-3512	yes	none	none found
+6	Arabic	Abusive Language Detection on Arabic Social Media (Twitter)	https://www.aclweb.org/anthology/W17-3008	yes	none	none found
+7	Arabic	Abusive Language Detection on Arabic Social Media (Al Jazeera)	https://www.aclweb.org/anthology/W17-3008	yes	none	none found
+8	Arabic	Dataset Construction for the Detection of Anti-Social Behaviour in Online Communication in Arabic	https://www.sciencedirect.com/science/article/pii/S1877050918321756	no	not known	not known
+9	Bengali	Hate Speech Detection in the Bengali language: A Dataset and its Baseline Evaluation	https://arxiv.org/pdf/2012.09686.pdf	yes	none	none found
+10	Chinese	SWSR: A Chinese Dataset and Lexicon for Online Sexism Detection	https://www.sciencedirect.com/science/article/abs/pii/S2468696421000604#fn1	yes	none	none found
+11	Croatian	CoRAL: a Context-aware Croatian Abusive Language Dataset	https://aclanthology.org/2022.findings-aacl.21/	yes	only right	none found
+12	Croatian	Datasets of Slovene and Croatian Moderated News Comments	https://www.aclweb.org/anthology/W18-5116	yes	none	none found
+13	Croatian	Automating News Comment Moderation with Limited Resources: Benchmarking in Croatian and Estonian	https://jlcl.org/content/2-allissues/1-heft1-2020/jlcl_2020-1_3.pdf	no	not known	not known
+14	Danish	Offensive Language and Hate Speech Detection for Danish	http://www.derczynski.com/papers/danish_hsd.pdf	yes	only left	none found
+15	Danish	BAJER: Misogyny in Danish	https://aclanthology.org/2021.acl-long.247/	yes	both	none found
+16	Dutch	The Dutch Abusive Language Corpus v1.0 (DALC v1.0)	https://aclanthology.org/2021.woah-1.6.pdf	yes	none	none found
+17	English	Not All Counterhate Tweets Elicit the Same Replies: A Fine-Grained Analysis	https://aclanthology.org/2023.starsem-1.8/	yes	none	none found
+18	English	Pinpointing Fine-Grained Relationships between Hateful Tweets and Replies	https://ojs.aaai.org/index.php/AAAI/article/view/21284	no	not known	not known
+19	English	Large-Scale Hate Speech Detection with Cross-Domain Transfer	https://aclanthology.org/2022.lrec-1.238/	yes	both	none found
+20	English	ConvAbuse	https://aclanthology.org/2021.emnlp-main.587/	yes	both	none found
+21	English	Measuring Hate Speech	https://arxiv.org/abs/2009.10277	yes	none	none found
+22	English	Learning From the Worst (Dynamically generated hate speech dataset)	https://aclanthology.org/2021.acl-long.132/	yes	none	none found
+23	English	The 'Call me sexist, but' sexism dataset	https://ojs.aaai.org/index.php/ICWSM/article/view/18085/17888	no	not known	not known
+24	English	Hate Towards the Political Opponent: A Twitter Corpus Study of the 2020 US Elections on the Basis of Offensive Speech and Stance Detection	https://aclanthology.org/2021.wassa-1.18/	yes	both	none found
+25	English	AbuseEval v1.0	http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.760.pdf	no	not known	not known
+26	English	Do You Really Want to Hurt Me? Predicting Abusive Swearing in Social Media	https://www.aclweb.org/anthology/2020.lrec-1.765.pdf	yes	both	none found
+27	English	Multimodal Meme Dataset (MultiOFF) for Identifying Offensive Content in Image and Text	https://www.aclweb.org/anthology/2020.trac-1.6.pdf	yes	none	none found
+28	English	Hatemoji: A Test Suite and Adversarially-Generated Dataset for Benchmarking and Detecting Emoji-based Hate	https://arxiv.org/abs/2108.05921	yes	none	none found
+29	English	HateCheck: Functional Tests for Hate Speech Detection Models	https://arxiv.org/pdf/2012.15606.pdf	yes	none	none found
+30	English	Semeval-2021 Task 5: Toxic Spans Detection	https://aclanthology.org/2021.semeval-1.6.pdf	yes	only left	none found
+31	English	ToxiSpanSE: An Explainable Toxicity Detection in Code Review Comments	https://arxiv.org/abs/2307.03386	yes	none	none found
+32	English	Human-in-the-Loop for Data Collection: a Multi-Target Counter Narrative Dataset to Fight Online Hate Speech	https://aclanthology.org/2021.acl-long.250.pdf	yes	none	none found
+33	English	HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection	https://arxiv.org/abs/2012.10289	yes	none	none found
+34	English	ALONE: A Dataset for Toxic Behavior among Adolescents on Twitter	https://arxiv.org/pdf/2008.06465.pdf	yes	none	none found
+35	English	Towards a Comprehensive Taxonomy and Large-Scale Annotated Corpus for Online Slur Usage	https://www.aclweb.org/anthology/2020.alw-1.17.pdf	yes	both	none found
+36	English	Multimodal Meme Dataset (MultiOFF) for Identifying Offensive Content in Image and Text	https://www.aclweb.org/anthology/2020.trac-1.6.pdf	yes	none	none found
+37	English	Predicting the Type and Target of Offensive Posts in Social Media	https://aclanthology.org/N19-1144.pdf	yes	both	Breitbart; The New Yorker tried and dropped
+38	English	Nuanced metrics for measuring unintended bias with real data for text classification	https://arxiv.org/pdf/1903.04561.pdf	yes	none	none found
+39	English	Introducing CAD: the Contextual Abuse Dataset	https://aclanthology.org/2021.naacl-main.182.pdf	yes	both	none found
+40	English	Automated Hate Speech Detection and the Problem of Offensive Language	https://ojs.aaai.org/index.php/ICWSM/article/view/14955)	yes	none	none found
+41	English	Hate Speech Dataset from a White Supremacy Forum	https://www.aclweb.org/anthology/W18-5102.pdf	yes	only right	a white supremacist forum
+42	English	Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter	https://www.aclweb.org/anthology/N16-2013	yes	none	none found
+43	English	Detecting Online Hate Speech Using Context Aware Models	https://arxiv.org/pdf/1710.07395.pdf	yes	only right	Fox News alone
+44	English	The Gab Hate Corpus: A collection of 27k posts annotated for hate speech	https://psyarxiv.com/hqjxn/	no	not known	not known
+45	English	Are You a Racist or Am I Seeing Things? Annotator Influence on Hate Speech Detection on Twitter	https://pdfs.semanticscholar.org/3eeb/b7907a9b94f8d65f969f63b76ff5f643f6d3.pdf	no	not known	not known
+46	English	When Does a Compliment Become Sexist? Analysis and Classification of Ambivalent Sexism Using Twitter Data	https://pdfs.semanticscholar.org/225f/f8a6a562bbb64b22cebfcd3288c6b930d1ef.pdf	no	not known	not known
+47	English	Overview of the Task on Automatic Misogyny Identification at IberEval 2018 (English)	http://ceur-ws.org/Vol-2150/overview-AMI.pdf	yes	none	none found
+48	English	CONAN - COunter NArratives through Nichesourcing: a Multilingual Dataset of Responses to Fight Online Hate Speech (English)	https://www.aclweb.org/anthology/P19-1271.pdf	yes	none	none found
+49	English	Characterizing and Detecting Hateful Users on Twitter	https://arxiv.org/pdf/1803.08977.pdf	yes	none	none found
+50	English	A Benchmark Dataset for Learning to Intervene in Online Hate Speech (Gab)	https://arxiv.org/abs/1909.04251	yes	only right	The_Donald among ten Reddit forums; Gab
+51	English	A Benchmark Dataset for Learning to Intervene in Online Hate Speech (Reddit)	https://arxiv.org/abs/1909.04251	yes	only right	The_Donald among ten Reddit forums; Gab
+52	English	Multilingual and Multi-Aspect Hate Speech Analysis (English)	https://arxiv.org/abs/1908.11049	yes	both	none found
+53	English	Exploring Hate Speech Detection in Multimodal Publications	https://arxiv.org/pdf/1910.03814.pdf	yes	none	none found
+54	English	Predicting the Type and Target of Offensive Posts in Social Media	https://arxiv.org/pdf/1902.09666.pdf	yes	both	Breitbart; The New Yorker tried and dropped
+55	English	hatEval, SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter (English)	https://www.aclweb.org/anthology/S19-2007	yes	none	none found
+56	English	Peer to Peer Hate: Hate Speech Instigators and Their Targets	https://aaai.org/ocs/index.php/ICWSM/ICWSM18/paper/view/17905/16996	yes	none	none found
+57	English	Overview of the HASOC track at FIRE 2019: Hate Speech and Offensive Content Identification in Indo-European Languages	https://dl.acm.org/doi/pdf/10.1145/3368567.3368584?download=true	no	not known	not known
+58	English	Detecting East Asian Prejudice on Social media	https://www.aclweb.org/anthology/2020.alw-1.19.pdf	yes	none	none found
+59	English	Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior	https://arxiv.org/pdf/1802.00393.pdf	yes	none	none found
+60	English	A Large Labeled Corpus for Online Harassment Research	http://www.cs.umd.edu/~golbeck/papers/trolling.pdf	yes	both	none found
+61	English	Ex Machina: Personal Attacks Seen at Scale, Personal attacks	https://arxiv.org/pdf/1610.08914	yes	none	none found
+62	English	Ex Machina: Personal Attacks Seen at Scale, Toxicity	https://arxiv.org/pdf/1610.08914	yes	none	none found
+63	English	Detecting cyberbullying in online communities (World of Warcraft)	http://aisel.aisnet.org/ecis2016_rp/61/	no	not known	not known
+64	English	Detecting cyberbullying in online communities (League of Legends)	http://aisel.aisnet.org/ecis2016_rp/61/	no	not known	not known
+65	English	A Quality Type-aware Annotated Corpus and Lexicon for Harassment Research	https://arxiv.org/pdf/1802.09416.pdf	yes	both	none found
+66	English	Ex Machina: Personal Attacks Seen at Scale, Aggression and Friendliness	https://arxiv.org/pdf/1610.08914	yes	none	none found
+67	English	Are Chess Discussions Racist? An Adversarial Hate Speech Data Set	https://arxiv.org/pdf/2011.10280.pdf	yes	none	none found
+68	English	ETHOS: an Online Hate Speech Detection Dataset (Binary)	https://arxiv.org/pdf/2006.08328.pdf	yes	only right	The_Donald among four Reddit forums; YouTube
+69	English	ETHOS: an Online Hate Speech Detection Dataset (Multi label)	https://arxiv.org/pdf/2006.08328.pdf	yes	only right	The_Donald among four Reddit forums; YouTube
+70	English	Twitter Sentiment Analysis		yes	only left	none found
+71	English	Toxicity Detection in Software Engineering: Automated Identification of Toxic Code Reviews Using ToxiCR	https://dl.acm.org/doi/abs/10.1145/3583562	no	not known	not known
+72	English	Toxicity Detection: Does Context Really Matter? CAT-LARGE (No Context)	https://arxiv.org/pdf/2006.00998.pdf	yes	none	none found
+73	English	Toxicity Detection: Does Context Really Matter? CAT-LARGE (With Context)	https://arxiv.org/pdf/2006.00998.pdf	yes	none	none found
+74	English	Anatomy of Online Hate: Developing a Taxonomy and Machine Learning Models for Identifying and Classifying Hate in Online News Media	https://www.aaai.org/ocs/index.php/ICWSM/ICWSM18/paper/viewFile/17885/17024	no	not known	not known
+75	Estonian	Automating News Comment Moderation with Limited Resources: Benchmarking in Croatian and Estonian	https://jlcl.org/content/2-allissues/1-heft1-2020/jlcl_2020-1_3.pdf	no	not known	not known
+76	Estonian	HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection	https://arxiv.org/pdf/2012.10289.pdf	yes	none	none found
+77	French	CONAN - COunter NArratives through Nichesourcing: a Multilingual Dataset of Responses to Fight Online Hate Speech (French)	https://www.aclweb.org/anthology/P19-1271.pdf	yes	none	none found
+78	French	Multilingual and Multi-Aspect Hate Speech Analysis (French)	https://arxiv.org/abs/1908.11049	yes	both	none found
+79	French	CyberAgressionAdo-v1	https://hal.science/hal-03765860	no	not known	not known
+80	German	DeTox: A Comprehensive Dataset for German Offensive Language and Conversation Analysis	https://aclanthology.org/2022.woah-1.14.pdf	yes	none	none found
+81	German	RP-Mod & RP-Crowd: Moderator- and Crowd-Annotated German News Comment Datasets	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/c9e1074f5b3f9fc8ea15d152add07294-Paper-round2.pdf	yes	none	none found
+82	German	Measuring the Reliability of Hate Speech Annotations: The Case of the European Refugee Crisis	https://arxiv.org/pdf/1701.08118.pdf	yes	none	none found
+83	German	Detecting Offensive Statements Towards Foreigners in Social Media	https://pdfs.semanticscholar.org/23dc/df7c7e82807445afd9f19474fc0a3d8169fe.pdf	yes	none	none found
+84	German	GermEval 2018	https://www.researchgate.net/publication/327914386_Overview_of_the_GermEval_2018_Shared_Task_on_the_Identification_of_Offensive_Language	no	not known	not known
+85	German	Overview of the HASOC track at FIRE 2019: Hate Speech and Offensive Content Identification in Indo-European Languages	https://dl.acm.org/doi/pdf/10.1145/3368567.3368584?download=true	no	not known	not known
+86	German	GAHD: A German Adversarial Hate Speech Dataset	https://arxiv.org/abs/2403.19559	yes	none	none found
+87	Greek	Deep Learning for User Comment Moderation, Flagged Comments	https://www.aclweb.org/anthology/W17-3004](https://www.aclweb.org/anthology/W17-3004	yes	none	none found
+88	Greek	Deep Learning for User Comment Moderation, Moderated Comments	https://www.aclweb.org/anthology/W17-3004	yes	none	none found
+89	Greek	Offensive Language Identification in Greek	https://arxiv.org/pdf/2003.07459v1.pdf	yes	none	none found
+90	Hindi / Hindi-English	Hostility Detection Dataset in Hindi	https://arxiv.org/pdf/2011.03588.pdf	yes	none	none found
+91	Hindi / Hindi-English	Aggression-annotated Corpus of Hindi-English Code-mixed Data	https://arxiv.org/pdf/1803.09402	yes	none	none found
+92	Hindi / Hindi-English	Aggression-annotated Corpus of Hindi-English Code-mixed Data	https://arxiv.org/pdf/1803.09402	yes	none	none found
+93	Hindi / Hindi-English	Did You Offend Me? Classification of Offensive Tweets in Hinglish Language	https://www.aclweb.org/anthology/W18-5118	yes	none	none found
+94	Hindi / Hindi-English	A Dataset of Hindi-English Code-Mixed Social Media Text for Hate Speech Detection	https://www.aclweb.org/anthology/W18-1105	yes	none	none found
+95	Hindi / Hindi-English	Overview of the HASOC track at FIRE 2019: Hate Speech and Offensive Content Identification in Indo-European Languages	https://dl.acm.org/doi/pdf/10.1145/3368567.3368584?download=true	no	not known	not known
+96	Indonesian	Hate Speech Detection in the Indonesian Language: A Dataset and Preliminary Study	https://ieeexplore.ieee.org/document/8355039	no	not known	not known
+97	Indonesian	Multi-Label Hate Speech and Abusive Language Detection in Indonesian Twitter	https://www.aclweb.org/anthology/W19-3506	yes	only left	none found
+98	Indonesian	A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media	https://www.sciencedirect.com/science/article/pii/S1877050918314583	no	not known	not known
+99	Korean	BEEP! Korean Corpus of Online News Comments for Toxic Speech Detection	https://www.aclweb.org/anthology/2020.socialnlp-1.4/	yes	none	none found
+100	Latvian	Latvian newspaper user comment dataset	https://aclanthology.org/2021.hackashop-1.14.pdf	yes	none	none found
+101	Italian	An Italian Twitter Corpus of Hate Speech against Immigrants	https://www.aclweb.org/anthology/L18-1443	yes	only left	none found
+102	Italian	Overview of the EVALITA 2018 Hate Speech Detection Task (Facebook)	http://ceur-ws.org/Vol-2263/paper010.pdf	yes	none	none found
+103	Italian	Overview of the EVALITA 2018 Hate Speech Detection Task (Twitter)	http://ceur-ws.org/Vol-2263/paper010.pdf	yes	none	none found
+104	Italian	Automatic Misogyny Identification (AMI) at Evalita 2020	http://ceur-ws.org/Vol-2765/paper161.pdf	yes	none	none found
+105	Italian	CONAN - COunter NArratives through Nichesourcing: a Multilingual Dataset of Responses to Fight Online Hate Speech (Italian)	https://www.aclweb.org/anthology/P19-1271.pdf	yes	none	none found
+106	Italian	Creating a WhatsApp Dataset to Study Pre-teen Cyberbullying	https://www.aclweb.org/anthology/W18-5107	yes	none	none found
+107	Polish	Results of the PolEval 2019 Shared Task 6:First Dataset and Open Shared Task for Automatic Cyberbullying Detection in Polish Twitter	http://poleval.pl/files/poleval2019.pdf	no	not known	not known
+108	Portuguese	Toxic Language Dataset for Brazilian Portuguese (ToLD-Br)	https://arxiv.org/abs/2010.04543	yes	none	none found
+109	Portuguese	A Hierarchically-Labeled Portuguese Hate Speech Dataset	https://www.aclweb.org/anthology/W19-3510	yes	only left	none found
+110	Portuguese	Offensive Comments in the Brazilian Web: A Dataset and Baseline Results	http://www.each.usp.br/digiampietri/BraSNAM/2017/p04.pdf	no	not known	not known
+111	Portuguese	Offensive Language Identification Dataset for Brazilian Portuguese (OLID-BR)	https://link.springer.com/article/10.1007/s10579-023-09657-0	no	not known	not known
+112	Russian	Automatic Toxic Comment Detection in Social Media for Russian	https://github.com/alla-g/toxicity-detection-thesis/blob/main/toxicity_corpus/DATASTATEMENT.md	no	not known	not known
+113	Russian	Reducing Unintended Identity Bias in Russian Hate Speech Detection	https://aclanthology.org/2020.alw-1.8.pdf	yes	none	none found
+114	Russian	Detection of Abusive Speech for Mixed Sociolects of Russian and Ukrainian Languages	https://nlp.fi.muni.cz/raslan/2018/paper04-Andrusyak.pdf	yes	none	none found
+115	Russian	Russian South Park	https://aclanthology.org/2021.bsnlp-1.3/	yes	none	none found
+116	Slovene	Datasets of Slovene and Croatian Moderated News Comments	https://www.aclweb.org/anthology/W18-5116	yes	none	none found
+117	Spanish	Overview of MEX-A3T at IberEval 2018: Authorship and Aggressiveness Analysis in Mexican Spanish Tweets	http://ceur-ws.org/Vol-2150/overview-mex-a3t.pdf	yes	none	none found
+118	Spanish	Overview of the Task on Automatic Misogyny Identification at IberEval 2018 (Spanish)	http://ceur-ws.org/Vol-2150/overview-AMI.pdf	yes	none	none found
+119	Spanish	hatEval, SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter (Spanish)	https://www.aclweb.org/anthology/S19-2007	yes	none	none found
+120	Turkish	Large-Scale Hate Speech Detection with Cross-Domain Transfer	https://aclanthology.org/2022.lrec-1.238/	yes	both	none found
+121	Turkish	A Corpus of Turkish Offensive Language on Social Media	https://coltekin.github.io/offensive-turkish/troff.pdf	yes	none	none found
+122	Ukranian	Detection of Abusive Speech for Mixed Sociolects of Russian and Ukrainian Languages	https://nlp.fi.muni.cz/raslan/2018/paper04-Andrusyak.pdf	yes	none	none found
+123	Urdu	Hate-Speech and Offensive Language Detection in Roman Urdu	https://www.aclweb.org/anthology/2020.emnlp-main.197/	yes	none	none found

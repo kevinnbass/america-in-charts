@@ -1,0 +1,14 @@
+search	offensive %	part	political
+medical marijuana	0.0	trial run, then dropped	no
+they are	5.9	trial run, then dropped	no
+to:NewYorker	8.3	trial run, then dropped	yes
+you are	21.0	finished collection	no
+she is	26.6	finished collection	no
+to:BreitBartNews	31.6	finished collection	yes
+he is	32.4	finished collection	no
+gun control	34.7	finished collection	yes
+-filter:safe	58.9	finished collection	no
+conservatives	23.2	finished collection	yes
+antifa	26.7	finished collection	yes
+MAGA	27.7	finished collection	yes
+liberals	38.0	finished collection	yes

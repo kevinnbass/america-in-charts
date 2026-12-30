@@ -1,0 +1,11 @@
+what	number	rule
+entries in the catalogue	123	headings with a "Link to publication" on the saved page; a few collections stand there more than once
+entries whose document was opened	98	the others were closed or did not answer; nothing is said about them
+entries that name only the right	7	documents found by a word search (names of parties, politicians, news sites and forums), then decided by reading the sentences around each hit; not every document was read from end to end
+entries that name only the left	6	documents found by a word search (names of parties, politicians, news sites and forums), then decided by reading the sentences around each hit; not every document was read from end to end
+entries that name both sides	15	documents found by a word search (names of parties, politicians, news sites and forums), then decided by reading the sentences around each hit; not every document was read from end to end
+entries that name no side	70	documents found by a word search (names of parties, politicians, news sites and forums), then decided by reading the sentences around each hit; not every document was read from end to end
+entries that took from Fox News or The_Donald	5	three collections, two of them entered twice
+entries that tried both sides and dropped the left one	2	one collection, entered twice
+entries from a white supremacist forum	1	counted by itself
+entries that took from a news site or forum of the left alone	0	the search had The New Yorker, The New York Times, The Guardian, The Washington Post, HuffPost, MSNBC, r/politics, ChapoTrapHouse and others; control: it found The New Yorker in the fourth collection. News sites in other languages were not sorted by side

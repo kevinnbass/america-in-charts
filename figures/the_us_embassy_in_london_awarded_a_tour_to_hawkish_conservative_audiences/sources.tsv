@@ -1,0 +1,8 @@
+paper	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	3557b26e3c4c96974dfc6339b193f425a0be9e2fd6f6ad878549392542dbcc70
+Table, the 424 grants	tables/the_424_grants.tsv	the_424_grants.tsv	2026-12-30	dd07538631bc842845766d1fb1dda38e555f23fe54853e34c232b50690b09df7
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	f42cfc8fc4739b6950c133da4a9769386153e3f9bbec47b316000e3d1e5d1ffc
+USAspending, the grant, data service	https://api.usaspending.gov/api/v2/awards/ASST_NON_SUK56024CA0015_019/	award_SUK56024CA0015.json	2026-12-30	fa1d5efa7c3350fd5278227e30fdcae409ffee77f779043ce5e6aa9db2e5fabf
+USAspending, the grant, public page	https://www.usaspending.gov/award/ASST_NON_SUK56024CA0015_019	award_page_rendered.html	2026-12-30	0d69eb11cde0a316c414b55efe8588e33fd271628eebf505395495d2a9eaa5c2
+USAspending, keyword searches, State Department grants, 2015 to 2024	https://api.usaspending.gov/api/v2/search/spending_by_award/	keyword_searches.json	2026-12-30	e8cb507e62467c5ba0db5c625439dddfb64c7c9e2da9747ed207fd1c65fd3f77
+USAspending, all State Department grants, fiscal years 2015 to 2022 and 2024	https://www.usaspending.gov/download_center/award_data_archive	state_grants.tsv.gz	2026-12-30	13ad883f75084cabe7c81a6c8dba02e38904947f35c050e223cdbeb1ca1b112f

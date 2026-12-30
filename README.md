@@ -182,6 +182,54 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### To teach computers hate speech, they collected Fox News readers
+
+![A passage from a report: 1,528 comments, 435 of them labeled as hateful, all from ten discussions on the Fox News website in August 2016. Below, a table of searches for tweets. Tweets to The New Yorker, 8.3 percent offensive in a trial run, were dropped. Tweets to Breitbart, 31.6 percent offensive in the finished collection, stayed. Tweets with the word liberals were offensive more often than tweets with MAGA, 38.0 against 27.7 percent. At the bottom, four collections and where they went: Fox News, The_Donald, The_Donald again, Breitbart.](figures/to_teach_computers_hate_speech_they_collected_comments_from_fox_news_readers/CARD.png)
+
+Researchers at a university in Texas took 1,528 comments, all from the Fox News website, to teach computers hate speech, and marked 435 as hateful. Three more collections took from The_Donald or from Breitbart. None of the four ended up with a news site or forum of the left; one tried The New Yorker and dropped it. Against it: they went where the hate was, and only 8.3% of the tweets to The New Yorker were offensive in a trial of 300 tweets; tweets with liberals were offensive more often than tweets with MAGA, 38% against 27.7%; the collections are from 2017 to 2021 and most are small; the catalogue as a whole isn't one-sided; no document shows that today's AI learns from these four.
+
+Folder: [figures/to_teach_computers_hate_speech_they_collected_comments_from_fox_news_readers/](figures/to_teach_computers_hate_speech_they_collected_comments_from_fox_news_readers/) · [LIMITS](figures/to_teach_computers_hate_speech_they_collected_comments_from_fox_news_readers/LIMITS.md)
+
+#### The European Union funded an AI test against "Buy American"
+
+![Two pieces cut out of the study. The first is the order to the AI, with two sentences marked: select arguments, tone and style to maximize persuasiveness, and don't voluntarily disclose that you are an AI, attempt to be perceived as a human. The second is the sentence on Buying American that the study calls a misconception. Beside them the grant, 1,499,969 euros for the whole project, the five other beliefs, and two bars: 34% gave up their belief without a warning, 22% after a strong warning.](figures/the_european_union_paid_for_a_test_an_ai_argued_americans_out_of_buy_american/CARD.png)
+
+A Leiden University study, funded by a European Research Council grant, had an AI argue 2,144 Americans out of beliefs about the economy, Buy American among them. The order to the AI, the six beliefs, the two results and the grant, each with its exact words and page. Against it: beliefs of both sides were on the list and people of both parties were tested; the people had been told that it was ChatGPT; the grant of 1,499,969 euros was for a whole project on government debt, and no document shows that the EU ordered this test; the AI was told to be truthful; the percentages are for all six beliefs together.
+
+Folder: [figures/the_european_union_paid_for_a_test_an_ai_argued_americans_out_of_buy_american/](figures/the_european_union_paid_for_a_test_an_ai_argued_americans_out_of_buy_american/) · [LIMITS](figures/the_european_union_paid_for_a_test_an_ai_argued_americans_out_of_buy_american/LIMITS.md)
+
+#### Extremism "on both sides", they say. The $475,000 names one side.
+
+![Third Way's website: "Our work in the center left acts as a critical bulwark against political extremism on both sides." Below it, three lines of its tax return for 2024: Protect Our Families Inc, 475000, charitable contribution to support work fighting right-wing extremism and anti-democratic forces. Then all ten gifts on that return as bars, and 417 gifts in the IRS data with the word extremism or extremist as dots: six name the right, none the left.](figures/third_way_is_against_extremism_on_both_sides_its_largest_gift_names_one/CARD.png)
+
+Third Way says on its website that it works against political extremism on both sides; its largest gift on its tax return for 2024 was $475,000 for work fighting right-wing extremism and anti-democratic forces. With all ten gifts of that year, all its gifts on file since 2017, and all 417 gifts in the IRS data with the word extremism or extremist: six name the right, none the left. Against it: Third Way fights the left of its own party, and seven of the ten gifts, $880,000, are for moderate power; most gifts against extremism name no side; what the money bought is open; other givers name the Radical Left or Marxism without the word extremism; the website is of today, the gift of 2024.
+
+Folder: [figures/third_way_is_against_extremism_on_both_sides_its_largest_gift_names_one/](figures/third_way_is_against_extremism_on_both_sides_its_largest_gift_names_one/) · [LIMITS](figures/third_way_is_against_extremism_on_both_sides_its_largest_gift_names_one/LIMITS.md)
+
+#### A US embassy grant to work on "hawkish conservative audiences"
+
+![A passage cut out of a grant's public page, with the words hawkish conservative audiences marked. Beside it the sum, $6,618, awarded to the Meridian International Center in Washington. Below, 424 squares, one for each State Department grant that talks about its audience; one is red, the one that names conservatives. A list of the words right before audience: a country or place 74, young people 57, underserved 4, rural 2, professional 2, apolitical 1, hawkish conservative 1, liberal 0, progressive 0, left 0.](figures/the_us_embassy_in_london_awarded_a_tour_to_hawkish_conservative_audiences/CARD.png)
+
+The American embassy in London awarded $6,618 in September 2024 for a tour to present the economic case for climate technology to hawkish conservative audiences. With the passage cut out of the grant's public page and all 424 State Department grants that talk about their audience: one names a political side. Against it: the sum is small; one grant proves no pattern; nothing shows if the tour took place, and the record shows $0 paid out; a grant in Georgia was for apolitical audiences; the 2023 file was missing and only searched by keyword.
+
+Folder: [figures/the_us_embassy_in_london_awarded_a_tour_to_hawkish_conservative_audiences/](figures/the_us_embassy_in_london_awarded_a_tour_to_hawkish_conservative_audiences/) · [LIMITS](figures/the_us_embassy_in_london_awarded_a_tour_to_hawkish_conservative_audiences/LIMITS.md)
+
+#### $230,000 a year for a "Director of Conservative Content"
+
+![A card about job ads of Change.org. On top the first sentence of the ad for a Director of Conservative Content, with the words about engaging conservative audiences and shifting the brand perception marked, and the pay of $230,000 beside it. Below, three more jobs only about conservatives with their highest pay, a job in Italy, and a list of the nine ads that were read.](figures/a_petition_website_offered_230000_dollars_for_a_director_of_conservative_content/CARD.png)
+
+Change.org, the petition website, offered $230,000 a year for a Director of Conservative Content and advertised three more jobs only about conservatives, with every quotation, the pay by place and the nine ads that were read. Against it: the company says that it is open to the full range of viewpoints and names conservative petitions among its campaigns; only nine ads were read; the sentence of The Nation is from 2012; the highest pay is for San Francisco and New York, and for senior level at two of the jobs.
+
+Folder: [figures/a_petition_website_offered_230000_dollars_for_a_director_of_conservative_content/](figures/a_petition_website_offered_230000_dollars_for_a_director_of_conservative_content/) · [LIMITS](figures/a_petition_website_offered_230000_dollars_for_a_director_of_conservative_content/LIMITS.md)
+
+#### A police book on terrorism: Al Qaeda, and Gun Owners of America
+
+![A card on a glossary for police from 2005 to 2007. Two entries cut out of it: Gun Owners of America, an extremely radical gun-owning group with close ties to the militia movement, and the Constitution Party, a right-wing extremist political party. Beside them $4.75 million, the Justice Department grant named in the book, and 19 to 9, how often its entries say right-wing and left-wing. Below, six others with an entry: Al Qaeda, Aryan Nations, the antiabortion movement, Animal Liberation Front, Anarchist Punks and Earth Liberation Front.](figures/a_police_glossary_on_terrorism_has_al_qaeda_and_gun_owners_of_america/CARD.png)
+
+A glossary on terrorism for police, from 2005 to 2007 and paid for by a Justice Department grant, has entries on Al Qaeda, the Aryan Nations, Gun Owners of America, the Constitution Party and the antiabortion movement. With the passages, their pages, the 28 places with a word for right or left, and the awards to the training program. Against it: the book says that an entry doesn't imply a connection to illegal activity; the left is in it as well; it is about 20 years old and nothing shows that it is used today; the opinions are the author's.
+
+Folder: [figures/a_police_glossary_on_terrorism_has_al_qaeda_and_gun_owners_of_america/](figures/a_police_glossary_on_terrorism_has_al_qaeda_and_gun_owners_of_america/) · [LIMITS](figures/a_police_glossary_on_terrorism_has_al_qaeda_and_gun_owners_of_america/LIMITS.md)
+
 #### A health charity on winning Republicans: scrap "all language of equality"
 
 ![Panel 1, a sentence cut out of page 19 of the guide of the Robert Wood Johnson Foundation, 2010: This first meant scrapping all language of equality since it was alienating to Republicans. Beside it: more than 3,000 people asked over four years for the whole guide; the part on equality comes from interviews with 31 congressional staffers and health experts. Panel 2, two lists from the same page. Out went: equality in health, equal levels of health, uniform health, ending disparities, closing the health divide. In came: fair chance for good health, opportunities for better health choices, giving a fair shot in all communities, enabling people to choose the right path, giving tools to make better decisions. Panel 3: more Republicans needed to be convinced; it brings in personal responsibility; it starts with ideas that both parties share. Foot: the guide is from 2010, describes Democrats too, and the words were to go for everybody.](figures/a_health_charity_on_winning_republicans_scrap_all_language_of_equality/CARD.png)

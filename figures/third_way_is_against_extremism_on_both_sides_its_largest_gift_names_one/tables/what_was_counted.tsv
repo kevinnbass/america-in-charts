@@ -1,0 +1,6 @@
+what	number	rule
+gift rows in the IRS data	24931515	every row of gifts in the electronic tax returns 990 and 990-PF on file, tax years 2014 to 2025
+gifts with the word	417	the purpose has the letters "extremis", capital or small: extremism, extremist, extremists
+of these, name the right	6	right-wing, right wing, far-right, far right, hard-right, hard right
+of these, name the left	0	left-wing, leftwing, far-left, hard-left, radical left, leftist, antifa, Marxism, Marxist; the hits in the 417
+rows that repeat an earlier one	24	same giver, year, receiver, dollars and purpose; some are two equal gifts; all stay in the 417

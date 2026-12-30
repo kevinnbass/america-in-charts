@@ -1,0 +1,18 @@
+document	address	file	day	sha256
+Table, the quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	a5f544814359752a7ac366a7e9d1e1570f0e6e22044b559c7608724702b6ffdd
+Table, right and left counted	tables/right_and_left_counted.tsv	right_and_left_counted.tsv	2026-12-30	68b5b998b8fa29bd9ceb688871df0b80089f81e659e62a506235c5fc9962ce7c
+Table, the awards	tables/awards_to_the_training_program.tsv	awards_to_the_training_program.tsv	2026-12-30	f6d95d27403186abb5890f0343c7abaa87a71b74bb49e945ff297e1e5cc08ca6
+The glossary, scan	https://www.aclu.org/wp-content/uploads/document/ACLURM016457.pdf	slatt_terms_aclu.pdf	2026-12-30	5f613df3d8930cae4bd1ae5bbab3adbdcf8e02b69d3308c628c2dd61df8c2076
+The glossary, text layer of the scan (pdftotext -layout)	https://www.aclu.org/wp-content/uploads/document/ACLURM016457.pdf	slatt_terms_aclu.txt	2026-12-30	538f5f78b561955ac310ff2c2ba5aa8696802fd3f4462765386d971f15181f70
+Federal Program Inventory, program 16.614	https://fpi.omb.gov/program/16.614.html	omb_16614.html	2026-12-30	333d03225858b2751f640c45806235f6e945a630acec3f5ded9e3423be586f27
+USAspending, the grant that the book names	https://api.usaspending.gov/api/v2/awards/ASST_NON_2007MUBXK002_015/	award_ASST_NON_2007MUBXK002_015.json	2026-12-30	98bc093c74ca98ea1501ee00301930c5803ced18e35aceb8ac825ba22bad61c3
+USAspending, award of 2009	https://api.usaspending.gov/api/v2/awards/ASST_NON_2009TRBXK012_015/	award_ASST_NON_2009TRBXK012_015.json	2026-12-30	8d10d2117ad5ca7c8e9992639cb0c3af3e04b8ef669d5e1a5793ee9344fda081
+USAspending, award of 2010, left out of the sum	https://api.usaspending.gov/api/v2/awards/ASST_NON_2010TRBXK001_015/	award_ASST_NON_2010TRBXK001_015.json	2026-12-30	6481f5c253ebe0999bcbd57ecea39aeeb1bffd377da32c40af4e09a526cb7649
+USAspending, award of 2012	https://api.usaspending.gov/api/v2/awards/ASST_NON_2012TRBXK005_015/	award_ASST_NON_2012TRBXK005_015.json	2026-12-30	94830524302d43b45dcba150fbcdcff4cc82c96036aa7b2be2b911282e2d9ae3
+USAspending, award of 2012, second number	https://api.usaspending.gov/api/v2/awards/ASST_NON_2012TRBX4005_015/	award_ASST_NON_2012TRBX4005_015.json	2026-12-30	b68a31264f3ed8f79868af64218e094dd0329e0f0beac117d8356806aebfdc25
+USAspending, award of 2013	https://api.usaspending.gov/api/v2/awards/ASST_NON_2013TRBX0001_015/	award_ASST_NON_2013TRBX0001_015.json	2026-12-30	a92d5399969bc1d53943760d5daa5d83da464b448eca2decbccae0a89f989820
+USAspending, award of 2022	https://api.usaspending.gov/api/v2/awards/ASST_NON_15PBJA22GK01580SLAT_015/	award_ASST_NON_15PBJA22GK01580SLAT_015.json	2026-12-30	bb0c68dba89d8ecf7e1c066be88fc8dae0e3013778cdbd85d431dc80379393b1
+USAspending, award of 2018	https://api.usaspending.gov/api/v2/awards/ASST_NON_2018TRBXK001_015/	usaspending_2018.json	2026-12-30	3db7b481efbaf1c44f29c12b7b22cb9bec0afd02e4a07a6ab291fb98253b5b7d
+USAspending, all changes to the award 2013TRBX0001	https://api.usaspending.gov/api/v2/transactions/	tx_ASST_NON_2013TRBX0001_015.json	2026-12-30	084523f6b1ee667a2bed77b1973f476b1957e6e109080ec8c66a2feb7f36e973
+USAspending, all changes to the award 15PBJA22GK01580SLAT	https://api.usaspending.gov/api/v2/transactions/	tx_ASST_NON_15PBJA22GK01580SLAT_015.json	2026-12-30	26f6cd5a6066743abcd2123f13a88a92cfd38f96397d30e71f4d565e294986c9
+USAspending, the award 15PBJA22GK01580SLAT in the accounts of the Justice Department	https://api.usaspending.gov/api/v2/awards/funding/	fund_ASST_NON_15PBJA22GK01580SLAT_015.json	2026-12-30	84ca908f4343fa19b0f1d0c27ac9506bddbbc11a64db53a8065686443d0abafd
