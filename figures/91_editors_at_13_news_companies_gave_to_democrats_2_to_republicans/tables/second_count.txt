@@ -1,0 +1,13 @@
+The second way (build/second.py): the tables asked by employer instead of read whole, another key for a person (last name and three letters), and a committee without a party counted only if the gift came through ActBlue (Democrats) or WinRed (Republicans).
+major all newsroom: D 339 R 30 both 2
+    reporter {'D': 180, 'R': 20, 'both': 1}
+    editor {'D': 80, 'R': 1, 'both': 0}
+    other editor {'D': 22, 'R': 1, 'both': 0}
+    producer {'D': 65, 'R': 9, 'both': 0}
+fox all newsroom: D 6 R 14 both 0
+    reporter {'D': 2, 'R': 2, 'both': 0}
+    editor {'D': 0, 'R': 3, 'both': 0}
+    other editor {'D': 0, 'R': 0, 'both': 0}
+    producer {'D': 4, 'R': 9, 'both': 0}
+
+Counted before the five doubles of tables/merged_people.tsv were merged. The first count under the same narrow party rule: editors 79 to 1, reporters 181 to 19.

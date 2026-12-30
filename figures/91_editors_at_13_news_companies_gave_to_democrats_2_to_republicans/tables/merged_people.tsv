@@ -1,0 +1,6 @@
+kept	merged_into_it	outlet	job	why	how_sure
+7440	7166	NBC, MSNBC and CNBC	editor	same surname, two forms of the first name, same nine-digit ZIP, employer and job	sure
+1432	130	NBC, MSNBC and CNBC	reporter	same surname, two forms of the first name, same ZIP, employer and job	sure
+1433	2975	Reuters	reporter	one letter wrong in the surname, same nine-digit ZIP and job	sure
+6778	11318	CNN	producer	two letters of the first name in the other order, same ZIP, employer and job	sure
+3615	4948	Bloomberg	reporter	same surname, two forms of the first name, same employer, neighboring ZIPs	less sure

@@ -1,0 +1,40 @@
+group	job	to_democrats	to_republicans
+city	another job	286324	294819
+city	editor	19782	0
+city	picture editor	937	200
+city	producer	11799	6575
+city	reporter	59571	9061
+left	another job	69260	13779
+left	editor	636850	0
+left	producer	1982	0
+left	reporter	8813	2400
+local	another job	19029344	11405128
+local	editor	477229	118538
+local	picture editor	15702	631
+local	producer	65450	7030
+local	reporter	949145	115975
+mags	another job	739231	66867
+mags	editor	602498	3200
+mags	picture editor	6190	0
+mags	producer	10857	0
+mags	reporter	34463	0
+major	another job	433836057	3239054
+major	editor	73939	1250
+major	picture editor	26023	650
+major	producer	79952	11330
+major	reporter	181892	167906
+national	another job	1419331	341226
+national	editor	203943	17300
+national	picture editor	12092	0
+national	producer	56590	1555
+national	reporter	127197	15915
+public	another job	649729	118123
+public	editor	7927	0
+public	picture editor	2505	0
+public	producer	41950	1100
+public	reporter	6329	0
+right	another job	351298	3433912
+right	editor	14405	47482
+right	picture editor	84	60
+right	producer	9217	24043
+right	reporter	17912	50061

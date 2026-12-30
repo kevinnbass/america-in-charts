@@ -1,0 +1,129 @@
+group	outlet	job	people	only_to_democrats	only_to_republicans	to_both	to_neither
+13 household names	ABC	newsroom, all four	29	25	4	0	0
+13 household names	ABC	another job	47	32	9	0	6
+13 household names	Associated Press	newsroom, all four	11	10	1	0	0
+13 household names	Associated Press	another job	68	36	30	0	2
+13 household names	Bloomberg	newsroom, all four	66	61	4	0	1
+13 household names	Bloomberg	another job	916	781	100	14	21
+13 household names	CBS	newsroom, all four	57	51	5	0	1
+13 household names	CBS	another job	71	55	13	0	3
+13 household names	CNN	newsroom, all four	28	24	3	0	1
+13 household names	CNN	another job	79	48	19	2	10
+13 household names	Los Angeles Times	newsroom, all four	12	11	1	0	0
+13 household names	Los Angeles Times	another job	28	23	5	0	0
+13 household names	NBC, MSNBC and CNBC	newsroom, all four	55	44	8	0	3
+13 household names	NBC, MSNBC and CNBC	another job	48	35	4	0	9
+13 household names	NPR	newsroom, all four	12	10	1	0	1
+13 household names	NPR	another job	60	51	6	2	1
+13 household names	New York Times	newsroom, all four	39	37	1	0	1
+13 household names	New York Times	another job	244	230	11	0	3
+13 household names	Reuters	newsroom, all four	30	30	0	0	0
+13 household names	Reuters	another job	52	37	11	2	2
+13 household names	USA Today and Gannett	newsroom, all four	29	27	2	0	0
+13 household names	USA Today and Gannett	another job	181	136	28	0	17
+13 household names	Wall Street Journal	newsroom, all four	36	33	2	1	0
+13 household names	Wall Street Journal	another job	151	111	29	2	9
+13 household names	Washington Post	newsroom, all four	18	15	3	0	0
+13 household names	Washington Post	another job	98	90	4	2	2
+other national magazines, sites, channels	Al Jazeera and BBC	newsroom, all four	21	21	0	0	0
+other national magazines, sites, channels	Al Jazeera and BBC	another job	130	73	49	0	8
+other national magazines, sites, channels	Axios	newsroom, all four	0	0	0	0	0
+other national magazines, sites, channels	Axios	another job	43	25	16	0	2
+other national magazines, sites, channels	BuzzFeed and HuffPost	newsroom, all four	24	23	1	0	0
+other national magazines, sites, channels	BuzzFeed and HuffPost	another job	84	82	0	1	1
+other national magazines, sites, channels	C-SPAN	newsroom, all four	1	1	0	0	0
+other national magazines, sites, channels	C-SPAN	another job	2	2	0	0	0
+other national magazines, sites, channels	Forbes and Fortune	newsroom, all four	36	26	9	1	0
+other national magazines, sites, channels	Forbes and Fortune	another job	54	34	18	1	1
+other national magazines, sites, channels	National Journal	newsroom, all four	1	0	1	0	0
+other national magazines, sites, channels	National Journal	another job	8	5	1	2	0
+other national magazines, sites, channels	Newsweek	newsroom, all four	12	10	2	0	0
+other national magazines, sites, channels	Newsweek	another job	23	20	2	1	0
+other national magazines, sites, channels	Politico	newsroom, all four	0	0	0	0	0
+other national magazines, sites, channels	Politico	another job	12	10	2	0	0
+other national magazines, sites, channels	ProPublica and other nonprofit newsrooms	newsroom, all four	17	16	1	0	0
+other national magazines, sites, channels	ProPublica and other nonprofit newsrooms	another job	605	45	14	2	544
+other national magazines, sites, channels	Roll Call and CQ	newsroom, all four	2	2	0	0	0
+other national magazines, sites, channels	Roll Call and CQ	another job	8	7	1	0	0
+other national magazines, sites, channels	The Atlantic	newsroom, all four	17	17	0	0	0
+other national magazines, sites, channels	The Atlantic	another job	83	60	18	1	4
+other national magazines, sites, channels	The Economist	newsroom, all four	8	8	0	0	0
+other national magazines, sites, channels	The Economist	another job	69	55	12	0	2
+other national magazines, sites, channels	The Hill	newsroom, all four	1	1	0	0	0
+other national magazines, sites, channels	The Hill	another job	7	4	3	0	0
+other national magazines, sites, channels	The New Yorker	newsroom, all four	17	17	0	0	0
+other national magazines, sites, channels	The New Yorker	another job	4	4	0	0	0
+other national magazines, sites, channels	Time	newsroom, all four	11	10	0	0	1
+other national magazines, sites, channels	Time	another job	4	3	1	0	0
+other national magazines, sites, channels	U.S. News	newsroom, all four	2	2	0	0	0
+other national magazines, sites, channels	U.S. News	another job	23	21	2	0	0
+other national magazines, sites, channels	Univision and Telemundo	newsroom, all four	28	18	7	1	2
+other national magazines, sites, channels	Univision and Telemundo	another job	234	135	35	3	61
+other national magazines, sites, channels	Vanity Fair and Wired	newsroom, all four	19	19	0	0	0
+other national magazines, sites, channels	Vanity Fair and Wired	another job	0	0	0	0	0
+other national magazines, sites, channels	Vice	newsroom, all four	28	27	0	0	1
+other national magazines, sites, channels	Vice	another job	34	33	1	0	0
+other national magazines, sites, channels	Voice of America and Radio Free Europe	newsroom, all four	31	23	8	0	0
+other national magazines, sites, channels	Voice of America and Radio Free Europe	another job	26	13	13	0	0
+other national magazines, sites, channels	Vox and New York Magazine	newsroom, all four	52	51	0	0	1
+other national magazines, sites, channels	Vox and New York Magazine	another job	61	61	0	0	0
+public television and radio stations	PBS and public stations	newsroom, all four	83	82	1	0	0
+public television and radio stations	PBS and public stations	another job	551	416	110	9	16
+city papers and chains	Boston Globe	newsroom, all four	3	3	0	0	0
+city papers and chains	Boston Globe	another job	40	32	8	0	0
+city papers and chains	Chicago Tribune and Tribune papers	newsroom, all four	20	20	0	0	0
+city papers and chains	Chicago Tribune and Tribune papers	another job	176	76	18	2	80
+city papers and chains	Hearst papers	newsroom, all four	10	7	2	0	1
+city papers and chains	Hearst papers	another job	61	42	7	0	12
+city papers and chains	McClatchy and Knight Ridder	newsroom, all four	18	15	2	1	0
+city papers and chains	McClatchy and Knight Ridder	another job	30	27	2	0	1
+city papers and chains	MediaNews, Lee, Scripps, Advance, Nexstar, Tegna, Gray	newsroom, all four	91	83	6	1	1
+city papers and chains	MediaNews, Lee, Scripps, Advance, Nexstar, Tegna, Gray	another job	546	87	55	10	394
+city papers and chains	New York Daily News	newsroom, all four	10	7	3	0	0
+city papers and chains	New York Daily News	another job	16	13	3	0	0
+city papers and chains	Newsday	newsroom, all four	9	9	0	0	0
+city papers and chains	Newsday	another job	13	8	5	0	0
+city papers and chains	Philadelphia Inquirer	newsroom, all four	6	6	0	0	0
+city papers and chains	Philadelphia Inquirer	another job	7	4	3	0	0
+other papers and stations	Other papers and stations	newsroom, all four	1050	797	219	10	24
+other papers and stations	Other papers and stations	another job	5354	2384	1739	196	1035
+openly left magazines	Mother Jones, The Nation, New Republic, American Prospect	newsroom, all four	37	36	1	0	0
+openly left magazines	Mother Jones, The Nation, New Republic, American Prospect	another job	15	15	0	0	0
+openly left magazines	Slate and Salon	newsroom, all four	7	7	0	0	0
+openly left magazines	Slate and Salon	another job	65	44	21	0	0
+magazine houses	Magazine houses (Conde Nast, Time Inc., Hearst Magazines, Meredith)	newsroom, all four	400	391	2	1	6
+magazine houses	Magazine houses (Conde Nast, Time Inc., Hearst Magazines, Meredith)	another job	453	399	34	5	15
+outlets of the right	Breitbart	newsroom, all four	4	0	4	0	0
+outlets of the right	Breitbart	another job	5	0	4	0	1
+outlets of the right	Christian Broadcasting Network	newsroom, all four	9	1	8	0	0
+outlets of the right	Christian Broadcasting Network	another job	47	8	38	0	1
+outlets of the right	Daily Caller	newsroom, all four	1	1	0	0	0
+outlets of the right	Daily Caller	another job	1	0	1	0	0
+outlets of the right	Daily Wire	newsroom, all four	0	0	0	0	0
+outlets of the right	Daily Wire	another job	2	0	2	0	0
+outlets of the right	Epoch Times	newsroom, all four	8	0	7	0	1
+outlets of the right	Epoch Times	another job	14	0	14	0	0
+outlets of the right	Fox News	newsroom, all four	29	10	18	0	1
+outlets of the right	Fox News	another job	73	29	23	3	18
+outlets of the right	Human Events, American Spectator, WorldNetDaily and others	newsroom, all four	12	3	8	1	0
+outlets of the right	Human Events, American Spectator, WorldNetDaily and others	another job	8	0	8	0	0
+outlets of the right	National Review	newsroom, all four	4	0	4	0	0
+outlets of the right	National Review	another job	6	0	6	0	0
+outlets of the right	New York Post	newsroom, all four	8	7	1	0	0
+outlets of the right	New York Post	another job	9	6	3	0	0
+outlets of the right	Newsmax	newsroom, all four	7	0	6	0	1
+outlets of the right	Newsmax	another job	11	1	9	1	0
+outlets of the right	One America News	newsroom, all four	5	0	5	0	0
+outlets of the right	One America News	another job	7	1	6	0	0
+outlets of the right	Salem Media	newsroom, all four	10	1	9	0	0
+outlets of the right	Salem Media	another job	225	22	198	0	5
+outlets of the right	Sinclair	newsroom, all four	14	11	1	0	2
+outlets of the right	Sinclair	another job	186	56	42	6	82
+outlets of the right	The Blaze	newsroom, all four	2	0	1	0	1
+outlets of the right	The Blaze	another job	0	0	0	0	0
+outlets of the right	Washington Examiner	newsroom, all four	4	1	3	0	0
+outlets of the right	Washington Examiner	another job	6	4	2	0	0
+outlets of the right	Washington Free Beacon	newsroom, all four	1	0	1	0	0
+outlets of the right	Washington Free Beacon	another job	0	0	0	0	0
+outlets of the right	Washington Times	newsroom, all four	6	2	4	0	0
+outlets of the right	Washington Times	another job	6	2	4	0	0

@@ -1,0 +1,16 @@
+# Limits
+- **The givers are few and not a sample.** Many newsrooms forbid political gifts. 419 people at 13 news companies gave something the files show, in the elections of 2004 to 2026. The first counted gift is of February 2003, the last of October 2026.
+- **A gift is no proof about a story.** This page counts who gave to whom.
+- **By dollars the picture is softer.** At the 13, newsroom staff gave $361,806 to Democrats and $181,136 to Republicans, 2 to 1. Reporters alone: $181,892 to $167,906. One person gave $137,400 of the Republican sum. Editors: $73,939 to $1,250.
+- **Likely press fees, not proven: the Arizona lines.** From October 28 to November 3, 2022, days before the election, the Republican Party of Arizona booked $300 to $1,100 each from people at many outlets, among them ABC, CBS, NBC, CNN, The Washington Post and Fox News. That looks like a charge for press places on election night. Six of the 34 Republican givers at the 13 rest on such a line alone (two reporters, four producers), and one of Fox's 18 (`tables/arizona_2022.tsv`). Without them: reporters 204 to 19, newsroom 375 to 28, Fox News 10 to 17. Nobody has asked the party or the outlets.
+- **Thomson Reuters.** Its editors are left out unless the job has a news word, because the company also publishes law books. They gave 133 to 14, so a dozen or so Republican editors are not in the picture. Nine of them wrote only "editor", which can be news or law. With everybody there but the law and tax editors the count is 149 to 12, about 12 to 1. The row "Reuters 30 to 0" in the second picture rests on this rule, too. Bloomberg's law and tax editors stayed in. With everybody who has "editor" in the job the count is 370 to 22. In that wide count a few people may stand twice, on both sides.
+- **People wrote their own employer and job.** "Editor" can mean fashion, travel or a trade newsletter. A plain "editor" at a TV company may cut video. A person who wrote "writer" or left the job empty isn't counted.
+- **The companies are wide.** Gannett is a chain of local papers and stations, Dow Jones is more than the Journal.
+- **The rest of the company leans, too.** People in other jobs at the same 13 gave to Democrats 6 to 1. Part of the newsroom's lean is the lean of its city, its schooling and its employer.
+- **Editors against reporters.** Don't lean on the gap. We looked at several jobs before we saw it, and it is thin: Fisher's exact test, p = 0.03, and 0.046 without the Arizona lines.
+- **Fox News is 29 people.** Three of the 10 to Democrats and five of the 18 to Republicans rest on committees that got their side by their spending. Without those it is 7 to 13.
+- **A person is a last and a first name.** Two people of one name become one; one person with two spellings becomes two. Five such pairs were found at the 13 and merged; one pair of reporters, in neighboring ZIP codes, may be two people.
+- **Three people worked at two of the 13** and stand in both rows of the second picture, once in the total.
+- **The files changed.** Small gifts show up more since 2015, mostly those through ActBlue and, since 2019, WinRed. So the elections shouldn't be read as a trend.
+- **Independents** such as Bernie Sanders's Senate campaign or Robert F. Kennedy Jr.'s campaign count for neither party.
+- **2026 isn't complete:** the FEC's file of December 20, 2026.

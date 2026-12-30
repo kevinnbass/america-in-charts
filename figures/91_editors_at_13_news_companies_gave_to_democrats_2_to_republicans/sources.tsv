@@ -1,0 +1,63 @@
+file	address	day	sha256
+sources/fec_file_description.html	https://www.fec.gov/campaign-finance-data/contributions-individuals-file-description/	2026-12-30	ffd563a357994e58099a75101a61b6d0af421d758816d9f3f58e87bbb014d1bd
+not kept here, it names givers; sentences in sources/cpi_2016_sentences.txt	https://publicintegrity.org/politics/journalists-shower-hillary-clinton-with-campaign-cash/	2026-12-30	6a03802f470ab52e5e5d34323453eb9da8f33ade94573b03638cb5766d8f52be
+read, not kept: indiv04.zip	https://www.fec.gov/files/bulk-downloads/2004/indiv04.zip	2026-12-30	4d9aa6bc09da206506c7eec21d03381cbcf45fbf87aacedeab93fd6a2d1a669d
+read, not kept: indiv06.zip	https://www.fec.gov/files/bulk-downloads/2006/indiv06.zip	2026-12-30	b35a25dd0ce6115b9513040e64bb27f4b45dbb06c1626f43377fd8f2b7a9c122
+read, not kept: indiv08.zip	https://www.fec.gov/files/bulk-downloads/2008/indiv08.zip	2026-12-30	0836eaef61064b5463dda61ae3f7d6140de7485ef1f3e847e32c276680bdaf69
+read, not kept: indiv10.zip	https://www.fec.gov/files/bulk-downloads/2010/indiv10.zip	2026-12-30	d40417f9ef77bc875653df4c9c40ce86aacd480d36db15bcbd0e5e841ed8e6b7
+read, not kept: indiv12.zip	https://www.fec.gov/files/bulk-downloads/2012/indiv12.zip	2026-12-30	44fc62bbddbbd74a24e68c505dc4b52853a52610d977fa1a5148b127c3b440ac
+read, not kept: cm04.zip	https://www.fec.gov/files/bulk-downloads/2004/cm04.zip	2026-12-30	fa9a949a38f4120170708e1166c594e28a67a234ed65128a82d701cafb3b7833
+read, not kept: cn04.zip	https://www.fec.gov/files/bulk-downloads/2004/cn04.zip	2026-12-30	be73bea8405b7d60897e602dc7f3cfba4b1698215df2d600c8f4b0aaa78eae65
+read, not kept: pas204.zip	https://www.fec.gov/files/bulk-downloads/2004/pas204.zip	2026-12-30	15286ca5252dba75d30308e1de36bf3cb9756c3e7d8a40adc55516cb2c68e0dd
+read, not kept: oth04.zip	https://www.fec.gov/files/bulk-downloads/2004/oth04.zip	2026-12-30	0e118824fece6b87bb2c6dd5a224c40339d0d84f67e318e88e942dde3e462f03
+read, not kept: cm06.zip	https://www.fec.gov/files/bulk-downloads/2006/cm06.zip	2026-12-30	a9a69ee5ec9b2d318b7d14836f24d30f90db1bdcff362b87346d2aa5537d5aca
+read, not kept: cn06.zip	https://www.fec.gov/files/bulk-downloads/2006/cn06.zip	2026-12-30	85d9dcb04b0fd1fec3de88c2216a9c40b5b6aeed00eeed910354845a7e4d9db5
+read, not kept: pas206.zip	https://www.fec.gov/files/bulk-downloads/2006/pas206.zip	2026-12-30	ecbcac161fba65e80e34630651e0626e7ef2298fef226ca4f3bd0677fed81738
+read, not kept: oth06.zip	https://www.fec.gov/files/bulk-downloads/2006/oth06.zip	2026-12-30	2eee04be3caf423916a6fc4f4574eceaefe3894dec6b96a449b3f72b93672245
+read, not kept: cm08.zip	https://www.fec.gov/files/bulk-downloads/2008/cm08.zip	2026-12-30	2e7086520562ce1610f7e027a6516d7a352b3d152836f686e8f7ed64348fe575
+read, not kept: cn08.zip	https://www.fec.gov/files/bulk-downloads/2008/cn08.zip	2026-12-30	ae93d4f986b28ca3fad420f0cd302d959c1f6dbed47b7db7bf5c0445a93fc63b
+read, not kept: pas208.zip	https://www.fec.gov/files/bulk-downloads/2008/pas208.zip	2026-12-30	1c965903e6e187af79ca16465aa4d8c0aab51240f18a5079049b3e92821ccfeb
+read, not kept: oth08.zip	https://www.fec.gov/files/bulk-downloads/2008/oth08.zip	2026-12-30	0aeabd85fce4d625029578c1ec0b609f9e1a6d6d5fff1c30ead805cde9f200f5
+read, not kept: cm10.zip	https://www.fec.gov/files/bulk-downloads/2010/cm10.zip	2026-12-30	43934ec9a6032224cb266ec642a43eb8391aee41e4d90e30792553137233943b
+read, not kept: cn10.zip	https://www.fec.gov/files/bulk-downloads/2010/cn10.zip	2026-12-30	01b05f26fc40b4564e1a9c083a144a5bc1a8fe67489ee93d78e8ee00b691cbd0
+read, not kept: pas210.zip	https://www.fec.gov/files/bulk-downloads/2010/pas210.zip	2026-12-30	bdec4648a2e2374522cb654edd15f0f138c1117cb53571391e5197a87472defe
+read, not kept: oth10.zip	https://www.fec.gov/files/bulk-downloads/2010/oth10.zip	2026-12-30	37e4a3c6a16910339b2edc4167d338063648cde2014fec73b818fb7fabf26a29
+read, not kept: cm12.zip	https://www.fec.gov/files/bulk-downloads/2012/cm12.zip	2026-12-30	c794d114c2d8010a9bc94b71b9b6e774df9bf2b7f2bc35b76ec0dcec008d29b6
+read, not kept: cn12.zip	https://www.fec.gov/files/bulk-downloads/2012/cn12.zip	2026-12-30	53a07683cbc0bf9c47c825502ed8212626313c54c63a27bc40048dc3e38ddf21
+read, not kept: pas212.zip	https://www.fec.gov/files/bulk-downloads/2012/pas212.zip	2026-12-30	ea40a575100747d7bf79a4fcca4c553a006cf3f7fd12f31fafd888e4c9df448b
+read, not kept: oth12.zip	https://www.fec.gov/files/bulk-downloads/2012/oth12.zip	2026-12-30	b7080f5926372e0ec9a2ae5ddf92e6376a2447777cf19031897c6525bd22e14b
+read, not kept: cm14.zip	https://www.fec.gov/files/bulk-downloads/2014/cm14.zip	2026-12-30	1d48ebb75c530d3aa34a35a3652d2bf824068987164b402152a1a8420921ff24
+read, not kept: cn14.zip	https://www.fec.gov/files/bulk-downloads/2014/cn14.zip	2026-12-30	a4f3e83e77035557e705e3e8cfe40d10f16655d38bc73c227fe02c328bcbe3cc
+read, not kept: pas214.zip	https://www.fec.gov/files/bulk-downloads/2014/pas214.zip	2026-12-30	4867c9d870eabba555f32dd4b2ac3848826a08827ec8f41707c6c6692e79cd7f
+read, not kept: oth14.zip	https://www.fec.gov/files/bulk-downloads/2014/oth14.zip	2026-12-30	f32e5abdd1e12a43424a29da401568fa86babdd75bcbc3c1871c8b86e30ba1a2
+read, not kept: cm16.zip	https://www.fec.gov/files/bulk-downloads/2016/cm16.zip	2026-12-30	484c9c1f90557dfbb81d837b3c05ccf0f6e94905686c2f14f7f23a27d8833063
+read, not kept: cn16.zip	https://www.fec.gov/files/bulk-downloads/2016/cn16.zip	2026-12-30	7dd5b2df23b83ca408d9abd11f02486209c3bf638b3cf601ac13b0e5d19f51da
+read, not kept: pas216.zip	https://www.fec.gov/files/bulk-downloads/2016/pas216.zip	2026-12-30	014b99fcf5a7eb851fdb11fab50a20198164954e7f210da2ccece3bb582532af
+read, not kept: oth16.zip	https://www.fec.gov/files/bulk-downloads/2016/oth16.zip	2026-12-30	a2419dc2fa1ea297f8e60dd935cb45e5346591482a77e1f22405144a5aa14543
+read, not kept: cm18.zip	https://www.fec.gov/files/bulk-downloads/2018/cm18.zip	2026-12-30	66a7aada4013c7e3d4229b865ad506609298e45a31dd8c4f676184003bb878d0
+read, not kept: cn18.zip	https://www.fec.gov/files/bulk-downloads/2018/cn18.zip	2026-12-30	fba6302a5c6649b8f3297a6aa8691cebf124a8788bdb12697107bc5ba55a0cd6
+read, not kept: pas218.zip	https://www.fec.gov/files/bulk-downloads/2018/pas218.zip	2026-12-30	5fee204a918b4546ba04d9f05e608a8fc734d2d6b42c9625215a1b1c2932fdd0
+read, not kept: oth18.zip	https://www.fec.gov/files/bulk-downloads/2018/oth18.zip	2026-12-30	7ea49a35ed8a8db96b096026010c6af6e2c3c0405c4b6cf66ea74fb2089f0cf3
+read, not kept: cm20.zip	https://www.fec.gov/files/bulk-downloads/2020/cm20.zip	2026-12-30	70a1849958e1b75d6b194c782b7e6b5713070340bd2424df69f02356562e8d10
+read, not kept: cn20.zip	https://www.fec.gov/files/bulk-downloads/2020/cn20.zip	2026-12-30	f0229bb4e6b8030b074972ffb27fa163b195729b31f1276005ecca31a0728a39
+read, not kept: pas220.zip	https://www.fec.gov/files/bulk-downloads/2020/pas220.zip	2026-12-30	7a8355e2cdae6c4bf0e79fcbd8fe6276d559f886bfe6f8d4e45d64aa393aa1a2
+read, not kept: oth20.zip	https://www.fec.gov/files/bulk-downloads/2020/oth20.zip	2026-12-30	039ca33db6450d4ab585cc1ec2111fb1d5d6f93581c4e849df5a8e8e08973ff2
+read, not kept: cm22.zip	https://www.fec.gov/files/bulk-downloads/2022/cm22.zip	2026-12-30	28f359b7d63d6a03bba91e5f49acf041efc9c6778730490497001e6a80c3ce3f
+read, not kept: cn22.zip	https://www.fec.gov/files/bulk-downloads/2022/cn22.zip	2026-12-30	2d5bc28411854b0ef768fe6e1414cdb0a80d5883feebdb30c8f8abb40305b95e
+read, not kept: pas222.zip	https://www.fec.gov/files/bulk-downloads/2022/pas222.zip	2026-12-30	47701727f8f5e90f3f538731092cac83f971777fcd8ac433de273e3970274e03
+read, not kept: oth22.zip	https://www.fec.gov/files/bulk-downloads/2022/oth22.zip	2026-12-30	ee3d402d924cebb3d25629f01d9232a365e463abc274010466e717be087d5431
+read, not kept: cm24.zip	https://www.fec.gov/files/bulk-downloads/2024/cm24.zip	2026-12-30	c474c3797a3820e678560e8e6588c52aa2ab7480fc39c2eff35b2904725c6c51
+read, not kept: cn24.zip	https://www.fec.gov/files/bulk-downloads/2024/cn24.zip	2026-12-30	69d3b14c123174228f4cf37ec12e67399ba28e7896413e2bd0a7c4ffb6068149
+read, not kept: pas224.zip	https://www.fec.gov/files/bulk-downloads/2024/pas224.zip	2026-12-30	4f9971bd5522a5f9eff3a332d9fabf2e23620118a30bb6bcad9292c5e714b643
+read, not kept: oth24.zip	https://www.fec.gov/files/bulk-downloads/2024/oth24.zip	2026-12-30	4ef5175a8cb0d9b4f0ed069a9bbe3d604b7e19cb5380edf39b22a7f0b7d58333
+read, not kept: cm26.zip	https://www.fec.gov/files/bulk-downloads/2026/cm26.zip	2026-12-30	3fd593ac0767d229790c018a94e0d01c811c4ef75eaf5c90c8e342df14a89252
+read, not kept: cn26.zip	https://www.fec.gov/files/bulk-downloads/2026/cn26.zip	2026-12-30	b714943d0d0ee6e8037ab7660248a020508ebad0da360b24c333a97f5bd1bf10
+read, not kept: pas226.zip	https://www.fec.gov/files/bulk-downloads/2026/pas226.zip	2026-12-30	1f16839d891e4d0ca3a90dd79185d57287355bbebc8c5e16421a88e9137a5967
+read, not kept: oth26.zip	https://www.fec.gov/files/bulk-downloads/2026/oth26.zip	2026-12-30	a20ea0f668f56700b6b80c747efa8db2cfaf91185f6f57e5a70323cf9a96ffcd
+read from a table loaded from the file, not kept: indiv14.zip	https://www.fec.gov/files/bulk-downloads/2014/indiv14.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv16.zip	https://www.fec.gov/files/bulk-downloads/2016/indiv16.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv18.zip	https://www.fec.gov/files/bulk-downloads/2018/indiv18.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv20.zip	https://www.fec.gov/files/bulk-downloads/2020/indiv20.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv22.zip	https://www.fec.gov/files/bulk-downloads/2022/indiv22.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv24.zip	https://www.fec.gov/files/bulk-downloads/2024/indiv24.zip	2026-12-30	
+read from a table loaded from the file, not kept: indiv26.zip	https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip	2026-12-30	

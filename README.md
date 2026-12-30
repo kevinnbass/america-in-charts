@@ -76,6 +76,16 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
+### The press
+
+#### At 13 news companies, 91 editors gave to Democrats. 2 to Republicans
+
+![At 13 news companies, 91 editors gave to Democrats and 2 to Republicans; reporters 204 to 21; Fox News, the whole newsroom, 10 to 18](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/CARD.png)
+
+By the federal donation records for every election from 2004 to 2026, 91 editors at 13 news companies gave to Democrats and 2 to Republicans; among reporters it is 204 to 21. What speaks against a big reading: these are the few who gave, and many newsrooms forbid it; with the editors that this count leaves out it is still 12 to 1; by dollars the reporters are nearly even, because one person gave $137,400 to Republicans; and a gift is no proof that a story is slanted.
+
+Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
+
 ### The oceans
 
 #### Ten rivers do not cause 95% of the ocean plastic
