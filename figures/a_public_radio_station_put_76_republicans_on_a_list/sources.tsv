@@ -1,0 +1,14 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	0e6303206dbe96280382c420c5f081e10c7ef4e6ef7a7e4a73c84594cba380d5
+Table, the money	tables/the_money.tsv	the_money.tsv	2026-12-30	234fdbb24b928d7c3ad3e5053f8ddb7251f183ef10f52dcdbc21b6598ce837ad
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	ffa08090c5bc24fc04112d4f2f646123014b641e96189345f4e0dda5eb217c8c
+WITF, "Countering the big lie"	https://www.witf.org/2021/01/28/countering-the-big-lie-witf-newsrooms-coverage-will-connect-lawmakers-with-their-election-fraud-actions/	witf_countering.html	2026-12-30	9003143fc99a88daceaadeee5d4ab4590807f18b0d3fa42c9da06080bc4b18fe
+WITF, page with the lines and the list	https://www.witf.org/2021/01/28/witf-is-connecting-these-lawmakers-to-their-actions-on-the-election-fraud-lie-heres-why/	witf_why.html	2026-12-30	915b21346d61f47bc5d77385d7ec947041876a4ae3e0a5ca48c660c7299e301a
+WITF, on the change of the rule	https://www.witf.org/2023/06/20/witf-focuses-election-fraud-lie-accountability-policy-on-lawmakers-in-key-areas-involving-democracy/	witf_2023.html	2026-12-30	4161fa4d6a40e41707954aa0f02b8c5712de3f04a16c42f477ab3f48c2c3455a
+WITF, election page	https://witf.org/election	witf_election.html	2026-12-30	cd60825d721414334a771cda2fcb5cc505b5d659ef2f9d0b7691e7ad67fd12c0
+WITF, "Hey conservatives. Let's talk."	https://www.witf.org/2021/03/25/trusting-news-hey-conservatives-lets-talk/	witf_hey.html	2026-12-30	f15203ef3834cbf410dee75b759ca94b4b67d950657ee097d2abcd5c918281fd
+WITF, first lines of a story by The Christian Science Monitor	https://www.witf.org/2024/08/27/how-one-npr-station-is-trying-to-win-conservative-listeners-by-listening/	witf_csm2024.html	2026-12-30	3fcc2aa3cd1ecc0bcc948609f5dd53522783b617814b4722308d6dae2806329b
+Corporation for Public Broadcasting, tax return, file 202222249349301622_public.xml in this archive	https://apps.irs.gov/pub/epostcard/990/xml/2022/2022_TEOS_XML_01A.zip	202222249349301622.xml	2026-12-30	a19d0a4a9b73f89195b01ae7197f01c42ab2a22a5565873c9f947eb91b19b339
+Corporation for Public Broadcasting, tax return, file 202342269349301614_public.xml in this archive	https://apps.irs.gov/pub/epostcard/990/xml/2023/2023_TEOS_XML_08A.zip	202342269349301614.xml	2026-12-30	53930965dc83d385e67dad83c54c3d6b8bef44db66d04e9da9d52e91a437b58f
+Corporation for Public Broadcasting, tax return, file 202422289349300042_public.xml in this archive	https://apps.irs.gov/pub/epostcard/990/xml/2024/2024_TEOS_XML_08A.zip	202422289349300042.xml	2026-12-30	cde109adcc1df133bf2bbf8528bc620489ab1bd799bda2cd8ec8980c842b27ce
+Corporation for Public Broadcasting, tax return, file 202522259349301427_public.xml in this archive	https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_08A.zip	202522259349301427.xml	2026-12-30	0e88105853cbfe29a1dd6b28e0a6b5b10aef0cb194ff74e7ee077906fe6c83ab

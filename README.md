@@ -182,6 +182,22 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### A public radio station put 76 Republicans on a list
+
+![A line cut out of a page of WITF's, with words marked: (name), who voted against certifying Pennsylvania's election results for President Biden despite no evidence to support election-fraud claims. Beside it the number 76, Republican lawmakers. Below, cut out of a page of March 25, 2021: Hey conservatives. Let's talk. And the question: Are there consistent things we do to lose your trust? Last, what became of the rule in 2021, 2023 and 2026, and $5.8 million from the Corporation for Public Broadcasting in four years.](figures/a_public_radio_station_put_76_republicans_on_a_list/CARD.png)
+
+WITF, a public radio station in Pennsylvania, put 76 Republican lawmakers on a list in January 2021 and added a line on the 2020 election to stories that quoted them; two months later it asked conservatives: Are there consistent things we do to lose your trust? With the line and the question cut out of its pages, every quotation and every public grant, $5.8 million in four years. Against it: they were listed for an act, and a Democrat who did the same would be listed, says the station; the rule was cut back in June 2023; the public money was general support, not for the list; nothing says that the line was false; most of the public money was for television.
+
+Folder: [figures/a_public_radio_station_put_76_republicans_on_a_list/](figures/a_public_radio_station_put_76_republicans_on_a_list/) · [LIMITS](figures/a_public_radio_station_put_76_republicans_on_a_list/LIMITS.md)
+
+#### An advertiser on Rumble: its "right wing culture" is "too polarizing"
+
+![An e-mail to Rumble, white letters on black, parts covered by white bars. Marked in it: the right wing culture of the site is too polarizing from a brand suitability standpoint today. Below, what the readable lines name: no video, no show or host, no false claim, no broken rule, but a culture. Beside it, the answer of Rumble's chief executive.](figures/an_advertiser_on_rumble_its_right_wing_culture_is_too_polarizing/CARD.png)
+
+Rumble's chief executive published an e-mail in August 2024 that turned the video site down for ads: the right wing culture of the site is too polarizing from a brand suitability standpoint today. With the e-mail itself, every quotation with its document, and what its readable lines name: no video, no show or host, no false claim, but a culture. Against it: only Rumble's chief executive says that it came from Dunkin' and its owner, Inspire Brands; parts of the mail are covered; a company may choose where its ads run; the sender was open to talking again; it is one e-mail.
+
+Folder: [figures/an_advertiser_on_rumble_its_right_wing_culture_is_too_polarizing/](figures/an_advertiser_on_rumble_its_right_wing_culture_is_too_polarizing/) · [LIMITS](figures/an_advertiser_on_rumble_its_right_wing_culture_is_too_polarizing/LIMITS.md)
+
 #### Biden's health department tested which Republican could get you vaccinated
 
 ![The line of the form, cut out: Political arguments for getting vaccinated. Under it the question, and the five arguments: 96% of Republican senators, Mitch McConnell, Donald Trump, Trump's Operation Warp Speed, and ten Republican doctors in Congress. None of the five quotes a Democrat. Below, the second test: one third read one sentence on side effects, one third another, one third nothing.](figures/bidens_health_department_tested_which_republican_could_get_you_to_take_the_covid_shot/CARD.png)
