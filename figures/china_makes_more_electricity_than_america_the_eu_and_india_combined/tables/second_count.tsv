@@ -1,0 +1,26 @@
+what	main_count_eia	second_count	second_source	verdict
+2025: China, America, India, world	10696, 4523, 2062, 31827	10.7, 4.5, 2.1, 31.8 trillion	EIA article, Nov. 27, 2026	OK
+China 2025	10696	10575 gross	China National Bureau of Statistics, communique for 2025, table 4	OK
+China 1990 and 2024 (nine years compared)	590, 10073	621, 10087 gross	China Statistical Yearbook 2026, table 9-6, read off the picture	OK
+America 2025	4523	4518	EIA, Electric Power Annual, table 1.1, with small solar	OK
+America, growth 2005 to 2025 in percent	11.5	11.5	EIA, Monthly Energy Review, table 7.2a, with small solar	OK
+China, times as much in 2025 as in 2005	4.29	4.23	China NBS, communique for 2025 and yearbook table 9-6	OK
+America 1980	2290	2290	the same	OK
+European Union 2025, its 27 members added	2754.0	2754.0	EIA, country by country	OK
+European Union 2025	2754	2667 net; gross in 2024: 2829	Eurostat	OK
+China over the three together, 2025	+1357	+1185	Ember, through Our World in Data	OK
+the same, every number turned against the claim		+494	China NBS less 6% own use, EIA, Eurostat gross, India 2,100	OK
+first year China is over the three	2023	2023; and 2022: -287, 2023: +286	Ember; UN Energy Statistics Yearbook 2023, table 33, with Eurostat, all gross	OK
+China ahead of America from	2010	2010	Ember	OK
+times America over China, 1980 and 1985	8.0, 6.3	1985: 6.5	Energy Institute, through Our World in Data	OK
+times China over America, 2025	2.36	2.34	Ember	OK
+percent of the world 2025: China, America	33.6, 14.2	33.3, 14.2	Ember	OK
+people 2025, China over America	4.1	4.1	population in the file of Our World in Data	OK
+per person, America over China: 1980, 1985, 2025	34.6, 28.0, 1.74	1985: 28.4, 2025: 1.74	per_capita_electricity in the file of Our World in Data	OK
+per person 2025, China against the EU	7604 against 6093	7474 against 6230	the same	OK
+American coal 2025	737	735	EIA table 1.1	OK
+American nuclear 2025	785	785	EIA table 1.1	OK
+Chinese nuclear 2025	439	485 gross	China NBS	OK
+Chinese coal against all of America, 2025	5848 against 4523	5752 against 4520	Ember	OK
+China without its coal plants against all of America, 2025	4848 against 4523	4832 against 4520	Ember	OK
+percent of China's electricity from coal, 2025	54.7	54.3	Ember	OK

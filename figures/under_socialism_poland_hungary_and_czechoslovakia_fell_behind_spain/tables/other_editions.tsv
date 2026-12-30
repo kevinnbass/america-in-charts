@@ -1,0 +1,33 @@
+edition	country	south100_1950	south100_1989	fell_back
+2010 edition (1990 dollars)	Czechoslovakia	170	82	yes
+2010 edition (1990 dollars)	Soviet Union	138	67	yes
+2010 edition (1990 dollars)	Hungary	120	65	yes
+2010 edition (1990 dollars)	Poland	119	53	yes
+2010 edition (1990 dollars)	Bulgaria	80	58	yes
+2010 edition (1990 dollars)	Yugoslavia	75	58	yes
+2010 edition (1990 dollars)	Albania	49	23	yes
+2010 edition (1990 dollars)	Romania	57	37	yes
+2018 edition, growth series	Czechoslovakia	173	83	yes
+2018 edition, growth series	Soviet Union	161	78	yes
+2018 edition, growth series	Hungary	159	85	yes
+2018 edition, growth series	Poland	125	56	yes
+2018 edition, growth series	Bulgaria	76	55	yes
+2018 edition, growth series	Yugoslavia	73	61	yes
+2018 edition, growth series	Albania	47	22	yes
+2018 edition, growth series	Romania	42	59	no
+2018 edition, multiple benchmarks	Czechoslovakia	200	117	yes
+2018 edition, multiple benchmarks	Soviet Union	177	136	yes
+2018 edition, multiple benchmarks	Hungary	83	84	no
+2018 edition, multiple benchmarks	Poland	98	56	yes
+2018 edition, multiple benchmarks	Bulgaria	91	75	yes
+2018 edition, multiple benchmarks	Yugoslavia	39	39	yes
+2018 edition, multiple benchmarks	Albania	46	25	yes
+2018 edition, multiple benchmarks	Romania	30	46	no
+2020 edition (used here)	Czechoslovakia	170	82	yes
+2020 edition (used here)	Soviet Union	138	67	yes
+2020 edition (used here)	Hungary	121	65	yes
+2020 edition (used here)	Poland	119	53	yes
+2020 edition (used here)	Bulgaria	80	58	yes
+2020 edition (used here)	Yugoslavia	69	58	yes
+2020 edition (used here)	Albania	49	23	yes
+2020 edition (used here)	Romania	25	35	no

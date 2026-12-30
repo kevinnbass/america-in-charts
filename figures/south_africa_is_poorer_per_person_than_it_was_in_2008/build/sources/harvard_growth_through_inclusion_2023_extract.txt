@@ -1,0 +1,32 @@
+Report "Growth Through Inclusion in South Africa" (CID Faculty Working Paper No. 434), by Ricardo Hausmann, Tim O’Brien, Andrés Fortunato, Alexia Lochmann, Kishan Shah, Lucila Venturi, Sheyla Enciso-Valdivia, Ekaterina Vashkinskaya, Ketan Ahuja, Bailey Klinger, Federico Sturzenegger and Marcelo Tokman, Growth Lab at Harvard University, November 15, 2023, https://growthlab.hks.harvard.edu/wp-content/uploads/2023/11/2023-11-cid-wp-434-south-africa-growth-through-inclusion.pdf Passages used on this page. The whole text is at the address.
+
+[pages 2 and 3, sheets 3 and 4 of the file]
+We thank members of the Growth Lab team who contributed vital research during this project including Patricio Goldstein, Frank Muci, Nidhi Rao, Jonathan Malagón, Iván Ordoñez, and Martin Rossi. Lastly, we thank the Association for Savings and Investment South Africa (ASISA) and the Banking Association South Africa (BASA), whose generous support for this project enabled us to spend two years conducting independent research to arrive at these findings.
+[...]
+The Growth Lab is a research program at Harvard University.
+
+[page 19, sheet 20 of the file]
+One of these constraints — the destruction of capabilities to provide public goods — has been worsening over the last fifteen years and is responsible for declining national growth. The other constraint — the inefficient spatial structure of the economy — has been an issue for longer and helps to explain both low dynamism over the long-term and persistent lack of inclusion even during times of higher growth. Taken together, these two fundamental issues are at the heart of South Africa’s economic challenge.
+
+[pages 19 and 20, sheets 20 and 21 of the file]
+In addition to dissecting these constraints and offering pathways forward on each in a proximate sense, we also identify several deeper issues that have undermined the state from acting on solutions to known problems.
+[...]
+The fundamental reason that growth has slowed over the last fifteen years is a collapse of state capabilities to provide the public goods on which the economy depends. Few things are as clear evidence of a system not working as it should as when the power goes out.
+
+[page 21, sheet 22 of the file]
+The crisis is particularly damaging for South Africa because the country's international comparative advantage was based on its cheap coal-fired electricity and on the energy-intensive industries that formed around it, such as mining and mineral processing. The collapse of utilities overall can explain around 40% of South Africa’s growth slowdown even before the recent escalation of the crisis (Hausmann et al., 2022). With electricity now being a comparative disadvantage and with coal being phased out in the context of the global energy transition, the country's key industries face present and future challenges.
+
+[page 40, sheet 41 of the file]
+SOEs, including Eskom, Transnet, and PRASA, are in dire financial situations, necessitating ongoing fiscal support and bailouts from a fiscally constrained national government. This chapter will argue that the collapse in state capacity within national network industries can be traced to recurring issues of gridlock, ideology, overburdening of public organizations, and political patronage. Gridlock within the legislative process and leadership of government has prevented critical decisions from being made in time to address system breakdowns.
+[...]
+Political patronage has been a widespread problem, as well documented by South Africa’s Judicial Commission of Inquiry into Allegations of State Capture, Corruption and Fraud in the Public Sector including Organs of State, better known as the Zondo Commission. While it can be easy to place the blame of state collapse on corruption and patronage, this would overlook the direct ways that gridlock, ideology, and overburdening have contributed to struggling and failing public systems. Overall, these causes have resulted in a continued loss of technical capacity and competent management across public organizations, making capacity loss harder to overcome.
+
+[pages 48 and 49, sheets 49 and 50 of the file]
+Additionally, all countries with high electricity intensity are facing a global change in demand, which we can begin to see in the final years of this figure and will be discussed at length in Chapter 4 of this report.
+[...]
+South Africa’s collapse in electricity provision has been the most immediate binding constraint on South Africa’s growth. In fact, the electricity crisis showed clear signals of being the binding constraint on economic growth well before the rapid acceleration of load-shedding and declaration of the state of disaster – revoked soon after – in 2023.
+
+[page 51, sheet 52 of the file]
+There is broad consensus that the proximate cause of this dynamic is an electricity system that lacks the generation, transmission, and storage capacity to meet energy demand. In 1998, the Department of Minerals and Energy commissioned a white paper on the power sector in South Africa. This paper warned that though Eskom was operating with excess capacity throughout the 1990s, this excess capacity would soon run out by 2007 if there were no additional investments in generation (Department of Minerals and Energy, 1998). In addition, the government embarked on a successful plan to electrify all households by the year 2012, especially in previously underserved areas (Figure 2.7) (Bekker et al., 2008). Despite this plan to increase demand further, no new investments in generation were carried out, and as predicted, the reserve margin did indeed run out by 2007, causing the first load-shedding to occur.
+[...]
+Once it was clear that demand would outstrip supply in 2007, South Africa made three strategic errors on the way forward.

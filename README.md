@@ -32,6 +32,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Work and money
 
+#### A man's pay rose 42% in 13 years. Then 7% in 52
+
+![Pay of men who work full time, every year from 1960 to 2025: up 42% by 1973, then up 7% by 2025](figures/a_mans_pay_rose_42_percent_in_13_years_then_7_percent_in_52/CARD.png)
+
+After inflation the man in the middle who worked full time all year made $47,720 in 1960, $67,760 in 1973 and $72,380 in 2025. What speaks against a big reading: 1973 was a high point, and from any other year of the 1970s the rise is 9 to 17 percent; with the PCE index the 7 percent is 14; and with health insurance and pensions the average worker's pay per hour rose 64 percent.
+
+Folder: [figures/a_mans_pay_rose_42_percent_in_13_years_then_7_percent_in_52/](figures/a_mans_pay_rose_42_percent_in_13_years_then_7_percent_in_52/) · [LIMITS](figures/a_mans_pay_rose_42_percent_in_13_years_then_7_percent_in_52/LIMITS.md)
+
 #### Interest on the debt now costs more than the whole military
 
 ![Net interest and national defense, 1940 to 2026, after inflation: $1,052 billion against $965 billion in 2026](figures/interest_on_the_debt_now_costs_more_than_the_whole_military/CARD.png)
@@ -57,6 +65,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### The first class after the court ended race in admissions: Johns Hopkins fell. Yale held.
+
+![Black share of freshmen at Yale and Johns Hopkins, 1980 to 2024: in the first class after the ruling Hopkins fell from 9.8 to 3.5 percent, Yale went from 9.5 to 9.6](figures/the_first_class_after_the_race_ruling_johns_hopkins_fell_yale_held/CARD.png)
+
+The black share of freshmen at Johns Hopkins fell from 9.8 to 3.5 percent in the first class after the ruling of 2023; at Yale it went from 9.5 to 9.6. What speaks against a big reading: Yale's share fell later, to 8.4 percent in 2025 and 7 percent in 2026 with the race of another 8 percent unknown; these are students who enrolled, not those admitted; and the numbers are no proof that anybody broke the ruling.
+
+Folder: [figures/the_first_class_after_the_race_ruling_johns_hopkins_fell_yale_held/](figures/the_first_class_after_the_race_ruling_johns_hopkins_fell_yale_held/) · [LIMITS](figures/the_first_class_after_the_race_ruling_johns_hopkins_fell_yale_held/LIMITS.md)
 
 #### Men are now the minority of new law, medical and dental graduates
 
@@ -101,6 +117,40 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 By the federal donation records for every election from 2004 to 2026, 91 editors at 13 news companies gave to Democrats and 2 to Republicans; among reporters it is 204 to 21. What speaks against a big reading: these are the few who gave, and many newsrooms forbid it; with the editors that this count leaves out it is still 12 to 1; by dollars the reporters are nearly even, because one person gave $137,400 to Republicans; and a gift is no proof that a story is slanted.
 
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
+
+### America and the world
+
+#### China makes more electricity than America, the EU and India combined
+
+![China's electricity since 1980 as a line. It rises above the stacked areas of America, the EU and India in 2023. In 2025: China 10,696, America 4,523, the EU 2,754, India 2,062 billion kilowatt-hours](figures/china_makes_more_electricity_than_america_the_eu_and_india_combined/CARD.png)
+
+In 2025 China made 10,696 billion kilowatt-hours; America, the European Union and India together made 9,339. In 1980 America alone made eight times as much as China. What speaks against a big reading: China has four times America's people, so America still makes about 1.7 times as much per person, and more than half of China's power is from coal.
+
+Folder: [figures/china_makes_more_electricity_than_america_the_eu_and_india_combined/](figures/china_makes_more_electricity_than_america_the_eu_and_india_combined/) · [LIMITS](figures/china_makes_more_electricity_than_america_the_eu_and_india_combined/LIMITS.md)
+
+#### Under socialism they fell behind Southern Europe. Then they dropped it
+
+![Income per person in Czechoslovakia, Poland, Hungary and the Soviet Union, 1950 to 2018, with the average of Spain, Portugal and Greece as 100. Poland goes from 119 in 1950 to 53 in 1989 and 100 in 2018](figures/under_socialism_poland_hungary_and_czechoslovakia_fell_behind_spain/CARD.png)
+
+In 1950 Poland, Hungary and Czechoslovakia were richer than Spain, Portugal and Greece. In 1989 they were poorer than all three. What speaks against a big reading: 1950 is a year after wars, Spain was a dictatorship until 1975, one of five data series puts Poland and Hungary behind Spain from the start, and a chart shows no cause.
+
+Folder: [figures/under_socialism_poland_hungary_and_czechoslovakia_fell_behind_spain/](figures/under_socialism_poland_hungary_and_czechoslovakia_fell_behind_spain/) · [LIMITS](figures/under_socialism_poland_hungary_and_czechoslovakia_fell_behind_spain/LIMITS.md)
+
+#### South Africa is poorer per person than it was in 2008
+
+![South Africa and the world, output per person, 1960 to 2025: South Africa $6,010 in 2008 and $5,629 in 2025, minus 6 percent; the world plus 31 percent](figures/south_africa_is_poorer_per_person_than_it_was_in_2008/CARD.png)
+
+After inflation, output per person was 6 percent lower in 2025 than in 2008, while the world's was 31 percent higher. What speaks against a big reading: the country is 32 percent above 1994, extreme poverty fell from 37 to 17 percent, and a revision that is half done makes the economy about 5 percent larger, which narrows the gap and does not close it.
+
+Folder: [figures/south_africa_is_poorer_per_person_than_it_was_in_2008/](figures/south_africa_is_poorer_per_person_than_it_was_in_2008/) · [LIMITS](figures/south_africa_is_poorer_per_person_than_it_was_in_2008/LIMITS.md)
+
+#### Canada helped 17,953 people die in 2025. California helped 1,235.
+
+![Assisted deaths by year, 2016 to 2025. Canada rises from 1,018 to 17,953, California from 151 to 1,235](figures/canada_helped_17953_people_die_in_2025_california_1235/CARD.png)
+
+Assisted death became legal across Canada and in California in June 2016, and about 40 million people live in each. In 2025 it was 1 death in 18 in Canada and 1 in 229 in California. What speaks against a big reading: 95.5 percent of the people in Canada were close to death, the Netherlands has a higher share than Canada, and no source says why the two are so far apart.
+
+Folder: [figures/canada_helped_17953_people_die_in_2025_california_1235/](figures/canada_helped_17953_people_die_in_2025_california_1235/) · [LIMITS](figures/canada_helped_17953_people_die_in_2025_california_1235/LIMITS.md)
 
 ### The oceans
 

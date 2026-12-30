@@ -1,0 +1,17 @@
+series	year	value	base	from
+output per hour	1973	55.7	2005=100	Economic Report of the President 2012, table B-49
+output per hour	1975b	56.3	2005=100	Economic Report of the President 2012, table B-49
+output per hour	1975	46.328	2017=100	Economic Report of the President 2026, table B-32
+output per hour	2025	117.734	2017=100	Economic Report of the President 2026, table B-32
+pay with benefits per hour	1973	17.9	2005=100	Economic Report of the President 2012, table B-49
+pay with benefits per hour	1975b	21.6	2005=100	Economic Report of the President 2012, table B-49
+pay with benefits per hour	1975	16.018	2017=100	Economic Report of the President 2026, table B-32
+pay with benefits per hour	2025	144.768	2017=100	Economic Report of the President 2026, table B-32
+price of output	1973	29.9	2005=100	Economic Report of the President 2012, table B-49
+price of output	1975b	36.5	2005=100	Economic Report of the President 2012, table B-49
+price of output	1975	31.408	2017=100	Economic Report of the President 2026, table B-32
+price of output	2025	127.188	2017=100	Economic Report of the President 2026, table B-32
+pay with benefits per hour, consumer prices	1973	71.8	2005=100	Economic Report of the President 2012, table B-49
+pay with benefits per hour, consumer prices	1975b	71.6	2005=100	Economic Report of the President 2012, table B-49
+pay with benefits per hour, consumer prices	1975	66.630	2017=100	Economic Report of the President 2026, table B-32
+pay with benefits per hour, consumer prices	2025	109.880	2017=100	Economic Report of the President 2026, table B-32

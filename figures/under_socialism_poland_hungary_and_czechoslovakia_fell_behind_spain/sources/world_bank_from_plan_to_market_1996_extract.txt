@@ -1,0 +1,15 @@
+Report "World Development Report 1996: From Plan to Market", by the World Bank, published by Oxford University Press, June 1996, https://documents.worldbank.org/curated/en/917191468155732199/text/158920REPLACEMENT0WDR01996.txt Passages used on this page. The whole text is at the address.
+
+[page ix]
+The table "Classification of economies" at the end of the Selected World Development Indicators lists countries according to income, regional, and analytical classifications.
+[...]
+In the text of the Report, for analytical purposes Central and Eastern Europe (CEE) comprises Albania, Bulgaria, Croatia, the Czech Republic, Hungary, the former Yugoslav Republic of (FYR) Macedonia, Poland, Romania, the Slovak Republic, and Slovenia. Bosnia and Herzegovina and the Federal Republic of Yugoslavia are also part of this group but are not discussed in the Report. The newly independent states (NIS) are Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakstan, the Kyrgyz Republic, Latvia, Lithuania, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine, and Uzbekistan. The set of transition economies used in the analyses consists of the above two groups plus Mongolia, China, and Vietnam. The text also makes reference to the following country subgroups.
+
+[page 1]
+But most of their reform programs pale in comparison to the scale and intensity of the transition from plan to market. This Report steps back from the bewildering array of events and policy changes in twenty-eight countries to ask what we have learned about the ingredients of any successful transition and how these should be pursued. This is a transition still very much in progress; many important questions do not yet have definitive answers.
+
+[page 4, box 1]
+The quality gap was widest for consumer goods, including electronics, reflecting the scant influence that domestic buyers had on product quality. One study found that by 1990 Soviet cars commanded a mere third of the price of similar Western cars in the Finnish market. As with high energy intensity (Table 1), declining quality reflected the incentives created by the system and its isolation from world markets and foreign direct investment.
+
+[page 5]
+Pervasive shortages allowed firms to operate in sellers' markets and reduced incentives to improve quality. With near-complete state ownership, enterprises lacked the defined property rights that spur work effort and profitmaking in market economies. Firms had little reason to use inputs efficiently and strong incentives to hoard both labor and raw materials. Many firms added negative value; at world prices the costs of their inputs would have exceeded the value of their output. The combination of dominant heavy industry, low energy prices, and wasteful use of inputs caused energy intensity to rise to several times its level in market economies (Table 1) and had harsh environmental impacts (Box 2).

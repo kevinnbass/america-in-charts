@@ -1,0 +1,13 @@
+# Limits
+- **2025 is preliminary** in EIA's file. For China, EIA has 10,696, Ember 10,583 and China's own office 10,575. China is above the three together with each of them.
+- **EIA's China series isn't even.** It's called net. Against China's own gross figure it lies 5% lower in 1990 and 1995, within 1% in the years we compared from 2000 to 2020, level in 2023 and 2024, and 1% higher in 2025. Against the UN's gross figure it lies 2% lower in 2022. So it shows 788 more for 2023, where Ember and the UN have 608. The totals and the crossing year stand without it: UN and Eurostat gross figures give 2023, too. We don't use its single yearly steps.
+- **Net and gross.** Net leaves out what the power plants use themselves. EIA's table is headed net for everybody, with the reservation above. China's own figure and the UN's are gross. With 6% taken off China's own total (our assumption for own use), the EU counted gross and India at 2,100, China is still 494 ahead.
+- **China against America alone.** EIA and Ember have China ahead from 2010, in that year by less than 3%.
+- **The European Union** is today's 27 members in all years, without the United Kingdom, Norway and Switzerland. "Europe" would be a larger thing. We didn't count it. For 2025 Eurostat has 2,667 net, less than EIA's 2,754.
+- **India** is EIA's figure, 2,062. Ember has 2,082.
+- **America in the 1980s** comes from a national table that mostly counted electric utilities. If that leaves something out, America was further ahead in 1980, not less.
+- **"In 20 years"** means 2005 to 2025. With another start year the percentages change.
+- **America is growing again:** about 2% a year from 2020 to 2025, says EIA. The 11.5% includes it.
+- **Why America's use stayed flat:** EIA names efficiency and the move from manufacturing to services. It doesn't say how much each did. Its word is "flat", not "less".
+- **Our World in Data** calls the file we use a legacy release that is no longer updated. Its electricity figures come from Ember's release of April 2026.
+- **Read off a picture:** nine yearly figures of China's yearbook come as an image and were typed in by hand.

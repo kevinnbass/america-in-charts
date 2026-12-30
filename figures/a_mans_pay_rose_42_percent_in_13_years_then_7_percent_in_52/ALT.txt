@@ -1,0 +1,5 @@
+A column chart titled "A man's pay rose 42% in 13 years. Then 7% in 52." It shows the median pay of men who worked full time all year, for every year from 1960 to 2025, before tax, without benefits, in 2025 dollars.
+
+From 1960 to 1973 the columns climb like a staircase, from $47,720 to $67,760: up 42%. From 1973 to 2025 they stay almost flat, from $67,760 to $72,380: up 7%. A dashed line marks the level of 1973. Most of the later columns end below it; the columns since 2018 end above it.
+
+Below the chart: With the PCE price index: +44%, then +14%. Civilians only before 1989. 2025 dollars by the Census Bureau's own price index. Source: U.S. Census Bureau, Current Population Survey, Table P-38.

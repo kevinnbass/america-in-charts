@@ -1,0 +1,21 @@
+A column chart of assisted deaths by year, 2016 to 2025. The title: Canada helped 17,953 people die in 2025. California helped 1,235.
+
+Under the title: Legal across Canada and in California since June 2016. About 40 million people live in each.
+
+Each year has two columns side by side, blue for Canada and dark gray for California. The blue columns get taller every year. The gray ones stay close to the bottom line.
+
+The columns:
+2016: Canada 1,018, California 151.
+2017: Canada 2,838, California 409.
+2018: Canada 4,480, California 431.
+2019: Canada 5,461, California 504.
+2020: Canada 7,469, California 497.
+2021: Canada 10,067, California 536.
+2022: Canada 13,210, California 899.
+2023: Canada 15,444, California 983.
+2024: Canada 16,575, California 1,113.
+2025: Canada 17,953, California 1,235.
+
+Printed on the chart: Canada, 94,515 in ten years. California, 6,758 in ten years. At the columns stand 1,018 for Canada in 2016, 17,953 for Canada in 2025 and 1,235 for California in 2025.
+
+Below the chart: Sources: Health Canada, annual reports on medical assistance in dying, December 2026 and July 2022. California Department of Public Health, End of Life Option Act report, July 2026. 2016 is a part year: Quebec from Dec. 10, 2015, the rest of Canada from June 17, California from June 9.

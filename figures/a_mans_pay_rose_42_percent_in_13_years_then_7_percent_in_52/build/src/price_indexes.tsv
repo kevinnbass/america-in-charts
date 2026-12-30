@@ -1,0 +1,10 @@
+index	year	value	base	from
+CPI-U	1960	29.6	1982-84=100	Economic Report of the President 2007, table B-60
+CPI-U	1973	44.4	1982-84=100	Economic Report of the President 2007, table B-60; 2012, table B-62
+CPI-U	2025	322.2	1982-84=100	Economic Report of the President 2026, table B-30: 1248.86 current dollars / 387.63 dollars of 1982-84
+PCE	1960	20.767	2000=100	Economic Report of the President 2007, table B-7
+PCE	1973	30.081	2000=100	Economic Report of the President 2007, table B-7
+PCE	1973b	26.913	2005=100	Economic Report of the President 2012, table B-7
+PCE	1975b	32.198	2005=100	Economic Report of the President 2012, table B-7
+PCE	1975c	26.860	2017=100	Economic Report of the President 2026, table B-39
+PCE	2025c	126.923	2017=100	Economic Report of the President 2026, table B-39 (2025 preliminary)

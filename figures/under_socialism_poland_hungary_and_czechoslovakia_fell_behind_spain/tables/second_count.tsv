@@ -1,0 +1,42 @@
+check	result	numbers
+1950: four socialist countries ahead of Spain, Portugal, Greece, 2020 edition	OK	3900 > 3464
+1989: all eight behind all three, 2020 edition	OK	13976 < 16117
+1950: four socialist countries ahead of Spain, Portugal, Greece, 2018 growth series	OK	4760 > 4098
+1989: all eight behind all three, 2018 growth series	OK	16797 < 17948
+1950: four socialist countries ahead of Spain, Portugal, Greece, 2010 edition	OK	2447 > 2189
+1989: all eight behind all three, 2010 edition	OK	8768 < 10111
+other four behind all three in 1950	OK	
+same numbers in the other sheet of the file	OK	
+Poland to Spain 1950	OK	1.126, 2010 edition 1.118
+Poland to Spain 1989 about half	OK	0.493, 2010 edition 0.491; World Bank 1990 0.404
+Romania sevenfold, a third of Spain in 1989	OK	7.21, 0.324; 2010 edition 3.33, 0.340
+Czechoslovakia like Italy in 1950, Italy 1.8 times in 1989	OK	5581 5582, 1.82; 2018 growth series 6563 6465, 1.79
+every market economy that began at 2,000 to 6,000 dollars grew faster than the four	OK	3.15 > 2.78
+Greece after 2009	OK	85 93 71
+Spain ahead of all eight for good since	OK	1973, 2010 edition 1972
+Poland low	OK	1991, -15.8%
+Soviet Union low, back	OK	1996, -40.1%, back 2004; World Bank from 1990: low 1998, -44.8%
+Poland, Hungary, Czechia, Slovakia ahead of Greece 2024, World Bank	OK	[45250, 40747, 47973, 40302, 37587]
+the same 2024, Eurostat	OK	[79, 76, 91, 75, 69]
+the same 2024, Eurostat national accounts	OK	[78.3, 75.8, 90.2, 75.2, 69.4]
+Poland, Hungary, Czechia, Slovakia ahead of Greece 2025, World Bank	OK	[47167, 41162, 49176, 40685, 38383]
+the same 2025, Eurostat	OK	[80, 75, 92, 75, 71]
+the same 2025, Eurostat national accounts	OK	[81.1, 76.2, 92.3, 75.8, 69.6]
+all eleven gained on the EU average 1995 to 2025, Greece fell, Eurostat	OK	PL 44 80, EL 85 71, CZ 92, ES 93
+all eleven gained on the EU average 1995 to 2025, Greece fell, Eurostat national accounts	OK	PL 43.7 81.1, EL 85.4 69.6, CZ 92.3, ES 93.2
+first year of the Eurostat table	OK	1995
+World Bank list has 28, 27 richer than in 1990	OK	
+largest falls since 1990	OK	187 countries: [('Naoero', 0.403), ('Venezuela, RB', 0.404), ('United Arab Emirates', 0.65)]
+words: twenty-eight countries	OK	
+words: Soviet cars commanded a mere third of the price of	OK	
+words: negative value (two columns of page 5)	OK	
+words: Franco 1975, Portugal 1974	OK	
+percent of Spain 1929, 1950, 1989: Poland 81 113 49, Hungary 95 114 60, Czechoslovakia 116 161 76	OK	
+Spain ahead of Poland, Hungary and Czechoslovakia in 1973	OK	11638 > 11223
+all four ahead of all three in six years	OK	[1949, 1950, 1951, 1953, 1955, 1960]
+2018 benchmark series: Poland, Hungary behind Spain 1950; Czechoslovakia, Soviet Union ahead of all three 1989	OK	17517 20389 > 16024
+Slovenia and Estonia ahead of Spain in 1989	OK	19837 18779
+East Germany behind Spain in 1989 and 1990	OK	5101 < 12055, 8422 < 11582
+Yugoslavia lost its ground in the 1980s	OK	[69, 60, 73, 58]
+Czechia and Russia ahead of Portugal and Greece in 1990, World Bank; the old states behind	OK	[27918, 29644, 27191, 26916], 24394 22628
+control: a false claim is caught	OK	
