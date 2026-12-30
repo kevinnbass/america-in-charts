@@ -107,7 +107,7 @@ What this page does not show: [LIMITS.md](LIMITS.md)
 
 ## Check it
 
-Open the [FEC's page on Civic Truth Action](https://www.fec.gov/data/committee/C00883827/?cycle=2024) and look at its receipts, then the [Free Beacon](https://freebeacon.com/elections/kamala-harris-campaign-attorney-marc-elias-linked-to-swing-state-ads-boosting-libertarian-candidate/) for the words of the ads. The tax return is file 202641359349308404 in the [IRS's files of 2026](https://apps.irs.gov/pub/epostcard/990/xml/2026/). The yellow marks on the card are ours.
+Open the [FEC's page on Civic Truth Action](https://www.fec.gov/data/committee/C00883827/?cycle=2024) and look at its receipts, then the [Free Beacon](https://freebeacon.com/elections/kamala-harris-campaign-attorney-marc-elias-linked-to-swing-state-ads-boosting-libertarian-candidate/) for the words of the ads. The tax return is file 202641359349308404 in the [IRS's files of 2026](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip). The yellow marks on the card are ours.
 
 Python 3.11 or later and [Pillow](build/requirements.txt). From this directory:
 

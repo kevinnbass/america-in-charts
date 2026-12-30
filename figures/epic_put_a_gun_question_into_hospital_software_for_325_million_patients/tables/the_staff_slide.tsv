@@ -1,0 +1,14 @@
+side	line	words
+IS	1	an opportunity for patients to discuss firearm injury risk with their healthcare team as part of usual care
+IS	2	asking about firearm access
+IS	3	asking about firearm violence risk
+IS	4	about SAFETY and EDUCATION to reduce risk of future firearm injury
+IS	5	voluntary for patients
+IS	6	confidential (with standard exceptions of imminent harm)
+NOT	7	questioning the 2nd Amendment, the “Right to Bear Arms”
+NOT	8	about gun control
+NOT	9	asking about firearm ownership (only access)
+NOT	10	asking whether firearms are registered
+NOT	11	to offer opinions or form judgement
+NOT	12	political
+NOT	13	mandatory for the patient to answer if they’d prefer not to

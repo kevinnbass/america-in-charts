@@ -1,0 +1,49 @@
+document	file	words	rule	times
+American Hospital Association, on the tool in Epic	epic_aha.txt	SAFE Act	\bsafe act\b	0
+American Hospital Association, on the tool in Epic	epic_aha.txt	gun control	\bgun[- ]control\b	0
+American Hospital Association, on the tool in Epic	epic_aha.txt	extreme risk protection	\bextreme risk protection\b	0
+American Hospital Association, on the tool in Epic	epic_aha.txt	gun lock	\bgun[- ]?locks?\b	1
+American Hospital Association, on the tool in Epic	epic_aha.txt	voluntary	\bvoluntary\b	0
+American Hospital Association, on the tool in Epic	epic_aha.txt	firearm	\bfirearms?\b	7
+Chief Healthcare Executive	epic_che.txt	SAFE Act	\bsafe act\b	0
+Chief Healthcare Executive	epic_che.txt	gun control	\bgun[- ]control\b	0
+Chief Healthcare Executive	epic_che.txt	extreme risk protection	\bextreme risk protection\b	0
+Chief Healthcare Executive	epic_che.txt	gun lock	\bgun[- ]?locks?\b	0
+Chief Healthcare Executive	epic_che.txt	voluntary	\bvoluntary\b	0
+Chief Healthcare Executive	epic_che.txt	firearm	\bfirearms?\b	11
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	SAFE Act	\bsafe act\b	0
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	gun control	\bgun[- ]control\b	0
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	extreme risk protection	\bextreme risk protection\b	0
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	gun lock	\bgun[- ]?locks?\b	2
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	voluntary	\bvoluntary\b	0
+Digital Health News, on the tool in Epic	digitalhealthnews.txt	firearm	\bfirearms?\b	11
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	SAFE Act	\bsafe act\b	0
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	gun control	\bgun[- ]control\b	0
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	extreme risk protection	\bextreme risk protection\b	0
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	gun lock	\bgun[- ]?locks?\b	0
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	voluntary	\bvoluntary\b	0
+National Institutes of Health, project database, award 1R61HD104566-01	nih_award_10165067.csv	firearm	\bfirearms?\b	5
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	SAFE Act	\bsafe act\b	2
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	gun control	\bgun[- ]control\b	0
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	extreme risk protection	\bextreme risk protection\b	1
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	gun lock	\bgun[- ]?locks?\b	3
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	voluntary	\bvoluntary\b	0
+Implementation Science Communications, the study's plan	protocol_pmc9694908.txt	firearm	\bfirearms?\b	105
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	SAFE Act	\bsafe act\b	0
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	gun control	\bgun[- ]control\b	0
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	extreme risk protection	\bextreme risk protection\b	1
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	gun lock	\bgun[- ]?locks?\b	1
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	voluntary	\bvoluntary\b	0
+Injury Prevention, on the training of the staff	northwell_education_2025.txt	firearm	\bfirearms?\b	84
+Governor of New York	ny_governor.txt	SAFE Act	\bsafe act\b	0
+Governor of New York	ny_governor.txt	gun control	\bgun[- ]control\b	0
+Governor of New York	ny_governor.txt	extreme risk protection	\bextreme risk protection\b	1
+Governor of New York	ny_governor.txt	gun lock	\bgun[- ]?locks?\b	10
+Governor of New York	ny_governor.txt	voluntary	\bvoluntary\b	1
+Governor of New York	ny_governor.txt	firearm	\bfirearms?\b	25
+National Rifle Association, its lobbying arm	nraila_2020.txt	SAFE Act	\bsafe act\b	7
+National Rifle Association, its lobbying arm	nraila_2020.txt	gun control	\bgun[- ]control\b	11
+National Rifle Association, its lobbying arm	nraila_2020.txt	extreme risk protection	\bextreme risk protection\b	0
+National Rifle Association, its lobbying arm	nraila_2020.txt	gun lock	\bgun[- ]?locks?\b	0
+National Rifle Association, its lobbying arm	nraila_2020.txt	voluntary	\bvoluntary\b	0
+National Rifle Association, its lobbying arm	nraila_2020.txt	firearm	\bfirearms?\b	31

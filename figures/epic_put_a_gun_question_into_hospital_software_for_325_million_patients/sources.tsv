@@ -1,0 +1,18 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	75468b74f41316be6c0837f0c0dc563accee86174a8ed64b63e73e2bcf0fc150
+Table, the staff slide	tables/the_staff_slide.tsv	the_staff_slide.tsv	2026-12-30	268440a600d24b85fdc4e6bc2c28865dafe866c1c0142dc4b9ec51fb238cc785
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	11ff2aff8e98d7180bc059b3b73761210e03ad8e17d07c49c22472eaea3bb18c
+Table, money	tables/money.tsv	money.tsv	2026-12-30	21c150e130b9249fd020bc5e906deeb7009c33d5f513d7c88da4e540fc91eaaf
+American Hospital Association, on the tool in Epic	https://www.aha.org/tellingthehospitalstory/stories/northwells-firearm-safety-screening-tool-become-available-epic-health-systems-nationwide	epic_aha.txt	2026	1d9e1285cccd225b96838ac95683ec54ba58febccef4a3c2d8df71a9b1fb239f
+Chief Healthcare Executive	https://www.chiefhealthcareexecutive.com/view/northwell-health-s-gun-safety-screening-goes-national	epic_che.txt	July 2, 2026	e5151efa7d60eebbc91ff3b23a2ca92d0bb63b3310a6a028b7705500079dafd0
+Digital Health News, on the tool in Epic	https://www.digitalhealthnews.com/epic-integrates-northwell-health-s-firearm-injury-risk-screening-tool-into-ehr-platform	digitalhealthnews.txt	2026	30a0af65c4a3b8d3085ea0032016d8f7d187740bae7d3a707b88fa5d043c467e
+National Institutes of Health, project database, award 1R61HD104566-01	https://reporter.nih.gov/project-details/10165067	nih_award_10165067.csv	Sept. 17, 2020	f919f7e24240dbfdb9b0920a43a6a23e9afcfd9744c32bcabd36616e27421b72
+Implementation Science Communications, the study's plan	https://pmc.ncbi.nlm.nih.gov/articles/PMC9694908/	protocol_pmc9694908.txt	Nov. 24, 2022	07bc945d9239a24a4a9c80b25341a5afd853adf24e276fcb105d2758263779b9
+The study's plan, figure 1	https://pmc.ncbi.nlm.nih.gov/articles/PMC9694908/	protocol_fig1_full.png	Nov. 24, 2022	d0a077bedb6603124a4a54f2e404923714f0dfdefd69a8a5340159522f7a6d47
+Injury Prevention, on the training of the staff	https://pmc.ncbi.nlm.nih.gov/articles/PMC11925684/	northwell_education_2025.txt	2025	4222ead5e88a1129f62a9d7aef531401f15ed5f0f07b39d8b21a097dad6d7b8b
+Injury Prevention, figure 2, the slides of 2021	https://pmc.ncbi.nlm.nih.gov/articles/PMC11925684/	education_fig2.jpg	2025	4e88d9aa5e58cd4668a18a093db4615d6b35e439664c4f8903ee9dc5a7dd24e7
+Injury Free Coalition for Kids, conference summary	https://www.injuryfree.org/	injuryfree_2024.txt	2024	c8f20b60fb71dde2fabfb3ff57b276be9798c9d345fb7fccf3e741fb9b7157e1
+National Rifle Association, its lobbying arm	https://nraila.org/articles/20201005/ny-hospital-study-shilling-for-the-safe-act	nraila_2020.txt	Oct. 5, 2020	c73bd979fda28cb8cad91b548006cc6b82fe5604d6f8c1ba15bec425f30a9416
+New York Mental Hygiene Law, section 9.46	https://newyork.public.law/laws/n.y._mental_hygiene_law_section_9.46	mhl946.html	as of Dec. 26, 2026	dfb79188908250e911c598c020b00b4d3c45f94364ec313ff509960f9453aaa6
+Governor of New York	https://www.governor.ny.gov/news/safer-streets-governor-hochul-announces-nation-leading-initiative-integrate-firearm-injury	ny_governor.txt	March 19, 2026	5b1ab87977aab8626cbbf590206749fbe5b97523f4597213df6574781b178e23
+Journal of General Internal Medicine, University of Michigan	https://pmc.ncbi.nlm.nih.gov/articles/PMC10817861/	skip_pmc10817861.txt	charts of May 2022	d5bfdf5406546c8af4da05e70f599ec6467c4726b7cf608d21a4d5c2c58723b8
