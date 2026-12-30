@@ -182,6 +182,38 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Biden's White House had a target: "conservative audiences"
+
+![Three passages cut out of e-mails. The White House's digital director to YouTube: the primary audiences we're trying to target around hesitancy are latino, black and conservative audiences. Facebook to the White House: CARE US for conservative audiences. YouTube to the White House: interviews with progressive political commentators, nine names. Between them $382,000 in free ads from Facebook for CARE, and two rounds of CARE's ads.](figures/bidens_white_house_had_a_target_conservative_audiences/CARD.png)
+
+In February 2021 the digital director of Biden's White House wrote to YouTube that the primary audiences it was trying to target around vaccine hesitancy were Latino, Black and conservative audiences. In May Facebook told the White House that CARE US was working on conservative audiences; it gave CARE $382,000 in free ads for one summer round. With every quotation, three rounds of CARE's ads by state, and YouTube's list of nine progressive commentators. Against it: Latino and Black audiences are named first; the video itself was meant for everybody; none of these e-mails has the White House ordering CARE's ads; the summer round was served by age and state, not by politics; the commentators were for the COVID relief package, not for the vaccine.
+
+Folder: [figures/bidens_white_house_had_a_target_conservative_audiences/](figures/bidens_white_house_had_a_target_conservative_audiences/) · [LIMITS](figures/bidens_white_house_had_a_target_conservative_audiences/LIMITS.md)
+
+#### Amazon had a "do not promote" class called "Transgender Youth"
+
+![A line cut out of an Amazon e-mail of March 8, 2021: all of our DNP classes, Extremist, Racially Sensitive, and Transgender Youth. Below, nine things that a book loses in such a class, a sentence from Amazon's notes, and four dates from June 2020 to March 11, 2021.](figures/amazon_had_a_do_not_promote_class_called_transgender_youth/CARD.png)
+
+An Amazon employee's e-mail of March 8, 2021, printed by the House Judiciary Committee in 2024, lists three do not promote classes: Extremist, Racially Sensitive, and Transgender Youth. With every quotation, the nine things that a book loses by Amazon's notes on vaccine books, and four dates. Against it: the e-mail doesn't say which books were in the class, and they could have come from any side; the books stay for sale; the committee printed the e-mail already; Amazon denied a campaign and told the senators openly that it doesn't sell books that frame LGBTQ+ identity as a mental illness; the list of what a book loses is about vaccine books.
+
+Folder: [figures/amazon_had_a_do_not_promote_class_called_transgender_youth/](figures/amazon_had_a_do_not_promote_class_called_transgender_youth/) · [LIMITS](figures/amazon_had_a_do_not_promote_class_called_transgender_youth/LIMITS.md)
+
+#### James Carville's group wanted to "demoralize" Republican voters
+
+![James Carville's group wanted to "demoralize" Republican voters. Cut out of the memo of August 3, 2018: you see how many opportunities there are to persuade, demoralize and fracture the base further. The slide: opportunity to demoralize & peel off parts of GOP. Panel 2: Republicans "could stay home in November"; Democrats "are at risk of staying home on election day". Panel 3: in 14 memos and slide decks of 2018, "demoralize" and its forms are used 7 times about Republicans and 0 times about Democrats, each listed. Panel 4, Carville in September 2025: "anything we can do to demoralize them is really good politics".](figures/james_carvilles_group_wanted_to_demoralize_republican_voters/CARD.png)
+
+In August 2018 James Carville's polling group, Democracy Corps, wrote of Republican voters: you see how many opportunities there are to persuade, demoralize and fracture the base further. With the sentence and a slide cut out of the documents, every quotation with its page, the count of 14 memos and slide decks of 2018 (demoralize and its forms seven times, all about Republicans), and Carville's words of 2025. Against it: they hoped for votes, too; they published it themselves; the $211,471 from Priorities USA isn't tied to these memos; the memos are advice and name no ad that came of them; Carville didn't sign all of them; both sides try to keep the other side at home.
+
+Folder: [figures/james_carvilles_group_wanted_to_demoralize_republican_voters/](figures/james_carvilles_group_wanted_to_demoralize_republican_voters/) · [LIMITS](figures/james_carvilles_group_wanted_to_demoralize_republican_voters/LIMITS.md)
+
+#### A Carnegie plan lists evangelicals and veterans as "at-risk" for extremism
+
+![Two passages cut out of a Carnegie Endowment report of September 2022. Page 22: reduce extremism within particularly at-risk populations such as evangelicals, veterans, and discrete right-wing communities supportive of violence. Page 19: create a new identity for conservative Republicans, with a brand, identity, and social group one can belong to. Between them, the strategy for the left, to engage it in defending democracy, beside the strategy for the right, to reduce social demand for illiberal policies and politicians, each with its tactics.](figures/a_carnegie_plan_lists_evangelicals_and_veterans_as_at_risk_for_extremism/CARD.png)
+
+A Carnegie Endowment report of September 2022, Five Strategies to Support U.S. Democracy, has a task on page 22 to reduce extremism within at-risk populations such as evangelicals, veterans, and discrete right-wing communities supportive of violence. With the passage cut out of the page, the strategies for the left and the right side by side, all their tactics, and every place where the report says at risk. Against it: the author alone is responsible for the views; the report criticizes the left, too, and says that far-left violence is rising; the words on violence belong to the last of the three groups; its first strategy is made for conservatives; evangelicals are wanted as allies on page 34.
+
+Folder: [figures/a_carnegie_plan_lists_evangelicals_and_veterans_as_at_risk_for_extremism/](figures/a_carnegie_plan_lists_evangelicals_and_veterans_as_at_risk_for_extremism/) · [LIMITS](figures/a_carnegie_plan_lists_evangelicals_and_veterans_as_at_risk_for_extremism/LIMITS.md)
+
 #### A federal grant helped pay Fox News viewers to watch CNN
 
 ![Title: A federal grant helped pay Fox News viewers to watch CNN. Panel 1, cut out of the study, words marked: Incentivizing Frequent Fox News Viewers to Watch CNN; individuals to a treatment group paid $15 per hour to watch CNN. In large figures: $15 an hour, 304 Fox News viewers, 7 hours a week at most, 4 weeks. Panel 2: the grant of $666,276 to Yale promised viewers "from across the ideological spectrum"; 304 Fox News viewers and 0 CNN viewers were offered pay; the report on the grant says "viewers of a cable news network". Panel 3: the TV data came from Bully Pulpit Interactive; 223,572 voters picked out, 304 offered the money; Joe Biden's campaign paid the company $3.8 million in the same weeks, four payments as bars. The foot: they didn't switch to Biden, most of the change was gone two months later, and nothing here shows that the campaign knew of the study.](figures/a_federal_grant_helped_pay_fox_news_viewers_to_watch_cnn/CARD.png)

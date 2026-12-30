@@ -1,0 +1,5 @@
+paper	address	file	day	sha256
+Carnegie Endowment, Five Strategies to Support U.S. Democracy, September 2022, by Rachel Kleinfeld	https://carnegieendowment.org/files/Kleinfeld_US_Democracy_final.pdf	carnegie_five_strategies_202209.pdf	2026-12-30	4d7706128842f3a2f13d01be198cb2833118aa01ae92e77698b8c243d05874f1
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	921141875c45309fe5ef85d1d37cf2477ae979ba72d35fbb0ac64837111e04c0
+Table, tactics on page 16	tables/tactics_page_16.tsv	tactics_page_16.tsv	2026-12-30	594bd1684b90ae7398949af19007437789a62a8ddc2786514b859f35121cabbb
+Table, words in the whole report	tables/words_in_the_whole_report.tsv	words_in_the_whole_report.tsv	2026-12-30	3f65586cd6e371f052decc1d64a36703b2dee5934c5a844d5286d7b404e947e7

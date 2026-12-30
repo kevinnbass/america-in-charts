@@ -1,0 +1,7 @@
+what	count	rule
+documents	14	11 memos and 3 slide decks of Democracy Corps, July to December 2018: its project on the Republican Party and its memos on the election; maybe not every document of that year
+demoralize and its forms	7	every word that begins with demoraliz, any capitals; a word split at the end of a line is joined
+of these, about Republicans	7	each of the seven passages names the GOP, its base or Republicans; read one by one
+of these, about Democrats	0	the same seven passages
+documents with a hit	6	at least one of the seven
+documents with the word turnout	7	a control: the same search with a word that is used of both parties
