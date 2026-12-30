@@ -1,0 +1,6 @@
+words	press release	entry, Social Good Awards	entry, 10th Shorty Awards	rule
+conservative	0	1	1	the whole words conservative, conservatives
+progressive	0	1	1	the whole words progressive, progressives
+forcing, forced	0	1	2	the whole words force, forces, forced, forcing
+bias	8	12	12	the whole words bias, biases, biased, unbiased
+inclusion, inclusive	5	2	2	the whole words inclusion, inclusive

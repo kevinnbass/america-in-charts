@@ -39,7 +39,7 @@ The Carnegie Endowment for International Peace is a big think tank in Washington
 | Carnegie Endowment | [For Expertise to Matter, the report of 2025](https://carnegieendowment.org/research/2025/09/communications-social-media-nonprofit-institutions-new-media-environment) | "young, values-aligned people who want to become influencers as a career" | Sept. 10, 2025 |
 | Carnegie Endowment | [For Expertise to Matter, the report of 2025](https://carnegieendowment.org/research/2025/09/communications-social-media-nonprofit-institutions-new-media-environment) | "These are often the people who, with a small investment of support and information access, can grow into powerful narrative allies." | Sept. 10, 2025 |
 | Carnegie Endowment | [For Expertise to Matter, the report of 2025](https://carnegieendowment.org/research/2025/09/communications-social-media-nonprofit-institutions-new-media-environment) | "Alta Futures, the Ford Foundation, the William and Flora Hewlett Foundation, the Joyce Foundation, and the David & Lucile Packard Foundation for generous support that helped make the writing of this paper possible" | Sept. 10, 2025 |
-| Ford Foundation | [Tax return for 2025, Form 990-PF, file 202633209349106333](https://apps.irs.gov/pub/epostcard/990/xml/2026/) | "TO LAUNCH ITS NEW MEDIA PILOT PROGRAM TO INCREASE RESEARCH AND ANALYSIS ON U.S. DEMOCRACY AND POLARIZATION" | Nov. 16, 2026 |
+| Ford Foundation | [Tax return for 2025, Form 990-PF, file 202633209349106333](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip) | "TO LAUNCH ITS NEW MEDIA PILOT PROGRAM TO INCREASE RESEARCH AND ANALYSIS ON U.S. DEMOCRACY AND POLARIZATION" | Nov. 16, 2026 |
 
 The words on Candace Owens are an example by the founder of the media company NewWorld, which the guide quotes.
 
@@ -64,7 +64,7 @@ The words on Candace Owens are an example by the founder of the media company Ne
 
 ## Ford's three gifts to the Carnegie Endowment in 2025
 
-[The same table as a file](tables/ford_to_carnegie_2025.tsv), from [Ford's tax return](https://apps.irs.gov/pub/epostcard/990/xml/2026/), file 202633209349106333. The purposes are printed in full.
+[The same table as a file](tables/ford_to_carnegie_2025.tsv), from [Ford's tax return](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip), file 202633209349106333. The purposes are printed in full.
 
 | Purpose | Dollars |
 | --- | ---: |

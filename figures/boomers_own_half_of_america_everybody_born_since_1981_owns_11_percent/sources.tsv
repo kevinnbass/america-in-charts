@@ -1,0 +1,4 @@
+file	address	day_saved	sha256
+proof/src/dfa.zip	https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip	2026-12-30	94a3b1a4510c0d525d34a959f995f9274dff377e7129087937c6a5cfa4aae4b8
+proof/src/scf2025_real.xlsx	https://www.federalreserve.gov/econres/files/scf2025_tables_public_real_historical.xlsx	2026-12-30	fd6813a7a9f7c54ac0f530c8dc7c61a476767c8d5dd5d65d174cde85dd7149e5
+proof/src/dfa_chart.html	https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/chart/	2026-12-30	efe696f1bebe98ee53ff41efe2873b010da858bf0feeb21ed2f1aa0a17d3921c

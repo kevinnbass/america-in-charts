@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Two out of three people now live where too few babies are born to replace the parents
+
+![Share of the world's people who live in countries with fewer than 2.1 births per woman, every year from 1950 to 2023: one in 25 in 1960, two out of three in 2023.](figures/two_out_of_three_people_live_where_births_are_below_replacement/CARD.png)
+
+In 1960 one person in 25 lived in a country with fewer than 2.1 births per woman. In 2023 it was two out of three. Every country and every year from the United Nations' own file, counted a second time with the World Bank's. India decides the last step: without it the share would be about half. The number is about births; the world's population still grows.
+
+Folder: [figures/two_out_of_three_people_live_where_births_are_below_replacement/](figures/two_out_of_three_people_live_where_births_are_below_replacement/) · [LIMITS](figures/two_out_of_three_people_live_where_births_are_below_replacement/LIMITS.md)
+
 #### One man's paycheck bought a house in 1963. Now it takes two.
 
 ![The price of the median new house in years of full-time pay, 1963 to 2025: one man's pay from 3.0 to 5.8 years, a man's and a woman's pay together 3.1 years in 2025](figures/one_mans_paycheck_bought_a_new_house_in_1963_now_it_takes_two/CARD.png)
@@ -31,6 +39,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Work and money
+
+#### Boomers own half of America. Everybody born since 1981 owns 11%
+
+![Share of household wealth by generation, every quarter since 1989, from the Federal Reserve: boomers about half in 2026, everybody born since 1981 11%.](figures/boomers_own_half_of_america_everybody_born_since_1981_owns_11_percent/CARD.png)
+
+The Federal Reserve's estimate for every quarter since 1989: in the third quarter of 2026 the boomers had half of the household wealth, everybody born since 1981 had 11%. In 1989 the boomers and everybody younger had 20%. It is a share, not dollars: after inflation the young households of today have more than young boomer households had in 1989.
+
+Folder: [figures/boomers_own_half_of_america_everybody_born_since_1981_owns_11_percent/](figures/boomers_own_half_of_america_everybody_born_since_1981_owns_11_percent/) · [LIMITS](figures/boomers_own_half_of_america_everybody_born_since_1981_owns_11_percent/LIMITS.md)
 
 #### A man's pay rose 42% in 13 years. Then 7% in 52
 
@@ -128,6 +144,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Prices and poverty in Argentina, before and under Milei
+
+![Argentina: the rise of prices month by month from 2017 to November 2026, 12.8% in November 2023 and 1.5% in November 2026, and the official poverty rate for every half-year since 2016.](figures/prices_and_poverty_in_argentina_before_and_under_milei/CARD.png)
+
+Prices rose 12.8% in November 2023, the last full month before Javier Milei took office, and 1.5% in November 2026. The official poverty rate was 41.7% in the second half of 2023, 52.9% half a year later and 32.3% in the first half of 2026. Every month and every half-year from Argentina's statistics office. Poverty went up again in the first half of 2026, and the Catholic University's survey puts it higher.
+
+Folder: [figures/prices_and_poverty_in_argentina_before_and_under_milei/](figures/prices_and_poverty_in_argentina_before_and_under_milei/) · [LIMITS](figures/prices_and_poverty_in_argentina_before_and_under_milei/LIMITS.md)
+
 #### Abu Dhabi got its own transplant rate at a New York hospital
 
 ![On top, cut out of the House committee's letter: a former financial coordinator for transplants at Montefiore on patients who had been waiting their turn, "and then someone from Kuwait would come and jump the line". Panel 1, the contract's price list: a hospital stay is paid at 400% of Medicare's rate; organ acquisition and implant costs at 50% of what Montefiore bills. Panel 2: the national transplant network prohibits contracts with foreign agencies or governments for the transplant of non-U.S. residents. Panel 3, bars: why 2,040 names came off Montefiore's kidney list, January 2021 to January 2026; 198 had died, 231 were too sick, 927 got an organ from a donor who had died. The foot: the contract covers all care; the report names no American who lost an organ through it; no paper links the 198 to the contract; Montefiore says that a federal review found no violations.](figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/CARD.png)
@@ -189,6 +213,54 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### Moms were told to keep conservative Facebook friends for "opposition info"
+
+![Page 5 of the Parent Playbook, cut out and marked: here are some ways to get the opposition info you need; don't unfriend your conservative Facebook friends. Below, the eleven payments of the American Federation of Teachers to the group behind the guide, $1,145,000 together, a passage from page 8 on opposition research, and the names that the guide has for the right, 17, and for the left, 1.](figures/moms_were_told_to_keep_conservative_facebook_friends_for_opposition_info/CARD.png)
+
+The Parent Playbook of Red Wine & Blue lists, among its ways to get the opposition info you need, the tip not to unfriend conservative Facebook friends, and page 8 calls that work opposition research. The American Federation of Teachers paid the group $1,145,000 in eleven payments, December 2021 to May 2024; George Soros's Open Society network gave it another $800,000 in 2023 and 2024. With every payment, every quotation and a count of the names for right and left in the 17 pages. Against it: the same page says that parents are not the enemy and that empathy is our superpower; the tip is about understanding what people think; the union's payments ended before this edition, and its reports don't mention the guide.
+
+Folder: [figures/moms_were_told_to_keep_conservative_facebook_friends_for_opposition_info/](figures/moms_were_told_to_keep_conservative_facebook_friends_for_opposition_info/) · [LIMITS](figures/moms_were_told_to_keep_conservative_facebook_friends_for_opposition_info/LIMITS.md)
+
+#### Indivisible asked for money to drive a wedge in the MAGA movement
+
+![A sentence cut out of an email of July 2025 with the words driving a wedge into the MAGA base marked. Below, the next newsletter's request for a donation with drive a wedge in the MAGA movement marked, and beside it $24.8 million in gifts in 2025. Then three guides: divide Republicans in 2022, fracture their coalition in 2024, fractured by internal conflict in 2026. Last, the 2024 guide's warning that MAGA will seek to divide and conquer us.](figures/indivisible_asked_for_money_to_drive_a_wedge_in_the_maga_movement/CARD.png)
+
+Indivisible, one of the groups that organized the No Kings protests, asked for donations in July 2025 to expand its ads and outreach, and one of the three aims it gave was to drive a wedge in the MAGA movement. With its email, its guides of 2022, 2024 and 2026, every sentence on splitting counted in six documents, and its $24.8 million in gifts in 2025. Against it: the email names the truth first; both parties try to split the other side's voters; no return says that the money was for this campaign; Indivisible says that grassroots donations are its largest single source of funding.
+
+Folder: [figures/indivisible_asked_for_money_to_drive_a_wedge_in_the_maga_movement/](figures/indivisible_asked_for_money_to_drive_a_wedge_in_the_maga_movement/) · [LIMITS](figures/indivisible_asked_for_money_to_drive_a_wedge_in_the_maga_movement/LIMITS.md)
+
+#### House Democrats pitched a man who calls man-made climate change "bad science"
+
+![Three passages with yellow marks. The largest: White men under the age of 60 without a college degree, who are either very likely to be Republican or slightly more likely to be Republican than Democrat. Then the pitch for John Wayne Howe and the line on the ballot. Below, eleven gifts of House Majority PAC to two PACs as dots on a time line, $6.8 million of it from October 15 to 30, 2024.](figures/house_democrats_pitched_a_man_who_calls_man_made_climate_change_bad_science/CARD.png)
+
+In October 2024 the campaign arm of the House Democrats told its allies on its public website to reach White men under the age of 60 without a college degree in Alaska, likely Republican, with ads for a third candidate, John Wayne Howe. Their biggest outside group, House Majority PAC, sent $6,805,000 to two PACs from October 15 to 30; one ran an ad for Howe as the conservative Alaska candidate for Congress, the other mailed Ohio about a Libertarian. With every quotation, gift, line of spending and vote. Against it: it failed, the Republican won Alaska; the Republicans' campaign arm did it in the same race; most of the Alaska PAC's spending is reported as against the Republican, and $423,263 of the other PAC's was for the Ohio Libertarian; nobody knows where his voters would have gone; the documents don't show that the campaign arm and the PACs worked together.
+
+Folder: [figures/house_democrats_pitched_a_man_who_calls_man_made_climate_change_bad_science/](figures/house_democrats_pitched_a_man_who_calls_man_made_climate_change_bad_science/) · [LIMITS](figures/house_democrats_pitched_a_man_who_calls_man_made_climate_change_bad_science/LIMITS.md)
+
+#### The Ad Council gave "less progressive" NFL fans a lesson on bias
+
+![Three passages cut out of an award entry, with words marked: less progressive than other major league sports fans; forcing 60,000 live fans to come face to face with their internal bias; known for having more traditional and conservative fans. Below, the press release and the award entry side by side: a celebration of all fans against less progressive. Then the eight brands that funded the campaign, the six groups that lent expertise, and four awards and an Emmy nomination.](figures/the_ad_council_gave_less_progressive_nfl_fans_a_lesson_on_bias/CARD.png)
+
+In January 2017 the Ad Council took over the kiss cam at the NFL Pro Bowl. In public it was a celebration of all fans. An entry for an awards jury calls the fans less progressive and more traditional and conservative, and speaks of forcing 60,000 live fans to come face to face with their internal bias. It won gold. With the passages cut out of the entry, every quotation with its document, the eight brands and six groups, and a count of the words in three documents. Against it: the makers wanted to reach both sides and the campaign targets all Americans; the message was one of love and respect; the press release, too, asked viewers to rethink their biases; the 60,000 is the entry's number.
+
+Folder: [figures/the_ad_council_gave_less_progressive_nfl_fans_a_lesson_on_bias/](figures/the_ad_council_gave_less_progressive_nfl_fans_a_lesson_on_bias/) · [LIMITS](figures/the_ad_council_gave_less_progressive_nfl_fans_a_lesson_on_bias/LIMITS.md)
+
+#### Popeyes counted on critics of Chick-fil-A's "conservative stances" and won gold
+
+![Title: Popeyes counted on critics of Chick-fil-A's "conservative stances" and won gold. Panel 1, cut out of the entry of Popeyes and its ad agency GSD&M for the Shorty Awards of 2020: "we also knew Chick-fil-A was a guilty pleasure for many people who disagreed with their conservative stances." and "we knew the right tweet could unleash an army." Beside it: 1 first prize, 2 golds. Panel 2, the steps in the entry's words: they listened, got ready with Code Orange, waited for "the right moment", answered "...y'all good?" and came back on a Sunday, when Chick-fil-A is closed. Panel 3, change in visits: Popeyes +54%, Chick-fil-A +5%, Wendy's about -3%. The foot: the stances are one sentence of the entry, 24 of its 661 words; it also credits taste and fans; it doesn't say which stances it means; the study doesn't say that politics brought in the visitors; the agency and Popeyes entered together.](figures/popeyes_counted_on_critics_of_chick_fil_as_conservative_stances_and_won_gold/CARD.png)
+
+Popeyes and its ad agency GSD&M entered the chicken sandwich war of 2019 in the Shorty Awards of 2020 and told the jury: we also knew Chick-fil-A was a guilty pleasure for many people who disagreed with their conservative stances. And: So by the time the sandwich went nationwide on August 12, we knew the right tweet could unleash an army. It won a first prize and two golds. With the passage cut out of the entry, all three entries with their prizes, every quotation with its address, the visits to three chains by a study of phone data, and a count of words. Against it: Chick-fil-A gained from it, too, by 5%; the agency wrote it, not Popeyes alone; it is one sentence in a long entry, 24 of 661 words; the tweet had no word about politics; the entry doesn't say which stances it means and also credits taste and fans; that Popeyes counted on these critics is a reading of the two sentences.
+
+Folder: [figures/popeyes_counted_on_critics_of_chick_fil_as_conservative_stances_and_won_gold/](figures/popeyes_counted_on_critics_of_chick_fil_as_conservative_stances_and_won_gold/) · [LIMITS](figures/popeyes_counted_on_critics_of_chick_fil_as_conservative_stances_and_won_gold/LIMITS.md)
+
+#### Waymos burned. A health foundation blamed "right-wing accounts" for the story.
+
+![Title: Waymos burned. A health foundation blamed 'right-wing accounts' for the story. Panel 1, cut out of an award entry of the California Endowment ($4.1 billion in assets) and its ad agency about June 8, 2025: false narratives were 'fueled by right-wing accounts calling the protests violent and out of control. The reality was anything but that'. Beside it: a person in the costume of the toy Labubu, first at the Pride parade, then at the protest with the sign 'ICE out of LA'; the entry won the audience's prize. Panel 2, from the AP report of that day: 'at least four self-driving Waymo cars were set on fire', a freeway blocked; some protesters threw rocks and fireworks. The word 'fire' is in the entry 0 times and in the report 2 times. The foot: there were peaceful people, too, the police used tear gas, and the foundation didn't send the costume to the protest.](figures/waymos_burned_a_health_foundation_blamed_right_wing_accounts_for_the_story/CARD.png)
+
+The California Endowment, a health foundation with more than $4.1 billion in assets, and its ad agency are named on an award entry about June 8, 2025 in Los Angeles. It says that false narratives were fueled by right-wing accounts calling the protests violent and out of control. The reality was anything but that. The Associated Press reported from that day at least four Waymo cars on fire, a blocked freeway, and rocks and fireworks that some protesters threw at officers. With the passages cut out of the saved pages, 24 quotations with their addresses, and words counted in both texts. Against it: the foundation didn't send the costume to the protest, that was a spur-of-the-moment idea of the agency's; the police used tear gas; there were peaceful people, too, and the entry speaks of families at City Hall; the entry was written after that day.
+
+Folder: [figures/waymos_burned_a_health_foundation_blamed_right_wing_accounts_for_the_story/](figures/waymos_burned_a_health_foundation_blamed_right_wing_accounts_for_the_story/) · [LIMITS](figures/waymos_burned_a_health_foundation_blamed_right_wing_accounts_for_the_story/LIMITS.md)
 
 #### Paramount compared Republicans to the Klan and won two prizes for it
 

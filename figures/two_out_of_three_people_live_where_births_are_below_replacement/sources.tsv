@@ -1,0 +1,5 @@
+file	address	day	sha256	note
+proof/source/WPP2024_Demographic_Indicators_Medium.csv.gz	https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz	2026-12-30	286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc	as fetched
+proof/source/wb_SP.DYN.TFRT.IN.json.gz	https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000	2026-12-30	0b537a0ca8dbf7157d3bc6065c9c5bd8e7de4ee690988606c091dc83b75b64ec	packed with gzip here
+proof/source/wb_SP.POP.TOTL.json.gz	https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000	2026-12-30	83dc82fe425ee5bedbeed0b768abded11dc5f7fa227b7ee113d35ca31f4642dd	packed with gzip here
+proof/source/wb_countries.json.gz	https://api.worldbank.org/v2/country/all?format=json&per_page=400	2026-12-30	d00b91fbbdc4987551bf5a7ae2968038feb0f1df41720194dfd9172faed5e974	packed with gzip here

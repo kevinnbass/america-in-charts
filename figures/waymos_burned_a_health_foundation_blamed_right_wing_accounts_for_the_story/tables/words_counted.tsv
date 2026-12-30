@@ -1,0 +1,14 @@
+word	award entry	Associated Press report	rule
+all words	1006	1131	split at spaces, the same two stretches of text
+Waymo	0	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+fire	0	2	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+rocks	0	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+fireworks	0	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+Molotov	0	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+freeway	0	3	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+police	0	7	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+peaceful	2	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+violent	4	1	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+misinformation	1	0	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+right-wing	1	0	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last
+left-wing	0	0	whole word, upper and lower case alike; award entry: the parts Objectives, Strategy and Execution, Results; report: from its first sentence to its last

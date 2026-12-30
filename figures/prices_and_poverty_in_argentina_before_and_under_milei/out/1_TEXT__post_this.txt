@@ -1,0 +1,55 @@
+In the last full month before Javier Milei became president of Argentina, prices there rose 12.8%.
+
+One month.
+
+This past November, they rose 1.5% [1].
+
+The official poverty rate fell, too.
+
+More than 100 economists had warned that Milei's plans would make poverty worse.
+
+They put it in a public letter shortly before the election in November 2023, and the French economist Thomas Piketty signed it.
+
+"A major reduction in government spending would increase already high levels of poverty and inequality," they wrote [2].
+
+Milei won, and he made the major reduction [3].
+
+It hurt.
+
+Two days after he took office, his government devalued the peso by more than half [4].
+
+Prices jumped 25.5% that month [1].
+
+In the first half of 2024, poverty hit 52.9% [5].
+
+For six months, the economists looked right.
+
+Then prices calmed down, and by late 2025 poverty was at 28.2%.
+
+In the next half-year it went back up to 32.3%, because the cost of basics rose faster than family incomes [6].
+
+But when Milei took over it was 41.7% [5].
+
+Even after going back up, the poverty rate was lower than in any half-year from 2020 through 2023.
+
+Prices still go up by almost a third in a year, and in the year before Milei they more than doubled [1].
+
+The economists said that cutting the government would make more people poor.
+
+Milei cut the government.
+
+In the newest official count, a smaller share of Argentines is poor than when he took office.
+
+References
+
+[1] INDEC, Argentina's statistics office, consumer price index, monthly to November 2026: https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv
+
+[2] "The Dangers of Javier Milei's Economic Program in Argentina", November 2023, with the list of signers: https://media.carasycaretas.com.uy/adjuntos/328/documentos/000/086/0000086072.pdf
+
+[3] World Bank, Macro Poverty Outlook, Argentina, October 2026. Spending is revenue minus the budget balance, all levels of government: https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-arg.pdf
+
+[4] Buenos Aires Times, December 2023, on the devaluation: https://batimes.com.ar/news/economy/milei-government-confirms-massive-devaluation-of-peso.phtml
+
+[5] INDEC, poverty in 31 urban areas, every half-year since 2016. The first half of 2026 is provisional: https://www.indec.gob.ar/ftp/cuadros/sociedad/cuadros_informe_pobreza_09_26.xls
+
+[6] INDEC, poverty report, Sept. 24, 2026: https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_09_2670733F4C4D.pdf

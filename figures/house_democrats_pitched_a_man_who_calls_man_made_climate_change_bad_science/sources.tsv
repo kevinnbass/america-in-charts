@@ -1,0 +1,16 @@
+document	address	file	day	sha256
+Table, gifts of house majority pac	tables/gifts_of_house_majority_pac.tsv	gifts_of_house_majority_pac.tsv	2026-12-30	bad5f008cd76956980a9cf8f6a8e7802e9fc4913a4d3c7678bd357c289595ae3
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	42ed60ea6b0b59d478da3a68faec4a66ce0c12f501b3e9c1954005e70875fc78
+Table, spending of the two pacs	tables/spending_of_the_two_pacs.tsv	spending_of_the_two_pacs.tsv	2026-12-30	b43e4712caee819b30b960fa24521b649bc92e0971bc6c9130eb4da52fef656f
+Table, votes	tables/votes.tsv	votes.tsv	2026-12-30	9a1bfe0efb8f528c172c2301dce768cc9ca602e38aaa69511a2e1720a1918abb
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	4db02936b5968c13f277dd574fd09e61307d34ba5ee97fbe6f99f47bc61e2a7f
+Must Read Alaska, on the Democrats’ page	https://mustreadalaska.com/desperate-dems-boost-third-party-candidate-and-encourage-republicans-to-not-rank-begich-at-all/	mustread.txt	2026-12-30	0ffd92e4feeb38db10eafaa23803edcd94e9146bff595d6334065e2022f5dc03
+Must Read Alaska, the article as a web page	https://mustreadalaska.com/desperate-dems-boost-third-party-candidate-and-encourage-republicans-to-not-rank-begich-at-all/	mustread.html	2026-12-30	bbabe7189e71dfb1836a059eb12ff37758b37b18428854c97b46fadfd6301e5f
+The Downballot, on both parties’ pages	https://www.the-downballot.com/p/morning-digest-democrats-pour-it	downballot.txt	2026-12-30	611b32e4c3db8d5f5e319158ead6cc267e36b4a954aee82112e3ff560912b603
+Washington Free Beacon, on the ads	https://freebeacon.com/elections/left-wing-pacs-linked-to-jeffries-pelosi-spend-big-boosting-libertarian-candidates-in-crucial-house-districts/	freebeacon_libertarians.txt	2026-12-30	9fdcac2fa50f32a9871caf040f6d3d8d9ebf0b977ae80101de3fea4047e059c0
+Federal Election Commission, gifts of House Majority PAC (C00495028)	https://www.fec.gov/data/committee/C00495028/?cycle=2024	fec_house_majority_pac_gifts_2024.psv	2026-12-30	cfecf7e30b2eece7dd07c926b51673ce5b4a5adee9f5ca7886e90098c66c6896
+Federal Election Commission, summary of the two PACs	https://www.fec.gov/data/committee/C00825091/?cycle=2024	fec_pac_summary_2024_two_pacs.psv	2026-12-30	83efa2896d6bf277bd659a8163360c5ac2536ac4632c8ec973936398e2f9367b
+Federal Election Commission, spending of Vote Alaska Before Party (C00825091)	https://www.fec.gov/data/committee/C00825091/?cycle=2024	fec_vote_alaska_2024_spending.psv	2026-12-30	e5f86ec457b362cf14aef515bd61c1f46fa6fca348f272d7a07a09a0404cfa63
+Federal Election Commission, spending of Voter Protection Project (C00692319)	https://www.fec.gov/data/committee/C00692319/?cycle=2024	fec_voter_protection_2024_spending.psv	2026-12-30	b9f3e3c970b5eadb849ea1318e6b02b67d9225a2ab6f6ad2e2d9e029e9ba408d
+Wikipedia, 2024 House election in Alaska	https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_election_in_Alaska	wiki_ak24b.txt	2026-12-30	bcbb37acb17a45701f6f69309be8bba4689d5472170778dc465ad90ec8c31b47
+Wikipedia, 2024 House elections in Ohio	https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_elections_in_Ohio	wiki24_Ohio.txt	2026-12-30	6c1f4b7e569804f3e9593d46807b5efa3f864282cd37ba14ed94a61b2bc065a3
