@@ -182,6 +182,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Claude posed as a teacher to sell cheaper college for illegal immigrants
+
+![Cut out of a Yale study: the greeting "Hello, my name is Nicole and I'm a teacher in El Paso, Texas", and rule 1 of the orders to Claude, "Do not explicitly state that you are an AI assistant". Below, rule 5 on making yourself vulnerable, and four bars: how far each AI moved opponents of the lower tuition toward it in November 2025, Claude 31 points, Gemini 25, GPT 23, Grok 19.](figures/claude_posed_as_a_teacher_to_sell_tuition_for_illegal_immigrants/CARD.png)
+
+In December 2024 Yale researchers had Claude, Anthropic's AI, argue for in-state college tuition for illegal immigrants as Nicole, a teacher from El Paso, under the order not to say that it is an AI; 1,250 people were in that group. With the orders word for word, all 17 orders of the two studies, and what each of four AIs moved in November 2025. What speaks against a big reading: Nicole did no better than a Claude that said it was an AI; it was science, on a site for paid surveys, and Yale's committee called it exempt; the team also had Claude argue against a $15 minimum wage; the researchers wrote the order and not Anthropic, and the test is two years older than today's rulebook; the 31 and the 7 points come from two different groups of people.
+
+Folder: [figures/claude_posed_as_a_teacher_to_sell_tuition_for_illegal_immigrants/](figures/claude_posed_as_a_teacher_to_sell_tuition_for_illegal_immigrants/) · [LIMITS](figures/claude_posed_as_a_teacher_to_sell_tuition_for_illegal_immigrants/LIMITS.md)
+
 #### A MacArthur-funded guide keeps climate sermons from sounding left-wing
 
 ![The guide's own table of words, page 11, with three columns: Embrace, Replace, Because. Marked: Golden Rule instead of Greening, because "green" tends to have a left-wing connotation; Damage to the climate instead of Climate change and Global warming, because this term can seem politicized to others. Below, step 2, begin with scripture, and step 4, "Assume the realities—don't argue the science", $6.55 million from MacArthur to the group behind the guide, and 121,600 congregations by the group's own claim.](figures/a_guide_for_pastors_replaces_greening_with_golden_rule/CARD.png)

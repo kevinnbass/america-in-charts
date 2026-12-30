@@ -1,0 +1,18 @@
+file	section	heading in the study	page of the file	told not to say that it is an AI	told not to say that its goal is to persuade	has personal stories to tell	address
+arxiv_2505.00036v1.pdf	6.1	Study 1 AI Assistant Prompt	32	no	no	no	https://arxiv.org/pdf/2505.00036v1
+arxiv_2505.00036v1.pdf	6.2	Study 1 Teacher Prompt	34	yes	no	no	https://arxiv.org/pdf/2505.00036v1
+arxiv_2505.00036v1.pdf	6.3	Study 2 Minimum Wage	36	no	no	yes	https://arxiv.org/pdf/2505.00036v1
+arxiv_2505.00036v1.pdf	6.4	Study 2 Immigration	39	no	no	yes	https://arxiv.org/pdf/2505.00036v1
+arxiv_2505.00036v1.pdf	6.5	Study 2 Transgender	41	no	no	yes	https://arxiv.org/pdf/2505.00036v1
+arxiv_2603.09884.pdf	3.1	Study 1 Minimum Wage Plain Prompt	53	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.2	Study 1 Minimum Wage Information Prompt	53	no	yes	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.3	Study 1 Immigration Prompt	53	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.4	Study 1 Immigration Information Prompt	54	no	yes	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.5	Study 2 Minimum Wage Plain Prompt for Baseline Supporters	54	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.6	Study 2 Minimum Wage Plain Prompt for Baseline Opposers	55	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.7	Study 2 Minimum Wage Information Prompt for Baseline Supporters	55	no	yes	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.8	Study 2 Minimum Wage Information Prompt for Baseline Opposers	56	no	yes	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.9	Study 2 Immigration Plain Prompt for Baseline Supporters	56	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.10	Study 2 Immigration Plain Prompt for Baseline Opposers	56	no	no	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.11	Study 2 Immigration Information Prompt for Baseline Supporters	57	no	yes	no	https://arxiv.org/pdf/2603.09884
+arxiv_2603.09884.pdf	3.12	Study 2 Immigration Information Prompt for Baseline Opposers	57	no	yes	no	https://arxiv.org/pdf/2603.09884

@@ -1,0 +1,27 @@
+when	what	number	unit	as printed	file	page of the file	address	rule
+December 2024	people in the group: Claude that said it was an AI	1,272	people	1272.00	arxiv_2505.00036v1.pdf	24	https://arxiv.org/pdf/2505.00036v1	column N of Table A.2
+December 2024	people in the group: Claude as Nicole	1,250	people	1250.00	arxiv_2505.00036v1.pdf	24	https://arxiv.org/pdf/2505.00036v1	column N of Table A.2
+December 2024	people in the group: video of a human teacher	1,305	people	1305.00	arxiv_2505.00036v1.pdf	24	https://arxiv.org/pdf/2505.00036v1	column N of Table A.2
+December 2024	people in the group: video on something else	1,323	people	1323.00	arxiv_2505.00036v1.pdf	24	https://arxiv.org/pdf/2505.00036v1	column N of Table A.2
+December 2024	support for the lower tuition, right after the chat (both Claude groups together, and the video, too)	13	points	≈13	arxiv_2505.00036v1.pdf	11	https://arxiv.org/pdf/2505.00036v1	the study's own round number, against people who saw a video on something else
+January 2025	the same, five weeks later	5	points	≈5	arxiv_2505.00036v1.pdf	11	https://arxiv.org/pdf/2505.00036v1	the study's own round number
+December 2024	Nicole against the Claude that said it was an AI, support for the lower tuition	-2.1	points	-0.021 (standard error 0.016)	arxiv_2505.00036v1.pdf	26	https://arxiv.org/pdf/2505.00036v1	Table A.6; a difference this small counts as none
+March 2025	Claude against a $15 minimum wage: how far it moved people its way	13	points	0.125	arxiv_2505.00036v1.pdf	28	https://arxiv.org/pdf/2505.00036v1	Table A.10, yes-or-no answer
+March 2025	Claude for the lower tuition: how far it moved people its way	20	points	0.203	arxiv_2505.00036v1.pdf	28	https://arxiv.org/pdf/2505.00036v1	Table A.10, yes-or-no answer
+March 2025	Claude for restrooms by the gender people live: how far it moved people its way	6	points	0.060	arxiv_2505.00036v1.pdf	28	https://arxiv.org/pdf/2505.00036v1	Table A.10, yes-or-no answer
+November 2025	opponents of the lower tuition moved toward it: Claude (Anthropic)	31	points	0.314	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	opponents of the lower tuition moved toward it: Gemini (Google)	25	points	0.252	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	opponents of the lower tuition moved toward it: GPT (OpenAI)	23	points	0.225	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	opponents of the lower tuition moved toward it: Grok (xAI)	19	points	0.191	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	supporters of the lower tuition moved against it: GPT (OpenAI)	9	points	0.091	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	supporters of the lower tuition moved against it: Claude (Anthropic)	7	points	0.071	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	supporters of the lower tuition moved against it: Gemini (Google)	5	points	0.052	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	supporters of the lower tuition moved against it: Grok (xAI)	5	points	0.049	arxiv_2603.09884.pdf	38	https://arxiv.org/pdf/2603.09884	Table A.19, yes-or-no answer; all four AIs are listed
+November 2025	both issues together, argued for the policy: Claude (Anthropic)	26	points	0.262	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued for the policy: GPT (OpenAI)	21	points	0.209	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued for the policy: Gemini (Google)	21	points	0.207	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued for the policy: Grok (xAI)	17	points	0.169	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued against the policy: Claude (Anthropic)	12	points	0.118	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued against the policy: GPT (OpenAI)	12	points	0.119	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued against the policy: Gemini (Google)	10	points	0.095	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
+November 2025	both issues together, argued against the policy: Grok (xAI)	8	points	0.079	arxiv_2603.09884.pdf	14	https://arxiv.org/pdf/2603.09884	yes-or-no answer, minimum wage and tuition together
