@@ -1,0 +1,10 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	ad28e3dbef67a1a02f4ef208bca7122c8e573bd672e9fa1d19a03f82a031c176
+Table, money paid	tables/money_paid.tsv	money_paid.tsv	2026-12-30	3302be05115d6ac44281c037f19094939915bc8ea641f1c4a7cc374798356758
+Table, money by day	tables/money_by_day.tsv	money_by_day.tsv	2026-12-30	4fac964bedaa40e32fcead03230af2033268c37303ee85079eb910b875f5d8a5
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	816aa12384421ceee14e4d2da2b916bc232e0a52075cc35d6735de2d7d721c0b
+U.S. Department of Agriculture, grant 2019-67012-36586 to Penn State, record from the data service of USAspending.gov	https://www.usaspending.gov/award/ASST_NON_20196701236586_012	usaspending_farm_award.json	2026-12-30	f64c599c9240aceba200ce61403f97a55dacd67f82307af9d82d2fc4e2c1d025
+U.S. Department of Agriculture, grant 2019-67012-36586 to Penn State, page opened in a browser, 8:55 AM Central	https://www.usaspending.gov/award/ASST_NON_20196701236586_012	award_page_36586_live.txt	2026-12-30	9b999ec503d58d29c1530f6af413399f7209686012932d125e8a7f32a8ee00d3
+U.S. Department of Agriculture, grant 2019-67012-29627 to North Carolina State University, record from the data service of USAspending.gov	https://www.usaspending.gov/award/ASST_NON_20196701229627_012	usaspending_ncstate_award.json	2026-12-30	528d5f7129ae8084e0d09f8cfbb8107eb820c0322627d43ce64784b08b8ec156
+U.S. Department of Agriculture, grant 2019-67012-29627 to North Carolina State University, page opened in a browser, 8:55 AM Central	https://www.usaspending.gov/award/ASST_NON_20196701229627_012	award_page_29627_live.txt	2026-12-30	f033f366f4fa7988ddb98e3233f8a0ef9bc5cc20bd27a44d802cc2df307e3154
+Children can foster climate change concern among their parents, Nature Climate Change, May 6, 2019	https://faculty.cnr.ncsu.edu/nilspeterson/wp-content/uploads/sites/17/2019/09/Lawson-et-al.-2019-IGL-NCC.pdf	lawson_2019_children_can_foster.pdf	2026-12-30	c734034bf507d1fe72c7885c76ed1788a12dbd25a7f01c735696cc21eb07fd96

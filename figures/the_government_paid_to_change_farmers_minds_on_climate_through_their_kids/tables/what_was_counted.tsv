@@ -1,0 +1,14 @@
+what	number	rule	where
+Dollars paid out, both grants	149,248.04	66,820.22 plus 82,427.82; the field total_outlay of each record	tables/money_paid.tsv
+Agriculture teachers in the plan	36	printed in the grant: the plan, no count of who took part	https://www.usaspending.gov/award/ASST_NON_20196701236586_012
+Students in the plan, at least	1800	printed in the grant as a minimum	https://www.usaspending.gov/award/ASST_NON_20196701236586_012
+Parents in the plan, at least	540	printed in the grant as a minimum	https://www.usaspending.gov/award/ASST_NON_20196701236586_012
+Farmers who deny the human part in climate change, by the grant	upwards of 88%	printed in the grant, which names no source for it	https://www.usaspending.gov/award/ASST_NON_20196701236586_012
+Times the word "farmers" stands in the descriptions of both grants	1	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Times the word "parents" stands in the descriptions of both grants	2	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Times the word "students" stands in the descriptions of both grants	3	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Times the word "climate change" stands in the descriptions of both grants	5	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Times the word "result" stands in the descriptions of both grants	0	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Times the word "results" stands in the descriptions of both grants	0	whole words in both descriptions, capitals or not	https://www.usaspending.gov/award/ASST_NON_20196701236586_012 and https://www.usaspending.gov/award/ASST_NON_20196701229627_012
+Families in the study of 2019	238	printed, page 459	https://faculty.cnr.ncsu.edu/nilspeterson/wp-content/uploads/sites/17/2019/09/Lawson-et-al.-2019-IGL-NCC.pdf
+Points by which parents of the taught children rose more than other parents	4.29	printed, page 459; on a scale of 16 points	https://faculty.cnr.ncsu.edu/nilspeterson/wp-content/uploads/sites/17/2019/09/Lawson-et-al.-2019-IGL-NCC.pdf

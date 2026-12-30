@@ -1,0 +1,6 @@
+words	documents that have them	times	rule
+conservative	25	76	capital or small letters, also inside a longer word
+liberal	23	69	capital or small letters, also inside a longer word
+movable middle	8	17	capital or small letters, also inside a longer word
+COVID	260	8270	the same rule; a control that has to be found
+zebra crossing	0	0	the same rule; a control that must not be found

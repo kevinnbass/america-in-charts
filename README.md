@@ -182,6 +182,30 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Biden's COVID campaign wanted conservatives in the room. Liberal? "TERMINATE"
+
+![Question 12 cut out of a recruiting form of the health department, April 22, 2021. Behind very liberal, somewhat liberal, neutral and prefer not to answer it says TERMINATE. Behind somewhat conservative and very conservative it says CONTINUE. Beside it, $75 for 90 minutes and $911 million obligated for the whole campaign. Below, the same question on all eight forms of that day, and the request of November 2021 for four groups of conservative White adults.](figures/bidens_covid_campaign_wanted_conservatives_in_the_room/CARD.png)
+
+A recruiting form of the US health department, April 22, 2021, picks two focus groups on the COVID shot: conservative white men. Whoever says liberal or neutral, or prefers not to answer, gets "TERMINATE". With the same question on all eight forms of that day, three rounds of 18 planned groups, and four groups of conservative White adults in November 2021. What speaks against a big reading: the form for persons of color sends conservatives off instead; on the other six forms every answer goes on; this is a plan, and no document at hand shows that these groups met; the consent form carries the department's name and logo; every ad agency does such research; the $911 million is obligated for the whole campaign, first order August 2020.
+
+Folder: [figures/bidens_covid_campaign_wanted_conservatives_in_the_room/](figures/bidens_covid_campaign_wanted_conservatives_in_the_room/) · [LIMITS](figures/bidens_covid_campaign_wanted_conservatives_in_the_room/LIMITS.md)
+
+#### The Ford Foundation paid $800,000 for a "cadre of religious leaders"
+
+![A passage cut out of the Ford Foundation's tax return for 2025, marked: develop a cadre of religious leaders who support reproductive freedom, including access to safe and legal abortion. Below, four equal payments of $200,000 from 2022 to 2025, together $800,000. Then three more gifts: 2016, $257,500, a new generation of religious leaders. 2020, $400,000, a stronger vocal base among moderate women of faith. 2025, $75,000, a community of former evangelicals.](figures/the_ford_foundation_paid_800000_for_a_cadre_of_religious_leaders/CARD.png)
+
+The Ford Foundation paid Faith in Public Life, a group in Washington, $200,000 a year from 2022 to 2025, $800,000 in all, "to develop a cadre of religious leaders who support reproductive freedom, including access to safe and legal abortion". With the passage cut out of its tax return, every quotation with its document, three more gifts and the count of the word cadre in 24.9 million gifts. What speaks against a big reading: many clergy hold this view by conviction, and no document shows that money changed one; in 2019 the same foundation paid to bring together leaders "with a diversity of view points", also for "a faith based response to restrictions on abortion"; givers against abortion pay for work with priests, too; the group ended its programs in October 2026; a purpose is a plan and not a result.
+
+Folder: [figures/the_ford_foundation_paid_800000_for_a_cadre_of_religious_leaders/](figures/the_ford_foundation_paid_800000_for_a_cadre_of_religious_leaders/) · [LIMITS](figures/the_ford_foundation_paid_800000_for_a_cadre_of_religious_leaders/LIMITS.md)
+
+#### Farmers doubted climate change. The government paid to go through their kids.
+
+![Panel 1, two passages cut out of the grant's page on USAspending.gov: farmers represent some of the most climate skeptical groups of individuals; and the goal, leveraging the unique climate change views of agriculture high school students to increase the climate concern of their parents. Paid: $149,248, $66,820 on the grant signed in 2019 and $82,428 on the one signed in 2022. Panel 2, one dot a person: 36 teachers, at least 1,800 students, at least 540 parents. Panel 3, a study of May 2019: the effects were strongest among male parents and conservative parents, 4.29 points more climate concern than other parents on a scale of 16; short quotations on the parent, the child, the daughter and the school. Foot: a university wrote the words, the grant is small, not every parent farms, and the study is an earlier one on younger children.](figures/the_government_paid_to_change_farmers_minds_on_climate_through_their_kids/CARD.png)
+
+The U.S. Department of Agriculture paid $149,248 on two grants, signed in 2019 and 2022, for a plan to raise parents' "climate concern" through their children in high school agriculture classes: 36 teachers, at least 1,800 students, at least 540 parents. The grant calls farmers "some of the most climate skeptical groups of individuals". With every quotation, the money by day, and the university's earlier study of 238 families. What speaks against a big reading: a university wrote the words and the Department paid for the plan; not every one of these parents farms; the study is an earlier one on children of 10 to 14, not on this grant, and its parents had agreed to it; the grant's record shows no result, and it is a small grant.
+
+Folder: [figures/the_government_paid_to_change_farmers_minds_on_climate_through_their_kids/](figures/the_government_paid_to_change_farmers_minds_on_climate_through_their_kids/) · [LIMITS](figures/the_government_paid_to_change_farmers_minds_on_climate_through_their_kids/LIMITS.md)
+
 #### Claude posed as a teacher to sell cheaper college for illegal immigrants
 
 ![Cut out of a Yale study: the greeting "Hello, my name is Nicole and I'm a teacher in El Paso, Texas", and rule 1 of the orders to Claude, "Do not explicitly state that you are an AI assistant". Below, rule 5 on making yourself vulnerable, and four bars: how far each AI moved opponents of the lower tuition toward it in November 2025, Claude 31 points, Gemini 25, GPT 23, Grok 19.](figures/claude_posed_as_a_teacher_to_sell_tuition_for_illegal_immigrants/CARD.png)
