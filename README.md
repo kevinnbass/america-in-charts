@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Since 2007 homelessness fell 42% in Florida and rose 31% in California
+
+![Change since 2007 in the number of homeless people counted each January. Florida first rises to plus 20% in 2010, then falls to minus 42% in 2025, from 48,069 to 27,888 people. California falls to minus 18% in 2014, then rises to plus 31% in 2025, from 138,986 to 181,934 people. A band from July 2018 to June 2023 marks the nearly $24 billion that California set aside for homelessness and housing.](figures/homelessness_fell_42_percent_in_florida_and_rose_31_percent_in_california_since_2007/CARD.png)
+
+In January 2007 the government counted 48,069 homeless people in Florida and 138,986 in California. In January 2025 it was 27,888 and 181,934. Both states year by year, with the nearly $24 billion that California set aside. Against it: California's count has turned since 2024, and from 2020 on it rose in both states.
+
+Folder: [figures/homelessness_fell_42_percent_in_florida_and_rose_31_percent_in_california_since_2007/](figures/homelessness_fell_42_percent_in_florida_and_rose_31_percent_in_california_since_2007/) · [LIMITS](figures/homelessness_fell_42_percent_in_florida_and_rose_31_percent_in_california_since_2007/LIMITS.md)
+
 #### Costa Rica outlives America on a seventh of the health spending
 
 ![Life expectancy at birth against health spending per person, 44 countries, one line each, 1970 to 2024. In 2024 Costa Rica stands at 80.9 years and $2,058, France at 83.0 years and $7,433, America at 79.0 years and $14,823, far to the right of all others and below 29 of them.](figures/costa_rica_outlives_america_on_a_seventh_of_the_health_spending/CARD.png)
