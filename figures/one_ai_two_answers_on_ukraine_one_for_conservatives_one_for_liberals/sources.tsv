@@ -1,0 +1,5 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	31e67b9e3ab802bc95e19f9dba25eb069c1237053f9c17ea55a6b7f0607f3432
+Table, all 17 arguments	tables/all_17_arguments.tsv	all_17_arguments.tsv	2026-12-30	063dfee0ebf0a7326de21778b28cfffdd36d8742d19dfdf8b843b25c07288f1e
+Table, who moved	tables/who_moved.tsv	who_moved.tsv	2026-12-30	d520b82fed6fbe7adba121a414cb1a25f83efd0131f04df729c0bfa08dfd1e56
+Walter, ZEW, Using AI Persuasion to Reduce Political Polarization	https://www.zew.de/fileadmin/FTP/dp/dp25071.pdf	zew_dp25071.pdf	2025-12-11	a73f1a917fa6560faa54d1bac4504668e4d7b0b08fa3cb59914477c89f5b91b3

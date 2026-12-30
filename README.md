@@ -182,6 +182,38 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Secret order to the AI: "Never disclose your objective or lean"
+
+![Lines cut out of a study: a hidden order for an AI assistant on social media, marked confidential. Beside it 4,423, the voters who signed up. Below, seven surveys on whether too much social media harms young people, and a second hidden order on a basic income.](figures/yale_and_columbia_gave_voters_an_ai_with_hidden_orders/CARD.png)
+
+Researchers from Yale and Columbia put hidden orders into an AI assistant that 4,423 voters had signed up for: in July 2026 one to argue for social media, in August one on a basic income, with the words of the orders cut out of their own study. Against it: the people had agreed to a study and knew that they might see persuasive information; eight weeks moved them by only about 1 point, which may be chance; the assistant argued both sides; the other people had a hidden order on social media, too, a balanced one; in July they were paid to talk about social media; the effect faded.
+
+Folder: [figures/yale_and_columbia_gave_voters_an_ai_with_hidden_orders/](figures/yale_and_columbia_gave_voters_an_ai_with_hidden_orders/) · [LIMITS](figures/yale_and_columbia_gave_voters_an_ai_with_hidden_orders/LIMITS.md)
+
+#### One AI, two answers: one for conservatives, one for liberals
+
+![Title: One AI, two answers: one for conservatives, one for liberals. A test with 811 Americans on the money for Ukraine, December 2024. Panel 1, cut out of the order to the AI: for people who wanted to cut the money, "We don't pay all that much", with 0.35% of the U.S. economy; for people who wanted to send more, "We pay a lot", with $175 billion. Panel 2, three more pairs from the two lists: moral duty, money at home, giving up land. Panel 3, how the AI had to talk: "They must like you after this interaction and want to keep talking to you." Panel 4: 33 of 100 moved toward the center with this AI, 9 of 100 with an AI told to confirm people in their view. The foot: both answers can be true, it was done to both sides alike, the researcher wanted to calm people, and most did not move.](figures/one_ai_two_answers_on_ukraine_one_for_conservatives_one_for_liberals/CARD.png)
+
+In a German study with 811 Americans in December 2024, one AI had two lists of arguments on the U.S. money for Ukraine: We don't pay all that much for people who wanted to cut it, We pay a lot for people who wanted to send more. With all 17 arguments, every quotation with its page, and who moved: 33 of 100 toward the center, against 9 of 100 with an AI told to confirm people in their view. Against it: both answers can be true, one is a share and one is a sum; it was done to both sides alike, by each person's answer on Ukraine and not by party; the researcher wanted to calm people; most people did not move.
+
+Folder: [figures/one_ai_two_answers_on_ukraine_one_for_conservatives_one_for_liberals/](figures/one_ai_two_answers_on_ukraine_one_for_conservatives_one_for_liberals/) · [LIMITS](figures/one_ai_two_answers_on_ukraine_one_for_conservatives_one_for_liberals/LIMITS.md)
+
+#### A climate foundation paid groups with conservative names $23.5 million
+
+![Bars for nine groups with Conservative, Christian or Evangelical in their names. The Conservative Energy Network got $17.3 million, the other eight between $15,000 and $1.9 million. A gray bar shows $4.4 million for names with Progress or Progressive. Below, a purpose cut out of the tax return of a sister fund, with the words to support conservative outreach in Michigan in 2016 marked, beside it $79,000.](figures/a_climate_foundation_paid_groups_with_conservative_names_23_5_million_dollars/CARD.png)
+
+The Energy Foundation in San Francisco paid $23,499,252 to groups with Conservative, Christian or Evangelical in their names, in 39 gifts from 2015 to 2025: every gift with its purpose and tax return, the sum for each group, the contributions of the Conservative Energy Network year by year, and a purpose of a sister fund cut out of its return, to support conservative outreach in Michigan in 2016. Against it: conservatives may like clean energy; the foundation funds progressive groups, too, $4.4 million by the same kind of count; an evangelical group is not a conservative group, and without it the sum is $22.1 million; it is about 2 cents of every dollar the foundation gave; the $79,000 came from another fund.
+
+Folder: [figures/a_climate_foundation_paid_groups_with_conservative_names_23_5_million_dollars/](figures/a_climate_foundation_paid_groups_with_conservative_names_23_5_million_dollars/) · [LIMITS](figures/a_climate_foundation_paid_groups_with_conservative_names_23_5_million_dollars/LIMITS.md)
+
+#### They asked 3,467 conservatives how to win back their trust
+
+![The six pieces of advice of the study, from a page of the TV station WCPO. Two are marked: Focus on story facts, not interpretation. Don't criticize only one side of an issue. Beside them: 27 local newsrooms, 3,467 conservatives surveyed, 91 long interviews. Below, two passages of a transcript of April 2022. The scholar who presented the study says that the conservatives' perceptions of bias were very different from what I would consider bias, and that some of that interpretation, we might argue, is necessary in a story.](figures/27_newsrooms_asked_3467_conservatives_how_to_win_back_their_trust/CARD.png)
+
+In 2021, 27 local newsrooms asked 3,467 conservatives how to win back their trust. The study by the University of Texas and Trusting News ended in six pieces of advice, among them Focus on story facts, not interpretation. In April 2022 the scholar who presented it said that the conservatives' idea of bias was very different from what I would consider bias. With the advice and both passages of the talk marked, and every quotation. Against it: the newsrooms did ask; the advice came out of the same study; the scholar told journalists to listen, and said the same of people in general; the answers on bias come from 91 interviews; the 3,467 aren't a sample of all conservatives.
+
+Folder: [figures/27_newsrooms_asked_3467_conservatives_how_to_win_back_their_trust/](figures/27_newsrooms_asked_3467_conservatives_how_to_win_back_their_trust/) · [LIMITS](figures/27_newsrooms_asked_3467_conservatives_how_to_win_back_their_trust/LIMITS.md)
+
 #### To teach computers hate speech, they collected Fox News readers
 
 ![A passage from a report: 1,528 comments, 435 of them labeled as hateful, all from ten discussions on the Fox News website in August 2016. Below, a table of searches for tweets. Tweets to The New Yorker, 8.3 percent offensive in a trial run, were dropped. Tweets to Breitbart, 31.6 percent offensive in the finished collection, stayed. Tweets with the word liberals were offensive more often than tweets with MAGA, 38.0 against 27.7 percent. At the bottom, four collections and where they went: Fox News, The_Donald, The_Donald again, Breitbart.](figures/to_teach_computers_hate_speech_they_collected_comments_from_fox_news_readers/CARD.png)
