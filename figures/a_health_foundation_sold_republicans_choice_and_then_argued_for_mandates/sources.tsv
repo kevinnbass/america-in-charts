@@ -1,0 +1,15 @@
+paper	address	file	day	sha256
+Table, freedom or safety	tables/freedom_or_safety.tsv	freedom_or_safety.tsv	2026-12-30	f1e0ea489de1fba36f8eea95c319cf780d698bcdc1fc78110a13b53e56b7be4a
+Table, money	tables/money.tsv	money.tsv	2026-12-30	57a5fad69f526888d15723799828e46c42f82565322442a89c195902f0db182b
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	9905598beeb16f30830a6ebeab8f14f9af7156ffed4e75d6d82767f999350c9f
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	7e8144784679e002afbd121cf18c2e4ea11e4e68b7bcb7421819f150ef979a1e
+Table, word list	tables/word_list.tsv	word_list.tsv	2026-12-30	8839067422139170fb0d6c68d2089b1dc4e4e1c3389f71682d8e4cfbb42b7b62
+de Beaumont Foundation, guide 'COVID Vaccines: Moving from Concern to Confidence', March 2021, 2021-03	https://debeaumont.org/wp-content/uploads/dlm_uploads/2022/01/RepTips.pdf	debeaumont_reptips.pdf	2026-12-30	16ece4e841973bab6d573d66763a4532bad8e219ff322bfc33c0f3b7b29a813e
+de Beaumont Foundation, tax return for 2021 (Form 990-PF), 2021	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202233199349109723_public.xml	202233199349109723.xml	2026-12-30	4a744f4041129a33bca4f8c0bd672750f21758b48e0603c5ed186b4d607de82d
+Concordia, page on Frank Luntz	https://concordia.net/community/frank-luntz/	concordia_luntz.html	2026-12-30	05eeb9fb51ad69bb132e545dc45eccb0f9f9dd34e24edc7fa868baa19be65f7b
+de Beaumont Foundation, page 'GOP Doctors PSAs', 2021-05	https://debeaumont.org/changing-the-covid-conversation/gop-doctors-psas/	db_gop_psas.html	2026-12-30	7090a77e4871ce02136ee4cbc573a14f37e7efd49c03bec5370b1f8ea4bfbfbf
+The Washington Post in The Philadelphia Inquirer, report on the focus groups and the ads, 2021-05-04	https://www.inquirer.com/health/coronavirus/coronavirus-vaccine-skeptics-focus-groups-white-house-20210504.html	inquirer.html	2026-12-30	234341b1d4257697a6fc66ee41593a082a235c22f69831268172d25aafe8b5f5
+NPR, report and interview, 2021-04-12	https://www.wvasfm.org/politics/2021-04-12/poll-finds-republicans-particularly-opposed-to-vaccine-passport-messaging	wvas.html	2026-12-30	31a140fc842bd287c3940633ad3d1192df552b7ce7e59aecffb49902de995fe9
+de Beaumont Foundation, 'Unvaccinated Americans: A Closer Look', 2021-09	https://debeaumont.org/wp-content/uploads/2021/09/unvaccinated-closer-look.pdf	db_unvaccinated.pdf	2026-12-30	9d59fd74d66f9d6dbe724951b99de25567a525326ec2b9857cd5dd131f0e6f0b
+de Beaumont Foundation, release 'Unvaccinated Adults: Vaccine Mandates are a Greater Threat than COVID-19', 2021-09-08	https://debeaumont.org/news/2021/unvaccinated-adults-vaccine-mandates-are-a-greater-threat-than-covid-19/	debeaumont_mandates.html	2026-12-30	504603bd99bdb7c436c842923409562a3a79d7d8b3e823d870eb9896ef8e7642
+Joe Biden, remarks, official text, DCPD-202100725, 2021-09-09	https://www.govinfo.gov/content/pkg/DCPD-202100725/html/DCPD-202100725.htm	dcpd_202100725.html	2026-12-30	bc6edae06e20e55a0f09694f73c881b36e47f72f2706583bfeb4e86ce2163f66

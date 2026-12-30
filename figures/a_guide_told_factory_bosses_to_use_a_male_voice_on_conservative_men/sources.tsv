@@ -1,0 +1,10 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	027fa07d1f7d0d27236ef5f20ca0289428320709310455773215f118b6c6525a
+Table, the test	tables/the_test.tsv	the_test.tsv	2026-12-30	e6cce795555f6e71d76b5461e138e6c779ac5d41837fe79d90ee271b06ebb062
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	6a1af8fe56e67e37dfd2403b7fd0eb4fcb8db539e4fdbb629e21ca42c54ef152
+The guide	https://documents.nam.org/comm/COVID-19/MI-UF_VaccineGuide.pdf	mi_uf_guide.pdf	June 2021	07030235cefa19cbb36a16c0353a00ab3daa94843b2604acaf96be44f210f648
+The guide, its text	https://documents.nam.org/comm/COVID-19/MI-UF_VaccineGuide.pdf	mi_uf_guide.plain.txt	June 2021	9cb8e6e08f59926bc4d2283271cb66810cb0281d30ad901e67a0205a3a2f83b1
+University of Florida, news release	https://jou.ufl.edu/?p=446846	uf_446846.html	June 23, 2021	30d1e0fce0e01144a272ab31ed90ef7c2bdf193e1316aa5269b1bed9b2e94d8e
+University of Florida, news release, its text	https://jou.ufl.edu/?p=446846	uf_446846.txt	June 23, 2021	4aecebda17f5cf76097437f941f134ada0df3d1a56e91b1932a33d169a6f2ba3
+The study	https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267580	witus_plos.pdf	May 19, 2022	ff509131f55162919fd87c9b9f7b09baa666096f0c162578654c5b4a3100c06d
+The study, its text	https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267580	witus_plos.txt	May 19, 2022	2ea0ab4512a578df0e2948636891b791f2f88262d6d809ead10bda2ec4415657

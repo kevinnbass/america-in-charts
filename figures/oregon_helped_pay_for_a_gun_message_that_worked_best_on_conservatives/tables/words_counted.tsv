@@ -1,0 +1,15 @@
+document	file	words	rule	times
+Oregon State University-Cascades, release	osu_cascades_release_2017.txt	conservative	\bconservatives?\b	1
+Oregon State University-Cascades, release	osu_cascades_release_2017.txt	liberal	\bliberals?\b	0
+Oregon State University-Cascades, release	osu_cascades_release_2017.txt	Republican	\brepublicans?\b	0
+Oregon State University-Cascades, release	osu_cascades_release_2017.txt	Democrat	\bdemocrats?\b	0
+PLOS One, vaccine study	plos_one_2026.txt	conservative	\bconservatives?\b	4
+PLOS One, vaccine study	plos_one_2026.txt	liberal	\bliberals?\b	4
+PLOS One, vaccine study	plos_one_2026.txt	Republican	\brepublicans?\b	0
+PLOS One, vaccine study	plos_one_2026.txt	Democrat	\bdemocrats?\b	0
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	we	\bwe\b	2
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	Oregon	\boregon\b	0
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	OHA, the agency’s initials	(?<![a-z])OHA\b	4
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	Health Authority	\bhealth authority\b	0
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	university	\buniversity\b	0
+Brochure "People Who Love Guns Love You"	oregon_brochure_2023.pdf	research, study or survey	\b(?:research\w*|study|studies|surveys?)\b	0

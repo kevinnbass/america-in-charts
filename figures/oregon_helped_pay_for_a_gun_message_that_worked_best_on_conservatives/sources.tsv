@@ -1,0 +1,14 @@
+paper	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	03c0f6479197f5587b87c9aea127f7f71238efebf5073335dffdf0fd0bedc05f
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	9751a1bce5c1ac621156493267f8a6defebcfce0721cf2c3e820181bd12ed9f9
+Table, vaccine slogans	tables/vaccine_slogans.tsv	vaccine_slogans.tsv	2026-12-30	2085e63f70a455ff31b86d88340f76dd4156de6cd82d45fdba739bd4b16264fa
+Table, cdc awards to the center	tables/cdc_awards_to_the_center.tsv	cdc_awards_to_the_center.tsv	2026-12-30	e1120b153455df0ffd3d1ba063f4cc16e4bf0134dced40cd2ae37408d785b3a5
+Oregon State University-Cascades, release	https://osucascades.edu/news/among-gun-owners-culturally-tailored-suicide-prevention-messages-work-best	osu_cascades_release_2017.txt	July 31, 2017	7086f0238a4497c2aea0cd2cfc569abcd4b2c8e1d77ce6082d9ff755bc0f2c65
+Social Science & Medicine, summary of the study	https://ideas.repec.org/a/eee/socmed/v248y2020ics0277953619307014.html	journal_highlights_2020.txt	2020	db5a05bd125b42f728060d7b20d2ffa9c31b79a1683337e9308e6b459c2d5a43
+Brochure "People Who Love Guns Love You"	https://www.oregonfirearmsafety.org/wp-content/uploads/People_Who_Love_Guns_Brochure_988.pdf	oregon_brochure_2023.pdf	May 1, 2023	7a720e7c7bf2f0349ac5bc3f3c421ccadb16f3e38546d36e1ad09c33d5366faa
+Oregon Health Authority, "Firearm Safety"	https://www.oregon.gov/oha/ph/preventionwellness/safeliving/pages/firearm-safety.aspx	oregon_health_authority_firearm_page.txt	read Dec. 30, 2026	de809d92dc3726582beceeaddf07fea4212f7e6f0caca37ed076568327d5366d
+St. Charles Health System, course for doctors	https://stcharleshealthcare.org/news/addressing-firearm-safety-patients-risk-suicide	st_charles_course_page.txt	March 1, 2024	da1c8257dd7aa201da7cbb7c9b9407d64892989191d569536bbd94bce7e99ea4
+PLOS One, vaccine study	https://pmc.ncbi.nlm.nih.gov/articles/PMC13580949/	plos_one_2026.txt	Sept. 16, 2026	51950e4f041dd2d780ed9775c1c20ffb6ce4529f8d3902830f972e3b475e522b
+News-Medical, text of Oregon State University	https://news-medical.net/news/20261008/Value-based-messaging-increases-openness-to-vaccination-in-vaccine-hesitant-adults.aspx	newsmedical_20261008.txt	Oct. 8, 2026	83f870f18b2cf532d762c004e2a2d0b3675346a3476bcbcc8eaa1c79eb04385d
+National Institutes of Health, project database, CDC awards to the University of Rochester	https://reporter.nih.gov/project-details/8902779	cdc_awards_rochester.json	2015-07-31	8eebbc60b578e35943986b5d8915827247b26d0da4eb7ef15d1689826abf5ac1
+PLOS One, appendix with the slogans	https://pmc.ncbi.nlm.nih.gov/articles/PMC13580949/	plos_one_2026_appendix.docx	Sept. 16, 2026	db92bb7bba1f98285e9c12aa3b16f6656e6c4dc6e1f1e57e589f1936863fedaa
