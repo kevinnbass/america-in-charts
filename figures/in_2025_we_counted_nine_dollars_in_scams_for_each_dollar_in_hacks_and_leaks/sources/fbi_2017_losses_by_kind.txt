@@ -1,0 +1,37 @@
+                                                      Internet Crime Complaint Center            21
+
+
+
+2017 Crime Types Continued
+                              By Victim Loss
+Crime Type                   Loss              Crime Type                     Loss
+BEC/EAC                      $676,151,185      Misrepresentation              $14,580,907
+Confidence Fraud/Romance     $211,382,989      Harassment/Threats             $12,569,185
+                                               of Violence
+Non-Payment/Non-Delivery     $141,110,441      Government                     $12,467,380
+                                               Impersonation
+Investment                    $96,844,144      Civil Matter                     $5,766,550
+Personal Data Breach          $77,134,865      IPR/Copyright and                $5,536,912
+                                               Counterfeit
+Identity Theft                $66,815,298      Malware/Scareware/               $5,003,434
+                                               Virus
+Corporate Data Breach         $60,942,306      Ransomware                       $2,344,365
+Advanced Fee                  $57,861,324      Denial of Service/TDoS           $1,466,195
+Credit Card Fraud             $57,207,248      Charity                          $1,405,460
+Real Estate/Rental            $56,231,333      Health Care Related               $925,849
+Overpayment                   $53,450,830      Re-Shipping                       $809,746
+Employment                    $38,883,616      Gambling                          $598,853
+Phishing/Vishing/Smishing/    $29,703,421      Crimes Against                      $46,411
+Pharming                                       Children
+Other                         $23,853,704      Hacktivist                          $20,147
+Lottery/Sweepstakes           $16,835,001      Terrorism                           $18,926
+Extortion                     $15,302,792      No Lead Value                            $0
+Tech Support                  $14,810,080
+
+                                                                             Descriptors*
+Social Media                  $56,478,483      *These descriptors relate to the medium or
+Virtual Currency              $58,391,810      tool used to facilitate the crime, and are used
+                                               by the IC3 for tracking purposes only. They
+                                               are available only after another crime type
+                                               has been selected.
+

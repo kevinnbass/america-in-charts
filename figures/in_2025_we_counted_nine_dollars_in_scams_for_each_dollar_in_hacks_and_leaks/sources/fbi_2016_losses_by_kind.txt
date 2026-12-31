@@ -1,0 +1,37 @@
+18    2016 Internet Crime Report
+
+
+
+     2016CrimeTypesContinued
+                                        By Victim Loss
+     Crime Type                       Loss               Crime Type                   Loss
+     BEC/EAC                          $360,513,961       Misrepresentation            $13,725,233
+     Confidence Fraud/Romance         $219,807,760       Government                   $12,278,714
+                                                         Impersonation
+     Non-payment/Non-Delivery         $138,228,282       Denial of Service            $11,213,566
+     Investment                       $123,407,997       Tech Support                 $7,806,416
+     Corporate Data Breach            $95,869,990        IPR/Copyright and            $6,829,467
+                                                         Counterfeit
+     Other                            $73,092,101        Malware/Scareware            $3,853,351
+     Advanced Fee                     $60,484,573        Ransomware                   $2,431,261
+     Personal Data Breach             $59,139,152        Re-shipping                  $1,932,021
+     Identity Theft                   $58,917,398        Charity                      $1,660,452
+     Civil Matter                     $57,688,555        Virus                        $1,635,321
+     419/Overpayment                  $56,004,836        Health Care Related          $995,659
+     Credit Card Fraud                $48,187,993        Gambling                     $290,693
+     Real Estate/Rental               $47,875,765        Terrorism                    $219,935
+     Employment                       $40,517,605        Crimes Against               $79,173
+                                                         Children
+     Phishing/Vishing/Smishing/Phar   $31,679,451        Hacktivist                   $55,500
+     ming
+     Harassment/Threats of Violence   $22,005,655        No Lead Value                $0
+     Lottery/Sweepstakes              $21,283,769
+     Extortion                        $15,811,837
+
+     Descriptors*
+     Social Media                     $66,401,318        *These descriptors relate to the medium or
+     Virtual Currency                 $28,302,365        tool used to facilitate the crime, and are
+                                                         used by the IC3 for tracking purposes only.
+                                                         They are available only after another crime
+                                                         type has been selected.
+

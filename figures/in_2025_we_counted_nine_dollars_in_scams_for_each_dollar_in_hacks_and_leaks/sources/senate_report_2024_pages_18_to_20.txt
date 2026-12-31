@@ -1,0 +1,22 @@
+Page 18
+Banks and P2P platforms, including Zelle, typically distinguish between unauthorized
+payments, or what is referred to as “fraud” in this report, and authorized payments, which are
+referred to as “scams.”95 EFTA requires financial institutions to reimburse fraud, but makes no
+reference to authorized transactions induced by bad actors. 96 Courts have held that the
+
+Page 19
+statute does not require banks to reimburse consumers for scams.97 Even so, Zelle Member
+Banks voluntarily reimburse certain categories of scams in some instances.98
+
+Page 20
+Under Regulation E, if a transaction is initiated without the consumer’s knowledge or
+approval, the consumer may not be held liable for the loss of those funds.104 However,
+Regulation E does not require reimbursement of a claim where a consumer is tricked into
+making a payment.105 These “scam” transactions are considered “authorized,” and the
+consumer can be liable.106
+
+Page 20, footnote 104, quoting the Consumer Financial Protection Bureau
+(“When a consumer’s account access information is obtained
+from a third party through fraudulent means such as computer hacking, and a hacker uses that information to
+make an EFT [electronic fund transfer] from the consumer’s account, the transfer is an unauthorized EFT
+under Regulation E.”)

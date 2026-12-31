@@ -1,0 +1,45 @@
+TABLE 6
+Financial loss from victims’ most recent incident of identity theft, by type of theft and loss, 2021
+                                                                   Misused only one type of existing account                                                                  Multiple types of identity theft
+                                                                                            Email/                             Opened new         Other misuse of             Existing
+Type of financial loss         Total identity theft     Credit card         Bank            social media            Other      account only*      personal informationa       accounts onlyb      Otherc
+Any lossd
+   Mean                               $880                $620 †             $680 †            $2,730               $550 †        $3,360               $2,680                 $1,160 †            $1,920 ‡
+   Median                             $200                $200               $200               $200                $100          $1,000               $1,100                  $300                $500
+   Percent experiencing a loss         58.0%               78.3% †            83.4% †              9.0% †            47.7% †        30.5%                18.7% †                65.1% †             43.0% †
+Directe
+   Mean                               $880                $620 †             $670 †            $3,270               $550 †        $3,430               $3,200                 $1,140 †            $1,900 †
+   Median                             $200                $200               $200               $400                $100          $1,000               $1,800                  $300                $500
+   Percent experiencing a loss         57.1%               78.0% †            83.1% †              7.2% †            47.2% †        29.1%                15.1% †                64.0% †             42.0% †
+Indirectf
+   Mean                               $280                 $70 †             $260               $360                $160           $620                  $340 !                 $470                $360
+   Median                              $40                  $2                $70                 $2                 $40           $300                   $50 !                 $200                $100
+   Percent experiencing a loss          3.8%                2.9%               4.5%               2.5%                2.3%           4.1%                  5.1% !                 5.5%                6.9%
+Total out of pocketg
+   Mean                               $790                $460 †             $760 †            $1,340               $270 †        $1,900               $1,540                   $840 †            $1,200
+   Median                             $100                 $70               $100               $200                $100           $800                 $200                    $200               $300
+   Percent experiencing a loss         12.5%                9.4%              18.5% †              4.9% ‡            17.1% †          9.2%                 8.6%                  20.1% †            15.5% †
+
+Number of victims               23,928,600            7,289,970         5,662,590           3,856,390          1,366,250        759,330             1,639,600               2,125,130          1,229,350
+Note: Estimates are based on the most recent incident of identity theft that occurred in the past year. Means and percentages were calculated using direct estimation. See appendix table 8 for standard errors.
+*Comparison group.
+†Difference with comparison group is significant at the 95% confidence level.
+‡Difference with comparison group is significant at the 90% confidence level.
+! Interpret with caution. Estimate is based on 10 or fewer sample cases, or coefficient of variation is greater than 50%.
+aIncludes misuse of personal information for fraudulent purposes other than opening a new account or the misuse of an existing account, such as filing a fraudulent income tax return, getting medical
+treatment, applying for a job, concealing the offender’s identity from police or another government authority (e.g., a Department of Motor Vehicles), applying for government benefits, or carrying out some
+other fraud.
+bIncludes victims who experienced two or more of the following: misuse of a credit card, bank account, or other existing account.
+cIncludes victims who experienced two or more of the following: misuse of an existing account, personal information to open a new account, or personal information for other fraudulent purposes.
+dIncludes victims who had any direct or indirect loss of $1 or more.
+eIncludes victims who had a direct loss of $1 or more and no indirect loss and victims who had both direct and indirect losses of $1 or more. Mean amounts for direct losses could be greater than mean amounts
+of any loss due to top-coding, a procedure used to protect respondents with large loss amounts from the risk of disclosure. See Methodology.
+fIncludes victims who had an indirect loss of $1 or more and no direct loss and victims who had both direct and indirect losses of $1 or more.
+gIncludes direct loss not reimbursed to the victim plus any indirect loss.
+Source: Bureau of Justice Statistics, National Crime Victimization Survey, Identity Theft Supplement, 2021.
+
+
+
+
+V I C T I M S O F I D E N T I T Y T H E F T , 2021 | O C TO B E R 2023                                                                                                                                           9
+

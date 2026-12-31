@@ -1,0 +1,51 @@
+16    2015 Internet Crime Report
+
+
+
+
+     2015 Crime Types continued
+                                               By Victim Loss
+                        Crime Type      Loss Amount                         Crime Type                Loss Amount
+
+     Business Email Compromise        $ 246,226,016     Government Impersonation                    $ 12,090,159
+
+     Confidence Fraud/Romance         $ 203,390,531     Civil Matter                                 $ 9,946,345
+
+     Non-Payment/Non-Delivery         $ 121,329,122     Phishing/Vishing/Smishing/Pharming           $ 8,174,316
+
+     Investment                       $ 119,177,899     IPR/Copyright and Counterfeit                $ 7,230,803
+
+     Identity Theft                    $ 57,294,589     Re-shipping                                  $ 3,831,957
+
+     Other                             $ 56,153,977     Malware/Scareware                            $ 2,912,628
+
+     Advanced Fee                      $ 50,721,226     Denial of Service                            $ 2,770,978
+
+     419/Overpayment                   $ 49,217,119     Ransomware                                   $ 1,620,814
+
+     Personal Data Breach              $ 43,477,526     Charity                                      $ 1,328,153
+
+     Credit Card Fraud                 $ 41,503,502     Virus                                        $ 1,230,812
+
+     Real Estate/Rental                $ 41,417,647     Gambling                                       $ 955,360
+
+     Corporate Data Breach             $ 38,800,430     Health Care Related                            $ 906,343
+
+     Employment                        $ 33,890,824     Hacktivist                                     $ 171,601
+
+     Lottery/Sweepstakes               $ 19,365,223     Crimes Against Children                         $ 97,584
+
+     Auction                           $ 18,906,416     Terrorism                                       $ 65,789
+
+     Misrepresentation                 $ 17,974,014     Criminal Forums                                 $ 55,996
+
+     Extortion                         $ 14,799,705     No Lead Value                                          $0
+
+     Harassment/Threats of Violence    $ 13,126,123
+
+
+     Descriptors*
+     Social Media                      $ 98,652,510    *These descriptors are used by the IC3 for tracking purposes
+                                                        only and are only available after another crime type has
+     Virtual Currency                   $ 8,951,910     been selected.
+

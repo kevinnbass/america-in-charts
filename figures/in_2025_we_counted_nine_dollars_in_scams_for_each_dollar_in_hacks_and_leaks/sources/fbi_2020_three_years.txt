@@ -1,0 +1,41 @@
+22
+
+
+
+     Last 3 Year Complaint Loss Comparison Continued
+     By Victim Loss
+     Crime Type                                    2020             2019             2018
+     Advanced Fee                            $83,215,405    $100,602,297       $92,271,682
+     BEC/EAC                              $1,866,642,107   $1,776,549,688   $1,297,803,489
+     Charity                                  $4,428,766       $2,214,383       $1,006,379
+     Civil Matter                            $24,915,958      $20,242,867      $15,172,692
+     Confidence Fraud/Romance              $600,249,821     $475,014,032     $362,500,761
+     Corporate Data Breach                 $128,916,648       $53,398,278    $117,711,989
+     Credit Card Fraud                     $129,820,792     $111,491,163       $88,991,436
+     Crimes Against Children                   $660,044         $975,311         $265,996
+     Denial of Service/TDoS                    $512,127        $7,598,198       $2,052,340
+     Employment                              $62,314,015      $42,618,705      $45,487,120
+     Extortion                               $70,935,939    $107,498,956       $83,357,901
+     Gambling                                 $3,961,508       $1,458,118        $926,953
+     Government Impersonation              $109,938,030     $124,292,606       $64,211,765
+     Hacktivist                                      $50        $129,000           $77,612
+     Harassment/Threats of Violence           $6,547,449      $19,866,654      $21,903,829
+     Health Care Related                     $29,042,515       $1,128,838       $4,474,792
+     Identity Theft                        $219,484,699     $160,305,789     $100,429,691
+     Investment                            $336,469,000     $222,186,195     $252,955,320
+     IPR/Copyright and Counterfeit           $5,910,617      $10,293,307      $15,802,011
+     Lottery/Sweepstakes/Inheritance        $61,111,319      $48,642,332      $60,214,814
+     Malware/Scareware/Virus                 $6,904,054       $2,009,119       $7,411,651
+     Misrepresentation                      $19,707,242      $12,371,573      $20,000,713
+     Non-Payment/Non-Delivery              $265,011,249     $196,563,497     $183,826,809
+     Other                                 $101,523,082      $66,223,160      $63,126,929
+     Overpayment                            $51,039,922      $55,820,212      $53,225,507
+     Personal Data Breach                  $194,473,055     $120,102,501     $148,892,403
+     Phishing/Vishing/Smishing/Pharming     $54,241,075      $57,836,379      $48,241,748
+     Ransomware                             $29,157,405       $8,965,847       $3,621,857
+     Real Estate/Rental                    $213,196,082     $221,365,911     $149,458,114
+     Re-Shipping                             $3,095,265       $1,772,692       $1,684,179
+     Spoofing                              $216,513,728     $300,478,433      $70,000,248
+     Tech Support                          $146,477,709      $54,041,053      $38,697,026
+     Terrorism                                       $0          $49,589          $10,193
+

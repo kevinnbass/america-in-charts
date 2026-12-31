@@ -1,0 +1,65 @@
+Financial fraud victims lost more than $3.2 billion
+                                                                               TABLE 7
+total in 2017                                                                  Financial losses among victims age 18 or older who
+Financial fraud victims experienced a variety of negative                      experienced at least one fnancial fraud incident in the
+                                                                               past 12 months, by type of fraud, 2017
+consequences as a result of the incident. A victim had
+                                                                               Type of fraud                  Mean          Median       Total lossesa
+to lose money in the incident for it to be classifed as
+                                                                                  Total fnancial fraudb,c     $1,090         $200       $3,249,735,930
+fraud. In total, victims lost more than $3.2 billion in                        Relationship and trust         $3,610 †       $400        $588,648,770 †
+2017, approximately half of which was due to consumer                          Phantom debt                   $1,320 †       $700        $454,967,830 †
+products and services fraud ($1.9 billion) (table 7).                          Products and services*          $880          $100       $1,871,082,030
+                                                                               Employment                      $850          $400        $135,497,060 †
+Financial losses incurred by victims varied by fraud type.                     Prize and grant                 $430 †        $200        $116,171,410 †
+On average, victims of consumer products and services                          Charity                           $70 †        $30          $27,323,360 †
+fraud lost about $880. Victims of relationship and                             Note: Estimates are based on the most recent incident of that fraud type.
+trust fraud incurred the greatest average monetary loss                        Details may not sum to totals due to rounding. See appendix table 12 for
+                                                                               standard errors.
+of $3,610.                                                                     *Comparison group. Compared to each fraud type and not total
+                                                                               fnancial fraud.
+On average, fraud victims who reported the incident                            †Diference with comparison group is signifcant at the 95%
+to police had lost more money than fraud victims who                           confdence level.
+                                                                               aThe percentage of victims who experienced one type of fraud multiple
+did not report to police (table 8). Relationship and trust
+                                                                               times during the reference period varied from 1% to 6%. To account for
+fraud victims who reported the incident to police lost                         these losses, the average loss in each category was added to the amount
+$6,830 on average, while relationship and trust fraud                          lost by the victim in the most recent incident and added to total losses.
+                                                                               bTotal fnancial losses are expected to be greater than the amounts shown
+victims who did not report to police lost about $1,500.                        in this table due to top coding, a procedure used to protect respondents
+Tis pattern held for all fraud types.                                          from disclosure risk.
+                                                                               cInvestment fraud is excluded from this table due to too few sample cases
+                                                                               but is included in total fnancial fraud.
+                                                                               Source: Bureau of Justice Statistics, National Crime Victimization Survey,
+                                                                               Supplemental Fraud Survey, 2017.
+
+
+TABLE 8
+Financial losses among victims age 18 or older who experienced at least one incident of personal fnancial fraud in the
+past 12 months, by type of fraud and reporting to police, 2017
+                                                 Reported to police                                            Not reported to police*
+Type of fraud                       Mean              Median          Total lossesa                 Mean              Median            Total lossesa
+   Total fnancial fraudb,c         $3,440 †            $800         $1,457,016,580                  $700                $200           $1,792,719,350
+Relationship and trust             $6,830 †          $4,210          $420,675,440 †                $1,500                $40            $167,973,330
+Phantom debt                       $1,570 †            $900          $153,639,270 †                $1,200             $1,200            $301,328,560
+Products and services              $3,840 †            $500          $758,800,680                   $550                $100           $1,112,281,350
+Employment                         $1,630 † !        $1,800 !          $31,069,800 † !              $730                $600            $104,427,260
+Prize and grant                    $1,130 †            $800            $50,717,600                  $270                $200              $65,453,810
+Charity                             $110 † !            $30 !           $3,421,170 † !                $70                $30              $23,902,190
+Note: Estimates are based on the most recent incident of that fraud type. Details do not sum to totals due to rounding. See appendix table 13 for
+standard errors.
+*Comparison group.
+†Diference with comparison group is signifcant at the 95% confdence level.
+! Interpret with caution. Estimate is based on 10 or fewer sample cases, or coefcient of variation is greater than 50%.
+aThe percentage of victims who experienced one type of fraud multiple times during the reference period varied from 1% to 6%. To account for these
+losses, the average loss in each category was added to the amount lost by the victim in the most recent incident and added to total losses.
+bTotal fnancial losses are expected to be greater than the amounts shown in this table due to top coding, a procedure used to protect respondents from
+disclosure risk.
+cInvestment fraud is excluded from this table due to too few sample cases but is included in total fnancial fraud.
+Source: Bureau of Justice Statistics, National Crime Victimization Survey, Supplemental Fraud Survey, 2017.
+
+
+
+
+F I N A N C I A L F R AU D I N T H E U N I T E D S TAT E S , 2017 | A P R I L 2021                                                                       7
+

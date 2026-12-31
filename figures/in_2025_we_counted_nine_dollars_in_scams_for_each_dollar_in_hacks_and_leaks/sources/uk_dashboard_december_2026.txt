@@ -1,0 +1,30 @@
+Updated: 11 December 2026
+What we’ve seen so far – our assessment
+The data continues to show positive outcomes for consumers since the policy began. Whilst overall levels of fraud are increasing, reimbursement rates for in-scope claims have remained high and firms continue to respond to claims promptly. Claim volumes have increased by 4% in comparison to Q1 2026 reaching 90,100.
+Q2 2026 (1 April to 30 June) saw about 60,200 reimbursable claims closed, a 3% increase on the previous quarter, but 3% lower than Q3 2025. 
+Following the publication of Frontier Economics' 
+independent review
+ of our APP scam policies, we have published the 
+APP scams policy roadmap 
+which sets out the scope and the timing of the work we are undertaking to address the findings of the review.
+In the 21 months (between 7 October 2024 to 30 June 2026):
+89% (£392.5m) of the money lost to APP scams has been reimbursed to victims. For comparison, UK Finance reported a 61% reimbursement rate in 2024.
+Consumers have reported around 528,400 claims; 362,300 were in scope for reimbursement. 
+82% of claims were closed within five business days – and 98% within 35 business days.
+3% of claims were rejected due to the customer not taking enough care over the transaction or their claim. 
+Introduction
+This page shows data on authorised push payment (APP) scams and how payment firms reimburse victims.
+The data helps us to monitor the impact of our APP Scams Reimbursement Requirement. 
+View our APP scams reimbursement data charts
+The data
+The data used in this dashboard is the latest available data covering 1 July 2025 to 30 June 2026.
+It includes closed APP scam claims from payments made in the UK over Faster Payments within the reporting period.
+There are notes on the data at the end of the page and under each graph. From time to time, figures may be updated as part of checking and verification of data. We will ensure any changes are clearly signposted.
+Reimbursement
+This chart shows the percentage of money lost to reimbursable APP scams returned to victims. It also shows the amount reimbursed per quarter.
+Between July 2025 and June 2026, victims were reimbursed £280.8 million.
+The percentage of claims value reimbursed in Q2 2026 has increased to 92%. Reimbursement value has increased by 6% in comparison to Q1 2026, reaching £76.9 million - the highest since the policy began. 
+While we can’t make direct comparisons, due to difference in scope, we note that 
+UK Finance
+ reported a 61% reimbursement rate on personal accounts in 2024. See the data note below for further details.
+Consistency of outc

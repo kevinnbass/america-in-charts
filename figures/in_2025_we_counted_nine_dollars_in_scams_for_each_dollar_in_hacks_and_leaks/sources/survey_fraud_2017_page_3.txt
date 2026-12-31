@@ -1,0 +1,61 @@
+  Measurement of personal financial fraud victimization
+  One of the biggest challenges to measuring financial                        types of fraud measured by the SFS, which also align with
+  fraud has been the lack of a clear definition of the term                   key categories in the taxonomy, are listed below.
+  “fraud.” The Bureau of Justice Statistics (BJS) set out to                  The criteria used for screening a victim into the incident
+  address this issue in multiple ways in developing the                       report section of the SFS instrument vary depending on
+  Supplemental Fraud Survey (SFS) to the National Crime                       the type of fraud. For some types of fraud (for instance,
+  Victimization Survey (NCVS). First, BJS worked with                         charity fraud), pairing the introductory screener language
+  Stanford University’s Financial Fraud Research Center                       with an affirmative response to a question (for instance,
+  (FFRC) and the Financial Industry Regulatory Authority                      “Have you donated money to a charity or a charitable
+  (FINRA) Investor Education Foundation to develop a                          cause that later turned out to be fake or that you later
+  fraud taxonomy for systematically classifying fraudulent                    suspected was fake?”) is sufficient to demonstrate that
+  acts into a definitional framework.1 The taxonomy, which                    the offender intended to defraud (i.e., he or she made up
+  was also largely adopted by the National Academies                          a fake charity or charitable cause). In the case of products
+  of Sciences’ Modernizing Crime Statistics taxonomy,                         and services fraud, unless the victim actively tried to get
+  was used to identify the types of scams that the SFS                        his or her money back and was unsuccessful, it would be
+  would ask about and to develop the screening                                difficult to prove that the offender had not accidentally
+  questions accordingly.2                                                     failed to deliver the product or service. For some fraud
+  The definition of fraud used for the fraud taxonomy, and                    types, the SFS screener enables a range of fraud estimates
+  subsequently the SFS, includes acts that “intentionally                     to be produced, based on an increasing likelihood that
+  and knowingly deceive the victim by misrepresenting,                        fraud occurred and could be criminally prosecuted. For
+  concealing, or omitting facts about promised goods,                         products and services fraud, for example, a person is
+  services, or other benefits and consequences that are                       classified as a fraud victim with an affirmative answer
+  nonexistent, unnecessary, never intended to be provided,                    to the question, “Have you paid for any products or
+  or deliberately distorted for the purpose of monetary                       services that you NEVER received or that turned out to be
+  gain.” The SFS measures completed fraud only and                            a SCAM?” and with a negative response to the follow-up
+  does not measure attempted fraud. In addition, the                          question, “Did you get all of your money back from the
+  SFS measures only financial fraud committed against a                       person or company WITHOUT filing a claim or taking
+  person and does not measure fraud committed against a                       legal action?”
+  business or commercial establishment. The seven specific
+
+  Fraud type                       Expected benefit or outcome for victim                    Examples
+  Charity                          A contribution to a charitable cause or organization.     Bogus natural-disaster relief, law enforcement
+                                                                                               charity scams, and personal crowdfunding sites for
+                                                                                               bogus causes.
+  Consumer investment              A large return on an investment.                          Ponzi schemes, penny stock fraud, oil and gas
+                                                                                               exploration scams, and bond fraud.
+  Consumer products and services Obtaining the agreed-upon consumer product                  Technology support scams, automotive repair
+                                  or service.                                                  scams, weight-loss product scams, and online
+                                                                                               marketplace scams.
+  Employment                       Acquiring a paid job.                                     Work-at-home scams, government job-placement
+                                                                                               scams, and nanny scams.
+  Phantom debt collection          Avoiding the consequences of failing to pay a debt that   Government debt-collection scams and medical-debt
+                                    the victim is told he or she owes and must act on.         scams.
+  Prize and grant                  Winning a prize, grant, lottery, or other windfall        Prize promotion and sweepstakes scams, lottery scams,
+                                    of money.                                                  fake government grant offers, and foreign prince
+                                                                                               letter scams.
+  Relationship and trust           Fostering or continuing a personal and sometimes          Friend or relative impostor scams and in-person or
+                                     intimate relationship.                                    online romance scams.
+
+  1See Stanford Center on Longevity. (2015). Framework for a
+  taxonomy of fraud. https://longevity.stanford.edu/framework-for-a-
+  taxonomy-of-fraud/
+  2See National Academies of Sciences, Engineering, and Medicine.
+  (2016). Modernizing crime statistics: Report 1: Defining and
+  classifying crime. The National Academies Press. https://doi.
+  org/10.17226/23492                                                                                                 Continued on next page
+
+
+
+F I N A N C I A L F R AU D I N T H E U N I T E D S TAT E S , 2017 | A P R I L 2021                                                                   3
+

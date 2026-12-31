@@ -1,0 +1,43 @@
+20
+
+
+
+     2020 Crime Types Continued
+     By Victim Loss
+     Crime Type                               Loss                Crime Type                          Loss
+
+     BEC/EAC                                 $1,866,642,107       Overpayment                   $51,039,922
+     Confidence Fraud/Romance                 $600,249,821        Ransomware                  **$29,157,405
+     Investment                               $336,469,000        Health Care Related           $29,042,515
+     Non-Payment/Non-Delivery                 $265,011,249        Civil Matter                  $24,915,958
+     Identity Theft                           $219,484,699        Misrepresentation             $19,707,242
+     Spoofing                                 $216,513,728        Malware/Scareware/Virus        $6,904,054
+     Real Estate/Rental                       $213,196,082        Harassment/Threats Violence    $6,547,449
+     Personal Data Breach                     $194,473,055        IPR/Copyright/Counterfeit      $5,910,617
+     Tech Support                             $146,477,709        Charity                        $4,428,766
+     Credit Card Fraud                        $129,820,792        Gambling                       $3,961,508
+     Corporate Data Breach                    $128,916,648        Re-shipping                    $3,095,265
+     Government Impersonation                 $109,938,030        Crimes Against Children         $660,044
+     Other                                    $101,523,082        Denial of Service/TDos          $512,127
+     Advanced Fee                               $83,215,405       Hacktivist                            $50
+     Extortion                                  $70,935,939       Terrorism                              $0
+     Employment                                 $62,314,015
+     Lottery/Sweepstakes/Inheritance            $61,111,319
+     Phishing/Vishing/Smishing/Pharming         $54,241,075
+
+
+     Descriptors*
+
+     Social Media                              $155,323,073           *These descriptors relate to the medium or tool
+                                                                      used to facilitate the crime and are used by the
+     Virtual Currency                          $246,212,432           IC3 for tracking purposes only. They are
+                                                                      available only after another crime type has
+                                                                      been selected. Please see Appendix B for more
+                                                                      information regarding IC3 data.
+
+      ** Regarding ransomware adjusted losses, this number does not include estimates of lost business,
+      time, wages, files, or equipment, or any third-party remediation services acquired by a victim. In
+      some cases, victims do not report any loss amount to the FBI, thereby creating an artificially low
+      overall ransomware loss rate. Lastly, the number only represents what victims report to the FBI via
+      the IC3 and does not account for victim direct reporting to FBI field offices/agents.
+

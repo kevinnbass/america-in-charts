@@ -1,0 +1,39 @@
+13                                                                                               2 0 25 I C 3 AN NUA L R EPORT
+
+
+Cyber Threats in 2025
+Hijacked networks, cryptocurrency heists, and corporate espionage are a few examples of
+the spiraling cyber threat. Every year, our adversaries become savvier and increasingly
+callous – attacking power grids, shutting down hospitals, and stoking geopolitical tensions.
+State-sponsored cyber actors wield every element of their national power to target the
+United States and its critical infrastructure. Skilled cybercriminals exploit new and
+longstanding vulnerabilities to steal our money and hold our data for ransom.
+Combating these threats is the primary mission of the FBI’s Cyber program. As the lead
+federal agency for investigating cyberattacks and intrusions, we engage with victims and
+work to unmask those committing malicious cyber activities, wherever they are.
+                                                                                                                                     9
+
+
+
+           Cyber Threats Reported to IC3 in 2025
+
+
+                                                                                             36%
+                         Botnet
+                         Data Breach
+                         Malware                                         9%                                       10%
+
+                         Ransomware
+                                                                                                                  7%
+                         SIM Swap
+
+
+                                                                                        39%
+
+
+
+
+9
+ Accessibility description: Chart shows the typically associated cyber threat crime types and percentage of the total cyber threat
+complaints received.
+

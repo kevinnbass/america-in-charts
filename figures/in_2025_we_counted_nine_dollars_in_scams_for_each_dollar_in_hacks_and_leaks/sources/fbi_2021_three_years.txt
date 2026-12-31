@@ -1,0 +1,37 @@
+20 21 I NTE R NE T C RI ME RE P O RT                                                         25
+
+
+Last 3 Year Complaint Loss Comparison
+ By Victim Loss                                             = Trend from previous Year
+
+ Crime Type                                     2021             2020                 2019
+ Advanced Fee                            $98,694,137      $83,215,405      $100,602,297 
+ BEC/EAC                               $2,395,953,296  $1,866,642,107  $1,776,549,688 
+ Civil Matter                            $85,049,939      $24,915,958       $20,242,867 
+ Confidence Fraud/Romance               $956,039,739     $600,249,821      $475,014,032 
+ Corporate Data Breach                  $151,568,225     $128,916,648       $53,398,278 
+ Credit Card Fraud                      $172,998,385     $129,820,792      $111,491,163 
+ Crimes Against Children                    $198,950        $660,044           $975,311 
+ Denial of Service/TDoS                     $217,981        $512,127         $7,598,198 
+ Employment                              $47,231,023      $62,314,015       $42,618,705 
+ Extortion                               $60,577,741      $70,935,939      $107,498,956 
+ Gambling                                 $1,940,237       $3,961,508        $1,458,118 
+ Government Impersonation               $142,643.253     $109,938,030      $124,292,606 
+ Health Care Related                      $7,042,942      $29,042,515        $1,128,838 
+ Identity Theft                         $278,267,918     $219,484,699      $160,305,789 
+ Investment                            $1,455,943,193    $336,469,000      $222,186,195 
+ IPR/Copyright and Counterfeit           $16,365,011       $5,910,617       $10,293,307 
+ Lottery/Sweepstakes/Inheritance         $71,289,089      $61,111,319       $48,642,332 
+ Malware/Scareware/Virus                  $5,596,889       $6,904,054        $2,009,119 
+ Non-Payment/Non-Delivery               $337,493,071     $265,011,249      $196,563,497 
+ Other                                   $75,837,524     $101,523,082       $66,223,160 
+ Overpayment                             $33,407,671      $51,039,922       $55,820,212 
+ Personal Data Breach                   $517,021,289     $194,473,055      $120,102,501 
+ Phishing/Vishing/Smishing/Pharming      $44,213,707      $54,241,075       $57,836,379 
+ Ransomware                              $49,207,908      $29,157,405        $8,965,847 
+ Real Estate/Rental                     $350,328,166     $213,196,082      $221,365,911 
+ Re-Shipping                                $631,466       $3,095,265        $1,772,692 
+ Spoofing                                $82,169,806     $216,513,728      $300,478,433 
+ Tech Support                           $347,657,432     $146,477,709       $54,041,053 
+ Terrorism/Threats of Violence            $4,390,720       $6,547,449       $19,916,243 
+

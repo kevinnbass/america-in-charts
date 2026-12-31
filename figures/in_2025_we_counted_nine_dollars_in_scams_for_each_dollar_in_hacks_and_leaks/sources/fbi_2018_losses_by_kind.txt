@@ -1,0 +1,48 @@
+20    2018 Internet Crime Report
+
+
+
+     2018 Crime Types Continued
+     By Victim Loss
+     Crime Type                            Loss                Crime Type                      Loss
+
+     BEC/EAC                              $1,297,803,489       Tech Support                    $38,697,026
+     Confidence Fraud/Romance              $362,500,761        Harassment/Threats of           $21,903,829
+                                                               Violence
+     Investment                            $252,955,320        Misrepresentation               $20,000,713
+     Non-Payment/Non-Delivery             $183,826,809         IPR/Copyright        and        $15,802,011
+                                                               Counterfeit
+     Real Estate/Rental                    $149,458,114        Civil Matter                    $15,172,692
+     Personal Data Breach                  $148,892,403        Malware/Scareware/              $7,411,651
+                                                               Virus
+     Corporate Data Breach                 $117,711,989        Health Care Related             $4,474,792
+     Identity Theft                        $100,429,691        Ransomware                      *$3,621,857
+     Advanced Fee                          $92,271,682         Denial of Service/TDos          $2,052,340
+     Credit Card Fraud                     $88,991,436         Re-Shipping                     $1,684,179
+     Extortion                             $83,357,901         Charity                         $1,006,379
+     Spoofing                              $70,000,248         Gambling                        $926,953
+     Government Impersonation              $64,211,765         Crimes Against Children         $265,996
+     Other                                 $63,126,929         Hacktivist                      $77,612
+     Lottery/Sweepstakes                   $60,214,814         Terrorism                       $10,193
+     Overpayment                           $53,225,507         No Lead Value                   $0.00
+     Phishing/Vishing/Smishing/Pharming    $48,241,748
+     Employment                            $45,487,120
+
+
+     Descriptors*
+
+     Social Media                           $101,045,973       *These descriptors relate to the medium or
+                                                               tool used to facilitate the crime, and are used
+     Virtual Currency                       $182,106,976       by the IC3 for tracking purposes only. They
+                                                               are available only after another crime type
+                                                               has been selected.
+
+
+
+      *Regarding ransomware adjusted losses, this number does not include estimates of lost
+      business, time, wages, files, equipment, or any third party remediation services acquired
+      by a victim. In some cases victims do not report any loss amount to the FBI, thereby
+      creating an artificially low ransomware loss rate. Lastly, the number only represents
+      what victims report to the FBI via the IC3 and does not account for victim direct reporting
+      to FBI field offices/agents.
+

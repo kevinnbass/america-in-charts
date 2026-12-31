@@ -1,0 +1,47 @@
+46                                                                    F ED ER A L BU R EAU OF I NV E STIGATIO N
+
+
+Crime Types Reported by 60+ , continued
+
+ Complainants 60+ Losses
+ Crime Type                                     Loss                 Crime Type                                Loss
+
+ Investment                              $3,519,296,354              Advanced Fee                         $65,877,660
+
+ Tech/Customer Support                   $1,040,730,043              Extortion                            $54,309,050
+
+ Confidence/Romance                         $584,032,745             Data Breach                          $48,555,751
+
+ Business Email
+                                            $568,048,472             Identity Theft                       $48,546,133
+ Compromise
+ Government
+                                            $413,206,251             Overpayment                            $8,045,862
+ Impersonation
+ Personal Data Breach                       $324,470,413             SIM Swap                               $6,741,791
+
+ Other                                      $153,412,996             Ransomware                             $5,644,789
+ Lottery/Sweepstakes/                                                IPR/Copyright and
+                                            $136,328,519                                                    $4,493,512
+ Inheritance                                                         Counterfeit
+ Non-Payment/
+                                            $127,041,813             Charity                                $3,474,668
+ Non-Delivery
+
+ Real Estate                                $123,671,936             Malware                                $3,433,325
+
+ Employment                                   $78,712,899            Harassment/Stalking                    $3,134,436
+
+ Phishing/Spoofing                            $77,020,936            Botnet                                    $945,812
+
+ Credit Card/Check Fraud                      $71,880,416            Threats of Violence                       $394,040
+ Descriptors
+ Cryptocurrency                          $4,347,081,557
+
+ AI Related                                 $352,496,231
+
+ Crimes Against Children                       $5,806,300
+
+
+Please see Appendix B and C for additional information related to IC3 complaint data, crime types, and descriptors.
+

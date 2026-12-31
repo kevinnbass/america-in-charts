@@ -1,0 +1,56 @@
+9                                                                                              2 0 25 I C 3 AN NUA L R EPORT
+
+
+Cyber-Enabled Fraud in 2025                                                                                                          5
+
+
+
+Cyber-enabled fraud includes complaints where
+criminals use the Internet or other technology to                                         452,868 Complaints
+commit fraudulent activities, often involving the
+                                                                                        $17,697,074,980 Losses
+theft of money, data, identities, or the creation of
+counterfeit goods or services. Cyber-enabled                                            45% of 2025 Complaints
+fraud is responsible for almost 85% of all losses                                         85% of 2025 Losses
+reported to IC3 in 2025.
+
+                                                                                                                                         6
+                           Age Ranges of Cyber-Enabled Fraud Reporting
+      No Age                                                                    16.4%
+          60+                                                                                                 24.2%
+       50 - 59                                                      13.1%
+       40 - 49                                                            14.5%
+       30 - 39                                                           14.3%
+       20 - 29                                                       13.2%
+    20/Under                        4.3%
+
+                                                                                                                                         7
+
+
+                            Top 5 Cyber-Enabled Fraud Crime Types by Count
+                                                                                                                 Extortion; 89,129
+                                                                                           Investment; 72,984
+                                                                    Non-Payment/Non-Delivery; 56,478
+                                                        Tech Support; 47,794
+                                   Government Impersonation; 32,424
+
+
+
+                              Top 5 Cyber-Enabled Fraud Crime Types by Loss
+                                                                                                                             Investment;
+                                                                                                                            $8,648,617,756
+                                      BEC; $3,046,598,558
+                       Tech Support; $2,134,675,818
+     Confidence/Romance; $929,287,469
+    Government Impersonation; $797,943,193
+
+
+
+5
+  Cyber-enabled fraud complaint highlights: 452,868 complaints; $17.697 billion in losses; accounts for 45% of all 2025 complaints and
+85% of all 2025 losses.
+6
+  Accessibility description: Chart shows the counts of cyber-enabled crime complaints by reported age ranges.
+7
+  Accessibility description: Chart shows the top five crime types for cyber-enabled fraud by count and loss.
+

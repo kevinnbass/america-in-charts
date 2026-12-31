@@ -1,0 +1,48 @@
+20
+
+
+
+     2019 Crime Types Continued
+     By Victim Loss
+     Crime Type                             Loss               Crime Type                   Loss
+
+     BEC/EAC                              $1,776,549,688       Employment               $42,618,705
+     Confidence Fraud/Romance              $475,014,032        Civil Matter             $20,242,867
+     Spoofing                              $300,478,433        Harassment/Threats of    $19,866,654
+                                                               Violence
+     Investment                             $222,186,195       Misrepresentation        $12,371,573
+     Real Estate/Rental                     $221,365,911       IPR/Copyright and        $10,293,307
+                                                               Counterfeit
+     Non-Payment/Non-Delivery               $196,563,497       Ransomware              **$8,965,847
+     Identity Theft                         $160,305,789       Denial of Service/TDoS    $7,598,198
+     Government Impersonation               $124,292,606       Charity                   $2,214,383
+     Personal Data Breach                   $120,102,501       Malware/Scareware/        $2,009,119
+                                                               Virus
+     Credit Card Fraud                      $111,491,163       Re-shipping               $1,772,692
+     Extortion                              $107,498,956       Gambling                  $1,458,118
+     Advanced Fee                           $100,602,297       Health Care Related       $1,128,838
+     Other                                   $66,223,160       Crimes Against Children     $975,311
+     Phishing/Vishing/Smishing/Pharming      $57,836,379       Hacktivist                  $129,000
+     Overpayment                             $55,820,212       Terrorism                    $49,589
+     Tech Support                            $54,041,053
+     Corporate Data Breach                   $53,398,278
+     Lottery/Sweepstakes/Inheritance         $48,642,332
+
+
+     Descriptors*
+
+     Social Media                            $78,775,408       *These descriptors relate to the medium or
+                                                               tool used to facilitate the crime, and are
+     Virtual Currency                       $159,329,101       used by the IC3 for tracking purposes only.
+                                                               They are available only after another crime
+                                                               type has been selected. Please see
+                                                               Appendix B for more information regarding
+                                                               IC3 data.
+
+      ** Regarding ransomware adjusted losses, this number does not include estimates of
+      lost business, time, wages, files, or equipment, or any third party remediation services
+      acquired by a victim. In some cases victims do not report any loss amount to the FBI,
+      thereby creating an artificially low overall ransomware loss rate. Lastly, the number
+      only represents what victims report to the FBI via the IC3 and does not account for
+      victim direct reporting to FBI field offices/agents.
+

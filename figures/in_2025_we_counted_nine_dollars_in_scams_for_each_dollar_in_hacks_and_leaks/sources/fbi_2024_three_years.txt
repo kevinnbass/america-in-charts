@@ -1,0 +1,34 @@
+19                                                      2 0 24 IC 3 AN NU A L R EP ORT
+
+
+THREE YEA R COMP LA INT LOS S COMPA RISON
+ BY COMPLAINT LOSS
+
+ Crime Type                                 2024             2023                2022
+ Advanced Fee                       $102,074,512     $134,516,577       $104,325,444
+ Business Email Compromise         $2,770,151,146   $2,946,830,270    $2,742,354,049
+ Botnet                               $8,860,202      $22,422,708         $17,099,378
+ Confidence Fraud/Romance           $672,009,052     $652,544,805       $735,882,192
+ Credit Card/Check Fraud            $199,889,841     $173,627,614         264,148,905
+ Crimes Against Children                $519,424       $2,031,485            $577,464
+ Data Breach                        $364,855,818     $534,397,222       $459,321,859
+ Employment                         $264,223,271      $70,234,079         $52,204,269
+ Extortion                          $143,185,736      $74,821,835         $54,335,128
+ Government Impersonation           $405,624,084     $394,050,518       $240,553,091
+ Harassment/Stalking                 $10,611,223       $9,677,332          $5,621,402
+ Identity Theft                     $174,354,745     $126,203,809         189,205,793
+ Investment                        $6,570,639,864   $4,570,275,683    $3,311,742,206
+ IPR/Copyright and Counterfeit        $8,715,512       $7,555,329          $4,591,177
+ Lottery/Sweepstakes/Inheritance    $102,212,250      $94,502,836         $83,602,376
+ Malware                              $1,365,945       $1,213,317          $9,326,482
+ Non-Payment/Non-Delivery           $785,436,888     $309,648,416       $281,770,073
+ Other                              $280,278,325     $240,053,059       $117,686,789
+ Overpayment                         $21,452,521      $27,955,195         $38,335,772
+ Personal Data Breach              $1,453,296,303    $744,219,879       $742,438,136
+ Phishing/Spoofing                   $70,013,036      $18,728,550       $160,015,411
+ Ransomware                          $12,473,156      $59,641,384         $34,353,237
+ Real Estate                        $173,586,820     $145,243,348       $396,932,821
+ SIM Swap                            $25,983,946      $48,798,103         $72,652,571
+ Tech Support                      $1,464,755,976    $924,512,658       $806,551,993
+ Threats of Violence                  $1,842,186      $13,531,178          $4,972,099
+

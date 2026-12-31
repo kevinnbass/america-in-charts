@@ -162,6 +162,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Stack Overflow's questions fell 47% before ChatGPT and 99% after
+
+![Questions asked on Stack Overflow each month, 2008 to 2026](figures/stack_overflow_fell_47_percent_before_chatgpt_and_99_percent_after/CARD.png)
+
+Questions asked each month on Stack Overflow and still online: 207,169 at the peak in March 2014, 109,119 when ChatGPT came out, 836 in October 2026. Against it: with the deleted questions, the fall from March 2017 to November 2022 was 33%, not 46%.
+
+Folder: [figures/stack_overflow_fell_47_percent_before_chatgpt_and_99_percent_after/](figures/stack_overflow_fell_47_percent_before_chatgpt_and_99_percent_after/) · [LIMITS](figures/stack_overflow_fell_47_percent_before_chatgpt_and_99_percent_after/LIMITS.md)
+
 #### The top 1% paid a smaller share of the income tax when the top rate was 91%
 
 ![Two lines, 1944 to 2023. Share of the federal individual income tax paid by the top 1% of tax returns: 36 percent in 1946, 20 percent in 1963, 38 percent in 2023. Their share of adjusted gross income: 8 percent in 1963, 21 percent in 2023](figures/the_top_1_percent_paid_a_smaller_share_of_income_tax_at_a_91_percent_top_rate/CARD.png)
@@ -301,6 +309,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### In 2025 we counted $9 in scams for each $1 in hacks and leaks
+
+![Two lines, 2015 to 2025: reported losses to scams rise to $17.2 billion, reported losses to hacks and leaks to $1.8 billion](figures/in_2025_we_counted_nine_dollars_in_scams_for_each_dollar_in_hacks_and_leaks/CARD.png)
+
+Losses that people reported to the FBI, 2015 to 2025: $17.2 billion to scams and $1.8 billion to hacks and leaks in 2025. Against it: fake business emails sit in between; counted as hacks, they make it $14.2 billion to $4.9 billion.
+
+Folder: [figures/in_2025_we_counted_nine_dollars_in_scams_for_each_dollar_in_hacks_and_leaks/](figures/in_2025_we_counted_nine_dollars_in_scams_for_each_dollar_in_hacks_and_leaks/) · [LIMITS](figures/in_2025_we_counted_nine_dollars_in_scams_for_each_dollar_in_hacks_and_leaks/LIMITS.md)
 
 #### In 2025 the New York subway had more felony assaults than robberies
 

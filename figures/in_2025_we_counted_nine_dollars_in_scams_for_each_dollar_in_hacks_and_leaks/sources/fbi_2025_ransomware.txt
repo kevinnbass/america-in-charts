@@ -1,0 +1,43 @@
+14                                                    F ED ER A L BU R EAU OF I NV E STIGATIO N
+
+
+
+      Ransomware as Reported to IC3 in 2025
+
+Ransomware is among the highest reported cyber
+threats targeting critical infrastructure organizations.             • 63 New
+Ransomware is a type of malicious software designed to             Ransomware
+block access to a computer system until money is paid.
+In 2025, the IC3 received more than 3,600 complaints
+                                                                 Variants Identified
+reporting ransomware, with losses exceeding $32                        via IC3
+million.                                                       • Average 5.25 New
+In 2025, the following ransomware variants were among           Variants Per Month
+those most frequently reported variants to the FBI via
+IC3, accounting for 56.8% of the total number of
+ransomware incidents reported. The 2025 loss amount reported to IC3 attributed to these
+variants is over $16 million, almost half (49.8%) of the total losses reported. Regarding
+ransomware adjusted losses, this number does not normally include estimates of lost
+business, time, wages, files, or equipment, or any third-party remediation services acquired
+by an entity. In some cases, entities do not report any loss amount to the FBI, thereby
+creating an artificially low overall ransomware loss rate. Lastly, the number only represents
+what entities report to the FBI via IC3 and does not account for the entity directly reporting
+to FBI field offices.
+
+
+
+
+     Top 10 Reported Variants
+
+The top 10 reported ransomware variants most impacted the following Critical Sectors:
+Critical Manufacturing, Healthcare and Public Health, and Government Facilities.
+Joint Cyber Security Advisories (JCSAs) are available to learn more about several of these
+variants.
+
+
+
+
+      1. Akira          2. Qilin     3. INC./Lynx/Sinobi      4. BianLian         5. Play
+
+  6. Ransomhub        7. Lockbit        8. Dragonforce        9. SAFEPAY       10. Medusa
+
