@@ -13,7 +13,9 @@ In 2024 cancer killed 139.4 of every 100,000 Americans, adjusted for age. No yea
 | All other cancers, since 1991 | 156.2 | 111.2 | -29% |
 | Children under 15, all cancers, since 1975 | 4.89 | 1.95 | -60% |
 
-For the twelve months ending in September 2025 the provisional rate is 137.6.
+For the twelve months ending in September 2025 the provisional rate is 137.6. The final rate for 2025 is 133.9, as [QUE.com](https://que.com/america-just-hit-a-record-79-3-years-and-the-gains-came-from-fewer-overdoses-not-a-longevity-breakthrough/) quoted it on December 28, 2026 from the National Center for Health Statistics (Data Brief 581, December 17, 2026). As published, that is the lowest since 1907 (133.0).
+
+More than half of the drop from 2024 to 2025 comes from a new estimate of the population. As published the cancer rate fell by 5.58, and with the new estimate for both years by 2.55 ([Department of Health and Human Services](https://www.aspe.hhs.gov/sites/default/files/documents/ead016832f01b0c2087e5ce38a2efb9d/Data-Point-Age-Adjusted-Death-Rate.pdf), October 27, 2026, with provisional deaths). So this page compares the years up to 2024.
 
 The first row is the count of the National Center for Health Statistics. The other rows are the National Cancer Institute's, from the same death certificates. Every year: `tables/`.
 
@@ -75,7 +77,7 @@ The first command
 - works out the rows of the three tables on this page and compares them;
 - looks for selected figures in the sentences of this page, `LIMITS.md` and `ALT.txt`.
 
-The second reads a folder with the original downloads, under the names in `sources.tsv`. It also looks for one sentence of the smoking study and seven of the Institute's release, and tests the figures on colon and rectum cancer under age 50. Of the two PDF files it checks only that they are PDF files: the figures from the 1964 report and the shares of 26% and 81% were read by eye. No command reads the numbers off the card. The third compares the files with their checksums. `python3 build/draw.py` draws the card (needs Pillow).
+The second reads a folder with the original downloads, under the names in `sources.tsv`. It also looks for one sentence of the smoking study and seven of the Institute's release, and tests the figures on colon and rectum cancer under age 50. Of the two PDF files that it opens it checks only that they are PDF files: the figures from the 1964 report and the shares of 26% and 81% were read by eye. No command reads the numbers off the card. The third compares the files with their checksums. `python3 build/draw.py` draws the card (needs Pillow).
 
 By hand: open the first address, choose Cancer, and look for years below 139.4.
 
