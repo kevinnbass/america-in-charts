@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Of 67 national goals with a due date, 21 were met on time
+
+![67 thin lines on one time axis, one for each goal, from the promise to its due day: 21 green, 20 amber that run on, 26 red that end in a cross.](figures/21_of_67_national_goals_were_met_on_time/CARD.png)
+
+67 national goals with a due date, set by presidents, Congress and health officials from Kennedy to Obama: 21 were met on time, 20 came late, 26 were missed, 13 more could not be judged. What speaks against a big reading: 41 of the 67 were reached in the end, the list is what the searches gave and not every goal ever set, six of the 21 rest on the White House's own word, and both parties did about the same.
+
+Folder: [figures/21_of_67_national_goals_were_met_on_time/](figures/21_of_67_national_goals_were_met_on_time/) · [LIMITS](figures/21_of_67_national_goals_were_met_on_time/LIMITS.md)
+
 #### Betting apps spread to 29 States and no wave of bankruptcies followed
 
 ![Personal bankruptcy filings per 100,000 people, 2008 to September 2026, in States with and without betting apps](figures/betting_apps_spread_to_29_states_and_no_wave_of_bankruptcies_followed/CARD.png)
