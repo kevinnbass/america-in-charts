@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### 19 of 20 diet-panel scientists had ties to food or drug companies
+
+![Five rows of seats, one for each diet panel: 3 of 11 filled in 1995, 7 of 11 in 2000, 11 of 13 in 2005, 9 of 13 in 2010, and below a line 19 of 20 in 2020. Under them the meat sentence that a Senate committee changed in 1977](figures/nineteen_of_twenty_diet_panel_scientists_had_ties_to_food_or_drug_companies/CARD.png)
+
+The scientists behind America's official food rules: 19 of the 20 on the panel of 2020 had a tie to a food or drug company at some point in their careers, by a study that a group for new rules paid for. With it the pyramid that was stopped at the printer in 1991, the meat sentence of 1977 and the school pizza of 2011. Against it: a tie doesn't make a rule wrong, and the panel was at times stricter than Washington.
+
+Folder: [figures/nineteen_of_twenty_diet_panel_scientists_had_ties_to_food_or_drug_companies/](figures/nineteen_of_twenty_diet_panel_scientists_had_ties_to_food_or_drug_companies/) · [LIMITS](figures/nineteen_of_twenty_diet_panel_scientists_had_ties_to_food_or_drug_companies/LIMITS.md)
+
 #### Marijuana is now more common at 65+ than at 12 to 17
 
 ![Marijuana use in the past month, 2002 to 2025: ages 12 to 17 fall from 8.2 to 5.1 percent, 65 and older rise from 0.4 to 7.1 percent](figures/marijuana_is_now_more_common_at_65_and_older_than_at_12_to_17/CARD.png)

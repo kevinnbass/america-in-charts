@@ -1,0 +1,21 @@
+# What speaks against it
+
+- **A tie isn't a wrong rule.** The authors of the 2020 count: "we could not say whether a COI had led to bias, as this was beyond the scope of this article". The department's ethics officials cleared all 20 members.
+- **The panels were sometimes stricter than Washington.** In 2000 the panel, 7 of 11 with ties, wanted "limit" for sugar.
+- **The rows are no trend.** Two studies, two searches. The one of 2020 searched far deeper.
+- **Old ties count, too.** With only the last five years, by our count from the same tables, 2010 falls from 9 to 4 of 13; 1995 stays at 3 and 2000 at 7 of 11.
+- **Drug companies count, too.** Food alone gives 7 of 11 in 2000, 10 of 13 in 2005 and 8 of 13 in 2010. The study of 2020 gives no such split.
+- **Other counts differ a little.** A [consumer group's list of 2003](https://www.cspi.org/sites/default/files/media/documents/resource/usda_dietary_guidelines_committee.pdf) shows ties for 10 of the 13 members of 2005. The [doctors' group that sued](https://californiahealthline.org/morning-breakout/bigger-than-milk-health-advocates-sue-usda-and-hhs) over the panel of 2000 said 6 of 11, for dairy, meat and eggs.
+- **The counters have a side.** The law journal article argues for new rules on conflicts. The study of 2020 was paid for by the Nutrition Coalition, and its director is one of the authors. The group [campaigns to reform these very rules](https://www.nutritioncoalition.us/about-us/). The paper says that the group takes no industry money and had no part in the design or the data; it also says that the director checked the data and had input in the writing.
+- **The panel of 2015** is in neither study.
+- **The panel of 2025 had fewer.** U.S. Right to Know, a watchdog, looked at the last five years and found [medium- or high-risk ties to food companies for 9 of 20 members](https://www.scrippsnews.com/life/food-and-drink/report-group-that-sets-diet-guidelines-has-ties-to-food-companies), and possible ones for four more. That is less than half.
+- **The panel advises, two departments write.** The Departments of Agriculture and of Health print the final words.
+- **The pyramid won.** The tests confirmed it over a bowl that meat and dairy producers preferred. The servings were the same before and after. The department gave the lack of tests with children as its reason for the delay. A milk lobbyist and a nutrition professor's paper of 1993 saw industry pressure.
+- **1977:** the staff gave reasons from science for the new sentence, and the goal of less fat stayed. The Senate's text gives those reasons and names no wish of the producers as the cause. Two historians wrote in the [American Journal of Public Health](https://ideas.repec.org/a/aph/ajpbhl/10.2105-ajph.2013.301464_1.html) that "it was lack of scientific consensus on these factors, not simply political acquiescence, that allowed special interests to secure changes". The chairman's sentence on the meat industry is quoted here from the paper of 1993, not from a transcript.
+- **1980 is a case against.** Government scientists wrote the first guidelines, producers fought them, and the words stood.
+- **1990 is another.** That panel had "few apparent food industry connections".
+- **Sugar in 2000:** "moderate" was no new word but the one of 1995. The senators' letter asked for "sound science". The trade group called the outcome the law at work, not pressure.
+- **Sugar in the 1960s:** one of the two paid scientists later helped with the goals of 1977, which told Americans to eat less sugar. The review did name other companies that had paid. The trade group said in 2016 that it "should have exercised greater transparency".
+- **Cheese:** the $12 million was announced. It was farmers' money.
+- **Tomato paste:** the law doesn't say that pizza is a vegetable. The makers argued with cost and taste.
+- **This page gives no advice on food.**
