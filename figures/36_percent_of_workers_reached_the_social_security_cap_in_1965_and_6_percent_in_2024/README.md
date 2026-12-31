@@ -31,6 +31,12 @@ These shares are PolicyViz's, for 2026 to 2100, from Social Security's numbers f
 
 With no cap on either side, the pension formula for 2027 gives a base benefit of $127,150 a month for 35 years averaging $10 million a year after wage adjustment: 90% of the first $1,340 of average monthly pay, 32% of the pay from there to $8,077, 15% of all pay above. At $1 million a year it gives $14,650. Both are our sums.
 
+![Monthly pension after a working life at $10 million a year: with both caps $4,188, with neither $127,150](CARD__v2.png)
+
+## What the bill of 2025 does
+
+[S. 770](https://www.govinfo.gov/content/pkg/BILLS-119s770is/html/BILLS-119s770is.htm), the Social Security Expansion Act of February 27, 2025, is by Bernie Sanders, with Elizabeth Warren among the ten cosponsors. Sections 6 and 7 put the tax on pay above $250,000, too. The pay between the cap and $250,000 stays free until the cap itself reaches $250,000. The bill raises pensions by other rules, but no line in it says that the pay above $250,000 counts toward a pension.
+
 ## Sources
 - Workers and pay, 1937 to 2024: Social Security Administration, Annual Statistical Supplement, 2025, tables 4.B1 and 4.B4: https://www.ssa.gov/policy/docs/statcomps/supplement/2025/4b.pdf
 - Workers in 2024: Social Security Administration, Fast Facts & Figures, 2025: https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html

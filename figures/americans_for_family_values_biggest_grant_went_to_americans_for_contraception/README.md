@@ -63,13 +63,13 @@ The Carnegie Endowment interviewed the group's president and executive director 
 
 ## The Good Neighbor Fund and the evangelical PAC
 
-In 2024 the Good Neighbor Fund gave $1,960,000 to [Evangelicals for America PAC](https://www.fec.gov/data/receipts/?committee_id=C00887968&two_year_transaction_period=2024). Evangelicals for Harris, wrote [Sojourners](https://sojo.net/articles/news/evangelicals-harris-hoping-sway-election), had "transitioned under the umbrella of the Evangelicals for America political action committee".
+In 2024 the Good Neighbor Fund gave $2,015,000 to [Evangelicals for America PAC](https://www.fec.gov/data/receipts/?committee_id=C00887968&two_year_transaction_period=2024). Evangelicals for Harris, wrote [Sojourners](https://sojo.net/articles/news/evangelicals-harris-hoping-sway-election), had "transitioned under the umbrella of the Evangelicals for America political action committee".
 
 ## What speaks against a big reading
 
 1. **The return is public.** The group itself reported the grant to the IRS, with the receiver's name and address.
 2. **The Butterfly Collective belongs to Her Campus.** The [rules of a giveaway](https://www.hercampus.com/2026-butterfly-collective-survey-giveaway/) speak of "the Her Campus Butterfly Collective" and name one sponsor: "This Promotion is Administered and Sponsored by Her Campus Media". The $250,000 to Her Campus Media has the purpose "COMMUNITY OUTREACH PROGRAMMING" in the return.
-3. **The $1,960,000 to the evangelical PAC is older than the family values group.** Those four gifts are from October and November 2024, and the group was founded in 2025. The fund gave the same PAC $400,000 on September 2, 2026 and $650,000 on September 29, 2026, after the family values group's grant. No document says that this grant was in it.
+3. **The $2,015,000 to the evangelical PAC is older than the family values group.** Those six gifts are from October 2 to December 30, 2024, and the group was founded in 2025. In 2026 the fund gave the same PAC [$1,625,000](https://www.fec.gov/data/receipts/?committee_id=C00887968&two_year_transaction_period=2026): $400,000 on September 2, $650,000 on September 29 and $575,000 on October 14. That was after the family values group's grant. No document says that this grant was in it.
 4. **Many people would call contraception a family value.** Nothing on this page speaks against it.
 5. **The group speaks to all families.** Its front page says that it is "here to strengthen all families".
 6. **The group named itself on TV.** A segment on paid family leave on a [Richmond TV station](https://www.wtvr.com/on-air/virginia-this-morning/virginia-launches-paid-family-medical-leave-program-to-support-workers-and-businesses), April 8, 2026, ends: "THIS SEGMENT IS SPONSORED BY AMERICANS FOR FAMILY VALUES".

@@ -10,7 +10,7 @@
 
 **That creators were paid, or how much.** The return has no line for creators.
 
-**That money of the family values group reached the evangelical PAC.** The Good Neighbor Fund's gifts of 2024 came before the group was founded. Its two gifts of September 2026 came after the group's grant to the fund, and no document ties the one to the other.
+**That money of the family values group reached the evangelical PAC.** The Good Neighbor Fund's gifts of 2024 came before the group was founded. Its three gifts of September and October 2026 came after the group's grant to the fund, and no document ties the one to the other.
 
 **That Hopewell's dollars went on to Americans for Contraception.** The returns show who gave to whom. They don't follow a single dollar through the group.
 

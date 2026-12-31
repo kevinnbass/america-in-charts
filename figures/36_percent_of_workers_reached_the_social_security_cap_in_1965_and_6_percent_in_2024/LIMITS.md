@@ -13,5 +13,7 @@
 - **The $4,188 a month** needs the whole run of years. For somebody born in 1960, 35 years at the cap that start only in 1992 give about $5 less.
 - **The $3.4 trillion** is an estimate for ten years, 2026 to 2035, on the Peterson Foundation's page, which cites Social Security. It counts the extra pay toward pensions.
 - **The base benefit of $127,150 a month** is our sum. It takes pay that averages $10 million a year over 35 years after wage indexing, and the formula for workers who turn 62 in 2027, before later cost-of-living raises. It shows what the present formula does with no cap. Several earlier bills in Congress would have taxed all pay and paid little or nothing more for it.
+- **S. 770** leaves the law's own definition of the pay that counts toward pensions as it is. We read the bill as introduced, to its last section. It also raises the pension formula, the yearly raise and the lowest pensions. A post of Elizabeth Warren of December 30, 2026 speaks of scrapping the cap and names no bill.
+- **The second card** compares two groups: $4,188 is for somebody who claims at 67 in 2027, $127,150 is the formula for people who turn 62 in 2027.
 - **The $265 billion** is 12.4% of the pay over the cap in 2024. It leaves out what employers and workers would change if the tax came. It isn't an estimate for ten years.
 - **Pay isn't income.** Dividends, interest and capital gains carry no Social Security tax, with or without the cap.

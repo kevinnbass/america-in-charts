@@ -1,0 +1,15 @@
+{
+ "title": "Scrap both caps, and $10 million a year buys *$127,000 a month*",
+ "sub": "Monthly Social Security pension after a working life at $10 million a year",
+ "bars": {
+  "head": "",
+  "rows": [
+   {"name": "With both caps", "value": 4188, "label": "$4,188", "red": false},
+   {"name": "With neither", "value": 127150, "label": "$127,150", "red": true}
+  ]
+ },
+ "foot": [
+  "With both: claimed at 67 in 2027. With neither: our sum from the formula for people who turn 62 in 2027, 35 years averaging $10 million in today's wages, if all of it counts toward the pension.",
+  "Sources: Congressional Research Service, December 23, 2026. Social Security Administration, October 26, 2026."
+ ]
+}

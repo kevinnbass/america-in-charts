@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -49,7 +50,7 @@ def check(args):
     Q, G, B, C, F = [draw_card.table(n) for n in ('quotations', 'grants', 'leaders', 'counted', 'both_ways')]
     n = {r['what']: float(r['number']) for r in C}
     tot, hop, rest, second = [n[k] for k in ('dollars that Americans for Family Values took in', 'dollars of it from the Hopewell Fund', 'dollars of it from everybody else', 'dollars from the Hopewell Fund to Americans for Contraception')]
-    pac = n['dollars from the Good Neighbor Fund to the PAC in 2024']
+    pac, pac26 = n['dollars from the Good Neighbor Fund to the PAC in 2024'], n['dollars from the Good Neighbor Fund to the PAC in 2026, to Oct. 14']
     need(tot-hop == rest and round(100*hop/tot, 1) == n['percent of it from the Hopewell Fund'], 'the share of the Hopewell Fund')
     need(len(G) == n['grants that the return names'] == 4 and sum(int(r['dollars']) for r in G) == n['dollars in those grants'], 'the four grants')
     way = {(r['from'], r['to']): int(r['dollars']) for r in F}
@@ -62,7 +63,7 @@ def check(args):
     need(B[0]['president'] == B[1]['president'] == B[2]['president'] and B[0]['executive director'] == B[1]['executive director'] and B[0]['address'] == B[1]['address'], 'the same leaders and address')
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith("# Americans for Family Values' biggest grant went to Americans for Contraception\n") and len(alt) < 1100, 'headline or ALT')
-    need(all(f'${int(v):,}' in page for v in (tot, hop, rest, second, pac, left)), 'the sums on the page')
+    need(all(f'${int(v):,}' in page for v in (tot, hop, rest, second, pac, pac26, left)), 'the sums on the page')
     need(all(f"| {r['name on the card']} | ${int(r['dollars']):,} | {r['purpose']} |" in page for r in G), 'the four grants on the page')
     need(all(f"| {r['from']} | {r['to']} | ${int(r['dollars']):,} | [{r['tax return of the giver']}]({r['address']})" in page and f"| {r['where in it']} |" in page for r in F[:5]) and f"${way[fund, con]:,}" in page, 'the money in both directions on the page')
     text = ' '.join(q['exact words'] for q in Q)
@@ -91,8 +92,16 @@ def check(args):
             g = grants(T[r['saved as']])
             i = [k for k, x in enumerate(g) if x[0].replace(' LLC', '') == r['to'].upper()]
             need(len(i) == 1 and g[i[0]][1:] == (r['dollars'], r['purpose']) and r['where in it'] == f'Schedule I, Part II, receiver {i[0]+1} of {len(g)}' and leaders(T[r['saved as']])[0] == r['from'].upper(), 'money from '+r['from']+' to '+r['to'])
-        with (args.papers/'fec_C00887968.tsv').open(encoding='utf-8', newline='') as f:
-            need(sum(int(r['dollars']) for r in csv.DictReader(f, delimiter='\t') if r['side'] == 'gift' and r['day'] < '2025') == pac, "the commission's rows")
+        gifts = {}
+        for y in ('2024', '2026'):
+            d = json.loads((args.papers/f'gnf_{y}.json').read_text(encoding='utf-8'))
+            need(d['pagination']['count'] == len(d['results']) and all((r['contributor_name'], r['committee_id'], r['memo_code']) == ('GOOD NEIGHBOR FUND', 'C00887968', None) for r in d['results']), "the commission's rows, "+y)
+            gifts[y] = sorted((r['contribution_receipt_date'], r['contribution_receipt_amount']) for r in d['results'])
+        c = (args.papers/'report_2036283_line17.txt').read_text(encoding='utf-8').strip().split('|')
+        need(c[:2] == ['SA17', 'C00887968'] and c[6] == 'Good Neighbor Fund', 'the line of report 2036283')
+        gifts['2026'].append((f'{c[19][:4]}-{c[19][4:6]}-{c[19][6:]}', float(c[20])))
+        need([x[0] for x in gifts['2024']] == ['2024-10-02', '2024-10-25', '2024-11-04', '2024-11-05', '2024-12-11', '2024-12-30'] and sum(x[1] for x in gifts['2024']) == pac, 'the six gifts of 2024')
+        need(gifts['2026'] == [('2026-09-02', 400000), ('2026-09-29', 650000), ('2026-10-14', 575000)] and sum(x[1] for x in gifts['2026']) == pac26 == float(c[21]), 'the three gifts of 2026')
         two = (T['afv_home.html']+T['afv_partners.html']).lower()
         need([two.count(w) for w in ('hopewell', 'contraception')] == [0, 0] and two.count('creator') > 3, 'the two pages of the website')
         print(len(Q), 'quotations found,', len(F), 'sums in both directions,', len(G), 'grants and', len(B), 'returns compared.')
