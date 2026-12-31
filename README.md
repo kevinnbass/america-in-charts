@@ -202,6 +202,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Only 1 in 100 hourly workers is paid $7.25 or less
+
+![One line, 1979 to 2026: of 100 hourly workers, how many were paid the federal minimum or less. 15 in 1980, 2.5 in 2005, 6 in 2010, 1 in 2026](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/CARD.png)
+
+In 1980, 15 of every 100 hourly workers in America were paid the federal minimum wage or less, in 2026 it was 1 (784,000 of 80.9 million, January to November, tips not counted). The chart shows every year since 1979. Congress's own research service wrote in 2006 what would follow if Congress took no action: the minimum "effectively repealed by attrition". Against it: 5.2 million were at or below a higher State minimum in 2026, a $17 federal minimum in 2029 could raise pay for up to 18.6 million, and Congress did raise the wage once more after the report, in steps from 2007 to 2009.
+
+Folder: [figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/) · [LIMITS](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/LIMITS.md)
+
 #### In 2016 Hinton said to stop training radiologists. The training spots rose every year since.
 
 ![Eleven bars, radiology training spots offered in America's residency match: 1,183 in 2016, the year Geoffrey Hinton said that people should stop training radiologists, then more every year, to 1,513 in 2026](figures/radiology_training_spots_rose_every_year_since_hinton_said_to_stop/CARD.png)
