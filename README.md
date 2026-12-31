@@ -720,6 +720,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### The Soros fund could cover Open Society's advocacy arm for 170 years
+
+![A field of 173 equal blocks and a piece of one more. The first block is red: the $162 million that Open Society Action Fund spent in 2025. All blocks together are the $28 billion Soros fund. Ten blocks make a column, so a column is ten years; a red mark stands at 170 years.](figures/the_soros_fund_could_cover_open_societys_advocacy_arm_for_170_years/CARD.png)
+
+Open Society Action Fund, the advocacy arm of George Soros's Open Society, spent $161,518,542 in 2025, by its tax return. The Soros fund has $28 billion, by the Financial Times: 173 times as much. Against it: this is a sum and not a plan, the fund also manages money for the family and the foundations, two of which paid out another $1.47 billion in 2025, and with those two counted $28 billion covers 17 years.
+
+Folder: [figures/the_soros_fund_could_cover_open_societys_advocacy_arm_for_170_years/](figures/the_soros_fund_could_cover_open_societys_advocacy_arm_for_170_years/) · [LIMITS](figures/the_soros_fund_could_cover_open_societys_advocacy_arm_for_170_years/LIMITS.md)
+
 #### Biden's White House called on Facebook to delete a joke, Facebook wrote
 
 ![Facebook's e-mail of April 28, 2021: the White House "called on us to delete the meme", and it "shouldn't be removed as it's humorous/satirical and arguably true". Below, 35 squares for 35 federal projects on misinformation among Americans by the quarter they began: 2 before January 20, 2021, 33 after.](figures/the_white_house_called_on_facebook_to_delete_a_joke_and_35_misinformation_projects/CARD.png)
