@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### By 2008, 34 of 44 Pentagon price tags had gone up
+
+![44 bars, one for each weapons program, sorted by how far its price had moved: 34 red bars to the right, together $196 billion, and 10 gray bars to the left, together $11 billion.](figures/of_44_pentagon_price_tags_34_went_up_and_10_came_down/CARD.png)
+
+In their report of 2008, government auditors show how the price of 44 weapons programs had moved since the first estimate: 34 went up, by $196 billion together, and 10 came down, by $11 billion. $171 billion of the raises was for the same number of weapons, or fewer. Against it: 11 of the 44 were within 10 percent, the same auditors found much smaller raises in 2000, and most NASA projects are now close to their price.
+
+Folder: [figures/of_44_pentagon_price_tags_34_went_up_and_10_came_down/](figures/of_44_pentagon_price_tags_34_went_up_and_10_came_down/) · [LIMITS](figures/of_44_pentagon_price_tags_34_went_up_and_10_came_down/LIMITS.md)
+
 #### Washington's subscription rule is from 1973, and the fix fell six days short
 
 ![Two lengths of time to scale: 53 years of the rule of 1973, and the years spent on the fix that a court threw out](figures/washingtons_subscription_rule_is_from_1973_and_the_fix_fell_six_days_short/CARD.png)

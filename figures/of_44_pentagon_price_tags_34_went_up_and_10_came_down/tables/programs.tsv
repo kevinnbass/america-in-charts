@@ -1,0 +1,73 @@
+no	program	first_day	first_price_million	later_day	later_price_million	change_million	change_percent	units_first	units_later	units_bought	unit_price_first_million	unit_price_later_million	mark
+1	Airborne Laser			08/2007	8127.4								no price change printed
+2	Aegis Ballistic Missile Defense			08/2007	11233.1								no price change printed
+3	Advanced Extremely High Frequency satellites	10/2001	6050.0	12/2006	6817.3	767.3	12.7	5	3	fewer	1209.993	2272.443	too low
+4	Air Force Distributed Common Ground System, Increment 2			08/2007	2126.5				1			2126.518	no price change printed
+5	Armed Reconnaissance Helicopter	07/2005	3407.7	08/2007	5728.3	2320.6	68.1	368	512	more	9.260	11.188	too low
+6	Advanced Threat Infrared Countermeasure/Common Missile Warning System	03/1996	3241.7	12/2006	5313.2	2071.5	63.9	3094	3589	more	1.048	1.480	too low
+7	B-2 satellite communications (EHF SATCOM)	05/2007	675.5	08/2007	675.5	0.0	0.0	21	21	same	32.167	32.167	same price, 3 months apart
+8	B-2 Radar Modernization Program	08/2004	1277.6	07/2007	1132.5	-145.1	-11.4	21	21	same	60.836	53.928	too high
+9	Broad Area Maritime Surveillance drone			08/2007	2830.5								no price change printed
+10	C-130 Avionics Modernization Program	07/2001	3924.5	08/2007	5348.4	1423.9	36.3	519	222	fewer	7.562	24.092	too low
+11	C-130J Hercules	10/1996	901.2	11/2007	8929.5	8028.3	890.8	11	87	more	81.928	102.637	too low
+12	C-5 Avionics Modernization Program	11/1998	1047.6	08/2007	1450.5	402.9	38.5	126	112	fewer	8.314	12.951	too low
+13	C-5 Reliability Enhancement and Reengining Program	11/2001	10356.7	09/2007	15283.9	4927.2	47.6	126	111	fewer	82.196	137.693	too low
+14	CH-53K Heavy Lift Replacement	12/2005	15724.7	12/2006	15823.8	99.1	0.6	156	156	same	100.799	101.434	close
+15	Combat Search and Rescue Replacement Vehicle			08/2007	8219.1				144			57.077	no price change printed
+16	CVN 21 aircraft carriers	04/2004	33786.0	12/2006	29735.8	-4050.2	-12.0	3	3	same	11261.997	9911.948	too high
+17	Distributed Common Ground System, Army			08/2007	1844.3				0				no price change printed
+18	DDG 1000 Destroyer			12/2006	33076.9			0	10			3307.694	no price change printed
+19	E-2D Advanced Hawkeye	06/2003	14009.9	12/2006	15317.7	1307.8	9.3	75	75	same	186.798	204.236	close
+20	EA-18G	12/2003	8524.4	12/2006	8127.9	-396.5	-4.7	90	80	fewer	94.716	101.599	close
+21	Evolved Expendable Launch Vehicle, Atlas V and Delta IV	10/1998	16500.9	08/2007	32281.2	15780.3	95.6	181	138	fewer	91.165	233.922	too low
+22	Expeditionary Fire Support System	11/2004	751.8	01/2008	272.7	-479.1	-63.7	69	70	more	10.895	3.895	too high
+23	Expeditionary Fighting Vehicle	12/2000	8696.7	08/2007	13504.4	4807.7	55.3	1025	593	fewer	8.485	22.773	too low
+24	Extended Range Munition	04/1997	430.4	08/2007	1359.1	928.7	215.8	8570	15100	more	.050	.090	too low
+25	Excalibur artillery shell	02/2003	4536.1	07/2007	2358.7	-2177.4	-48.0	76677	30388	fewer	.059	.078	too high
+26	F-22A Modernization Program	03/2003	3584.9	08/2007	5907.6	2322.7	64.8	273	173	fewer	13.131	34.148	too low
+27	Family of Advanced Beyond Line-of-Sight Terminals	09/2002	3028.1	04/2007	3354.7	326.6	10.8	216	222	more	14.019	15.111	too low
+28	Future Combat Systems	05/2003	88278.7	12/2006	128483.8	40205.1	45.5	15	15	same	5885.245	8565.589	too low
+29	Global Hawk drone	03/2001	5121.0	09/2007	9599.8	4478.8	87.5	63	54	fewer	81.286	177.773	too low
+30	Ground-Based Midcourse Defense			09/2007	37334.2								no price change printed
+31	H-1 helicopter upgrades	10/1996	3444.1	09/2007	8256.7	4812.6	139.7	284	284	same	12.127	29.073	too low
+32	Joint Air-to-Surface Standoff Missile	11/1998	2200.9	08/2007	5670.1	3469.2	157.6	2469	5006	more	0.891	1.133	too low
+33	Joint Cargo Aircraft			08/2007	3783.1				78			48.502	no price change printed
+34	Joint High Speed Vessel			08/2007	1533.0				8			191.625	no price change printed
+35	Joint Land Attack Cruise Missile Defense sensor balloons (JLENS)	08/2005	6330.5	12/2006	6416.8	86.3	1.4	16	16	same	395.655	401.052	close
+36	Joint Strike Fighter	10/2001	202956.7	12/2006	239974.3	37017.6	18.2	2866	2458	fewer	70.815	97.630	too low
+37	Joint Tactical Radio System, airborne, maritime, fixed station												no price change printed
+38	Joint Tactical Radio System, ground mobile radio	06/2002	16545.0	12/2006	15483.7	-1061.3	-6.4	108388	104425	fewer	.153	.148	close
+39	Joint Tactical Radio System, handheld, manpack, small form fit	05/2004	9532.8	08/2007	9703.6	170.8	1.8	329574	329574	same	.029	.029	close
+40	KC-X tanker			08/2007	12572.9				52			241.787	no price change printed
+41	Kinetic Energy Interceptors			09/2007	4038.2								no price change printed
+42	Littoral Combat Ship	05/2004	1304.6	10/2007	5233.2	3928.6	301.1	2	15	more	652.297	348.880	too low
+43	Littoral Combat Ship: anti-submarine modules			08/2007	912.7				16			57.046	no price change printed
+44	Littoral Combat Ship: mine modules			08/2007	976.0				24			40.665	no price change printed
+45	Littoral Combat Ship: surface warfare modules			08/2007	649.1				24			27.047	no price change printed
+46	LHA 6 Amphibious Assault Ship	01/2006	3020.3	08/2007	3192.1	171.8	5.7	1	1	same	3020.258	3192.086	close
+47	Longbow Apache Block III	08/2006	6878.3	12/2006	7471.2	592.9	8.6	602	639	more	11.426	11.692	close
+48	Light Utility Helicopter	06/2006	1617.0	08/2007	1792.8	175.8	10.9	322	322	same	5.022	5.568	too low
+49	Multifunctional Information Distribution System	12/2004	295.1	08/2007	622.6	327.5	111.0	32	433	more	9.223	1.438	too low
+50	Multiple Kill Vehicle			10/2007	3197.6								no price change printed
+51	Multi-Platform Radar Technology Insertion Program	12/2003	1706.1	12/2006	1325.4	-380.7	-22.3						too high
+52	Maritime Prepositioning Force, Mobile Landing Platform			02/2007	2687.1				3			895.700	no price change printed
+53	Reaper drone	08/2004	692.3	08/2007	2234.6	1542.3	222.8	63	81	more	20.978	27.587	too low
+54	Mine Resistant Ambush Protected Vehicle			10/2007	13501.4				9439			1.430	no price change printed
+55	Mobile User Objective System satellites	09/2004	6383.4	08/2007	5991.7	-391.7	-6.1	6	6	same	1063.893	998.609	close
+56	Navstar GPS space and control	02/2002	5904.2	12/2006	7056.7	1152.5	19.5	33	33	same	178.915	213.841	too low
+57	National Polar-orbiting environmental satellites	08/2002	6346.6	08/2007	10709.1	4362.5	68.7	6	4	fewer	1057.758	2677.286	too low
+58	P-8A Multi-mission Maritime Aircraft	05/2004	29473.8	08/2007	28773.6	-700.2	-2.4	115	114	fewer	256.294	252.400	close
+59	PATRIOT/MEADS fire unit	08/2004	18389.7	12/2006	17598.3	-791.4	-4.3	48	48	same	383.119	366.631	close
+60	Space Based Infrared System High	10/1996	4365.2	12/2006	10470.4	6105.2	139.9	5	3	fewer	873.041	3490.125	too low
+61	Small Diameter Bomb, Increment II								12046				no price change printed
+62	Sky Warrior drone	04/2005	964.2	08/2007	1536.7	572.5	59.4	5	12	more	192.836	128.055	too low
+63	Space Radar			08/2007	19400.4				10			1940.041	no price change printed
+64	Space Tracking and Surveillance System			02/2007	6591.2				2				no price change printed
+65	Terminal High Altitude Area Defense			08/2007	15561.4								no price change printed
+66	Transformational Satellite Communications System			08/2007	12035.3				6			2005.888	no price change printed
+67	V-22	04/1986	38080.5	12/2006	54767.3	16686.8	43.8	913	458	fewer	41.709	119.579	too low
+68	VH-71 Presidential Helicopter	02/2006	6415.1					23			278.916		no price change printed
+69	Virginia class submarine	06/1995	57407.3	12/2006	81251.4	23844.1	41.5	30	30	same	1913.578	2708.378	too low
+70	Wideband Global SATCOM satellites	12/2000	1132.5	12/2006	2030.7	898.2	79.3	3	5	more	377.498	406.145	too low
+71	Warfighter Information Network-Tactical, Increment 1			10/2007	3889.0				1677			2.319	no price change printed
+72	Warfighter Information Network-Tactical, Increment 2			10/2007	3528.4				1893			1.864	no price change printed
