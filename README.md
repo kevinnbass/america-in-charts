@@ -506,6 +506,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### The UN wanted $400 million for Haiti, and its fund got $21.9 million
+
+![Haiti's cholera victims asked the UN for a meeting. It refused: the paragraph of the UN report with the lawyer's sentence marked yellow. Below: 56 cents left in the UN's cholera fund for Haiti.](figures/the_un_wanted_400_million_dollars_for_haitis_cholera_and_its_fund_got_21_9_million/CARD.png)
+
+In 2013 the UN's top lawyer refused to meet Haiti's cholera victims, whose claims were "not receivable". In December 2016 the UN apologized for its role and asked for about $400 million; by the end of 2025 its fund had taken in $21.9 million, and 56 cents were left. With it the UN's own register of 871 allegations of sexual abuse and exploitation. Against it: its experts wrote that the outbreak was "not the fault of" any person or group, other aid ran outside the fund, and peacekeeping saves lives by serious studies.
+
+Folder: [figures/the_un_wanted_400_million_dollars_for_haitis_cholera_and_its_fund_got_21_9_million/](figures/the_un_wanted_400_million_dollars_for_haitis_cholera_and_its_fund_got_21_9_million/) · [LIMITS](figures/the_un_wanted_400_million_dollars_for_haitis_cholera_and_its_fund_got_21_9_million/LIMITS.md)
+
 #### 98 countries got American aid in the 1960s. In 2024, 85 of them still did.
 
 ![98 thin rows, 1961 to 2024: 85 run to the right edge, 13 break off, with their names and the last year in the count.](figures/85_of_98_countries_on_american_aid_in_the_1960s_still_got_it_in_2024/CARD.png)

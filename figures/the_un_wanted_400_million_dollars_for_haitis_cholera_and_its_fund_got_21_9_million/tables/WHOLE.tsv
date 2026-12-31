@@ -1,0 +1,874 @@
+row	reported	mission	who	country_in_the_un_table	category	result_un_words	final_action_un_words	criminal_referral	result	jail_by_the_home_country
+1	12/2026	MONUSCO	soldier	Malawi	abuse	Pending (2)	UN Pending (2) | NG Pending (2)	Pending	open	no
+2	11/2026	MONUSCO	police	Togo	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+3	11/2026	MINUSCA	soldier	Morocco	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+4	11/2026	MINUSCA	police	Mauritania	exploitation	Pending (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+5	10/2026	MONUC	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+6	10/2026	MONUC	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+7	10/2026	MONUC	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+8	09/2026	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+9	09/2026	UNMISS	police	Sierra Leone	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+10	09/2026	UNMISS	civilian	N/A	exploitation	Pending (1)	UN Pending (1)	N/A	open	no
+11	09/2026	MONUSCO	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+12	09/2026	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+13	09/2026	MONUSCO	civilian	N/A	exploitation	Pending (1)	UN Pending (1)	N/A	open	no
+14	09/2026	MONUSCO	civilian	N/A	exploitation	Pending (1)	UN Pending (1)	N/A	open	no
+15	08/2026	UNIFIL	soldier	India	abuse	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+16	07/2026	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Pending (1)	N/A	proven	no
+17	07/2026	MINUSCA	soldier	Zambia	abuse	Substantiated (Rape) (1)	UN Pending (1) | NG Pending (1)	Pending	proven	no
+18	06/2026	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Dismissal (1)	N/A	proven	no
+19	06/2026	MINUSCA	soldier	Morocco	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+20	06/2026	MINUSCA	soldier	Cameroon	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+21	05/2026	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+22	05/2026	MINUSCA	soldier	Mauritania	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+23	03/2026	MINUSCA	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Administrative (1)	Pending	proven	no
+24	03/2026	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN None (1)	N/A	proven	no
+25	02/2026	UNMISS	civilian	N/A	abuse	Substantiated (1)	UN Pending (1)	Pending	proven	no
+26	01/2026	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+27	01/2026	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	Pending	open	no
+28	01/2026	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+29	01/2026	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+30	01/2026	UNMIL	soldier	Nigeria	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+31	12/2025	MINUSCA	soldier	Rwanda	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+32	12/2025	UNMISS	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Separation from service (1)	Yes	proven	no
+33	11/2025	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Pending (1)	N/A	proven	no
+34	11/2025	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+35	11/2025	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+36	11/2025	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Pending (1)	Yes	proven	no
+37	11/2025	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+38	11/2025	MINUSCA	soldier	Sri Lanka	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+39	11/2025	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+40	11/2025	UNMISS	police	Burkina Faso	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+41	11/2025	UNMISS	police	Malawi	exploitation	Substantiated (Sexual assault, harassment, abuse of authority and solicitation of a bribe) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+42	10/2025	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+43	09/2025	UNMISS	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Separation from service (1)	Pending	proven	no
+44	09/2025	MINUSCA	soldier	Peru	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+45	09/2025	UNMISS	police	Ghana	exploitation	Pending (additional information from Member State) (1)	UN Repatriation (1) | NG Pending (1)	N/A	open	no
+46	09/2025	MINUSCA	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Separation from service (1)	N/A	proven	no
+47	09/2025	UNISFA	civilian	N/A	abuse	Pending (1)	UN Pending (1)	Pending	open	no
+48	08/2025	MONUSCO	police	Senegal	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+49	07/2025	MONUSCO	soldier	Uruguay	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+50	07/2025	MONUSCO	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+51	06/2025	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+52	06/2025	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+53	06/2025	MONUSCO	soldier	Malawi	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+54	06/2025	MINUSCA	soldier	Togo	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+55	06/2025	MONUSCO	civilian	N/A	exploitation	Pending (1)	UN Pending (1)	N/A	open	no
+56	06/2025	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (4)	UN Pending (4) | NG Pending (4)	N/A	open	no
+57	06/2025	MONUSCO	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+58	06/2025	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+59	06/2025	MONUSCO	police	Burkina Faso	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+60	06/2025	MINUSCA	police	Togo	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+61	05/2025	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Subject resigned (1)	N/A	proven	no
+62	05/2025	MONUC	soldier	Uruguay	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+63	05/2025	MONUSCO	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Separation from service (1)	Yes	proven	no
+64	04/2025	MINUSCA	soldier	Pakistan	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+65	04/2025	MONUSCO	soldier	Guatemala	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+66	03/2025	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	Pending	open	no
+67	03/2025	MINUSCA	soldier	Egypt	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+68	03/2025	UNAMI	civilian	N/A	exploitation	Pending (1)	UN Separation from service (1)	N/A	open	no
+69	03/2025	MINUSCA	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Subject resigned (1)	N/A	proven	no
+70	03/2025	MONUSCO	civilian	N/A	exploitation	Pending (1)	UN Pending (1)	N/A	open	no
+71	03/2025	MINUSCA	soldier	Zambia	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+72	03/2025	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+73	03/2025	MINUSCA	soldier	Cameroon	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+74	03/2025	MONUSCO	soldier	Nepal	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+75	03/2025	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1)	Pending	proven	no
+76	03/2025	MINUSCA	police	Ghana	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+77	03/2025	MINUSCA	soldier	Morocco	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+78	02/2025	MONUSCO	soldier	Uruguay	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+79	02/2025	MINUSCA	soldier	Côte d'Ivoire	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+80	01/2025	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+81	01/2025	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+82	12/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Pending (1)	Pending	proven	no
+83	12/2024	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Not SEA but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+84	12/2024	MINUSCA	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+85	12/2024	MONUSCO	soldier	Mali	exploitation	Substantiated (Substantiated) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+86	12/2024	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+87	12/2024	MINUSCA	soldier	Senegal	exploitation	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+88	12/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Rape) (1) | Substantiated (Transactional sex) (1)	UN Pending (1)	Pending	proven	no
+89	12/2024	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+90	12/2024	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+91	12/2024	UNMIL	soldier	Nigeria	exploitation	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+92	12/2024	UNMISS	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Termination (1)	Pending	proven	no
+93	12/2024	MONUC	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Separation from service (1)	N/A	proven	no
+94	12/2024	UNSOS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Yes	proven	no
+95	12/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Subject resigned (1)	Yes	proven	no
+96	12/2024	MONUSCO	soldier	Uruguay	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+97	12/2024	MONUSCO	soldier	South Africa	abuse	Pending (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+98	11/2024	MINUSCA	soldier	Burundi	exploitation	Pending (additional information from Member State) (4)	UN Pending (3) | NG Pending (3)	N/A	open	no
+99	11/2024	UNMIL	police	Ghana	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	Pending	open	no
+100	11/2024	MONUSCO	soldier	Uruguay	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+101	11/2024	UNMIL	soldier	Nigeria	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+102	10/2024	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+103	10/2024	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2)	N/A	not proven	no
+104	09/2024	MONUSCO	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Pending (1)	Yes	proven	no
+105	09/2024	MONUSCO	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Pending (1)	Yes	proven	no
+106	09/2024	UNAMA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+107	09/2024	MONUSCO	soldier	Niger	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+108	09/2024	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+109	09/2024	MINUSCA	civilian	N/A	exploitation	N/A (0814/24 (allegations of SEA with several adult women, none formally identified) was closed as a duplicate and the matter was merged with the investigation under 1676/24 (same subject, one identified victim), for which an investigation report was issued on 30 July 2025.) (1)	UN Action closed (1)	N/A	n/a	no
+110	09/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Termination (1)	Pending	proven	no
+111	09/2024	MINUSCA	soldier	Zambia	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+112	09/2024	MINUSCA	soldier	Morocco	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+113	09/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Pending (1)	N/A	proven	no
+114	09/2024	MINUSCA	police	Senegal	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+115	09/2024	MONUSCO	soldier	Malawi	exploitation	Substantiated (Substantiated) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+116	09/2024	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+117	09/2024	MINUSCA	civilian	N/A	exploitation	Substantiated (1)	UN Termination (1)	N/A	proven	no
+118	08/2024	UNMIL	soldier	Nigeria	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+119	08/2024	MINUSCA	police	Senegal	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	No	not proven	no
+120	08/2024	MINUSCA	police	Senegal	exploitation	Substantiated (Substantiated) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+121	08/2024	UNIFIL	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Subject resigned (1)	Pending	proven	no
+122	08/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Attempted rape) (1) | Substantiated (Sexual Assault) (1)	UN Dismissal (1)	Yes	proven	no
+123	07/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Dismissal (1)	N/A	proven	no
+124	06/2024	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+125	06/2024	MINUSCA	police	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+126	06/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Administrative (1)	N/A	proven	no
+127	06/2024	UNMISS	civilian	N/A	exploitation	Unsubstantiated (1)	UN Action closed (1)	N/A	not proven	no
+128	06/2024	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+129	06/2024	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+130	06/2024	MINUSCA	soldier	Cameroon	abuse	Pending (additional information from Member State) (7)	UN Pending (7) | NG Pending (7)	N/A	open	no
+131	06/2024	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (5)	UN Pending (5) | NG Pending (5)	N/A	open	no
+132	06/2024	MINUSCA	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+133	06/2024	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+134	06/2024	MONUSCO	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+135	06/2024	MINUSCA	civilian	N/A	abuse	Incomplete (OIOS notes no other avenues of inquiry are available to progress investigation. ) (1)	UN Termination (1)	No	incomplete	no
+136	06/2024	MINUSCA	police	Senegal	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+137	06/2024	MONUC	soldier	Uruguay	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+138	06/2024	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+139	06/2024	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+140	06/2024	MINUSTAH	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+141	05/2024	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+142	05/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Separation from service (1)	Yes	proven	no
+143	05/2024	MINUSCA	soldier	Cameroon	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+144	05/2024	MINUSCA	soldier	Cameroon	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+145	05/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Yes	proven	no
+146	05/2024	UNITAD	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2)	No	not proven	no
+147	05/2024	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Pending (1)	N/A	proven	no
+148	05/2024	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+149	05/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Substantiated) (1)	UN Separation from service (1)	Pending	proven	no
+150	05/2024	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+151	05/2024	MONUSCO	soldier	South Africa	exploitation	Substantiated (Substantiated) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+152	05/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Administrative (1)	N/A	proven	no
+153	04/2024	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1) | NG Suspension from service (1)	N/A	proven	yes
+154	04/2024	MINUSCA	soldier	Sri Lanka	exploitation	Substantiated (Transactional sex) (3)	NG Demotion (3) | UN Repatriation (3)	N/A	proven	no
+155	04/2024	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Not SEA but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+156	04/2024	UNVMC	police	Paraguay	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+157	04/2024	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+158	04/2024	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Pending (1)	Pending	proven	no
+159	03/2024	MONUC	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+160	03/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Administrative (1)	N/A	proven	no
+161	03/2024	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Administrative (1)	N/A	proven	no
+162	03/2024	MONUSCO	police	Madagascar	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+163	03/2024	UNSOS	soldier	Sierra Leone	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+164	03/2024	MONUC	soldier	South Africa	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+165	03/2024	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+166	03/2024	MONUSCO	police	Senegal	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+167	03/2024	MONUC	soldier	Senegal	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+168	03/2024	MONUSCO	soldier	Uruguay	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+169	03/2024	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (2)	NG Pending (2) | UN Pending (2)	N/A	open	no
+170	03/2024	MONUC	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+171	03/2024	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+172	03/2024	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+173	03/2024	MINUSCA	soldier	Pakistan	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+174	03/2024	MINUSCA	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Separation from service (1)	N/A	proven	no
+175	03/2024	MONUC	soldier	South Africa	exploitation	Unsubstantiated (Subject could not be identified) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+176	02/2024	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+177	02/2024	MONUSCO	police	Senegal	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+178	02/2024	MINUSCA	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+179	02/2024	MONUSCO	police	Burkina Faso	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	Pending	open	no
+180	02/2024	MONUC	soldier	Pakistan	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+181	02/2024	MONUSCO	police	Togo	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+182	02/2024	MONUSCO	police	Senegal	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+183	01/2024	MONUSCO	police	Senegal	exploitation	Unsubstantiated (Subject died) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+184	12/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+185	12/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1) | Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | UN Dismissal (1)	N/A	proven	no
+186	12/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Case dismissed (1)	N/A	proven	no
+187	12/2023	MONUSCO	soldier	Morocco	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+188	12/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Subject resigned (1)	N/A	proven	no
+189	12/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Subject resigned (1)	N/A	proven	no
+190	12/2023	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+191	12/2023	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+192	12/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Case dismissed (1)	N/A	proven	no
+193	12/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1) | Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1) | UN Pending (1) | NG Pending (1) | NG Suspension from service (1)	N/A	proven	no
+194	12/2023	MINUSCA	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+195	12/2023	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Jail (1) | NG Administrative (1)	N/A	proven	yes
+196	12/2023	MONUSCO	police	Senegal	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+197	12/2023	MINUSCA	police	Cameroon	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+198	12/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+199	12/2023	MONUSCO	police	Guinea	exploitation	Substantiated (Transactional sex) (1)	UN Action closed (1) | NG Action closed (1)	N/A	proven	no
+200	12/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+201	12/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+202	12/2023	MONUC	soldier	Nepal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+203	12/2023	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+204	12/2023	MONUC	police	Niger	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+205	12/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+206	12/2023	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1) | NG Host state action (1)	Yes	proven	no
+207	12/2023	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+208	12/2023	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+209	12/2023	MONUC	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+210	12/2023	MONUSCO	soldier	Uruguay	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+211	12/2023	MINUSCA	soldier	Mauritania	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+212	11/2023	MINUSCA	soldier	Senegal	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+213	11/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+214	11/2023	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+215	11/2023	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+216	11/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+217	11/2023	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+218	11/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+219	11/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+220	11/2023	MONUC	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+221	10/2023	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+222	10/2023	UNMISS	police	Nigeria	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+223	10/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Subject resigned (1)	N/A	proven	no
+224	10/2023	MONUSCO	soldier	South Africa	exploitation	Pending (8)	UN Pending (8) | NG Pending (8)	N/A	open	no
+225	09/2023	MONUSCO	soldier	Egypt	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+226	09/2023	MINUSCA	soldier	United Republic of Tanzania	abuse	Unsubstantiated (Insufficient evidence) (2) | Substantiated (Exploitative relationship) (2) | Unsubstantiated (The victim refused cooperation in investigation.) (1)	UN Action closed (3) | UN Repatriation (2) | NG Action closed (3) | NG Suspension from service (1) | NG Administrative (1)	N/A	proven	no
+227	09/2023	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	N/A	not proven	no
+228	09/2023	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (1)	UN Action closed (1)	N/A	not proven	no
+229	09/2023	UNMISS	police	Uganda	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+230	09/2023	MONUSCO	civilian	N/A	abuse	Substantiated (Rape) (2)	UN Pending (1)	Yes	proven	no
+231	09/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+232	09/2023	MINUSCA	soldier	Senegal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+233	09/2023	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+234	09/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (4)	UN Pending (4) | NG Pending (4)	N/A	open	no
+235	09/2023	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+236	09/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+237	08/2023	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Unsubstantiated) (1)	UN Action closed (1)	N/A	not proven	no
+238	08/2023	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+239	07/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Pending (1)	N/A	proven	no
+240	06/2023	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+241	06/2023	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+242	06/2023	MINUSCA	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (SEA - Unsub. Other mis - Sub | ) (6) | Unsubstantiated (Insufficient evidence) (3) | Unsubstantiated (SEA - Unsub. Other mis - Sub) (2)	UN Action closed (11) | NG Action closed (11)	N/A	not proven	no
+243	06/2023	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN None (1)	N/A	not proven	no
+244	06/2023	UNITAMS	civilian	N/A	exploitation	Substantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	proven	no
+245	06/2023	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+246	06/2023	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+247	06/2023	MONUSCO	soldier	South Africa	exploitation	N/A (1)	UN Action closed (1) | NG Action closed (1)	N/A	n/a	no
+248	06/2023	MONUSCO	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Jail (1)	N/A	proven	yes
+249	06/2023	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	No	not proven	no
+250	06/2023	MINUSTAH	police	Senegal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+251	06/2023	MONUSCO	soldier	Morocco	abuse	Substantiated (Transactional sex) (1) | Substantiated (1)	UN Repatriation (2) | NG None (1) | NG Jail (1)	N/A	proven	yes
+252	06/2023	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1)	Pending	proven	no
+253	06/2023	MONUSCO	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+254	05/2023	MONUC	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+255	05/2023	MONUSCO	soldier	Guatemala	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+256	05/2023	MONUSCO	soldier	Nepal	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+257	05/2023	MONUSCO	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+258	05/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+259	05/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+260	05/2023	MONUSCO	soldier	Malawi	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+261	05/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+262	05/2023	MONUC	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+263	05/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+264	05/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+265	04/2023	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Action closed (1) | NG Action closed (1)	N/A	proven	no
+266	04/2023	MONUSCO	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+267	04/2023	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Subject resigned (1)	N/A	proven	no
+268	04/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (12)	UN Pending (12) | NG Pending (12)	N/A	open	no
+269	03/2023	MONUSCO	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+270	03/2023	MONUSCO	soldier	United Republic of Tanzania	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+271	03/2023	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+272	03/2023	MINUSCA	soldier	Burundi	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+273	03/2023	UNIFIL	soldier	Italy	exploitation	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+274	03/2023	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+275	03/2023	MONUSCO	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (2) | Substantiated (Exploitative relationship) (1)	UN Action closed (2) | UN Repatriation (1) | NG Action closed (2) | NG Jail (1)	N/A	proven	yes
+276	03/2023	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+277	03/2023	MINUSCA	soldier	Morocco	abuse	Pending (additional information from Member State) (4)	UN Pending (4) | NG Pending (4)	N/A	open	no
+278	02/2023	UNAMI	civilian	N/A	exploitation	Unsubstantiated (matter closed following UN review on 15 August 2025) (1)	UN Action closed (1)	N/A	not proven	no
+279	02/2023	MONUSCO	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+280	02/2023	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+281	01/2023	MINUSCA	soldier	Peru	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+282	01/2023	UNMISS	soldier	Norway	exploitation	Substantiated (Exploitative relationship) (1) | Substantiated (Transactional sex) (1)	UN Repatriation (2) | NG Financial sanction (2)	N/A	proven	no
+283	12/2022	MONUSCO	soldier	Ghana	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+284	12/2022	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+285	12/2022	MONUSCO	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+286	12/2022	MONUSCO	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+287	12/2022	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Jail (1) | NG Financial sanction (1) | NG Administrative (1)	N/A	proven	yes
+288	12/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+289	12/2022	MINUSMA	police	Chad	abuse	Substantiated (Sexual assault) (1) | Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+290	12/2022	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	N/A	not proven	no
+291	12/2022	MONUSCO	soldier	Bolivia	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Forcible retirement (1)	N/A	proven	no
+292	12/2022	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+293	12/2022	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	NG Jail (1) | UN Repatriation (1)	N/A	proven	yes
+294	12/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+295	12/2022	MONUSCO	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+296	12/2022	MONUSCO	soldier	Niger	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+297	12/2022	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (7)	UN Action closed (7) | NG Action closed (7)	N/A	not proven	no
+298	12/2022	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Yes	proven	no
+299	12/2022	MONUSCO	soldier	Paraguay	abuse	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+300	12/2022	MONUC	soldier	Nepal	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+301	12/2022	MONUSCO	soldier	Unknown	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+302	12/2022	MONUSCO	soldier	Zambia	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+303	12/2022	MONUSCO	soldier	Ghana	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+304	12/2022	UNMISS	soldier	Ghana	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+305	12/2022	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+306	12/2022	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Not SEA but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+307	12/2022	UNMISS	soldier	Ghana	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+308	11/2022	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+309	11/2022	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+310	10/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+311	09/2022	MONUSCO	police	Unknown	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+312	09/2022	MONUSCO	soldier	Unknown	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (8)	UN Action closed (8) | NG Action closed (8)	N/A	not proven	no
+313	09/2022	MONUSCO	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+314	09/2022	MONUSCO	soldier	South Africa	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+315	09/2022	MINUSCA	soldier	Rwanda	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+316	09/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+317	09/2022	MONUSCO	soldier	South Africa	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+318	09/2022	MONUSCO	soldier	South Africa	exploitation	Substantiated (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+319	09/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+320	09/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+321	09/2022	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+322	09/2022	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient information) (5) | Pending (additional information from Member State) (3) | Substantiated (Rape) (2)	UN Repatriation (2) | NG Pending (5) | UN Action closed (5) | UN Pending (3) | NG Action closed (5)	N/A	proven	no
+323	08/2022	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Pending	proven	no
+324	08/2022	MONUSCO	soldier	Malawi	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+325	08/2022	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+326	08/2022	MINUSCA	soldier	Morocco	exploitation	Unsubstantiated (No evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+327	08/2022	MINUSCA	police	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Jail (1)	N/A	proven	yes
+328	08/2022	MINUSCA	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Subject resigned (1)	N/A	proven	no
+329	08/2022	MINUSCA	police	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Suspension from service (1) | NG Jail (1)	N/A	proven	yes
+330	08/2022	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Demotion (1)	N/A	proven	no
+331	08/2022	MINUSCA	soldier	Mauritania	exploitation	Pending (additional information from Member State) (4)	UN Pending (4) | NG Pending (4)	N/A	open	no
+332	08/2022	MINUSCA	soldier	Burundi	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+333	08/2022	MINUSCA	soldier	Burundi	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+334	07/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+335	07/2022	MONUC	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+336	07/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+337	06/2022	MONUSCO	soldier	Ukraine	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+338	06/2022	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (27) | Substantiated (Exploitative relationship) (3) | Substantiated (Rape) (2)	UN Pending (27) | UN Repatriation (4) | NG Pending (28)	N/A	proven	no
+339	06/2022	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+340	06/2022	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+341	06/2022	MONUSCO	soldier	Pakistan	abuse	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+342	06/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+343	06/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	NG Pending (1) | UN Pending (1)	N/A	open	no
+344	06/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+345	06/2022	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+346	06/2022	MONUSCO	soldier	South Africa	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+347	06/2022	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Demotion (1)	N/A	proven	no
+348	06/2022	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+349	06/2022	MONUSCO	soldier	Malawi	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+350	05/2022	UNIFIL	soldier	India	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+351	05/2022	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+352	04/2022	MINUSCA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1)	Yes	proven	no
+353	04/2022	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+354	04/2022	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated as per OIOS Report) (1)	UN Administrative (1)	No	proven	no
+355	03/2022	MONUSCO	civilian	N/A	exploitation	Substantiated (Substantiated) (1)	UN Subject resigned (1)	N/A	proven	no
+356	02/2022	MONUSCO	soldier	Uruguay	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+357	02/2022	MINUSCA	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (2) | Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Demotion (1) | UN Action closed (2) | NG Action closed (2)	N/A	proven	no
+358	02/2022	UNAMA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Case dismissed (1)	No	proven	no
+359	02/2022	MINUSTAH	police	Guinea	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	Yes	proven	no
+360	01/2022	MONUSCO	soldier	India	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+361	01/2022	MINUSMA	soldier	United States of America	exploitation	Substantiated (Sexual abuse) (1)	UN Repatriation (1) | NG Financial sanction (1) | NG Administrative (1)	N/A	proven	no
+362	12/2021	MINUSCA	police	Congo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+363	12/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (11)	UN Pending (11) | NG Pending (11)	N/A	open	no
+364	12/2021	MONUC	soldier	India	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+365	12/2021	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	No	not proven	no
+366	12/2021	MONUSCO	soldier	Peru	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+367	12/2021	MONUSCO	soldier	India	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+368	12/2021	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (6) | Substantiated (Rape) (3) | Substantiated (Transactional sex) (1)	UN Pending (6) | NG Pending (10) | UN Repatriation (4)	N/A	proven	no
+369	12/2021	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (13)	UN Pending (11) | NG Pending (11)	N/A	open	no
+370	12/2021	MINUSCA	soldier	Mauritania	exploitation	Pending (9)	UN Pending (9) | NG Pending (9)	N/A	open	no
+371	12/2021	MINUSCA	soldier	Cambodia	exploitation	Pending (additional information from Member State) (4)	UN Pending (4) | NG Pending (4)	N/A	open	no
+372	12/2021	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (5)	UN Action closed (3) | NG Action closed (3)	Pending	not proven	no
+373	12/2021	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+374	12/2021	MINUSCA	soldier	Egypt	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (2) | NG Suspension from service (2)	N/A	proven	no
+375	12/2021	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1) | Substantiated (Exploitative relationship) (1)	UN Repatriation (2) | NG Jail (2)	N/A	proven	yes
+376	12/2021	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+377	12/2021	MINUSCA	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+378	11/2021	MONUSCO	soldier	South Africa	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (1) | NG Jail (1) | NG Financial sanction (1) | NG Suspension from service (1)	N/A	proven	yes
+379	11/2021	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+380	11/2021	MINUSCA	soldier	Cameroon	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+381	11/2021	MONUSCO	soldier	South Africa	abuse	Substantiated (Rape) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+382	11/2021	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+383	11/2021	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+384	10/2021	MONUSCO	police	Burkina Faso	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+385	10/2021	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Other misconduct) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+386	09/2021	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence ) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+387	09/2021	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+388	09/2021	MINUSCA	soldier	Peru	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	Yes	proven	no
+389	09/2021	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+390	09/2021	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (63)	UN Pending (63) | NG Pending (63)	N/A	open	no
+391	08/2021	MONUSCO	police	Burkina Faso	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+392	08/2021	MINUSCA	soldier	Cameroon	abuse	N/A (Case duplicated) (1)	UN Action closed (1) | NG Action closed (1)	N/A	n/a	no
+393	08/2021	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+394	08/2021	MINUSCA	soldier	Egypt	abuse	Substantiated (Sexual Assault) (2) | Substantiated (Soliciting transactional sex) (2) | Substantiated (Substantiated) (1)	UN Repatriation (3) | NG Administrative (3)	N/A	proven	no
+395	07/2021	MONUSCO	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Dismissal (1)	Pending	proven	no
+396	07/2021	MONUSCO	soldier	Nepal	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+397	07/2021	MINUSCA	soldier	Egypt	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+398	06/2021	MINUSMA	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Termination (1)	N/A	proven	no
+399	06/2021	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Subject resigned (1)	N/A	proven	no
+400	06/2021	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	No	not proven	no
+401	06/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+402	06/2021	MINUSCA	soldier	Gabon	exploitation	N/A (1)	UN Action closed (1) | NG Action closed (1)	N/A	n/a	no
+403	06/2021	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+404	06/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+405	06/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+406	06/2021	MINUSTAH	civilian	N/A	exploitation	Incomplete (Subject resigned before the investigation could be completed) (1)	UN Subject resigned (1)	N/A	incomplete	no
+407	06/2021	MINUSCA	soldier	Burundi	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+408	06/2021	MONUSCO	soldier	Nepal	abuse	Substantiated (Sexual assualt) (1)	UN Repatriation (1) | NG Dismissal (1) | NG Pending (1)	N/A	proven	no
+409	06/2021	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+410	06/2021	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+411	05/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+412	05/2021	MINUSCA	soldier	Burundi	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+413	05/2021	MONUSCO	soldier	Nepal	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+414	05/2021	MONUSCO	soldier	Nepal	abuse	Unsubstantiated (Subject could not be identified) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+415	05/2021	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Separation from service (1)	No	proven	no
+416	04/2021	MINUSMA	civilian	N/A	abuse	Substantiated (Attempted Rape) (1) | Substantiated (Rape) (1)	UN Dismissal (1)	Pending	proven	no
+417	04/2021	MINUSCA	soldier	Burundi	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+418	04/2021	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+419	04/2021	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1)	N/A	not proven	no
+420	04/2021	MONUSCO	soldier	Malawi	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+421	04/2021	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+422	03/2021	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Termination (1)	N/A	proven	no
+423	03/2021	MONUSCO	soldier	Morocco	exploitation	Substantiated (Substantiated by MS) (1) | Pending (additional information from Member State) (3)	UN Pending (3) | UN Repatriation (1) | NG Pending (3) | NG Jail (1)	N/A	proven	yes
+424	03/2021	MINUSCA	police	Senegal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+425	03/2021	MINUSCA	soldier	Senegal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+426	03/2021	MINUSCA	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+427	03/2021	MINUSCA	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+428	03/2021	MONUSCO	soldier	Uruguay	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+429	03/2021	MONUSCO	soldier	Benin	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+430	03/2021	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+431	03/2021	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+432	03/2021	MINUSCA	police	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+433	02/2021	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Separation from service (1)	N/A	proven	no
+434	01/2021	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+435	01/2021	MINUSTAH	police	Côte d'Ivoire	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+436	01/2021	UNVMC	soldier	Bolivia	exploitation	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG Forcible retirement (1) | NG Administrative (1)	N/A	proven	no
+437	12/2020	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+438	12/2020	MINUSCA	police	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Financial sanction (1)	N/A	proven	yes
+439	12/2020	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Dismissal (1)	N/A	proven	no
+440	12/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1) | Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1) | UN Pending (1) | NG Pending (1)	N/A	open	no
+441	12/2020	MONUSCO	police	Senegal	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	Yes	proven	no
+442	12/2020	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+443	12/2020	MONUSCO	soldier	United Republic of Tanzania	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+444	12/2020	MONUSCO	soldier	Morocco	abuse	Substantiated (Sexual assault) (1) | Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+445	12/2020	MONUSCO	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+446	12/2020	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Not sexual exploitation) (1)	UN Action closed (1)	N/A	not proven	no
+447	12/2020	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+448	12/2020	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	NG Action closed (1) | UN Action closed (1)	N/A	not proven	no
+449	11/2020	MONUSCO	soldier	Benin	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+450	11/2020	UNISFA	soldier	Ethiopia	exploitation	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+451	11/2020	MONUSCO	soldier	Senegal	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+452	11/2020	MONUSCO	soldier	Uruguay	abuse	Unsubstantiated (Insufficient evidence ) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+453	10/2020	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+454	10/2020	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+455	10/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+456	10/2020	MONUSCO	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+457	10/2020	MINUSCA	soldier	Benin	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+458	10/2020	MINUSMA	police	Togo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+459	09/2020	UNMISS	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+460	09/2020	MINUSCA	soldier	Morocco	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+461	09/2020	MINUSCA	civilian	N/A	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1)	No	not proven	no
+462	08/2020	MINUSTAH	soldier	Philippines	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+463	08/2020	MINUSMA	police	Tunisia	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+464	08/2020	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+465	08/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+466	07/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+467	07/2020	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+468	07/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+469	07/2020	UNIFIL	soldier	Italy	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+470	07/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+471	07/2020	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+472	07/2020	MONUSCO	police	Guinea	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+473	06/2020	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+474	06/2020	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Separation from service (1)	Pending	proven	no
+475	06/2020	MONUSCO	civilian	N/A	abuse	Substantiated (Rape; Attempted rape) (1)	UN Dismissal (1)	Pending	proven	no
+476	06/2020	UNTSO	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+477	06/2020	MINUSCA	soldier	Egypt	exploitation	Unsubstantiated (Unsubstantiated) (1)	UN None (1) | NG None (1)	N/A	not proven	no
+478	06/2020	UNTSO	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+479	06/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+480	05/2020	UNMISS	civilian	N/A	exploitation	Substantiated (Sexual exploitation) (1)	UN Dismissal (1)	N/A	proven	no
+481	05/2020	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1) | NG Financial sanction (1)	N/A	proven	yes
+482	05/2020	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	NG Host state action (1) | NG Financial sanction (1)	Yes	proven	no
+483	05/2020	MINUSCA	soldier	Gabon	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+484	04/2020	UNMISS	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation and abuse but assault) (1)	UN Action closed (1)	N/A	not proven	no
+485	04/2020	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+486	04/2020	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+487	03/2020	MINUSCA	soldier	Mauritania	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+488	03/2020	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+489	03/2020	MONUSCO	soldier	Benin	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+490	03/2020	MINUSCA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Termination (1)	Pending	proven	no
+491	03/2020	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Dismissal (1)	N/A	proven	no
+492	03/2020	UNMISS	police	El Salvador	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Repatriation (1) | NG Action closed (1)	N/A	not proven	no
+493	03/2020	UNAMA	civilian	N/A	abuse	Substantiated (Attempted rape) (1)	UN Separation from service (1)	Pending	proven	no
+494	02/2020	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+495	02/2020	UNAMID	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+496	02/2020	MINUSTAH	police	Senegal	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+497	02/2020	MONUSCO	soldier	Guatemala	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+498	02/2020	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+499	01/2020	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+500	01/2020	UNAMID	civilian	N/A	abuse	Substantiated (1)	UN Separation from service (1)	Pending	proven	no
+501	01/2020	MINUSCA	soldier	Mauritania	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+502	12/2019	MINUSCA	police	Benin	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+503	12/2019	MONUSCO	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Dismissal (1)	Pending	proven	no
+504	12/2019	MINUSCA	police	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+505	12/2019	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+506	12/2019	MINUSCA	soldier	Morocco	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+507	12/2019	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (12) | Substantiated (Transactional sex) (5)	UN Repatriation (5) | UN Pending (12) | NG Pending (17)	N/A	proven	no
+508	12/2019	MINUSCA	police	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1) | NG Suspension from service (1)	N/A	proven	yes
+509	12/2019	UNMISS	police	Uganda	exploitation	Unsubstantiated (Insufficient evidence, but interfering with investigation | ) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+510	12/2019	MINUSCA	soldier	Gabon	exploitation	Substantiated (Exploitative relationship) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+511	12/2019	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+512	12/2019	UNMISS	civilian	N/A	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1)	UN Action closed (1)	N/A	not proven	no
+513	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+514	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+515	10/2019	MONUSCO	soldier	Indonesia	abuse	Unsubstantiated (No evidence) (3)	NG Action closed (3) | UN Action closed (3)	N/A	not proven	no
+516	10/2019	MINUSCA	soldier	Cameroon	exploitation	Unsubstantiated (Non-UN forces involved) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+517	10/2019	MONUSCO	soldier	South Africa	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+518	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1) | NG Pending (1)	N/A	proven	yes
+519	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+520	10/2019	MINUSMA	soldier	Cameroon	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Repatriation (1) | NG Action closed (1)	N/A	not proven	no
+521	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+522	10/2019	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1) | Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1) | UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+523	10/2019	MINUSCA	soldier	Cameroon	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+524	10/2019	OSES	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Action closed (1)	N/A	proven	no
+525	10/2019	MINUSTAH	soldier	Uruguay	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+526	10/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+527	09/2019	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+528	09/2019	UNMISS	civilian	N/A	exploitation	Substantiated (Sexual assault) (2)	UN Separation from service (1)	Pending	proven	no
+529	09/2019	MINUSCA	civilian	N/A	abuse	Substantiated (Solicitation of transactional sex) (1)	UN Separation from service (1)	Yes	proven	no
+530	09/2019	MINUSCA	soldier	Cameroon	abuse	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+531	09/2019	UNMIL	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (2)	UN Action closed (2)	No	not proven	no
+532	09/2019	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+533	09/2019	MONUSCO	soldier	Peru	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+534	09/2019	MINUSCA	soldier	Mauritania	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+535	09/2019	MINUSCA	police	Mauritania	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+536	09/2019	UNVMC	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2)	N/A	not proven	no
+537	09/2019	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1)	N/A	not proven	no
+538	08/2019	MINUSCA	soldier	Congo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+539	08/2019	UNIFIL	soldier	Brazil	abuse	Substantiated (Rape of adult) (1) | Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1) | NG Jail (1)	N/A	proven	yes
+540	08/2019	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+541	08/2019	MINUSCA	soldier	Congo	exploitation	Pending (additional information from Member State) (8) | Substantiated (Exploitative relationship) (1)	NG Pending (9) | UN Pending (8) | UN Repatriation (1)	N/A	proven	no
+542	07/2019	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Termination (1)	N/A	proven	no
+543	07/2019	MINUSCA	civilian	N/A	exploitation	Substantiated (Solicitation of transactional sex) (1)	UN Termination (1)	N/A	proven	no
+544	07/2019	MONUSCO	soldier	Morocco	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1) | NG Dismissal (1)	N/A	proven	yes
+545	07/2019	UNAMID	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Dismissal (1)	No	proven	no
+546	07/2019	MONUSCO	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	No	proven	yes
+547	07/2019	MINUSCA	soldier	Gabon	abuse	Substantiated (Rape) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+548	07/2019	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Action closed (1) | NG Action closed (1)	N/A	proven	no
+549	07/2019	MINUSCA	soldier	Gabon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+550	06/2019	UNIOGBIS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+551	06/2019	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+552	06/2019	UNMISS	soldier	Nigeria	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Demotion (1) | NG Financial sanction (1)	N/A	proven	yes
+553	06/2019	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+554	05/2019	MINUSMA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Termination (1)	No	proven	no
+555	05/2019	MINUSCA	soldier	Senegal	exploitation	Unsubstantiated (Insufficient evidence, victim refused to cooperate) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+556	05/2019	MINUSCA	soldier	Congo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+557	05/2019	UNMISS	soldier	Ghana	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Case dismissed (1)	N/A	proven	no
+558	05/2019	MONUSCO	soldier	Morocco	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1) | NG Administrative (1)	N/A	proven	yes
+559	04/2019	MINUSMA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Termination (1)	Yes	proven	no
+560	04/2019	MONUSCO	civilian	N/A	exploitation	Substantiated (Solicitation of transactional sex) (1)	UN Dismissal (1)	N/A	proven	no
+561	04/2019	MINUSCA	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Termination (1)	No	proven	no
+562	04/2019	MINUSCA	soldier	Burundi	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+563	03/2019	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (1)	UN Repatriation (1) | NG Pending (1)	N/A	open	no
+564	03/2019	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (No evidence) (3)	UN Action closed (3) | NG Action closed (3)	N/A	not proven	no
+565	03/2019	MINUSCA	police	Congo	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+566	03/2019	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+567	03/2019	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+568	03/2019	MINUSMA	civilian	N/A	exploitation	Unsubstantiated (insufficient evidence, fraternisation) (1)	UN Action closed (1)	N/A	not proven	no
+569	02/2019	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+570	02/2019	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+571	02/2019	MONUSCO	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Termination (1)	N/A	proven	no
+572	01/2019	MINUSCA	soldier	Cameroon	abuse	Pending (5) | Substantiated (Exploitative relationship) (1)	UN Pending (5) | UN Repatriation (1) | NG Pending (5) | NG Jail (1)	N/A	proven	yes
+573	01/2019	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+574	01/2019	MINUSCA	soldier	Cameroon	abuse	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (4) | NG Action closed (4)	N/A	not proven	no
+575	01/2019	UNAMID	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	N/A	not proven	no
+576	01/2019	MINUSCA	soldier	Serbia	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+577	01/2019	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+578	01/2019	UNIOGBIS	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Separation from service (1)	N/A	proven	no
+579	01/2019	UNIOGBIS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+580	01/2019	UNIOGBIS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (1)	No	not proven	no
+581	01/2019	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Subject resigned (1)	N/A	proven	no
+582	12/2018	UNMISS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+583	11/2018	MONUSCO	soldier	Romania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+584	11/2018	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Not sexual exploitation and abuse but interference with investigation) (1)	UN Administrative (1)	N/A	not proven	no
+585	11/2018	MINUSCA	soldier	Cameroon	abuse	Unsubstantiated (lack of evidence) (5)	UN Action closed (5) | NG Action closed (5)	N/A	not proven	no
+586	11/2018	UNMISS	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Case dismissed (1)	N/A	proven	no
+587	10/2018	UNRSCE	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	No	proven	no
+588	10/2018	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient information) (2)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+589	10/2018	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+590	10/2018	MINUSCA	soldier	Mauritania	abuse	Substantiated (Exploitative relationship) (8) | Substantiated (Rape) (2)	UN Repatriation (10) | NG Jail (10) | NG Dismissal (3) | NG Administrative (7)	N/A	proven	yes
+591	10/2018	MINUSCA	soldier	Cameroon	abuse	Unsubstantiated (lack of evidence) (6)	UN Action closed (6) | NG Action closed (6)	N/A	not proven	no
+592	10/2018	MONUSCO	civilian	N/A	abuse	Substantiated (Solicitation of transactional sex) (1)	UN Administrative (1)	Pending	proven	no
+593	10/2018	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (2) | Unsubstantiated (Insufficient evidence) (2)	UN Repatriation (2) | UN Action closed (2) | NG Jail (2) | NG Action closed (2)	N/A	proven	yes
+594	10/2018	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Not sexual exploitation) (1)	UN Case dismissed (1)	N/A	not proven	no
+595	09/2018	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Suspension from service (1) | NG Administrative (1) | NG Financial sanction (1)	N/A	proven	yes
+596	09/2018	MINUSCA	soldier	Niger	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+597	09/2018	MINUSCA	soldier	Congo	abuse	Unsubstantiated (No exploitative relationship) (2) | Substantiated (Transactional sex) (36) | Unsubstantiated (Unsubstantiated) (6) | Pending (3) | Incomplete (Subject died) (1)	UN Pending (45) | NG Pending (45) | UN Case dismissed (1) | NG Case dismissed (1) | UN Action closed (2) | NG Action closed (2)	N/A	proven	no
+598	09/2018	MINUSCA	soldier	Cameroon	abuse	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Administrative (1)	N/A	proven	yes
+599	09/2018	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+600	08/2018	MONUSCO	soldier	Pakistan	exploitation	Unsubstantiated (Absence of sufficient circumstantial/ documentary evidence and witnesses) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+601	07/2018	MINUSCA	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+602	06/2018	UNMIL	soldier	Namibia	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+603	06/2018	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+604	06/2018	MINUSCA	soldier	Morocco	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Dismissal (1)	N/A	proven	yes
+605	06/2018	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (13) | Substantiated (Exploitative relationship) (1)	UN Pending (13) | UN Repatriation (1) | NG Pending (14)	N/A	proven	no
+606	06/2018	MONUSCO	soldier	United Republic of Tanzania	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+607	06/2018	MINUSCA	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+608	06/2018	MONUSCO	soldier	Malawi	exploitation	Pending (additional information from Member State) (Insufficient evidence) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+609	06/2018	MINUSCA	soldier	Burundi	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+610	05/2018	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	Pending	not proven	no
+611	05/2018	MINUSMA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1)	Yes	proven	no
+612	05/2018	MONUSCO	police	Guinea	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+613	05/2018	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+614	05/2018	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient information) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+615	05/2018	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+616	05/2018	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+617	05/2018	MONUSCO	soldier	Malawi	exploitation	Unsubstantiated (Matter reported in 2014 and addressed) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+618	04/2018	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative sexual relations) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+619	04/2018	MONUSCO	soldier	South Africa	abuse	Substantiated (Sexual abuse) (1)	UN Repatriation (1) | NG Case dismissed (1)	Yes	proven	no
+620	04/2018	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+621	04/2018	UNMISS	soldier	Nepal	abuse	Unsubstantiated (Insufficient evidence) (1) | Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+622	04/2018	MINUSCA	soldier	Niger	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+623	03/2018	MINUSCA	soldier	Burundi	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+624	03/2018	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (5)	UN Action closed (5) | NG Action closed (5)	N/A	not proven	no
+625	03/2018	UNMIL	soldier	Nigeria	exploitation	Pending (additional information from Member State) (2) | Substantiated (Rape) (1) | Substantiated (Exploitative relationship) (1)	UN Repatriation (2) | UN Pending (2) | NG Demotion (1) | NG Pending (2) | NG Jail (1)	N/A	proven	yes
+626	03/2018	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (2) | Substantiated (Exploitative relationship) (1)	UN Repatriation (3) | NG Jail (3)	N/A	proven	yes
+627	03/2018	UNMISS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Termination (1)	No	proven	no
+628	03/2018	UNMIL	police	Gambia	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+629	02/2018	MINUSTAH	police	Benin	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Action closed (1)	N/A	proven	no
+630	02/2018	MINUSMA	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Separation from service (1)	N/A	proven	no
+631	02/2018	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+632	02/2018	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+633	02/2018	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+634	02/2018	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Not SEA but other misconduct) (1) | Incomplete (Incomplete) (2)	UN Action closed (1) | UN Subject resigned (1) | UN Repatriation (1) | NG Financial sanction (1)	N/A	not proven	no
+635	02/2018	UNMISS	police	Ghana	exploitation	Substantiated (Transactional sex) (8) | Unsubstantiated (Insufficient evidence) (4)	UN Repatriation (8) | UN Action closed (4) | NG Case dismissed (8) | NG Action closed (4)	N/A	proven	no
+636	01/2018	UNMIL	soldier	Ethiopia	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+637	01/2018	MINUSMA	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Separation from service (1)	Yes	proven	no
+638	12/2017	MINUSCA	police	Burundi	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	Pending	proven	no
+639	12/2017	MONUSCO	police	Senegal	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+640	12/2017	MINUSCA	soldier	Mauritania	abuse	Substantiated (Exploitative relationship) (2) | Substantiated (Rape) (1)	UN Repatriation (3) | NG Dismissal (3) | NG Jail (3)	N/A	proven	yes
+641	11/2017	MONUSCO	soldier	United Republic of Tanzania	abuse	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (4) | NG Action closed (4)	N/A	not proven	no
+642	11/2017	UNSOS	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	N/A	not proven	no
+643	11/2017	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+644	11/2017	UNAMID	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Yes	proven	no
+645	11/2017	MONUSCO	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Yes	proven	no
+646	10/2017	MINUSCA	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (3)	UN Action closed (3) | NG Action closed (3)	N/A	not proven	no
+647	10/2017	MINUSCA	police	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+648	10/2017	UNDOF	soldier	Fiji	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Jail (1) | NG Dismissal (1)	N/A	proven	yes
+649	10/2017	MINUSCA	soldier	Burundi	exploitation	Substantiated (Solicitation of transactional sex) (2)	UN Repatriation (2) | NG Dismissal (2)	N/A	proven	no
+650	10/2017	MINUSCA	soldier	Mauritania	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+651	10/2017	MONUSCO	police	Nigeria	exploitation	Substantiated (Exploitative sexual relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+652	10/2017	MINUSMA	civilian	N/A	exploitation	Substantiated (Solicitation of transactional sex) (1)	UN Separation from service (1)	N/A	proven	no
+653	10/2017	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (4) | NG Action closed (4)	N/A	not proven	no
+654	09/2017	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+655	09/2017	MONUSCO	soldier	Ghana	abuse	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+656	09/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+657	08/2017	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+658	08/2017	MINUSMA	soldier	Chad	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+659	08/2017	UNMISS	civilian	N/A	abuse	N/A (1)	UN UN referral to host state (1)	Yes	n/a	no
+660	08/2017	MINUSCA	soldier	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1) | NG Pending (1)	N/A	proven	yes
+661	07/2017	MONUSCO	police	Guinea	exploitation	Substantiated (Attempted transactional sex) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+662	07/2017	UNMIL	soldier	Ghana	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+663	07/2017	UNMIL	soldier	Philippines	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+664	07/2017	UNMIL	soldier	Pakistan	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+665	07/2017	MINUSTAH	police	Bangladesh	exploitation	Substantiated (Transactional sex) (2)	UN Repatriation (2) | NG Dismissal (2) | NG Jail (1)	N/A	proven	yes
+666	06/2017	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+667	06/2017	MINUSTAH	police	Bangladesh	abuse	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG Demotion (1) | NG Jail (1) | NG Dismissal (1)	Pending	proven	yes
+668	06/2017	UNMISS	soldier	Ethiopia	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+669	06/2017	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+670	06/2017	MINUSCA	soldier	Congo	exploitation	Unsubstantiated (non-exploitative relationship) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+671	05/2017	MONUSCO	soldier	Romania	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+672	05/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Demotion (1)	N/A	proven	no
+673	05/2017	UNMIL	soldier	Nigeria	exploitation	Pending (additional information from Member State) (5) | Unsubstantiated (Subject could not be identified) (6) | Substantiated (Exploitative relationship) (39) | Pending (10) | Unsubstantiated (Case withdrawn) (5) | Unsubstantiated (No sexual exploitation and abuse but fraternization) (1) | Incomplete (Subject died) (2) | Unsubstantiated (No evidence) (2)	UN Repatriation (40) | UN Action closed (15) | UN Pending (15) | NG Demotion (36) | NG Dismissal (2) | NG Action closed (12) | NG Pending (15) | NG Administrative (1) | NG Jail (2) | NG Case dismissed (3)	N/A	proven	yes
+674	05/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Action closed (1) | NG Action closed (1)	N/A	proven	no
+675	05/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Case dismissed (1)	N/A	proven	no
+676	05/2017	MINUSTAH	police	Benin	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+677	05/2017	UNVMC	soldier	Paraguay	abuse	Substantiated (Sexual relationship under coercive conditions) (1)	UN Repatriation (1) | NG Jail (1)	No	proven	yes
+678	05/2017	MINUSCA	soldier	Congo	exploitation	Substantiated (Exploitative relationship) (2)	UN Repatriation (2) | NG Jail (2)	N/A	proven	yes
+679	04/2017	MONUSCO	police	Senegal	exploitation	Substantiated (Transactional sex) (9) | Unsubstantiated (Insufficient evidence) (6)	UN Repatriation (6) | NG Jail (6) | NG Administrative (9)	N/A	proven	yes
+680	04/2017	MONUSCO	soldier	Uruguay	exploitation	Unsubstantiated (Insufficient evidence) (8)	UN Action closed (8) | NG Action closed (8)	N/A	not proven	no
+681	04/2017	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Victim not located) (1)	UN Dismissal (1)	N/A	not proven	no
+682	04/2017	MINUSCA	soldier	Congo	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+683	04/2017	UNMIL	soldier	Nigeria	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Demotion (1) | NG Jail (1)	N/A	proven	yes
+684	04/2017	MINUSCA	soldier	Congo	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+685	03/2017	UNVMC	soldier	El Salvador	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+686	03/2017	MINUSCA	soldier	Cameroon	abuse	Pending (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+687	03/2017	UNIFIL	civilian	N/A	exploitation	Substantiated (Sexual exploitation) (1)	UN Subject resigned (1)	N/A	proven	no
+688	03/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Financial sanction (1)	N/A	proven	no
+689	03/2017	MINUSTAH	police	Canada	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+690	03/2017	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1)	N/A	not proven	no
+691	03/2017	MONUSCO	soldier	South Africa	exploitation	Substantiated (Sexual exploitation) (1)	UN Repatriation (1) | NG Case dismissed (1)	N/A	proven	no
+692	03/2017	MINUSTAH	police	Mali	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+693	02/2017	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+694	02/2017	MINUSCA	soldier	Mauritania	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+695	01/2017	MINUSTAH	soldier	Guatemala	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+696	01/2017	UNMIL	soldier	Nepal	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (1) | NG Demotion (1)	N/A	proven	no
+697	01/2017	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+698	01/2017	MONUSCO	soldier	Romania	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Pending (1)	Yes	proven	no
+699	01/2017	UNMISS	civilian	N/A	abuse	Substantiated (Sexual exploitation) (1)	UN Subject resigned (1)	No	proven	no
+700	01/2017	MINUSCA	soldier	Cameroon	exploitation	Unsubstantiated (No sexual exploitation but other misconduct) (1) | Substantiated (Transactional sex) (1)	UN Action closed (1) | UN Repatriation (1) | NG Action closed (1) | NG Jail (1)	N/A	proven	yes
+701	12/2016	MONUSCO	civilian	N/A	exploitation	Substantiated (Rape) (1) | Substantiated (Transactional sex) (1)	UN Dismissal (1)	Yes	proven	no
+702	12/2016	UNMISS	civilian	N/A	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1)	N/A	not proven	no
+703	12/2016	MONUSCO	soldier	Morocco	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1) | NG Administrative (1) | NG Dismissal (1)	N/A	proven	yes
+704	12/2016	UNIFIL	soldier	Indonesia	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+705	12/2016	MONUSCO	civilian	N/A	exploitation	Substantiated (Transactional sex) (1)	UN Dismissal (1)	N/A	proven	no
+706	12/2016	MONUSCO	civilian	N/A	abuse	Substantiated (Rape) (1) | Substantiated (Solicitation of transactional sex) (1)	UN Dismissal (1)	Yes	proven	no
+707	11/2016	MINUSCA	soldier	Zambia	abuse	Unsubstantiated (Insufficient evidence) (6)	UN Action closed (6) | NG Action closed (6)	N/A	not proven	no
+708	11/2016	UNOCI	soldier	Niger	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+709	11/2016	MINUSCA	soldier	Congo	exploitation	Substantiated (Solicitation of transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+710	11/2016	MONUSCO	civilian	N/A	abuse	Unsubstantiated (No evidence) (2)	UN Action closed (2)	No	not proven	no
+711	11/2016	MINUSMA	soldier	Unknown	exploitation	N/A (1)	UN Action closed (1) | NG Action closed (1)	N/A	n/a	no
+712	11/2016	UNAMA	civilian	N/A	abuse	N/A (1)	UN Action closed (1)	No	n/a	no
+713	11/2016	MONUSCO	civilian	N/A	exploitation	N/A (1)	UN Action closed (1)	N/A	n/a	no
+714	11/2016	MINUSCA	soldier	Cameroon	abuse	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+715	11/2016	MINUSCA	soldier	Mauritania	abuse	Unsubstantiated (Insufficient evidence) (1) | Substantiated (Victim was an adult, exploitative relationship) (1)	UN Action closed (1) | NG Action closed (1) | UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+716	10/2016	MINUSCA	soldier	Unknown	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+717	10/2016	UNIOGBIS	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Case dismissed (1)	No	proven	no
+718	10/2016	MINUSCA	soldier	Congo	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+719	10/2016	UNMISS	civilian	N/A	exploitation	N/A (1)	UN Action closed (1)	N/A	n/a	no
+720	10/2016	UNOCI	soldier	Pakistan	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+721	10/2016	MONUSCO	soldier	Morocco	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+722	10/2016	MINUSCA	soldier	Mauritania	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+723	09/2016	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+724	09/2016	MINUSTAH	soldier	Guatemala	exploitation	Substantiated (Transactional sex) (2)	UN Repatriation (2) | NG Administrative (2) | NG Dismissal (2)	N/A	proven	no
+725	09/2016	MINUSTAH	police	Cameroon	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+726	09/2016	UNISFA	civilian	N/A	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1)	N/A	not proven	no
+727	09/2016	MINUSCA	soldier	Gabon	exploitation	Substantiated (Exploitative relationship) (4)	UN Repatriation (4) | NG Demotion (4) | NG Jail (4) | NG Pending (4)	N/A	proven	yes
+728	09/2016	UNISFA	civilian	N/A	abuse	Substantiated (Attempted sexual assault) (1) | Substantiated (Exploitative relationship) (1)	UN Dismissal (1)	Yes	proven	no
+729	08/2016	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+730	08/2016	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+731	08/2016	UNOCI	soldier	Senegal	abuse	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG Jail (1) | NG Administrative (1) | NG Pending (1)	N/A	proven	yes
+732	08/2016	MINUSCA	civilian	N/A	exploitation	N/A (1)	UN Action closed (1)	N/A	n/a	no
+733	08/2016	UNSMIL	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+734	08/2016	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+735	08/2016	UNSMIL	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+736	07/2016	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+737	07/2016	MINUSCA	soldier	Pakistan	exploitation	Unsubstantiated (Insufficient evidence) (8)	UN Action closed (8) | NG Action closed (8)	N/A	not proven	no
+738	07/2016	UNOCI	soldier	Senegal	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+739	07/2016	MINUSCA	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (4) | NG Action closed (4)	N/A	not proven	no
+740	06/2016	UNSMIL	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+741	06/2016	MONUSCO	soldier	Uruguay	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+742	06/2016	MINUSCA	soldier	Burundi	abuse	Pending (additional information from Member State) (2) | Unsubstantiated (Insufficient evidence) (3)	UN Action closed (3) | NG Action closed (3) | UN Pending (2) | NG Pending (2)	N/A	open	no
+743	06/2016	MONUSCO	soldier	United Republic of Tanzania	exploitation	Unsubstantiated (TCC Investigation Report found it to be Unsubstantiated) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+744	06/2016	MINUSMA	soldier	Chad	abuse	Unsubstantiated (No sexual exploitation and abuse but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+745	06/2016	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (20)	NG Pending (20) | UN Pending (20)	N/A	open	no
+746	06/2016	UNMISS	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+747	06/2016	MINURSO	civilian	N/A	exploitation	N/A (1)	UN Action closed (1)	N/A	n/a	no
+748	06/2016	MINUSCA	police	Cameroon	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	Yes	proven	yes
+749	06/2016	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+750	05/2016	UNOCI	civilian	N/A	abuse	Substantiated (Rape) (1)	UN Dismissal (1)	Pending	proven	no
+751	05/2016	UNMIL	soldier	Ghana	exploitation	Unsubstantiated (Insufficient evidence, victim refused to cooperate) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+752	05/2016	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+753	04/2016	MONUSCO	soldier	South Africa	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+754	04/2016	MINUSCA	soldier	Congo	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1) | NG Pending (1)	N/A	proven	yes
+755	04/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+756	04/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+757	04/2016	UNSCO	civilian	N/A	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1)	No	not proven	no
+758	04/2016	UNOCI	soldier	Niger	abuse	Substantiated (Exploitative relationship) (1)	NG Pending (1) | UN Repatriation (1)	No	proven	no
+759	04/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+760	04/2016	UNOCI	soldier	Unknown	exploitation	N/A (1)	UN Action closed (1) | NG Action closed (1)	N/A	n/a	no
+761	04/2016	MINUSCA	soldier	Democratic Republic of the Congo	exploitation	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+762	04/2016	MONUSCO	soldier	Malawi	exploitation	Substantiated (Transactional sex) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+763	04/2016	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+764	04/2016	MONUSCO	soldier	United Republic of Tanzania	abuse	Unsubstantiated (Insufficient evidence) (8) | Unsubstantiated (Insufficient evidence, victim refused to cooperate) (1) | Substantiated (Exploitative relationship) (3) | Substantiated (Rape) (1)	UN Action closed (9) | UN Repatriation (4) | NG Administrative (2) | NG None (1) | NG Action closed (9) | NG Suspension from service (1)	N/A	proven	no
+765	04/2016	UNISFA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (3)	UN Action closed (3)	N/A	not proven	no
+766	03/2016	MONUSCO	civilian	N/A	exploitation	Unsubstantiated (non-exploitative relationship) (1)	UN Action closed (1)	N/A	not proven	no
+767	03/2016	MINUSCA	soldier	Morocco	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+768	03/2016	UNMIL	police	Zimbabwe	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+769	03/2016	MINUSCA	soldier	Gabon	abuse	Pending (additional information from Member State) (18) | Unsubstantiated (Insufficient evidence) (1)	UN Pending (19) | NG Pending (18) | NG Action closed (1)	N/A	open	no
+770	03/2016	MINUSMA	soldier	Benin	exploitation	Pending (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+771	03/2016	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (No sexual exploitation and abuse but fraternization) (30)	UN Action closed (30) | NG Action closed (30)	N/A	not proven	no
+772	03/2016	MINUSCA	soldier	Burundi	abuse	Unsubstantiated (Insufficient evidence) (4)	UN Action closed (4) | NG Action closed (4)	N/A	not proven	no
+773	03/2016	MINUSCA	civilian	N/A	abuse	Unsubstantiated (No evidence) (1) | Substantiated (Transactional sex) (1)	UN Action closed (1) | UN Separation from service (1)	No	proven	no
+774	02/2016	MONUSCO	soldier	Bangladesh	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1) | NG Dismissal (1)	N/A	proven	yes
+775	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+776	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+777	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+778	02/2016	UNMISS	soldier	"Nepal
+
+Ethiopia"	abuse	Unsubstantiated (No evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+779	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+780	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+781	02/2016	MINUSTAH	police	Niger	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Suspension from service (1)	N/A	proven	no
+782	02/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+783	01/2016	MINUSCA	soldier	Congo	abuse	Unsubstantiated (Insufficient evidence) (1) | Substantiated (Rape) (3)	UN Action closed (1) | NG Action closed (1) | UN Repatriation (3) | NG Pending (3) | NG Jail (3)	N/A	proven	yes
+784	01/2016	MINUSTAH	police	Benin	exploitation	Unsubstantiated (No sexual exploitation and abuse but fraternization) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+785	01/2016	MINUSCA	police	Niger	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+786	01/2016	MONUSCO	soldier	South Africa	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+787	01/2016	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+788	01/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+789	01/2016	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (Insufficient evidence) (3) | Unsubstantiated (No sexual exploitation and abuse but fraternization) (1) | Substantiated (Rape) (1)	UN Action closed (4) | NG Action closed (4) | UN Repatriation (1) | NG Jail (1) | NG Pending (1)	N/A	proven	yes
+790	01/2016	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (8) | Substantiated (Rape) (2)	UN Repatriation (2) | NG Jail (2) | UN Action closed (8) | NG Action closed (8)	N/A	proven	yes
+791	01/2016	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+792	01/2016	MINUSCA	soldier	Congo	abuse	Substantiated (Rape) (2) | Pending (additional information from Member State) (5)	UN Pending (5) | NG Pending (5) | NG Jail (2) | UN Repatriation (2)	N/A	proven	yes
+793	01/2016	MINUSCA	soldier	Bangladesh	abuse	Unsubstantiated (Insufficient evidence) (1) | Substantiated (Rape) (1)	UN Action closed (1) | NG Action closed (1) | UN Repatriation (1) | NG Dismissal (1) | NG Jail (1)	N/A	proven	yes
+794	01/2016	MINUSCA	police	Senegal	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	No	not proven	no
+795	01/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+796	01/2016	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+797	01/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	N/A (4) | N/A (No feedback from MS (DRC) and no official OIOS investigation ) (1)	UN Case dismissed (5)	N/A	n/a	no
+798	01/2016	MINUSCA	soldier	Congo	abuse	Unsubstantiated (Insufficient evidence) (12) | Substantiated (Rape) (6) | Pending (additional information from Member State) (8)	UN Pending (20) | UN Repatriation (6) | NG Pending (20) | NG Jail (6)	N/A	proven	yes
+799	01/2016	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (3)	UN Pending (3) | NG Pending (3)	N/A	open	no
+800	01/2016	MINUSCA	soldier	Egypt	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+801	01/2016	MINUSCA	soldier	Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+802	01/2016	MINUSCA	soldier	Niger	abuse	Substantiated (Rape) (5)	UN Repatriation (5) | NG Suspension from service (3) | NG Jail (2) | NG Pending (5)	N/A	proven	yes
+803	12/2015	MINUSMA	police	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+804	12/2015	MINUSMA	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+805	12/2015	UNOCI	police	Burundi	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+806	12/2015	UNOCI	civilian	N/A	abuse	Unsubstantiated (False allegation) (1)	UN Action closed (1)	No	not proven	no
+807	11/2015	MINUSCA	soldier	Cameroon	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+808	11/2015	UNOCI	soldier	Togo	exploitation	Substantiated (Exploitative sexual relations) (1) | Unsubstantiated (No evidence) (2)	UN Repatriation (1) | NG Jail (1) | UN Action closed (2) | NG Action closed (2)	N/A	proven	yes
+809	11/2015	MONUSCO	soldier	Benin	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+810	11/2015	UNMIT	police	Unknown	exploitation	N/A (1)	UN N/A (1)	N/A	n/a	no
+811	11/2015	MINUSCA	soldier	Unknown	abuse	Incomplete (MINUSCA-20151111-51 and MINUSCA-20151111-387 were completed with identified subjects) (1)	UN N/A (1) | NG N/A (1)	N/A	incomplete	no
+812	11/2015	MINUSCA	soldier	Unknown	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+813	11/2015	UNMIL	civilian	N/A	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1)	N/A	not proven	no
+814	11/2015	UNOCI	soldier	Republic of Moldova	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (1) | NG Demotion (1)	No	proven	no
+815	10/2015	MINUSCA	soldier	Congo	abuse	Substantiated (Sexual assault) (1)	UN Pending (1) | NG Pending (1)	N/A	proven	no
+816	10/2015	MONUSCO	police	Madagascar	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+817	10/2015	MONUSCO	police	Senegal	exploitation	Substantiated (Transactional sex) (2)	UN Repatriation (2) | NG Administrative (2) | NG Jail (2)	N/A	proven	yes
+818	10/2015	MONUSCO	soldier	South Africa	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+819	10/2015	MINUSCA	soldier	Cameroon	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+820	10/2015	MONUSCO	soldier	South Africa	abuse	Substantiated (Sexual activity with minor) (1)	UN Repatriation (1) | NG Demotion (1)	N/A	proven	no
+821	10/2015	MONUSCO	civilian	N/A	abuse	Substantiated (Sexual activity with minor) (1)	UN Dismissal (1)	Yes	proven	no
+822	10/2015	MINUSMA	soldier	Nigeria	abuse	Unsubstantiated (No sexual contact but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+823	09/2015	UNMIL	civilian	N/A	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1)	No	not proven	no
+824	09/2015	MONUSCO	civilian	N/A	abuse	Substantiated (Sexual assault) (1)	UN Separation from service (1)	Yes	proven	no
+825	09/2015	MONUSCO	soldier	South Africa	exploitation	Substantiated (Transactional sex) (1)	UN Repatriation (1) | NG Case dismissed (1)	N/A	proven	no
+826	09/2015	MINUSMA	civilian	N/A	exploitation	Substantiated (Exploitative relationship) (1)	UN Dismissal (1)	N/A	proven	no
+827	09/2015	MINUSCA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	N/A	not proven	no
+828	09/2015	UNOCI	soldier	Niger	exploitation	Substantiated (Attempted transactional sex) (1)	UN Repatriation (1) | NG Pending (1)	N/A	proven	no
+829	09/2015	UNMIL	civilian	N/A	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1)	No	not proven	no
+830	09/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Substantiated (Rape) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+831	08/2015	MINUSCA	soldier	Gabon	exploitation	Pending (additional information from Member State) (2) | Substantiated (Exploitative relationship) (3)	UN Pending (5) | NG Demotion (5)	N/A	proven	no
+832	08/2015	UNOCI	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+833	08/2015	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+834	08/2015	MINUSCA	police	Unknown	abuse	Unsubstantiated (No Corroborative evidence) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+835	08/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+836	08/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+837	08/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Pending (additional information from Member State) (1)	UN Pending (1) | NG Pending (1)	N/A	open	no
+838	08/2015	UNMIL	police	Germany	exploitation	Unsubstantiated (Complainant recanted) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+839	08/2015	MINUSTAH	police	Rwanda	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+840	08/2015	MINUSTAH	police	Cameroon	exploitation	Substantiated (Exploitative sexual relations) (1)	UN Repatriation (1) | NG Action closed (1)	N/A	proven	no
+841	08/2015	UNFICYP	soldier	Slovakia	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+842	08/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Substantiated (Rape) (1) | Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+843	07/2015	MONUSCO	civilian	N/A	abuse	Substantiated (Sexual activity with minor) (1)	UN Dismissal (1)	Pending	proven	no
+844	07/2015	MONUSCO	soldier	United Republic of Tanzania	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+845	07/2015	MONUSCO	soldier	United Republic of Tanzania	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+846	07/2015	MINUSCA	soldier	Congo	exploitation	Substantiated (Exploitative sexual relations) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+847	07/2015	UNMIL	civilian	N/A	abuse	Unsubstantiated (No evidence) (1)	UN Action closed (1)	No	not proven	no
+848	07/2015	MONUSCO	soldier	Unknown	abuse	Unsubstantiated (Allegations not credible) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+849	07/2015	MINUSCA	soldier	Gabon	abuse	Unsubstantiated (No sexual contact but fraternization) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+850	07/2015	MINUSTAH	police	Burkina Faso	exploitation	Unsubstantiated (No sexual contact but fraternization) (2)	UN Action closed (2) | NG Action closed (2)	N/A	not proven	no
+851	06/2015	MINUSTAH	soldier	Unknown	abuse	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+852	06/2015	MONUSCO	soldier	United Republic of Tanzania	abuse	Unsubstantiated (Insufficient evidence) (5)	UN Action closed (5) | NG Action closed (5)	N/A	not proven	no
+853	06/2015	MINUSCA	soldier	Morocco	abuse	Unsubstantiated (Insufficient evidence (identity)) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+854	06/2015	MINUSCA	soldier	Burundi	abuse	Pending (additional information from Member State) (2)	UN Pending (2) | NG Pending (2)	N/A	open	no
+855	05/2015	MINUSCA	soldier	Morocco	exploitation	Unsubstantiated (No evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+856	05/2015	UNMIL	civilian	N/A	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1)	No	not proven	no
+857	05/2015	UNAMID	police	Ghana	abuse	Unsubstantiated (False allegation) (1)	UN Action closed (1) | NG Action closed (1)	No	not proven	no
+858	05/2015	MONUSCO	soldier	South Africa	abuse	Unsubstantiated (Insufficient evidence) (1)	UN Action closed (1) | NG Action closed (1)	N/A	not proven	no
+859	04/2015	UNAMID	civilian	N/A	abuse	N/A (2)	UN N/A (2)	No	n/a	no
+860	04/2015	MINUSMA	soldier	Burkina Faso	exploitation	Unsubstantiated (Insufficient evidence) (10)	UN Action closed (10) | NG Action closed (10)	N/A	not proven	no
+861	03/2015	MINUSTAH	police	Canada	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG None (1)	N/A	proven	no
+862	03/2015	MINUSCA	police	Congo	abuse	Substantiated (Sexual activity with minor) (1)	UN Repatriation (1) | NG Jail (1) | NG Pending (1)	No	proven	yes
+863	03/2015	MINUSTAH	civilian	N/A	exploitation	Substantiated (Exploitative sexual relations) (1)	UN Dismissal (1)	N/A	proven	no
+864	02/2015	MONUSCO	soldier	Morocco	abuse	Substantiated (Sexual assault) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+865	02/2015	MINUSTAH	police	Canada	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Administrative (1)	N/A	proven	no
+866	02/2015	MINUSTAH	police	Rwanda	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+867	02/2015	MINUSTAH	police	Rwanda	exploitation	Substantiated (Exploitative relationship) (1)	UN Repatriation (1) | NG Dismissal (1)	N/A	proven	no
+868	02/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Substantiated (Attempted sexual assault) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+869	01/2015	MINUSCA	soldier	Democratic Republic of the Congo	abuse	Substantiated (Sexual abuse) (1)	UN Repatriation (1) | NG Jail (1)	N/A	proven	yes
+870	01/2015	UNISFA	civilian	N/A	exploitation	Unsubstantiated (Insufficient evidence to complete investigation) (1)	UN Action closed (1)	N/A	not proven	no
+871	01/2015	MONUSCO	soldier	Benin	abuse	Substantiated (Sexual activity with minor) (2)	UN Repatriation (2) | NG Jail (2)	N/A	proven	yes
