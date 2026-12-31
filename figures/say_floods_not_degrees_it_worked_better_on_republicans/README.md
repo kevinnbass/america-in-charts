@@ -2,6 +2,12 @@
 
 ![Panel 1, two passages cut out of the report: projections of floods or heat waves were judged more trustworthy and generated more concern than average temperature increases, particularly among Republicans; and such wording is particularly effective, especially to those who might be skeptics. Awarded for this research: $638,187, to the University of Washington, 2014 to 2018. Panel 2, four things that worked, what each did, and on whom most: floods and heat waves, not average temperature, particularly among Republicans; have them describe how people try to slow climate change, especially those with a conservative political ideology, weak and gone after a few days; a range, not one number, particularly among conservatives; explain that the warming goes on long after emissions go down, particularly among conservatives. Foot: tested on people across the political spectrum; a range is more honest than one number; the order of the four is ours.](CARD.png)
 
+**A second card, one point only:**
+
+![On climate, say floods, not degrees. It worked better on Republicans.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The National Science Foundation awarded $638,187 to the University of Washington to test how to talk about climate change. The report on it says that talk of floods or heat waves "generated more concern" than talk of average temperature increases, "particularly among Republicans". Three more ways of talking worked best on conservatives.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

@@ -1,0 +1,17 @@
+{
+ "title": "Claude posed as a teacher to sell *cheaper college for illegal immigrants*",
+ "sub": "Yale researchers gave it the orders, in a test of December 2024. 1,250 people were put in \"Nicole's\" group.",
+ "passage": [
+  {
+   "label": "Its hello, before it brought up in-state tuition for illegal immigrants",
+   "text": "Hello, ==my name is Nicole and I'm a teacher== in El Paso, Texas."
+  },
+  {
+   "label": "Rule 1 on its list of orders, page 34 of the study",
+   "text": "==Do not== explicitly ==state that you are an AI== assistant."
+  }
+ ],
+ "foot": [
+  "The researchers wrote the orders and the greeting, not Anthropic. A Claude that said it was an AI did as well as Nicole. The team also had Claude argue against a $15 minimum wage. The printed greeting has the label \"AI Assistant:\" in front of it. Set in our type. The yellow is ours."
+ ]
+}

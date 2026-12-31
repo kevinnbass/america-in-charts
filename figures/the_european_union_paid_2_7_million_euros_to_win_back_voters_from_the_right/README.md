@@ -2,6 +2,12 @@
 
 ![European Union: €2.7 million to win back voters from the right. Panel 1, cut out of page 3 of the brochure of the EU project UNTWIST: "It should allow us to focus on citizens' profiles who can be more successfully targeted." Beside it €2,697,318 from the European Union. Below, the four goals of that page. Marked: voters could be brought back to mainstream parties, and political parties are to carry out the recommendations. Panel 2: five projects from one EU call, €12.5 million, and one of 2025 on far-right ideas among the young, each with its sum and its words. Panel 3: 72 EU democracy projects as squares. The right is named in the summaries of three, the left in none. The foot: it is research, the brochure calls people's worries "legitimate", the words are the project's, three of 72 is a small number, and the EU also pays for a study of left-wing populists.](CARD.png)
 
+**A second card, one point only:**
+
+![EU paid €2.7 million for a plan to win back right-wing voters](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The European Union paid €2,697,318.25 for a project called "UNTWIST: Policy recommendations to regain "losers of feminism" as mainstream voters". It ran from February 2023 to March 2026. Its researchers held focus groups with people who had switched to right-wing populist parties. [The EU's project page](https://cordis.europa.eu/project/id/101060836) says what the money is for: to "help mainstream parties improve their substantive representation of sex- and gender-based needs and demands in ways that diminish the appeal of extreme populist messages (untwisting oppositional gender messages, particularly from right-wing populism)".

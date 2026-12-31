@@ -2,6 +2,12 @@
 
 ![A cut-out of The Washington Sun with the words of a digital ad, "Both parties suck. Vote for the real conservative.", beside the figure $4,000,000. Below, a time line of 2026 with one dot for each gift of American Opportunity Action and Opportunity Action Fund: twelve gifts to SMP, together $21,350,000, and two of $2,000,000 to Buckeye Freedom in the two weeks before the election. Then the PAC's spending for Bill Redpath and against Jon Husted, and a cut-out of the Campaign Legal Center: its reports "showed $0 in receipts".](CARD.png)
 
+**A second card, one point only:**
+
+![Two groups that fund Democrats paid for an Ohio "real conservative" ad](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 In October 2026 a digital ad told Ohio: "Both parties suck. Vote for the real conservative." The ad meant Bill Redpath, the Libertarian candidate for the Senate. The PAC behind it, Buckeye Freedom, raised $4,000,000, and all of it came from two groups: American Opportunity Action and Opportunity Action Fund. In the same year the two gave $21,350,000 to SMP, the super PAC that works ["to elect Democratic senators"](https://en.wikipedia.org/wiki/Senate_Majority_PAC).
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

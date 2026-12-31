@@ -2,6 +2,12 @@
 
 ![Panel 1, two passages cut out of the second grant: opportunities to help weathercasters who are still undecided reach a conclusion consistent with scientific consensus; and a conflict analysis and resolution process for those who reject it. Awarded: $8.2 million in four grants, 2009, 2010, 2014 and 2017. Below, why them: a well-respected source of scientific information; and what changed in them: substantial increases in science-based views. Panel 2, one dot a story: 69 climate stories on the air in 2014, 1,771 in 2018; 784 weathercasters in 2019, in 88% of TV markets. Panel 3, the university's test, 746 people: who liked the weathercaster moved toward the message, who didn't moved away, on all viewers together no effect; strongest among politically conservative viewers. Foot: the graphics were free, the plan was for interested weathercasters, and no limits on political activity were broken.](CARD.png)
 
+**A second card, one point only:**
+
+![$8.2 million to put climate change into your weather forecast](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The National Science Foundation awarded George Mason University $8,211,884 in four grants to get climate change into local TV weather and news. One of them wanted "opportunities to help" undecided weathercasters "reach a conclusion consistent with scientific consensus". Climate stories by the weathercasters in the program went from 69 in 2014 to 1,771 in 2018.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

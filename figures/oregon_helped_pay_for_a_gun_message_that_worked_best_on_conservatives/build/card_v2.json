@@ -1,0 +1,32 @@
+{
+ "title": "Oregon helped pay for a gun message *that worked best on conservatives*",
+ "sub": "It asks gun owners in a suicide crisis to let somebody else keep the guns for a while. Oregon's health agency supported the study that looked for the words.",
+ "passage": [
+  {
+   "label": "The message, now on a brochure that Oregon's health agency offers",
+   "crop": "crops_v2/we_believe.png",
+   "yellow": [
+    [
+     199,
+     343,
+     2231,
+     362
+    ],
+    [
+     199,
+     565,
+     1842,
+     584
+    ]
+   ],
+   "says": "==We believe firearms are an American way of life== - a constitutional right and a necessity in order to protect ourselves and our families."
+  },
+  {
+   "label": "On whom it worked even better, one of the researchers in 2017",
+   "text": "This tendency was enhanced for individuals who were ==more politically conservative,== lived in more rural areas, and supported gun rights to a stronger degree."
+  }
+ ],
+ "foot": [
+  "Keeping a gun away from somebody in a crisis can save a life. \"Worked\" means answers in a survey, and it did best together with the usual health advice. The brochure uses the opening words of the page that was tested. The second passage is set in our type. The yellow is ours. Suicide & Crisis Lifeline: 988."
+ ]
+}

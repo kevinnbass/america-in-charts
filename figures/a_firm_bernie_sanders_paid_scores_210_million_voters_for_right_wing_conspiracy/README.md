@@ -2,6 +2,12 @@
 
 ![Page 76 of the firm's guide, cut out and marked: the score Conspiracy Believer, the hurricane question, who counts as a believer, and the inside name q_right_wing_conspiracy_possible_aw. Below, the firm's test in ten groups and who paid the firm.](CARD.png)
 
+**A second card, one point only:**
+
+![A firm Sanders paid: call a conspiracy "unlikely" and you're a believer](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 HaystaqDNA scores the roughly 210 million voters on the voter file of a company called L2. One of the scores is labeled "Conspiracy Believer". In its poll, whoever called it "unlikely" that two hurricanes were "artificially created and controlled" counted as a believer. The firm's inside name for the score is `q_right_wing_conspiracy_possible_aw`. Every voter gets the score, and the guide sets a flag for the top 10 percent.

@@ -2,6 +2,12 @@
 
 ![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 that same month to the super PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went in 2025 and 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](CARD.png)
 
+**A second card, one point only:**
+
+![Bill Gates's son studied "Right Wing Extremism" and gave Democrats $6.6 million](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Rory Gates is an analyst at the Afghanistan War Commission. In October 2024 the commission printed that he was finishing a dissertation on psychological warfare and brainwashing, with a focus on "Right Wing Extremism in America". That same month he gave $3,000,000 to the super PAC that worked to elect Kamala Harris. From January 2025 on he gave $6,622,700 to Democrats and to groups that work for them.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

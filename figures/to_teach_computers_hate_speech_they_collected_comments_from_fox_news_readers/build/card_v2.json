@@ -1,0 +1,40 @@
+{
+ "title": "To teach computers hate speech, researchers collected *Fox News readers' comments*",
+ "sub": "Texas A&M University, 2017, data for training AI to find hate speech. No other news site is in their collection.",
+ "passage": [
+  {
+   "crop": "crops_v2/fox.png",
+   "yellow": [
+    [
+     16,
+     122,
+     1852,
+     201
+    ],
+    [
+     16,
+     235,
+     165,
+     314
+    ],
+    [
+     1250,
+     348,
+     1852,
+     427
+    ],
+    [
+     16,
+     461,
+     334,
+     540
+    ]
+   ],
+   "says": "The Fox News User Comments corpus consists of ==1528 annotated comments (435 labeled as hateful)== that were posted by 678 different users in 10 complete news discussion threads ==in the Fox News website.== The 10 threads were manually selected and represent popular discussion threads during August 2016."
+  }
+ ],
+ "foot": [
+  "They marked every comment under ten articles, and 1,093 of the 1,528 were not marked as hateful. The collection is old and small. No document here shows that today's AI learns from it.",
+  "Lei Gao and Ruihong Huang, 2017, page 2 of the file. The yellow is ours."
+ ]
+}

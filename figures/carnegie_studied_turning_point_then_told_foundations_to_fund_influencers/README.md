@@ -2,6 +2,12 @@
 
 ![Passages cut out of a guide by the Carnegie Endowment. It says that a military veteran, music influencer or Fortnite streamer might mention economic fairness or democracy while devoting only seconds to each, and that philanthropists might support such creators with a stipend. Beside it: $500,000 from the Ford Foundation in 2025 to launch Carnegie's new media pilot program. Below, what Turning Point did and what Carnegie tells funders, side by side in quotations.](CARD.png)
 
+**A second card, one point only:**
+
+![Carnegie studied Turning Point, then told foundations how to fund influencers](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The Carnegie Endowment for International Peace is a big think tank in Washington. [Its guide on new media](https://carnegieendowment.org/research/2026/08/nonprofit-organizations-how-to-engage-social-media-new-media-strategy) of September 9, 2026 takes apart how Charlie Kirk's Turning Point USA built its influencers. The same guide tells philanthropists how they might support "values-aligned creators", with "a stipend, back-office support, fellowships, or prizes", through a nonprofit or through "creator-labs that let influencers retain independent message control". The Ford Foundation gave Carnegie $500,000 in 2025 "TO LAUNCH ITS NEW MEDIA PILOT PROGRAM".
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

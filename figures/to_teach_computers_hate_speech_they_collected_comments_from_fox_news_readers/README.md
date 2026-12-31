@@ -2,6 +2,12 @@
 
 ![A passage from a report: 1,528 comments, 435 of them labeled as hateful, all from ten discussions on the Fox News website in August 2016. Below, a table of searches for tweets. Tweets to The New Yorker, 8.3 percent offensive in a trial run, were dropped. Tweets to Breitbart, 31.6 percent offensive in the finished collection, stayed. Tweets with the word liberals were offensive more often than tweets with MAGA, 38.0 against 27.7 percent. At the bottom, four collections and where they went: Fox News, The_Donald, The_Donald again, Breitbart.](CARD.png)
 
+**A second card, one point only:**
+
+![To teach computers hate speech, researchers collected Fox News readers' comments](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 Four teams of researchers built collections of comments and tweets that can train AI to find hate or offensive speech. They took from Fox News, from The_Donald, the Reddit forum of Trump's supporters, and from Breitbart. None of the four ended up with a news site or a forum of the left. One tried The New Yorker and dropped it.

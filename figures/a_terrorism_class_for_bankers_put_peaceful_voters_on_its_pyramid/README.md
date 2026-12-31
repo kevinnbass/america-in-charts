@@ -2,6 +2,12 @@
 
 ![A terrorism class for bankers put peaceful voters on its pyramid. Panel 1, the pyramid cut out of slide 17: terrorists at the top, then extremists, activists and, at the bottom, sympathizers. The words beside the sympathizers are enlarged: 'Engage politically in legal matters and do not condone illegal activities; vote & take part in peaceful political rallies', the part on voting marked. Below them: 4.6 million reports on suspicious activity went to the Treasury in 2023, and customers never learn whether one was filed on them. Panel 2, the four groups with their warning signs. For the sympathizers, which slide 20 calls 'legal': 'Payments related to extremist political activity or donations to the cause'. Panel 3, two lines cut out of slide 16: 'High-profile events could be exploited to justify acts of violence' and 'Mar-a-Lago search warrant on 8/08/2022 such a trigger event'.](CARD.png)
 
+**A second card, one point only:**
+
+![Bankers' terrorism class put peaceful voters on a pyramid with terrorists](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 On September 28, 2022, the American Bankers Association held an online class for banks, "Domestic Terrorism: A Threat to the Financial System". [Slide 17](https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/financial-surveillance-report-2-appendix.pdf#page=574) is a pyramid with terrorists at the top. At the bottom are "Sympathizers", who
 
 > "Engage politically in legal matters and do not condone illegal activities; vote & take part in peaceful political rallies"

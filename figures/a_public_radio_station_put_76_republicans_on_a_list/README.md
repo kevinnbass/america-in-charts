@@ -2,6 +2,12 @@
 
 ![A line cut out of a page of WITF's, with words marked: (name), who voted against certifying Pennsylvania's election results for President Biden despite no evidence to support election-fraud claims. Beside it the number 76, Republican lawmakers. Below, cut out of a page of March 25, 2021: Hey conservatives. Let's talk. And the question: Are there consistent things we do to lose your trust? Last, what became of the rule in 2021, 2023 and 2026, and $5.8 million from the Corporation for Public Broadcasting in four years.](CARD.png)
 
+**A second card, one point only:**
+
+![NPR station put 76 Republicans on a list for challenging Biden's win](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 WITF is a public radio and television station in Harrisburg, Pennsylvania, that carries NPR. On January 28, 2021 it announced a rule: when a story quotes a lawmaker on its list, a line says what that lawmaker did about the 2020 election. One of the lines, [word for word](https://www.witf.org/2021/01/28/witf-is-connecting-these-lawmakers-to-their-actions-on-the-election-fraud-lie-heres-why/):
 
 > (name), who voted against certifying Pennsylvania's election results for President Biden despite no evidence to support election-fraud claims

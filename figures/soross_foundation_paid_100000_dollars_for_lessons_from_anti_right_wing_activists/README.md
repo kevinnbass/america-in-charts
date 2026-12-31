@@ -2,6 +2,12 @@
 
 ![Soros's foundation paid $100,000 for lessons from "anti-right wing" activists. Cut out of the tax return for 2019: to educate the public by producing the Anti-Authoritarian Playbook, which will draw upon the knowledge of anti-right wing researchers, scholars, and activists. $55,000. Panel 2: $45,000 in 2018 and $55,000 in 2019, together $100,000. Panel 3: the announcement of 2018 with the same words. Panel 4: $64,560 for a podcast on far-right sheriffs, and $8,000 to the Jacobin Foundation on right-wing ideologies. Of 22,868 lines of gifts, 9 name the right wing or far right and none the left wing or far left.](CARD.png)
 
+**A second card, one point only:**
+
+![Soros's foundation paid $100,000 for lessons from "anti-right wing" activists](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 George Soros's foundation, the Open Society Institute, paid one progressive activist $45,000 in 2018 and $55,000 in 2019. Its tax returns say what for:
 
 > to educate the public by producing the Anti-Authoritarian Playbook (working title) which will draw upon the knowledge and experiences of anti-right wing researchers, scholars, and activists in order to create a set of training modules and educational curricula

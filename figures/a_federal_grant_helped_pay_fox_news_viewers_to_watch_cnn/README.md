@@ -2,6 +2,12 @@
 
 ![Title: A federal grant helped pay Fox News viewers to watch CNN. Panel 1, cut out of the study, words marked: Incentivizing Frequent Fox News Viewers to Watch CNN; individuals to a treatment group paid $15 per hour to watch CNN. In large figures: $15 an hour, 304 Fox News viewers, 7 hours a week at most, 4 weeks. Panel 2: the grant of $666,276 to Yale promised viewers "from across the ideological spectrum"; 304 Fox News viewers and 0 CNN viewers were offered pay; the report on the grant says "viewers of a cable news network". Panel 3: the TV data came from Bully Pulpit Interactive; 223,572 voters picked out, 304 offered the money; Joe Biden's campaign paid the company $3.8 million in the same weeks, four payments as bars. The foot: they didn't switch to Biden, most of the change was gone two months later, and nothing here shows that the campaign knew of the study.](CARD.png)
 
+**A second card, one point only:**
+
+![A federal grant helped pay Fox News viewers to watch CNN](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In September 2020, a study offered 304 Fox News viewers $15 an hour to watch CNN, for up to seven hours a week, over four weeks. A [National Science Foundation grant](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1917993) of $666,276 to Yale University helped pay for it. The [study](https://osf.io/preprints/osf/jrw26) says so on page 1 of the PDF, and describes the pay on page 13:

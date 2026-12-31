@@ -2,6 +2,12 @@
 
 ![One slide of a study, with our red marks. Its headline: Also heard: My (toxic) opinions are valid. Under it a chart with five beliefs: My life is on track; My life would have been better in the past; Men have it harder than women; We're adrift from traditional values; We'd be stronger with less focus on equality. The line below: This pattern holds across toxic beliefs. Under the slide the sum, $725,000, paid by the Freedom Together Foundation; page 45 of the same study, on a video that decreased belief in our democratic system and institutions, with two bars below zero; and two more lines from the same project.](CARD.png)
 
+**A second card, one point only:**
+
+!["We're adrift from traditional values" is on a slide about "toxic beliefs"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The Freedom Together Foundation had $4,069,471,666 at the end of 2024. In that year it paid $725,000 to Story Strategy Group, a consulting firm in Washington, for a project on how to "reach and persuade teen boys and young men". On April 16, 2025 the firm published [its report](https://www.storystrategy.co/s/EngagingYoungMenBeforeExtremistsDo_FinalReport-hx9c.pdf). Page 42 is the slide above. By page 45, one of the project's own test videos "decreased belief in our democratic system and institutions".

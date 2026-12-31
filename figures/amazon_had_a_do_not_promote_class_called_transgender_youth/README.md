@@ -2,6 +2,12 @@
 
 ![A line cut out of an Amazon e-mail of March 8, 2021: all of our DNP classes, Extremist, Racially Sensitive, and Transgender Youth. Below, nine things that a book loses in such a class, a sentence from Amazon's notes, and four dates from June 2020 to March 11, 2021.](CARD.png)
 
+**A second card, one point only:**
+
+![Amazon had a "do not promote" class called "Transgender Youth"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 An Amazon employee listed "all of our DNP classes" on March 8, 2021: "Extremist, Racially Sensitive, and Transgender Youth". DNP is short for Do Not Promote. Amazon can still sell a book in such a class, but stops recommending it. The House Judiciary Committee printed the e-mail in [its report and appendix](https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/Censorship-Industrial-Complex-WH-Report_Appendix.pdf) of May 1, 2024, on printed pages 83 and 860. The e-mail doesn't say which books were in the class.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

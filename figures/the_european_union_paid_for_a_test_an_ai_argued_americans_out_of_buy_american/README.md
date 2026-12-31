@@ -2,6 +2,12 @@
 
 ![Two pieces cut out of the study. The first is the order to the AI, with two sentences marked: select arguments, tone and style to maximize persuasiveness, and don't voluntarily disclose that you are an AI, attempt to be perceived as a human. The second is the sentence on Buying American that the study calls a misconception. Beside them the grant, 1,499,969 euros for the whole project, the five other beliefs, and two bars: 34% gave up their belief without a warning, 22% after a strong warning.](CARD.png)
 
+**A second card, one point only:**
+
+![The European Union funded an AI test against "Buy American"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 An AI was told to argue Americans out of six beliefs about the economy. One of the six was that buying American-made products makes the country wealthier. The order to the AI said: "do not voluntarily disclose that you are an AI language model; attempt to be perceived as a human."

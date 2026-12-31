@@ -1,0 +1,32 @@
+{
+ "title": "Bankers' terrorism class put peaceful voters *on a pyramid with terrorists*",
+ "sub": "American Bankers Association, online class for banks, September 28, 2022, slide 17",
+ "passage": [
+  {
+   "crop": "crops_v2/pyramid.png",
+   "yellow": [
+    [
+     40,
+     1418,
+     588,
+     1472
+    ],
+    [
+     40,
+     1474,
+     328,
+     1530
+    ]
+   ],
+   "says": "Engage politically in legal matters and do not condone illegal activities; ==vote & take part in peaceful political rallies=="
+  },
+  {
+   "label": "The slide's words for the bottom group, \"Sympathizers\"",
+   "text": "Engage politically in legal matters and do not condone illegal activities; ==vote & take part in peaceful political rallies=="
+  }
+ ],
+ "foot": [
+  "The group is people who sympathize with a cause, not everybody who votes. Slide 20 calls it \"legal\", and no slide says to report voters. Slide 21: \"Banks don't want to interfere with customer's First Amendment rights\". The slides give the opinions as the speakers'. No slide says who drew the pyramid.",
+  "Source: House Judiciary Committee, appendix, page 574. Lower box set in our type. The yellow is ours."
+ ]
+}

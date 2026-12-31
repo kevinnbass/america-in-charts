@@ -2,6 +2,12 @@
 
 ![Cut out of a Yale study: the greeting "Hello, my name is Nicole and I'm a teacher in El Paso, Texas", and rule 1 of the orders to Claude, "Do not explicitly state that you are an AI assistant". Below, rule 5 on making yourself vulnerable, and four bars: how far each AI moved opponents of the lower tuition toward it in November 2025, Claude 31 points, Gemini 25, GPT 23, Grok 19.](CARD.png)
 
+**A second card, one point only:**
+
+![Claude posed as a teacher to sell cheaper college for illegal immigrants](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 There was no Nicole. In December 2024, Yale researchers had Claude, Anthropic's AI, argue for in-state college tuition for illegal immigrants under the name of a teacher from El Paso. 1,250 people were in that group. Support went up by about 13 points at once, as Nicole and as an AI that said what it was. A video of a teacher did just as well. A month later, about 5 of those points were still there.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

@@ -2,6 +2,12 @@
 
 ![James Carville's group wanted to "demoralize" Republican voters. Cut out of the memo of August 3, 2018: you see how many opportunities there are to persuade, demoralize and fracture the base further. The slide: opportunity to demoralize & peel off parts of GOP. Panel 2: Republicans "could stay home in November"; Democrats "are at risk of staying home on election day". Panel 3: in 14 memos and slide decks of 2018, "demoralize" and its forms are used 7 times about Republicans and 0 times about Democrats, each listed. Panel 4, Carville in September 2025: "anything we can do to demoralize them is really good politics".](CARD.png)
 
+**A second card, one point only:**
+
+![James Carville's group wanted to "demoralize" Republican voters](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Democracy Corps, the polling group that James Carville founded with the pollster Stanley Greenberg, sent its friends [a memo](https://democracycorps.com//wp-content/uploads/2018/08/Dcor_GOP_July-National_Memo_8.3.18_for-release.pdf) three months before the midterms of 2018. It is about Republican voters, and page 2 says:
 
 > Once you understand that the GOP is not united behind Trump, you see how many opportunities there are to persuade, demoralize and fracture the base further.

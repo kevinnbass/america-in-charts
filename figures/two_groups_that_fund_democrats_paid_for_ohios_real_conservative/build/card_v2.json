@@ -1,0 +1,28 @@
+{
+ "title": "Two groups that fund Democrats paid for an Ohio *\"real conservative\" ad*",
+ "sub": "The digital ad of a PAC, Buckeye Freedom, for Libertarian Bill Redpath, Senate race of November 2026",
+ "passage": [
+  {
+   "text": "Both parties suck. Vote for ==the real conservative.=="
+  }
+ ],
+ "bars": {
+  "head": "What the two groups gave to two PACs in 2026",
+  "rows": [
+   {
+    "name": "SMP, for Democratic senators",
+    "value": 21350000,
+    "label": "$21 million",
+    "red": true
+   },
+   {
+    "name": "The PAC behind the ad",
+    "value": 4000000,
+    "label": "$4 million"
+   }
+  ]
+ },
+ "foot": [
+  "The groups are American Opportunity Action and Opportunity Action Fund, nonprofits, not the Democratic Party. Half of what the PAC spent went against Republican Jon Husted. Republicans did it, too: $2.6 million for a PAC that pushed a socialist. Democrat Sherrod Brown won by 250,273 votes, Redpath got 130,892. FEC; ad as quoted by The Washington Sun, in our type."
+ ]
+}

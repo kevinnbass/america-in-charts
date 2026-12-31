@@ -2,6 +2,12 @@
 
 ![Three passages cut out of e-mails. The White House's digital director to YouTube: the primary audiences we're trying to target around hesitancy are latino, black and conservative audiences. Facebook to the White House: CARE US for conservative audiences. YouTube to the White House: interviews with progressive political commentators, nine names. Between them $382,000 in free ads from Facebook for CARE, and two rounds of CARE's ads.](CARD.png)
 
+**A second card, one point only:**
+
+![Biden's White House named its COVID vaccine targets. One was conservatives.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 On February 25, 2021, the White House's digital director wrote to YouTube about the COVID vaccine:

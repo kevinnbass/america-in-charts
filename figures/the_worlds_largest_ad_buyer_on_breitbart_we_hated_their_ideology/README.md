@@ -2,6 +2,12 @@
 
 ![Title: The world's largest ad buyer on Breitbart: "we hated their ideology". Scene 1, October 2021, cut out of GroupM's e-mail to the head of the ad alliance GARM: "As much as we hated their ideology and bullshit, we couldn't really justify blocking them for misguided opinion." Beside it: GroupM places more than $60 billion of advertising a year. Scene 2, November 2021, cut out of the government's complaint: how Breitbart may use facts selectively to mislead was "an example given". Scene 3, June 2022: "Misinformation" is new among the 12 entries of the no-ads list. Scene 4, July 2024: asked which liberal sites are on the exclusion list, GroupM's chief executive says "I am not aware of the specifics on the sites, sir." Foot: the e-mail says that opinion was no ground to block Breitbart and that "blatant misinformation" came later; no document here shows that it caused the rule.](CARD.png)
 
+**A second card, one point only:**
+
+![Boss at world's largest ad buyer on Breitbart: "we hated their ideology"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 GroupM was the world's largest ad buyer, with more than $60 billion a year. In October 2021 its boss for brand safety wrote to the head of GARM, the alliance in which big brands and ad agencies set common rules:

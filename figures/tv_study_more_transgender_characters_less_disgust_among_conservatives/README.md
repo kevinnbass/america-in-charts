@@ -2,6 +2,12 @@
 
 ![Panel 1, two passages cut out of the university's page: politically conservative viewers were more likely to react with disgust, such reactions were tempered by seeing trans characters on a variety of shows; and such portrayals can break down ideological barriers in a way that news stories may not. Beside them, $3,767,667 of federal money awarded to the program that helped with the TV storyline, on three grants. Panel 2: one episode went with more positive views, more shows with more supportive ones, news had no effect; two bars show the link between conservative politics and a negative view cut in half. Panel 3: four short quotations on the viewer, the show, the advisers and their reach. Foot: the writers had asked for the help, a survey can't prove what changed a mind, and the federal money was for the program.](CARD.png)
 
+**A second card, one point only:**
+
+![TV study: more transgender characters, less "disgust" among conservatives](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The University of Southern California asked 488 viewers of the TV show "Royal Pains" what they think of transgender people. Conservative viewers were "more likely to react with disgust", and the researchers say that this was "tempered by seeing trans characters on a variety of shows". The program that helped the show with the storyline, Hollywood, Health & Society, took part in the study.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

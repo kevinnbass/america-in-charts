@@ -2,6 +2,12 @@
 
 ![Four passages cut out of an award entry about Washington State's Covid vaccine campaign, and a table of its five groups. People with conservative values are marked: no campaign of their own is named, and no result is given.](CARD.png)
 
+**A second card, one point only:**
+
+![Washington State's vaccine campaign targeted "people with conservative values"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 Washington State's Covid vaccine campaign had a budget of $16 million and a "special focus" on five groups. One of them was "people with conservative values". The health department's ad agency, C+C, wrote that in [an award entry](https://www.prsa.org/docs/default-source/conference-and-awards/anvil-awards-documents/case-study-sample-pdfs-2022/18a32753-sa.pdf) on the website of the Public Relations Society of America. The words, page 1:

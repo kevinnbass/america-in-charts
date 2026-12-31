@@ -2,6 +2,12 @@
 
 ![The plan of the lesson, cut out of the contract. During the session: Explanation of right wing messaging/Maslow's hierarchy of needs, 20 minutes. Right-wing message analysis of the Ambassador's recent TV interviews, 20 minutes. Interview prep with conservative slant, 20 minutes. Beside it: $6,000, paid on April 16, 2025. Below, what the firm said about its later chief executive in 2019, and the eight clients it trained: only Canada's filing names the right, and only Canada paid.](CARD.png)
 
+**A second card, one point only:**
+
+![Canada paid a former Pelosi aide's firm $6,000 to explain right-wing messaging](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In March 2025 Canada's embassy in Washington ordered "a 2-hour session on right-wing media and messaging" and one hour of media training from a firm called Signal Group. The fee was $6,000. [The contract](https://efile.fara.gov/docs/7433-Exhibit-AB-20250505-4.pdf) is on file at the Justice Department: the fee on page 16 of the PDF, the signatures on page 19, the plan on page 20. Three items of the plan have a time next to them:

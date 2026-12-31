@@ -2,6 +2,12 @@
 
 ![The union's form for the IRS with the purpose GOP Branding Project marked, page 24 of the group's slides with Potential Dog-Whistle for OUR base marked, and a chart of how the group's messages turned voters against a MAGA Republican.](CARD.png)
 
+**A second card, one point only:**
+
+![Weingarten's teachers' union paid $100,000 for a project to brand Republicans](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 On October 5, 2022, a month before the midterm election, the political fund of the American Federation of Teachers paid $100,000 to the Center for American Progress Action Fund, a progressive group in Washington. Randi Weingarten is the union's president. The fund wrote the purpose on its form for the IRS:

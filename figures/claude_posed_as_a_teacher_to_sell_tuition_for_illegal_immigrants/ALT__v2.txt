@@ -1,0 +1,5 @@
+Claude posed as a teacher to sell cheaper college for illegal immigrants.
+Yale researchers gave it the orders, in a test of December 2024. 1,250 people were put in "Nicole's" group.
+Its hello, before it brought up in-state tuition for illegal immigrants: "Hello, my name is Nicole and I'm a teacher in El Paso, Texas." Marked yellow: "my name is Nicole and I'm a teacher".
+Rule 1 on its list of orders, page 34 of the study: "Do not explicitly state that you are an AI assistant." Marked yellow: "Do not", "state that you are an AI".
+The researchers wrote the orders and the greeting, not Anthropic. A Claude that said it was an AI did as well as Nicole. The team also had Claude argue against a $15 minimum wage. The printed greeting has the label "AI Assistant:" in front of it. Set in our type. The yellow is ours.

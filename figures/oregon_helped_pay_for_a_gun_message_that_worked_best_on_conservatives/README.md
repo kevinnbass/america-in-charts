@@ -2,6 +2,12 @@
 
 ![The card. Largest: the brochure that the Oregon Health Authority offers, with the marked words "We believe firearms are an American way of life", beside an eagle, the flag and the Constitution. Under it $794,662 from the CDC for the whole research center that helped pay for the study. Then the marked line "Effects were stronger for political conservatives and gun rights advocates". Then four vaccine slogans, two of them marked, and what people answered. Then the marked line of the vaccine study on the program evaluation at the Deschutes County Health Department.](CARD.png)
 
+**A second card, one point only:**
+
+![Oregon helped pay for a gun message that worked best on conservatives](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The message asks gun owners to let somebody else keep the guns for a while when a person is in a suicide crisis. The Oregon Health Authority [supported the study](https://osucascades.edu/news/among-gun-owners-culturally-tailored-suicide-prevention-messages-work-best) that looked for the words. It was tested in a survey of more than 800 gun owners. Those who got it together with the usual health advice were the likeliest to say that they would act, and it worked best on conservatives, rural people and strong supporters of gun rights. The team's next study, of 2020, [says it in one line](https://ideas.repec.org/a/eee/socmed/v248y2020ics0277953619307014.html):

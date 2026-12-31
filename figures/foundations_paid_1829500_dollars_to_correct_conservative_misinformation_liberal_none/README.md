@@ -2,6 +2,12 @@
 
 ![A line of the Streisand Foundation's tax return for 2021, with words marked: to provide support to help analyze and correct conservative misinformation in the U.S. media, $15,000 to Media Matters. Below, all 25 gifts with the words conservative misinformation, by year from 2016 to 2025, together $1,829,500, and under them ten empty boxes for liberal misinformation. Last, a line of the same foundation's return for 2024: breaking the right-wing takeover of the Supreme Court, $25,000.](CARD.png)
 
+**A second card, one point only:**
+
+![$1.8 million to correct "conservative misinformation". For "liberal": nothing.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Foundations paid Media Matters $1,829,500 in 25 gifts and wrote "conservative misinformation" on their tax returns, in the line for what the money was for. "Liberal misinformation" stands on none of the 24,931,515 gift lines in the electronic returns. Five of the 25 gifts, $55,500, are from Barbra Streisand's foundation:
 
 > TO PROVIDE SUPPORT TO HELP ANALYZE AND CORRECT CONSERVATIVE MISINFORMATION IN THE U.S. MEDIA

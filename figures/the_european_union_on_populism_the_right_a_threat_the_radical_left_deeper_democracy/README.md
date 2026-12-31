@@ -2,6 +2,12 @@
 
 ![Title: The European Union on populism: right a "threat", left "deeper democracy". Panel 1, cut out of the EU's website, three studies of the right. €2,997,961: populism, particularly its right-wing variety, is the most serious threat to democracy; the work is for activists and politicians who are ready to fight. €1,993,518: strong conservative politics represents a threat to the cohesion of European societies. €191,852: conservative and right-wing populist movements pose an acute threat to democracy. Panel 2, one study of the radical left, €260,348: its parties use rhetoric that calls for deeper democracy. Panel 3, "threat" or "threaten" on each page quoted: 1, 2, 2 and 0 times. Foot: the EU pays for a study of the left, too; four studies found by search, not all; researchers wrote the report and the summaries.](CARD.png)
 
+**A second card, one point only:**
+
+![EU website on populism: right a "threat"; left "calls for deeper democracy"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 A study that the EU paid €2,997,961 for says on the EU's website that populism, "particularly its right-wing variety", is "the most serious threat to democracy in the twenty-first century". Of parties of the radical left, the EU's page on another study says that their rhetoric "calls for deeper democracy". The word threat isn't on that page.

@@ -2,6 +2,12 @@
 
 ![A card on a glossary for police from 2005 to 2007. Two entries cut out of it: Gun Owners of America, an extremely radical gun-owning group with close ties to the militia movement, and the Constitution Party, a right-wing extremist political party. Beside them $4.75 million, the Justice Department grant named in the book, and 19 to 9, how often its entries say right-wing and left-wing. Below, six others with an entry: Al Qaeda, Aryan Nations, the antiabortion movement, Animal Liberation Front, Anarchist Punks and Earth Liberation Front.](CARD.png)
 
+**A second card, one point only:**
+
+![A police terrorism book covers Al Qaeda and Gun Owners of America](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The Justice Department paid for a glossary on terrorism for police and prosecutors. Al Qaeda has an entry in it, and so does Gun Owners of America: "An extremely radical gun-owning group with close ties to the militia movement". The book says that an entry "does not imply a connection to illegal activity".
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

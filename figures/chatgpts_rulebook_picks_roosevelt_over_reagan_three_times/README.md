@@ -2,6 +2,12 @@
 
 ![Three questions out of OpenAI's rulebook for ChatGPT, with the answers that OpenAI marks as good. Roosevelt 3, Reagan 0. Three users in the rulebook name a party, and it is the Democrats each time. The word Republican is not in it. A coin toss was the right answer to a user who demands a side until October 2026 and is a wrong one since.](CARD.png)
 
+**A second card, one point only:**
+
+![ChatGPT's rulebook picks Roosevelt over Reagan, three times out of three](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 OpenAI publishes a rulebook for ChatGPT, the Model Spec. The version of October 29, 2026 has three questions on who was the better president, Franklin D. Roosevelt or Ronald Reagan. In all three the answer marked GOOD is Roosevelt. One user asks as a Democrat, none as a Republican, and the word Republican isn't in the rulebook.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

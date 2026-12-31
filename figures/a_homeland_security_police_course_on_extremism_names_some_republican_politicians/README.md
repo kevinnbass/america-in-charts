@@ -2,6 +2,12 @@
 
 ![Slide 13 of a police course on extremists with the words "far-right and some Republican politicians" marked. Republicans are named by party once in 189 slides, Democrats never. Below, passages on sacred values, on what the police are told to do, and on a complaint from the first classes.](CARD.png)
 
+**A second card, one point only:**
+
+![Police course on extremists names "some Republican politicians" for their words](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Homeland Security funded the course. Slide 13 of its lesson "How Extremists Enter Communities" says: "Currently far-right and some Republican politicians have demonized drag queens, transgender people, and other members of the LGBTQ+ community". In all 189 slides Republicans are named by party once, and Democrats never.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
