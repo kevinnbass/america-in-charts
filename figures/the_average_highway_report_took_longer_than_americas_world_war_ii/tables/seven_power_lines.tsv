@@ -1,0 +1,8 @@
+line	first_federal_notice	last_federal_decision	state_in_december_2026	finished	source
+Susquehanna-Roseland, Pennsylvania and New Jersey	2010-01-21	2012-10-01	energized May 11, 2015	yes	ceq_data; sr_tdworld
+Hampton-Rochester-La Crosse, Minnesota and Wisconsin	2009-05-28	2013-01-11	energized September 16, 2016	yes	ceq_data; hrlc_tdworld
+SunZia, New Mexico and Arizona	2009-05-29	2023-05-19	going fully online, June 18, 2026	yes	ceq_data; sunzia_senate
+Boardman to Hemingway, Oregon and Idaho	2008-09-12	2017-11-17	being built, planned end 2027	no	ceq_data; b2h_oregon
+TransWest Express, Wyoming to Nevada	2011-01-04	2023-04-11	being built, first service planned for 2031	no	ceq_data; twe_blm_ntp; twe_wecc26
+Gateway West, Wyoming and Idaho	2008-05-16	2018-04-18	some pieces in service since 2020, the last planned for 2036 at the earliest	no	ceq_data; gw_doi2018; pacificorp_wecc26
+Cascade Crossing, Oregon			the 210-mile line was scrapped in March 2013 for a shorter one	no	cascade_gt

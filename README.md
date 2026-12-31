@@ -194,6 +194,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### America's war took 3.7 years. The average highway report took 6.9.
+
+![1,903 small marks on a line of years from 0 to 23, one for each federal environmental report finished from 2010 to 2024. The 160 of the Federal Highway Administration are red. Upright lines at 1 year ("only about 12 months", Washington in 1981), 3.7 years (America in World War II) and 6.9 years (the average highway report)](figures/the_average_highway_report_took_longer_than_americas_world_war_ii/CARD.png)
+
+The Federal Highway Administration's 160 full environmental reports finished from 2010 to 2024 took 6.9 years on average from the first notice to the final report; America was in World War II for 3.7. With them all 1,903 reports of all agencies, 118 of them done within the 12 months that the White House's environmental council named in 1981, and six lists of permits against building times. Against it: most projects need only a shorter check, 39 of the 160 took no longer than the war, runways and reactors mostly take longer to build than to permit, and the reports got faster from 2019 to 2024.
+
+Folder: [figures/the_average_highway_report_took_longer_than_americas_world_war_ii/](figures/the_average_highway_report_took_longer_than_americas_world_war_ii/) · [LIMITS](figures/the_average_highway_report_took_longer_than_americas_world_war_ii/LIMITS.md)
+
 #### In Washington, blame rolls downhill
 
 ![Two fields of dots: 9 to 12 of 48 agency heads and 36 to 43 of 63 officials below them paid for the failure](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/CARD.png)

@@ -1,0 +1,34 @@
+list	case	federal_office	permit_years	building_years	permit_longer_than_building	what_decides	basis
+runways	All runways in the federal auditor's survey, finished, with a full statement (median)	Federal Aviation Administration	3.7	about 4.7	against	Medians from the auditor's report, page 11 and figure 3, page 12; building read off the bar, with design	paper
+runways	The same survey, runways not finished (airports' own estimates)	Federal Aviation Administration	about 7	about 4.1	unclear	Airports' own estimates, 5 and 12 answers; runways not finished	paper
+reactors	Vogtle 3, Georgia	Nuclear Regulatory Commission	3.9	10.4	against	License application to license; first concrete to commercial operation	paper and search result
+reactors	Vogtle 4, Georgia	Nuclear Regulatory Commission	3.9	10.4	against	License application to license; first concrete to commercial operation	paper and search result
+reactors	V.C. Summer 2 and 3, South Carolina (2 units)	Nuclear Regulatory Commission	3.2	not given	unclear	Licensed; no building time given	paper
+reactors	Fermi 3, Michigan	Nuclear Regulatory Commission	6.4	not given	unclear	Licensed; no building time given	paper
+reactors	South Texas 3 and 4 (2 units)	Nuclear Regulatory Commission	8.1	not given	unclear	Licensed; no building time given	paper
+reactors	William States Lee III 1 and 2 (2 units)	Nuclear Regulatory Commission	8.8	not given	unclear	Licensed; no building time given	paper
+reactors	North Anna 3, Virginia	Nuclear Regulatory Commission	9.2	not given	unclear	Licensed; no building time given	paper
+reactors	Turkey Point 6 and 7, Florida (2 units)	Nuclear Regulatory Commission	7.9	not given	unclear	Licensed; no building time given	paper
+reactors	Levy 1 and 2, Florida (2 units)	Nuclear Regulatory Commission	not given	not given	unclear	No start date in the CEQ table	search result
+reactors	Kemmerer 1, Wyoming	Nuclear Regulatory Commission	1.9	not given	unclear	Permit in March 2026; still being built	paper
+reactors	Long Mott, Texas	Nuclear Regulatory Commission	about 1.6	not given	unclear	No building time yet	search result
+reactors	Clinch River 1, Tennessee	Nuclear Regulatory Commission	not given	not given	unclear	No building time yet	search result
+gas terminals	Sabine Pass, Louisiana	Federal Energy Regulatory Commission	1.8	3.2 or more	against	Application January 2011, first cargo February 2016	paper
+gas terminals	Cove Point, Maryland	Federal Energy Regulatory Commission	2.3	3.4	against	Order of September 29, 2014; first cargo March 2018	paper and search result
+gas terminals	Cameron, Louisiana	Federal Energy Regulatory Commission	1.9	4.6	against	Groundbreaking October 23, 2014; first cargo May 2019	paper
+gas terminals	Corpus Christi, Texas	Federal Energy Regulatory Commission	2.6	3.6	against	Building from May 2015; first cargo December 2018	paper
+gas terminals	Freeport, Texas	Federal Energy Regulatory Commission	2.0	4.8	against	Groundbreaking November 10, 2014; first cargo September 2019	paper and search result
+gas terminals	Elba Island, Georgia	Federal Energy Regulatory Commission	about 2	not given	unclear	No start of building given; leans against	paper
+gas terminals	Golden Pass, Texas	Federal Energy Regulatory Commission	3.2	about 7	against	Building from early 2019; first cargo April 2026	paper and search result
+gas terminals	Calcasieu Pass, Louisiana	Federal Energy Regulatory Commission	3.5	3.0 or less	for	Building can't have begun before the order of February 21, 2019	paper and search result
+gas terminals	Plaquemines, Louisiana	Federal Energy Regulatory Commission	4.0	3.4	for	Building from August 18, 2021; first cargo December 2024	paper
+seven power lines	SunZia, New Mexico and Arizona	Bureau of Land Management	14.0	2.8	for	Approved in January 2015, then again in May 2023 for a changed route	paper
+seven power lines	Susquehanna-Roseland, Pennsylvania and New Jersey	National Park Service	3.6	3	for	"Application March 2009; ""three-year construction project"""	paper
+seven power lines	Hampton-Rochester-La Crosse, Minnesota and Wisconsin	Rural Utilities Service	3.6	3.7	against	In practice a tie	paper and search result
+seven power lines	Boardman to Hemingway, Oregon and Idaho	Bureau of Land Management	9.9	not finished	unclear	Still being built; planned end 2027	paper and search result
+seven power lines	TransWest Express, Wyoming to Nevada	Bureau of Land Management	12.3	not finished	unclear	Still being built; first service planned for 2031	paper
+seven power lines	Gateway West, Wyoming and Idaho	Bureau of Land Management	6.6 to 11	not finished	unclear	Built in pieces; the last planned for 2036 at the earliest	paper
+seven power lines	Cascade Crossing, Oregon	U.S. Forest Service and others	not given	not given	unclear	The 210-mile line was scrapped in March 2013 for a shorter one	paper
+mines	US mines in the S&P Global count (13; 3 producing)	several	not given	not given	unclear	29 years from discovery to production, not split into permit and building; a study paid for by the mining association	paper
+mines	68 mine plans approved 2010 to 2014	Bureau of Land Management; U.S. Forest Service	2 on average, 1 month to over 11 years	not given	unclear	No building time given	search result
+highways	A typical major new highway (FHWA phase table)	Federal Highway Administration	1 to 5	2 to 6	against	Phases: preliminary design and environmental review 1 to 5 years, building 2 to 6	paper

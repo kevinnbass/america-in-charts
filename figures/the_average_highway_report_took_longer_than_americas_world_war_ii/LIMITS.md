@@ -1,0 +1,19 @@
+# What speaks against it
+
+1. **Most federal work needs no such report.** About 99% of the reviews under this law are the two shorter kinds ([CEQ, 2025](https://nepa.gov/sites/default/files/documents/CEQ_EIS_Timeline_Report_2025-1-13.pdf), page 1). This page is about the full reports only.
+2. **It got faster.** The median for all agencies fell from 3.6 years in 2019 to 2.2 in 2024 (page 2). From June 2025 to June 2026 the agencies reported 4 missed deadlines for these reports, and 164 for the shorter assessments ([CEQ to Congress, December 2, 2026](https://nepa.gov/sites/default/files/documents/Missed%20Deadlines%20Report%20to%20Congress-2026.pdf)).
+3. **The average is pulled up by a few very long ones.** CEQ calls the median the fairer measure. For highways it is 6.2 years, and 39 of the 160 took no longer than the war (38 less, one the same 1,365 days).
+4. **The clock also runs while nobody works.** Pauses can come from the agency, the applicant, Congress or a lack of money, and the table doesn't tell them apart (page 6). SunZia was approved in January 2015; New Mexico's regulator sent its application back in 2017, the company proposed a new route in 2020, and the second federal review ran from June 2021 to May 2023 ([timeline of Senator Heinrich](https://www.heinrich.senate.gov/imo/media/doc/ussenatormartinheinrichsworktodeliveronthepromiseofthesunziatransmissionproject.pdf)).
+5. **The 12 months of 1981 were guidance,** "about", and spoke of large energy projects. The same answer says that some projects "should be given more time". CEQ has since withdrawn the paper.
+6. **Permits don't generally take longer than building.** Six lists were judged by one rule: 4 cases for, 11 against, 18 undecided. Runways, both new reactors at Vogtle and six of nine gas terminals took longer to build.
+7. **It can go fast.** The Tappan Zee Bridge had its report in 0.8 years. An older plan for the same bridge and 30 miles of highway had been started in December 2002 and was dropped on the day the new one began.
+8. **"Highway report" means a report of the Federal Highway Administration.** Six of its 160 are no roads. Without them the average is 7.0 years. Such a report passes through many hands, and the table doesn't say whose turn took long.
+9. **The table ends in December 2024.** Reports of 2025 and 2026 aren't in it.
+10. **The new limits are too young to count.** Two years for a report have been law since 2023, 150 days to sue since December 3, 2026.
+11. **The war is a yardstick for time and nothing else.** It is counted from Pearl Harbor to the surrender of Japan. Others had been fighting since 1939.
+12. **The Supreme Court speaks of "some courts".** It gives no number of cases, and the table doesn't say why a single report took long.
+13. **A report has a purpose.** It shows neighbors and officials what a road does to water, air and homes before it is built. The count says how long that takes, not what it is worth.
+14. **Both parties held the White House in these years.** The highway average was 6.9 years under Obama, 7.8 in Trump's first term and 5.3 under Biden, on 121, 25 and 14 reports. 132 of the 160 had been started before the President under whom they were finished took office.
+15. **Some reports are not in the table by its own rules:** supplements, withdrawn or cancelled reports, adoptions, and reports that states made in place of Washington. Four roads that other agencies led (I-12 to Bush, the Hampstead Bypass, US-275 in Nebraska, the Northern Corridor in Utah) would bring the average of 160 from 6.9 to 6.8 years.
+16. **A few first dates in the table look slightly off.** Three of the 160 fall on a weekend, when no Federal Register appears. A shift of days or weeks doesn't move the average.
+17. **Havelock's 23 years were not all this one report.** From 1997 to 2003 the road was on the shorter track. The table counts from the first notice of 1992, and so does the final report itself.
