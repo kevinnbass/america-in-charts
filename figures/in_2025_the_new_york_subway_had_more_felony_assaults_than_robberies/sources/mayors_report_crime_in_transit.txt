@@ -1,0 +1,21 @@
+## Mayor's Management Report, Fiscal 2000, volume II, page 6 of the file. Columns: Fiscal 1999 actual, 2000 plan, 2000 actual, 2001 plan
+CRIME IN TRANSIT SYSTEM (a)
+
+o Major Felony Crimes                                                           4,540                *           4,344                      *
+  - Murder & Non-Negligent Manslaughter                                             5                *               2                      *
+  - Forcible Rape                                                                   6                *               4                      *
+  - Robbery                                                                     1,757                *           1,523                      *
+  - Felonious Assault                                                             398                *             383                      *
+  - Burglary                                                                        7                *              14                      *
+  - Grand Larceny                                                               2,367                *           2,418                      *
+
+## Mayor's Management Report, Fiscal 2001, volume II, page 6 of the file. Columns: Fiscal 2000 actual, 2001 plan, 2001 actual, 2002 plan
+CRIME IN TRANSIT SYSTEM (a)
+
+o Major Felony Crimes                                        4,344           *          4,076        *
+  - Murder & Non-Negligent Manslaughter                          2           *              1        *
+  - Forcible Rape                                                4           *              4        *
+  - Robbery                                                  1,523           *          1,329        *
+  - Felonious Assault                                          383           *            316        *
+
+

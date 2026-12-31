@@ -246,6 +246,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### In 2025 the New York subway had more felony assaults than robberies
+
+![Robberies and felony assaults counted each year on the NYPD's transit beat, 1999 to 2025: robberies fall from 1,757 to 401, felony assaults go from 398 to 593](figures/in_2025_the_new_york_subway_had_more_felony_assaults_than_robberies/CARD.png)
+
+Felony assaults and robberies in New York's subway, 1999 to 2025: robberies fell from 1,757 to 401, felony assaults rose from 398 to 593 and passed robberies in 2023. Against it: all seven major felonies together fell, and without attacks on officers and other public workers robberies still lead, 401 to 395.
+
+Folder: [figures/in_2025_the_new_york_subway_had_more_felony_assaults_than_robberies/](figures/in_2025_the_new_york_subway_had_more_felony_assaults_than_robberies/) · [LIMITS](figures/in_2025_the_new_york_subway_had_more_felony_assaults_than_robberies/LIMITS.md)
+
 #### An estimated 335,000 American murders since 1965 were never cleared
 
 ![Estimated murders, clearances and annual gaps, 1965 to 2025 excluding 2021](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/CARD.png)

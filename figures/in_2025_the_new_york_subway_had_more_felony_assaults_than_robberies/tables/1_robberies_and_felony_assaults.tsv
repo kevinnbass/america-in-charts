@@ -1,0 +1,24 @@
+year	what_the_year_is	robberies	felony_assaults	assaults_per_100_robberies	difference	standard_error_of_the_difference	source
+1999	July to June	1757	398	23	-1359	46	Mayor's Management Report
+2000	July to June	1523	383	25	-1140	44	Mayor's Management Report
+2001	July to June	1329	316	24	-1013	41	Mayor's Management Report
+2006	calendar year	944	194	21	-750	34	NYPD complaint file
+2007	calendar year	782	208	27	-574	31	NYPD complaint file
+2008	calendar year	833	185	22	-648	32	NYPD complaint file
+2009	calendar year	713	155	22	-558	29	NYPD complaint file
+2010	calendar year	715	193	27	-522	30	NYPD complaint file
+2011	calendar year	788	203	26	-585	31	NYPD complaint file
+2012	calendar year	785	205	26	-580	31	NYPD complaint file
+2013	calendar year	613	199	32	-414	28	NYPD complaint file
+2014	calendar year	438	228	52	-210	26	NYPD complaint file
+2015	calendar year	527	260	49	-267	28	NYPD complaint file
+2016	calendar year	464	313	67	-151	28	NYPD complaint file
+2017	calendar year	450	340	76	-110	28	NYPD complaint file
+2018	calendar year	486	375	77	-111	29	NYPD complaint file
+2019	calendar year	551	380	69	-171	31	NYPD complaint file
+2020	calendar year	574	361	63	-213	31	NYPD complaint file
+2021	calendar year	529	466	88	-63	32	NYPD complaint file
+2022	calendar year	606	556	92	-50	34	NYPD complaint file
+2023	calendar year	540	570	106	30	33	NYPD complaint file
+2024	calendar year	455	581	128	126	32	NYPD complaint file
+2025	calendar year	401	593	148	192	32	NYPD complaint file
