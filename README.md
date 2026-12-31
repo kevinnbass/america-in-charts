@@ -552,6 +552,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### 81 programs and gifts to change conservatives' minds, from 50 payers
+
+![81 squares, one for each program or gift: 7 from governments, 23 from foundations, groups and companies, 51 gifts on donors' tax returns, with one quotation for each.](figures/81_programs_and_gifts_to_change_conservatives_minds/CARD.png)
+
+81 programs and gifts aimed at people on the right (conservatives, Republicans, evangelicals, Trump voters, Fox News viewers), from 50 separate payers and planners, among them five parts of the federal government and two states, each with its own words. What speaks against a big reading: the 30 programs were collected because they are about the right, donors also pay to reach Democrats, on tax returns with more dollars, persuasion is legal, and no paper shows the 50 acting together.
+
+Folder: [figures/81_programs_and_gifts_to_change_conservatives_minds/](figures/81_programs_and_gifts_to_change_conservatives_minds/) · [LIMITS](figures/81_programs_and_gifts_to_change_conservatives_minds/LIMITS.md)
+
 #### Papers on extremism for soldiers, police and the FBI name pro-life, gun and Catholic groups
 
 ![An Army class listed National Right to Life as a terrorist group: the sentence from the Army's statement to Congress, with the name of the group and the words "as terrorist groups" marked yellow](figures/papers_on_extremism_for_soldiers_police_and_the_fbi_name_pro_life_gun_and_catholic_groups/CARD.png)
