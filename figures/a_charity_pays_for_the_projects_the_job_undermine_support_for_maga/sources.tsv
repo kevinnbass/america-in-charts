@@ -1,0 +1,19 @@
+file	what it is	address	sha256
+surj_job_ad.html	the job ad as saved December 31, 2026	https://surj.breezy.hr/p/df3ac8a887a301-grassroots-organizing-director	287eaa929007506d21f2f915e19bdab28dcf21e6db51dc5e690cc9658de2bf8f
+surj_give.html	the donation page as saved December 31, 2026	https://surj.org/give/	a394c8ade9aaece41948d33658ab0d4567cb8fa8fcb809ab561b5e7ee13dc745
+irs_campaign_ban.html	the IRS page as saved December 31, 2026	https://www.irs.gov/charities-non-profits/charitable-organizations/restriction-of-political-campaign-intervention-by-section-501c3-tax-exempt-organizations	b62b4d9ab58ea4fc8e957fa0e2997c9bc1bc451c26495d716a9472395609835e
+regan_461us540_cornell.html	the ruling as saved December 31, 2026	https://www.law.cornell.edu/supremecourt/text/461/540	374f1be6bedf27f9f39e459dd02cabcf0c6c17637e6f91de56978c9373771c32
+irs_form_990_2025.txt	words of the blank form for 2025	https://www.irs.gov/pub/irs-prior/f990--2025.pdf	9036251edfb26103c5f2916f87c2035dddd6f12cc9728cdf70aca8032002d78f
+surj_southern_projects.html	the page as saved December 31, 2026	https://surj.org/our-work/southern-organizing-projects/	a23951cf9438d387f341c71bf72fe3f8c4b56f76f0217d023e94aced9dbfb6b8
+charity_990_202343219349301914.xml	the charity's tax return for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202343219349301914_public.xml	2881f1d19a81d4dc36df4c22e693a0fa8b1a05f438ef02dc754d7d5b85424f90
+charity_990_202413199349316271.xml	the charity's tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413199349316271_public.xml	2bd6f24f15f30330f3948a816712454b9717bd7698fca2c8a980c9de3ab416c8
+charity_990_202532979349301958.xml	the charity's tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202532979349301958_public.xml	bdc7f79f4b19b2a77ec1d2ab0bb6a23e02120a2b0735dd5a30b38d0bf5022837
+charity_990_202642969349301624.xml	the charity's tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202642969349301624_public.xml	38cd038466b391830afc5dfbe38945d6b679501706635df3fbef9cfe2c760db4
+political_group_990_202333199349311528.xml	the political group's tax return for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202333199349311528_public.xml	12b52bf2cdb340e4b00d96b0f6ac55b0dc2698edb22d5338b41ec1ba9ecf4ae7
+political_group_990_202403199349315530.xml	the political group's tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202403199349315530_public.xml	bb7c6e5f9e7dd50c8dbd2aaab9ea3a8844ba287505507ba6545beb778e9a4983
+political_group_990_202502979349301930.xml	the political group's tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202502979349301930_public.xml	7d0ecce919f9f18e4c760f653203601099079fff2852375caa8d04f33197419c
+political_group_990_202622969349301532.xml	the political group's tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202622969349301532_public.xml	17406a10face4057a2cd6b7bfadf4e28ee51664a5592ffa5778803107367cb93
+spending_by_year.tsv	table of this page	tables/spending_by_year.tsv	1f438d67d09072f818ed26643b199b26181466c04e6266a1e51706a1bc93d1d4
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	aaaceb14e8015aed7096dfd5f8268229743299ea3487f148c0a98af31a42e125
+who_bore_the_staff_cost.tsv	table of this page	tables/who_bore_the_staff_cost.tsv	dc264799c5ac63ca1debef11966689efcf378a96b43675b4bb4ff7b9b475d229
+job_ad_sentence.png	cut out of the job ad, December 30, 2026; the color marks are mine, and the first words of the next sentence are whitened	build/crops/job_ad_sentence.png	9948d9c7d833a0d7dbff75fce2aa3ad7545d9cbcb0108b5e313350b2bc815f04

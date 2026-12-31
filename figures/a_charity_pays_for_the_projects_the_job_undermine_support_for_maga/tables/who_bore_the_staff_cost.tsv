@@ -1,0 +1,5 @@
+year	the charity	the political group	both	the charity in percent	people the charity employed	people the political group employed	the charity's return	the political group's return
+2022	1744598	1336061	3080659	56.6	0	44	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202343219349301914_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202333199349311528_public.xml
+2023	2349404	1323221	3672625	64.0	0	60	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413199349316271_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202403199349315530_public.xml
+2024	2434703	1622654	4057357	60.0	0	66	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202532979349301958_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202502979349301930_public.xml
+2025	3836349	1813790	5650139	67.9	0	68	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202642969349301624_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202622969349301532_public.xml

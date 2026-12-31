@@ -4,6 +4,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ## Figures
 
+### The tax break for charity has become a tax break for politics.
+
+![Title: A charity pays for the projects. The job: "undermine support for MAGA". Panel 1, four bars with everything the charity of Showing Up for Racial Justice spent: $2,398,155 in 2022, $3,578,054 in 2023, $3,891,094 in 2024, $5,409,630 in 2025. For the two projects: $1,004,085, $925,889, $1,742,725 and $2,189,319, together $5,862,018. Panel 2, the job ad: "GRO’s work is to undermine support for MAGA in majority white communities by winning concrete change and inoculating people against the Right’s divide-and-control messaging." Beside it the group's donation page: gifts to the group "are not tax deductible", and "For a tax deductible donation" it names its charity. Foot: the group's staff do the work and the charity pays the group back; that is legal, and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns run to 2025 and don't name the job.](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/CARD.png)
+
+Showing Up for Racial Justice, or SURJ, is hiring a director whose work is to undermine support for MAGA in majority white communities. By four tax returns its charity, whose gifts are tax-deductible, pays for the two projects that this director will lead: $2,189,319 in 2025 and $5,862,018 from 2022 to 2025. Everything the charity spent, year by year, the sentence of the job ad and the donation page on whose gifts are deductible. What speaks against a big reading: sharing staff is legal and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns don't name the job; the newest return is for 2025 and the ad is from 2026; the two projects cost less in 2023 than in 2022; foundations gave part of the charity's money.
+
+Folder: [figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/) · [LIMITS](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/LIMITS.md)
+
 ### Home and family
 
 #### More money everywhere. More people without shelter in 44 of 51 places.
