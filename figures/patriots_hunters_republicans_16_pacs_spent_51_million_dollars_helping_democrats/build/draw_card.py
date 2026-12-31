@@ -1,4 +1,4 @@
-"""Draws CARD.png and three previews: 16 PACs with names of the right, the money of the Montana hunters, a text of Principled Patriots, five names of the left."""
+"""Draws CARD.png and three previews: 15 PACs with names of the right, the money of the Montana hunters, a text of Principled Patriots, five names of the left."""
 import csv
 import sys
 from functools import lru_cache
@@ -73,22 +73,22 @@ def draw():
     def share(r):
         v = 100*num(r['largest giver gave'])/num(r.get('raised') or r['raised, 2021 to 2026'])
         return f'{v:.0f}%' if v >= 1 else f'{v:.1f}%'
-    total, big, rest = [num(N[k]) for k in ('dollars the 16 spent that way', 'dollars of the Republican Accountability PAC', 'dollars of the other 15')]
-    need(len(P) == 16 and big == num(P[0][SP]) and big+rest == total and round(total/1e6) == 51, 'the sum')
+    total, big, rest = [num(N[k]) for k in ('dollars the 15 spent that way', 'dollars of the Republican Accountability PAC', 'dollars of the other 14')]
+    need(len(P) == 15 and big == num(P[0][SP]) and big+rest == total and round(total/1e6) == 51, 'the sum')
 
-    t(L, 192, 'Patriots, Hunters, Republicans: 16 PACs', 206, 600, serif=True, width=RR-L)
+    t(L, 192, 'Patriots, Hunters, Republicans: 15 PACs', 206, 600, serif=True, width=RR-L)
     t(L, 404, 'spent $51 million helping Democrats', 206, 600, RUST, serif=True, width=RR-L)
     t(L, 520, 'Spent for Democrats or against Republicans in the elections of 2022, 2024 and 2026, by PACs with such words in their names', 62, 450, SEC, width=RR-L)
     d.line((L, 570, RR, 570), fill=INK, width=4)
 
-    t(L, 672, f'1  One PAC spent {mil(big)}, the other 15 spent {mil(rest)}', 74, 780)
+    t(L, 672, f'1  One PAC spent {mil(big)}, the other 14 spent {mil(rest)}', 74, 780)
     x0, x1, full = 1430, 2370, 700
     t(x0, 760, 'Spent', 50, 600, SEC)
     t(x1, 760, 'Largest giver, with its share of all the PAC raised', 50, 600, SEC, width=RR-x1)
     y = 770
-    told = {'Montana Hunters and Anglers Leadership Fund': 'a fund manager in New York', 'Principled Patriots PAC': 'Building America, a PAC in Los Angeles', 'Rural Freedom Network': 'its treasurer, a lawyer in Massachusetts'}
+    told = {'Montana Hunters and Anglers Leadership Fund': 'a fund manager in New York', 'Rural Freedom Network': 'its treasurer, a lawyer in Massachusetts'}
     for i, r in enumerate(P):
-        y += 84
+        y += 90
         v, on = num(r[SP]), r['PAC'] in told
         name = r['PAC']
         size, wt = 60, 700 if on or i == 0 else 500
@@ -107,7 +107,7 @@ def draw():
         t(x1+140, y, told.get(r['PAC'], r['largest giver'].replace("'", '’')), 50, 450, SEC, width=RR-x1-140)
         need(not on or told[r['PAC']] == r['largest giver'], 'the giver')
         d.line((L, y+24, RR, y+24), fill=RULE, width=2)
-    y += 60
+    y += 54
     d.line((L, y, RR, y), fill=INK, width=4)
 
     top, xr, wl = y, 1920, 1700
@@ -146,9 +146,8 @@ def draw():
     d.rectangle((xr+3, y0+3, RR-3, y1-3), fill=z.getpixel((2, 2)))
     im.paste(z, (xr+30, y0+12))
     t(xr, y1+58, 'Washington Free Beacon, Oct. 22, 2026. Christensen is the Libertarian.', 46, 450, MUTE, width=cw)
-    pp = next(r for r in P if r['PAC'] == 'Principled Patriots PAC')
-    need(pp['share of all it raised'] == '100.0%' and N['races of Principled Patriots PAC'] == '19', 'all from one giver')
-    z = t(xr, y1+240, pp['largest giver gave'], 160, 700, RUST, serif=True)
+    need(N['races of Principled Patriots PAC'] == '19', 'the races')
+    z = t(xr, y1+240, N['from Building America to Principled Patriots PAC'], 160, 700, RUST, serif=True)
     para(xr+z+36, y1+160, 'every dollar it reported, from Building America, a PAC in Los Angeles', 54, cw-z-36, 500, INK, serif=False)
     t(xr, y1+376, f"In 2024 Building America spent {N['Building America’s spending for Kamala Harris in 2024']} for Kamala Harris.", 54, 500, width=cw)
     y = max(low, y1+376)+56
@@ -169,9 +168,9 @@ def draw():
     y += 496
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, col in (('Republicans who oppose Trump started the largest PAC. Veterans, hunters and rural people are in both parties.', SEC),
-                   ('The count shows what the PACs did with their money. It doesn’t show that the left paid all 16.', SEC),
-                   ('Counted: $10,000 or more on federal candidates, at least 80% of it for Democrats or against Republicans. Principled Patriots: its own estimates.', SEC),
-                   ('Sources: Federal Election Commission, bulk files of Dec. 27, 2026; Washington Free Beacon. Yellow is ours.', MUTE)):
+                   ('The count shows what the PACs did with their money. It doesn’t show that the left paid all 15. Principled Patriots isn’t one of the 15.', SEC),
+                   ('Counted: $10,000 or more on federal candidates, at least 80% of it for Democrats or against Republicans. Dollars: regular reports to the FEC.', SEC),
+                   ('Sources: Federal Election Commission, bulk files of Dec. 27 and 31, 2026; Washington Free Beacon. Yellow is ours.', MUTE)):
         y += 72
         t(L, y, s, 54, 450, col, width=RR-L)
     return im.crop((0, 0, W, int(y+56)))

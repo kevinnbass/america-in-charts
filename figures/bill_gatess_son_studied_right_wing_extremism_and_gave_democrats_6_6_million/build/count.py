@@ -74,6 +74,8 @@ def papers(folder, Q, G, R, num):
     need(round(lone['O', 'Crockett, Jasmine']) == num['Lone Star Rising PAC, spent against a Democrat'], 'against Crockett')
     hmp = [r for r in rows(folder/'fec_spending_by_receiver_2026.csv') if (r['spe_id'], r['sup_opp'], r['cand_pty_aff']) == ('C00495028', 'O', 'REPUBLICAN PARTY')]
     need(int(float(hmp[0]['usd'])) == num['HMP, spent against Republicans'], 'HMP')
+    hmp = [r for r in rows(folder/'fec_spending_by_receiver_2026.csv') if (r['spe_id'], r['sup_opp'], r['cand_pty_aff']) == ('C00495028', 'O', 'DEMOCRATIC PARTY')]
+    need(int(float(hmp[0]['usd'])) == num['HMP, spent against Democrats'], 'HMP against Democrats')
     print(len(Q), 'quotations found;', len(raw), 'lines of gifts counted again by a second rule.')
 
 

@@ -4,6 +4,8 @@
 
 **That he shaped the commission's study.** The reports list him as an analyst. They don't say which part he works on.
 
+**That the report and the $3,000,000 came in one month.** The cover of the report says August 22, 2024, its file is of October 15, 2024, and the gift is of October 18.
+
 **That a law was broken.** Such gifts are legal, and they are public because the law asks for it.
 
 **That he works for a senator.** Many of the federal lines name "U.S. Senate" as the employer, others the Afghanistan War Commission, and three say "student". The commission is part of the legislative branch, and its website is under senate.gov.

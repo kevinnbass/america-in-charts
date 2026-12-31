@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That the left paid all 16.** The count is about spending. The table names the largest giver of each PAC, and for some of them the files show no gifts to Democrats' super PACs.
+**That the left paid all 15.** The count is about spending. The table names the largest giver of each PAC, and for some of them the files show no gifts to Democrats' super PACs.
 
 **That these PACs aren't run by Republicans, hunters or veterans.** Some are. We counted words in names and dollars spent.
 
@@ -14,4 +14,4 @@
 
 **Who will pay what Principled Patriots PAC still owes.**
 
-The files are the FEC's bulk files of December 27, 2026. PACs can still correct their reports.
+The files are the FEC's bulk files of December 27 and 31, 2026. The reports for 2026 run to November 23, or two days longer. PACs can still correct their reports.

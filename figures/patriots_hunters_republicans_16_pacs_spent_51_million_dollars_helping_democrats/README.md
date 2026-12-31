@@ -1,35 +1,34 @@
-# Patriots, Hunters, Republicans: 16 PACs spent $51 million helping Democrats
+# Patriots, Hunters, Republicans: 15 PACs spent $51 million helping Democrats
 
-![Bars for 16 PACs with words like patriot, hunter, veteran or Republican in their names. The Republican Accountability PAC spent $40.4 million, the other 15 spent $11.1 million. Below, the gifts to the Montana hunters by state, with $712,500 from New York and $10,000 from Montana, and a cut-out of the Washington Free Beacon on the texts of Principled Patriots PAC. At the bottom, five PACs with names from the left that raised $7.3 million.](CARD.png)
+![Bars for 15 PACs with words like patriot, hunter, veteran or Republican in their names. The Republican Accountability PAC spent $39.6 million, the other 14 spent $11.0 million. Below, the gifts to the Montana hunters by state, with $712,500 from New York and $10,000 from Montana, and a cut-out of the Washington Free Beacon on the texts of Principled Patriots PAC. At the bottom, five PACs with names from the left that raised $7.3 million.](CARD.png)
 
-16 PACs with words like patriot, veteran, hunter, rural, conservative or Republican in their names spent $51,469,942 for Democrats or against Republicans in the elections of 2022, 2024 and 2026. $40,363,075 of it came from the Republican Accountability PAC, which was started by Republicans who oppose Trump. The other 15 spent $11,106,867.
+15 PACs with words like patriot, veteran, hunter, rural, conservative or Republican in their names spent $50,509,920 for Democrats or against Republicans in the elections of 2022, 2024 and 2026, by their regular reports to the Federal Election Commission (FEC). $39,555,573 of it came from the Republican Accountability PAC, which was started by Republicans who oppose Trump. The other 14 spent $10,954,347.
 
 The Montana Hunters and Anglers Leadership Fund got $712,500 of its $1,268,000 for the 2024 election from New York, and $10,000 from Montana.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-## The 16 PACs
+## The 15 PACs
 
 | PAC | Raised, 2021 to 2026 | Spent for Democrats or against Republicans | Largest giver | Its share of all the PAC raised |
 | --- | ---: | ---: | --- | ---: |
-| [Republican Accountability PAC](https://www.fec.gov/data/committee/C00804856/) | $57,648,130 | $40,363,075 | Reid Hoffman, a Democratic megadonor | 16.5% |
-| [Evangelicals for America PAC](https://www.fec.gov/data/committee/C00887968/) | $3,866,936 | $3,446,000 | Good Neighbor Fund | 77.8% |
-| [Next Generation Veteran Fund](https://www.fec.gov/data/committee/C00864272/) | $1,727,137 | $1,504,119 | Principled Veterans Fund, on this list | 86.8% |
+| [Republican Accountability PAC](https://www.fec.gov/data/committee/C00804856/) | $57,648,130 | $39,555,573 | Reid Hoffman, a Democratic megadonor | 16.5% |
+| [Evangelicals for America PAC](https://www.fec.gov/data/committee/C00887968/) | $3,866,936 | $3,646,500 | Good Neighbor Fund | 77.8% |
 | [Patriot Majority PAC](https://www.fec.gov/data/committee/C00469890/) | $1,898,059 | $1,474,456 | Patriot Majority USA | 78.5% |
+| [Next Generation Veteran Fund](https://www.fec.gov/data/committee/C00864272/) | $1,727,137 | $1,433,908 | Principled Veterans Fund, on this list | 99.4% |
 | [Montana Hunters and Anglers Leadership Fund](https://www.fec.gov/data/committee/C00493262/) | $1,272,506 | $1,063,619 | a fund manager in New York | 47.2% |
-| [Rural Freedom Network](https://www.fec.gov/data/committee/C00647966/) | $1,192,025 | $744,639 | its treasurer, a lawyer in Massachusetts | 59.6% |
-| [Veterans for Responsible Leadership](https://www.fec.gov/data/committee/C00648808/) | $2,088,088 | $683,028 | St. Crispin Center for Information Studies | 20.2% |
-| [Principled Veterans Fund](https://www.fec.gov/data/committee/C00780841/) | $3,620,042 | $572,011 | With Honor Fund | 65.5% |
-| [Principled Patriots PAC](https://www.fec.gov/data/committee/C00960781/) | $250,000 | $455,469 | Building America, a PAC in Los Angeles | 100.0% |
-| [Arizona Republicans Who Believe in Treating Others With Respect](https://www.fec.gov/data/committee/C00752089/) | $494,753 | $435,177 | a private trust in California | 40.4% |
+| [Rural Freedom Network](https://www.fec.gov/data/committee/C00647966/) | $1,192,025 | $875,789 | its treasurer, a lawyer in Massachusetts | 59.7% |
+| [Veterans for Responsible Leadership](https://www.fec.gov/data/committee/C00648808/) | $2,088,088 | $683,243 | St. Crispin Center for Information Studies | 20.2% |
+| [Principled Veterans Fund](https://www.fec.gov/data/committee/C00780841/) | $3,620,042 | $572,011 | With Honor Fund II | 64.9% |
+| [Arizona Republicans Who Believe in Treating Others With Respect](https://www.fec.gov/data/committee/C00752089/) | $494,753 | $474,063 | a private trust in California | 40.4% |
 | [Patriots Prevail PAC](https://www.fec.gov/data/committee/C00855809/) | $517,650 | $379,165 | the electrical workers’ union’s PAC | 18.0% |
-| [Texans for Conservative Values](https://www.fec.gov/data/committee/C00960575/) | $158,568 | $143,500 | a giver in Austin, Texas | 50.5% |
-| [The Veterans Foundation PAC](https://www.fec.gov/data/committee/C00795864/) | $282,096 | $94,907 | a retiree in Illinois | 0.5% |
-| [Rural Groundgame 3x](https://www.fec.gov/data/committee/C00758003/) | $335,395 | $50,373 | One for All Committee | 23.9% |
+| [Texans for Conservative Values](https://www.fec.gov/data/committee/C00960575/) | $158,568 | $142,250 | a giver in Austin, Texas | 50.5% |
+| [Rural Groundgame 3x](https://www.fec.gov/data/committee/C00758003/) | $335,395 | $78,657 | One for All Committee | 23.9% |
+| [The Veterans Foundation PAC](https://www.fec.gov/data/committee/C00795864/) | $282,096 | $70,282 | a retiree in Illinois | 0.7% |
 | [Rural USA PAC](https://www.fec.gov/data/committee/C00835066/) | $57,844 | $36,255 | a retiree in Brooklyn, New York | 86.4% |
 | [Virginia Patriot PAC](https://www.fec.gov/data/committee/C00938472/) | $268,550 | $24,149 | Democracy Builders | 89.4% |
 
-[The same table as a file](tables/the_16_pacs.tsv), with later names, numbers at the Federal Election Commission (FEC), and what was spent the other way. Private givers stand here by kind and place.
+[The same table as a file](tables/the_16_pacs.tsv), with later names, numbers at the FEC, and what was spent the other way. Private givers stand here by kind and place. A gift that was returned is taken off. The address of this page and the name of the file keep the number 16: the sixteenth is Principled Patriots PAC, below, which isn’t counted.
 
 ## The Montana hunters
 
@@ -50,9 +49,9 @@ The Montana Hunters and Anglers Leadership Fund got $712,500 of its $1,268,000 f
 
 ## Principled Patriots and Rural Freedom
 
-Principled Patriots PAC worked against the Republican in 19 races for Congress in the fall of 2026 and backed somebody else in each: [the 19 races](tables/principled_patriots_19_races.tsv). All $250,000 that it reported came from Building America, a PAC in Los Angeles. In 2024 [Building America](https://www.fec.gov/data/committee/C00890392/?cycle=2024) spent $413,676 for Kamala Harris.
+Principled Patriots PAC worked against the Republican in 19 races for Congress in the fall of 2026 and backed somebody else in each: [the 19 races](tables/principled_patriots_19_races.tsv). It isn’t one of the 15, because half of the $910,938 in its notices, $455,469, went for the other candidates. All $250,000 that it reported came from Building America, a PAC in Los Angeles. In 2024 [Building America](https://www.fec.gov/data/committee/C00890392/?cycle=2024) spent $420,000 for Kamala Harris.
 
-Rural Freedom Network got 59.6% of its money from its treasurer, a lawyer in Pittsfield, Massachusetts. In 2024 it spent $167,048 for Joe Biden and then $222,090 for Kamala Harris.
+Rural Freedom Network got 59.7% of its money from its treasurer, a lawyer in Pittsfield, Massachusetts. In 2024 it spent $168,914 for Joe Biden and then $223,251 for Kamala Harris.
 
 ## The other side, by the same words
 
@@ -90,37 +89,38 @@ Rural Freedom Network got 59.6% of its money from its treasurer, a lawyer in Pit
 | What | Count | Rule |
 | --- | ---: | --- |
 | PACs with a word of the right that spent on federal candidates | 109 | words in the name: evangelical, Christian, conservative, Republican, GOP, patriot, veteran, vet, hunter, sportsmen, gun owner, rural, farm. No party committees, no candidates’ or leaders’ PACs, no names against a party ("Stop Republicans"), no names with words of both sides |
-| of these, PACs that spent against their name | 16 | $10,000 or more on federal candidates, at least 80% of it for Democrats or against Republicans. An attack on a Republican in a primary isn’t counted |
-| dollars the 16 spent that way | $51,469,942 | elections of 2022, 2024 and 2026, spending notices and reports in the FEC’s bulk files |
-| dollars of the Republican Accountability PAC | $40,363,075 | the same count |
-| dollars of the other 15 | $11,106,867 | the difference |
+| of these, PACs that spent against their name | 15 | $10,000 or more on federal candidates, at least 80% of it for Democrats or against Republicans, by the notices that PACs send in within one or two days. An attack on a Republican in a primary isn’t counted. Principled Patriots PAC is out: half of the $910,938 in its notices went for other candidates on the ballot |
+| dollars the 15 spent that way | $50,509,920 | one kind of paper for all 15: the regular reports to the FEC for the elections of 2022, 2024 and 2026. Each PAC’s total of independent spending, less attacks on Republicans in primaries and less money for Republicans or against Democrats. The Georgia runoffs of January 2021 and December 2022 aren’t primaries |
+| dollars of the Republican Accountability PAC | $39,555,573 | the same count |
+| dollars of the other 14 | $10,954,347 | the difference |
 | PACs with a word of the left that spent on federal candidates | 72 | words in the name: progressive, liberal, Democrat, socialist, left, green, justice, climate, equality, feminist, LGBT |
-| of these, PACs that worked for the other side | 5 | the same rule finds six; two of them are Green Beret PACs, which are soldiers, and are out; Lead Left PAC is in by hand, because it backed weaker Democrats |
+| of these, PACs that worked for the other side | 5 | a wider rule than for the 15: at least 80% of what they spent for or against Democrats and Republicans went against Democrats, by the notices. Three of them also backed candidates of other parties: Progressive Champions PAC, Progressive Century Project and Green Oregon. This rule finds six; two of them are Green Beret PACs, which are soldiers, and are out; Lead Left PAC is in by hand, because it backed weaker Democrats |
 | dollars the five raised | $7,264,826 | money raised, not spent |
 | gifts to the Montana hunters for 2024 | $1,268,000 | 22 gifts listed by name; another $200 came in small gifts |
 | from New York | $712,500 | 10 gifts |
 | from the fund manager in New York | $600,000 | two gifts, $100,000 and $500,000 |
 | from two unions in Washington | $225,000 | $150,000 from the union of government workers, $75,000 from the union of teachers |
 | from Montana | $10,000 | one gift |
-| the hunters’ spending for Jon Tester | $582,662 | spending notices and reports in the FEC’s bulk files |
-| the hunters’ spending against Tim Sheehy | $480,958 | spending notices and reports in the FEC’s bulk files |
-| races of Principled Patriots PAC | 19 | candidates it worked against, each of them the Republican |
-| Building America’s spending for Kamala Harris in 2024 | $413,676 | spending notices and reports in the FEC’s bulk files |
-| Rural Freedom Network for Joe Biden in 2024 | $167,048 | advertising, a video and postcards |
-| Rural Freedom Network for Kamala Harris in 2024 | $222,090 | $160,000 of it advertising, the rest postcards |
+| the hunters’ spending for Jon Tester | $582,662 | regular reports to the FEC, in its bulk files |
+| the hunters’ spending against Tim Sheehy | $480,958 | regular reports to the FEC, in its bulk files |
+| races of Principled Patriots PAC | 19 | candidates it worked against, by its notices, each of them the Republican |
+| from Building America to Principled Patriots PAC | $250,000 | its only gift, of September 23, 2026 |
+| Building America’s spending for Kamala Harris in 2024 | $420,000 | regular reports to the FEC, in its bulk files. Its two early notices said $413,676 |
+| Rural Freedom Network for Joe Biden in 2024 | $168,914 | regular reports to the FEC, in its bulk files: advertising, a video and postcards |
+| Rural Freedom Network for Kamala Harris in 2024 | $223,251 | regular reports to the FEC, in its bulk files: $160,000 of it advertising, the rest billboards, postcards, newspaper ads and signs |
 
 [The counts as a file](tables/what_was_counted.tsv)
 
 ## What speaks against a big reading
 
 1. **Republicans started the largest one.** The Republican Accountability PAC has almost four fifths of the $51 million. [Wikipedia](https://en.wikipedia.org/wiki/Republican_Accountability) names a Republican strategist, a conservative writer and a former aide to Jeb Bush among the organizers of its group. They work openly against Trump.
-2. **The right does the same.** Five PACs with names from the left raised $7,264,826 and worked for the other side. The [Campaign Legal Center](https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf) describes two of them, Lead Left and Progressive Champions.
+2. **The right does the same.** Five PACs with names from the left raised $7,264,826 and worked for the other side. They are counted by a wider rule than the 15: three of them also backed candidates of other parties. The [Campaign Legal Center](https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf) describes two of them, Lead Left and Progressive Champions.
 3. **The Libertarians' ads of 2012 are old.** Montana Hunters and Anglers ran the "real conservative" ads twelve years before the gifts of 2024. It was two groups then, a super PAC and a nonprofit. [ProPublica](https://www.hcn.org/articles/in-montana-dark-money-helped-democrats-hold-a-key-senate-seat/) also reports that Tester and the Libertarian deny that the group swung the race.
-4. **This counts what the PACs did, not who paid them.** In six of the 16, the largest giver also gave $25,000 or more to super PACs for Democrats. In a seventh, Evangelicals for America, the largest giver is the Good Neighbor Fund. For the rest the FEC's files show no such gifts by the largest giver, or gifts to both sides.
+4. **This counts what the PACs did, not who paid them.** In five of the 15, the largest giver also gave $25,000 or more to super PACs for Democrats. In a sixth, Evangelicals for America, the largest giver is the Good Neighbor Fund. For the rest the FEC's files show no such gifts by the largest giver, or gifts to both sides.
 5. **Such words belong to nobody.** Veterans, hunters and rural people are in both parties. A Democrat can be a patriot, and a hunter can vote for Tester.
-6. **Principled Patriots' sum is an estimate.** $455,469 is what its notices say it spent against the 19 Republicans. By Nov. 23, 2026 it had paid $17,349 and owed $842,208. Its spokesman told the [Free Beacon](https://freebeacon.com/democrats/abdul-el-sayeds-treasurer-behind-super-pac-pushing-third-party-libertarian-as-true-conservative-in-michigan-senate-race/) that Building America "is not involved in any of Principled Patriots' decision-making". In Alaska the candidate it backed was another Republican.
+6. **Principled Patriots isn't one of the 15.** Its notices put $455,469 against the 19 Republicans and as much for the other candidates. Those are estimates. By Nov. 23, 2026 it had paid $17,349 and owed $842,208. Its spokesman told the [Free Beacon](https://freebeacon.com/democrats/abdul-el-sayeds-treasurer-behind-super-pac-pushing-third-party-libertarian-as-true-conservative-in-michigan-senate-race/) that Building America "is not involved in any of Principled Patriots' decision-making". In Alaska the candidate it backed was another Republican.
 7. **Spent and raised are two things.** The $51 million is money spent. The $7.3 million of the other five is money raised.
-8. **Two sums at the FEC.** Its summary file gives the 16 PACs $52.4 million. It is made from the PACs' regular reports. This count is made line by line and leaves out $1.7 million of attacks on Republicans in primaries.
+8. **Two sums at the FEC.** Its summary file gives the 15 PACs $52.4 million, from the same regular reports. This count leaves out $1.7 million of attacks on Republicans in primaries and $178,078 for Republicans or against Democrats. The notices that PACs send in within one or two days, often estimates, come to $51.0 million for the same 15.
 
 What this page does not show: [LIMITS.md](LIMITS.md)
 

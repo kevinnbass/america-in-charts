@@ -73,7 +73,7 @@ def draw():
     low = crop('pyramid.png', L, 802, x2-70, 20)
     y = crop('voters.png', x2, 802, RR, 6)
     t(x2, y+196, reports, 200, 700, RUST, serif=True, width=RR-x2)
-    for i, s in enumerate(('reports on suspicious activity went to the', 'Treasury in 2023. Customers never learn', 'whether one was filed on them.')):
+    for i, s in enumerate(('reports on suspicious activity went to the', 'Treasury in fiscal 2023. Banks aren’t allowed', 'to tell a customer that they filed one.')):
         t(x2, y+278+i*66, s, 56, 500, SEC, width=RR-x2)
     y = max(low, y+278+2*66)+50
     d.line((L, y, RR, y), fill=INK, width=4)
@@ -108,7 +108,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     foot = (('Slide 21 says: “Banks don’t want to interfere with customer’s First Amendment rights”. Slide 9, on the FBI: “We cannot investigate First', SEC),
             ('Amendment protected speech”. The slides give the opinions as the speakers’ and list extremists of many kinds. No slide says to report voters.', SEC),
-            (f'The {reports} are all reports on suspicious activity of that year, whatever the subject. No slide says who drew the pyramid.', SEC),
+            (f'The {reports} are all reports on suspicious activity of that fiscal year, whatever the subject. No slide says who drew the pyramid.', SEC),
             ('Sources: the 23 slides, pages 558 to 580 of the appendix printed by the House Judiciary Committee; its report of December 6, 2024, pages 3 and 23.', MUTE))
     for part in ' '.join(s for s, _ in foot).split('“')[1:]:
         need(part.split('”')[0] in said, 'not among the quotations: '+part)

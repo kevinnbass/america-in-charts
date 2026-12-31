@@ -80,7 +80,7 @@ def draw():
 
     # panel 1: the page, and three sums
     said('psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War.')
-    t(L, y+92, 'What the commission printed about him in October 2024', 70, 780)
+    t(L, y+92, 'What the commission printed about him in 2024', 70, 780)
     with Image.open(ROOT/'build/crops/the_page.png') as c:
         c = c.convert('RGB')
     x1, y1 = L+c.width+60, y+128+c.height+60
@@ -90,7 +90,7 @@ def draw():
     t(L, y1+66, 'Efficacy means how well it works.', 58, 550, SEC)
     x = x1+80
     k = y+92
-    for v, a, b, col in ((num['to FF PAC on Oct. 18, 2024'], 'that same month, to the super PAC', 'that worked to elect Kamala Harris', INK),
+    for v, a, b, col in ((num['to FF PAC on Oct. 18, 2024'], 'in October 2024, to the big PAC', 'that worked to elect Kamala Harris', INK),
                          (dem, 'for Democrats, from January 2025 on', '', RUST),
                          (num['to Republicans'], 'for one Republican, Thomas Massie', '', INK)):
         big = 200 if v > 10000 else 150
@@ -139,7 +139,7 @@ def draw():
     d.line((x-60, y0-160, x-60, y-6), fill=RULE, width=4)
     t(x, y0-110, 'What the two biggest spend on', 70, 780, width=RR-x)
     k = y0+60
-    for name, words, v, a, b in (('HMP', '“Fighting for a Democratic Majority in the House”', num['HMP, spent against Republicans'], 'spent against Republicans in 2026,', 'with money from all its givers'),
+    for name, words, v, a, b in (('HMP', '“Fighting for a Democratic Majority in the House”', num['HMP, spent against Republicans'], 'spent against Republicans in 2025-26,', 'with money from all its givers'),
                                  ('Lone Star Rising PAC', '', num['Lone Star Rising PAC, spent against Ken Paxton'], 'spent against Ken Paxton in Texas,', 'with money from all its givers')):
         t(x, k, name, 64, 780, RUST)
         if words:

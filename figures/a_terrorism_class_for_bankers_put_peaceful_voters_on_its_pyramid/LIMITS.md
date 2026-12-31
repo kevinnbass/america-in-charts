@@ -10,6 +10,6 @@
 
 **What was said out loud.** The committee printed the slides. They have no transcript.
 
-**How many of the 4.6 million reports were about politics or terrorism.** The number covers all reports on suspicious activity in 2023. For it the committee's report cites a review of the fiscal year 2023.
+**How many of the 4.6 million reports were about politics or terrorism.** The number covers all reports on suspicious activity in fiscal 2023. The committee's report says "In 2023" and cites the Treasury's review of the fiscal year 2023 for it.
 
 **What banks do with the slides,** and how many people took the class.
