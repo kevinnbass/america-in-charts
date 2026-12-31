@@ -1,0 +1,19 @@
+# Limits
+- **Who counts as an owner.** The householder is a person in whose name the home is owned or rented. The files say whether somebody in the household owns the home. A grown child or a roommate who is on the deed isn't counted. A spouse counts even if only the other name is on the deed.
+- **Unmarried partners.** They aren't counted as owners. The 1980 file has partners and roommates in one code, so 1980 can't be split. In 2026 partners add 2.1 points to owners 25 to 34: 31.7% instead of 29.6%.
+- **Renters.** The share who rent is 34.0% in 1980 and 35.1% in 2026 for heads and spouses. With partners it is 39.8% in 2026.
+- **Who is left out.** We omit group quarters, such as barracks, prisons, dormitories and nursing homes, in 1980 and 1990 and in the American Community Survey of 2024. The Current Population Survey covers civilians outside institutions, and members of the armed forces who live with their families. It has a few records in group quarters, and they stay in the count: 30 in 2026, four of them aged 25 to 34. Without those four, 2026 is 29.6% as well. With group quarters in the count, 1980 is 50.4% for ages 25 to 34 and 62.1% for 65 and older.
+- **Two kinds of files.** Census for 1980 and 1990, March basic files of the Current Population Survey for 1994 to 1997, its March supplements for 1998 to 2026. In households the census runs higher: for householders 25 to 34 our 1990 census count is 46.3%, the official survey 44.2%. A gap of 2 points in 1980 would leave a fall of about 20 points instead of 22.
+- **Same long form.** From the census of 1980 to its successor, the American Community Survey of 2024, the share goes from 51.2% to 28.9%.
+- **1980 against the printed census.** Our count of households gives 65.0% owners. The printed table says 64.4%. For householders under 35 it is 44.5% against 43.8%, for 65 and older 70.8% against 70.1%.
+- **Missing years.** The Census Bureau's public files used here have no 1981 to 1989 and no 1991 to 1993. The lines run straight through.
+- **Records.** The tables count person records. In 2026 there are 16,107 for ages 25 to 34. One person can answer for the whole household.
+- **In the parents' home.** We count people listed as a child of the householder: 8.2% of ages 25 to 34 in 1980 and 17.9% in 2026. The Census Bureau's own table AD-1 gives 8.7% for the census of 1980 and 17.9% for 2026.
+- **The peak.** The series of the Institute for Family Studies has census files for 1900 to 1980 and the March survey from 1976. It counts unmarried partners when identifiable from 1995 and has 54% in 1980 and 35% to 36% in 2025. Its peak and the low on this chart have different bases.
+- **Changes in the survey.** The 2014 file is the part of the sample that got the older income questions. The surveys of March 2020 and 2021 fell in the pandemic. The share of 2020, 31.3%, is above both 2019 and 2021.
+- **Standard errors.** 2026, from the survey's 160 replicate weights: 0.55 points for ages 25 to 34, 0.38 for 65 and older. 2024, American Community Survey, 80 replicate weights: 0.17 and 0.11.
+- **The two lowest years.** 2016 has 28.8% and 2017 has 28.9%. With the error of a single year either can be the low.
+- **Marriage.** Married means now married and not separated. The split between marriage and ownership depends on which is changed first, so it is given as a range. It says how much of the fall goes with the smaller married share on paper. Current status can't show when people marry.
+- **The Chicago paper** covers households headed by people 25 to 44, 1980 to 2000. The rest of the fall is put on earnings risk by a model, so that part is an estimate.
+- **Price.** The median price of new houses sold and the median income of the year before taxes. New houses in 2025 aren't the houses of 1980, and the loan rate isn't in it.
+- **Official rate.** 2025 rests on 11 months, October is missing. The third quarter of 2026 has 36.6% for householders under 35.

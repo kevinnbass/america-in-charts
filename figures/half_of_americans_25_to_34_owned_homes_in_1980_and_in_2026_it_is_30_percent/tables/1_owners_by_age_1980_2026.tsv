@@ -1,0 +1,37 @@
+year	file	percent_owners_18_to_24	percent_owners_18_to_34	percent_owners_25_to_34	percent_owners_30_to_34	percent_owners_35_to_44	percent_owners_45_to_54	percent_owners_55_to_64	percent_owners_65_and_older	people_25_to_34	owners_25_to_34	records_25_to_34
+1980	census, one in a hundred	13.1	35.1	51.2	61.1	72.4	77.6	77.2	66.0	36591000	18719900	365910
+1990	census, one in a hundred	7.5	29.4	41.4	50.7	65.7	75.1	79.3	72.5	42429647	17569753	408363
+1994	Current Population Survey, March	6.4	26.8	39.3	48.1	64.0	74.0	79.1	75.1	41579824	16327419	21787
+1995	Current Population Survey, March	5.8	27.5	40.8	50.8	64.4	74.7	78.5	75.2	40995934	16712242	21022
+1996	Current Population Survey, March	6.7	27.7	40.5	50.0	63.7	73.7	79.0	76.3	40388126	16370210	17492
+1997	Current Population Survey, March	6.7	27.5	40.5	49.6	64.2	73.6	78.3	76.1	39876352	16137398	17430
+1998	Current Population Survey, March supplement	6.5	26.9	40.0	49.6	62.8	73.2	77.6	75.7	39354356	15729108	18939
+1999	Current Population Survey, March supplement	6.4	26.2	39.6	49.0	63.0	73.9	78.7	76.6	38473898	15239762	18563
+2000	Current Population Survey, March supplement	7.0	27.0	41.0	50.6	63.1	73.2	78.1	76.7	37785818	15500071	18538
+2001	Current Population Survey, March supplement	7.3	27.0	41.2	51.4	63.9	73.8	78.0	76.5	37440283	15442659	17345
+2002	Current Population Survey, March supplement	7.7	27.0	40.6	49.5	64.7	72.6	77.9	77.0	38669832	15697318	28607
+2003	Current Population Survey, March supplement	7.3	27.4	41.4	51.1	63.9	73.1	79.2	75.9	39242797	16257407	28083
+2004	Current Population Survey, March supplement	7.7	27.3	41.2	50.7	63.9	72.8	79.5	77.0	39200937	16158602	27201
+2005	Current Population Survey, March supplement	8.2	28.0	42.1	51.7	64.6	72.0	78.7	76.6	39310253	16565975	26905
+2006	Current Population Survey, March supplement	7.7	26.7	40.3	50.0	63.1	71.0	77.9	76.3	39480445	15891618	26203
+2007	Current Population Survey, March supplement	7.3	26.2	39.7	48.3	63.1	71.1	77.9	76.6	39867700	15817579	26037
+2008	Current Population Survey, March supplement	6.8	25.3	38.4	47.9	62.2	70.4	77.6	75.3	40146050	15430345	25940
+2009	Current Population Survey, March supplement	6.6	24.0	36.4	46.6	60.9	69.4	76.7	75.9	40519862	14751364	26459
+2010	Current Population Survey, March supplement	5.8	22.6	34.5	43.5	59.4	69.2	75.3	76.2	41084860	14189252	27228
+2011	Current Population Survey, March supplement	5.1	21.5	33.2	43.2	58.1	67.6	75.1	76.1	41583921	13787216	26815
+2012	Current Population Survey, March supplement	5.2	21.1	32.7	42.0	56.2	66.1	74.3	76.9	41219127	13491095	26234
+2013	Current Population Survey, March supplement	5.1	21.1	32.5	41.7	55.2	65.9	73.6	76.0	41797023	13596778	25961
+2014	Current Population Survey, March supplement	5.5	20.6	31.2	40.1	54.3	66.6	72.5	75.8	42465654	13249146	18342
+2015	Current Population Survey, March supplement	5.1	19.8	30.1	39.3	53.0	64.1	72.2	74.9	43006223	12936528	25789
+2016	Current Population Survey, March supplement	5.2	19.2	28.8	37.9	53.2	63.6	72.0	75.2	43762754	12613698	23872
+2017	Current Population Survey, March supplement	5.7	19.6	28.9	38.1	53.6	63.5	71.3	74.4	44250309	12790254	23874
+2018	Current Population Survey, March supplement	5.6	20.2	29.8	39.5	54.2	63.9	71.1	74.7	44854229	13350614	22926
+2019	Current Population Survey, March supplement	5.6	20.4	30.0	39.6	54.1	63.5	71.6	75.0	45208436	13568394	23069
+2020	Current Population Survey, March supplement	5.5	21.2	31.3	40.7	55.6	65.2	72.6	75.6	45260184	14154921	19470
+2021	Current Population Survey, March supplement	5.3	20.8	30.7	40.4	55.1	63.9	71.3	75.0	45283565	13879716	20693
+2022	Current Population Survey, March supplement	6.3	22.2	32.6	41.3	54.7	63.2	69.3	74.5	44582806	14513131	19020
+2023	Current Population Survey, March supplement	5.7	21.7	32.6	41.0	55.4	64.2	69.8	74.3	44913688	14628942	18040
+2024	Current Population Survey, March supplement	5.2	20.8	31.1	39.8	55.0	64.4	69.5	73.7	44877814	13975427	17900
+2025	Current Population Survey, March supplement	5.3	19.9	29.7	37.5	53.7	63.2	69.3	75.0	45804562	13598147	17600
+2026	Current Population Survey, March supplement	5.0	19.8	29.6	38.9	55.7	64.6	70.3	74.7	46023589	13619164	16107
+2024	American Community Survey	3.8	19.3	28.9	37.2	54.1	64.7	70.8	73.7	45225508	13053625	381953
