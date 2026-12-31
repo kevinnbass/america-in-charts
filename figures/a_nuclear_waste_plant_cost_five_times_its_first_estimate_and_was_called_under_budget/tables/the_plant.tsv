@@ -1,0 +1,7 @@
+step	year	million_dollars	word_in_the_paper	paper	place
+1	budget year 2006	440	Initial total project cost (TPC) estimate	GAO-07-336	table 1; the department's own history has 438.138
+2	2007	680	Current TPC estimate	GAO-07-336	table 1; the department's own history has 680.000 for budget year 2007
+3	2007	900	Approved Budget	Completed Projects, August 25, 2022	page 5; 899.337 in the budget request for fiscal 2020, pages 289 and 291; approved September 24, 2007
+4	2009	1340	baseline total project cost	Budget request for fiscal 2020, volume 5	pages 289 and 291; 1,339.548; approved January 12, 2009
+5	2014	2322	new Total Project Cost	Budget request for fiscal 2020, volume 5	pages 287 and 290; also "Project Budget" in the Project Dashboard of June 2020
+6	2020	2260	Actual Cost	Completed Projects, August 25, 2022	page 5; completed August 17, 2020

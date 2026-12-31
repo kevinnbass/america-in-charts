@@ -194,6 +194,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### A nuclear waste plant cost five times its first estimate and was called "under budget"
+
+![Six bars for one plant: first estimate $440 million, estimate of 2007 $680 million, approved budget of 2007 $900 million, raised in 2009 to $1.34 billion, raised again in 2014 to $2.32 billion, actual cost in 2020 $2.26 billion](figures/a_nuclear_waste_plant_cost_five_times_its_first_estimate_and_was_called_under_budget/CARD.png)
+
+The first estimate for a nuclear waste plant in South Carolina was $440 million. The budget was raised until it stood at $2.322 billion, the plant cost $2.26 billion, and in 2020 the Energy Department wrote "under budget". In December 2026 the department listed 56 big projects under way, and 18 had a budget above the original one. With all 56 and all 92 finished cleanup projects. Against it: the department's own list still measures the plant against $900 million and says No, part of the money went into earthquake safety, and 56 of 91 finished projects came in under their approved budget by more than 1 percent.
+
+Folder: [figures/a_nuclear_waste_plant_cost_five_times_its_first_estimate_and_was_called_under_budget/](figures/a_nuclear_waste_plant_cost_five_times_its_first_estimate_and_was_called_under_budget/) · [LIMITS](figures/a_nuclear_waste_plant_cost_five_times_its_first_estimate_and_was_called_under_budget/LIMITS.md)
+
 #### Only 1 in 100 hourly workers is paid $7.25 or less
 
 ![One line, 1979 to 2026: of 100 hourly workers, how many were paid the federal minimum or less. 15 in 1980, 2.5 in 2005, 6 in 2010, 1 in 2026](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/CARD.png)
