@@ -1,0 +1,19 @@
+# Limits
+- **One dot a paper.** A paper with several groups or models gives one dot. The U.S. test of teachers (70%) and students (62%) is one dot at 64.6%, weighted by readers. The article test with five frequent users and four others is one dot at 75.8%. It uses the first 60 articles, individual scores from Table 1.
+- **What counted as right** is each paper's own rule. In the test of 72 linguistics reviewers (Casal and Kessler) "not sure" counted as wrong. Its 38.9% is the average of human and AI scores (44.1% and 33.7%). A coin always chooses one of the two authors and averages 50%. Without Casal the middle score is 57.6%. The Japanese test of public comments also scores the midpoint of its scale as wrong. The dentist test also allowed "Unsure", 10.0% of its answers, and its summary gives 56.0% balanced accuracy without saying how they count.
+- **Votes.** The Italian news test marks a text by the average rating of its readers, the Russian test by majority vote. Both print a share of texts judged right, not a share of single guesses.
+- **Averages.** Where human and AI texts are averaged, the result can differ from the raw share. The Chinese poetry test prints an average of 51.25% for its four readers, and that is the dot. The average of human and AI texts would be 43.3%, because the readers called most texts AI.
+- **Two answers only.** The test in nine languages has 21 rows. The 21 displayed rates average 88.8%. The 19 binary rows average 87.9%, and that is the dot. The paper reports 87.6% for all. Table 1 lists the 7,678 examples of the 19 rows under answers.
+- **Two tests without a dot.** Nabata and others: The abstract says "41 participants responded" and "Eighteen (40.0%)". 18/41 gives 43.9%. The suggested denominator of 45 exceeds the stated sample. Ma and others: Table 4 calls 66.20% recall. The averaging method and counts by source are unspecified. With 40.0% and 66.2% as two more dots the middle score would also be 57.6%.
+- **Papers that disagree with themselves.** Jaeger prints 38 of 66 as 57%, but the counts round to 58%. The dot uses the counts. With the printed 57% the middle score would be 57.3%. Table VIII of Biswas implies 109 AI and 34 human correct, 143/320. The prose says 110 and 34, or 45.0%. The dot is the printed 44.7%.
+- **Pairs of answers.** The test of ChatGPT answers counts only its pair test, 90% in English and 93% in Chinese. For single texts it gives the share of AI answers caught: 81% and 86% for heavy users, 48% and 54% for others.
+- **Only the first round.** The English instructors in China got 61.6% in the first round and 67.7% after some training. The Czech readers told only at the end got 55.4%, those told after each guess 65.1%. The dots show the first of the two.
+- **Only the first study.** Readers of responses to a joke prompt got 51.1% in Study 1. Study 2 used AI responses with deliberate errors and gave 39.2%. Xu's abstract mentions only AI responses in Study 2, so it has no part in the dot.
+- **One human text.** The Japanese test of public comments has seven AI texts and one by a person.
+- **Small tests.** One test has 6 answers, one 32, one 44. The middle score of the 36 tests with at least 100 answers listed is 55.9%.
+- **Summaries.** For 32 tests the number comes from the published summary of the paper, for 30 from the paper. The middle score is 60.1% for the 32 and 54.8% for the 30.
+- **Publication.** Which results get printed isn't left to chance. That can push the shares up or down.
+- **Preprints.** Several papers are preprints that no journal has reviewed.
+- **Models.** The AI texts run from GPT-2 to models of 2026. A share holds for the model that was tested.
+- **Languages.** English, German, Czech, Italian, Hungarian, Spanish, Russian, Chinese, Japanese and others.
+- **Before 2022** isn't counted.

@@ -1,0 +1,16 @@
+test	year	address	why it has no dot
+Hyatt and others	2025	https://doi.org/10.1152/advan.00235.2024	Hyatt reports a range of 84–95% for human raters. The 5.0% false positives give no share for the AI texts
+Liu and others	2024	https://doi.org/10.1007/s40979-024-00155-6	Liu says professors caught at least 96% and misclassified 12% of human articles. The balanced score is at least 92%, not necessarily 92%
+Avetisian and others	2026	https://doi.org/10.4300/jgme-d-25-00418.1	gives 19 of 40 for AI statements and 22 of 39 for human ones, and its summary does not say whether these are right guesses
+Nabata and others	2025	https://doi.org/10.1007/s13304-025-02106-3	The abstract says '41 participants responded' and 'Eighteen (40.0%)'. 18/41 gives 43.9%. The suggested denominator of 45 exceeds the stated sample
+Ma and others	2023	https://arxiv.org/abs/2301.10416	Table 4 calls 66.20% recall. The averaging method and counts by source are unspecified
+Murray and Tersigni	2024	https://doi.org/10.37074/jalt.2024.7.2.12	gives the share of 20 instructors who got all four essays right (35%), and no share of right guesses
+Fleckenstein and others	2024	https://doi.org/10.1016/j.caeai.2024.100209	says that 89 new and 200 experienced teachers could not identify the texts, and gives no share in its summary
+Stock-Homburg	2025	https://doi.org/10.1111/caim.70000	says "only slightly above chance level", and gives no share in its summary
+Hau and others	2026	https://doi.org/10.1007/s00146-026-03125-3	describes how 88 readers judged pairs, and gives no share in its summary
+Paik and others	2026	https://doi.org/10.1073/pnas.2534309123	says "only slightly above chance", and gives no share in its summary
+Hakam and others	2024	https://doi.org/10.2196/52164	says that researchers could not identify the texts, and gives no share in its summary
+Farrell	2026	https://arxiv.org/abs/2601.15828	gives the share of 68 translators who could tell, and no share of right guesses
+Loth and others	2026	https://arxiv.org/abs/2604.03755	The paper reports continuous source ratings, and no share of right guesses
+Dugan and others	2023	https://arxiv.org/abs/2212.12672	asks where in a text the machine starts, so a coin does not get 50
+Uchendu and others	2023	https://arxiv.org/abs/2304.01002	asks which of three paragraphs is by a machine, so a coin does not get 50

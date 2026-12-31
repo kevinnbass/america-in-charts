@@ -510,6 +510,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### AI or human? Middle score: 58%. A coin gets 50%.
+
+![62 dots, one for each test, by kind of text, next to a line for a coin at 50 percent and a line for the middle score at 58 percent](figures/ai-or-human-the-middle-score-is-58-percent-and-a-coin-gets-50/CARD.png)
+
+62 scores from published tests of whether people can tell AI writing from human writing: the middle one is 58%, and a coin gets 50%. Against it: people who use AI a lot did far better, and about half of the scores come from published summaries.
+
+Folder: [figures/ai-or-human-the-middle-score-is-58-percent-and-a-coin-gets-50/](figures/ai-or-human-the-middle-score-is-58-percent-and-a-coin-gets-50/) · [LIMITS](figures/ai-or-human-the-middle-score-is-58-percent-and-a-coin-gets-50/LIMITS.md)
+
 #### Misconduct was found. Washington declined 82 times and made 2 findings.
 
 ![The federal Office of Research Integrity, 2006 to 2025: findings of misconduct in black, 14 in 2006 and 2 in 2025, and in red the cases it declined after an institution had found misconduct, 6 in 2006 and 82 in 2025](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/CARD.png)

@@ -1,0 +1,118 @@
+key	file	passage
+porter	porter2024.abstract.txt	46.6% accuracy
+porter	porter2024.abstract.txt	N = 16,340
+porter	porter2024.abstract.txt	below chance levels
+czech	czechpoetry2026.pdf	45.8% correct on average
+haiku	haiku2026.pdf	recognition accuracy of 0.670
+haiku	haiku2026.pdf	recognition accuracy = 0.503
+zeroshot	poetryzeroshot2026.pdf	accuracy was 44.69%
+zeroshot	poetryzeroshot2026.pdf	Global Accuracy 0.4469 320
+zeroshot	poetryzeroshot2026.pdf	corpus of 180 unique
+tang	chinesepoetry2026.pdf	47.00% and 53.83%, the average Accuracy is
+tang	chinesepoetry2026.pdf	around 51.25%
+tang	chinesepoetry2026.pdf	nese classical poetry and literature education be-
+style	stylematters2026.abstract.txt	30% for human-written and 34% for AI-generated
+style	stylematters2026.abstract.txt	34% for human-written and 40% for AI-generated
+sears	sears2026.pdf	167 participants (39.39%)
+sears	sears2026.pdf	250 participants (51.97%)
+szabo	szabo2026.abstract.txt	successful than chance (66%)
+szabo	szabo2026.abstract.txt	576 participants
+crime	mcglinchey2025.pdf	a mean of 4.42
+crime	mcglinchey2025.pdf	displayed 10 text excerpts
+novels	mcglinchey2026.pdf	297/595
+waltzer	waltzer2023.abstract.txt	70% for teachers
+waltzer	waltzer2023.abstract.txt	students (62%)
+waltzer	waltzer2023.abstract.txt	69 high school teachers, 140 high school students
+revell	revell2024.pdf	54 were correctly identified
+revell	revell2024.pdf	of the 40 essays that were actually AI-authored
+revell	revell2024.pdf	categorized 24 as
+fiedler	fiedler2025.abstract.txt	57 % for AI texts and 64 % for human
+doru	doru2025.abstract.txt	48 out of 69 (70%)
+doru	doru2025.abstract.txt	35 experts
+saarna	shortessay2024.pdf	204 out of 376 essays
+arguegpt	arguegpt2023.pdf	61.6% in the first round
+dedic	dedicaite2025.abstract.txt	72% vs. 58%
+dedic	dedicaite2025.abstract.txt	295 university teachers
+dang	dang2026.abstract.txt	Attribution accuracy was 63.8%
+dang	dang2026.abstract.txt	4,032 blinded
+ajet	ajet2023.abstract.txt	half of the time
+yeadon	yeadon2024.pdf	68%, 67%, 63%, 57% and 57%
+yeadon	yeadon2024.pdf	(60 PDFs × five markers)
+gao	gao2023.abstract.txt	68% of generated abstracts
+gao	gao2023.abstract.txt	14% of original abstracts
+makiev	makiev2023.abstract.txt	34.9%
+makiev	makiev2023.abstract.txt	31.7%
+makiev	makiev2023.abstract.txt	76.2%
+stadler	stadler2025.abstract.txt	identified 62% of AI-generated abstracts and misclassified 38%
+dental	dental2026.abstract.txt	Balanced accuracy was 56.0%
+dental	dental2026.abstract.txt	Of 1377 classifications
+urology	urology2026.abstract.txt	49.3% of the time
+urology	urology2026.abstract.txt	62.4% for human-written
+urology	urology2026.abstract.txt	480 judgments
+radiology	radiology2023.pdf	51.5 57.1 54.8
+radiology	radiology2023.pdf	55.6 70 60.8
+radiology	radiology2023.pdf	53.7 56.1 57.2
+foot	foot2024.abstract.txt	Among 216 responses, 109 (50.5%)
+cheng	cheng2023.abstract.txt	93% (224/240)
+casal	casal2023.pdf	rate of only 38.9%
+levin	levin2024.abstract.txt	300/600 (50%)
+levin	levin2024.abstract.txt	30 reviewers discriminated 20 abstracts
+gyn	gyn2024.abstract.txt	average accuracy of 49.7%
+gyn	gyn2024.abstract.txt	26 faculty and 4 fellows
+oto	oto_abs2026.abstract.txt	recognition accuracy was 44.7%
+oto	oto_abs2026.abstract.txt	Twenty otolaryngologists
+neuro	neurosurg2025.abstract.txt	61% of the time
+soni	summaries2023.pdf	human reviewers was reported to be
+soni	summaries2023.pdf	Generated 33 29
+soni	summaries2023.pdf	Original 20 15
+seizures	seizures2026.abstract.txt	Four of 6 (67%) pairs
+ortho	ps_ortho2024.abstract.txt	dropped to 74% when including ChatGPT
+ortho	ps_ortho2024.abstract.txt	(79/90)
+ortho	ps_ortho2024.abstract.txt	(81/90)
+ortho	ps_ortho2024.abstract.txt	(40/90)
+pediatric	ps_ped2025.abstract.txt	with 59% accuracy
+plastic	ps_plastic2024.abstract.txt	human and AI letters was 65.9%
+medschool	vaccaro2026.abstract.txt	a 56% accuracy
+medschool	vaccaro2026.abstract.txt	325 scoring rubrics
+physio	ptps2025.abstract.txt	accuracy (97% and 99%)
+rochester	surgdreams2024.abstract.txt	ChatGPT 40.0
+rochester	surgdreams2024.abstract.txt	human 20.0
+obgyn	ps_anes2025.pdf	Total Combined Correct 38/66 57%
+refusal	refusal2025.pdf	80 correct out of a total 108
+frank	frank2024.pdf	Text 51.50% 9.40% 54.48% 10.30% 52.45%
+italy	puccetti2024.pdf	Llama 7B pretrain 83.2
+italy	puccetti2024.pdf	Llama 7B finetuned 69.5
+russell	russell2025.pdf	Avg. TPR 56.7 92.7
+russell	russell2025.pdf	Avg. FPR 51.7 4.0
+russell	russell2025.pdf	on only one out of 300 articles
+russell	russell2025.pdf	FPR of 52.5% (Table 1)
+nine	wang2025_multilingual.pdf	Dialect Tweet 900 1 BSc. I. Single-binary Zero 50.1
+nine	wang2025_multilingual.pdf	IV. Pair-four-class Zero 97.0
+nine	wang2025_multilingual.pdf	III. Triplet-three-class Few 97.2
+nine	wang2025_multilingual.pdf	average accuracy of the human expert guesses is 87.6%
+turing	turing2026.abstract.txt	(around 59%)
+turing	turing2026.abstract.txt	7943 after quality
+milicka	milicka2025.pdf	rate of 55.4%
+zhu	zhu2025.pdf	49.93% taskers responded incorrectly
+zhu	zhu2025.pdf	43.1% responding incorrectly
+zhu	zhu2025.pdf	50.06%
+jakesch	jakesch2023.pdf	51.7% accuracy participants achieved
+questionnaire	questionnaires2024.pdf	= 76.19%
+questionnaire	questionnaires2024.pdf	TN 333 (79.3%)
+questionnaire	questionnaires2024.pdf	TP 307 (73.1%)
+hotel	froehnel2025.abstract.txt	accuracy= 53.2%
+hotel	froehnel2025.abstract.txt	906 review classifications
+patient	reviews2024.abstract.txt	identified in 59.6% of cases
+patient	reviews2024.abstract.txt	9000 classification
+spitale	spitale2023.pdf	around 0.5 on average
+spitale	spitale2023.pdf	(0.63 vs 0.37
+threads	collective2026.pdf	Overall accuracy was 50.4%
+reddit	bouleimen2025.pdf	success rate was 0.61
+peer	peer2024.abstract.txt	mean accuracy = 43.10%
+russian	shamardina2022.pdf	Human baseline 0.66666
+russian	shamardina2022.pdf	aggregated as the majority vote label
+answers	guo2023.pdf	All 0.90 0.81 0.48
+answers	guo2023.pdf	All 0.93 0.86 0.54
+comments	strategies2026.html	detection accuracy was 43.7%
+comments	strategies2026.html	identified in 45.4% of judgments
+joke	toerr2026.abstract.txt	near chance accuracy (51.1%)
