@@ -552,6 +552,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Papers on extremism for soldiers, police and the FBI name pro-life, gun and Catholic groups
+
+![An Army class listed National Right to Life as a terrorist group: the sentence from the Army's statement to Congress, with the name of the group and the words "as terrorist groups" marked yellow](figures/papers_on_extremism_for_soldiers_police_and_the_fbi_name_pro_life_gun_and_catholic_groups/CARD.png)
+
+32 papers on extremism for soldiers, police and the FBI: 19 name groups or ideas on the right, 20 on the left. Among them an Army class that listed National Right to Life as a terrorist group and an FBI memo with a list of nine Catholic "hate groups" from the Southern Poverty Law Center. What speaks against a big reading: PETA stood on the same slides, the Army and the FBI took both papers back, and the FBI memo is about a small minority of Catholics.
+
+Folder: [figures/papers_on_extremism_for_soldiers_police_and_the_fbi_name_pro_life_gun_and_catholic_groups/](figures/papers_on_extremism_for_soldiers_police_and_the_fbi_name_pro_life_gun_and_catholic_groups/) · [LIMITS](figures/papers_on_extremism_for_soldiers_police_and_the_fbi_name_pro_life_gun_and_catholic_groups/LIMITS.md)
+
 #### A PAC called "Our Heritage Matters" attacked 35 Republicans and no Democrat
 
 ![A bar chart of all 35 Republicans whom the PAC Our Heritage Matters attacked, with the dollars spent against each, from $848,021 against Roger Marshall of Kansas to $23,141 against Mike Beltran of Florida. Beside it in large figures: 35 Republicans, 0 Democrats. A cut-out of an article: the mailers say Ciscomani "prioritizes Mexico over America". Below, the donors "Patriotic Duty Initiative", "Defund the Radicals" and "Stop China Now", and the sum $1,773,765, which stands in two tax returns.](figures/a_pac_called_our_heritage_matters_attacked_35_republicans_and_no_democrat/CARD.png)
