@@ -372,6 +372,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Harvard has more managers and professionals than undergraduates
+
+![Three fields of dots for Harvard: 9,952 managers and professionals, 9,095 undergraduates, 3,721 professors and researchers. Under them two bars for all American colleges: 684,147 managers and other professionals added, 327,548 professors](figures/harvard_has_more_managers_and_professionals_than_undergraduates/CARD.png)
+
+Without its medical school Harvard reported 9,952 managers and professionals, 9,095 undergraduates and 3,721 professors and researchers for fall 2023. Across the country colleges added two full-time managers and other professionals for every full-time professor from 1976 to 2011. Against it: Harvard also has 21,291 graduate students, the number holds librarians, computer and lab staff, only four big colleges look like this, and part of the growth can be old jobs with new titles.
+
+Folder: [figures/harvard_has_more_managers_and_professionals_than_undergraduates/](figures/harvard_has_more_managers_and_professionals_than_undergraduates/) · [LIMITS](figures/harvard_has_more_managers_and_professionals_than_undergraduates/LIMITS.md)
+
 #### Most people in default on student loans had borrowed $12,000 or less
 
 ![Two panels. In default at the end of 2019, by what they had borrowed: $12,000 or less 63%, more than $12,000 37%. Defaulted within 12 years, borrowers who started college in 2003-04, by where they stood six years later: out of school, no degree or certificate 45%, certificate 44%, still enrolled at a less-than-4-year school, no degree or certificate 31%, still enrolled at a 4-year school, no degree or certificate 28%, associate's degree 22%, bachelor's degree or higher 8%](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/CARD.png)
@@ -513,6 +521,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### In 2025 America made 66 notable AI models. The EU made one.
+
+![Bars side by side for each year from 2016 to 2026. America made 66 notable AI models in 2025 and the EU one. Under them the words of EU digital law, added up: about 700,000 since 2024.](figures/america_66_notable_ai_models_the_eu_one/CARD.png)
+
+In 2025 America made 66 notable AI models and the European Union one, on Epoch AI's list of December 31, 2026. Beside it the EU's digital laws for companies since 2016: at least 21, about 700,000 words with their annexes. Against it: the gap is older than these laws, the list still grows, and on Epoch's longer list, notable or not, it is 289 to 44.
+
+Folder: [figures/america_66_notable_ai_models_the_eu_one/](figures/america_66_notable_ai_models_the_eu_one/) · [LIMITS](figures/america_66_notable_ai_models_the_eu_one/LIMITS.md)
 
 #### The UN wanted $400 million for Haiti, and its fund got $21.9 million
 

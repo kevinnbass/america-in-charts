@@ -1,0 +1,879 @@
+day	model	organizations	countries
+2016-01-27	AlphaGo Lee	DeepMind	United Kingdom
+2016-02-04	A3C FF hs	Google,University of Montreal / Université de Montréal	United States of America,Canada
+2016-02-23	Inception-ResNet-V2	Google	United States of America
+2016-02-23	Inceptionv4	Google	United States of America
+2016-02-24	SqueezeNet	DeepScale,University of California (UC) Berkeley,Stanford University	United States of America,United States of America,United States of America
+2016-03-02	Double DQN	Google DeepMind	United States of America
+2016-03-04	Named Entity Recognition model	Carnegie Mellon University (CMU)	United States of America
+2016-03-12	Template Adaptation	University of Oxford	United Kingdom
+2016-04-05	Dueling DQN	Google DeepMind	United States of America
+2016-04-30	Gated HORNN (3rd order)	York University	Canada
+2016-05-08	LRR-4X	UC Irvine	United States of America
+2016-06-16	PixelCNN	Google DeepMind	United States of America
+2016-06-17	CMS-RCNN	IEEE	Multinational
+2016-06-20	Segmental RNN	University of Edinburgh,Carnegie Mellon University (CMU),University of Washington	United Kingdom,United States of America,United States of America
+2016-06-21	R-FCN	Tsinghua University,Microsoft Research	China,United States of America
+2016-06-27	CCL	SenseTime,Chinese University of Hong Kong (CUHK),Chinese Academy of Sciences	Hong Kong,Hong Kong,China
+2016-07-15	Character-enriched word2vec	Facebook AI Research	United States of America,France
+2016-08-22	SimpleNet	Sensifai,Islamic Azad University,Technicolor R&I,Institute for Research in Fundamental Sciences (IPM)	Belgium,Iran (Islamic Republic of),France,Iran (Islamic Republic of)
+2016-08-25	DenseNet-264	Tsinghua University,Facebook AI Research,Cornell University	China,United States of America,France,United States of America
+2016-09-08	LF-MMI	Johns Hopkins University,Cornell University	United States of America,United States of America
+2016-09-12	MS-ensemble-speech-recognition	Microsoft	United States of America
+2016-09-12	WaveNet	Google DeepMind	United States of America
+2016-09-15	Youtube recommendation model	Google	United States of America
+2016-09-17	ResNet-1001	Microsoft	United States of America
+2016-09-17	ResNet-200	Microsoft Research Asia	China
+2016-09-19	Wide Residual Network	Université Paris-Est	France
+2016-09-26	GNMT	Google	United States of America
+2016-09-26	Pointer Sentinel-LSTM (medium)	MetaMind Inc,Salesforce	United States of America,United States of America
+2016-10-07	Xception	Google	United States of America
+2016-10-08	GAWWN	University of Michigan,Max Planck Institute for Informatics	United States of America,Germany
+2016-10-28	SPIDER2	Griffith University,University of Iowa,Dezhou University	Australia,United States of America,China
+2016-11-04	VD-LSTM+REAL Large	Salesforce Research,Stanford University	United States of America,United States of America
+2016-11-05	BIDAF	University of Washington,Allen Institute for AI	United States of America,United States of America
+2016-11-05	NAS with base 8 and shared embeddings	Google Brain	United States of America
+2016-11-05	NASv3 (CIFAR-10)	Google Brain	United States of America
+2016-11-06	DLDL (PASCAL)	University of Oxford	United Kingdom
+2016-11-07	DTN (Domain Transfer Network)	Facebook AI Research	United States of America,France
+2016-11-16	DAC-CSR	Jiangnan University,University of Surrey	China,United Kingdom
+2016-11-16	ResNeXt-101 (64×4d)	University of California San Diego,Facebook	United States of America,United States of America
+2016-11-16	ResNeXt-50	University of California San Diego,Facebook	United States of America,United States of America
+2016-11-17	PolyNet	Chinese University of Hong Kong (CUHK)	Hong Kong
+2016-11-21	Image-to-image cGAN	University of California (UC) Berkeley	United States of America
+2016-12-02	Elastic weight consolidation	DeepMind	United Kingdom
+2016-12-02	PointNet	Stanford University	United States of America
+2016-12-05	GAN-Advancer	OpenAI	United States of America
+2016-12-13	HR-ResNet101	Carnegie Mellon University (CMU)	United States of America
+2016-12-15	3DMM-CNN	University of Southern California	United States of America
+2016-12-23	EnhanceNet	Max Planck Institute for Intelligent Systems	Germany
+2016-12-25	YOLOv2	University of Washington,Allen Institute for AI	United States of America,United States of America
+2017-01-06	DeepStack	University of Alberta,Charles University,Czech Technical University	Canada,Czechia,Czechia
+2017-01-07	OR-WideResNet	Duke University,University of Chinese Academy of Sciences	United States of America,China
+2017-01-23	MoE-Multi	Jagiellonian University,Google Brain	Poland,United States of America
+2017-02-01	DnCNN	Harbin Institute of Technology,Hong Kong Polytechnic University,ULSee Inc.,Xi’an Jiaotong University	China,Hong Kong,China,China
+2017-03-15	Prototypical networks	University of Toronto,Twitter	Canada,United States of America
+2017-03-30	Mask R-CNN	Facebook AI Research	United States of America,France
+2017-03-31	WGAN-GP	Courant Institute of Mathematical Sciences,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)	United States of America,Canada
+2017-04-17	MobileNet	Google	United States of America
+2017-04-27	DeepLab (2017)	Johns Hopkins University,Google,University College London (UCL)	United States of America,United States of America,United Kingdom
+2017-05-08	Mnemonic Reader	Fudan University,Microsoft Research	China,United States of America
+2017-05-25	SRGAN	Twitter	United States of America
+2017-06-01	Inflated 3D ConvNet	DeepMind,University of Oxford	United Kingdom,United Kingdom
+2017-06-07	PointNet++	Stanford University	United States of America
+2017-06-08	Reading Twice for NLU	DeepMind	United Kingdom
+2017-06-10	EDSR	Seoul National University	South Korea
+2017-06-12	Transformer	Google Research,Google Brain	United States of America,United States of America
+2017-06-13	HRA	Maluuba,Microsoft	Canada,United States of America
+2017-06-17	DeepLabV3	Google	United States of America
+2017-06-30	NoisyNet-Dueling	DeepMind	United Kingdom
+2017-07-03	ShuffleNet v1	Megvii Inc	China
+2017-07-07	DeepLoc	Technical University of Denmark,University of Copenhagen	Denmark,Denmark
+2017-07-10	JFT	Google Research,Carnegie Mellon University (CMU)	United States of America,United States of America
+2017-07-18	AWD-LSTM	DeepMind,University of Oxford	United Kingdom,United Kingdom
+2017-07-21	NASNet-A	Google Brain	United States of America
+2017-07-21	PSPNet	Chinese University of Hong Kong (CUHK)	Hong Kong
+2017-07-25	ConvS2S (ensemble of 8 models)	Meta AI	United States of America
+2017-07-30	GSM	Peking University,Microsoft Research	China,United States of America
+2017-08-07	AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2)	Salesforce Research	United States of America
+2017-08-07	RetinaNet-R101	Facebook AI Research	United States of America,France
+2017-08-07	RetinaNet-R50	Facebook AI Research	United States of America,France
+2017-08-11	OpenAI TI7 DOTA 1v1	OpenAI	United States of America
+2017-08-14	EI-REHN-1000D	Korea Advanced Institute of Science and Technology (KAIST)	South Korea
+2017-08-16	NeuMF (Pinterest)	Shandong University,Texas A&M,National University of Singapore,Columbia University	China,United States of America,Singapore,United States of America
+2017-08-19	Libratus	Carnegie Mellon University (CMU)	United States of America
+2017-08-29	GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2)	Ben-Gurion University of the Negev	Israel
+2017-09-05	SENet (ImageNet)	Chinese Academy of Sciences,University of Oxford	China,United Kingdom
+2017-09-06	PyramidNet	Korea Advanced Institute of Science and Technology (KAIST)	South Korea
+2017-09-15	ISS	Duke University,Microsoft	United States of America,United States of America
+2017-09-21	LSTM + dynamic eval	University of Edinburgh	United Kingdom
+2017-09-26	AWD-LSTM+WT+Cache+IOG (WT2)	NTT Communication Science Laboratories	Japan
+2017-10-06	Rainbow DQN	DeepMind	United Kingdom
+2017-10-18	AlphaGo Zero	DeepMind	United Kingdom
+2017-10-19	AlphaGo Master	DeepMind	United Kingdom
+2017-10-27	ProgressiveGAN	Nvidia	United States of America
+2017-10-28	PhraseCond	Carnegie Mellon University (CMU),University of Pittsburgh	United States of America,United States of America
+2017-10-29	S-Norm	University of Washington,Allen Institute for AI	United States of America,United States of America
+2017-10-31	DCN+	Salesforce Research	United States of America
+2017-10-31	Fraternal dropout + AWD-LSTM 3-layer (WT2)	Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal	Poland,Canada,Canada
+2017-11-02	VQ-VAE	DeepMind	United Kingdom
+2017-11-10	AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)	Carnegie Mellon University (CMU)	United States of America
+2017-11-21	TriNet	Visual Computing Institute,RWTH Aachen University	Germany,Germany
+2017-12-01	DL scaling Image	Baidu	China
+2017-12-01	DL scaling LM	Baidu	China
+2017-12-01	DL scaling speech	Baidu	China
+2017-12-05	AlphaZero	DeepMind	United Kingdom
+2018-01-30	T-DMCA	Google Brain	United States of America
+2018-02-01	ELMo	University of Washington,Allen Institute for AI	United States of America,United States of America
+2018-02-01	QRNN	Salesforce Research	United States of America
+2018-02-05	IMPALA	DeepMind	United Kingdom
+2018-02-07	DeepLabV3+	Google	United States of America
+2018-02-15	TCN (P-MNIST)	Carnegie Mellon University (CMU),Intel Labs	United States of America,United States of America
+2018-03-01	Chinese - English translation	Microsoft	United States of America
+2018-03-22	4 layer QRNN (h=2500)	Salesforce Research	United States of America
+2018-04-08	YOLOv3	University of Washington	United States of America
+2018-05-02	ResNeXt-101 32x48d	Facebook	United States of America
+2018-05-03	Dropout-LSTM+Noise(Bernoulli) (WT2)	Columbia University,New York University (NYU),Princeton University	United States of America,United States of America,United States of America
+2018-05-22	aLSTM(depth-2)+RecurrentPolicy (WT2)	University of Manchester,Alan Turing Institute	United Kingdom,United Kingdom
+2018-06-01	GPT-1	OpenAI	United States of America
+2018-06-05	Relational Memory Core	DeepMind,University College London (UCL)	United Kingdom,United Kingdom
+2018-06-18	MobileNetV2	Google	United States of America
+2018-07-03	FTW (For The Win)	DeepMind	United Kingdom
+2018-07-10	Big-Little Net	IBM	United States of America
+2018-07-10	Big-Little Net (speech)	IBM	United States of America
+2018-08-14	AWD-LSTM-MoS+PDR + dynamic evaluation (WT2)	IBM	United States of America
+2018-08-28	Big Transformer for Back-Translation	Facebook AI Research,Google Brain	United States of America,France,United States of America
+2018-08-30	(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2)	NTT Communication Science Laboratories,Tohoku University	Japan,Japan
+2018-09-10	NetSurfP-2.0	Technical University of Denmark,University of Copenhagen,Universidad Nacional de San Martín,AIMST University	Denmark,Denmark,Argentina,Malaysia
+2018-09-17	Transformer + Simple Recurrent Unit	ASAPP,Cornell University,Google,Princeton University	United States of America,United States of America,United States of America,United States of America
+2018-09-18	AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)	Peking University,Microsoft Research Asia	China,China
+2018-09-24	LSTM+NeuralCache	KU Leuven,ESAT - PSI,Apple	Belgium,Belgium,United States of America
+2018-09-28	Transformer (Adaptive Input Embeddings) WT103	Facebook AI Research	United States of America,France
+2018-10-11	BERT-Large	Google	United States of America
+2018-10-11	MetaMimic	Google	United States of America
+2018-10-15	TrellisNet	Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs	United States of America,Germany,United States of America
+2018-10-31	MemoReader	Samsung,Korea University	South Korea,South Korea
+2018-11-05	Mesh-TensorFlow Transformer 2.9B (translation)	Google Brain	United States of America
+2018-11-05	Mesh-TensorFlow Transformer 4.9B (language)	Google Brain	United States of America
+2018-11-12	Fine-tuned-AWD-LSTM-DOC (fin)	Samsung R&D Institute Russia	Russia
+2018-11-15	Multi-cell LSTM	University of Hyderabad	India
+2018-11-16	GPipe (Transformer)	Google	United States of America
+2018-12-04	SPN (ImageNet 128)	Google Brain,DeepMind	United States of America,United Kingdom
+2018-12-12	StyleGAN	Nvidia	United States of America
+2019-01-01	Transformer ELMo	Allen Institute for AI,University of Washington	United States of America,United States of America
+2019-01-09	Transformer-XL (257M)	Carnegie Mellon University (CMU),Google Brain	United States of America,United States of America
+2019-01-31	MT-DNN	Microsoft	United States of America
+2019-02-01	Hanabi 4 player	DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain	United Kingdom,United Kingdom,United States of America,United States of America
+2019-02-09	SDE	Carnegie Mellon University (CMU),Google Brain,Monash University	United States of America,United States of America,Australia
+2019-02-14	GPT-2 (1.5B)	OpenAI	United States of America
+2019-02-27	KataGo	Jane Street	United States of America
+2019-02-28	NMT Transformer 437M	Google,Bar-Ilan University	United States of America,Israel
+2019-03-26	SciBERT	Allen Institute for AI	United States of America
+2019-04-04	Cross-lingual alignment	Tel Aviv University,Massachusetts Institute of Technology (MIT)	Israel,United States of America
+2019-04-08	True-Regularization+Finetune+Dynamic-Eval	Mobvoi,Williams College	China,United States of America
+2019-04-08	WeNet (Penn Treebank)	Amazon	United States of America
+2019-04-17	Transformer-XL + RMS dynamic eval	University of Edinburgh	United Kingdom
+2019-04-20	BERT-Large-CAS (PTB+WT2+WT103)	Amazon	United States of America
+2019-04-25	MuseNet	OpenAI	United States of America
+2019-04-26	Neuro-Symbolic Concept Learner	Massachusetts Institute of Technology (MIT),Tsinghua University,MIT-IBM Watson AI Lab,DeepMind	United States of America,China,United States of America,United Kingdom
+2019-05-02	RaptorX-Contact	Toyota Technological Institute at Chicago	United States of America
+2019-05-02	ResNeXt-101 Billion-scale	Facebook AI	United States of America
+2019-05-14	AWD-LSTM-DRILL + dynamic evaluation† (WT2)	IDIAP	Switzerland
+2019-05-22	CPC v2	DeepMind,University of California (UC) Berkeley	United Kingdom,United States of America
+2019-05-28	EfficientNet-L2	Google	United States of America
+2019-05-31	DLRM-2020	Facebook AI	United States of America
+2019-06-01	XLM	Facebook	United States of America
+2019-06-01	XLNet	Carnegie Mellon University (CMU),Google Brain	United States of America,United States of America
+2019-06-04	Transformer-XL Large + Phrase Induction	Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)	United States of America,United States of America
+2019-06-10	AWD-LSTM + MoS + Partial Shuffled	University of Texas at Austin	United States of America
+2019-06-13	Char-CNN-BiLSTM	Capital One	United States of America
+2019-06-14	FixRes ResNeXt-101 WSL	Facebook AI	United States of America
+2019-06-15	PG-SWGAN	ETH Zurich	Switzerland
+2019-06-17	LaNet-L (CIFAR-10)	Brown University,Facebook	United States of America,United States of America
+2019-06-19	Walking Minotaur robot	University of California (UC) Berkeley,Google Brain	United States of America,United States of America
+2019-07-01	RoBERTa Large	Facebook,University of Washington	United States of America,United States of America
+2019-07-04	BigBiGAN	Google	United States of America
+2019-07-11	Pluribus	Facebook AI Research	United States of America,France
+2019-07-22	EN^2AS with performance reward	Beijing Institute of Technology,University of Technology Sydney,Monash University	China,Australia,Australia
+2019-08-22	trRosetta	Nankai University,University of Washington,Tianjin University,Harvard University	China,United States of America,China,United States of America
+2019-09-04	Mogrifier (d2, MoS2, MC) + dynamic eval	DeepMind,University of Oxford	United Kingdom,United Kingdom
+2019-09-04	UDSMProt	Fraunhofer Heinrich Hertz Institute	Germany
+2019-09-17	Megatron-BERT	Nvidia	United States of America
+2019-09-17	Megatron-LM (1.2B)	Nvidia	United States of America
+2019-09-17	Megatron-LM (8.3B)	Nvidia	United States of America
+2019-09-25	Adaptive Inputs + LayerDrop	Facebook AI Research,LORIA	United States of America,France,France
+2019-09-26	ALBERT	Toyota Technological Institute at Chicago,Google Research	United States of America,United States of America
+2019-10-02	AlphaX-1	Facebook AI Research,Brown University	United States of America,France,United States of America
+2019-10-02	DistilBERT	Hugging Face	United States of America
+2019-10-11	M4-50B	Google	United States of America
+2019-10-23	T5-11B	Google	United States of America
+2019-10-23	T5-3B	Google	United States of America
+2019-10-29	BART-large	Facebook AI	United States of America
+2019-10-30	AlphaStar	DeepMind	United Kingdom
+2019-11-01	Base LM + kNN LM + Continuous Cache	Stanford University,Facebook AI Research	United States of America,United States of America,France
+2019-11-05	XLM-RoBERTa	Facebook AI	United States of America
+2019-11-10	CamemBERT	Facebook,INRIA,Sorbonne University	United States of America,France,France
+2019-11-10	Sandwich Transformer	Allen Institute for AI,Facebook AI Research	United States of America,United States of America,France
+2019-11-11	Noisy Student (L2)	Carnegie Mellon University (CMU),Google	United States of America,United States of America
+2019-11-13	MoCo	Facebook AI	United States of America
+2019-11-19	MuZero	DeepMind	United Kingdom
+2019-11-19	Transformer - LibriVox + Decoding/Rescoring	Facebook	United States of America
+2019-11-25	Photo-Geometric Autoencoder	University of Oxford	United Kingdom
+2019-11-27	Transformer-XL DeFINE (141M)	University of Washington,Allen Institute for AI	United States of America,United States of America
+2019-12-03	StyleGAN2	Nvidia,Aalto University	United States of America,Finland
+2019-12-04	StarGAN v2	NAVER,Yonsei University,Swiss Federal Institute of Technology	South Korea,South Korea,Switzerland
+2019-12-05	MMLSTM (PTB)	Beijing University of Posts and Telecommunications,University of West London	China,United Kingdom
+2019-12-05	MMLSTM (WT-2)	Beijing University of Posts and Telecommunications,University of West London	China,United Kingdom
+2019-12-13	OpenAI Five	OpenAI	United States of America
+2019-12-13	OpenAI Five Rerun	OpenAI	United States of America
+2019-12-19	DD-PPO	Georgia Institute of Technology,Facebook AI Research,Oregon State University,Simon Fraser University	United States of America,United States of America,France,United States of America,Canada
+2019-12-24	Big Transfer (BiT-L)	Google Brain	United States of America
+2020-01-15	AlphaFold	DeepMind	United Kingdom
+2020-01-19	ContextNet + Noisy Student	Google	United States of America
+2020-01-28	Meena	Google Brain	United States of America
+2020-02-07	Theseus 6/768	University of California San Diego,Beihang University,Microsoft	United States of America,China,United States of America
+2020-02-08	Perceiver IO (optical flow)	DeepMind	United Kingdom
+2020-02-08	TaLK Convolution	Carleton University	Canada
+2020-02-09	ALBERT-xxlarge	Toyota Technological Institute at Chicago,Google	United States of America,United States of America
+2020-02-13	SimCLR	Google Brain	United States of America
+2020-02-13	Turing-NLG	Microsoft	United States of America
+2020-02-14	FFN SwiGLU	Google	United States of America
+2020-02-21	Feedback Transformer	LORIA,University of Lorraine,Facebook AI Research	France,France,United States of America,France
+2020-02-28	TCAN (WT2)	Nanjing University,Ant Group	China,China
+2020-03-11	TransformerXL + spectrum control	University of California Los Angeles (UCLA),JD.com	United States of America,China
+2020-03-12	Routing Transformer (WT-103)	Google Research	United States of America
+2020-03-17	Tensor-Transformer(1core)+PN (WT103)	University of California (UC) Berkeley	United States of America
+2020-03-23	ELECTRA	Stanford University,Google,Google Brain	United States of America,United States of America,United States of America
+2020-03-24	MetNet	Google	United States of America
+2020-03-30	Agent57	DeepMind	United Kingdom
+2020-04-08	CURL	University of California (UC) Berkeley	United States of America
+2020-04-27	Go-explore	Uber AI,OpenAI	United States of America,United States of America
+2020-04-29	Once for All	MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT),IBM	United States of America,United States of America,United States of America
+2020-05-02	UnifiedQA	Allen Institute for AI,University of Washington	United States of America,United States of America
+2020-05-06	NAS+ESS (23M)	Northeastern University (China),NiuTrans Research,Kingsoft	China,China,China
+2020-05-07	ContextNet	Google	United States of America
+2020-05-16	Conformer	Google	United States of America
+2020-05-22	Retrieval-Augmented Generator	Facebook,New York University (NYU),University College London (UCL)	United States of America,United States of America,United Kingdom
+2020-05-26	DETR	Facebook	United States of America
+2020-05-28	GPT-3 175B (davinci)	OpenAI	United States of America
+2020-06-30	GShard (dense)	Google	United States of America
+2020-07-02	SemExp	Carnegie Mellon University (CMU),Facebook AI Research	United States of America,United States of America,France
+2020-07-16	Hopfield Networks (2020)	Johannes Kepler University Linz,Institute of Advanced Research in Artificial Intelligence,University of Oslo	Austria,Austria,Norway
+2020-07-27	EfficientDet	Google Brain	United States of America
+2020-08-03	DeLighT	University of Washington,Allen Institute for AI,Facebook AI Research	United States of America,United States of America,United States of America,France
+2020-08-06	ERNIE-GEN (large)	Baidu	China
+2020-09-01	ProBERTa	University of Illinois Urbana-Champaign (UIUC),Reed College	United States of America,United States of America
+2020-10-02	LUKE	University of Washington,National Institute of Informatics	United States of America,Japan
+2020-10-20	Conformer + Wav2vec 2.0 + Noisy Student	Google,Google Research,Google Brain	United States of America,United States of America,United States of America
+2020-10-20	mT5-XXL	Google,Google Research	United States of America,United States of America
+2020-10-21	German ELECTRA Large	deepset,Bayerische Staatsbibliothek Muenchen	Germany,Germany
+2020-10-22	ViT-Base/32	Google Brain	United States of America
+2020-10-22	ViT-Huge/14	Google Brain,Google Research	United States of America,United States of America
+2020-10-22	wave2vec 2.0 LARGE	Facebook	United States of America
+2020-11-23	KEPLER	Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal	China,Canada,France,Canada,United States of America,Canada
+2020-11-30	AlphaFold 2	DeepMind	United Kingdom
+2020-12-01	CPM-Large	Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI	China,China
+2020-12-15	ESM1b	Facebook AI Research,New York University (NYU)	United States of America,France,United States of America
+2020-12-17	VQGAN + CLIP	Heidelberg University	Germany
+2020-12-23	DensePhrases	Korea University,Princeton University	South Korea,United States of America
+2020-12-25	CT-MoS (WT2)	Google,National Tsing Hua University	United States of America,Taiwan
+2020-12-31	ERNIE-Doc (247M)	Baidu	China
+2021-01-05	CLIP (ResNet-50)	OpenAI	United States of America
+2021-01-05	CLIP (ViT L/14@336px)	OpenAI	United States of America
+2021-01-05	DALL-E	OpenAI	United States of America
+2021-01-10	BigSSL	Google,Apple	United States of America,United States of America
+2021-01-11	Switch	Google	United States of America
+2021-01-15	DeiT-B	Meta AI,Sorbonne University	United States of America,France
+2021-02-09	DLWP	University of Washington,Microsoft Research	United States of America,United States of America
+2021-02-09	top-down frozen classifier	University of Edinburgh,Toshiba Cambridge Research Laboratory	United Kingdom,United Kingdom
+2021-02-13	MSA Transformer	Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)	United States of America,France,United States of America,United States of America
+2021-02-18	Rational DQN Average	TU Darmstadt	Germany
+2021-02-24	SRU++ Large	ASAPP	United States of America
+2021-03-01	Meta Pseudo Labels	Google Brain,Google AI	United States of America,United States of America
+2021-03-05	Generative BST	Facebook AI Research	United States of America,France
+2021-03-05	M6-T	Alibaba	China
+2021-03-24	Unicorn	Allen Institute for AI	United States of America
+2021-04-19	PLUG	Alibaba	China
+2021-05-04	ProtBERT-BFD	Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology	Germany,United States of America,South Korea,United States of America,United States of America,China
+2021-05-04	ProtT5-XL-U50	Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University	Germany,China,United States of America,United States of America,United States of America,South Korea
+2021-05-11	ADM	OpenAI	United States of America
+2021-05-20	MedBERT	Peng Cheng Laboratory,University of Texas at Houston	China,United States of America
+2021-05-26	CogView	Tsinghua University,Alibaba DAMO Academy	China,China
+2021-05-26	Transformer local-attention (NesT-B)	Google Cloud,Google Research	United States of America,United States of America
+2021-05-28	ByT5-XXL	Google,Google Research	United States of America,United States of America
+2021-06-08	ViT-G/14	Google Brain,Google Research	United States of America,United States of America
+2021-06-09	CoAtNet	Google,Google Research,Google Brain	United States of America,United States of America,United States of America
+2021-06-09	EMDR	Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),McGill University,DeepMind	Canada,Canada,United Kingdom
+2021-06-10	DeBERTa	Microsoft	United States of America
+2021-06-11	ALIGN	Google Research	United States of America
+2021-06-11	Denoising Diffusion Probabilistic Models (LSUN Bedroom)	University of California (UC) Berkeley	United States of America
+2021-06-21	StyleGAN3-R	Nvidia,Aalto University	United States of America,Finland
+2021-06-21	StyleGAN3-T	Nvidia,Aalto University	United States of America,Finland
+2021-06-23	EfficientNetV2-XL	Google,Google Brain	United States of America,United States of America
+2021-06-24	Fold2Seq	IBM,Texas A&M	United States of America,United States of America
+2021-06-28	Adaptive Input Transformer + RD	Microsoft Research Asia,Soochow University	China,Taiwan
+2021-07-05	ERNIE 3.0	Baidu	China
+2021-07-07	Codex	OpenAI	United States of America
+2021-07-27	GOAT	DeepMind	United Kingdom
+2021-07-27	HuBERT	Facebook AI Research	United States of America,France
+2021-07-29	SEER	Facebook AI Research,INRIA	United States of America,France,France
+2021-08-03	6-Act Tether	Facebook AI Research,Georgia Institute of Technology	United States of America,France,United States of America
+2021-08-06	YOLOX-X	Megvii Inc	China
+2021-08-07	W2v-BERT	Google Brain,Massachusetts Institute of Technology (MIT)	United States of America,United States of America
+2021-08-11	Jurassic-1-Jumbo	AI21 Labs	Israel
+2021-08-11	Zidong Taichu	Chinese Academy of Sciences,Wuhan AI Computing Center	China,China
+2021-08-15	DNABERT	Northeastern University	United States of America
+2021-08-17	XLMR-XXL	Facebook AI Research	United States of America,France
+2021-09-03	FLAN 137B	Google Research	United States of America
+2021-09-04	MEB	Microsoft	United States of America
+2021-09-06	PermuteFormer	Peking University	China
+2021-09-10	HyperCLOVA 204B	NAVER	South Korea
+2021-09-20	PLATO-XL	Baidu	China
+2021-09-21	TrOCR	Beihang University,Microsoft Research Asia	China,China
+2021-09-28	Turing ULRv5	Microsoft	United States of America
+2021-10-04	AlphaFold-Multimer	Google DeepMind,DeepMind	United States of America,United Kingdom
+2021-10-11	Megatron-Turing NLG 530B	Microsoft,Nvidia	United States of America,United States of America
+2021-10-12	Yuan 1.0	Inspur	China
+2021-10-17	base LM+GNN+kNN	Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)	China,China,Singapore,China
+2021-10-27	Eve	Harvard Medical School,University of Oxford	United States of America,United Kingdom
+2021-10-30	EfficientZero	Tsinghua University,University of California (UC) Berkeley,Shanghai Qi Zhi institute	China,United States of America,China
+2021-10-31	S4	Stanford University	United States of America
+2021-11-01	CodeT5-base	Salesforce,Nanyang Technological University	United States of America,Singapore
+2021-11-01	Projected GAN	Heidelberg University	Germany
+2021-11-11	Masked Autoencoders ViT-H	Facebook AI Research	United States of America,France
+2021-11-15	ViT-G/14 (LiT)	Google Research	United States of America
+2021-11-17	AliceMind-MMU	Alibaba	China
+2021-11-18	Swin Transformer V2 (SwinV2-G)	Microsoft Research Asia	China
+2021-11-19	BASIC-L	Google	United States of America
+2021-11-22	Florence	Microsoft	United States of America
+2021-11-24	NÜWA	Microsoft Research,Peking University	United States of America,China
+2021-12-03	T-NLRv5 XXL	Microsoft	United States of America
+2021-12-06	Student of Games	DeepMind	United Kingdom
+2021-12-08	Gopher (280B)	DeepMind	United Kingdom
+2021-12-13	GLaM	Google	United States of America
+2021-12-15	LongT5	Google Research	United States of America
+2021-12-16	Contriever	Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes	United States of America,United Kingdom,France,France
+2021-12-20	LDM-1.45B	Heidelberg University,Runway	Germany,United States of America
+2021-12-20	XGLM-7.5B	Meta AI,Facebook AI Research	United States of America,United States of America,France
+2021-12-23	ERNIE 3.0 Titan	Baidu,Peng Cheng Laboratory	China,China
+2021-12-31	ERNIE-ViLG	Baidu	China
+2022-01-07	Detic	Meta AI,University of Texas at Austin	United States of America,United States of America
+2022-01-20	data2vec (language)	Meta AI	United States of America
+2022-01-20	data2vec (speech)	Meta AI	United States of America
+2022-01-20	data2vec (vision)	Meta AI	United States of America
+2022-01-22	AbLang (heavy sequences)	University of Oxford	United Kingdom
+2022-01-23	OntoProtein	Zhejiang University (ZJU)	China
+2022-01-27	InstructGPT 1.3B	OpenAI	United States of America
+2022-01-27	InstructGPT 175B	OpenAI	United States of America
+2022-01-27	InstructGPT 6B	OpenAI	United States of America
+2022-02-02	AlphaCode	DeepMind	United Kingdom
+2022-02-07	RETRO-7B	DeepMind	United Kingdom
+2022-02-08	MaskGIT (ImageNet)	Google Research	United States of America
+2022-02-09	GPT-NeoX-20B	EleutherAI	United States of America
+2022-02-10	LaMDA	Google	United States of America
+2022-02-10	ProteinBERT	Hebrew University of Jerusalem,Ben-Gurion University of the Negev,Deep Trading	Israel,Israel,United States of America
+2022-02-15	Midjourney V1	Midjourney	United States of America
+2022-02-17	ST-MoE	Google,Google Brain,Google Research	United States of America,United States of America,United States of America
+2022-02-22	FourCastNet	Nvidia,NERSC, Lawrence Berkeley National Laboratory,University of Michigan,Rice University,California Institute of Technology,Purdue University	United States of America,United States of America,United States of America,United States of America,United States of America,United States of America
+2022-02-26	PolyCoder	Carnegie Mellon University (CMU)	United States of America
+2022-03-01	DeepNet	Microsoft Research	United States of America
+2022-03-02	Statement Curriculum Learning	OpenAI	United States of America
+2022-03-07	MegaSyn	Collaborations Pharmaceuticals	United States of America
+2022-03-10	ViT-G (model soup)	University of Washington,Columbia University,Google,Meta AI,Tel Aviv University	United States of America,United States of America,United States of America,United States of America,Israel
+2022-03-15	GPT-3.5 (davinci-002)	OpenAI	United States of America
+2022-03-21	Segatron-XL large, M=384 + HCP	Microsoft Research,University of Waterloo	United States of America,Canada
+2022-03-24	Make-A-Scene	Meta AI	United States of America
+2022-03-29	Chinchilla	DeepMind	United Kingdom
+2022-04-04	PaLM (540B)	Google Research	United States of America
+2022-04-06	DALL·E 2	OpenAI	United States of America
+2022-04-07	BERT-RBP	Waseda University	Japan
+2022-04-13	Stable Diffusion (LDM-KL-8-G)	Runway,Ludwig Maximilian University of Munich,Heidelberg University	United States of America,Germany,Germany
+2022-04-14	Sparse all-MLP	Meta AI	United States of America
+2022-04-14	XMC-GAN	Google Research	United States of America
+2022-04-29	Flamingo	DeepMind	United Kingdom
+2022-05-02	OPT-175B	Meta AI	United States of America
+2022-05-04	DeBERTaV3large + KEAR	Microsoft	United States of America
+2022-05-10	UL2	Google Research,Google Brain	United States of America,United States of America
+2022-05-12	Gato	DeepMind	United Kingdom
+2022-05-18	SimCSE	Princeton University,Tsinghua University	United States of America,China
+2022-05-23	Imagen	Google Brain	United States of America
+2022-05-27	GPT-2 Medium (FlashAttention)	Stanford University,University at Buffalo	United States of America,United States of America
+2022-05-27	Tranception	University of Oxford,Harvard Medical School,Cohere	United Kingdom,United States of America,Canada
+2022-05-29	CogVideo	Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI	China,China
+2022-06-05	Diffusion-GAN	UT Austin,Microsoft	United States of America,United States of America
+2022-06-06	DITTO	Tsinghua University,Apple,Westlake University,Chinese University of Hong Kong (CUHK)	China,United States of America,China,Hong Kong
+2022-06-13	MetaLM	Microsoft Research	United States of America
+2022-06-14	CoCa	Google Research	United States of America
+2022-06-22	Parti	Google Research	United States of America
+2022-06-27	ProGen2-xlarge	Salesforce Research,Columbia University,Johns Hopkins University	United States of America,United States of America,United States of America
+2022-06-29	Minerva (540B)	Google	United States of America
+2022-07-05	CodeT5-large	Salesforce	United States of America
+2022-07-06	NLLB	Meta AI	United States of America
+2022-07-11	BLOOM-176B	Hugging Face,BigScience	United States of America,France
+2022-07-21	ESM2-15B	Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)	United States of America,United States of America,United States of America,United States of America
+2022-07-22	OmegaPLM	Massachusetts Institute of Technology (MIT),Westlake University	United States of America,China
+2022-08-02	AlexaTM 20B	Amazon	United States of America
+2022-08-04	GLM-130B	Tsinghua University	China
+2022-08-10	BlenderBot 3	McGill University,Meta AI,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)	Canada,United States of America,Canada
+2022-08-22	BEIT-3	Microsoft	United States of America
+2022-09-14	PaLI	Google	United States of America
+2022-09-14	SauTech	Saudi Data and Artificial Intelligence Authority,Saudi Company for Artificial Intelligence	Saudi Arabia,Saudi Arabia
+2022-09-21	Whisper	OpenAI	United States of America
+2022-09-29	Make-A-Video	Meta AI	United States of America
+2022-10-04	DiffDock	Massachusetts Institute of Technology (MIT)	United States of America
+2022-10-05	AlphaTensor	DeepMind	United Kingdom
+2022-10-05	Phenaki	University College London (UCL),University of Michigan,Google Brain	United Kingdom,United States of America,United States of America
+2022-10-11	Diplodocus	Meta AI,Massachusetts Institute of Technology (MIT)	United States of America,United States of America
+2022-10-11	GenSLM	University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology	United States of America,United States of America,United States of America,United States of America,Germany,United States of America
+2022-10-20	Flan-PaLM 540B	Google	United States of America
+2022-10-20	LMSI-Palm	Google,University of Illinois Urbana-Champaign (UIUC)	United States of America,United States of America
+2022-10-20	U-PaLM (540B)	Google	United States of America
+2022-10-24	EnCodec	Meta AI	United States of America
+2022-11-02	eDiff-I	Nvidia	United States of America
+2022-11-03	Mogrifier RLSTM (WT2)	DeepMind	United Kingdom
+2022-11-03	mT0-13B	Hugging Face,BigScience	United States of America,France
+2022-11-10	InternImage	Shanghai AI Lab,Tsinghua University,Nanjing University,SenseTime,Chinese University of Hong Kong (CUHK)	China,China,China,Hong Kong,Hong Kong
+2022-11-12	AltCLIP_M9	Beijing Academy of Artificial Intelligence / BAAI	China
+2022-11-14	EVA-01	Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology,Zhejiang University (ZJU),Beijing Institute of Technology	China,China,China,China
+2022-11-16	Galactica	Meta AI	United States of America
+2022-11-18	Fusion in Encoder	Samsung	South Korea
+2022-11-20	AR-LDM	Alibaba,University of Waterloo,Vector Institute	China,Canada,Canada
+2022-11-22	CICERO	Meta AI	United States of America
+2022-11-28	ALM 1.0	Beijing Academy of Artificial Intelligence / BAAI	China
+2022-11-28	DiT-XL/2 + Discriminator Guidance	Korea Advanced Institute of Science and Technology (KAIST),NAVER	South Korea,South Korea
+2022-11-28	Discriminator Guidance	Korea Advanced Institute of Science and Technology (KAIST),NAVER	South Korea,South Korea
+2022-12-01	DeepNash	DeepMind	United Kingdom
+2022-12-04	Vega v2	Wuhan University,JD Explore Academy,Shanghai AI Lab,Nanyang Technological University,Washington University in St Louis,Chongqing University of Posts and Telecommunications,University of Sydney	China,China,Singapore,United States of America,China,Australia
+2022-12-10	TranceptEve	University of Oxford,Harvard Medical School	United Kingdom,United States of America
+2022-12-13	RT-1	Google	United States of America
+2022-12-19	CaLM	University of Oxford	United Kingdom
+2022-12-28	Hybrid H3-2.7B	Stanford University,University at Buffalo	United States of America,United States of America
+2023-01-05	VALL-E	Microsoft	United States of America
+2023-01-10	DreamerV3	DeepMind,University of Toronto	United Kingdom,Canada
+2023-01-15	Nucleotide Transformer	Nvidia,Technical University of Munich,InstaDeep	United States of America,Germany,United Kingdom
+2023-01-16	Ankh_large	Technical University of Munich,Columbia University	Germany,United States of America
+2023-01-26	MusicLM	Google	United States of America
+2023-01-27	DDPM-IP (CelebA)	Utrecht University	Netherlands
+2023-01-30	BLIP-2 (Q-Former)	Salesforce Research	United States of America
+2023-02-06	Gen-1	Runway	United States of America
+2023-02-09	ProteinDT	University of California (UC) Berkeley,California Institute of Technology,University of Toronto,University of Wisconsin Madison,Texas A&M,Nvidia,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)	United States of America,United States of America,Canada,United States of America,United States of America,United States of America,Canada
+2023-02-10	ViT-22B	Google	United States of America
+2023-02-13	BASIC-L + Lion	Google,University of California Los Angeles (UCLA)	United States of America,United States of America
+2023-02-24	LLaMA-65B	Meta AI	United States of America
+2023-03-02	DiT-XL/2	New York University (NYU),University of California (UC) Berkeley	United States of America,United States of America
+2023-03-05	AudioGen	Meta AI,Hebrew University of Jerusalem	United States of America,Israel
+2023-03-06	PaLM-E	Google,TU Berlin	United States of America,Germany
+2023-03-14	Claude	Anthropic	United States of America
+2023-03-15	Falcon-40B	Technology Innovation Institute	United Arab Emirates
+2023-03-15	GPT-4 (Mar 2023)	OpenAI	United States of America
+2023-03-15	LEP-AD	King Abdullah University of Science and Technology (KAUST),Karolinska Institute	Saudi Arabia,Sweden
+2023-03-20	Gen-2	Runway	United States of America
+2023-03-20	PanGu-Σ	Huawei Noah's Ark Lab	China
+2023-03-21	Firefly	Adobe	United States of America
+2023-03-27	SigLIP 400M	Google DeepMind	United States of America
+2023-03-29	VideoMAE V2	Nanjing University,Shenzhen Institute of Advanced Technology,Shanghai AI Lab	China,China,China
+2023-03-30	BloombergGPT	Bloomberg,Johns Hopkins University	United States of America,United States of America
+2023-04-05	Segment Anything Model	Meta AI	United States of America
+2023-04-09	Incoder-6.7B	Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago	United States of America,France,United States of America,United States of America,United States of America,United States of America
+2023-04-14	DINOv2	Facebook AI Research,INRIA	United States of America,France,France
+2023-04-17	LLaVA	University of Wisconsin Madison,Microsoft Research,Columbia University	United States of America,United States of America,United States of America
+2023-04-26	Agile Soccer Robot	Google DeepMind	United States of America
+2023-05-09	ImageBind	Meta AI	United States of America
+2023-05-09	StarCoder	Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich	United States of America,United States of America,United States of America,Canada,United States of America,United States of America,Germany,Germany,United Kingdom,United States of America,Singapore,Israel,Australia,Australia,Australia,Canada,United States of America,Canada,United States of America,Germany,United States of America,United States of America,Sweden,Germany,United States of America,United States of America,United States of America,India,India,Netherlands,Spain,United States of America,Israel,United Kingdom,United States of America,United States of America,Germany
+2023-05-10	PaLM 2	Google	United States of America
+2023-05-11	InstructBLIP	Salesforce Research,Hong Kong University of Science and Technology (HKUST),Nanyang Technological University	United States of America,Hong Kong,Singapore
+2023-05-16	Med-PaLM 2	Google Research,DeepMind	United States of America,United Kingdom
+2023-05-17	CoEdiT-xxl	University of Minnesota,Grammarly	United States of America,United States of America
+2023-05-18	ONE-PEACE	Alibaba,Huazhong University of Science and Technology	China,China
+2023-05-20	CodeT5+	Salesforce	United States of America
+2023-05-23	Goat-7B	National University of Singapore	Singapore
+2023-05-29	DPO on Pythia-2.8B	Stanford University,CZ Biohub Network	United States of America,United States of America
+2023-05-29	PaLI-X	Google Research	United States of America
+2023-06-06	LTM-1	Magic	United States of America
+2023-06-08	MusicGen	Meta AI	United States of America
+2023-06-13	GPT-3.5 Turbo	OpenAI	United States of America
+2023-06-13	GPT-4 (Jun 2023)	OpenAI	United States of America
+2023-06-27	ERNIE 3.5	Baidu	China
+2023-06-27	HyenaDNA	Stanford University,Harvard University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal	United States of America,United States of America,Canada,Canada
+2023-07-04	Stable Diffusion XL (SDXL)	Stability AI	United Kingdom
+2023-07-05	Pangu-Weather	Huawei	China
+2023-07-06	InternLM	Shanghai AI Lab,SenseTime	China,Hong Kong
+2023-07-06	xTrimoPGLM -100B	Tsinghua University,BioMap Research	China,China
+2023-07-11	Claude 2	Anthropic	United States of America
+2023-07-18	GPT3-2.7B (FlashAttention-2)	Stanford University,Princeton University	United States of America,United States of America
+2023-07-18	Llama 2-70B	Meta AI	United States of America
+2023-07-18	Llama 2-7B	Meta AI	United States of America
+2023-07-26	AudioLM	Google Research	United States of America
+2023-07-28	RT-2	Google DeepMind	United States of America
+2023-08-05	GGNN	Westlake University,Tsinghua University,Toyota Technological Institute at Chicago	China,China,United States of America
+2023-08-24	Qwen-VL	Alibaba	China
+2023-08-28	PeptideBERT	Carnegie Mellon University (CMU)	United States of America
+2023-08-29	Jais	Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42	United States of America,United Arab Emirates,United Arab Emirates
+2023-08-30	Swift	Intel Labs	United States of America
+2023-09-06	Falcon-180B	Technology Innovation Institute	United Arab Emirates
+2023-09-12	Robot Parkour	Shanghai Qi Zhi institute,Stanford University,Carnegie Mellon University (CMU),Tsinghua University	China,United States of America,United States of America,China
+2023-09-22	AlphaMissense	Google DeepMind	United States of America
+2023-09-25	GPT-4V	OpenAI	United States of America
+2023-09-27	Show-1	National University of Singapore	Singapore
+2023-09-28	Amazon Titan	Amazon	United States of America
+2023-09-28	GPT-3.5 Turbo Instruct	OpenAI	United States of America
+2023-10-01	CTM (CIFAR-10)	Stanford University,Sony	United States of America,Japan
+2023-10-07	FinGPT-13B	University of California Los Angeles (UCLA),Columbia University,New York University (NYU)	United States of America,United States of America,United States of America
+2023-10-09	RoseTTAFold All-Atom (RFAA)	University of Washington,Seoul National University,University of Sheffield	United States of America,South Korea,United Kingdom
+2023-10-11	Ferret (13B)	Columbia University,Apple	United States of America,United States of America
+2023-10-13	RT-2-X	Google DeepMind	United States of America
+2023-10-17	ERNIE 4.0	Baidu	China
+2023-10-17	PaLI-3	Google DeepMind,Google Research,Google Cloud	United States of America,United States of America,United States of America
+2023-10-19	DALL·E 3	OpenAI	United States of America
+2023-10-26	CODEFUSION (Python)	Microsoft,Microsoft Research	United States of America,United States of America
+2023-10-26	DiT-XL/2 + CADS	ETH Zurich,Disney Research	Switzerland,United States of America,Switzerland
+2023-10-27	ChatGLM3-6B	Z.ai (Zhipu AI)	China
+2023-10-30	Skywork-13B	Kunlun Inc.	China
+2023-11-02	Cohere Embed	Cohere	Canada
+2023-11-02	Yi-34B	01.AI	China
+2023-11-03	BLUUMI	University of Turku,Hugging Face	Finland,United States of America
+2023-11-03	RT-Trajectory	Google DeepMind,University of California San Diego,Stanford University	United States of America,United States of America,United States of America
+2023-11-04	Grok-1	xAI	United States of America
+2023-11-05	LLaVA 1.5	University of Wisconsin Madison,Microsoft Research	United States of America,United States of America
+2023-11-06	CogVLM-17B	Tsinghua University,Z.ai (Zhipu AI),Beihang University	China,China,China
+2023-11-06	GPT-4 Turbo (Nov 2023)	OpenAI	United States of America
+2023-11-07	OmniVec	TensorTour	United States of America
+2023-11-07	mPLUG-Owl2	Alibaba	China
+2023-11-08	MultiBand Diffusion	Meta AI,Hebrew University of Jerusalem,LORIA	United States of America,Israel,France
+2023-11-08	RoFormer	Zhuiyi Technology	China
+2023-11-13	SPHINX (Llama 2 13B)	Shanghai AI Lab,Chinese University of Hong Kong (CUHK),ShanghaiTech University	China,Hong Kong,China
+2023-11-13	Volcano 13B	Korea University,Korea Advanced Institute of Science and Technology (KAIST),LG	South Korea,South Korea,South Korea
+2023-11-14	GraphCast	Google DeepMind	United States of America
+2023-11-14	Qwen-Audio-Chat	Alibaba	China
+2023-11-15	Nemotron-3-8B	Nvidia	United States of America
+2023-11-16	AndesGPT	Oppo Mobile Telecommunications	China
+2023-11-21	Claude 2.1	Anthropic	United States of America
+2023-11-22	Inflection-2	Inflection AI	United States of America
+2023-11-29	GNoME for crystal discovery	Google DeepMind	United States of America
+2023-11-29	PPLX-70B-Online	Perplexity	United States of America
+2023-11-30	Qwen-72B	Alibaba	China
+2023-12-01	Mamba-24M (SC09)	Carnegie Mellon University (CMU),Princeton University	United States of America,United States of America
+2023-12-06	Gemini 1.0 Pro	Google DeepMind	United States of America
+2023-12-06	Gemini 1.0 Ultra	Google DeepMind	United States of America
+2023-12-07	Llama Guard	Meta AI	United States of America
+2023-12-08	SeamlessM4T	Facebook,INRIA,University of California (UC) Berkeley	United States of America,France,United States of America
+2023-12-11	Mixtral 8x7B	Mistral AI	France
+2023-12-11	W.A.L.T	Stanford University,Google Research,Georgia Institute of Technology	United States of America,United States of America,United States of America
+2023-12-12	VILA-13B	Nvidia,Massachusetts Institute of Technology (MIT)	United States of America,United States of America
+2023-12-14	CogAgent	Tsinghua University,Z.ai (Zhipu AI)	China,China
+2023-12-14	FunSearch	Google DeepMind	United States of America
+2023-12-19	Gemini Nano-1	Google DeepMind	United States of America
+2023-12-19	Gemini Nano-2	Google DeepMind	United States of America
+2023-12-21	nekomata-14b	rinna	Japan
+2023-12-23	GQA-8-XXL	Google Research	United States of America
+2023-12-29	CoRe	Tsinghua University	China
+2024-01-01	Kimi Explorer	Moonshot	China
+2024-01-01	Palmyra X 003	Writer	United States of America
+2024-01-17	AlphaGeometry	Google DeepMind,New York University (NYU)	United States of America,United States of America
+2024-01-25	Qwen-VL-Max	Alibaba	China
+2024-02-04	Qwen1.5-72B	Alibaba	China
+2024-02-12	Aya	Cohere Labs (formerly Cohere for AI),Brown University,Cohere,Carnegie Mellon University (CMU),Massachusetts Institute of Technology (MIT)	Canada,United States of America,Canada,United States of America,United States of America
+2024-02-15	Gemini 1.5 Pro	Google DeepMind	United States of America
+2024-02-15	Sora	OpenAI	United States of America
+2024-02-22	Stable Diffusion 3	Stability AI	United Kingdom
+2024-02-23	MegaScale (Production)	ByteDance,Peking University	China,China
+2024-02-26	Mistral Large	Mistral AI	France
+2024-03-04	Aramco Metabrain AI	Saudi Aramco	Saudi Arabia
+2024-03-04	Claude 3 Opus	Anthropic	United States of America
+2024-03-04	Claude 3 Sonnet	Anthropic	United States of America
+2024-03-07	Inflection-2.5	Inflection AI	United States of America
+2024-03-13	ManiGaussian	Tsinghua University,Nanyang Technological University,Carnegie Mellon University (CMU)	China,Singapore,United States of America
+2024-03-14	MM1-30B	Apple	United States of America
+2024-03-27	DBRX	Databricks	United States of America
+2024-03-29	ReALM	Apple	United States of America
+2024-04-09	GPT-4 Turbo (Apr 2024)	OpenAI	United States of America
+2024-04-15	Reka Core	Reka AI	United States of America
+2024-04-18	Llama 3-70B	Meta AI	United States of America
+2024-05-01	GenCast	Google DeepMind	United States of America
+2024-05-03	VILA1.5-13B	Nvidia,Massachusetts Institute of Technology (MIT)	United States of America,United States of America
+2024-05-08	AlphaFold 3	Google DeepMind,Isomorphic Labs	United States of America,United Kingdom
+2024-05-13	GPT-4o	OpenAI	United States of America
+2024-05-13	Yi-Large	01.AI	China
+2024-05-20	GLM-4 (0520)	Z.ai (Zhipu AI)	China
+2024-05-20	Octo-Base	University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind	United States of America,United States of America,United States of America,United Kingdom
+2024-05-21	ALLaM adapted 70B	Saudi Data and Artificial Intelligence Authority	Saudi Arabia
+2024-06-07	Qwen2-72B	Alibaba	China
+2024-06-13	OpenVLA	Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence	United States of America,United States of America,United States of America,United States of America,United States of America,United States of America
+2024-06-14	Nemotron-4 340B	Nvidia	United States of America
+2024-06-17	DeepSeek-Coder-V2 236B	DeepSeek	China
+2024-06-20	Claude 3.5 Sonnet	Anthropic	United States of America
+2024-06-24	Cambrian-1-34B	New York University (NYU)	United States of America
+2024-06-25	ESM3 (98B)	EvolutionaryScale,University of California (UC) Berkeley	United States of America,United States of America
+2024-06-28	Ernie 4.0 Turbo	Baidu	China
+2024-07-06	SenseChat 5.5	SenseTime	Hong Kong
+2024-07-16	DeepL LLM	DeepL	Germany
+2024-07-16	Mathstral	Mistral AI	France
+2024-07-18	GPT-4o mini	OpenAI	United States of America
+2024-07-23	Llama 3.1-405B	Meta AI	United States of America
+2024-07-24	Mistral Large 2	Mistral AI	France
+2024-07-29	AFM-on-device	Apple	United States of America
+2024-07-29	AFM-server	Apple	United States of America
+2024-08-06	GPT-4o (Aug 2024)	OpenAI	United States of America
+2024-08-06	LLaVA-OV-72B	ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)	China,Singapore,Hong Kong,Hong Kong
+2024-08-07	Table Tennis Agent	Google DeepMind	United States of America
+2024-08-13	Grok-2	xAI	United States of America
+2024-08-22	Jamba 1.5-Large	AI21 Labs	Israel
+2024-08-29	GLM-4-Plus	Z.ai (Zhipu AI)	China
+2024-08-29	Hairuo	Inspur	China
+2024-09-05	AlphaProteo	Google DeepMind	United States of America
+2024-09-05	Harrison.rad.1	Harrison.ai	Australia
+2024-09-05	Hunyuan Turbo	Tencent	China
+2024-09-06	DeepSeek-V2.5	DeepSeek	China
+2024-09-12	o1-mini	OpenAI	United States of America
+2024-09-12	o1-preview	OpenAI	United States of America
+2024-09-17	Qwen2.5-32B	Alibaba	China
+2024-09-19	Oryx 34B	Tsinghua University,Tencent,Nanyang Technological University	China,China,Singapore
+2024-09-19	Qwen2.5 Instruct (72B)	Alibaba	China
+2024-09-19	Qwen2.5-72B	Alibaba	China
+2024-09-20	Telechat2-115B	China Telecom	China
+2024-09-24	Llama 3.2 11B	Meta AI	United States of America
+2024-09-24	PixelDance	ByteDance	China
+2024-10-04	Movie Gen Video	Meta AI	United States of America
+2024-10-08	GR-2	ByteDance	China
+2024-10-09	Palmyra X 004	Writer	United States of America
+2024-10-10	RDT-1B	Tsinghua University	China
+2024-10-12	Llama-3.1-Nemotron-70B-Instruct	Nvidia,Meta AI	United States of America,United States of America
+2024-10-15	CHAI-1	Chai discovery	United States of America
+2024-10-16	Yi-Lightning	01.AI	China
+2024-10-22	Claude 3.5 Sonnet (October 2024)	Anthropic	United States of America
+2024-10-22	NVLM-D 72B	Nvidia	United States of America
+2024-10-22	NVLM-H 72B	Nvidia	United States of America
+2024-10-22	NVLM-X 72B	Nvidia	United States of America
+2024-10-28	Doubao-pro	ByteDance	China
+2024-11-06	Hunyuan-Large	Tencent	China
+2024-11-11	SeedEdit	ByteDance	China
+2024-11-15	Gemini-Exp-1114	Google DeepMind	United States of America
+2024-11-16	k0-math	Moonshot	China
+2024-11-18	Pixtral Large	Mistral AI	France
+2024-11-19	Suno v4	Suno	United States of America
+2024-11-20	GPT-4o (Nov 2024)	OpenAI	United States of America
+2024-11-25	Fugatto 1	Nvidia	United States of America
+2024-12-03	Amazon Nova Pro	Amazon	United States of America
+2024-12-05	Infinity	ByteDance	China
+2024-12-05	NVILA 15B	Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University	United States of America,United States of America,United States of America,United States of America,United States of America,China
+2024-12-05	o1	OpenAI	United States of America
+2024-12-06	Llama 3.3 70B	Meta AI	United States of America
+2024-12-09	EXAONE 3.5 32B	LG AI Research	South Korea
+2024-12-09	Sora Turbo	OpenAI	United States of America
+2024-12-11	Gemini 2.0 Pro	Google DeepMind	United States of America
+2024-12-13	Apollo 7B	Meta AI,Stanford University	United States of America,United States of America
+2024-12-16	Veo 2	Google DeepMind	United States of America
+2024-12-20	o3	OpenAI	United States of America
+2024-12-24	DeepSeek-V3	DeepSeek	China
+2024-12-31	STORM-B/8	University of Southern California,Georgia Institute of Technology,Stanford University,Nvidia	United States of America,United States of America,United States of America,United States of America
+2025-01-02	Eurus-2-7B-PRIME	Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute	China,United States of America,China,China,China,China
+2025-01-08	Stable Point Aware 3D (SPAR3D)	Stability AI,University of Illinois Urbana-Champaign (UIUC)	United Kingdom,United States of America
+2025-01-17	INTELLECT-MATH	Prime Intellect	United States of America
+2025-01-20	DeepSeek-R1	DeepSeek	China
+2025-01-20	Eagle 2	Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)	United States of America,China,China,Hong Kong,United States of America,United States of America
+2025-01-22	Doubao-1.5-pro	ByteDance	China
+2025-01-22	Kimi k1.5	Moonshot	China
+2025-01-23	Computer-Using Agent (CUA)	OpenAI	United States of America
+2025-01-29	GPT-4o (Jan 2025)	OpenAI	United States of America
+2025-01-31	o3-mini	OpenAI	United States of America
+2025-02-17	Grok 3	xAI	United States of America
+2025-02-24	Claude 3.7 Sonnet	Anthropic	United States of America
+2025-02-27	GPT-4.5	OpenAI	United States of America
+2025-02-27	Mercury	Inception Labs	United States of America
+2025-03-06	Mistral OCR	Mistral AI	France
+2025-03-06	QwQ-32B	Alibaba	China
+2025-03-11	Hunyuan-TurboS	Tencent	China
+2025-03-13	Cohere Command A	Cohere	Canada
+2025-03-16	ERNIE-4.5-VL-424B-A47B (文心大模型4.5)	Baidu	China
+2025-03-16	EXAONE Deep 32B	LG AI Research	South Korea
+2025-03-19	o1-pro	OpenAI	United States of America
+2025-03-22	Diffusion Renderer	Nvidia,University of Toronto,Vector Institute,University of Illinois Urbana-Champaign (UIUC)	United States of America,Canada,Canada,United States of America
+2025-03-24	DeepSeek-V3 (Mar 2025)	DeepSeek	China
+2025-03-25	Gemini 2.5 Pro (Mar 2025)	Google DeepMind	United States of America
+2025-03-27	GPT-4o (Mar 2025)	OpenAI	United States of America
+2025-04-05	Llama 4 Behemoth (preview)	Meta AI	United States of America
+2025-04-05	Llama 4 Maverick	Meta AI	United States of America
+2025-04-05	Llama 4 Scout	Meta AI	United States of America
+2025-04-10	Pangu Ultra	Huawei	China
+2025-04-22	π0.5 (pi-0.5)	Physical Intelligence	United States of America
+2025-04-23	gpt-image-1	OpenAI	United States of America
+2025-04-29	Qwen3-235B-A22B	Alibaba	China
+2025-05-06	Gemini 2.5 Pro (May 2025)	Google DeepMind	United States of America
+2025-05-11	Seed1.5-VL	ByteDance	China
+2025-05-20	Imagen 4	Google	United States of America
+2025-05-21	Veo 3	Google DeepMind	United States of America
+2025-05-22	Claude Opus 4	Anthropic	United States of America
+2025-05-22	Claude Sonnet 4	Anthropic	United States of America
+2025-05-28	DeepSeek-R1 (May 2025)	DeepSeek	China
+2025-06-05	Gemini 2.5 Pro (Jun 2025)	Google DeepMind	United States of America
+2025-06-05	Qwen3 Embedding	Alibaba	China
+2025-06-11	Seed-1.6-Thinking	ByteDance	China
+2025-06-12	FGN	Google DeepMind	United States of America
+2025-07-09	EXAONE Path 2.0	LG AI Research	South Korea
+2025-07-09	Grok 4	xAI	United States of America
+2025-07-10	Grok 4 Heavy	xAI	United States of America
+2025-07-11	Kimi K2	Moonshot	China
+2025-07-14	Gemini Embedding	Google DeepMind	United States of America
+2025-07-15	EXAONE 4.0 (32B)	LG AI Research	South Korea
+2025-07-22	Qwen3-Coder-480B-A35B	Alibaba	China
+2025-07-25	Qwen3-235B-A22B (Jul 2025)	Alibaba	China
+2025-07-25	Qwen3-235B-A22B-Thinking (Jul 2025)	Alibaba	China
+2025-07-28	GLM-4.5	Z.ai (Zhipu AI),Tsinghua University	China,China
+2025-08-01	Gemini 2.5 Deep Think	Google,Google DeepMind	United States of America,United States of America
+2025-08-01	MindLink-72B	Kunlun Inc.	China
+2025-08-04	Hierarchical Reasoning Model (HPM)	Sapient Intelligence	Singapore
+2025-08-04	Qwen Image	Alibaba	China
+2025-08-05	Claude Opus 4.1	Anthropic	United States of America
+2025-08-05	gpt-oss-120b	OpenAI	United States of America
+2025-08-05	gpt-oss-20b	OpenAI	United States of America
+2025-08-07	GPT-5	OpenAI	United States of America
+2025-08-07	GPT-5 mini	OpenAI	United States of America
+2025-08-07	GPT-5 nano	OpenAI	United States of America
+2025-08-26	Gemini 2.5 Flash Image (Nano Banana)	Google	United States of America
+2025-09-01	LongCat-Flash	Meituan Inc	China
+2025-09-05	Qwen3-Max	Alibaba	China
+2025-09-16	AgentFounder-30B	Alibaba	China
+2025-09-22	Qwen3-Omni-30B-A3B	Alibaba	China
+2025-09-23	Qwen3-VL-235B-A22B	Alibaba	China
+2025-09-25	Gemini Robotics-ER 1.5	Google DeepMind	United States of America
+2025-09-29	Claude Sonnet 4.5	Anthropic	United States of America
+2025-09-30	GLM-4.6	Z.ai (Zhipu AI),Tsinghua University	China,China
+2025-09-30	Sora 2.0	OpenAI	United States of America
+2025-10-07	GPT-5 Pro	OpenAI	United States of America
+2025-10-10	Ling-1T	Ant Group	China
+2025-10-15	Claude Haiku 4.5	Anthropic	United States of America
+2025-10-15	Veo 3.1	Google DeepMind	United States of America
+2025-10-27	MiniMax-M2	MiniMax	China
+2025-10-28	Tongyi DeepResearch	Alibaba	China
+2025-11-06	Kimi K2 Thinking	Moonshot	China
+2025-11-07	Kaiju Large	Character.ai	United States of America
+2025-11-07	Kaiju Medium	Character.ai	United States of America
+2025-11-07	Kaiju Small	Character.ai	United States of America
+2025-11-10	Meta's Generative Ads Model (GEM)	Meta AI	United States of America
+2025-11-12	GPT-5.1-Codex	OpenAI	United States of America
+2025-11-13	GPT-5.1	OpenAI	United States of America
+2025-11-13	GPT-5.1 Instant	OpenAI	United States of America
+2025-11-17	Grok 4.1	xAI	United States of America
+2025-11-17	P1-235B-A22B	Shanghai AI Lab	China
+2025-11-17	π0.6 (pi-0.6)	Physical Intelligence	United States of America
+2025-11-18	Gemini 3 Deep Think	Google DeepMind	United States of America
+2025-11-18	Gemini 3 Pro	Google DeepMind	United States of America
+2025-11-19	GPT-5.1-Codex-Max	OpenAI	United States of America
+2025-11-19	Grok 4.1 Fast	xAI	United States of America
+2025-11-20	Gemini 3 Pro Image (Nano Banana Pro)	Google DeepMind	United States of America
+2025-11-20	Olmo 3	Allen Institute for AI	United States of America
+2025-11-24	Claude Opus 4.5	Anthropic	United States of America
+2025-11-27	DeepSeekMath-V2	DeepSeek	China
+2025-12-04	SIMA 2	Google DeepMind	United States of America
+2025-12-11	GPT-5.2	OpenAI	United States of America
+2025-12-11	GPT-5.2 Pro	OpenAI	United States of America
+2025-12-15	Nemotron 3-Nano-30B-A3B	Nvidia	United States of America
+2025-12-16	GPT Image 1.5	OpenAI	United States of America
+2025-12-18	GPT-5.2 Codex	OpenAI	United States of America
+2025-12-22	GLM-4.7	Z.ai (Zhipu AI)	China
+2025-12-23	MiniMax-M2.1	MiniMax	China
+2025-12-29	HyperCLOVA X SEED 32B Think	NAVER	South Korea
+2025-12-30	A.X K1	SK Telecom	South Korea
+2025-12-30	VAETKI	NC AI	South Korea
+2025-12-31	K-EXAONE	LG AI Research	South Korea
+2025-12-31	Solar Open 100B	Upstage	South Korea
+2026-01-25	Qwen3-Max-Thinking	Alibaba	China
+2026-02-02	Kimi K2.5	Moonshot	China
+2026-02-02	Qwen3-Coder-Next	Alibaba	China
+2026-02-05	GPT-5.3 Codex	OpenAI	United States of America
+2026-02-12	GLM-5	Z.ai (Zhipu AI)	China
+2026-02-12	GPT-5.3-Codex-Spark	OpenAI	United States of America
+2026-02-12	Seedance 2.0	ByteDance	China
+2026-02-14	Doubao-Seed-2.0 Pro	ByteDance	China
+2026-02-15	Qwen3.5 397B-A17B	Alibaba	China
+2026-02-17	Grok 4.20	xAI	United States of America
+2026-02-24	Qwen3.5-122B-A10B	Alibaba	China
+2026-02-24	Qwen3.5-35B-A3B	Alibaba	China
+2026-03-01	SWE 1.6	Cognition	United States of America
+2026-03-03	Gemini 3.0 Flash-lite	Google DeepMind	United States of America
+2026-03-05	GPT-5.4	OpenAI	United States of America
+2026-03-05	GPT-5.4 Pro	OpenAI	United States of America
+2026-03-11	Nemotron 3 Super	Nvidia	United States of America
+2026-03-18	MiMo-V2-Pro	Xiaomi Corp	China
+2026-03-19	Composer 2	Cursor	United States of America
+2026-03-29	Qwen3.5-Omni-Flash	Alibaba	China
+2026-03-29	Qwen3.5-Omni-Plus	Alibaba	China
+2026-04-01	Qwen 3.6 Plus	Alibaba	China
+2026-04-05	MolmoAct 2	Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI	United States of America,United States of America,Singapore,United States of America,United States of America,United States of America,United States of America
+2026-04-07	Claude Mythos Preview	Anthropic	United States of America
+2026-04-07	GLM-5.1	Z.ai (Zhipu AI)	China
+2026-04-08	Muse Spark	Meta AI	United States of America
+2026-04-09	EXAONE 4.5	LG AI Research	South Korea
+2026-04-14	GPT-5.4-Cyber	OpenAI	United States of America
+2026-04-15	Gemini Flash 3.1 TTS	Google DeepMind	United States of America
+2026-04-16	Claude Opus 4.7	Anthropic	United States of America
+2026-04-20	Kimi K2.6	Moonshot	China
+2026-04-21	GPT Image 2	OpenAI	United States of America
+2026-04-22	MiMo-V2.5	Xiaomi Corp	China
+2026-04-23	GPT-5.5	OpenAI	United States of America
+2026-04-23	GPT-5.5 Pro	OpenAI	United States of America
+2026-04-23	MiMo-V2.5-Pro	Xiaomi Corp	China
+2026-04-23	Tencent Hy3 preview	Tencent	China
+2026-04-24	DeepSeek-V4-Flash	DeepSeek	China
+2026-04-24	DeepSeek-V4-Pro	DeepSeek	China
+2026-04-29	Mistral Medium 3.5	Mistral AI	France
+2026-05-05	GPT-5.5 Instant	OpenAI	United States of America
+2026-05-07	GPT-5.5 Cyber	OpenAI	United States of America
+2026-05-11	TML-Interaction-Small	Thinking Machines	United States of America
+2026-05-18	Composer 2.5	Cursor	United States of America
+2026-05-19	Gemini 3.5 Flash	Google DeepMind	United States of America
+2026-05-28	Claude Opus 4.8	Anthropic	United States of America
+2026-06-01	MiniMax-M3	MiniMax	China
+2026-06-02	MAI-Code-1-Flash	Microsoft	United States of America
+2026-06-02	MAI-Image-2.5	Microsoft	United States of America
+2026-06-02	MAI-Image-2.5-Flash	Microsoft	United States of America
+2026-06-03	Qwen3.7-Plus	Alibaba	China
+2026-06-04	Nemotron 3 Ultra	Nvidia	United States of America
+2026-06-09	Claude Fable 5	Anthropic	United States of America
+2026-06-09	Claude Mythos 5	Anthropic	United States of America
+2026-06-28	Solar Open2 250B	Upstage	South Korea
+2026-06-29	LongCat-2.0	Meituan Inc	China
+2026-07-06	Tencent Hy3	Tencent	China
+2026-07-15	Inkling	Thinking Machines	United States of America
+2026-07-16	Kimi K3	Moonshot	China
+2026-07-19	Qwen 3.8 Max	Alibaba	China
+2026-07-24	Claude Opus 5	Anthropic	United States of America
+2026-07-29	A.X K2	SK Telecom	South Korea
+2026-07-31	K-EXAONE 2.0	LG AI Research	South Korea
+2026-08-05	Muse Spark 1.2	Meta AI	United States of America
+2026-08-05	SeedRealtime	ByteDance	China
+2026-08-07	Motif-3	Motif Technologies	South Korea
+2026-08-08	Qwen3.8-2.4T-A95B	Alibaba	China
+2026-08-11	GPT-5.6 Cyber	OpenAI	United States of America
+2026-08-14	GLM-5.3	Z.ai (Zhipu AI)	China
+2026-08-19	GEN-1.5	Generalist	United States of America
+2026-08-20	GLM-5.3-Flash	Z.ai (Zhipu AI)	China
+2026-08-28	Tencent Hy4 preview	Tencent	China
+2026-09-01	Claude Fable 5.1	Anthropic	United States of America
+2026-09-02	Gemini 3.8 Flash	Google DeepMind	United States of America
+2026-09-02	Muse Spark 1.3	Meta AI	United States of America
+2026-09-03	GPT-6 Astra	OpenAI	United States of America
+2026-09-03	OpenEvidence Darwin	OpenEvidence	
+2026-09-03	WeatherNext 3	Google DeepMind,Google Research	United States of America,United States of America
+2026-09-08	ChatGPT Images 2.5	OpenAI	United States of America
+2026-09-08	GPT-Image-2.5 Flare	OpenAI	United States of America
+2026-09-08	GPT-Image-2.5 Sunburst	OpenAI	United States of America
+2026-09-08	Mercury 2.5	Inception Labs	United States of America
+2026-09-09	DeepSeek V4.1 Flash	DeepSeek	China
+2026-09-18	Step 5 Preview	StepFun	China
+2026-09-21	Grok 4.7	xAI	United States of America
+2026-09-22	Claude Opus 5.5	Anthropic	United States of America
+2026-09-22	GPT-6 Luna	OpenAI	United States of America
+2026-09-22	GPT-6 Luna Decisions	OpenAI	United States of America
+2026-09-22	GPT-6 Sol	OpenAI	United States of America
+2026-09-22	MiMo-V2.6 Pro	Xiaomi Corp	China
+2026-09-28	Claude Sonnet 5.5	Anthropic	United States of America
+2026-09-29	GPT-6.1 Sol	OpenAI	United States of America
+2026-10-05	Beam 1.0	Reflection	United States of America
+2026-10-06	Mistral Large 4	Mistral AI	France
+2026-10-12	Muse Wonder	Meta AI	United States of America
+2026-10-12	Muse Wonder Full	Meta AI	United States of America
+2026-10-13	Gemini 4 Argon	Google DeepMind	United States of America
+2026-10-14	Grok Voice 3.0	xAI	United States of America
+2026-10-15	MAI-Base-2	Microsoft	United States of America
+2026-10-17	DeepSeek V4.1 Flash 1017	DeepSeek	China
+2026-10-27	Genie 4	Google DeepMind	United States of America
+2026-11-04	Ripple-65B Preview	Ricursive Intelligence	
+2026-11-04	Tencent Hy4	Tencent	China
+2026-11-05	Inkling 2 Small	Thinking Machines	United States of America
+2026-11-09	Claude Fable 5.2	Anthropic	United States of America
+2026-11-09	Claude Mythos 5.2	Anthropic	United States of America
+2026-11-09	Muse Ember	Meta AI	United States of America
+2026-11-10	Gemini 4 Carbon	Google DeepMind	United States of America
+2026-11-12	Gemini 4 Hydrogen	Google DeepMind	United States of America
+2026-11-16	Qwen4-Max	Alibaba	China
+2026-11-17	GPT-6.2 Astra	OpenAI	United States of America
+2026-11-17	GPT-6.2 Sol	OpenAI	United States of America
+2026-11-18	Gemini 4 Neon	Google DeepMind	United States of America
+2026-11-20	Inkling 2 Mini	Thinking Machines	United States of America
+2026-11-23	GLM-5.4	Z.ai (Zhipu AI)	China
+2026-12-01	Amazon Ergo	Amazon	United States of America
+2026-12-04	Qwen4-35B-A3B	Alibaba	China
+2026-12-11	GPT-6.3 Astra	OpenAI	United States of America
+2026-12-17	Mistral 5 Flash Preview	Mistral AI,Nvidia	France,United States of America
+2026-12-17	Mistral 5 Nano Preview	Mistral AI,Nvidia	France,United States of America

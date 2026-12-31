@@ -1,0 +1,52 @@
+file	paper	address	sha256
+epoch_notable_ai_models_20261231.csv	Epoch AI, Notable AI Models, table	https://epoch.ai/data/notable_ai_models.csv	20be400a7d0426e1005fa88dc706104b11b946ab7a35e171fed4b114c9a39774
+epoch_ai_models_page.html	Epoch AI, AI models, criteria and license	https://epoch.ai/data/ai-models	f3efe8cd9429291e56df587ce956ae851db64d001ccc1f0a3f8c0ccd64bcb97d
+cellar_acts_2016_2026.csv	Publications Office of the EU, regulations and directives 2016 to 2026	https://publications.europa.eu/webapi/rdf/sparql	3f2af6f1c62253773806d3afc3792a1ad9c99b6d53db1ffbc933bc2fa612144f
+war_and_peace_pg2600.txt	Leo Tolstoy, War and Peace, Project Gutenberg	https://www.gutenberg.org/cache/epub/2600/pg2600.txt	2d5bb2ad5f422765e714617e21fa31bbaf8958aa79682c86fca6660fcc5d1b2b
+pc_IP_15_6321.json	European Commission, December 15, 2015	https://ec.europa.eu/commission/presscorner/detail/en/IP_15_6321	26c98b6a0f2f3ff88d0ca62528789e5e12bcc2f443f20bfc8478d11031e5ad99
+pc_STATEMENT_19_662.json	European Commission, January 25, 2019	https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT_19_662	3fef8ebdad468238504f828480b9ab9e8076a56295a1d43874be3dbde86d701a
+01__draghi_partA.txt	Mario Draghi, The future of European competitiveness, part A, text of the PDF	https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en	1a0e659e30fd3c3783920501b43735305cf9b672d52f80c51974664760d61b68
+demirer_chifed.pdf	Federal Reserve Bank of Chicago, working paper 2024-02	https://doi.org/10.21033/wp-2024-02	403da207a47eecd708284d578c2935cf7b3241d43c821a8e445a647ea8fef12f
+ip_omnibus.json	European Commission, November 19, 2025	https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2718	e8ff1cd84b62a739a1eab8d2ef02a84285585a53695d6b126e48e5a2f0a167ed
+ec_aiact_page.html	European Commission, AI Act	https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai	1fbf28c2a94219c3a8c85cfb388828fa8feff392c6db33f1435dfe83d971e8de
+asml_about.html	ASML, About ASML	https://www.asml.com/en/company/about-asml	f25646148e4af0b1b8706fddb898d68b91f72b7ee4c378ec384da270327893f6
+senate_hearing_20230516.htm	U.S. Senate, Oversight of A.I.: Rules for Artificial Intelligence, May 16, 2023	https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm	b2ff9090299422f0ddb41ad2d6f30bea52f68751b9b770a717844239b923d0f0
+framework_202309.pdf	Senators Blumenthal and Hawley, Bipartisan Framework for U.S. AI Act	https://www.blumenthal.senate.gov/imo/media/doc/09072023bipartisanaiframework.pdf	1aa764f5ab9df984a7d1e7b6c5f082646ee8066f107a1dc4a8d471d625de51db
+law_32016R0679.xhtml	General Data Protection Regulation (GDPR)	https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng	962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d
+law_32016L1148.xhtml	Network security directive (NIS)	https://eur-lex.europa.eu/eli/dir/2016/1148/oj/eng	967d6b55e7cfb015e9afeea19c9f8dc9c2b071eb0273c4e152849ed3530f41b9
+law_32017R1128.xhtml	Portability of online content	https://eur-lex.europa.eu/eli/reg/2017/1128/oj/eng	6b6776a1e7c034c69e3a5fbef5bf414b007d3826d881c98baf23f638e790506e
+law_32018R0302.xhtml	Geo-blocking	https://eur-lex.europa.eu/eli/reg/2018/302/oj/eng	0ec80603166aa96260f28889ff115093e4da0f643fb948f7e871ca7cc6eae62b
+law_32018L1808.xhtml	Audiovisual directive, video platforms	https://eur-lex.europa.eu/eli/dir/2018/1808/oj/eng	13a7c3030aace659db8e39e3c72b589d9131a79891eb91c1ce8ee775dc4e7d5d
+law_32018R1807.xhtml	Free flow of non-personal data	https://eur-lex.europa.eu/eli/reg/2018/1807/oj/eng	48094ac1ab9b863cd9a10aab6c9edd46fe4863ba0ec0e98747be937a234f1b42
+law_32018L1972.xhtml	Electronic Communications Code	https://eur-lex.europa.eu/eli/dir/2018/1972/oj/eng	87e2dae5b83700e6f40ff105b8ee5d5395cc778ad92d4a046a44cbde3d011eb3
+law_32019L0789.xhtml	Copyright for online broadcasts	https://eur-lex.europa.eu/eli/dir/2019/789/oj/eng	a2872145e34a034791a2feb10ec48b0d38a8f692afcd236f89f59291b03dfc2f
+law_32019L0790.xhtml	Copyright in the Digital Single Market	https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng	fb2e98e5b0028eda05de854dfc82f4c0eccbad7d02a82f82885091121fedf860
+law_32019R0881.xhtml	Cybersecurity Act (voluntary certificates)	https://eur-lex.europa.eu/eli/reg/2019/881/oj/eng	a5ce4aa2cb592c96e1bf12185606364308bfb499b95c2e8b72c3bd731d2ca9e2
+law_32019L0770.xhtml	Contracts for digital content	https://eur-lex.europa.eu/eli/dir/2019/770/oj/eng	f7f39a97410dcb4183ffdb9abac316cd1dfbcc2805a614f0aa6adc112c0fcfcc
+law_32019L1024.xhtml	Open data directive	https://eur-lex.europa.eu/eli/dir/2019/1024/oj/eng	50b2d431c885aaeb1ece99d1ddf42163c1beb61bf3f2daa3c1f061d0565b0bd0
+law_32019R1150.xhtml	Platform to business rules	https://eur-lex.europa.eu/eli/reg/2019/1150/oj/eng	412b3d1ae6070fe3ad574c8895400bd2723608dd55789739dcbd2ab77430cfbe
+law_32021R0784.xhtml	Terrorist content online	https://eur-lex.europa.eu/eli/reg/2021/784/oj/eng	005691f23f97d86f1d19e60736e59f35ecd5ed16a882b45e18c96f429de5740c
+law_32021R1232.xhtml	ePrivacy derogation for child abuse scans	https://eur-lex.europa.eu/eli/reg/2021/1232/oj/eng	edbd81b06963e8bb9bca61f048a6a38dc05d2349bfa597185be72b8d878edff0
+law_32022R0868.xhtml	Data Governance Act	https://eur-lex.europa.eu/eli/reg/2022/868/oj/eng	f67dabbce62b7f1b1dfbc03fb1ea29dad88e2370d47599a3b1802a3cd7f268d8
+law_32022R1925.xhtml	Digital Markets Act (DMA)	https://eur-lex.europa.eu/eli/reg/2022/1925/oj/eng	d6af21a4f11c2b001b0486391fbd0813deba32305fb0d3865fbceccd45b827eb
+law_32022R2065.xhtml	Digital Services Act (DSA)	https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng	11b119a7d45f3a10cd41714061f9d907839ef5d1634e41774490f00b95856bbf
+law_32022L2555.xhtml	Network security directive 2 (NIS 2)	https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng	6ee66d5c419d9a056fb98d94083cacf9b818803bd6b416435718e0d4919cb589
+law_32022R2554.xhtml	Digital resilience in finance (DORA)	https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng	cf50d8f023d23b2a56f535aaee0760eba7f1925ef08a9858c5c31d43d414f46b
+law_32023L1544.xhtml	Electronic evidence, legal representatives	https://eur-lex.europa.eu/eli/dir/2023/1544/oj/eng	4b7c4756c0cbe1b930fe9909891c0bac114127b1405eb00611f3e3890d920f7f
+law_32023R1543.xhtml	Electronic evidence orders	https://eur-lex.europa.eu/eli/reg/2023/1543/oj/eng	01c1ddc89bea91c3b9694349580f1295203a0e4faaacd053e1570ec406b39671
+law_32023R2854.xhtml	Data Act	https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng	1085b7fa3011970b65b1e4d56205202dceb37f72cd22336aa0c78af35ceaea66
+law_32024R0900.xhtml	Political advertising	https://eur-lex.europa.eu/eli/reg/2024/900/oj/eng	ae0a5e8fca438c320dcd9838c114b5abb8ea70292e3608d4f0e0e1eb83993302
+law_32024R1028.xhtml	Short-term rental data	https://eur-lex.europa.eu/eli/reg/2024/1028/oj/eng	86db5bd97e8d79f44db4c85ac36411061478b6041033adeb811a128fb3a3d434
+law_32024R1083.xhtml	Media Freedom Act	https://eur-lex.europa.eu/eli/reg/2024/1083/oj/eng	76ed4f2d8a7c24e35b2047abc6f2ddb089f19b1142113030540ee803328a39a9
+law_32024R1183.xhtml	European digital identity	https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng	1e0f838b7fdb1a07ddbc359c836796cb8fe5ba44f812ae4c4884cc4319add8cf
+law_32024R1307.xhtml	ePrivacy derogation, longer	https://eur-lex.europa.eu/eli/reg/2024/1307/oj/eng	98b36540c524c29636b972729d3a59e37df3d56316d9071c116c20c6aa895e80
+law_32024R1689.xhtml	AI Act	https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng	8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a
+law_32024L2831.xhtml	Platform work	https://eur-lex.europa.eu/eli/dir/2024/2831/oj/eng	5f8f31b0bb1a9d994b80b88c89e71caf93f84eccf45d34ba279b7d1ad9aad11e
+law_32024R2847.xhtml	Cyber Resilience Act	https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng	fe0cca4a0caec50e7cf5a91432b94a19b211f86be8584fdba56372bdcea571ed
+law_32025R0038.xhtml	Cyber Solidarity Act	https://eur-lex.europa.eu/eli/reg/2025/38/oj/eng	1b9fc858a9910a9359bccae964bb26c9f94af1b702adac62a08353774bf78d7e
+law_32025R0327.xhtml	European Health Data Space	https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng	bf331ac48264118fb0461f793123a2726da88195a11d4bccb2075fd6326909da
+law_32026R1744.xhtml	Digital Omnibus on AI (delays, eases the AI Act)	https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng	9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db
+law_32026R1881.xhtml	ePrivacy derogation, again	https://eur-lex.europa.eu/eli/reg/2026/1881/oj/eng	41c76b532c380647da75f4fc550f99651f3ebf28d49a25c16d18bc0d836c89e6
+epoch_all_ai_models_20261231.csv	Epoch AI, all AI models, table fetched on December 31, 2026	https://epoch.ai/data/all_ai_models.csv	cbbb63a8e99fab3bbde4db7af138525f235ffae34f189535f2216058587bb189
+hai2026_ch1.pdf	Stanford University, AI Index Report 2026, chapter 1, section 1.1	https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development	eabdb4457a3031bc829363839080916072628ba26fab2c2ead2bdf25eee3cf8a
+hai2025_research_and_development.html	Stanford University, AI Index Report 2025, research and development	https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development	ad929c856dccc196788cd989582ba3e69a6fa484a0ae88821957fb1e2f26940a

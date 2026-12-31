@@ -1,0 +1,49 @@
+colleges	kind	full_time_2012	full_time_2023	full_time_equivalent_2012	full_time_equivalent_2023
+all	managers and professionals together	981217	1215402	1042263	1262693
+all	professors and researchers	782098	862085	1032916	1086233
+all	managers	244252	283317	247043	285476
+all	business and financial staff	176375	247750	181622	251745
+all	computer, engineering and science staff	212727	239120	219934	244605
+all	library, student and academic affairs	116173	161664	143033	180462
+all	community, legal, arts, media and sports	133978	184782	144391	195908
+all	health	97712	98769	106240	104496
+all	office clerks	393705	304166	425260	323805
+all	service	201896	196641	215347	207004
+all	construction and maintenance	71208	65801	72811	66962
+all	production and transport	16520	14979	17624	15920
+public	managers and professionals together	609455	779469	646637	811248
+public	professors and researchers	504330	560739	655439	695018
+public	managers	133682	167956	135373	169303
+public	business and financial staff	112505	165524	116574	168522
+public	computer, engineering and science staff	144965	160199	150425	164047
+public	library, student and academic affairs	75301	97747	89556	111901
+public	community, legal, arts, media and sports	79502	117996	85526	123960
+public	health	63500	70047	69183	73516
+public	office clerks	239230	196572	262342	211215
+public	service	134000	132612	143078	139516
+public	construction and maintenance	52222	48242	53434	49075
+public	production and transport	12569	11566	13294	12151
+private nonprofit	managers and professionals together	325042	408225	340088	423099
+private nonprofit	professors and researchers	250846	284725	314868	358225
+private nonprofit	managers	92562	106361	93571	107114
+private nonprofit	business and financial staff	55288	78542	56376	79494
+private nonprofit	computer, engineering and science staff	64985	77289	66676	78896
+private nonprofit	library, student and academic affairs	34427	53441	38731	57683
+private nonprofit	community, legal, arts, media and sports	43678	64013	47848	69099
+private nonprofit	health	34102	28579	36886	30812
+private nonprofit	office clerks	126402	101287	133930	105932
+private nonprofit	service	65775	62721	69848	66049
+private nonprofit	construction and maintenance	18621	17258	18978	17569
+private nonprofit	production and transport	3743	3307	4081	3656
+for-profit	managers and professionals together	46720	27708	55538	28346
+for-profit	professors and researchers	26922	16621	62610	32990
+for-profit	managers	18008	9000	18099	9060
+for-profit	business and financial staff	8582	3684	8672	3730
+for-profit	computer, engineering and science staff	2777	1632	2833	1662
+for-profit	library, student and academic affairs	6445	10476	14746	10878
+for-profit	community, legal, arts, media and sports	10798	2773	11017	2849
+for-profit	health	110	143	170	168
+for-profit	office clerks	28073	6307	28988	6657
+for-profit	service	2121	1308	2421	1439
+for-profit	construction and maintenance	365	301	399	318
+for-profit	production and transport	208	106	250	113

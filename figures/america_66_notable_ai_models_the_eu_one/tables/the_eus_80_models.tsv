@@ -1,0 +1,81 @@
+day	model	organizations	countries	american_organization_took_part
+2016-07-15	Character-enriched word2vec	Facebook AI Research	United States of America,France	yes
+2016-08-22	SimpleNet	Sensifai,Islamic Azad University,Technicolor R&I,Institute for Research in Fundamental Sciences (IPM)	Belgium,Iran (Islamic Republic of),France,Iran (Islamic Republic of)	no
+2016-08-25	DenseNet-264	Tsinghua University,Facebook AI Research,Cornell University	China,United States of America,France,United States of America	yes
+2016-09-19	Wide Residual Network	Université Paris-Est	France	no
+2016-10-08	GAWWN	University of Michigan,Max Planck Institute for Informatics	United States of America,Germany	yes
+2016-11-07	DTN (Domain Transfer Network)	Facebook AI Research	United States of America,France	yes
+2016-12-23	EnhanceNet	Max Planck Institute for Intelligent Systems	Germany	no
+2017-01-06	DeepStack	University of Alberta,Charles University,Czech Technical University	Canada,Czechia,Czechia	no
+2017-01-23	MoE-Multi	Jagiellonian University,Google Brain	Poland,United States of America	yes
+2017-03-30	Mask R-CNN	Facebook AI Research	United States of America,France	yes
+2017-07-07	DeepLoc	Technical University of Denmark,University of Copenhagen	Denmark,Denmark	no
+2017-08-07	RetinaNet-R101	Facebook AI Research	United States of America,France	yes
+2017-08-07	RetinaNet-R50	Facebook AI Research	United States of America,France	yes
+2017-10-31	Fraternal dropout + AWD-LSTM 3-layer (WT2)	Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal	Poland,Canada,Canada	no
+2017-11-21	TriNet	Visual Computing Institute,RWTH Aachen University	Germany,Germany	no
+2018-08-28	Big Transformer for Back-Translation	Facebook AI Research,Google Brain	United States of America,France,United States of America	yes
+2018-09-10	NetSurfP-2.0	Technical University of Denmark,University of Copenhagen,Universidad Nacional de San Martín,AIMST University	Denmark,Denmark,Argentina,Malaysia	no
+2018-09-24	LSTM+NeuralCache	KU Leuven,ESAT - PSI,Apple	Belgium,Belgium,United States of America	yes
+2018-09-28	Transformer (Adaptive Input Embeddings) WT103	Facebook AI Research	United States of America,France	yes
+2018-10-15	TrellisNet	Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs	United States of America,Germany,United States of America	yes
+2019-07-11	Pluribus	Facebook AI Research	United States of America,France	yes
+2019-09-04	UDSMProt	Fraunhofer Heinrich Hertz Institute	Germany	no
+2019-09-25	Adaptive Inputs + LayerDrop	Facebook AI Research,LORIA	United States of America,France,France	yes
+2019-10-02	AlphaX-1	Facebook AI Research,Brown University	United States of America,France,United States of America	yes
+2019-11-01	Base LM + kNN LM + Continuous Cache	Stanford University,Facebook AI Research	United States of America,United States of America,France	yes
+2019-11-10	CamemBERT	Facebook,INRIA,Sorbonne University	United States of America,France,France	yes
+2019-11-10	Sandwich Transformer	Allen Institute for AI,Facebook AI Research	United States of America,United States of America,France	yes
+2019-12-03	StyleGAN2	Nvidia,Aalto University	United States of America,Finland	yes
+2019-12-19	DD-PPO	Georgia Institute of Technology,Facebook AI Research,Oregon State University,Simon Fraser University	United States of America,United States of America,France,United States of America,Canada	yes
+2020-02-21	Feedback Transformer	LORIA,University of Lorraine,Facebook AI Research	France,France,United States of America,France	yes
+2020-07-02	SemExp	Carnegie Mellon University (CMU),Facebook AI Research	United States of America,United States of America,France	yes
+2020-07-16	Hopfield Networks (2020)	Johannes Kepler University Linz,Institute of Advanced Research in Artificial Intelligence,University of Oslo	Austria,Austria,Norway	no
+2020-08-03	DeLighT	University of Washington,Allen Institute for AI,Facebook AI Research	United States of America,United States of America,United States of America,France	yes
+2020-10-21	German ELECTRA Large	deepset,Bayerische Staatsbibliothek Muenchen	Germany,Germany	no
+2020-11-23	KEPLER	Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal	China,Canada,France,Canada,United States of America,Canada	yes
+2020-12-15	ESM1b	Facebook AI Research,New York University (NYU)	United States of America,France,United States of America	yes
+2020-12-17	VQGAN + CLIP	Heidelberg University	Germany	no
+2021-01-15	DeiT-B	Meta AI,Sorbonne University	United States of America,France	yes
+2021-02-13	MSA Transformer	Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)	United States of America,France,United States of America,United States of America	yes
+2021-02-18	Rational DQN Average	TU Darmstadt	Germany	no
+2021-03-05	Generative BST	Facebook AI Research	United States of America,France	yes
+2021-05-04	ProtBERT-BFD	Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology	Germany,United States of America,South Korea,United States of America,United States of America,China	yes
+2021-05-04	ProtT5-XL-U50	Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University	Germany,China,United States of America,United States of America,United States of America,South Korea	yes
+2021-06-21	StyleGAN3-R	Nvidia,Aalto University	United States of America,Finland	yes
+2021-06-21	StyleGAN3-T	Nvidia,Aalto University	United States of America,Finland	yes
+2021-07-27	HuBERT	Facebook AI Research	United States of America,France	yes
+2021-07-29	SEER	Facebook AI Research,INRIA	United States of America,France,France	yes
+2021-08-03	6-Act Tether	Facebook AI Research,Georgia Institute of Technology	United States of America,France,United States of America	yes
+2021-08-17	XLMR-XXL	Facebook AI Research	United States of America,France	yes
+2021-11-01	Projected GAN	Heidelberg University	Germany	no
+2021-11-11	Masked Autoencoders ViT-H	Facebook AI Research	United States of America,France	yes
+2021-12-16	Contriever	Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes	United States of America,United Kingdom,France,France	yes
+2021-12-20	LDM-1.45B	Heidelberg University,Runway	Germany,United States of America	yes
+2021-12-20	XGLM-7.5B	Meta AI,Facebook AI Research	United States of America,United States of America,France	yes
+2022-04-13	Stable Diffusion (LDM-KL-8-G)	Runway,Ludwig Maximilian University of Munich,Heidelberg University	United States of America,Germany,Germany	yes
+2022-07-11	BLOOM-176B	Hugging Face,BigScience	United States of America,France	yes
+2022-10-11	GenSLM	University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology	United States of America,United States of America,United States of America,United States of America,Germany,United States of America	yes
+2022-11-03	mT0-13B	Hugging Face,BigScience	United States of America,France	yes
+2023-01-15	Nucleotide Transformer	Nvidia,Technical University of Munich,InstaDeep	United States of America,Germany,United Kingdom	yes
+2023-01-16	Ankh_large	Technical University of Munich,Columbia University	Germany,United States of America	yes
+2023-01-27	DDPM-IP (CelebA)	Utrecht University	Netherlands	no
+2023-03-06	PaLM-E	Google,TU Berlin	United States of America,Germany	yes
+2023-03-15	LEP-AD	King Abdullah University of Science and Technology (KAUST),Karolinska Institute	Saudi Arabia,Sweden	no
+2023-04-09	Incoder-6.7B	Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago	United States of America,France,United States of America,United States of America,United States of America,United States of America	yes
+2023-04-14	DINOv2	Facebook AI Research,INRIA	United States of America,France,France	yes
+2023-05-09	StarCoder	Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich	United States of America,United States of America,United States of America,Canada,United States of America,United States of America,Germany,Germany,United Kingdom,United States of America,Singapore,Israel,Australia,Australia,Australia,Canada,United States of America,Canada,United States of America,Germany,United States of America,United States of America,Sweden,Germany,United States of America,United States of America,United States of America,India,India,Netherlands,Spain,United States of America,Israel,United Kingdom,United States of America,United States of America,Germany	yes
+2023-11-03	BLUUMI	University of Turku,Hugging Face	Finland,United States of America	yes
+2023-11-08	MultiBand Diffusion	Meta AI,Hebrew University of Jerusalem,LORIA	United States of America,Israel,France	yes
+2023-12-08	SeamlessM4T	Facebook,INRIA,University of California (UC) Berkeley	United States of America,France,United States of America	yes
+2023-12-11	Mixtral 8x7B	Mistral AI	France	no
+2024-02-26	Mistral Large	Mistral AI	France	no
+2024-07-16	DeepL LLM	DeepL	Germany	no
+2024-07-16	Mathstral	Mistral AI	France	no
+2024-07-24	Mistral Large 2	Mistral AI	France	no
+2024-11-18	Pixtral Large	Mistral AI	France	no
+2025-03-06	Mistral OCR	Mistral AI	France	no
+2026-04-29	Mistral Medium 3.5	Mistral AI	France	no
+2026-10-06	Mistral Large 4	Mistral AI	France	no
+2026-12-17	Mistral 5 Flash Preview	Mistral AI,Nvidia	France,United States of America	yes
+2026-12-17	Mistral 5 Nano Preview	Mistral AI,Nvidia	France,United States of America	yes

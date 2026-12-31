@@ -1,0 +1,45 @@
+day	model	organizations	countries	on_the_notable_list
+2025-01-30	Mistral Small 3	Mistral AI	France	no
+2025-02-03	Prithvi-EO-2.0 300M	IBM Research,NASA,University of Alabama,University of Iceland,Forschungszentrum Julich,Virginia Tech (Virginia Polytechnic Institute and State University),Arizona State University,Oregon State University,Boston University,University of California (UC) Berkeley,Julich Supercomputing Center	United States of America,United States of America,United States of America,Iceland,Germany,United States of America,United States of America,United States of America,United States of America,United States of America,Germany	no
+2025-02-03	Prithvi-EO-2.0 600M	IBM Research,NASA,University of Alabama,University of Iceland,Forschungszentrum Julich,Virginia Tech (Virginia Polytechnic Institute and State University),Arizona State University,Oregon State University,Boston University,University of California (UC) Berkeley,Julich Supercomputing Center	United States of America,United States of America,United States of America,Iceland,Germany,United States of America,United States of America,United States of America,United States of America,United States of America,Germany	no
+2025-02-17	Mistral Saba	Mistral AI	France	no
+2025-02-18	Brain2Qwerty	Meta AI,Universite de Technologie de Compiègne – CNRS,Basque Center on Cognition	United States of America,France,Spain	no
+2025-03-06	Mistral OCR	Mistral AI	France	yes
+2025-03-17	Mistral Small 3.1	Mistral AI	France	no
+2025-03-31	Papla P1	Papla Media	Poland	no
+2025-04-15	TerraMind	IBM,Forschungszentrum Julich,European Space Agency (ESA),NASA	United States of America,Germany,Multinational,United States of America	no
+2025-04-23	MamayLM	INSAIT,ETH Zurich	Bulgaria,Switzerland	no
+2025-04-25	Pleias-RAG-1B	PleIAs	France	no
+2025-04-25	Pleias-RAG-350m	PleIAs	France	no
+2025-04-30	GTE-ModernColBERT-v1	LightOn	France	no
+2025-05-07	Mistral Medium 3	Mistral AI	France	no
+2025-05-21	Devstral Small	Mistral AI,All Hands AI	France,United States of America	no
+2025-05-22	Reason-ModernColBERT	LightOn	France	no
+2025-05-28	Codestral Embed	Mistral AI	France	no
+2025-05-29	FLUX.1 Kontext [max]	Black Forest Labs	Germany	no
+2025-05-29	FLUX.1 Kontext [pro]	Black Forest Labs	Germany	no
+2025-06-10	Devstral Medium	Mistral AI,All Hands AI	France,United States of America	no
+2025-06-10	Magistral Medium 1.1	Mistral AI	France	no
+2025-06-10	Magistral Small 1.0	Mistral AI	France	no
+2025-06-11	V-JEPA 2	Facebook AI Research	United States of America,France	no
+2025-06-15	Mistral Small 3.2	Mistral AI	France	no
+2025-06-26	FLUX.1 Kontext [dev]	Black Forest Labs	Germany	no
+2025-07-15	Voxtral Mini	Mistral AI	France	no
+2025-07-15	Voxtral Small	Mistral AI	France	no
+2025-07-23	Aeneas	Google DeepMind,University of Nottingham,University of Warwick,Athens University of Economics and Business,Google,University of Oxford	United States of America,United Kingdom,United Kingdom,Greece,United States of America,United Kingdom	no
+2025-07-24	Magistral Medium 1.1	Mistral AI	France	no
+2025-07-24	Magistral Small 1.1	Mistral AI	France	no
+2025-07-24	Magistral Small 1.1	Mistral AI	France	no
+2025-08-12	Mistral Medium 3.1	Mistral AI	France	no
+2025-08-21	Teuken 7B	OpenGPT-X,Fraunhofer Institute for Algorithms and Scientific Computing,Forschungszentrum Julich,Technische Universität Dresden	Germany,Germany,Germany,Germany	no
+2025-09-18	Magistral Medium 1.2	Mistral AI	France	no
+2025-09-18	Magistral Small 1.2	Mistral AI	France	no
+2025-10-25	Lapa LLM	Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic	Ukraine,Ukraine,Poland,Ukraine	no
+2025-11-25	FLUX.2	Black Forest Labs	Germany	no
+2025-12-02	Ministral 3 14B	Mistral AI	France	no
+2025-12-02	Ministral 3 3B	Mistral AI	France	no
+2025-12-02	Ministral 3 8B	Mistral AI	France	no
+2025-12-02	Mistral Large 3	Mistral AI	France	no
+2025-12-09	Devstral 2 (123B)	Mistral AI	France	no
+2025-12-09	Devstral 2 (24B)	Mistral AI	France	no
+2025-12-09	Devstral Small 2	Mistral AI	France	no

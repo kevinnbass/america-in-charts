@@ -1,0 +1,31 @@
+paper	address	file	sha256
+College files, staff by job class, fall 2012	https://nces.ed.gov/ipeds/datacenter/data/EAP2012.zip	EAP2012.zip	5ffdbdbe2a6fce34ede0d893d00e6d182179cece6f4ae014d067994519274eb3
+College files, staff by job class, fall 2014	https://nces.ed.gov/ipeds/datacenter/data/EAP2014.zip	EAP2014.zip	6810ee81eaf7bb2317e3b53cb47c06486ca35e192703342822fc20e4f7337800
+College files, staff by job class, fall 2023	https://nces.ed.gov/ipeds/datacenter/data/EAP2023.zip	EAP2023.zip	f133e6a2de3f8294f436bf3a906596e6570a72f6c01647a6ce73a1f3214b7f44
+What the columns of that file mean	https://nces.ed.gov/ipeds/datacenter/data/EAP2023_Dict.zip	EAP2023_Dict.zip	78bd12d910de3cae77de07f590eeb558509bfa7d3506efa0f23e4c47edb48ed9
+College files, enrollment, fall 2023	https://nces.ed.gov/ipeds/datacenter/data/DRVEF2023.zip	DRVEF2023.zip	8d38adec5a7febeaa0060310534e1871d09621fe3620f0adec11f33bf6720b40
+What the columns of that file mean	https://nces.ed.gov/ipeds/datacenter/data/DRVEF2023_Dict.zip	DRVEF2023_Dict.zip	ef33194569c425e99747cf2a97329f6d7f21793210242daaf2fd67cb8109710c
+College files, directory 2012	https://nces.ed.gov/ipeds/datacenter/data/HD2012.zip	HD2012.zip	8d806d818194ccefdc594204025d4c17610338770a0ff130d28f251eec05691e
+College files, directory 2014	https://nces.ed.gov/ipeds/datacenter/data/HD2014.zip	HD2014.zip	ff890e8305d3576c9ab9a0f3c6837ebce4fe5ce5c0d92374a0773f0a9f4150b8
+College files, directory 2023	https://nces.ed.gov/ipeds/datacenter/data/HD2023.zip	HD2023.zip	e11d35af6f50fbe2f51d8ddd5a9d4f49860abbab7d73beae1f8524f13ad8945b
+Harvard, Fact Book, enrollment by school and year	https://oira.harvard.edu/factbook/fact-book-enrollment/	harvard_enrollment.html	412973eb8edc5782481d3a4b3689328d4ffedddb30556010f23822e94f4a6204
+Digest of Education Statistics 2005, table 222, staff, fall 1976	https://nces.ed.gov/programs/digest/d05/tables/dt05_222.asp	dt05_222.html	86f9d80171028c1367dcf6d407c0beea97e638a45921748cc06d8169d1133562
+Digest of Education Statistics 2012, table 285, staff, 1991 to 2011, full-time equivalents	https://nces.ed.gov/programs/digest/d12/tables/dt12_285.asp	dt12_285.html	1a1c4e535e283f6812cb9151c6dfbd91d4c9ce9b519faaba003d8349ccb952c6
+Digest of Education Statistics 2013, table 314.20, staff, 1991 to 2011, full time	https://nces.ed.gov/programs/digest/d13/tables/dt13_314.20.asp	dt13_314.20.html	0669b6ed9ed8fbf6a1b40d8ebeb2f54e4fed0c3abc231cfc12625b086ff54f23
+Digest of Education Statistics 2023, table 307.10, students, full-time equivalents	https://nces.ed.gov/programs/digest/d23/tables/dt23_307.10.asp	dt23_307.10.html	7a4b16650cdc0dca21c22259105ee131f6ea44bed3091dfc3f2a60dd3236d912
+Digest of Education Statistics 2023, table 334.10, spending, public colleges	https://nces.ed.gov/programs/digest/d23/tables/dt23_334.10.asp	dt23_334.10.html	1b4b81fa8649a66959b8c7fe4bb0a96f2ee0c5b959a5584bc0edf51b179c7cf8
+Digest of Education Statistics 2023, table 334.30, spending, private nonprofit colleges	https://nces.ed.gov/programs/digest/d23/tables/dt23_334.30.asp	dt23_334.30.html	6921d9ab5a7ad408ffcf174602551737ea60f9dc40c15de1b24d8d3faeda808f
+Digest of Education Statistics 2023, table 333.10, income, public colleges	https://nces.ed.gov/programs/digest/d23/tables/dt23_333.10.asp	dt23_333.10.html	5cd3bfe05b5d0abf71fc0fb0acb531e0ba9abe9167ef4e7f7fddbf062af9cde7
+Digest of Education Statistics 2023, table 331.30, price after grants	https://nces.ed.gov/programs/digest/d23/tables/dt23_331.30.asp	dt23_331.30.html	31974d2d333cd3aa0afdba513353b93a64a65cf13c576c191bedde5ac76b4983
+Digest of Education Statistics 2024, table 314.10, staff, 1999 to 2023	https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp	dt24_314.10.html	857790ed8343b940f4e2dafcab24ade036ab8dc226f1e032d7ebc26a2eb64403
+Digest of Education Statistics 2024, table 330.10, tuition and fees	https://nces.ed.gov/programs/digest/d24/tables/dt24_330.10.asp	dt24_330.10.html	7c0d3fd762c818eb35e0f6222c28164e3f85774bf7863db7a367d967bdf1b473
+Public Law 102-325, July 23, 1992	https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg448.pdf	PL102-325.pdf	0f4089e743f74eb09a22861a709a042c95375faf2f1ca19f4c308a99653fbd1b
+20 U.S.C. 1078-2 with its notes, 2023	https://www.govinfo.gov/content/pkg/USCODE-2023-title20/html/USCODE-2023-title20-chap28-subchapIV-partB-sec1078-2.htm	usc1078-2_2023.htm	33898c7b93611d1414fe0ae6465ea809325606b340881a8ae5ff67c0de5af1ef
+Public Law 109-171, February 8, 2006	https://www.govinfo.gov/content/pkg/PLAW-109publ171/html/PLAW-109publ171.htm	PL109-171.htm	ecc223f395669fa817722ed91f4aa26eae57db75a99344826c2b4672d6fc5f21
+Public Law 119-21, July 4, 2025	https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm	PL119-21.htm	84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d
+New York Fed, Staff Report 733, 2015, revised 2017	https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr733.pdf	sr733.pdf	63e30b08993a827759cba25eb82265c6369224c50c86f3a60d0f18220421b286
+Delta Cost Project, Labor Intensive or Labor Expensive, 2014	https://highered.colorado.gov/sites/highered/files/2020-03/deltacostair_staffing_brief.pdf	delta_staffing_2014.pdf	4886b0d363dca9190f67de62fa63c7368c08d00d52d084744820a5355059ea42
+Education Department, Study of College Costs and Prices, NCES 2002-157	https://nces.ed.gov/pubs2002/2002157.pdf	nces2002157.pdf	f42bcf9cefc113216718a9a4580ab414e1b3a5adcd0ceb855b852bc326698313
+A study of medical and business schools, Research in Higher Education, 2019	https://robertkelchen.com/wp-content/uploads/2019/04/kelchen2019_rhe.pdf	study2019_medical_business.pdf	88028c2f507f3e643546a8eb42956b28ae0b5230b6983f60bc7d4dee9631fb1b
+Demos (a policy group), 2015	https://www.demos.org/sites/default/files/publications/Robbie%20admin-bloat.pdf	demos_bloat.pdf	b99945169c35bf29e6cf94d8e6146319d2fbb0012875d5aaa079a07cba118b73
+Boston Fed, Working Paper 18-1, 2018	https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2018/wp1801.pdf	wp1801.pdf	51828fe3e99e5b432418401620542957a5277fecd6eeca2cfb482a377597bd99

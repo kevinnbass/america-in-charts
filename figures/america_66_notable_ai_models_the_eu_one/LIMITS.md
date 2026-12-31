@@ -1,0 +1,21 @@
+# What speaks against it, and what it doesn't show
+
+- **No cause is shown.** The gap grew while the laws were written. That is an order in time. The gap is older than the laws, and Mario Draghi's report also names the price of energy, thin venture money and a split market.
+- **"Notable" is Epoch AI's word.** Its staff may add models at their discretion, and the list keeps growing: a year's number can still change. Its longer list, notable or not, has 44 entries from the EU in 2025 and 289 from America. Two of the 44 stand there twice. A table of another day gives other numbers.
+- **A model counts for every country with an organization in it.** That is why 55 of the EU's 80 are also in America's 589. Without any American organization the EU has 25: 9 from 2016 to 2019 and 11 from 2023 to 2026. So the EU's own output didn't fall, it stayed small.
+- **Part of the EU's early number is Meta.** Epoch AI writes papers of "Facebook AI Research" down as American and French, because the lab also sat in France, and most of those under the name "Meta AI" as American only. 33 of the 80 carry the company's name, none of them after 2023. Without them the EU has 14 from 2016 to 2019 and 18 from 2023 to 2026, against 282 from America.
+- **2026 is young.** Two models of 2026 in the table have no country, and later additions are likely.
+- **The EU isn't Europe.** Britain is counted apart: 69 models since 2016, one in 2025. Switzerland and Norway aren't in the EU's number either.
+- **"At least 21".** The second reader named 11 more acts that seem to bind companies by their titles, among them the twin directive on digital resilience in finance (2022/2556), roaming, crypto-assets (MiCA), product liability and passenger data. They are outside this list, and their words aren't counted.
+- **Three laws fell out between the readers:** the Data Governance Act, European digital identity and the European Health Data Space. The first reader said that they bind companies, the second called them mixed. With them it would be 24 laws and about 815,000 words.
+- **About half of the words are introduction.** The articles alone, without introductions, signatures, notes and annexes at the end, have about 329,000 words. Those alone are shorter than War and Peace.
+- **The words are words written, not words in force.** The first network security directive was replaced in 2022. The introductions explain and don't bind. Some of the text speaks to governments and regulators, most of all in the Electronic Communications Code, which is a telecom law of 95,262 words. Without it the 21 have 605,297, still more than War and Peace.
+- **The number depends on what a word is.** Every string between two spaces with a letter or digit in it gives 723,607 for the same 21 laws, and 563,001 for War and Peace.
+- **Not every law is about AI.** The AI Act is from 2024, and its strictest rules don't apply yet. The GDPR has applied since May 2018.
+- **Some of these laws are aimed at the giants.** The Digital Markets Act binds the biggest platforms, and most of those are American. The AI Act spares free and open models below its top tier many of the duties.
+- **The EU also frees companies.** Seven of the 35 laws do that by at least one reader's mark, and a regulation of December 16, 2026 (2026/2835) extends relief for small firms to mid-size ones.
+- **America has rules too,** federal and state. They aren't counted here, so this page doesn't compare rules with rules.
+- **The study on the cost of data** used the records of one cloud provider. The 25% is an estimate for the smallest fifth of its firms, and the average is 20%. Total production costs rose 0.1 to 0.5%.
+- **"Leading the way globally"** was said of privacy rules, by members of the Commission before Data Protection Day, not of AI.
+- **The delay of July 2026** has a stated reason: standards and authorities weren't ready. The Commission calls its proposals of November 2025 simpler rules and says that the core of the GDPR stays. The regulation of July 2026 also adds a ban on AI that makes intimate images of people without their consent.
+- **Senator Blumenthal** said "Europe is ahead of us" of social media, right after naming the AI Act. The license came in a framework of September 2023 with Senator Josh Hawley, a Republican. It doesn't name the EU, and it wasn't a bill.
