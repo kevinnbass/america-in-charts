@@ -67,7 +67,7 @@ Political funds of this kind report their payments to the IRS on Form 8872. The 
 
 1. **The slides are from April and the payment is from October, and the form names no part of the project.** So nobody can say from it that the $100,000 paid for these slides.
 2. **Biden said that not even the majority of Republicans are MAGA Republicans.** It was in the same speech of September 1. And on May 4 he used "Ultra-MAGA Agenda" for a plan of Senator Rick Scott. No document here shows that he had the words from the slides.
-3. **The research and Biden's label were told in May 2022.** The [Washington Examiner](https://www.washingtonexaminer.com/?p=1094876) wrote about them on May 13, citing a new report. The slides were public. What we haven't found told is the union's payment.
+3. **The research and Biden's label were told in May 2022.** The [Washington Examiner](https://www.washingtonexaminer.com/?p=1094876) wrote about them on May 13, citing a new report. The slides were public. Whether the union's payment was told then isn't on record here.
 4. **Parties do this to each other.** Page 6 of the slides says of the other side: "Republicans Communicate on Brand".
 5. **The payment is legal and was reported.** We know of it because the fund wrote it down.
 6. **The 7.9 million is mostly one fund.** Four of five entries are from ActBlue Non-Federal, which passes on small donations.

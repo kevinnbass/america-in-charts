@@ -12,6 +12,6 @@
 
 **That L2 works for one side.** It says that its clients go from presidential campaigns to small advocacy organizations.
 
-**That the opt-out form takes out more than contact information.** L2 promises to remove "your contact information". It doesn't say that the other fields go, too. We didn't fill in the form.
+**That the opt-out form takes out more than contact information.** L2 promises to remove "your contact information". It doesn't say that the other fields go, too.
 
 **That only L2 does this.** We read the website of one company, on December 30, 2026.

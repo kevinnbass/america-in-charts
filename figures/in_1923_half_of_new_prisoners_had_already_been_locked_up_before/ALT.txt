@@ -1,5 +1,5 @@
 A chart with the title "In 1923 half of new prisoners had already been locked up before". Each bar is one official U.S. count. The black part is the percent of prisoners who had been locked up before, the orange part is those there for the first time.
-Being sent to prison: 1923, 50.5% (first time: 49.5%). 1926, 44%. 1927, 43%. 1928, 56%. 1929, 60%. 1930, 54%. 1932, 53%. 1933, 52%. 1934, 57%. 1935, 54%. 1936, 56%. 1937, 49%, men only. 1938, 49%, men only. 1939 to 1973: no count that asks the same. 1979, 61%, men only, estimate.
+Being sent to prison: 1923, 50.5% (first time: 49.5%). 1926, 44%. 1927, 43%. 1928, 56%. 1929, 60%. 1930, 54%. 1932, 53%. 1933, 52%. 1934, 57%. 1935, 54%. 1936, 56%. 1937, 49%, men only. 1938, 49%, men only. 1939 to 1973: no such count on this page. 1979, 61%, men only, estimate.
 Inside state prison on one day: 1974, 64%. 1979, 64%. 1986, 62%. 1991, 60%. 2004, 54%. 2016, 79%, with a star.
 A mark over the bars shows where half is.
 Below: Sources: Census Bureau (1923 to 1938) and Bureau of Justice Statistics. Locked up: jail, prison or youth institution. 1923: those whose past was known. 2016: new questions, not comparable with older years.

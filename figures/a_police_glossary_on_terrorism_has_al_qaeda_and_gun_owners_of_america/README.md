@@ -56,7 +56,7 @@ Without these two, the sum is $18,501,408.49. An award isn't a payment.
 
 1. **An entry does not mean a crime.** It is a glossary, not a list of suspects. It says: "The fact that an entry appears in this publication does not imply a connection to illegal activity." Waco, Texas, has an entry, too, and so does the Anti-Defamation League, which fights hate crimes.
 2. **The left is in it as well.** Animal Liberation Front, Earth Liberation Front and Anarchist Punks have entries, and the words are hard there, too: "clandestine terrorist groups". Some of the nine words for the left are about groups abroad.
-3. **It is old.** The book is from 2005 to 2007. No document we have shows that police use it today, and we found no newer edition.
+3. **It is old.** The book is from 2005 to 2007. Nothing here says that police use it today, or that there is a newer edition.
 4. **The opinions are the author's.** The book says: "Points of view or opinions in this document are those of the author and do not represent the official position or policies of the U.S. Department of Justice."
 5. **The antiabortion entry tells movement and violence apart.** It goes on: "Extremists have assassinated abortion physicians and their employees in the United States."
 6. **Different counts mean little alone.** A word for the right also stands in entries on tax protest and radio, and the words were counted, not weighed.

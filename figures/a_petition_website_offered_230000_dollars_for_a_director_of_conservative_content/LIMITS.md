@@ -6,7 +6,7 @@
 
 **That the jobs were secret.** They were public ads on open job boards.
 
-**Every ad that Change ever ran.** We read nine. Two more turned up only in search results, an associate director of conservative content and a communications job in Canada. We didn't get to read them, so they are not counted.
+**Every ad that Change ever ran.** We read nine. Two more turned up only in search results, an associate director of conservative content and a communications job in Canada. Their text isn't on this page, so they are not counted.
 
 **When the ad for the director came out.** The page has no day. It says "Posted over 30 days ago" and "Expired". Its salary box prints pounds, "£195.5 - £230". The text of the ad has the pay in dollars, and we use that.
 

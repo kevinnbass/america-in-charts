@@ -4,7 +4,7 @@
 
 **That the Justice Department holds these views.** It paid through a grant. The book says that the opinions are the author's.
 
-**That the book is used today.** It is from 2005 to 2007. We found no newer edition and no document on its use now.
+**That the book is used today.** It is from 2005 to 2007. Nothing here says that police use it today, or that there is a newer edition.
 
 **That the people whom the program trained got this book.** The number of 148,000 is the program's count, for 2016.
 

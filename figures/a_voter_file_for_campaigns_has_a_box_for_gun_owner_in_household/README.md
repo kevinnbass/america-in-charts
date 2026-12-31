@@ -69,7 +69,7 @@ The list has 299 entries. The rule: each lowest item counts once, a heading with
 ## What speaks against a big reading
 
 1. **Both sides are in it.** Voter files are ordinary tools of campaigns. L2 has a box for "Political Liberal Donor", too, and none of the five pages we read names a party as its customer.
-2. **It is legal and you can get out.** We found nothing on these pages that breaks a law. [A form](https://www.l2-data.com/optout1-667457/) lets you ask, and L2 says: "We will remove your contact information from our files as soon as reasonably practicable and consistent with any applicable laws." People in California get a form of their own.
+2. **It is legal and you can get out.** Nothing here says that it breaks a law. [A form](https://www.l2-data.com/optout1-667457/) lets you ask, and L2 says: "We will remove your contact information from our files as soon as reasonably practicable and consistent with any applicable laws." People in California get a form of their own.
 3. **Some of it is a guess.** One entry is "Likely Religion", and L2's home page speaks of "91 PREDICTIVE DATA FIELDS". L2 doesn't say on these pages whether the gun boxes are records or estimates.
 4. **A box is not a filled box.** L2 doesn't say for how many voters or households it knows about a gun.
 5. **The gun boxes are about a household, not a person.** So are 75 of the 299 entries.

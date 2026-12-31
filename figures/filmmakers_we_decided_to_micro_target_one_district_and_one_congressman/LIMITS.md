@@ -4,7 +4,7 @@
 
 **That anybody was misled.** The tour was public, and people were told whom they were writing to.
 
-**That the campaign changed the congressman's mind.** The filmmakers and the case study say so. We found no statement of his that names the film.
+**That the campaign changed the congressman's mind.** The filmmakers and the case study say so. A statement of his that names the film isn't on record here.
 
 **That he was picked because he is a Republican.** The case study says that he was picked as a "climate-denying congressman" and calls him moderate.
 

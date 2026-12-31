@@ -123,7 +123,7 @@ def draw():
     y += 24
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, size, col in (('The book says that an entry “does not imply a connection to illegal activity”.', 650, 62, INK),
-                             ('It is about 20 years old, and no document I have shows that police still use it. The opinions in it are “those of the author”.', 450, 54, SEC),
+                             ('It is about 20 years old, and nothing here says that police still use it. The opinions in it are “those of the author”.', 450, 54, SEC),
                              ('Sources: the glossary, from FBI files published by the ACLU; USAspending. Every quotation with its page is on the page of this card.', 450, 48, MUTE)):
         y += 78
         t(L, y, s, size, wt, col, width=RR-L)

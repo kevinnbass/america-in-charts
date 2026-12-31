@@ -56,7 +56,7 @@ It makes the tables and the card again from the saved files, looks for the numbe
 By hand: 67,760 / 47,720 = 1.42 and 72,380 / 67,760 = 1.07.
 
 ## What speaks against a big reading
-- Benefits aren't in it, and they grew faster than wages: 22% against 7% from 1991 to 2013, for the average worker. Average pay per hour WITH benefits rose 64% from 1973 to 2025. That also was slower than before: it had gone up 27% in the 11 years to 1973. We found no figure with benefits for the man in the middle.
+- Benefits aren't in it, and they grew faster than wages: 22% against 7% from 1991 to 2013, for the average worker. Average pay per hour WITH benefits rose 64% from 1973 to 2025. That also was slower than before: it had gone up 27% in the 11 years to 1973. This page has no figure with benefits for the man in the middle.
 - 1973 was a high point. From any other year of the 1970s the rise to 2025 is 9% to 17%, and 17% to 26% with the PCE index.
 - With the PCE index the 7% is 14%. With the CPI-U it's a fall of 11%.
 - It compares the man in the middle of two years. It doesn't follow one man, whose pay also rises with age.

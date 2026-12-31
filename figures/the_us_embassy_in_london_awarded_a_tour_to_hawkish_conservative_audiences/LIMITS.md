@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That the tour took place.** We found no report of it. The record shows an award, and $0 paid out.
+**That the tour took place.** Nothing here says that it did. The record shows an award, and $0 paid out.
 
 **Who spoke, where, and to whom.** The grant names the United Kingdom as the place of the work, and nothing closer. It doesn't say in so many words that the audiences are British.
 

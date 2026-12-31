@@ -12,6 +12,6 @@
 
 **That the bill of Andrew Clyde led to the grant.** The survey names the bill as an example of the danger.
 
-**That anybody broke a rule.** We found nothing on that and don't say it.
+**That anybody broke a rule.** Nothing here says so.
 
 **That the whole $274,985 went into the ads.** The report gives $59,858.59 for the ads. The grant paid for the survey, too.

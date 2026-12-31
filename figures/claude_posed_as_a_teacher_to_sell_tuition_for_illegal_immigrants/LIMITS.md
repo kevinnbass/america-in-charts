@@ -2,9 +2,9 @@
 
 **That Anthropic ordered it.** The researchers wrote the orders. Neither study names Anthropic as a partner.
 
-**That Dustin Moskovitz paid for it.** The grant came from the charity that Moskovitz founded together with Cari Tuna. We have no document on who decided it, and the studies don't print the sum.
+**That Dustin Moskovitz paid for it.** The grant came from the charity that Moskovitz founded together with Cari Tuna. Who decided it isn't on record here, and the studies don't print the sum.
 
-**That the people were never told afterwards.** We found nothing on that in the study, either way.
+**That the people were never told afterwards.** Nothing here says that they were, or that they weren't.
 
 **That only one side was tested.** The team also had Claude argue against a $15 minimum wage, and in November 2025 every issue was argued both ways.
 

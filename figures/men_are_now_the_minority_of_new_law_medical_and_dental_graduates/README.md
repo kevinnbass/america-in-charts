@@ -57,6 +57,6 @@ By hand: open table 324.40 and read the rows 1969-70 and 2020-21.
 - Among working doctors under 35 women are 48%. That count includes doctors trained abroad. The card counts degrees from American schools.
 - More men finish law and medical school than in 1970. The women's numbers grew far faster.
 - With osteopathic degrees (D.O.) medicine flipped in 2022, a year later.
-- In medicine few women applied in 1970, and those who did got in as often as men: 47% of the women, 46% of the men. That count doesn't show how many were told not to try. For law and dental schools we found no count of 1970 for the country.
+- In medicine few women applied in 1970, and those who did got in as often as men: 47% of the women, 46% of the men. That count doesn't show how many were told not to try. For law and dental schools this page has no count of 1970 for the country.
 
 More: [LIMITS.md](LIMITS.md).

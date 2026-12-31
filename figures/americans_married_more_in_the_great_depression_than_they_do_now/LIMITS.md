@@ -3,7 +3,7 @@
 - The early years are official estimates: not every county reported. The newer edition differs from the older by 0.1 in 1943, 1944 and 1945. We use the newer.
 - For 2002 the Statistical Abstract printed 7.8, the health statistics office later 8.0 with a new population count. So we say "since 2003", which is true in both.
 - 1991 to 1999 are provisional in the source.
-- The 2000 to 2023 rates come from a database copy of the office's tables. The office's own page was not opened for this. Marriages divided by people gives the printed rate in every year. A 2024 rate was not found, which does not mean there is none.
+- The 2000 to 2023 rates come from a database copy of the office's tables, not from the office's own page. Marriages divided by people gives the printed rate in every year. The rates end in 2023. If there is one for 2024, it isn't on record here.
 - "Married" includes separated couples and couples living apart, in the censuses and in the survey. The censuses count everybody; the survey of 2025 is a sample.
 - 1930 is the census of April 1930, early in the Depression. The census of April 1940 gives nearly the same shares.
 - Same-sex couples are counted in the newer figures.

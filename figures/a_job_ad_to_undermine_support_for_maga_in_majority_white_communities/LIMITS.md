@@ -6,7 +6,7 @@
 
 **That anybody kept this from the public.** The ad is public, and SURJ says on its website that it works against the power of the right.
 
-**That only the left does this.** The three job boards belong to the left or to lobbyists. A board of the right was closed to us.
+**That only the left does this.** The three job boards belong to the left or to lobbyists. A board of the right isn't among them.
 
 **All the money of SURJ or its charity.** Only four foundations are in the $3.57 million, only gifts paid, and only in the nine tax returns named. Other foundations and donor funds gave, too. A Ford gift from the tax year 2022 isn't in the sum.
 

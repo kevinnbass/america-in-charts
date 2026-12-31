@@ -165,7 +165,7 @@ def card():
             xh = x0 + bw / 2; c.text((xh, y + 88), 'half', sans(74, 600), INK2, 'ms'); c.d.rectangle((xh - 3, y + 98, xh + 3, y + 118), fill=INK2)
             y += 122; last = crowd
         if (yr, crowd) == (1979, 'sent'):
-            c.text((x0, y + bar / 2), '1939 to 1973: no count that asks the same', sans(72), MUTED, 'lm'); y += pitch
+            c.text((x0, y + bar / 2), '1939 to 1973: no such count on this page', sans(72), MUTED, 'lm'); y += pitch
         big = yr == 1923; h = 150 if big else bar; xa = x0 + bw * p / 100; mid = y + h / 2
         c.text((M, mid), str(yr), sans(98 if big else 76, 700 if big else 600), INK if big else INK2, 'lm')
         c.d.rectangle((x0, y, xa - 4, y + h), fill=INK); c.d.rectangle((xa + 2, y, x1, y + h), fill=ACC)

@@ -57,7 +57,7 @@ The six cities are Austin, Boston, Chicago, Washington, Los Angeles and Seattle.
 ## What speaks against a big reading
 
 1. **The company says that it is open to every view.** The ad for the director and the one for Italy call Change "an open platform designed to serve people across the full range of viewpoints". The external affairs ad says that "many impactful conservative campaigns have been driven on Change.org", and names a petition for a remembrance day for Charlie Kirk with more than 150,000 people.
-2. **Only nine ads were read.** Two more turned up only in search results. An older ad only about progressives could exist. We found none, and we didn't see every ad.
+2. **This page rests on nine ads.** Two more turned up only in search results. An older ad only about progressives could exist. None is on this page, and the nine aren't every ad.
 3. **The sentence of The Nation is from 2012.** [The article](https://www.thenation.com/article/archive/liberal-and-digital-battle-over-change/) says that Change "has generally refused to work with conservative groups. Until now." The rules changed that year.
 4. **The external affairs job was posted a second time without "Conservative" in the title.** [That ad of January 2, 2026](https://pac.org/job/head-of-external-affairs-2) is for a "Head of External Affairs" and adds: "We target audiences across the political spectrum to broaden reputation, strengthen trust". The tasks are the same, so we count it once.
 5. **It may be fewer than four openings.** The ad for the head of media relations already offers a strategist level. The strategist's ad came out after the first one was taken down.
