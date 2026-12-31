@@ -162,6 +162,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Betting apps spread to 29 States and no wave of bankruptcies followed
+
+![Personal bankruptcy filings per 100,000 people, 2008 to September 2026, in States with and without betting apps](figures/betting_apps_spread_to_29_states_and_no_wave_of_bankruptcies_followed/CARD.png)
+
+Personal bankruptcies per 100,000 people in 29 States with sports betting apps and 19 without: down 28% and 19% since 2018. Against it: in people under 40 the share far behind on a debt rose about 5% after the apps came.
+
+Folder: [figures/betting_apps_spread_to_29_states_and_no_wave_of_bankruptcies_followed/](figures/betting_apps_spread_to_29_states_and_no_wave_of_bankruptcies_followed/) · [LIMITS](figures/betting_apps_spread_to_29_states_and_no_wave_of_bankruptcies_followed/LIMITS.md)
+
 #### Stack Overflow's questions fell 47% before ChatGPT and 99% after
 
 ![Questions asked on Stack Overflow each month, 2008 to 2026](figures/stack_overflow_fell_47_percent_before_chatgpt_and_99_percent_after/CARD.png)
@@ -310,6 +318,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### 1% of the people got 63% of the violent crime convictions
+
+![The most convicted 1% of the people hold 63% of the violent crime convictions, 4% hold all of them, 96% have none](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/CARD.png)
+
+Violent convictions of 2.4 million people born in Sweden from 1958 to 1980: 1% of them got 63%, and 96% had none. Against it: these are convictions, not crimes, and a stop after the third could have prevented at most 32%.
+
+Folder: [figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/) · [LIMITS](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/LIMITS.md)
+
 #### In 2025 we counted $9 in scams for each $1 in hacks and leaks
 
 ![Two lines, 2015 to 2025: reported losses to scams rise to $17.2 billion, reported losses to hacks and leaks to $1.8 billion](figures/in_2025_we_counted_nine_dollars_in_scams_for_each_dollar_in_hacks_and_leaks/CARD.png)
@@ -377,6 +393,22 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Britain led the slave trade of the 1700s, then its navy hunted it
+
+![The card](figures/britain_led_the_slave_trade_then_its_navy_hunted_it/CARD.png)
+
+Africans put on slave ships by the ship's flag, 1701 to 1866: Britain first in the 1700s and at zero from 1811 on. Against it: all navies together stopped about 6 percent of the people carried off after 1807.
+
+Folder: [figures/britain_led_the_slave_trade_then_its_navy_hunted_it/](figures/britain_led_the_slave_trade_then_its_navy_hunted_it/) · [LIMITS](figures/britain_led_the_slave_trade_then_its_navy_hunted_it/LIMITS.md)
+
+#### 22,571 foreign criminals facing deportation from Britain are not locked up
+
+![The chart](figures/foreign_criminals_facing_deportation_living_in_britain/CARD.png)
+
+Foreign criminals facing deportation from Britain who aren't locked up: 3,945 in 2010, 22,571 in 2026, the Home Office's own table. Against it: the count was widened at the end of 2022, and a law of 2026 added more.
+
+Folder: [figures/foreign_criminals_facing_deportation_living_in_britain/](figures/foreign_criminals_facing_deportation_living_in_britain/) · [LIMITS](figures/foreign_criminals_facing_deportation_living_in_britain/LIMITS.md)
 
 #### Most of Congress had served in the military. By 2025: 18%.
 

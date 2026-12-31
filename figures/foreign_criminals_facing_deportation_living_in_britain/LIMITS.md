@@ -1,0 +1,11 @@
+# What the numbers don't show
+- The step from 11,769 (September 2022) to 14,725 (December 2022) comes from the wider count and from later recalculation. The Home Office gives no split. As first printed, the wider count was 11,266, below September's 11,769.
+- The wide series was calculated again several times. December 2022 was printed as 11,266 in the editions of 2024 up to the third quarter, as 14,640 in the next, and is 14,725 now. The chart uses the edition of November 26, 2026 throughout.
+- The Sentencing Act 2026 added people: more suspended sentences, and a duty to deport that now covers suspended sentences of 12 months or more. Before it, in December 2025, the number was 19,599.
+- "In the community" is not "without conditions". Many are on immigration bail. Some have claims running, and for some the state has no immediate prospect of return. The older table includes people who have absconded.
+- It is not a count of deportation orders. A minister told Parliament on September 8, 2026 that this number is not available from published information.
+- The share of people more than five years past the end of their sentence barely moved: 29.8 percent in March 2013, 31.5 percent in September 2022. The number tripled. Time since the sentence ended isn't time in the community: some went into immigration detention first.
+- The five-year figure ends in September 2022. Nobody outside the Home Office can say what it is now from these tables.
+- The bands of that table leave out 1,110 of the 11,769, whose release date is not known or who were convicted abroad.
+- Returns include people who left by themselves and people sent home straight from prison. They can't be set against the number in the community as a rate. The last seven quarters are provisional.
+- The tables say nothing about housing or about any single case.

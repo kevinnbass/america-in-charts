@@ -1,0 +1,35 @@
+J.P. Morgan, Eye on the Market, December 9, 2026, page 7 (lines cut out)
+sports betting                                                                       legalization legalization Change               Source          Type
+Individual bankruptcy probability, quarterly                                               0.04%        0.05%    +25%
+Net investment flows per household, quarterly                                                $393           $313       -21%
+Net investment flows per household for low savings households, quarterly                     $153             $7       -96%        g, Baker     PR
+Credit card debt balances at quarter-end for low savings households***                     $4,895         $5,077        +4%
+**** Hollenbeck et al. test their results four ways: a matched sample, added economic controls, border counties only, and excluding the six states
+with online casinos. Credit card delinquency is significant in all four. Auto delinquency, bankruptcy and collections are significant in the main results
+and in some but not all of the checks; for example, the bankruptcy effect is larger in the matched sample but not significant in border counties or
+without the online-casino states. The authors consider their findings robust. The 25% increase in bankruptcy is about one additional bankruptcy per
+10,000 at-risk adults per quarter, which the authors estimate at roughly 30,000 additional filings a year nationally.
+***** When the sample is limited to states with at least three to five years of follow-up, the results for men on antidepressants, anti-anxiety medication
+Post-legalization values are the pre-legalization value plus each study’s estimated effect; pre-legalization values are the baselines reported in each
+study (medians for the crime figures).
+Page 6:
+•     Financial records on investment flows reflect the top decile of accounts according to data completeness,
+      rather than the majority of financial records in that state. In addition, since unspent funds sitting in
+      sportsbook accounts or tied up in active, unsettled wagers have not been withdrawn, the results treat active
+      balances as permanent financial losses.
+•     The Hollenbeck figures (bankruptcy, auto loan delinquency, credit card delinquency, debt in collections) are
+      the retail-to-online estimates (adding online betting where retail betting was already legal), which the
+      authors describe as the most policy-relevant
+•     Health claims related to antidepressant and antianxiety medication only cover people with employer-
+•     While the studies do not separate the impact of sports gambling from legalization of online casino gaming,
+      the latter has only occurred in 8 states compared to 33 states which have legalized online sports betting.
+      Hollenbeck tests this directly: excluding the six online-casino states, the credit score and delinquency effects
+      remain significant though smaller, while bankruptcy and collections are no longer significant. That may
+      reflect a role for online casinos, or simply that the excluded states, including the earliest adopters, account
+      for most of the long-run data
+
+Sources, page 9 [a] and [g]:
+peer reviewed in Management Science
+[b] “Sports betting across borders: spatial spillovers, credit distress and fiscal externalities”, Goss and Mangrum,
+[g] "Gambling away stability: sports betting's impact on vulnerable households", Baker et al, March 7, 2026;
+peer reviewed in Journal of Financial Economics

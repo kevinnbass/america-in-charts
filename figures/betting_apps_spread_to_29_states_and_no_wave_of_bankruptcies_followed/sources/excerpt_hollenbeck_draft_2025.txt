@@ -1,0 +1,25 @@
+Hollenbeck, Larsen, Proserpio, draft of 2025, text on bankruptcies (lines cut out)
+Bankruptcies To measure bankruptcy filing likelihood, we create a binary indicator that
+takes on the value of 1 when a consumer has filed a bankruptcy (Chapter 7, 11, 12, 13) in
+any of the months since the previous quarter observation, and 0 otherwise.13 In Figure 3a,
+we present event study estimates for bankruptcies by treatment conditions. We find that
+while the general accessibility to sports betting leads to insignificant changes to bankruptcy
+filing, online access significantly increases the likelihood of bankruptcy filing. We also see
+that the increase in bankruptcy filings occurs only after a lag of roughly two years. This
+is expected given that bankruptcies are often a last-resort option for consumers, and they
+would likely occur only after consumers experience significant financial stress.
+   Our ATT estimate in Table 4 translates to roughly 10% increase, or nine more individuals
+per 100, 000 filing for bankruptcy in states with access to online sports gambling. Considering
+the pre-treatment population among online treated states, we estimate that this increase
+leads to about 7, 000 more bankruptcies a quarter, or roughly 30, 000 more bankruptcies a
+year.14
+  13
+     The last three months is due to our sample being the months of March, June, September, and December.
+  14
+     Personal bankruptcies in the US are around 400, 000 a year. See https://www.uscourts.gov/data-news/
+judiciary-news/2024/11/07/bankruptcy-filings-rise-162-percent?utm source=chatgpt.com
+
+Excessive Debt Indicators:
+ Pr(Bankruptcy)                        -0.000004         0.00009∗∗∗
+                                       (0.00003)         (0.00002)
+ Collections                            0.00767           0.0748∗∗∗

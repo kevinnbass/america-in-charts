@@ -1,0 +1,124 @@
+New York Fed Staff Report 1184, Goss and Mangrum, February 2026, revised October 2026 (lines cut out)
+Table A1:
+
+                                                        1
+                        Table A1: Mobile sports betting legalization dates by state
+
+State                               Effective Date               State                         Effective Date
+Nevada                                Jan 2010                   Wyoming                          Sep 2021
+New Jersey                            Aug 2018                   Connecticut                      Oct 2021
+Pennsylvania                          May 2019                   New York                         Jan 2022
+Iowa                                  Aug 2019                   Louisiana                        Jan 2022
+West Virginia                         Aug 2019                   Arkansas                         Mar 2022
+Rhode Island                          Sep 2019                   Kansas                           Sep 2022
+Indiana                               Oct 2019                   Maryland                         Nov 2022
+Oregon                                Oct 2019                   Ohio                             Jan 2023
+New Hampshire                         Dec 2019                   Massachusetts                    Mar 2023
+Colorado                              May 2020                   Kentucky                         Sep 2023
+District of Columbia                  May 2020                   Maine                            Nov 2023
+Illinois                              Jun 2020                   Florida                          Dec 2023
+Tennessee                             Nov 2020                   Delaware                         Jan 2024
+Virginia                              Jan 2021                   Vermont                          Jan 2024
+Michigan                              Jan 2021                   North Carolina                   Mar 2024
+Arizona                               Sep 2021                   Missouri∗                        Dec 2025
+Notes: The table lists the 31 states and the District of Columbia that had legalized mobile sports betting as of 2025Q4,
+sorted by the month in which legal mobile betting opened to the public and continued from then on. Our estimates use
+the quarter of these dates. Sports betting has been legal in Nevada since 2010; however, mobile wagering there requires
+users to register in person at an established casino and to place their first deposit in person and in cash, so Nevada
+operates differently from the post-Murphy adopters. In Florida, [one] app took mobile bets from
+November 1 to December 4, 2021, until a federal court ruling halted it; mobile betting reopened to existing users on
+November 7, 2023 and to all users on December 7, 2023. West Virginia’s first mobile app took bets from December 2018
+until about March 2019, and Delaware’s online sportsbook took its first bets in a soft launch in the last week of December
+2023. ∗ Mobile betting began in Missouri after our spending data end (2025Q3) and in the last quarter of our credit data
+(2025Q4). Dates are hand-collected.
+Source: Author-collected dates.
+
+
+Page 27, note 20:
+    Online Appendix Tables C10 to C12 report effects on student-loan delinquency, the median credit score, and
+bankruptcy and foreclosure. Student-loan delinquency rises at every age, including 65 and older, which betting does not
+explain. Reported student-loan delinquency disappeared from credit reports in 2020, fell again when defaulted loans
+were returned to current status at the end of 2022, and reappeared all at once in 2025, each time because of a change in
+policy or reporting rather than in borrowers’ finances. Because its timing does not track the timing of distress, it cannot
+show when betting-induced distress appears, which is what our design measures. We do not focus on the median credit
+score because it is partly driven by the same swings. It falls by about one point after legalization, but the decline is not
+concentrated among younger consumers and does not fade with driving time. Bankruptcy and foreclosure do not rise in
+any age group.
+
+
+Table 3:
+
+                                                                All ages                             Under 40
+                                                                           Spillover-                       Spillover-
+                                                       Naive                aware           Naive            aware
+                                                        (1)                    (2)           (3)                 (4)
+             Direct effect                            0.32***               0.36***        0.58***              0.74***
+                                                       (0.08)                (0.10)         (0.14)               (0.17)
+             Spillover 0–15 min                                               0.12                              0.51**
+                                                                             (0.14)                              (0.22)
+             Spillover 15–30 min                                             –0.03                                0.10
+                                                                             (0.11)                              (0.19)
+             Spillover 30–60 min                                              0.07                                0.23
+                                                                             (0.10)                              (0.18)
+             Pre-treatment mean                        10.19                 10.34          13.66                13.91
+             Observations (ZIP-state-quarters)        662,508               662,508        662,508              662,508
+             ZIP-states                                18,403                18,403         18,403              18,403
+             Clusters (states)                           49                    49             49                  49
+             Notes: Delinquency: percentage of consumers with a credit file who have a balance 90 or more days past
+             due on any product other than student loans. Settled effects (event quarters 4–12); Section V describes the
+             estimator, the clean controls and the weights. Each age group’s strata are weighted by that age group’s
+             own credit population. The naive columns ignore exposure to legal neighbors, so exposed ZIP-states serve
+             as controls; Table C4 tests the difference between the two direct effects. Pre-treatment mean: outcome of
+             Direct-to-legal ZIP-states in the quarter before own-state legalization, averaged like the estimates. In the
+             naive columns all treated ZIP-states count as Direct to legal. Standard errors in parentheses, clustered by
+             state (49 clusters); ∗ p < 0.10, ∗∗ p < 0.05, ∗∗∗ p < 0.01.
+             Source: New York Fed Consumer Credit Panel/Equifax.
+
+
+
+Table 4, under 40:
+Direct effect                              0.74***            0.66***            0.50***              0.10
+                                            (0.17)             (0.18)             (0.16)             (0.07)
+Spillover 0–15 min                         0.51**             0.66***            0.60**              0.15*
+                                            (0.22)             (0.21)             (0.23)             (0.08)
+Pre-treatment mean                          13.91              12.90               9.75               0.93
+Direct effect, % of pre-treat mean           5.3                 5.1                5.1               10.6
+
+B. 40–64
+Direct effect                              0.40***              0.26             0.42***             –0.02
+                                            (0.14)             (0.24)             (0.11)             (0.06)
+Spillover 0–15 min                           0.05               0.23             0.32**              –0.04
+Table C12:
+
+                                                      19
+          Table C12: Effects on bankruptcy and foreclosure by age group
+
+                                         All ages          Under 40             40–64              65+
+                                           (1)               (2)                 (3)                (4)
+
+A. Any bankruptcy
+Direct effect                              –0.06             –0.13              –0.07               0.07
+                                           (0.14)            (0.08)             (0.23)             (0.11)
+Spillover 0–15 min                         –0.04            –0.15***            –0.05               0.13
+                                           (0.10)            (0.05)             (0.17)             (0.09)
+Pre-treatment mean                          2.97              1.86               4.72               1.89
+
+B. Any foreclosure
+Direct effect                             –0.010             –0.005             –0.017            –0.002
+                                          (0.015)            (0.014)            (0.024)           (0.011)
+Spillover 0–15 min                        –0.007              0.014             –0.026             0.003
+                                          (0.018)            (0.014)            (0.028)           (0.016)
+Pre-treatment mean                         0.298              0.174              0.453             0.232
+Observations (ZIP-state-quarters)         662,508           662,508            662,508            662,508
+ZIP-states                                 18,403            18,403             18,403            18,403
+Clusters (states)                            49                49                 49                49
+Notes: Bankruptcy (foreclosure): percentage of the cell’s credit population with a bankruptcy (foreclosure)
+flag on the credit report. Observations are ZIP-state-quarters. Estimand: the average treated consumer in
+the outcome’s credit population. Within each of five size strata (national population quintiles of ZIP-states,
+the top one split at 25,000 adults), ZIP-states count equally and are compared with clean not-yet-treated
+ZIP-states of the same stratum (neither legal nor within 60 driving minutes of a legal state); strata are
+combined by their shares of the treated credit population in the outcome’s denominator (consumers with
+a credit file; holders of the product for card, auto and mortgage rates), averaged over 2017–2018. Effects
+average event quarters 4–12 (the settled window). Direct effect: own-state legalization (for ZIP-states first
+exposed to a legal neighbor, measured from before that exposure). Spillover: ZIP-states not yet legal, by
+average driving time to the nearest legal state, from first exposure to own legalization. Credit sample: all

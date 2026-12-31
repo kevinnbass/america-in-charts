@@ -1,0 +1,29 @@
+Baker, Balthrop, Johnson, Kotter, Pisciotta, draft of October 21, 2024 (lines cut out)
+
+                                                     45
+                                                Table 3
+                 Household Characteristics by Savings Status
+This table presents summary statistics for bettors and non-bettors split by savings status. Below (above)
+median savings households are defined as those households who have more (less) than 50% of their quarterly
+observations in a low savings status. Low savings status is assigned to a household-quarter when the house-
+hold’s rolling 4-quarter net savings flow (e.g., income less spending) is below the sample median. Bettors
+are defined as a household that deposits any amount of money to an online sports betting app at some point
+during our sample. Variable definitions are found in Appendix Table A.1. We aggregate the underlying data
+to the household level and then report means and standard deviations (in parenthesis) for each indicated
+subsample.
+
+                                          Below Median Savings              Above Median Savings
+                                      Bettor   Non-Bettor     Total     Bettor     Non-Bettor     Total
+ Total Betting Deposits               2,119         0           173      2,476          0          179
+ Post                                   Indicator variable equal to one for quarters following the launch of
+                                        online sports betting for households living in a state with legal online
+                                        sports betting. Legalization dates are available in Appendix Table A.2.
+ Low Savings                            Quarterly indicator variable equal to one if the household’s total sav-
+                                        ings flow over the prior 4 quarters is below the sample median. We
+                                        calculate savings flows as total income minus total spending.
+ Overdraft                              Quarterly indicator variable equal to one if the household overdrew
+                                        any of their bank accounts at least one time in the prior 4 quarters.
+
+Page 23:
+      investment flows. Net investment in a quarter is a household’s deposits into after-tax retail
+      investment brokerages minus their withdrawals from these accounts.

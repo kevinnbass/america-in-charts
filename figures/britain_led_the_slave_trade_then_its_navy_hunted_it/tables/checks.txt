@@ -1,0 +1,17 @@
+1701-1800 by flag: {'Britain': 2545293, 'France': 1139014, 'Netherlands': 330014, 'United States': 189320, 'Denmark and Baltic': 67322, 'Spain and Uruguay': 10655, 'Portugal and Brazil': 2199654}
+1808-1866 all flags: 3204896  British: 9288  all but British: 3195608
+British by year 1805-1815: {1805: 32738, 1806: 38234, 1807: 36127, 1808: 8960, 1809: 18, 1810: 310, 1811: 0, 1812: 0, 1813: 0, 1814: 0, 1815: 0}
+Portugal and Brazil 1841-1850: 517074  1851-1860: 9309
+Portugal and Brazil by year 1848-1857: {1848: 81240, 1849: 74150, 1850: 41005, 1851: 7555, 1852: 1234, 1853: 0, 1854: 0, 1855: 0, 1856: 520, 1857: 0}
+second way 1: flags minus total column, largest yearly gap: 0.0
+second way 2: five-year rows 1701 1800 British 2545293 against yearly 2545293
+second way 2: five-year rows 1701 1800 Portugal and Brazil 2199654 against yearly 2199654
+second way 2: five-year rows 1841 1850 Portugal and Brazil 517074 against yearly 517074
+second way 2: five-year rows 1851 1860 Portugal and Brazil 9309 against yearly 9309
+second way 3: website 1701 1725 British 410597 against 410609  Portugal/Brazil 474447 against 472871
+second way 3: website 1726 1750 British 554042 against 554032  Portugal/Brazil 536696 against 528191
+second way 3: website 1751 1775 British 832047 against 832048  Portugal/Brazil 528693 against 526779
+second way 3: website 1776 1800 British 748612 against 748604  Portugal/Brazil 673167 against 671813
+second way 3: website 1801 1825 British 283959 against 283940  Portugal/Brazil 1160601 against 1160599
+second way 3: website 1826 1850 British 0 against 0  Portugal/Brazil 1299969 against 1299965
+second way 3: website 1851 1866 British 0 against 0  Portugal/Brazil 9309 against 9309
