@@ -1,0 +1,14 @@
+Nature journals ran 207 papers with numbers matching a random number generator.
+Blacklight, which screens science papers for errors, lists 500 of them. Here they are by journal. Orange: Nature and the journals that carry its name.
+Nature Communications: 168 (orange)
+Nature: 20 (orange)
+12 other Nature journals, among them Nature Aging with the Alzheimer’s study: 19 (orange)
+PLOS One: 47
+PeerJ: 19
+Communications Biology: 14
+Scientific Reports: 12
+Frontiers in Medicine: 10
+Frontiers in Psychology: 10
+Frontiers in Public Health: 9
+115 other journals, each with 7 papers or fewer: 172
+Blacklight says of the matches: "we make no claims about intent." Journals that require authors to publish their source data, such as Nature Communications, appear most often. Source: blacklight.science, list as updated December 18, 2026.

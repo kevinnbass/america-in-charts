@@ -686,6 +686,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### Nature journals ran 207 papers with numbers matching a random number generator
+
+![Bars, one for each journal or group of journals, papers on Blacklight's list of 500. Orange: Nature Communications 168, Nature 20, 12 other Nature journals 19. Gray: PLOS One 47, PeerJ 19, Communications Biology 14, Scientific Reports 12, Frontiers in Medicine 10, Frontiers in Psychology 10, Frontiers in Public Health 9, 115 other journals 172.](figures/nature_journals_ran_207_papers_with_numbers_matching_a_random_number_generator/CARD.png)
+
+Blacklight, which screens science papers for errors, lists 500 papers with numbers that match the output of a random number generator. By journal: 168 in Nature Communications, 20 in Nature, 19 in 12 other journals with Nature in their name, 293 in 122 other journals. Against it: Blacklight makes "no claims about intent"; journals that make authors publish their source data, such as Nature Communications, are the easiest to scan, so this is no ranking of peer review; and two of the 500 rows carry a correction by Blacklight of its own first statement.
+
+Folder: [figures/nature_journals_ran_207_papers_with_numbers_matching_a_random_number_generator/](figures/nature_journals_ran_207_papers_with_numbers_matching_a_random_number_generator/) · [LIMITS](figures/nature_journals_ran_207_papers_with_numbers_matching_a_random_number_generator/LIMITS.md)
+
 #### 133 cases of research misconduct. Four people banned from federal money.
 
 ![133 squares, one for each case of misconduct in federal health research that was closed in 2024 and 2025. Four are red: the bans from federal money. Below, the office's tables: Decline to Pursue 43 in 2024 and 82 in 2025, Findings of Research Misconduct 6 and 2.](figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money/CARD.png)
