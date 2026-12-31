@@ -1,4 +1,4 @@
-"""draw_card.py OUT.png : one dot an official, read from tables/WHOLE.tsv. Red: both readers say that the official paid for the failure. Ringed: one of the two says so. Gold: rose, by both. Gray: the rest."""
+"""draw_card.py OUT.png : one dot an official, read from tables/WHOLE.tsv. Red: both readers say that the official paid for the failure. Ringed: one of the two says so. Gold: the mark is rose. Gray: the rest (stayed, left, not settled)."""
 import csv
 import sys
 from pathlib import Path
@@ -20,15 +20,15 @@ def kind(r):
         return 'red'
     if 'paid' in (a, b):
         return 'ring'
-    return 'gold' if a == b == 'rose' else 'gray'
+    return 'gold' if r['mark'] == 'rose' else 'gray'
 
 
 rows = [r for r in csv.DictReader((HERE.parent/'tables'/'WHOLE.tsv').open(encoding='utf-8', newline=''), delimiter='\t') if r['mark'] != 'not counted']
 order = ['red', 'ring', 'gray', 'gold']
 F = {k: sorted((kind(r) for r in rows if r['rank'] == k), key=order.index) for k in ('head', 'below')}
 n = {k: {c: v.count(c) for c in order} for k, v in F.items()}
-assert (len(F['head']), n['head']['red'], n['head']['ring'], n['head']['gold']) == (48, 9, 3, 11), n
-assert (len(F['below']), n['below']['red'], n['below']['ring'], n['below']['gold']) == (63, 36, 7, 3), n
+assert (len(F['head']), n['head']['red'], n['head']['ring'], n['head']['gold']) == (44, 9, 3, 10), n
+assert (len(F['below']), n['below']['red'], n['below']['ring'], n['below']['gold']) == (63, 36, 7, 4), n
 im = Image.new('RGB', (W, 4000), PAPER)
 d = ImageDraw.Draw(im)
 
@@ -70,7 +70,7 @@ for x0, k, name in ((L, 'head', 'heads of agencies'), (X2, 'below', 'officials b
         dot(x0+RAD+(i % COLS)*P, top+230+(i//COLS)*P, RAD, c)
 y = top+230+7*P+34
 g = font(70, 540)
-for key in ((('red', 'fired, pushed out, moved or censured over it'), ('ring', 'one of two readers says so')), (('gold', 'higher office, new term or high medal'), ('gray', 'stayed, or left without a tie to it'))):
+for key in ((('red', 'out of the job, moved or censured over it'), ('ring', 'only one of two readers says so')), (('gold', 'higher office, new term or high medal'), ('gray', 'stayed, left, or not settled'))):
     for x, (c, s) in zip((L, X2+80), key):
         dot(x+32, y-24, 30, c)
         d.text((x+88, y), s, font=g, fill=INK, anchor='ls')
@@ -80,12 +80,12 @@ y += 10
 d.line((L, y, R, y), fill=RULE, width=5)
 y += 128
 top11 = sorted((kind(r) for r in rows if r['failure'] in ('September 11', 'Financial collapse') and r['rank'] == 'head'), key=order.index)
-assert top11 == ['gray']*7+['gold']*4, top11
-d.text((L, y), 'September 11 and the crash of 2008: 11 heads, not one fired', font=font(92, 700), fill=INK, anchor='ls')
+assert top11 == ['gray']*6+['gold']*3, top11
+d.text((L, y), 'September 11 and the crash of 2008: 9 heads, not one fired', font=font(92, 700), fill=INK, anchor='ls')
 y += 128
-for i, (a, b) in enumerate((('CIA', 'Medal of Freedom'), ('NSA', 'later ran the CIA'), ('Federal Reserve', 'new term'), ('New York Fed', 'ran the Treasury'))):
+for i, (a, b) in enumerate((('CIA', 'Medal of Freedom'), ('NSA', 'later ran the CIA'), ('Federal Reserve', 'new term'), ('The other six', 'left later'))):
     x0, yy = (L, X2)[i % 2], y+(i//2)*116
-    dot(x0+38, yy-28, 36, 'gold')
+    dot(x0+38, yy-28, 36, 'gray' if a == 'The other six' else 'gold')
     d.text((x0+100, yy), a, font=font(82, 680), fill=INK, anchor='ls')
     d.text((x0+100+font(82, 680).getlength(a)+26, yy), b, font=font(82, 460), fill=SEC, anchor='ls')
 y += 2*116+18

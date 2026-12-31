@@ -4,14 +4,6 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ## Figures
 
-### The tax break for charity has become a tax break for politics.
-
-![Title: A charity pays for the projects. The job: "undermine support for MAGA". Panel 1, four bars with everything the charity of Showing Up for Racial Justice spent: $2,398,155 in 2022, $3,578,054 in 2023, $3,891,094 in 2024, $5,409,630 in 2025. For the two projects: $1,004,085, $925,889, $1,742,725 and $2,189,319, together $5,862,018. Panel 2, the job ad: "GRO’s work is to undermine support for MAGA in majority white communities by winning concrete change and inoculating people against the Right’s divide-and-control messaging." Beside it the group's donation page: gifts to the group "are not tax deductible", and "For a tax deductible donation" it names its charity. Foot: the group's staff do the work and the charity pays the group back; that is legal, and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns run to 2025 and don't name the job.](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/CARD.png)
-
-Showing Up for Racial Justice, or SURJ, is hiring a director whose work is to undermine support for MAGA in majority white communities. By four tax returns its charity, whose gifts are tax-deductible, pays for the two projects that this director will lead: $2,189,319 in 2025 and $5,862,018 from 2022 to 2025. Everything the charity spent, year by year, the sentence of the job ad and the donation page on whose gifts are deductible. What speaks against a big reading: sharing staff is legal and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns don't name the job; the newest return is for 2025 and the ad is from 2026; the two projects cost less in 2023 than in 2022; foundations gave part of the charity's money.
-
-Folder: [figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/) · [LIMITS](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/LIMITS.md)
-
 ### Home and family
 
 #### More money everywhere. More people without shelter in 44 of 51 places.
@@ -196,7 +188,7 @@ Folder: [figures/men_are_rarer_in_elementary_teaching_than_women_in_engineering/
 
 ![Children with one parent at home, by parent, 1960 to 2026: 91 percent with the mother in 1970, 81 percent in 2026](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/CARD.png)
 
-When American parents live apart, 81% of the children lived with their mother in 2026 and 19% with their father; in 1970 it was 91% and 9%. Every year from 1960, from the Census Bureau's own table. With what judges decide and what parents ask for in Nebraska and California. Against it: most cases are settled without a judge, shared custody grew from 13% to 34% of divorces, about 5% of these children have a parent who died, and since 2007 unmarried couples count as two parents.
+When American parents live apart, 81% of the children lived with their mother in 2026 and 19% with their father; in 1970 it was 91% and 9%. Every year from 1960, from the Census Bureau's own table. With what judges decide and what parents ask for in Nebraska and California. Against it: most cases are settled without a judge, shared custody grew from 13% to 34% of divorces, about 5% of these children live with a widowed parent, and since 2007 unmarried couples count as two parents.
 
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
@@ -228,9 +220,9 @@ Folder: [figures/the_average_highway_report_took_longer_than_americas_world_war_
 
 #### In Washington, blame rolls downhill
 
-![Two fields of dots: 9 to 12 of 48 agency heads and 36 to 43 of 63 officials below them paid for the failure](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/CARD.png)
+![Two fields of dots: 9 to 12 of 44 agency heads and 36 to 43 of 63 officials below them paid for the failure](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/CARD.png)
 
-30 big failures of the American government, 2001 to mid-2014, on a Brookings scholar's list: at least 9 of 48 agency heads were fired, pushed out or moved because of it, and at least 36 of 63 officials below them were, or got a censure. Against it: many of the lower ones are on the list because somebody blamed them. Counted only for people whom a report itself faults, two readers agree on 4 of 12 heads and 18 of 27 below them.
+30 big failures of the American government, 2001 to mid-2014, on a Brookings scholar's list: by two readers' count 9 of 44 heads of federal agencies resigned over it, were pushed out or moved, and 36 of 63 officials below them went the same way or got a censure. Against it: many of the lower ones are on the list because somebody blamed them. Counted only for people whom a report itself faults, two readers agree on 4 of 12 heads and 18 of 27 below them.
 
 Folder: [figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/) · [LIMITS](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/LIMITS.md)
 
@@ -767,6 +759,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### The tax break for charity has become a tax break for politics
+
+![Title: A charity pays for the projects. The job: "undermine support for MAGA". Panel 1, four bars with everything the charity of Showing Up for Racial Justice spent: $2,398,155 in 2022, $3,578,054 in 2023, $3,891,094 in 2024, $5,409,630 in 2025. For the two projects: $1,004,085, $925,889, $1,742,725 and $2,189,319, together $5,862,018. Panel 2, the job ad: "GRO’s work is to undermine support for MAGA in majority white communities by winning concrete change and inoculating people against the Right’s divide-and-control messaging." Beside it the group's donation page: gifts to the group "are not tax deductible", and "For a tax deductible donation" it names its charity. Foot: the group's staff do the work and the charity pays the group back; that is legal, and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns run to 2025 and don't name the job.](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/CARD.png)
+
+Showing Up for Racial Justice, or SURJ, is hiring a director whose work is to undermine support for MAGA in majority white communities. By four tax returns its charity, whose gifts are tax-deductible, pays for the two projects that this director will lead: $2,189,319 in 2025 and $5,862,018 from 2022 to 2025. Everything the charity spent, year by year, the sentence of the job ad and the donation page on whose gifts are deductible. What speaks against a big reading: sharing staff is legal and the charity reports it; it told the IRS that it did no lobbying and took no part in campaigns for or against candidates; the returns don't name the job; the newest return is for 2025 and the ad is from 2026; the two projects cost less in 2023 than in 2022; foundations gave part of the charity's money.
+
+Folder: [figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/) · [LIMITS](figures/a_charity_pays_for_the_projects_the_job_undermine_support_for_maga/LIMITS.md)
 
 #### The Soros fund could cover Open Society's advocacy arm for 170 years
 

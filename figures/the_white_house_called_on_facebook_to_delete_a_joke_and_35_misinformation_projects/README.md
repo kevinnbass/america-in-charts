@@ -38,7 +38,7 @@ They are about misinformation, and their lines in the register name no Americans
 | FEMA | [70FB8023F00000120](https://www.usaspending.gov/award/CONT_AWD_70FB8023F00000120_7022_70FB8021A00000001_7022) | September 29, 2023 | $1,205,826 | misinformation, disinformation, and mal-information analysis |
 | FEMA | [70FA4025P00000001](https://www.usaspending.gov/award/CONT_AWD_70FA4025P00000001_7022_-NONE-_-NONE-) | October 5, 2024 | $149,970 | detect, report, and curb mis-information |
 
-The register's line for the Homeland Security contract breaks off in the last word. The four contracts of the National Institutes of Health stand under the topic "Systematic Understanding and Elimination of Misinformation Online". Their purpose: "To develop digital tools to identify and combat malicious digital bots that spread misinformation about infectious disease treatments and vaccines, including COVID-19 vaccines."
+The register's line for the Homeland Security contract breaks off in the last word. The four contracts of the National Institutes of Health have four titles; one of them is "Systematic Understanding and Elimination of Misinformation Online". All four have the same purpose: "To develop digital tools to identify and combat malicious digital bots that spread misinformation about infectious disease treatments and vaccines, including COVID-19 vaccines."
 
 ## The 35 projects
 

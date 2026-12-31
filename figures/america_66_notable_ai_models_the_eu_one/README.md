@@ -14,7 +14,7 @@
 6. **China made 193**, 36 of them in 2025.
 7. **Britain fell as well.** It left the EU in 2020, kept the GDPR's rules at first, and went from 33 models in 2016 to 2019 to 10 in 2023 to 2026.
 8. **Europe has strong technology companies.** ASML of the Netherlands builds machines for chip factories, and Mistral of France made 10 of the EU's 80 models.
-9. **The study behind the 25% found a small effect on total costs:** 0.1 to 0.5%, because data is a small part of what firms spend.
+9. **The study behind the 27.5% found a small effect on total costs:** 0.1 to 0.6%, because data is a small part of what firms spend.
 
 The rest is in [LIMITS.md](LIMITS.md).
 
@@ -133,7 +133,7 @@ They are not in the 700,000 words. With them it would be about 978,000.
 | January 25, 2019 | "Today, Europe is not only ensuring strong privacy rules at home, we are leading the way globally." | [European Commission](https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT_19_662) |
 | January 25, 2019 | "We are proud to have the strongest and most modern data protection rules in the world, which are becoming a global standard." | the same paper |
 | September 2024 | "we claim to favour innovation, but we continue to add regulatory burdens onto European companies" | [Mario Draghi's report](https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en) |
-| December 4, 2024 | The effects of the GDPR on the cost of data are "highest for the smallest firms (25%)" | [Federal Reserve Bank of Chicago, working paper 2024-02](https://doi.org/10.21033/wp-2024-02) |
+| July 29, 2026 | The effects of the GDPR on the cost of data are "highest for the smallest firms (27.5%)" | [Demirer and others, edition of July 29, 2026](https://www.mertdemirer.com/Papers/Demirer_gdpr.pdf) |
 | November 19, 2025 | "the Commission is proposing to simplify existing rules on Artificial Intelligence, cybersecurity, and data" | [European Commission](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2718) |
 | July 8, 2026 | The AI Act's rules for high-risk AI move from August 2, 2026 to December 2, 2027, and for AI inside products to August 2, 2028. The reason in its recital 2: late standards and late national authorities have "resulted in a compliance burden that is heavier than expected" | [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) |
 

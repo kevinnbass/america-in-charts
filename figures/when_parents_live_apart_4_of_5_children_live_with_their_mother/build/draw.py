@@ -53,9 +53,9 @@ def draw(out, form):
     for q in (1960, 1970, 1980, 2000, 2026): b = q in (1970, 2026); t(X(q), Y0 + 46, str(q), 80, INK if b else MUTE, 700 if b else 400, 'ma')
     d.rectangle([L, 2965, R, 2968], fill=LINE)
     t(L, 3007, f"Dad's share went from {dad(w0):.0f}% to {dad(last):.0f}% in 56 years.", 84, wt=600)
-    t(L, 3120, 'Under 18. The other parent lives elsewhere, or has died (5% in 2023).', 72, MUTE)
+    t(L, 3120, 'Under 18. About 5% of these children lived with a widowed parent in 2023.', 72, MUTE)
     t(L, 3212, "Since 2007 unmarried couples count as two parents, hence Dad's dip.", 72, MUTE)
-    b = t(L, 3304, 'Source: U.S. Census Bureau, table CH-1, November 2026.', 72, MUTE)
+    b = t(L, 3304, 'Source: U.S. Census Bureau, table CH-1, November 2026, and table C3, 2023.', 72, MUTE)
     im = im.crop((0, 0, W, int(b[3]) + 95)); assert im.size[1] <= 1.2 * W; im.save(out, optimize=True); print(out, im.size, 'title size', z); return im
 
 if __name__ == '__main__':

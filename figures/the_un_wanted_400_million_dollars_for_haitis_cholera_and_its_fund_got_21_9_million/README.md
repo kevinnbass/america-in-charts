@@ -14,7 +14,7 @@
 - Peacekeepers save lives. Thousands of troops in a war zone go with far fewer killed civilians ([Hultman, Kathman and Shannon, 2013](https://econpapers.repec.org/RePEc:wly:amposc:v:57:y:2013:i:4:p:875-891)).
 - The UN has rules for paying injury and death claims, up to $50,000 a person. A UN expert says that such claims are "often solved amicably" ([A/71/367, para. 32](https://digitallibrary.un.org/record/842788/files/A_71_367-EN.pdf), [A/51/903](https://digitallibrary.un.org/record/234323/files/A_51_903-EN.pdf), [resolution 52/247](https://digitallibrary.un.org/record/257799/files/A_RES_52_247-EN.pdf)).
 - The immunity of UN staff, which it lifted in the bribery cases, and the UN's own immunity, which it kept in Haiti's case, are two different things.
-- Some countries jail their soldiers: Cameroon in 41 of 45 proven allegations.
+- Some countries jail their soldiers: Cameroon in 34 of 36 proven allegations against soldiers, and in 41 of 45 with its police.
 - Nearly all of this comes from papers that the UN publishes itself.
 
 [All of it, point by point](LIMITS.md)

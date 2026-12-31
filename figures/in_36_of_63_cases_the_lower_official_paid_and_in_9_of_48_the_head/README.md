@@ -1,8 +1,8 @@
 # In Washington, blame rolls downhill
 
-**In 30 big failures of the American government from 2001 to mid-2014, at least 9 of 48 agency heads were fired, pushed out or moved because of it. Of the officials below them, at least 36 of 63 were, or got an official censure.**
+**In 30 big failures of the American government from 2001 to mid-2014, 9 of 44 agency heads, by the count of two readers, resigned over them, were pushed out or moved. Of the officials below them, 36 of 63 went the same way or got an official censure.**
 
-![Two fields of dots: 9 to 12 of 48 agency heads and 36 to 43 of 63 officials below them paid for the failure](CARD.png)
+![Two fields of dots: 9 to 12 of 44 agency heads and 36 to 43 of 63 officials below them paid for the failure](CARD.png)
 
 The list of failures isn't ours. Paul C. Light of the Brookings Institution made it in July 2014, and it covers 2001 to mid-2014. The strongest point against the reading: many of the lower officials are on the list because somebody blamed them, and the heads are on it because of their office. **Counted by one rule for both, only people whom a report itself faults, two readers agree on 4 of 12 heads and 18 of 27 officials below them** ([the rule and the rows](#one-rule-for-both-groups), [LIMITS.md](LIMITS.md)).
 
@@ -10,20 +10,23 @@ The list of failures isn't ours. Paul C. Light of the Brookings Institution made
 
 | | Counted | Paid, by both readers | Paid, by either reader | Settled after the papers were read again | Rose |
 |---|---|---|---|---|---|
-| Heads of agencies | 48 | 9 (19%) | 12 (25%) | 9 | 11 |
+| Heads of federal agencies | 44 | 9 (20%) | 12 (27%) | 9 | 10 |
 | Officials below them | 63 | 36 (57%) | 43 (68%) | 39 | 4 |
 
-Somebody who headed an agency in two failures counts twice: the 48 are 44 persons. "Paid" means fired, pushed out, moved or censured because of the failure. "Rose" means a higher office, a further term or a high medal from the day it became public until three years after the report. The card shows a dot for each official in each failure, and gold only where both readers say "rose": 11 heads and 3 officials below them.
+Somebody who headed an agency in two failures counts twice: the 44 are 40 persons. "Paid" means out of the job, moved or censured over the failure. "Rose" means a higher office, a further term or a high medal from the day it became public until three years after the report. The card shows a dot for each official in each failure, red only where both readers say "paid", and gold where the mark is "rose": 10 heads and 4 officials below them. Gray is everybody else: stayed, left, or not settled.
 
-At September 11 and the crash of 2008 there are eleven heads. Not one was fired, and four rose.
+The address of this page has an earlier count, 9 of 48. Four rows went out on December 31, 2026; [the reasons](#where-the-two-readers-differ) stand with them.
+
+At September 11 and the crash of 2008 there are nine heads. Not one was fired, and three rose.
 
 ## How it was counted
 
 1. All 41 failures in Light's Table 1. In 30 of them an official report says which federal office failed. The other eleven have no people in the count.
-2. For each: the heads of the agencies at the center of the report, the head of the unit, and the officials whom a report or the press holds responsible.
+2. For each: the heads of the federal agencies at the center of the report, the head of the unit, and the officials whom a report or the press holds responsible.
 3. Two readers marked what became of each person, the second without seeing the marks of the first.
 4. Where they differ, the paper was read again and one mark was set, with the reason in one line.
-5. A head who was gone before the failure became public, or came after it, had no job to lose and isn't counted. That is five.
+5. A head who had left the post before the failure became public, or took it only after the failure, isn't counted. That is seven. The FBI director, who took office a week before September 11, isn't counted either. The Chevrolet Cobalt has nobody in the count for that reason: the head of 2010 to 2014 had left, and the acting head of 2014 took the post after the failure.
+6. The president of the New York Fed doesn't head a federal agency, and the mine disaster of 2010 isn't one of the disasters that Light names. Those two rows aren't counted.
 
 Officials below the top are listed by office.
 
@@ -31,20 +34,19 @@ Officials below the top are listed by office.
 
 The heads are in the first count because of their office. Many of the officials below them are in it because a report or the press blamed them. So here is the count again with one rule for both: only somebody whom an official report names, or whose own act or omission it describes, as at fault. A report that faults only the agency isn't enough.
 
-Two people marked all 111 rows apart from each other, the second one without knowing the first one's marks or what the count is for.
+Two people marked all 107 rows apart from each other, the second one without knowing the first one's marks or what the count is for.
 
 | | Heads of agencies: faulted, of these paid | Officials below them: faulted, of these paid |
 |---|---|---|
-| First reader | 13, 4 paid (31%) | 31, 20 paid (65%) |
+| First reader | 12, 4 paid (33%) | 31, 20 paid (65%) |
 | Second reader, blind | 19, 5 paid (26%) | 35, 20 paid (57%) |
 | Both say so | 12, 4 paid (33%) | 27, 18 paid (67%) |
 
-The gap gets smaller and stays, about two to one in each count. For some rows no official report could be read, or its words can be taken either way: 4 heads and 18 officials below them for the first reader, 6 and 20 for the second. [All 111 rows](tables/ONE_RULE.tsv).
+The gap gets smaller and stays, about two to one in each count. For some rows no official report could be read, or its words can be taken either way: 3 heads and 18 officials below them for the first reader, 6 and 20 for the second. [All 107 rows](tables/ONE_RULE.tsv).
 
 | Failure | Rank | Office | What the report says about the person | Report | What became of the person |
 |---|---|---|---|---|---|
 | September 11 | head | FAA administrator | Did not routinely review the daily intelligence, "unaware of a great amount of hijacking threat information" | The 9/11 Commission Report, page 83 | left |
-| September 11 | head | Acting director of the FBI | "He did not task field offices to try to determine whether any plots were being considered within the United States" | The 9/11 Commission Report, page 259 | left |
 | September 11 | head | Director of Central Intelligence | "The DCI did not develop a management strategy for a war against Islamist terrorism before 9/11" | The 9/11 Commission Report, page 358 | rose |
 | September 11 | below | Head of the CIA Counterterrorist Center | Named for a review of individual responsibility | CIA inspector general, 2005, in a news report | rose |
 | September 11 | below | CIA deputy director for operations | Named for a review of individual responsibility | CIA inspector general, 2005, in a news report | left |
@@ -90,10 +92,14 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 
 ## Where the two readers differ
 
+And the nine heads who are not counted.
+
 | Failure | Office | First reader | Second reader | Mark | Why | |
 |---|---|---|---|---|---|---|
+| September 11 | Acting director of the FBI (Thomas Pickard) | left | left | **not counted** | Gone from the post a week before September 11. | [paper](https://en.wikipedia.org/wiki/Thomas_J._Pickard) |
 | Iraq's weapons that weren't there | Director of the Defense Intelligence Agency (Lowell Jacoby) | stayed | left | **left** | Gone in November 2005, eight months after the report. Gray either way. | [paper](https://en.wikipedia.org/wiki/Lowell_E._Jacoby) |
 | Iraq's weapons that weren't there | CIA deputy director for intelligence (all analysis) | paid | not settled | **not settled** | Left when a new director changed the senior staff. The report gives no reason. | [paper](https://www.tpr.org/2005-01-27/cia-deputy-director-to-step-down-from-post) |
+| Financial collapse | President of the New York Fed (Timothy Geithner) | rose | rose | **not counted** | The New York Fed is not a federal agency. | [paper](https://home.treasury.gov/about/history/prior-secretaries/timothy-f-geithner-2009-2013) |
 | Financial collapse | Chairman of the Federal Reserve until January 2006 (Alan Greenspan) | left | left | **not counted** | Left in January 2006, before the crash. No job to lose. | [paper](https://en.wikipedia.org/wiki/Alan_Greenspan) |
 | Financial collapse | Director of the Office of Thrift Supervision (John Reich) | not settled | left | **left** | The office says that Reich had announced in November 2008 that he would go early. Gray. | [paper](https://en.wikipedia.org/wiki/John_M._Reich) |
 | Abu Ghraib | Head of intelligence in Iraq | stayed | rose | **stayed** | Cleared, then another command. Not counted as a rise. | [paper](https://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse) |
@@ -101,6 +107,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | Shuttle Columbia | NASA administrator (Sean O'Keefe) | left | stayed | **stayed** | Still in the job a year after the report of August 2003. Gray either way. | [paper](https://en.wikipedia.org/wiki/Sean_O%27Keefe) |
 | Shuttle Columbia | Head of shuttle systems integration | paid | not settled | **paid** | A second paper names this manager as one of three "removed from their positions". | [paper](https://spacetoday.net/Summary/1769) |
 | Shuttle Columbia | Head of shuttle vehicle engineering | paid | not settled | **paid** | A second paper names this manager as one of three "removed from their positions". A new safety office came after. | [paper](https://spacetoday.net/Summary/1769) |
+| Mine accidents | Head of MSHA (Upper Big Branch) (Joseph Main) | stayed | stayed | **not counted** | Upper Big Branch, 2010, is not on the list: its mine entry names West Virginia in 2006 and Utah. | [paper](https://en.wikipedia.org/wiki/Joe_Main) |
 | Christmas Day bomb plot | Director of National Intelligence (Dennis Blair) | paid | not settled | **not settled** | The President asked for the resignation, and the paper has "conflicting reports as to why". | [paper](https://en.wikipedia.org/wiki/Dennis_C._Blair) |
 | Enron | SEC chairman until February 2001 (Arthur Levitt) | left | left | **not counted** | Left in February 2001, before Enron fell. No job to lose. | [paper](https://en.wikipedia.org/wiki/Arthur_Levitt) |
 | Enron | SEC chairman from August 2001 (Harvey Pitt) | paid | not settled | **not settled** | Resigned under pressure, but over the choice of the head of a new accounting board. That is another matter than the missed Enron filings. | [paper](https://en.wikipedia.org/wiki/Harvey_Pitt) |
@@ -115,6 +122,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | CIA interrogation | Head of the CIA clandestine service | stayed | left | **left** | Left the post in the year it became public. Gray either way. | [paper](https://en.wikipedia.org/wiki/Jose_Rodriguez_(intelligence_officer)) |
 | IRS and the Tea Party groups | Commissioner until November 2012 (Douglas Shulman) | left | left | **not counted** | Left in November 2012, before it became public. No job to lose. | [paper](https://www.congress.gov/nomination/113th-congress/784) |
 | NSA leaks | Deputy director of the NSA | left | rose | **rose** | Retired in 2014 and got the National Security Medal. By the rule a high medal is a rise. | [paper](https://en.wikipedia.org/wiki/Chris_Inglis) |
+| Chevrolet Cobalt | Head of NHTSA 2010 to 2014 (David Strickland) | left | left | **not counted** | Left in January 2014. The recall came in February. No job to lose. | [paper](https://www.congress.gov/nomination/113th-congress/2186) |
 | Tillman cover-up | Secretary of the Army (Francis Harvey) | left | left | **not counted** | Took office seven months after the shooting. Went over Walter Reed. | [paper](https://en.wikipedia.org/wiki/Francis_J._Harvey) |
 | Tillman cover-up | Commander, 75th Ranger Regiment | rose | not settled | **not settled** | Not settled if the promotion came before or after the failure was public. | |
 | Blackwater killings | Secretary of State (Condoleezza Rice) | left | stayed | **stayed** | In the job until the end of the administration. Gray either way. | [paper](https://en.wikipedia.org/wiki/Condoleezza_Rice) |
@@ -127,7 +135,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 |---|---|---|---|---|---|---|---|
 | **September 11**, 2001 | 2,973 dead | 9/11 Commission (law of 2002, five from each party), 2004; CIA inspector general, 2005 | FAA administrator (Jane Garvey) | head | left | Term ended 2002 | [paper](https://en.wikipedia.org/wiki/Jane_Garvey_(aviation_administrator)) |
 | September 11 |  |  | Director of the NSA (Michael Hayden) | head | rose | Principal deputy director of national intelligence 2005, CIA director 2006 (78 to 15) | [paper](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1092/vote_109_2_00160.htm) |
-| September 11 |  |  | Acting director of the FBI (Thomas Pickard) | head | left | Left the FBI Nov. 30, 2001 | [paper](https://en.wikipedia.org/wiki/Thomas_J._Pickard) |
+| September 11 |  |  | Acting director of the FBI (Thomas Pickard) | head | not counted | Acting director until Sept. 4, 2001. Left the FBI Nov. 30, 2001 | [paper](https://en.wikipedia.org/wiki/Thomas_J._Pickard) |
 | September 11 |  |  | Director of Central Intelligence (George Tenet) | head | rose | Resigned June 3, 2004, "for personal reasons". Presidential Medal of Freedom Dec. 14, 2004 | [paper](https://georgewbush-whitehouse.archives.gov/news/releases/2004/12/20041214-3.html) |
 | September 11 |  |  | Commissioner of the INS (James Ziglar) | head | left | Said in August 2002 that he was going to the private sector | [paper](https://www.govexec.com/defense/2002/08/ins-chief-resigns/12337/) |
 | September 11 |  |  | Head of the CIA Counterterrorist Center | below | rose | Nominated Oct. 10, 2002 as Coordinator for Counterterrorism, State, rank of ambassador; confirmed | [paper](https://www.congress.gov/nomination/107th-congress/2252) |
@@ -141,7 +149,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | **Financial collapse**, 2008 | nearly $11 trillion in household wealth | Financial Crisis Inquiry Commission (law of 2009), 2011; majority of 6 of 10 | Chairman of the Federal Reserve (Ben Bernanke) | head | rose | Four more years, 70 to 30 | [paper](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1112/vote_111_2_00016.htm) |
 | Financial collapse |  |  | Chairman of the SEC (Christopher Cox) | head | left | End of the administration, Jan. 20, 2009 | [paper](https://en.wikipedia.org/wiki/Christopher_Cox) |
 | Financial collapse |  |  | Comptroller of the Currency (John Dugan) | head | left | Term ended August 2010; later chairman of Citigroup | [paper](https://en.wikipedia.org/wiki/John_Cunningham_Dugan) |
-| Financial collapse |  |  | President of the New York Fed (Timothy Geithner) | head | rose | Secretary of the Treasury from January 2009 | [paper](https://home.treasury.gov/about/history/prior-secretaries/timothy-f-geithner-2009-2013) |
+| Financial collapse |  |  | President of the New York Fed (Timothy Geithner) | head | not counted | Secretary of the Treasury from January 2009 | [paper](https://home.treasury.gov/about/history/prior-secretaries/timothy-f-geithner-2009-2013) |
 | Financial collapse |  |  | Chairman of the Federal Reserve until January 2006 (Alan Greenspan) | head | not counted | Term ended before the crisis | [paper](https://en.wikipedia.org/wiki/Alan_Greenspan) |
 | Financial collapse |  |  | Secretary of the Treasury (Henry Paulson) | head | left | End of the administration, Jan. 20, 2009 | [paper](https://en.wikipedia.org/wiki/Henry_Paulson) |
 | Financial collapse |  |  | Director of the Office of Thrift Supervision (John Reich) | head | left | Left Feb. 27, 2009. Had said in November 2008 that he would go early | [paper](https://en.wikipedia.org/wiki/John_M._Reich) |
@@ -166,7 +174,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | Shuttle Columbia |  |  | Chair of the shuttle mission management team | below | paid | Reassigned July 2003 | [paper](https://en.wikipedia.org/wiki/Linda_Ham) |
 | Shuttle Columbia |  |  | Associate administrator for space flight | below | stayed | Retired October 2005 | [paper](https://en.wikipedia.org/wiki/William_F._Readdy) |
 | Shuttle Columbia |  |  | Head of shuttle vehicle engineering | below | paid | Reassigned July 2003; then led the new safety center | [paper](https://spacetoday.net/Summary/1769) |
-| **Mine accidents**, 2006 | 9 dead at Crandall Canyon, 29 at Upper Big Branch | Labor Department inspector general, 2008; MSHA internal reviews | Head of MSHA (Upper Big Branch) (Joseph Main) | head | stayed | Still in the job years later | [paper](https://en.wikipedia.org/wiki/Joe_Main) |
+| **Mine accidents**, 2006 | 12 dead in West Virginia, 9 at Crandall Canyon in Utah | Labor Department inspector general, 2008; MSHA internal reviews | Head of MSHA (Upper Big Branch) (Joseph Main) | head | not counted | Still in the job years later | [paper](https://en.wikipedia.org/wiki/Joe_Main) |
 | Mine accidents |  |  | Head of MSHA (Crandall Canyon) (Richard Stickler) | head | stayed | Named again as acting head January 2008 | [paper](https://en.wikipedia.org/wiki/Dick_Stickler) |
 | **Fort Hood**, 2009 | 13 dead | Senate Homeland Security Committee (Lieberman and Collins), 2011 | Secretary of Defense (Robert Gates) | head | rose | Presidential Medal of Freedom June 30, 2011 | [paper](https://en.wikipedia.org/wiki/Robert_Gates) |
 | Fort Hood |  |  | Director of the FBI (Robert Mueller) | head | rose | Two more years by a special law, 100 to 0, July 2011 | [paper](https://www.congress.gov/nomination/112th-congress/847) |
@@ -220,7 +228,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | U.S. attorneys fired |  |  | White House liaison, Justice Department | below | paid | Resigned April 6, 2007 | [paper](https://en.wikipedia.org/wiki/Monica_Goodling) |
 | U.S. attorneys fired |  |  | Deputy Attorney General | below | paid | Resigned May 2007 | [paper](https://en.wikipedia.org/wiki/Paul_McNulty) |
 | U.S. attorneys fired |  |  | Chief of staff to the Attorney General | below | paid | Resigned March 12, 2007 | [paper](https://en.wikipedia.org/wiki/Kyle_Sampson) |
-| **Chevrolet Cobalt**, 2014 | people died in crashes | Transportation inspector general, 2015 | Head of NHTSA 2010 to 2014 (David Strickland) | head | left | Left January 2014, before it became public | [paper](https://www.congress.gov/nomination/113th-congress/2186) |
+| **Chevrolet Cobalt**, 2014 | people died in crashes | Transportation inspector general, 2015 | Head of NHTSA 2010 to 2014 (David Strickland) | head | not counted | Left January 2014, before it became public | [paper](https://www.congress.gov/nomination/113th-congress/2186) |
 | **Tillman cover-up**, 2007 | 1 dead | Defense inspector general, 2007 | Secretary of the Army (Francis Harvey) | head | not counted | Forced out March 2007 over Walter Reed, not over this | [paper](https://en.wikipedia.org/wiki/Francis_J._Harvey) |
 | Tillman cover-up |  |  | Commander, Army Special Operations | below | paid, censured | Censured July 2007, after retiring | [paper](https://en.wikipedia.org/wiki/Pat_Tillman) |
 | Tillman cover-up |  |  | Commander of the special operations task force | below | rose | Third star 2006, fourth star and Afghanistan June 2009 | [paper](https://en.wikipedia.org/wiki/Stanley_A._McChrystal) |
@@ -269,6 +277,7 @@ The gap gets smaller and stays, about two to one in each count. For some rows no
 | The head of the NSA confirmed as head of the CIA, May 26, 2006, 78 to 15 | [paper](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1092/vote_109_2_00160.htm) |
 | "The sentries were not at their posts", page xviii; the former head of the New York Fed "now treasury secretary", page xxi | [paper](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) |
 | The Federal Reserve chairman confirmed "for a term of four years", January 28, 2010, 70 to 30 | [paper](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1112/vote_111_2_00016.htm) |
+| The Board of Governors "is an agency of the federal government"; each of the 12 Reserve Banks "is separately incorporated" | [paper](https://www.federalreserve.gov/faqs/about_14986.htm) |
 | Secretary of the Treasury from January 26, 2009 | [paper](https://home.treasury.gov/about/history/prior-secretaries/timothy-f-geithner-2009-2013) |
 | Conclusions 13 and 19, pages xxviii and xxix: the approval for Guantanamo; the abuse "was not simply the result of a few soldiers acting on their own". Page xxi: withdrawn on January 15, 2003 | [paper](https://www.armed-services.senate.gov/imo/media/doc/Detainee-Report-Final_April-22-2009.pdf) |
 | The FEMA director "resigned amid criticism over the federal response" | [paper](https://www.pbs.org/newshour/politics/government_programs-july-dec05-fema_09-13-05) |

@@ -1,7 +1,6 @@
 row	failure	rank	office	faulted_by_a_report	faulted_by_a_report_blind_reader	words	where	first_reader	second_reader	mark	how
 42	September 11	head	FAA administrator	yes	yes	"Did not routinely review the daily intelligence, ""unaware of a great amount of hijacking threat information"""	The 9/11 Commission Report, page 83	left	left	left	
 56	September 11	head	Director of the NSA	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
-102	September 11	head	Acting director of the FBI	yes	no	"""He did not task field offices to try to determine whether any plots were being considered within the United States"""	The 9/11 Commission Report, page 259	left	left	left	
 134	September 11	head	Director of Central Intelligence	yes	yes	"""The DCI did not develop a management strategy for a war against Islamist terrorism before 9/11"""	The 9/11 Commission Report, page 358	rose	rose	rose	
 145	September 11	head	Commissioner of the INS	no	no	The report faults the agency or is silent on the person		left	left	left	
 11	September 11	below	Head of the CIA Counterterrorist Center	yes	yes	Named for a review of individual responsibility	CIA inspector general, 2005, in a news report	rose	rose	rose	
@@ -15,7 +14,6 @@ row	failure	rank	office	faulted_by_a_report	faulted_by_a_report_blind_reader	wor
 9	Financial collapse	head	Chairman of the Federal Reserve	yes	yes	"Offered public assurances ""that the turmoil in the subprime mortgage markets would be contained"""	Financial Crisis Inquiry Report, page xxi	rose	rose	rose	
 31	Financial collapse	head	Chairman of the SEC	yes	yes	"Expressed ""comfort about the capital cushions"" days before Bear Stearns collapsed"	Financial Crisis Inquiry Report, page xxi	left	left	left	
 38	Financial collapse	head	Comptroller of the Currency	no	no	The report faults the agency or is silent on the person		left	left	left	
-45	Financial collapse	head	President of the New York Fed	open	no	The report faults the bank and thanks its president		rose	rose	rose	
 98	Financial collapse	head	Secretary of the Treasury	yes	yes	"Offered public assurances ""that the turmoil in the subprime mortgage markets would be contained"""	Financial Crisis Inquiry Report, page xxi	left	left	left	
 107	Financial collapse	head	Director of the Office of Thrift Supervision	open	yes	"Tells the commission of having had ""no clue""; the report sets no blame on the person"		not settled	left	left	
 37	Financial collapse	below	Western director, Office of Thrift Supervision	yes	yes	Approved a backdated $18 million	Treasury inspector general, 2008, in a news report	paid	paid	paid	lost the post
@@ -39,7 +37,6 @@ row	failure	rank	office	faulted_by_a_report	faulted_by_a_report_blind_reader	wor
 53	Shuttle Columbia	below	Chair of the shuttle mission management team	yes	yes	Turned down the request for pictures of the damage	Columbia Accident Investigation Board, 2003	paid	paid	paid	lost the post
 106	Shuttle Columbia	below	Associate administrator for space flight	yes	yes	"Directed that pictures be taken only on a ""not-to-interfere"" basis"	Columbia Accident Investigation Board, 2003	stayed	stayed	stayed	
 113	Shuttle Columbia	below	Head of shuttle vehicle engineering	yes	unclear	Told the program that no pictures were wanted	Columbia Accident Investigation Board, 2003	paid	not settled	paid	lost the post
-76	Mine accidents	head	Head of MSHA (Upper Big Branch)	no	no	The report faults the agency or is silent on the person		stayed	stayed	stayed	
 127	Mine accidents	head	Head of MSHA (Crandall Canyon)	open	yes	The internal review faults how the person in charge spent the time		stayed	stayed	stayed	
 43	Fort Hood	head	Secretary of Defense	no	yes	The report faults the agency or is silent on the person		rose	rose	rose	
 89	Fort Hood	head	Director of the FBI	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
@@ -90,7 +87,6 @@ row	failure	rank	office	faulted_by_a_report	faulted_by_a_report_blind_reader	wor
 47	U.S. attorneys fired	below	White House liaison, Justice Department	yes	yes	Improperly considered political affiliations	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
 84	U.S. attorneys fired	below	Deputy Attorney General	yes	yes	"""abdicated their responsibility"""	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
 118	U.S. attorneys fired	below	Chief of staff to the Attorney General	yes	yes	"""mishandled the removal process"""	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
-128	Chevrolet Cobalt	head	Head of NHTSA 2010 to 2014	no	no	The report faults the agency or is silent on the person		left	left	left	
 66	Tillman cover-up	below	Commander, Army Special Operations	yes	yes	Named among the officers responsible; censured for misleading investigators	Army and Defense inspector general, 2007, in an encyclopedia	paid	paid	paid	censured
 80	Tillman cover-up	below	Commander of the special operations task force	yes	yes	Recommended for discipline with seven others	Defense inspector general, 2007, in an encyclopedia	rose	rose	rose	
 93	Tillman cover-up	below	Commander, 75th Ranger Regiment	open	yes	Named among the officers, punishment not known		rose	not settled	not settled	

@@ -1,6 +1,8 @@
 row	failure	rank	office	name	first_reader	second_reader	mark	reason_where_they_differ	paper
+102	September 11	head	Acting director of the FBI	Thomas Pickard	left	left	not counted	Gone from the post a week before September 11.	https://en.wikipedia.org/wiki/Thomas_J._Pickard
 62	Iraq's weapons that weren't there	head	Director of the Defense Intelligence Agency	Lowell Jacoby	stayed	left	left	Gone in November 2005, eight months after the report. Gray either way.	https://en.wikipedia.org/wiki/Lowell_E._Jacoby
 88	Iraq's weapons that weren't there	below	CIA deputy director for intelligence (all analysis)		paid	not settled	not settled	Left when a new director changed the senior staff. The report gives no reason.	https://www.tpr.org/2005-01-27/cia-deputy-director-to-step-down-from-post
+45	Financial collapse	head	President of the New York Fed	Timothy Geithner	rose	rose	not counted	The New York Fed is not a federal agency.	https://home.treasury.gov/about/history/prior-secretaries/timothy-f-geithner-2009-2013
 49	Financial collapse	head	Chairman of the Federal Reserve until January 2006	Alan Greenspan	left	left	not counted	Left in January 2006, before the crash. No job to lose.	https://en.wikipedia.org/wiki/Alan_Greenspan
 107	Financial collapse	head	Director of the Office of Thrift Supervision	John Reich	not settled	left	left	The office says that Reich had announced in November 2008 that he would go early. Gray.	https://en.wikipedia.org/wiki/John_M._Reich
 39	Abu Ghraib	below	Head of intelligence in Iraq		stayed	rose	stayed	Cleared, then another command. Not counted as a rise.	https://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse
@@ -8,6 +10,7 @@ row	failure	rank	office	name	first_reader	second_reader	mark	reason_where_they_d
 94	Shuttle Columbia	head	NASA administrator	Sean O'Keefe	left	stayed	stayed	Still in the job a year after the report of August 2003. Gray either way.	https://en.wikipedia.org/wiki/Sean_O%27Keefe
 6	Shuttle Columbia	below	Head of shuttle systems integration		paid	not settled	paid	"A second paper names this manager as one of three ""removed from their positions""."	https://spacetoday.net/Summary/1769
 113	Shuttle Columbia	below	Head of shuttle vehicle engineering		paid	not settled	paid	"A second paper names this manager as one of three ""removed from their positions"". A new safety office came after."	https://spacetoday.net/Summary/1769
+76	Mine accidents	head	Head of MSHA (Upper Big Branch)	Joseph Main	stayed	stayed	not counted	Upper Big Branch, 2010, is not on the list: its mine entry names West Virginia in 2006 and Utah.	https://en.wikipedia.org/wiki/Joe_Main
 12	Christmas Day bomb plot	head	Director of National Intelligence	Dennis Blair	paid	not settled	not settled	"The President asked for the resignation, and the paper has ""conflicting reports as to why""."	https://en.wikipedia.org/wiki/Dennis_C._Blair
 75	Enron	head	SEC chairman until February 2001	Arthur Levitt	left	left	not counted	Left in February 2001, before Enron fell. No job to lose.	https://en.wikipedia.org/wiki/Arthur_Levitt
 104	Enron	head	SEC chairman from August 2001	Harvey Pitt	paid	not settled	not settled	Resigned under pressure, but over the choice of the head of a new accounting board. That is another matter than the missed Enron filings.	https://en.wikipedia.org/wiki/Harvey_Pitt
@@ -22,6 +25,7 @@ row	failure	rank	office	name	first_reader	second_reader	mark	reason_where_they_d
 112	CIA interrogation	below	Head of the CIA clandestine service		stayed	left	left	Left the post in the year it became public. Gray either way.	https://en.wikipedia.org/wiki/Jose_Rodriguez_(intelligence_officer)
 123	IRS and the Tea Party groups	head	Commissioner until November 2012	Douglas Shulman	left	left	not counted	Left in November 2012, before it became public. No job to lose.	https://www.congress.gov/nomination/113th-congress/784
 60	NSA leaks	below	Deputy director of the NSA		left	rose	rose	Retired in 2014 and got the National Security Medal. By the rule a high medal is a rise.	https://en.wikipedia.org/wiki/Chris_Inglis
+128	Chevrolet Cobalt	head	Head of NHTSA 2010 to 2014	David Strickland	left	left	not counted	Left in January 2014. The recall came in February. No job to lose.	https://www.congress.gov/nomination/113th-congress/2186
 54	Tillman cover-up	head	Secretary of the Army	Francis Harvey	left	left	not counted	Took office seven months after the shooting. Went over Walter Reed.	https://en.wikipedia.org/wiki/Francis_J._Harvey
 93	Tillman cover-up	below	Commander, 75th Ranger Regiment		rose	not settled	not settled	Not settled if the promotion came before or after the failure was public.	
 108	Blackwater killings	head	Secretary of State	Condoleezza Rice	left	stayed	stayed	In the job until the end of the administration. Gray either way.	https://en.wikipedia.org/wiki/Condoleezza_Rice

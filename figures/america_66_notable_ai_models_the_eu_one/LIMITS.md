@@ -15,7 +15,7 @@
 - **Some of these laws are aimed at the giants.** The Digital Markets Act binds the biggest platforms, and most of those are American. The AI Act spares free and open models below its top tier many of the duties.
 - **The EU also frees companies.** Seven of the 35 laws do that by at least one reader's mark, and a regulation of December 16, 2026 (2026/2835) extends relief for small firms to mid-size ones.
 - **America has rules too,** federal and state. They aren't counted here, so this page doesn't compare rules with rules.
-- **The study on the cost of data** used the records of one cloud provider. The 25% is an estimate for the smallest fifth of its firms, and the average is 20%. Total production costs rose 0.1 to 0.5%.
+- **The study on the cost of data** used the records of one cloud provider. The 27.5% is an estimate for the smallest fifth of its firms, and the average is 21%. Total production costs rose 0.1 to 0.6%.
 - **"Leading the way globally"** was said of privacy rules, by members of the Commission before Data Protection Day, not of AI.
 - **The delay of July 2026** has a stated reason: standards and authorities weren't ready. The Commission calls its proposals of November 2025 simpler rules and says that the core of the GDPR stays. The regulation of July 2026 also adds a ban on AI that makes intimate images of people without their consent.
 - **Senator Blumenthal** said "Europe is ahead of us" of social media, right after naming the AI Act. The license came in a framework of September 2023 with Senator Josh Hawley, a Republican. It doesn't name the EU, and it wasn't a bill.
