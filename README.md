@@ -188,6 +188,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Most people in default on student loans had borrowed $12,000 or less
+
+![Two panels. In default at the end of 2019, by what they had borrowed: $12,000 or less 63%, more than $12,000 37%. Defaulted within 12 years, borrowers who started college in 2003-04, by where they stood six years later: out of school, no degree or certificate 45%, certificate 44%, still enrolled at a less-than-4-year school, no degree or certificate 31%, still enrolled at a 4-year school, no degree or certificate 28%, associate's degree 22%, bachelor's degree or higher 8%](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/CARD.png)
+
+Who is in default on federal student loans: at the end of 2019, 63% had borrowed $12,000 or less. Of borrowers who started college in 2003-04, 45% of those who left without a degree or certificate defaulted within 12 years, and 8% of those with a bachelor's degree. Against it: the count of September 2026, 9.8 million, has no loan sizes.
+
+Folder: [figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/) · [LIMITS](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/LIMITS.md)
+
 #### American girls were getting sadder for eight years before Covid
 
 ![Percent of American high school students who felt sad or hopeless for two weeks or more, every second year from 1999 to 2025. Girls: 36% in 1999 and 2011, 47% in 2019, 57% in 2021, 43% in 2025. Boys: 21% in 1999 and 2011, 29% in 2021, 24% in 2025. A dashed line marks Covid in 2020.](figures/american_girls_were_getting_sadder_for_eight_years_before_covid/CARD.png)
