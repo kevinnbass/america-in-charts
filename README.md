@@ -522,6 +522,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### 135 of 217 new laws have no recorded vote in either chamber
+
+![217 squares, one a law of 2025 and 2026: 135 red ones had no recorded vote in either chamber, 38 had one in one chamber, 44 in both. Below, the Congressional Record of December 16, 2026: The question was taken; and (two-thirds being in the affirmative) the rules were suspended and the bill was passed.](figures/135_of_217_new_laws_have_no_recorded_vote_in_either_chamber/CARD.png)
+
+Of the 217 laws of 2025 and 2026, without post offices, coins and the like, 135 had no recorded vote in either chamber by the official status files, 38 in one, 44 in both. With them the renewal of the Export-Import Bank ($135 billion ceiling) in one day on December 16, 2026, the end of the penny, whole milk in schools and a surveillance law. Against it: the big spending laws nearly all have recorded votes, and the share was higher in 1993 and in 2005.
+
+Folder: [figures/135_of_217_new_laws_have_no_recorded_vote_in_either_chamber/](figures/135_of_217_new_laws_have_no_recorded_vote_in_either_chamber/) · [LIMITS](figures/135_of_217_new_laws_have_no_recorded_vote_in_either_chamber/LIMITS.md)
+
 #### In 2025 America made 66 notable AI models. The EU made one.
 
 ![Bars side by side for each year from 2016 to 2026. America made 66 notable AI models in 2025 and the EU one. Under them the words of EU digital law, added up: about 700,000 since 2024.](figures/america_66_notable_ai_models_the_eu_one/CARD.png)
