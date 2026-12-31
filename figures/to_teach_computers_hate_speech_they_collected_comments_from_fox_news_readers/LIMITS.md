@@ -15,3 +15,7 @@
 **That tweets to Breitbart come from its readers.** Anybody can send a tweet to an account. The same is true for The New Yorker.
 
 **That "left" and "right" are sorted in every language.** News sites in other languages than English were not sorted by side.
+
+**That the comment of nocommie11 was marked as hateful because of the name.** The report says of screen names that they "indicate hatefulness", and gives this one as its example. The comment speaks of "unwashed masses", too.
+
+**That the ten articles are all from August 2016.** The report says that their discussions were popular in that month. By [the authors' own list](https://github.com/sjtuprog/fox-news-comments), four of the ten are from August 2016, and the others from June 2015 to July 2016.

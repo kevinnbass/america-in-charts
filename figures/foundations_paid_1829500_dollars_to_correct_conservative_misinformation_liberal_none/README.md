@@ -8,6 +8,12 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
+**A third card: all donations to the group, year by year.**
+
+![Donors gave Media Matters $169 million in ten years. Its mission, on all ten tax returns: 'correcting conservative misinformation'. One bar a year, donations in millions of dollars: 2016 $10.6, 2017 $11.4, 2018 $14.9, 2019 $14.1, 2020 $18.0, 2021 $17.6, 2022 $16.5, 2023 $18.3, 2024 $20.6, 2025 $27.3. Not counted: $1.1 million in government grants in 2021.](CARD__v3.png)
+
+[That card in words](ALT__v3.txt) · [the ten years as a table, with every IRS file](tables/media_matters_ten_years.tsv). These are all donations that Media Matters reported for 2016 to 2025, $169,322,072, from any giver and for any purpose. The $1,829,500 below is another measure: only the gifts of foundations that wrote "conservative misinformation" beside them. Draw it again: `python3 -IB build/card_v3/draw.py OUT.png`.
+
 Foundations paid Media Matters $1,829,500 in 25 gifts and wrote "conservative misinformation" on their tax returns, in the line for what the money was for. "Liberal misinformation" stands on none of the 24,931,515 gift lines in the electronic returns. Five of the 25 gifts, $55,500, are from Barbra Streisand's foundation:
 
 > TO PROVIDE SUPPORT TO HELP ANALYZE AND CORRECT CONSERVATIVE MISINFORMATION IN THE U.S. MEDIA

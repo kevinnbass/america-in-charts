@@ -3,6 +3,7 @@ Table, gifts against the left	tables/gifts_against_the_left.tsv	gifts_against_th
 Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	92ca6b3b3657138408cfa0f0d60c16d2cf3e13e347b4127ae873279cac45b2f6
 Table, the 25 gifts	tables/the_25_gifts.tsv	the_25_gifts.tsv	2026-12-30	c7f5c7a55251e1464c9f7c0aa6d1345175eb397c888636c94a9791d8ef5fc5b0
 Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	a82423684a521e1e7e6251360ac45380f86aa02f813e9634cbeee9a101f59968
+Table, donations to Media Matters in ten years	tables/media_matters_ten_years.tsv	media_matters_ten_years.tsv	2026-12-31	425bddd3d5fa51edbda34d93e2c83186fd1c46536f1bc9fdc0c3b5ce60157c99
 The Streisand Foundation, tax return for the year to 2016-12-31	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201703199349101425_public.xml	201703199349101425_public.xml	2026-12-30	21cb32189124cf456d1ec9d23bc3cbc74d0525b59465581c6abfd04bafa98982
 A foundation, tax return for the year to 2017-04-30	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201721809349100752_public.xml	201721809349100752_public.xml	2026-12-30	7f51ec84288a9366d3c9e6345ab3e4100f882d042fd53e312086b2fbf0f28d45
 A foundation, tax return for the year to 2016-12-31	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201733199349100143_public.xml	201733199349100143_public.xml	2026-12-30	f71a58f106085c6076fb06b50bd7d52d32adfa877c5e54c53b014193d8c6f9c2

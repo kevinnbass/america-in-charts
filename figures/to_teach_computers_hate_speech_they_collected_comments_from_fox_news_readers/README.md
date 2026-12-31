@@ -8,6 +8,16 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
+**A third card: the Texas collection alone.**
+
+![Title: 1,528 comments to teach computers hate speech. All from Fox News readers. Collected by researchers at Texas A&M University for a report of 2017. A bar to scale shows 1,528 comments from the Fox News website: 435 marked hateful, 1,093 not marked hateful. From any other news site: 0. Below it, the passage on page 3 of their report: 'Certain user screen names indicate hatefulness, which imply that comments posted by these users are likely to contain hate speech. In the following example, commie is a slur for communists.' Foot: 'The report's example is a comment by nocommie11 that speaks of 'unwashed masses'.'](CARD__v3.png)
+
+[That card in words](ALT__v3.txt). The report has a section on screen names, page 3. Its example, whole:
+
+> Certain user screen names indicate hatefulness, which imply that comments posted by these users are likely to contain hate speech. In the following example, commie is a slur for communists. (6)nocommie11: Blah blah blah. Israel is the only civilized nation in the region to keep the unwashed masses at bay.
+
+Draw it again: `python3 -IB build/card_v3/draw.py OUT.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 Four teams of researchers built collections of comments and tweets that can train AI to find hate or offensive speech. They took from Fox News, from The_Donald, the Reddit forum of Trump's supporters, and from Breitbart. None of the four ended up with a news site or a forum of the left. One tried The New Yorker and dropped it.
@@ -16,7 +26,7 @@ Four teams of researchers built collections of comments and tweets that can trai
 
 | Who | Year | Where they went | How much | Marked as hateful |
 | --- | --- | --- | --- | --- |
-| [A university in Texas](https://arxiv.org/pdf/1710.07395) | 2017 | Fox News: ten articles from August 2016 | 1,528 comments | 435 |
+| [A university in Texas](https://arxiv.org/pdf/1710.07395) | 2017 | Fox News: ten articles with discussions popular in August 2016 | 1,528 comments | 435 |
 | [UC Santa Barbara and Intel](https://arxiv.org/pdf/1909.04251) | 2019 | ten Reddit forums, The_Donald among them; and Gab, another network | 22,324 Reddit comments and 33,776 Gab posts | 5,257 and 14,614 |
 | [A Greek university](https://arxiv.org/pdf/2006.08328v2) | 2021 | The_Donald, three other Reddit forums and YouTube | 998 comments | 433 |
 | [A team of six from four countries](https://aclanthology.org/N19-1144.pdf) | 2019 | Twitter: tweets sent to Breitbart, and searches for everyday and political words | 14,100 tweets | 33% (offensive, not hateful) |

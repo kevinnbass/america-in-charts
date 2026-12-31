@@ -1,6 +1,6 @@
 document	address	file	day	sha256
-Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	e9862aa3a203c2f1f63092d6f44c51cfabbce2927a2f722c624a7d987c3bbc1a
-Table, four collections	tables/four_collections.tsv	four_collections.tsv	2026-12-30	c3717aa93e8bb319b4a12db4e7177acb06073faa2eca2702bbefa86afc3d36ad
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	e61ecfa32ff1bb7986397f4a95b4ea6b62f55102126599386240a24241a43e1f
+Table, four collections	tables/four_collections.tsv	four_collections.tsv	2026-12-30	fd78546d3aebda2d2a2f9bef71445eead130018318eca3f42d0a129d39156c6a
 Table, searches for tweets	tables/searches_for_tweets.tsv	searches_for_tweets.tsv	2026-12-30	d871ce39a017c7559db14e627b1c6f18f78d2adb77b2a5f0351193eb8bc1c215
 Table, whole catalogue	tables/whole_catalogue.tsv	whole_catalogue.tsv	2026-12-30	ac5bf65cf74d7853b55f533aa5f0d218a8ec6356d943a2f8a3b0ae7afc4d976b
 Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	de81df87f1e9ca33e673c0baf7dd73a7b73f51562c0ba8bf90e385a374dadb7b

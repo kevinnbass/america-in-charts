@@ -41,7 +41,7 @@ def check(args):
     opened = [r for r in O if r['document opened'] == 'yes']
     side = Counter(r['names a political side'] for r in opened)
     took = Counter(r['political site or forum it took from'] for r in opened)
-    need(len(Q) == 16 and len(F) == 4 and len(S) == 13, 'the size of the tables')
+    need(len(Q) == 17 and len(F) == 4 and len(S) == 13, 'the size of the tables')
     need(len(O) == n['entries in the catalogue'] == 123 and len(opened) == n['entries whose document was opened'], 'the catalogue')
     for k, v in (('entries that name only the right', 'only right'), ('entries that name only the left', 'only left'), ('entries that name both sides', 'both'), ('entries that name no side', 'none')):
         need(side[v] == n[k], k)
