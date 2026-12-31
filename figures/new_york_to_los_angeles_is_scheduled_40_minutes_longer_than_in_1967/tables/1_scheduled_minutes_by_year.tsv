@@ -1,0 +1,51 @@
+year	source	airlines	flights_counted	mean_scheduled_minutes	hours_and_minutes	shortest	longest	minutes_less_than_2026
+1960	printed timetable	American, TWA	49	340.7	5 h 41 min	315	345	25.1
+1961	printed timetable	United	21	330.0	5 h 30 min	320	350	35.8
+1962	printed timetable	American, United	62	324.5	5 h 25 min	320	330	41.3
+1963	printed timetable	TWA	28	327.5	5 h 28 min	320	345	38.3
+1965	printed timetable	American	48	324.4	5 h 24 min	320	330	41.5
+1967	printed timetable	American	54	325.5	5 h 25 min	320	330	40.4
+1968	printed timetable	TWA	49	334.1	5 h 34 min	325	345	31.7
+1972	printed timetable	TWA, United	54	328.9	5 h 29 min	320	340	37.0
+1976	printed timetable	United	14	330.0	5 h 30 min	325	335	35.8
+1981	printed timetable	American	28	337.8	5 h 38 min	322	347	28.1
+1982	printed timetable	United	14	330.0	5 h 30 min	325	335	35.8
+1988	federal data, July	AA, PA (1), TW, UA	438	341.7	5 h 42 min	330	355	24.2
+1989	federal data, July	AA, PA (1), TW, UA	433	342.0	5 h 42 min	325	379	23.8
+1990	federal data, July	AA, PA (1), TW, UA	475	345.2	5 h 45 min	327	360	20.6
+1991	federal data, July	AA, PA (1), TW, UA	471	342.5	5 h 42 min	300	372	23.4
+1992	federal data, July	AA, DL, TW, UA	562	343.5	5 h 43 min	323	375	22.3
+1993	federal data, July	AA, DL, TW, UA	545	341.8	5 h 42 min	322	355	24.0
+1994	federal data, July	AA, DL, TW, UA	571	346.3	5 h 46 min	326	377	19.5
+1995	federal data, July	AA, DL, TW, UA	779	346.9	5 h 47 min	324	367	18.9
+1996	federal data, July	AA, DL, TW, UA	678	345.2	5 h 45 min	322	365	20.6
+1997	federal data, July	AA, DL, TW, UA	706	348.9	5 h 49 min	330	363	16.9
+1998	federal data, July	AA, DL, TW, UA	703	350.5	5 h 51 min	334	370	15.3
+1999	federal data, July	AA, DL, TW, UA	749	348.3	5 h 48 min	327	370	17.6
+2000	federal data, July	AA, DL, TW, UA	791	350.1	5 h 50 min	333	370	15.8
+2001	federal data, July	AA, DL, TW, UA	814	354.3	5 h 54 min	337	378	11.5
+2002	federal data, July	AA, DL, UA	636	351.5	5 h 51 min	337	372	14.3
+2003	federal data, July	AA, DL, UA	549	346.6	5 h 47 min	330	370	19.3
+2004	federal data, July	AA, DL, HP, UA	812	347.4	5 h 47 min	333	365	18.5
+2005	federal data, July	AA, DL, HP, UA	850	353.7	5 h 54 min	340	374	12.2
+2006	federal data, July	AA, DL, UA	733	357.2	5 h 57 min	343	382	8.6
+2007	federal data, July	AA, DL, UA	694	362.1	6 h 02 min	345	398	3.7
+2008	federal data, July	AA, DL, UA	737	367.3	6 h 07 min	345	389	-1.4
+2009	federal data, July	AA, B6, DL, UA	721	372.9	6 h 13 min	354	392	-7.1
+2010	federal data, July	AA, B6, DL, UA	800	370.4	6 h 10 min	352	390	-4.6
+2011	federal data, July	AA, B6, DL, UA	829	365.4	6 h 05 min	344	392	0.5
+2012	federal data, July	AA, B6, DL, UA, VX	1047	362.3	6 h 02 min	347	387	3.6
+2013	federal data, July	AA, B6, DL, UA, VX	985	360.6	6 h 01 min	344	385	5.3
+2014	federal data, July	AA, B6, DL, UA, VX	1141	365.4	6 h 05 min	346	391	0.5
+2015	federal data, July	AA, B6, DL, UA, VX	1140	371.9	6 h 12 min	352	399	-6.0
+2016	federal data, July	AA, B6, DL, VX	1127	368.6	6 h 09 min	346	395	-2.8
+2017	federal data, July	AA, B6, DL, VX	1104	370.5	6 h 10 min	354	390	-4.6
+2018	federal data, July	AA, AS, B6, DL	1071	373.8	6 h 14 min	354	397	-7.9
+2019	federal data, July	AA, AS, B6, DL	1043	372.6	6 h 13 min	354	400	-6.8
+2020	federal data, July	AA, B6, DL	486	353.0	5 h 53 min	333	373	12.8
+2021	federal data, July	AA, AS, B6, DL, UA	744	366.4	6 h 06 min	349	391	-0.5
+2022	federal data, July	AA, B6, DL, UA	892	362.1	6 h 02 min	350	382	3.7
+2023	federal data, July	AA, B6, DL	867	365.5	6 h 06 min	345	384	0.3
+2024	federal data, July	AA, B6, DL	886	362.9	6 h 03 min	345	383	3.0
+2025	federal data, July	AA, B6, DL, F9	922	370.1	6 h 10 min	350	405	-4.3
+2026	federal data, July	AA, B6, DL	919	365.8	6 h 06 min	349	390	0.0

@@ -1,0 +1,5 @@
+from	to	leaves	arrives	scheduled_minutes	hours_and_minutes	miles	miles_an_hour_gate_to_gate	minutes_for_new_york_to_los_angeles_at_that_pace
+London	New York	11:15	10:10	235	3 h 55 min	3442	879	169
+London	New York	9:30	8:25	235	3 h 55 min	3442	879	169
+New York	London	12:15	21:00	225	3 h 45 min	3442	918	161
+New York	London	10:15	19:00	225	3 h 45 min	3442	918	161

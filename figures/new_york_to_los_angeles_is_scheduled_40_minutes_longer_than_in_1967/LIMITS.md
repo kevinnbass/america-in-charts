@@ -1,0 +1,18 @@
+# Limits
+- **Two sources.** Up to 1982 the numbers come from printed timetables of single airlines, from 1988 on from the federal record of all large airlines. The dashed piece on the card joins them. Both give the time from leaving the gate to reaching the gate.
+- **Which timetables.** The card uses 14 issues that took effect between April 24 and August 22 of 11 years. Each year has one or two airlines, never all three. There is no point for 1964, 1966, 1969 to 1971, 1973 to 1975, 1977 to 1980 and 1983 to 1987.
+- **Airlines differ.** In 1968 the point is TWA alone and higher than American's in 1967. In 1981 it is American alone, in 1982 United alone. The jumps between those years are partly a change of airline.
+- **Season.** Some issues took effect in late April, when flights west are scheduled longer than in July. That makes the old numbers longer, so it works against the finding. The 1962 point joins an issue of April 29 with one of July 10.
+- **1960.** The point stands on two issues that took effect on April 24. In TWA's issue of April 1960 one flight stands at 5 h 15 min and two at 5 h 45 min. All three count as printed.
+- **1961.** United's flight 811 stands at 5 h 50 min, half an hour longer than its two others. It counts as printed.
+- **1972.** United's flight 15 has the mark "A" in the original. It counts as daily pending the code for A. Six days a week would give 328.66 minutes instead of 328.87, still 5 h 29 min.
+- **1981.** American's flight 21 was two minutes shorter on Tuesdays and Wednesdays from June 1. The table has the longer time.
+- **Only nonstops from Kennedy** (named New York International Airport until 1963). LaGuardia and Newark are left out.
+- **The federal record** covers the airlines large enough to report, each scheduled flight, canceled flights included in the scheduled average. Flown times leave out canceled and diverted flights: 848 of 919 flights count in July 2026.
+- **July 2020** fell to 5 h 53 min, with half the flights of 2019.
+- **Taxiing and time in the air** exist from 1995 on. For 1967 only the schedule is known, so this page can't split the first 21 minutes of the rise between air and ground.
+- **1995 against 2026.** Taxiing was 34 to 35 minutes in July 1995, 1997 and 1998 and 42 to 46 minutes in July 2022 to 2026, with a high of 57 in 2007.
+- **The other direction.** Los Angeles to Kennedy went from 4 h 53 min (American, August 1967, six flights) to 5 h 36 min (July 2026), 44 minutes more.
+- **Cause.** The audit and the fuel study cover many routes. Neither measures how much of this route's 40 minutes comes from fuel, traffic or schedule room.
+- **Concorde.** The flight times of January 1980 were typed from the printed timetable by a collector's site. The record flight from New York to London took 2 h 52 min 59 s on February 7, 1996.
+- **The rule.** The federal code was read as of December 28, 2026. The law of December 2026 sets a deadline for a new rule and doesn't lift the old one itself.

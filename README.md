@@ -510,6 +510,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### New York to Los Angeles is scheduled 40 minutes longer than in 1967
+
+![Line chart of the average scheduled time from New York Kennedy to Los Angeles in the years shown: 5 hours 25 minutes in 1967, 6 hours 6 minutes in July 2026](figures/new_york_to_los_angeles_is_scheduled_40_minutes_longer_than_in_1967/CARD.png)
+
+The scheduled time from New York to Los Angeles, 1967 to 2026, beside the supersonic Concorde to London. Against it: airlines add spare time to look punctual, and slower flying saves fuel.
+
+Folder: [figures/new_york_to_los_angeles_is_scheduled_40_minutes_longer_than_in_1967/](figures/new_york_to_los_angeles_is_scheduled_40_minutes_longer_than_in_1967/) · [LIMITS](figures/new_york_to_los_angeles_is_scheduled_40_minutes_longer_than_in_1967/LIMITS.md)
+
 #### AI or human? Middle score: 58%. A coin gets 50%.
 
 ![62 dots, one for each test, by kind of text, next to a line for a coin at 50 percent and a line for the middle score at 58 percent](figures/ai-or-human-the-middle-score-is-58-percent-and-a-coin-gets-50/CARD.png)
