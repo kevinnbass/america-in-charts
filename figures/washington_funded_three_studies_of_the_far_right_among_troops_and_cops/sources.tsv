@@ -3,6 +3,7 @@ Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	fccc6e359dc38f
 Table, the three grants	tables/the_three_grants.tsv	the_three_grants.tsv	2026-12-30	1d42a3c754406c2f52ffbc8abab69ece873ce02023451b5d65065aa10ea3f393
 Table, grants that name a side	tables/grants_that_name_a_side.tsv	grants_that_name_a_side.tsv	2026-12-30	9bd9d1e7c4fddd325f435faa0b8b266f04d57c86fba6de9c5f311162ecfcccfc
 Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	29d8400f4ca6c744452388faebf23d13ac4ba05807207157c753bde85d0af5c1
+Table, money by day	tables/money_by_day.tsv	money_by_day.tsv	2026-12-31	4f5ebc32b0f79bc8a18672503d3774625ea0f1e8576db520105dea67b6f17cca
 USAspending, award FA95502210256	https://www.usaspending.gov/award/ASST_NON_FA95502210256_097	usa_ASST_NON_FA95502210256_097.json	2026-12-30	dbc69404f14274b86d40296aa369bcb67d42fef834abab3ede030b085525e7e4
 USAspending, award N000142212777	https://www.usaspending.gov/award/ASST_NON_N000142212777_097	usa_ASST_NON_N000142212777_097.json	2026-12-30	92ebeb0942795ba1444043fb8865ae6abbbfa264f2c831c278b44b8253065021
 USAspending, award 21STFRG00018	https://www.usaspending.gov/award/ASST_NON_21STFRG00018_070	usa_ASST_NON_21STFRG00018_070.json	2026-12-30	69c9a9ece07375624593b93f0c1c49b8c3848496cd0d42a5ea3ca9e6de0a4df5

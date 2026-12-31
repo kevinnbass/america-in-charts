@@ -6,6 +6,12 @@ The Pentagon and Homeland Security awarded $649,478 for three studies of the far
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
+**A second card, year by year:**
+
+![The far right among veterans, troops and cops: $649,478. Grants naming the far left: 0. Two rows of bars to one scale, Pentagon and Homeland Security grants, in full in the year they were signed, 2008 to 2026. To study the far right among veterans, troops and cops: $374,640 in 2021 and $274,838 in 2022, zero in every other year. That name the far left, on any subject: zero in every year. Below, the three awards: cops, Homeland Security, 2021, $374,640; troops, Navy, 2022, $175,000; veterans, Air Force, 2022, $99,838. Foot: awards, not payments; $170,856 of the $649,478 was added in 2023 and 2024; Justice also awarded $506,497 for a study of left-wing and environmental attacks in 2022. Titles and sums: USAspending.](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [every sum by its day](tables/money_by_day.tsv). Each bar holds the grants signed in that year with their full sum. $170,856 of the $649,478 was added after the year of signing: $75,000 to the Navy's grant on February 21, 2023, and $95,856 to the police study on April 17, 2024. The lower row counts the descriptions of all grants of the two departments, on any subject. The upper row holds only the three on veterans, troops and cops; the fourth grant that names the far right, on online ads, isn't in it. To draw it again: `python3 -IB build/card_v2/draw.py OUT.png`.
+
 ## The three grants
 
 | About | Awarded by | Awarded to | Award | Signed | Awarded | Title |

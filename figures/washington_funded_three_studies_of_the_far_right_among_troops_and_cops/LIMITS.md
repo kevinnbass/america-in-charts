@@ -19,3 +19,5 @@
 **Contracts.** The count takes in grants and cooperative agreements.
 
 **That the two departments chose the right for political reasons.** The university names January 6 as the reason.
+
+**That the money of the second card all came in the year of its bar.** Its bars put the whole sum into the year in which a grant was signed. [The days](tables/money_by_day.tsv) show what was added later.
