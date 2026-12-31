@@ -1,0 +1,5 @@
+98 countries got American aid in the 1960s. 85 still got it.
+A chart with one thin row for each of the 98 countries, 1961 on the left, 2024 on the right. A row is filled in each year with American economic aid, as the OECD counts it.
+85 rows, in rust, run to the right edge: still on it in 2024. The top 33 have no gap at all. Three of those are marked: Thailand, Panama, Costa Rica. The lower rows have gaps, most of them before 2000.
+13 rows, in blue, break off: out of the count. Their names and the last year in it: Taiwan 1972, Malta 1978, Singapore 1995, Cyprus 1996, Israel with a star and no year, South Korea 1999, Saudi Arabia 2007, Barbados 2010, Trinidad 2010, Seychelles 2015, Chile 2017, Uruguay 2017, Iran 2019.
+Below: In the 1960s means aid in at least 3 years of 1961 to 1970. All but two of the 85 got $1 million or more in 2024. The star: the OECD stopped counting Israel after 1996, big American economic grants ran on until 2007, and military aid still runs. Military aid is in no row. Many countries got richer, on aid and off it. Source: what the United States reports to the OECD, gross official development assistance.

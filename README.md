@@ -426,6 +426,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### 98 countries got American aid in the 1960s. In 2024, 85 of them still did.
+
+![98 thin rows, 1961 to 2024: 85 run to the right edge, 13 break off, with their names and the last year in the count.](figures/85_of_98_countries_on_american_aid_in_the_1960s_still_got_it_in_2024/CARD.png)
+
+98 countries got American aid in the 1960s. In 2024, 85 of them still did, and 13 were out of the count. One row a country, one cell a year. Against it: 12 of the 13 are high-income countries today, and many of the 85 got richer, too.
+
+Folder: [figures/85_of_98_countries_on_american_aid_in_the_1960s_still_got_it_in_2024/](figures/85_of_98_countries_on_american_aid_in_the_1960s_still_got_it_in_2024/) · [LIMITS](figures/85_of_98_countries_on_american_aid_in_the_1960s_still_got_it_in_2024/LIMITS.md)
+
 #### Britain led the slave trade of the 1700s, then its navy hunted it
 
 ![The card](figures/britain_led_the_slave_trade_then_its_navy_hunted_it/CARD.png)
