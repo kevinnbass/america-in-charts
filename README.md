@@ -338,6 +338,14 @@ Prices rose 12.8% in November 2023, the last full month before Javier Milei took
 
 Folder: [figures/prices_and_poverty_in_argentina_before_and_under_milei/](figures/prices_and_poverty_in_argentina_before_and_under_milei/) · [LIMITS](figures/prices_and_poverty_in_argentina_before_and_under_milei/LIMITS.md)
 
+#### 198 died waiting for a kidney at one New York hospital
+
+![Bars: why 2,040 names came off the kidney waiting list of Montefiore in the Bronx, January 2021 to January 2026. 927 got a transplant from a donor who had died, 231 were too sick, 198 died.](figures/198_died_on_the_kidney_list_of_one_new_york_hospital/CARD.png)
+
+Why 2,040 names came off Montefiore's kidney waiting list from January 2021 to January 2026: 198 died, 231 got too sick for a transplant. The same hospital signed a contract to treat the patients that Abu Dhabi sends. Against it: no paper ties the two together.
+
+Folder: [figures/198_died_on_the_kidney_list_of_one_new_york_hospital/](figures/198_died_on_the_kidney_list_of_one_new_york_hospital/) · [LIMITS](figures/198_died_on_the_kidney_list_of_one_new_york_hospital/LIMITS.md)
+
 #### Abu Dhabi got its own transplant rate at a New York hospital
 
 ![On top, cut out of the House committee's letter: a former financial coordinator for transplants at Montefiore on patients who had been waiting their turn, "and then someone from Kuwait would come and jump the line". Panel 1, the contract's price list: a hospital stay is paid at 400% of Medicare's rate; organ acquisition and implant costs at 50% of what Montefiore bills. Panel 2: the national transplant network prohibits contracts with foreign agencies or governments for the transplant of non-U.S. residents. Panel 3, bars: why 2,040 names came off Montefiore's kidney list, January 2021 to January 2026; 198 had died, 231 were too sick, 927 got an organ from a donor who had died. The foot: the contract covers all care; the report names no American who lost an organ through it; no paper links the 198 to the contract; Montefiore says that a federal review found no violations.](figures/abu_dhabi_got_its_own_transplant_rate_at_a_new_york_hospital/CARD.png)

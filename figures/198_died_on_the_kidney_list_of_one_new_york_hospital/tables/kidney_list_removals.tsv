@@ -1,0 +1,9 @@
+why the name came off	names	column at HRSA	from	to	address
+Got a transplant from a donor who had died	927	received_deceased_donor_transplant	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Other reasons	434	other_reasons	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Too sick for a transplant	231	too_sick_for_transplant	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Died	198	died	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Got a transplant from a living donor	142	received_living_donor_transplant	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Got a transplant at another hospital	50	received_transplant_elsewhere	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Moved to another hospital’s list	34	transferred_to_another_center	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
+Got better without a transplant	24	recovered_without_transplant	2021-01-01	2026-01-31	https://data.hrsa.gov/DataDownload/DD_Files/Organ_Donation_and_Transplantation_Data.xlsx
