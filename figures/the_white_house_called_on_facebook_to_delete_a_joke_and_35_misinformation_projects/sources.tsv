@@ -1,0 +1,50 @@
+paper	address	file	day	sha256
+House Judiciary Committee, staff report of May 1, 2024	https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/Biden-WH-Censorship-Report-final.pdf	hjc_wh_report.pdf	2024-05-01	3f36441efb89d83a833842abf0efe60692e454fdef8c0ba57a1d22b7ed398929
+Homeland Security's inspector general, OIG-22-58	https://www.oig.dhs.gov/sites/default/files/assets/2022-08/OIG-22-58-Aug22.pdf	dhs_oig_22_58.pdf	2022-08-10	01ce60e061196cd164f40a99e308a5c06bb599a3c493cb4da5981db4d7bf74dd
+Supreme Court, Murthy v. Missouri	https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf	murthy_scotus.pdf	2024-06-26	f0e945c048e2b62d8940829cf40f1e3a88237a6eaae58a06000380d9e00c6754
+Missouri v. Biden, consent decree	https://ago.mo.gov/wp-content/uploads/Ex-A-Fully-Executed-Consent-Decree.pdf	consent_decree_2026.pdf	2026-03-23	c2b0749f4a05613f74869a0893e69ac14dd11cf769256d02e54e8d13632befa7
+National Science Foundation, award 2137530	https://api.nsf.gov/services/v1/awards/2137530.json	nsf_2137530.json	2026-12-31	539745335848b837ec7a9fded19526eb9fd5c564fb9e79459141c3d085024d36
+USAspending, award 1520689	https://api.usaspending.gov/api/v2/awards/ASST_NON_1520689_049/	awards/1520689.json	2026-12-31	f53daef271e17c831809ab707b703cf86b71d25a008f76cab16ae276dceb051b
+USAspending, award R21CA237483	https://api.usaspending.gov/api/v2/awards/ASST_NON_R21CA237483_075/	awards/R21CA237483.json	2026-12-31	78254e8a6726841da2919829cac2f71713d15aa554325c93cc32b3d55f60f139
+USAspending, award 2127545	https://api.usaspending.gov/api/v2/awards/ASST_NON_2127545_049/	awards/2127545.json	2026-12-31	37d1cebe7709ed89a3c47d5a11dc991ac0a51c740daf6b51a405668016d61552
+USAspending, award 2052335	https://api.usaspending.gov/api/v2/awards/ASST_NON_2052335_049/	awards/2052335.json	2026-12-31	fc8b6ab641107c4895df1ed1f5104b1779b4029c2d03ffea1768def7071d25a1
+USAspending, award 2123618	https://api.usaspending.gov/api/v2/awards/ASST_NON_2123618_049/	awards/2123618.json	2026-12-31	ed155355b24b098c1805fe8eda948f5d9d75204a28d4b9da729b45d8f5ea8575
+USAspending, award 2123635	https://api.usaspending.gov/api/v2/awards/ASST_NON_2123635_049/	awards/2123635.json	2026-12-31	981ab3234e97ac2cc8d359449be7ea94490ac81917b5e48badb68c917ba7a10f
+USAspending, award LG-250050-OLS-21	https://api.usaspending.gov/api/v2/awards/ASST_NON_LG-250050-OLS-21_474/	awards/LG-250050-OLS-21.json	2026-12-31	80eeccb6a85a2e017df949120bc068a1c460e2b1039a80f8c4b03ee606349ba3
+USAspending, award 49100421C0035	https://api.usaspending.gov/api/v2/awards/CONT_AWD_49100421C0035_4900_-NONE-_-NONE-/	awards/49100421C0035.json	2026-12-31	a57869ab2bda2b6d0c8ba3093de666b08f322754fea6d3a7f437c826c79e1e7d
+USAspending, award 2137530	https://api.usaspending.gov/api/v2/awards/ASST_NON_2137530_049/	awards/2137530.json	2026-12-31	9bbf97c8fe5f84e189ddbaec60b262852e16fd203aebfe6b6ff3ccd90fac9292
+USAspending, award 2137567	https://api.usaspending.gov/api/v2/awards/ASST_NON_2137567_049/	awards/2137567.json	2026-12-31	9d44362ac5c14a39550a070cc8914450274e230cecd8c178e0caf74aba578256
+USAspending, award 2137724	https://api.usaspending.gov/api/v2/awards/ASST_NON_2137724_049/	awards/2137724.json	2026-12-31	b14b94f56f455c16f62b61131e930214f3eea5d5a8e804d08f8dd919bc12df9a
+USAspending, award R37CA259210	https://api.usaspending.gov/api/v2/awards/ASST_NON_R37CA259210_075/	awards/R37CA259210.json	2026-12-31	1ba2b62e15041871f594c9ab6b311e99410418d046f40c93a2c2151d9df215e2
+USAspending, award 2223343	https://api.usaspending.gov/api/v2/awards/ASST_NON_2223343_049/	awards/2223343.json	2026-12-31	1ddc4d4d6b47030387036e4fe0b98cb485dbe7d82190ca0b01b5ce879e9f4680
+USAspending, award 2309846	https://api.usaspending.gov/api/v2/awards/ASST_NON_2309846_049/	awards/2309846.json	2026-12-31	83af0d5bbc9a3e4ba307882f9773ce2df4c4f474cd9e6d07818a395cb56b1964
+USAspending, award 2148920	https://api.usaspending.gov/api/v2/awards/ASST_NON_2148920_049/	awards/2148920.json	2026-12-31	93756a57c46dd35d936a3318c6c1c7601db6cf05e49f665d7d3b072e698d5d97
+USAspending, award 2210137	https://api.usaspending.gov/api/v2/awards/ASST_NON_2210137_049/	awards/2210137.json	2026-12-31	5079da00476c2510468964bc727644a5ceedaa5369942fef412ea1d9e3333f3f
+USAspending, award LG-252291-OLS-22	https://api.usaspending.gov/api/v2/awards/ASST_NON_LG-252291-OLS-22_474/	awards/LG-252291-OLS-22.json	2026-12-31	8f2c38f84506c06ae01776bdd312244973c3a754c1d498f9068bba8620a82b6f
+USAspending, award 2219604	https://api.usaspending.gov/api/v2/awards/ASST_NON_2219604_049/	awards/2219604.json	2026-12-31	59db9c7017db8b96bae1e8a3720519c2476946fb384341ee35b81a8cfcc1172c
+USAspending, award U01FD007776	https://api.usaspending.gov/api/v2/awards/ASST_NON_U01FD007776_075/	awards/U01FD007776.json	2026-12-31	886bbad4cee5bf7930a030d403e45179843205ac567208729127ca7127b08df9
+USAspending, award R01MD018340	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018340_075/	awards/R01MD018340.json	2026-12-31	d4bf8e925c22b162adad0017785fdb753653e92d729f9798fdfe8ea2f04ee9a1
+USAspending, award R01MD018343	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018343_075/	awards/R01MD018343.json	2026-12-31	591bead0184a842927a98434fc3d45bcbdda5a6c2bce80653296a2c6a0bf79b1
+USAspending, award R01MD018543	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018543_075/	awards/R01MD018543.json	2026-12-31	91f7f3a0102e70031228ab970c2bc1d39b98aab7e75492aeeb3a6154de7c5403
+USAspending, award 2230616	https://api.usaspending.gov/api/v2/awards/ASST_NON_2230616_049/	awards/2230616.json	2026-12-31	7e946025eb08b2f4be1bd176d312b5c024c421f46119b88a43447c9c827a478c
+USAspending, award R01CA278997	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01CA278997_075/	awards/R01CA278997.json	2026-12-31	75bbf63be9c587c12c44f7a21e0ac1bd3345f0b9fd49c6be40e77d11bd6a0b53
+USAspending, award U01FD007886	https://api.usaspending.gov/api/v2/awards/ASST_NON_U01FD007886_075/	awards/U01FD007886.json	2026-12-31	0f666ef6e640c57184eddd8f47f0b8c9125b296690d40691e2a289d73757f747
+USAspending, award 2309906	https://api.usaspending.gov/api/v2/awards/ASST_NON_2309906_049/	awards/2309906.json	2026-12-31	390ed35e8e8f34d686b9503588feae0ffcb8b4ad763f229789dc7fa75dde7c29
+USAspending, award R21DA056725	https://api.usaspending.gov/api/v2/awards/ASST_NON_R21DA056725_075/	awards/R21DA056725.json	2026-12-31	7b773eb01808571f8fb2356846d299c54a13bb297fddc06f853e10564ea7ae08
+USAspending, award R01MD018730	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018730_075/	awards/R01MD018730.json	2026-12-31	7605beda6f6e1de1acb2b14dd0a6fae257cbf5cf0f5a17ee23ae22540853b958
+USAspending, award R01MD018727	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018727_075/	awards/R01MD018727.json	2026-12-31	35559d52613c3fdf10ee8769109cff3f8b1b4bcc4b255d1a0fe27d6fedf81a45
+USAspending, award R01MD018728	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD018728_075/	awards/R01MD018728.json	2026-12-31	c497886c957f6cb79bcb1a0ef8cc730a322d8efad9aa4dd6deb0e7426092f117
+USAspending, award RE-254914-OLS-23	https://api.usaspending.gov/api/v2/awards/ASST_NON_RE-254914-OLS-23_474/	awards/RE-254914-OLS-23.json	2026-12-31	b88fc49c6ece27808028284cc86a3053d15f455254e792f74a3082ac530e09c1
+USAspending, award LG-255047-OLS-23	https://api.usaspending.gov/api/v2/awards/ASST_NON_LG-255047-OLS-23_474/	awards/LG-255047-OLS-23.json	2026-12-31	16e34a49b7c5fd823a5ec6be087f1877910d91541bda2fd678cc429d27c0fd9c
+USAspending, award R01AG083464	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01AG083464_075/	awards/R01AG083464.json	2026-12-31	d2d985e6de7e0b3f0ce545deca7ecd8a901377883472d5b3a27bfa3718a55dea
+USAspending, award K22CA288932	https://api.usaspending.gov/api/v2/awards/ASST_NON_K22CA288932_075/	awards/K22CA288932.json	2026-12-31	483377308680cfa132f40783b5a4a809353198cb119c911b92257f09a685f2ed
+USAspending, award R01MD019765	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD019765_075/	awards/R01MD019765.json	2026-12-31	df89fd8c7309e9405fdbdaec2f9c57c96c173aa89b5f4e4695e4848a51e0a382
+USAspending, award R01MD020109	https://api.usaspending.gov/api/v2/awards/ASST_NON_R01MD020109_075/	awards/R01MD020109.json	2026-12-31	a336a1ddc9c13e3c84e2fc59ce43a1dc4ce9c25271a23476c4e9028813ddade2
+USAspending, award 2444914	https://api.usaspending.gov/api/v2/awards/ASST_NON_2444914_049/	awards/2444914.json	2026-12-31	9152726ee4e39a8350b2bf5a69a163bcfba56fe523443745f3bec8e86189e8d5
+USAspending, award 70RCSA21FR0000081	https://api.usaspending.gov/api/v2/awards/CONT_AWD_70RCSA21FR0000081_7001_47QRAD20D1113_4732/	awards/70RCSA21FR0000081.json	2026-12-31	7259f4183201fa5cb703afa29492e6237695cd9edda721a039fe468400ad9817
+USAspending, award 75N93022C00047	https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N93022C00047_7529_-NONE-_-NONE-/	awards/75N93022C00047.json	2026-12-31	eda91b8e152cee3342ec14c6a8e6b3382b1cb212cb7929e052a2f4acd9aae62f
+USAspending, award 75N93022C00048	https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N93022C00048_7529_-NONE-_-NONE-/	awards/75N93022C00048.json	2026-12-31	7517286a365fea0bfb4e90a0c69ae4f66a294a4f54bc2702a4a6db94ff2d39c0
+USAspending, award 75N93022C00049	https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N93022C00049_7529_-NONE-_-NONE-/	awards/75N93022C00049.json	2026-12-31	e35dbc8893a19f92ba773f418992df13896ec66e99ee8ca802fa222989890873
+USAspending, award 75N93022C00050	https://api.usaspending.gov/api/v2/awards/CONT_AWD_75N93022C00050_7529_-NONE-_-NONE-/	awards/75N93022C00050.json	2026-12-31	7854e6e21c8e6a9f314aa1da5186d2729a1f3467274bd694d319d6584ef17e96
+USAspending, award 70FB8023F00000120	https://api.usaspending.gov/api/v2/awards/CONT_AWD_70FB8023F00000120_7022_70FB8021A00000001_7022/	awards/70FB8023F00000120.json	2026-12-31	e02fcd4563c7f8581b400c013fc0893e1cff06d405742d5adbb9125778d346b6
+USAspending, award 70FA4025P00000001	https://api.usaspending.gov/api/v2/awards/CONT_AWD_70FA4025P00000001_7022_-NONE-_-NONE-/	awards/70FA4025P00000001.json	2026-12-31	7f1250d8ff62cad4ed0458783cfa0f4690b994679061b07d07b501d36745acb9

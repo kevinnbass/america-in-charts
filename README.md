@@ -648,6 +648,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Biden's White House called on Facebook to delete a joke, Facebook wrote
+
+![Facebook's e-mail of April 28, 2021: the White House "called on us to delete the meme", and it "shouldn't be removed as it's humorous/satirical and arguably true". Below, 35 squares for 35 federal projects on misinformation among Americans by the quarter they began: 2 before January 20, 2021, 33 after.](figures/the_white_house_called_on_facebook_to_delete_a_joke_and_35_misinformation_projects/CARD.png)
+
+Facebook's own e-mail of April 28, 2021 says that the White House called on it to delete a joke about the vaccine. Beside it at least 35 federal projects on misinformation among Americans, 33 begun under Biden. Against it: none of the 35 says that it deletes a post, most study or teach, and in 2024 the Supreme Court threw out the order against the government because nobody had shown the right to ask for it.
+
+Folder: [figures/the_white_house_called_on_facebook_to_delete_a_joke_and_35_misinformation_projects/](figures/the_white_house_called_on_facebook_to_delete_a_joke_and_35_misinformation_projects/) · [LIMITS](figures/the_white_house_called_on_facebook_to_delete_a_joke_and_35_misinformation_projects/LIMITS.md)
+
 #### 81 programs and gifts to change conservatives' minds, from 50 payers
 
 ![81 squares, one for each program or gift: 7 from governments, 23 from foundations, groups and companies, 51 gifts on donors' tax returns, with one quotation for each.](figures/81_programs_and_gifts_to_change_conservatives_minds/CARD.png)
