@@ -8,6 +8,14 @@
 
 A match is not proof of intent. Blacklight: "We don't know how these numbers came to be in each paper, and we make no claims about intent. Some may be placeholders that were never replaced, or simulations whose description was left out."
 
+## 350 scores in the University of California Alzheimer's study match a computer's random numbers
+
+![Three panels. In red, 25 published scores of the study. Below, in black, 25 random numbers in a row from the computer: the same rises and falls. At the bottom, all 350 scores as red dots on the computer's black line.](CARD_2.png)
+
+[This card in words](ALT_2.txt) · [the 350 scores beside the generator's numbers](tables/the_350_scores.tsv) · [390 px](CARD_2_390.png) · [1000 px](CARD_2_1000.png)
+
+The red line is the study: 25 scores from the data of its Figure 4a, as Blacklight prints them. The black line is the computer: 25 numbers in a row from the random number generator of NumPy, a toolkit for the programming language Python, started from seed 42. The scores say how much each of 7 traits, such as age, counts in the study's AI model; they are not patients' test results. The bottom panel compares all 350, in 14 groups of 25 (7 traits, 2 models). The 14 averages and 2 spreads are fitted to the scores, and the averages make the two deep dips. Within the groups, all 336 rises and falls are the generator's. A match does not show how the numbers got into the paper.
+
 ## The 500 papers by journal
 
 | Journal | Papers |
@@ -37,7 +45,9 @@ A random number generator in a computer isn't truly random. Started from the sam
 
 ## The Alzheimer's study
 
-The card names one study: "Predicting categorical and continuous Alzheimer's disease outcomes from a single MRI scan" ([Nature Aging, 2026](https://doi.org/10.1038/s43587-026-01121-2)). Blacklight's entry is about its Figure 4a, which shows how much each of seven features, such as age, matters to two prediction models over 25 runs each. A common generator "reproduces all 350 importance values". These are scores of the models. They are not measurements of patients.
+The first card names one study and the second shows its scores: "Predicting categorical and continuous Alzheimer's disease outcomes from a single MRI scan" ([Nature Aging, 2026](https://doi.org/10.1038/s43587-026-01121-2)). Blacklight's entry is about its Figure 4a, which shows how much each of seven features, such as age, matters to two prediction models over 25 runs each. A common generator "reproduces all 350 importance values". These are scores of the models. They are not measurements of patients.
+
+In the [table of the 350 scores](tables/the_350_scores.tsv), each score is the fitted average × (1 + fitted spread × the generator's number). "Place" is the number's place in the generator's sequence, counted from 0. The 25 scores in the upper panels are places 6275 to 6299, the first group of the model that Blacklight's page calls UNet.
 
 ## What speaks against a big reading
 
@@ -51,6 +61,8 @@ The card names one study: "Predicting categorical and continuous Alzheimer's dis
 
 - Blacklight, ["Hundreds of papers report randomly generated numbers as data"](https://blacklight.science/posts/papers-report-rng-data/), December 10, 2026, last change December 18, 2026. Saved December 31, 2026.
 - Blacklight, [the list as a CSV file](https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv), with a summary of each match. Saved December 31, 2026.
+- Blacklight, [its page on the Alzheimer's study](https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13190282/), with the 350 scores and the formula. Saved December 31, 2026.
+- The Alzheimer's study, Nature Aging, May 18, 2026, [full text at Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13190282/fullTextXML). Saved December 31, 2026.
 
 [Addresses and file hashes](sources.tsv).
 
@@ -59,7 +71,8 @@ The card names one study: "Predicting categorical and continuous Alzheimer's dis
 ```sh
 python3 -IB build/count.py
 python3 -IB build/draw.py OUT.png
+python3 -IB build/draw_2.py OUT_2.png
 sha256sum -c MANIFEST.sha256
 ```
 
-It needs Python 3.11 or later and [Pillow](build/requirements.txt). The first line counts the table of 500 papers again, holds this page against it and draws the card again; success ends with `count: PASS`. To hold the tables against Blacklight itself, save its page as `papers-report-rng-data.html` and its CSV as `seeded_in_paper.csv` in one folder and add `--papers FOLDER`. If Blacklight has changed its list since December 31, 2026, that step stops and says so.
+It needs Python 3.11 or later and [Pillow and NumPy](build/requirements.txt). The first line counts the table of 500 papers again, runs the generator again for the 350 scores, holds this page against both and draws the two cards again; success ends with `count: PASS`. To hold the tables against Blacklight itself, save its page as `papers-report-rng-data.html`, its CSV as `seeded_in_paper.csv`, its page on the Alzheimer's study as `PMC13190282.html` and the study's full text as `PMC13190282.xml` in one folder and add `--papers FOLDER`. If Blacklight has changed its list since December 31, 2026, that step stops and says so.

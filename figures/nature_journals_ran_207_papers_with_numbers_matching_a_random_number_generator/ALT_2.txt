@@ -1,0 +1,7 @@
+350 scores in the Alzheimer’s study match a computer’s random numbers.
+The scores say how much each of 7 traits, such as age, counts in the study’s AI model. They are not patients’ test results.
+THE STUDY: 25 published scores (red line): 0.182, 0.205, 0.174, 0.145, 0.181, 0.182, 0.185, 0.206, 0.208, 0.162, 0.162, 0.149, 0.199, 0.221, 0.170, 0.172, 0.221, 0.194, 0.192, 0.145, 0.199, 0.153, 0.147, 0.169, 0.162.
+THE COMPUTER: 25 random numbers in a row (black line, the same rises and falls): 0.08, 0.91, −0.18, −1.21, 0.06, 0.11, 0.19, 0.92, 1.02, −0.59, −0.62, −1.04, 0.70, 1.45, −0.32, −0.24, 1.47, 0.51, 0.44, −1.19, 0.68, −0.93, −1.13, −0.35, −0.59.
+ALL 350: red dots the study, black line the computer. The dots lie on the line.
+The 14 averages (7 traits, 2 models), which make the two deep dips, and 2 spreads are fitted to the scores. Within each group of 25, every rise and fall is the generator’s (NumPy, seed 42). A match does not show how the numbers got into the paper.
+Source: Nature Aging, May 2026, data of Figure 4a, as printed by Blacklight.

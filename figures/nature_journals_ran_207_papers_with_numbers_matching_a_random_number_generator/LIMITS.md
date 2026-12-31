@@ -10,6 +10,12 @@
 
 **That the main result of a paper is wrong.** A match can concern one panel of one figure. In the Alzheimer's study it concerns 350 scores of how much each feature matters to the prediction models, not the patients' scans or test scores.
 
+**That everything on the second card is the generator's.** The 14 averages, one for each trait in each model, and the 2 spreads, 18 percent of the average in one model and 16 percent in the other, are fitted to the scores. Blacklight calls its formula "Partly fitted." The height of each group of 25 comes from its average. The rises and falls within the group come from the generator.
+
+**What the study says of these scores.** It describes them as the decrease in R2, a measure of how well the model predicts, when one trait is resampled: "with different resampling of one scalar feature each time, for 25 iterations". It adds: "The permutation part was done in Python using Numpy's resampling methods." The second card shows the match and doesn't explain it.
+
+**The study's own data file.** The 350 scores are copied from Blacklight's page, which names the file: "43587_2026_1121_MOESM7_ESM.xlsx".
+
 **That all 500 stand as first described.** [Eight rows carry a note](tables/the_8_notes.tsv):
 
 - Nature Communications, 2026: placeholder values were left in the data file, but "these values were not plotted or analyzed in the paper, contrary to our initial statement. Blacklight regrets the error."
@@ -23,6 +29,6 @@ All eight are still on Blacklight's list and are counted here.
 
 **All journals of one publisher.** "Nature journals" means the 14 with the word Nature in their name. Communications Biology (14 papers) and Scientific Reports (12) have the same DOI prefix as Nature, 10.1038, but not the name, so they stand in gray.
 
-**An independent test of each match.** The matches are Blacklight's work. This page counts its list, in two ways: from the CSV file and from the list inside the web page. Both give the same number for every journal.
+**An independent test of each match.** The matches are Blacklight's work. This page counts its list, in two ways: from the CSV file and from the list inside the web page. Both give the same number for every journal. For one paper, the Alzheimer's study, it also runs the generator again: all 350 scores come out with seed 42, and none with seed 41 or 43.
 
 **A later state.** The list is the one last changed on December 18, 2026, as saved on December 31, 2026.

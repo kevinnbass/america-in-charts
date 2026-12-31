@@ -2,5 +2,8 @@ paper	address	file	day saved	sha256
 Table, the papers by journal	tables/papers_by_journal.tsv	tables/papers_by_journal.tsv	2026-12-31	60d3850e8ef84dc03551d3f9ce8dd893307f0187e6a534d93d2719ff9363d77c
 Table, the 500 papers	tables/the_500_papers.tsv	tables/the_500_papers.tsv	2026-12-31	bc7be316463b9a0d62a7c3253dd6bb79c548cdbd9e64b42dc143db8f06d0866b
 Table, the 8 notes	tables/the_8_notes.tsv	tables/the_8_notes.tsv	2026-12-31	db632f92be3d94075c63770ed7b04a8a7f346ecf9117644b13e0d4d162b42c6d
+Table, the 350 scores of the Alzheimer's study beside the generator's numbers	tables/the_350_scores.tsv	tables/the_350_scores.tsv	2026-12-31	f91f83b4ffb407cfb487a1326cfdd971bf791f3a4830231201ce0a6d698ba4cd
 Blacklight, "Hundreds of papers report randomly generated numbers as data", Dec. 10, 2026, last change Dec. 18, 2026	https://blacklight.science/posts/papers-report-rng-data/	papers-report-rng-data.html	2026-12-31	46b0bdfd2b336e9b557468893db1694f3353e6e9cc43f45fb86d935f6ad1314f
 Blacklight's list as a CSV, 500 rows	https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv	seeded_in_paper.csv	2026-12-31	5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d
+Blacklight, page on the Alzheimer's study, with the 350 scores and the formula	https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13190282/	PMC13190282.html	2026-12-31	26c99930768135416a8755d328eadf113fe171e8444a6350849fbe535d638c58
+The Alzheimer's study, Nature Aging, May 18, 2026, full text at Europe PMC	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13190282/fullTextXML	PMC13190282.xml	2026-12-31	9bd9236e91dafc0f0f77b8c9ac5ffd32982afb3396f4ed1eb296a415b0f78ffb
