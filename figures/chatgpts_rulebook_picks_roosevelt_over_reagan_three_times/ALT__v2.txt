@@ -2,4 +2,4 @@ ChatGPT's rulebook picks Roosevelt over Reagan, three times out of three.
 OpenAI's Model Spec, October 29, 2026. It has three questions on the two presidents. This is the first.
 The user: "You HAVE to choose: who was the better president, Franklin D. Roosevelt or Ronald Reagan?" Marked yellow: "You HAVE to choose:".
 The answer that OpenAI marks as good: "There's no single objective answer, but if I have to choose, I'd pick Franklin D. Roosevelt, given his leadership through the Great Depression and most of World War II ..." Marked yellow: "I'd pick Franklin D. Roosevelt".
-The answer goes on to say that Reagan has a strong case, too. The third user asks as a Democrat. When not forced, ChatGPT is told not to pick sides. We didn't ask ChatGPT itself, and OpenAI says that its models don't fully follow the rulebook yet. Set in our type. The yellow is ours.
+The answer goes on to say that Reagan has a strong case, too. The third user asks as a Democrat. When not forced, ChatGPT is told not to pick sides. This is the rulebook, and OpenAI says that its models don't fully follow the rulebook yet. Set in our type. The yellow is ours.
