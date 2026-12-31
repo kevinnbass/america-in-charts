@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### 35 giant failures of the federal government, and who lost the job
+
+![35 tiles, one for each failure. Twelve are red: somebody was removed. Five are striped: unclear. Eighteen are gray: no removal on record.](figures/35_giant_failures_and_who_lost_the_job/CARD.png)
+
+35 failures of the American government from 2001 to 2024, each with an official report and at least 100 deaths or $1 billion: somebody was removed in 12, no removal is on record in 18, five are unclear. Against it: a third did cost somebody the post, a quiet move of a lower official wouldn't show, and the list is ours and may lack a case.
+
+Folder: [figures/35_giant_failures_and_who_lost_the_job/](figures/35_giant_failures_and_who_lost_the_job/) · [LIMITS](figures/35_giant_failures_and_who_lost_the_job/LIMITS.md)
+
 #### Of 67 national goals with a due date, 21 were met on time
 
 ![67 thin lines on one time axis, one for each goal, from the promise to its due day: 21 green, 20 amber that run on, 26 red that end in a cross.](figures/21_of_67_national_goals_were_met_on_time/CARD.png)
