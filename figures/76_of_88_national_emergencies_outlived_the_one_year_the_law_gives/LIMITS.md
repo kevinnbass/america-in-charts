@@ -1,0 +1,19 @@
+# What speaks against it
+
+- **A renewal is a public decision.** Each one is a notice in the Federal Register. No emergency on this list went on because somebody forgot it.
+- **Most of these emergencies are sanctions** on foreign governments, groups and people: frozen property and banned trade. "Still on" doesn't mean that the country is under emergency rule.
+- **The date limits the declaration, not the danger.** An emergency can go on because the reason for it goes on.
+- **12 of the 88 ended within their year.** Three of them were replaced by a newer emergency on the same subject: the export control order of June 1994 and the weapons orders of September 1993 and September 1994. The other nine were stopped or not renewed.
+- **Some of the 29 were replaced by a newer emergency too,** such as the chemical weapons order of 1990 by the one on weapons of mass destruction of 1994.
+- **The emergency of April 17, 1980 on Iran** is the hard case. The register says that it "does not appear to have ever been terminated or continued". By the law it then ended on its anniversary, so it stands with the 12 that ended in time. The register uses like words for swine flu, the first power grid order, critical minerals and bulk personal data, and they are counted the same way. A [report to Congress](https://www.everycrsreport.com/reports/98-505.html) also lists it as no longer in effect, because there was no notice of continuation. Without this one it's 76 of 87.
+- **Hong Kong and Ethiopia** have no renewal in the register for 2026. They are counted as ended on their anniversaries in July and September 2026.
+- **The Iran emergency of March 1995 lapsed for two months in 2018** by the register's own note, because a notice came too early. It counts as still on.
+- **The state is that of December 3, 2026.** Then the register counted 51 emergencies in effect: these 47, three in their first year, and the changed cyber order.
+- **The register is a research center's,** not the government's. The newest renewal of each of the 47 stands in the Federal Register too: [the notice for each](tables/renewal_notices.tsv). Five of them share one notice.
+- **Only emergencies under the law of 1976 are counted.** The older ones, among them those of 1933, 1950, 1970 and 1971, had no end date of one year. Congress ended the powers under those four with the same law, so the one emergency that it has stopped since then is one of these 88.
+- **The hurricanes of 1992.** A [proclamation](https://www.everycrsreport.com/reports/RL33276.html) then suspended a wage law in the damaged areas. The register has the like order of 2005 for Hurricane Katrina, but not this one. With it the 88 would be 89.
+- **The gasoline tax isn't unchanged.** Congress dropped the end date openly in 1941, raised the rate many times and since 1956 has used it mainly for roads. Today 2.86 cents of it go to buses and trains. Most of today's rate has a last day again: after September 30, 2028 the law sets it at 4.3 cents.
+- **The Patriot Act:** Congress voted on the 16 sections again, more than once, and changed some of them. The two that ended in 2020 had also lapsed for a day in June 2015. They still apply to older investigations.
+- **End dates can work.** The [ban on assault weapons](https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg1796.pdf) was to be repealed "10 years after that date" and [expired on September 13, 2004](https://www.everycrsreport.com/reports/RL32585.html). The bank rescue fund's power to buy ended in October 2010.
+- **The hand-picked list has 18 measures that ended in time,** and only 4 of them are printed, since the table takes only rows with both dates in a law, a government paper or a professional body's report. So the printed rows lean toward the claim. The fuller count is 41 of 59.
+- **"Nothing lasts like something temporary" is an opinion.** The numbers are for these lists, not for every temporary law.

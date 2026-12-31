@@ -178,6 +178,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Big companies backed at least 13 federal laws on their own trade
+
+![21 asks as marks on a time line from 1903 to 2023: 14 filled, 7 open, and an open mark for AI now. Beside them the words of a federal railroad commissioner of 1905](figures/big_companies_backed_at_least_13_federal_laws_on_their_own_trade/CARD.png)
+
+At least 13 federal laws since 1903 were asked for or backed, whole or in part, by leaders of the very trade they regulate: railroads, banks, truckers, cigarettes, toys. All 21 asks stand here with their papers, also the seven that became no law. Against it: laws are easier to trace than failed bills, so this is no success rate, about half of the askers are associations, and the number of companies held or grew in 8 of 11 trades.
+
+Folder: [figures/big_companies_backed_at_least_13_federal_laws_on_their_own_trade/](figures/big_companies_backed_at_least_13_federal_laws_on_their_own_trade/) · [LIMITS](figures/big_companies_backed_at_least_13_federal_laws_on_their_own_trade/LIMITS.md)
+
+#### 76 of 88 national emergencies outlived the one year that the law gives them
+
+![88 lines on one time axis, one for each national emergency: the first year gray, everything after it red. 47 red lines run to the right edge.](figures/76_of_88_national_emergencies_outlived_the_one_year_the_law_gives/CARD.png)
+
+By law a national emergency is over after one year unless it's renewed. 88 were declared more than a year ago: 76 outlived that year, and 47 are still on. A one-cent gasoline tax that was to stop after June 30, 1933 is 18.4 cents now. Against it: twelve emergencies and the assault weapons ban did end in time, most of the others are sanctions renewed in public each year, and the gasoline tax pays for roads.
+
+Folder: [figures/76_of_88_national_emergencies_outlived_the_one_year_the_law_gives/](figures/76_of_88_national_emergencies_outlived_the_one_year_the_law_gives/) · [LIMITS](figures/76_of_88_national_emergencies_outlived_the_one_year_the_law_gives/LIMITS.md)
+
 #### By 2008, 34 of 44 Pentagon price tags had gone up
 
 ![44 bars, one for each weapons program, sorted by how far its price had moved: 34 red bars to the right, together $196 billion, and 10 gray bars to the left, together $11 billion.](figures/of_44_pentagon_price_tags_34_went_up_and_10_came_down/CARD.png)
