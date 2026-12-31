@@ -1,0 +1,11 @@
+# Limits
+- **What is counted.** Any use of marijuana in the past month, by the person's own answer. One time counts like thirty. In 2025 3.6% of those 65 and older and 1.9% of those 12 to 17 used it on 20 days or more.
+- **Who is asked.** The 2025 survey asked U.S. civilians aged 12 and older living outside institutions. "65+" in the title means 65 and older.
+- **Few older users in the early years.** Three to six people 65 and older said yes in each survey from 2002 to 2008, among them three in 2002. The 0.4% of 2002 could be 0.1% to 1.4%. In every year to 2012 the share was under 1%.
+- **The way of asking changed.** Web answers came in during 2020, beside interviews in person. The 2020 number rests on the first and the last quarter. So a step between 2019 and 2021 can come from the method. The older group first leads in 2023, after that change, inside the years with the new method.
+- **Size of the lead.** 0.9 points in 2023, 1.0 in 2024 and 2.0 in 2025. The gap was 1.5, 1.8 and 3.7 standard errors. That assumes zero covariance between the groups.
+- **Public file and full file.** The yearly numbers come from the public file, a sample of the full one. The full file is open for pairs of years: `tables/4_same_count_in_the_full_file_two_years_each.tsv`. For the same pairs of years the two agree within 0.1 points from 2021 to 2024, and within 0.4 points before.
+- **Same generation.** In 2010 3.6% of people 50 to 64 had used it in the past month (standard error 0.36). They were 65 to 79 in 2025. The 7.1% of 2025 also covers people 80 and older. The method changed in between. The comparison cannot show that the same people doubled their use.
+- **High school seniors** are asked in school. Those who dropped out aren't in it. The numbers for 2025 and 2026 come from a news report on the survey, 2026 as a whole percent. The table here has no past-month number for 2023 and 2024, so the low of 1992 is the low of 1975 to 2022. The share for the past twelve months was higher in both years than in 2026: 29.0%, 25.8% and 21%. The survey began in 1975, so the past-month peak of 1978 is the highest since then.
+- **Before 2002.** The official table tool starts with 2002, so both lines do.
+- **State by state.** The study ends in 2016. It compares states and doesn't prove a cause.

@@ -1,0 +1,1921 @@
+table	code	country	item	measure	year	value	marks
+coverage	AUS	Australia	public	percent	2005	100	E
+coverage	AUS	Australia	public	percent	2006	100	E
+coverage	AUS	Australia	public	percent	2007	100	E
+coverage	AUS	Australia	public	percent	2008	100	E
+coverage	AUS	Australia	public	percent	2009	100	E
+coverage	AUS	Australia	public	percent	2010	100	E
+coverage	AUS	Australia	public	percent	2011	100	E
+coverage	AUS	Australia	public	percent	2012	100	E
+coverage	AUS	Australia	public	percent	2013	100	E
+coverage	AUS	Australia	public	percent	2014	100	E
+coverage	AUS	Australia	public	percent	2015	100	E
+coverage	AUS	Australia	public	percent	2016	100	E
+coverage	AUS	Australia	public	percent	2017	100	E
+coverage	AUS	Australia	public	percent	2018	100	E
+coverage	AUS	Australia	public	percent	2019	100	E
+coverage	AUS	Australia	public	percent	2020	100	E
+coverage	AUS	Australia	public	percent	2021	100	E
+coverage	AUS	Australia	public	percent	2022	100	E
+coverage	AUS	Australia	public	percent	2023	100	E
+coverage	AUS	Australia	public	percent	2024	100	E
+coverage	AUS	Australia	public	percent	2025	100	E
+coverage	CAN	Canada	public	percent	2005	100	
+coverage	CAN	Canada	public	percent	2006	100	
+coverage	CAN	Canada	public	percent	2007	100	
+coverage	CAN	Canada	public	percent	2008	100	
+coverage	CAN	Canada	public	percent	2009	100	
+coverage	CAN	Canada	public	percent	2010	100	
+coverage	CAN	Canada	public	percent	2011	100	
+coverage	CAN	Canada	public	percent	2012	100	
+coverage	CAN	Canada	public	percent	2013	100	
+coverage	CAN	Canada	public	percent	2014	100	
+coverage	CAN	Canada	public	percent	2015	100	
+coverage	CAN	Canada	public	percent	2016	100	
+coverage	CAN	Canada	public	percent	2017	100	
+coverage	CAN	Canada	public	percent	2018	100	
+coverage	CAN	Canada	public	percent	2019	100	
+coverage	CAN	Canada	public	percent	2020	100	
+coverage	CAN	Canada	public	percent	2021	100	
+coverage	CAN	Canada	public	percent	2022	100	
+coverage	CAN	Canada	public	percent	2023	100	
+coverage	CAN	Canada	public	percent	2024	100	
+coverage	CAN	Canada	public	percent	2025	100	
+coverage	DNK	Denmark	public	percent	2005	100	
+coverage	DNK	Denmark	public	percent	2006	100	
+coverage	DNK	Denmark	public	percent	2007	100	
+coverage	DNK	Denmark	public	percent	2008	100	
+coverage	DNK	Denmark	public	percent	2009	100	
+coverage	DNK	Denmark	public	percent	2010	100	
+coverage	DNK	Denmark	public	percent	2011	100	
+coverage	DNK	Denmark	public	percent	2012	100	
+coverage	DNK	Denmark	public	percent	2013	100	
+coverage	DNK	Denmark	public	percent	2014	100	
+coverage	DNK	Denmark	public	percent	2015	100	
+coverage	DNK	Denmark	public	percent	2016	100	
+coverage	DNK	Denmark	public	percent	2017	100	
+coverage	DNK	Denmark	public	percent	2018	100	
+coverage	DNK	Denmark	public	percent	2019	100	
+coverage	DNK	Denmark	public	percent	2020	100	
+coverage	DNK	Denmark	public	percent	2021	100	
+coverage	DNK	Denmark	public	percent	2022	100	
+coverage	DNK	Denmark	public	percent	2023	100	
+coverage	DNK	Denmark	public	percent	2024	100	
+coverage	NOR	Norway	public	percent	2005	100	
+coverage	NOR	Norway	public	percent	2006	100	
+coverage	NOR	Norway	public	percent	2007	100	
+coverage	NOR	Norway	public	percent	2008	100	
+coverage	NOR	Norway	public	percent	2009	100	
+coverage	NOR	Norway	public	percent	2010	100	
+coverage	NOR	Norway	public	percent	2011	100	
+coverage	NOR	Norway	public	percent	2012	100	
+coverage	NOR	Norway	public	percent	2013	100	
+coverage	NOR	Norway	public	percent	2014	100	
+coverage	NOR	Norway	public	percent	2015	100	
+coverage	NOR	Norway	public	percent	2016	100	
+coverage	NOR	Norway	public	percent	2017	100	
+coverage	NOR	Norway	public	percent	2018	100	
+coverage	NOR	Norway	public	percent	2019	100	
+coverage	NOR	Norway	public	percent	2020	100	
+coverage	NOR	Norway	public	percent	2021	100	
+coverage	NOR	Norway	public	percent	2022	100	
+coverage	NOR	Norway	public	percent	2023	100	
+coverage	NOR	Norway	public	percent	2024	100	
+coverage	NOR	Norway	public	percent	2025	100	
+coverage	USA	United States	public	percent	2005	26.2	
+coverage	USA	United States	public	percent	2006	27.4	
+coverage	USA	United States	public	percent	2007	27.4	
+coverage	USA	United States	public	percent	2008	28.5	
+coverage	USA	United States	public	percent	2009	26.4	
+coverage	USA	United States	public	percent	2010	30.8	
+coverage	USA	United States	public	percent	2011	31.8	
+coverage	USA	United States	public	percent	2012	32.6	
+coverage	USA	United States	public	percent	2013	33	
+coverage	USA	United States	public	percent	2014	34.5	
+coverage	USA	United States	public	percent	2015	35.6	
+coverage	USA	United States	public	percent	2016	36.3	
+coverage	USA	United States	public	percent	2017	35.9	
+coverage	USA	United States	public	percent	2018	34	
+coverage	USA	United States	public	percent	2019	37.3	
+coverage	USA	United States	public	percent	2020	38.1	
+coverage	USA	United States	public	percent	2021	38.4	
+coverage	USA	United States	public	percent	2022	39.8	
+coverage	USA	United States	public	percent	2023	40.2	
+coverage	USA	United States	public	percent	2024	39.2	
+life	CAN	Canada	at_birth	years	2005	80.2	
+life	CAN	Canada	at_birth	years	2006	80.7	
+life	CAN	Canada	at_birth	years	2007	80.7	
+life	CAN	Canada	at_birth	years	2008	80.8	
+life	CAN	Canada	at_birth	years	2009	81.2	
+life	CAN	Canada	at_birth	years	2010	81.4	
+life	CAN	Canada	at_birth	years	2011	81.6	
+life	CAN	Canada	at_birth	years	2012	81.8	
+life	CAN	Canada	at_birth	years	2013	81.8	
+life	CAN	Canada	at_birth	years	2014	81.9	
+life	CAN	Canada	at_birth	years	2015	81.9	
+life	CAN	Canada	at_birth	years	2016	82	
+life	CAN	Canada	at_birth	years	2017	81.9	
+life	CAN	Canada	at_birth	years	2018	81.9	
+life	CAN	Canada	at_birth	years	2019	82.2	
+life	CAN	Canada	at_birth	years	2020	81.6	
+life	CAN	Canada	at_birth	years	2021	81.5	
+life	CAN	Canada	at_birth	years	2022	81.1	
+life	CAN	Canada	at_birth	years	2023	81.7	
+life	CAN	Canada	at_birth	years	2024	82.2	
+life	DNK	Denmark	at_birth	years	2005	78.3	
+life	DNK	Denmark	at_birth	years	2006	78.4	
+life	DNK	Denmark	at_birth	years	2007	78.4	
+life	DNK	Denmark	at_birth	years	2008	78.8	
+life	DNK	Denmark	at_birth	years	2009	79	
+life	DNK	Denmark	at_birth	years	2010	79.3	
+life	DNK	Denmark	at_birth	years	2011	79.9	
+life	DNK	Denmark	at_birth	years	2012	80.2	
+life	DNK	Denmark	at_birth	years	2013	80.4	
+life	DNK	Denmark	at_birth	years	2014	80.6	
+life	DNK	Denmark	at_birth	years	2015	80.7	
+life	DNK	Denmark	at_birth	years	2016	80.9	
+life	DNK	Denmark	at_birth	years	2017	81.1	
+life	DNK	Denmark	at_birth	years	2018	81	
+life	DNK	Denmark	at_birth	years	2019	81.4	
+life	DNK	Denmark	at_birth	years	2020	81.5	
+life	DNK	Denmark	at_birth	years	2021	81.4	
+life	DNK	Denmark	at_birth	years	2022	81.3	
+life	DNK	Denmark	at_birth	years	2023	81.7	
+life	DNK	Denmark	at_birth	years	2024	82	
+life	USA	United States	at_birth	years	2005	77.6	
+life	USA	United States	at_birth	years	2006	77.8	
+life	USA	United States	at_birth	years	2007	78.1	
+life	USA	United States	at_birth	years	2008	78.2	
+life	USA	United States	at_birth	years	2009	78.5	
+life	USA	United States	at_birth	years	2010	78.7	
+life	USA	United States	at_birth	years	2011	78.7	
+life	USA	United States	at_birth	years	2012	78.8	
+life	USA	United States	at_birth	years	2013	78.8	
+life	USA	United States	at_birth	years	2014	78.9	
+life	USA	United States	at_birth	years	2015	78.7	
+life	USA	United States	at_birth	years	2016	78.7	
+life	USA	United States	at_birth	years	2017	78.6	
+life	USA	United States	at_birth	years	2018	78.7	
+life	USA	United States	at_birth	years	2019	78.8	
+life	USA	United States	at_birth	years	2020	77	
+life	USA	United States	at_birth	years	2021	76.4	
+life	USA	United States	at_birth	years	2022	77.5	
+life	USA	United States	at_birth	years	2023	78.4	
+life	USA	United States	at_birth	years	2024	79	
+operations	AUS	Australia	CM8154	per_100000	2004	124.4	
+operations	AUS	Australia	CM8154	per_100000	2005	131.5	
+operations	AUS	Australia	CM8154	per_100000	2006	136.8	
+operations	AUS	Australia	CM8154	per_100000	2007	145.6	
+operations	AUS	Australia	CM8154	per_100000	2008	147.7	
+operations	AUS	Australia	CM8154	per_100000	2009	158.6	
+operations	AUS	Australia	CM8154	per_100000	2010	169.5	
+operations	AUS	Australia	CM8154	per_100000	2011	178	
+operations	AUS	Australia	CM8154	per_100000	2012	180.2	B
+operations	AUS	Australia	CM8154	per_100000	2013	191.1	
+operations	AUS	Australia	CM8154	per_100000	2014	197	
+operations	AUS	Australia	CM8154	per_100000	2015	207.7	
+operations	AUS	Australia	CM8154	per_100000	2016	212.4	
+operations	AUS	Australia	CM8154	per_100000	2017	211.7	
+operations	AUS	Australia	CM8154	per_100000	2018	210.8	
+operations	AUS	Australia	CM8154	per_100000	2019	203	
+operations	AUS	Australia	CM8154	per_100000	2020	251.6	
+operations	AUS	Australia	CM8154	per_100000	2021	214.7	
+operations	AUS	Australia	CM8154	per_100000	2022	263.7	
+operations	AUS	Australia	CM8154	per_100000	2023	272	
+operations	AUS	Australia	CM8154	per_100000	2024	259.1	
+operations	CAN	Canada	CM8154	per_100000	2006	136.1	
+operations	CAN	Canada	CM8154	per_100000	2007	138.7	
+operations	CAN	Canada	CM8154	per_100000	2008	143.2	
+operations	CAN	Canada	CM8154	per_100000	2009	145.3	
+operations	CAN	Canada	CM8154	per_100000	2010	149.7	
+operations	CAN	Canada	CM8154	per_100000	2011	160.5	
+operations	CAN	Canada	CM8154	per_100000	2012	166.6	
+operations	CAN	Canada	CM8154	per_100000	2013	170.9	
+operations	CAN	Canada	CM8154	per_100000	2014	172.6	
+operations	CAN	Canada	CM8154	per_100000	2015	178.6	
+operations	CAN	Canada	CM8154	per_100000	2016	184.9	
+operations	CAN	Canada	CM8154	per_100000	2017	191.6	
+operations	CAN	Canada	CM8154	per_100000	2018	201.9	
+operations	CAN	Canada	CM8154	per_100000	2019	198.2	
+operations	CAN	Canada	CM8154	per_100000	2020	144.4	
+operations	CAN	Canada	CM8154	per_100000	2021	151.9	
+operations	CAN	Canada	CM8154	per_100000	2022	202.4	
+operations	CAN	Canada	CM8154	per_100000	2023	225.1	
+operations	CAN	Canada	CM8154	per_100000	2024	231.1	
+operations	DNK	Denmark	CM8154	per_100000	2004	101.9	
+operations	DNK	Denmark	CM8154	per_100000	2005	115.3	
+operations	DNK	Denmark	CM8154	per_100000	2006	124.8	
+operations	DNK	Denmark	CM8154	per_100000	2007	148.5	
+operations	DNK	Denmark	CM8154	per_100000	2008	149.5	
+operations	DNK	Denmark	CM8154	per_100000	2009	170.9	
+operations	DNK	Denmark	CM8154	per_100000	2010	179	B
+operations	DNK	Denmark	CM8154	per_100000	2011	168.5	
+operations	DNK	Denmark	CM8154	per_100000	2012	170.9	
+operations	DNK	Denmark	CM8154	per_100000	2013	168.5	
+operations	DNK	Denmark	CM8154	per_100000	2014	172.4	
+operations	DNK	Denmark	CM8154	per_100000	2015	167.7	
+operations	DNK	Denmark	CM8154	per_100000	2016	163.2	
+operations	DNK	Denmark	CM8154	per_100000	2017	164.4	
+operations	DNK	Denmark	CM8154	per_100000	2018	183.3	
+operations	DNK	Denmark	CM8154	per_100000	2019	203.2	B
+operations	DNK	Denmark	CM8154	per_100000	2020	192.9	B
+operations	DNK	Denmark	CM8154	per_100000	2021	171.8	
+operations	DNK	Denmark	CM8154	per_100000	2022	228.2	
+operations	DNK	Denmark	CM8154	per_100000	2023	262.7	
+operations	DNK	Denmark	CM8154	per_100000	2024	263.9	
+operations	GBR	United Kingdom	CM8154	per_100000	2004	104.7	E
+operations	GBR	United Kingdom	CM8154	per_100000	2005	111.2	E
+operations	GBR	United Kingdom	CM8154	per_100000	2006	117.7	E
+operations	GBR	United Kingdom	CM8154	per_100000	2007	131.3	
+operations	GBR	United Kingdom	CM8154	per_100000	2008	134.5	
+operations	GBR	United Kingdom	CM8154	per_100000	2009	131.4	
+operations	GBR	United Kingdom	CM8154	per_100000	2010	134.4	
+operations	GBR	United Kingdom	CM8154	per_100000	2011	139.9	
+operations	GBR	United Kingdom	CM8154	per_100000	2012	139.2	
+operations	GBR	United Kingdom	CM8154	per_100000	2013	141.4	
+operations	GBR	United Kingdom	CM8154	per_100000	2014	148.5	
+operations	GBR	United Kingdom	CM8154	per_100000	2015	148.9	
+operations	GBR	United Kingdom	CM8154	per_100000	2016	154.7	
+operations	GBR	United Kingdom	CM8154	per_100000	2017	145.6	
+operations	GBR	United Kingdom	CM8154	per_100000	2018	148.8	
+operations	GBR	United Kingdom	CM8154	per_100000	2019	142.6	
+operations	GBR	United Kingdom	CM8154	per_100000	2020	46.2	
+operations	GBR	United Kingdom	CM8154	per_100000	2021	109	E
+operations	GBR	United Kingdom	CM8154	per_100000	2022	128.1	
+operations	GBR	United Kingdom	CM8154	per_100000	2023	144.1	
+operations	GBR	United Kingdom	CM8154	per_100000	2024	169.5	
+operations	NOR	Norway	CM8154	per_100000	2013	88.4	
+operations	NOR	Norway	CM8154	per_100000	2014	96.4	
+operations	NOR	Norway	CM8154	per_100000	2015	100.5	
+operations	NOR	Norway	CM8154	per_100000	2016	118	
+operations	NOR	Norway	CM8154	per_100000	2017	125.9	
+operations	NOR	Norway	CM8154	per_100000	2018	130.7	
+operations	NOR	Norway	CM8154	per_100000	2019	117.4	
+operations	NOR	Norway	CM8154	per_100000	2020	107.8	
+operations	NOR	Norway	CM8154	per_100000	2021	121.5	
+operations	NOR	Norway	CM8154	per_100000	2022	122.7	
+operations	NOR	Norway	CM8154	per_100000	2023	131.2	
+operations	NOR	Norway	CM8154	per_100000	2024	132.2	
+spending	AUS	Australia	health	PT_B1GQ	2000	7.574	D
+spending	AUS	Australia	health	PT_B1GQ	2001	7.661	D
+spending	AUS	Australia	health	PT_B1GQ	2002	7.859	D
+spending	AUS	Australia	health	PT_B1GQ	2003	7.864	D
+spending	AUS	Australia	health	PT_B1GQ	2004	8.07	D
+spending	AUS	Australia	health	PT_B1GQ	2005	7.951	D
+spending	AUS	Australia	health	PT_B1GQ	2006	7.957	D
+spending	AUS	Australia	health	PT_B1GQ	2007	8.034	D
+spending	AUS	Australia	health	PT_B1GQ	2008	8.221	D
+spending	AUS	Australia	health	PT_B1GQ	2009	8.515	D
+spending	AUS	Australia	health	PT_B1GQ	2010	8.393	D
+spending	AUS	Australia	health	PT_B1GQ	2011	8.506	D
+spending	AUS	Australia	health	PT_B1GQ	2012	8.634	D
+spending	AUS	Australia	health	PT_B1GQ	2013	8.709	D
+spending	AUS	Australia	health	PT_B1GQ	2014	9.788	
+spending	AUS	Australia	health	PT_B1GQ	2015	10.097	
+spending	AUS	Australia	health	PT_B1GQ	2016	10.06	
+spending	AUS	Australia	health	PT_B1GQ	2017	10.093	
+spending	AUS	Australia	health	PT_B1GQ	2018	10.082	
+spending	AUS	Australia	health	PT_B1GQ	2019	10.262	
+spending	AUS	Australia	health	PT_B1GQ	2020	10.743	
+spending	AUS	Australia	health	PT_B1GQ	2021	10.561	
+spending	AUS	Australia	health	PT_B1GQ	2022	9.957	
+spending	AUS	Australia	health	PT_B1GQ	2023	10.362	
+spending	AUS	Australia	health	PT_B1GQ	2024	10.838	E
+spending	AUS	Australia	health	PT_B1GQ	2025	11.148	E
+spending	AUS	Australia	health	USD_PPP_PS	2000	2150.37	D
+spending	AUS	Australia	health	USD_PPP_PS	2001	2288.493	D
+spending	AUS	Australia	health	USD_PPP_PS	2002	2481.046	D
+spending	AUS	Australia	health	USD_PPP_PS	2003	2580.774	D
+spending	AUS	Australia	health	USD_PPP_PS	2004	2819.789	D
+spending	AUS	Australia	health	USD_PPP_PS	2005	2872.44	D
+spending	AUS	Australia	health	USD_PPP_PS	2006	2997.875	D
+spending	AUS	Australia	health	USD_PPP_PS	2007	3199.637	D
+spending	AUS	Australia	health	USD_PPP_PS	2008	3350.144	D
+spending	AUS	Australia	health	USD_PPP_PS	2009	3414.974	D
+spending	AUS	Australia	health	USD_PPP_PS	2010	3592.914	D
+spending	AUS	Australia	health	USD_PPP_PS	2011	3809.112	D
+spending	AUS	Australia	health	USD_PPP_PS	2012	3854.19	D
+spending	AUS	Australia	health	USD_PPP_PS	2013	4087.849	D
+spending	AUS	Australia	health	USD_PPP_PS	2014	4556.492	
+spending	AUS	Australia	health	USD_PPP_PS	2015	4755.736	
+spending	AUS	Australia	health	USD_PPP_PS	2016	5037.412	
+spending	AUS	Australia	health	USD_PPP_PS	2017	5077.451	
+spending	AUS	Australia	health	USD_PPP_PS	2018	5226.117	
+spending	AUS	Australia	health	USD_PPP_PS	2019	5280.909	
+spending	AUS	Australia	health	USD_PPP_PS	2020	5855.181	
+spending	AUS	Australia	health	USD_PPP_PS	2021	6592.259	
+spending	AUS	Australia	health	USD_PPP_PS	2022	6982.292	
+spending	AUS	Australia	health	USD_PPP_PS	2023	7574.073	
+spending	AUS	Australia	health	USD_PPP_PS	2024	7884.927	E
+spending	AUS	Australia	health	USD_PPP_PS	2025	8170.557	E
+spending	CAN	Canada	health	PT_B1GQ	2000	8.248	
+spending	CAN	Canada	health	PT_B1GQ	2001	8.625	
+spending	CAN	Canada	health	PT_B1GQ	2002	8.857	
+spending	CAN	Canada	health	PT_B1GQ	2003	9.011	
+spending	CAN	Canada	health	PT_B1GQ	2004	9.066	
+spending	CAN	Canada	health	PT_B1GQ	2005	9.035	
+spending	CAN	Canada	health	PT_B1GQ	2006	9.346	
+spending	CAN	Canada	health	PT_B1GQ	2007	9.449	
+spending	CAN	Canada	health	PT_B1GQ	2008	9.609	
+spending	CAN	Canada	health	PT_B1GQ	2009	10.722	
+spending	CAN	Canada	health	PT_B1GQ	2010	10.705	
+spending	CAN	Canada	health	PT_B1GQ	2011	10.414	
+spending	CAN	Canada	health	PT_B1GQ	2012	10.527	
+spending	CAN	Canada	health	PT_B1GQ	2013	10.426	
+spending	CAN	Canada	health	PT_B1GQ	2014	10.268	
+spending	CAN	Canada	health	PT_B1GQ	2015	10.757	
+spending	CAN	Canada	health	PT_B1GQ	2016	11.045	
+spending	CAN	Canada	health	PT_B1GQ	2017	10.935	
+spending	CAN	Canada	health	PT_B1GQ	2018	10.9	
+spending	CAN	Canada	health	PT_B1GQ	2019	11.023	
+spending	CAN	Canada	health	PT_B1GQ	2020	12.991	D
+spending	CAN	Canada	health	PT_B1GQ	2021	12.366	D
+spending	CAN	Canada	health	PT_B1GQ	2022	11.02	D
+spending	CAN	Canada	health	PT_B1GQ	2023	11.389	
+spending	CAN	Canada	health	PT_B1GQ	2024	11.524	
+spending	CAN	Canada	health	PT_B1GQ	2025	11.484	P
+spending	CAN	Canada	health	USD_PPP_PS	2000	2450.585	
+spending	CAN	Canada	health	USD_PPP_PS	2001	2624.271	
+spending	CAN	Canada	health	USD_PPP_PS	2002	2758.142	
+spending	CAN	Canada	health	USD_PPP_PS	2003	2914.315	
+spending	CAN	Canada	health	USD_PPP_PS	2004	3122.602	
+spending	CAN	Canada	health	USD_PPP_PS	2005	3292.016	
+spending	CAN	Canada	health	USD_PPP_PS	2006	3488.038	
+spending	CAN	Canada	health	USD_PPP_PS	2007	3711.256	
+spending	CAN	Canada	health	USD_PPP_PS	2008	3849.985	
+spending	CAN	Canada	health	USD_PPP_PS	2009	3946.766	
+spending	CAN	Canada	health	USD_PPP_PS	2010	4156.879	
+spending	CAN	Canada	health	USD_PPP_PS	2011	4231.3	
+spending	CAN	Canada	health	USD_PPP_PS	2012	4341.234	
+spending	CAN	Canada	health	USD_PPP_PS	2013	4433.754	
+spending	CAN	Canada	health	USD_PPP_PS	2014	4541.822	
+spending	CAN	Canada	health	USD_PPP_PS	2015	4640.668	
+spending	CAN	Canada	health	USD_PPP_PS	2016	5049.311	
+spending	CAN	Canada	health	USD_PPP_PS	2017	5185.076	
+spending	CAN	Canada	health	USD_PPP_PS	2018	5333.631	
+spending	CAN	Canada	health	USD_PPP_PS	2019	5394.953	
+spending	CAN	Canada	health	USD_PPP_PS	2020	6195.885	D
+spending	CAN	Canada	health	USD_PPP_PS	2021	6896.98	D
+spending	CAN	Canada	health	USD_PPP_PS	2022	6910.418	D
+spending	CAN	Canada	health	USD_PPP_PS	2023	7208.115	
+spending	CAN	Canada	health	USD_PPP_PS	2024	7372.25	
+spending	CAN	Canada	health	USD_PPP_PS	2025	7505.901	P
+spending	DNK	Denmark	health	PT_B1GQ	2000	8.11	
+spending	DNK	Denmark	health	PT_B1GQ	2001	8.444	
+spending	DNK	Denmark	health	PT_B1GQ	2002	8.695	
+spending	DNK	Denmark	health	PT_B1GQ	2003	8.89	B
+spending	DNK	Denmark	health	PT_B1GQ	2004	8.986	
+spending	DNK	Denmark	health	PT_B1GQ	2005	9.067	
+spending	DNK	Denmark	health	PT_B1GQ	2006	9.153	
+spending	DNK	Denmark	health	PT_B1GQ	2007	9.302	
+spending	DNK	Denmark	health	PT_B1GQ	2008	9.468	
+spending	DNK	Denmark	health	PT_B1GQ	2009	10.629	
+spending	DNK	Denmark	health	PT_B1GQ	2010	10.579	B
+spending	DNK	Denmark	health	PT_B1GQ	2011	10.378	
+spending	DNK	Denmark	health	PT_B1GQ	2012	10.517	
+spending	DNK	Denmark	health	PT_B1GQ	2013	10.279	
+spending	DNK	Denmark	health	PT_B1GQ	2014	10.297	
+spending	DNK	Denmark	health	PT_B1GQ	2015	10.359	
+spending	DNK	Denmark	health	PT_B1GQ	2016	10.268	
+spending	DNK	Denmark	health	PT_B1GQ	2017	10.114	
+spending	DNK	Denmark	health	PT_B1GQ	2018	10.142	
+spending	DNK	Denmark	health	PT_B1GQ	2019	10.185	
+spending	DNK	Denmark	health	PT_B1GQ	2020	10.692	
+spending	DNK	Denmark	health	PT_B1GQ	2021	10.715	
+spending	DNK	Denmark	health	PT_B1GQ	2022	9.603	
+spending	DNK	Denmark	health	PT_B1GQ	2023	9.614	
+spending	DNK	Denmark	health	PT_B1GQ	2024	9.593	
+spending	DNK	Denmark	health	PT_B1GQ	2025	9.576	P
+spending	DNK	Denmark	health	USD_PPP_PS	2000	2346.165	
+spending	DNK	Denmark	health	USD_PPP_PS	2001	2472.72	
+spending	DNK	Denmark	health	USD_PPP_PS	2002	2711.668	
+spending	DNK	Denmark	health	USD_PPP_PS	2003	2722.074	B
+spending	DNK	Denmark	health	USD_PPP_PS	2004	2919.718	
+spending	DNK	Denmark	health	USD_PPP_PS	2005	3014.982	
+spending	DNK	Denmark	health	USD_PPP_PS	2006	3287.698	
+spending	DNK	Denmark	health	USD_PPP_PS	2007	3563.372	
+spending	DNK	Denmark	health	USD_PPP_PS	2008	3777.707	
+spending	DNK	Denmark	health	USD_PPP_PS	2009	4020.146	
+spending	DNK	Denmark	health	USD_PPP_PS	2010	4262.887	B
+spending	DNK	Denmark	health	USD_PPP_PS	2011	4266.254	
+spending	DNK	Denmark	health	USD_PPP_PS	2012	4426.627	
+spending	DNK	Denmark	health	USD_PPP_PS	2013	4517.248	
+spending	DNK	Denmark	health	USD_PPP_PS	2014	4589.765	
+spending	DNK	Denmark	health	USD_PPP_PS	2015	4719.382	
+spending	DNK	Denmark	health	USD_PPP_PS	2016	4894.079	
+spending	DNK	Denmark	health	USD_PPP_PS	2017	5112.959	
+spending	DNK	Denmark	health	USD_PPP_PS	2018	5306.704	
+spending	DNK	Denmark	health	USD_PPP_PS	2019	5656.597	
+spending	DNK	Denmark	health	USD_PPP_PS	2020	6146.851	
+spending	DNK	Denmark	health	USD_PPP_PS	2021	6912.955	
+spending	DNK	Denmark	health	USD_PPP_PS	2022	6888.355	
+spending	DNK	Denmark	health	USD_PPP_PS	2023	7076.503	
+spending	DNK	Denmark	health	USD_PPP_PS	2024	7400.824	
+spending	DNK	Denmark	health	USD_PPP_PS	2025	7579.631	P
+spending	NOR	Norway	health	PT_B1GQ	2000	7.74	
+spending	NOR	Norway	health	PT_B1GQ	2001	8.04	B
+spending	NOR	Norway	health	PT_B1GQ	2002	9.008	
+spending	NOR	Norway	health	PT_B1GQ	2003	9.201	
+spending	NOR	Norway	health	PT_B1GQ	2004	8.783	
+spending	NOR	Norway	health	PT_B1GQ	2005	8.261	
+spending	NOR	Norway	health	PT_B1GQ	2006	7.818	
+spending	NOR	Norway	health	PT_B1GQ	2007	7.915	
+spending	NOR	Norway	health	PT_B1GQ	2008	7.795	
+spending	NOR	Norway	health	PT_B1GQ	2009	8.857	
+spending	NOR	Norway	health	PT_B1GQ	2010	8.675	
+spending	NOR	Norway	health	PT_B1GQ	2011	8.539	
+spending	NOR	Norway	health	PT_B1GQ	2012	8.517	
+spending	NOR	Norway	health	PT_B1GQ	2013	8.642	
+spending	NOR	Norway	health	PT_B1GQ	2014	9.029	
+spending	NOR	Norway	health	PT_B1GQ	2015	9.756	
+spending	NOR	Norway	health	PT_B1GQ	2016	10.192	
+spending	NOR	Norway	health	PT_B1GQ	2017	9.887	
+spending	NOR	Norway	health	PT_B1GQ	2018	9.636	
+spending	NOR	Norway	health	PT_B1GQ	2019	10.057	
+spending	NOR	Norway	health	PT_B1GQ	2020	10.987	
+spending	NOR	Norway	health	PT_B1GQ	2021	9.471	
+spending	NOR	Norway	health	PT_B1GQ	2022	7.639	
+spending	NOR	Norway	health	PT_B1GQ	2023	8.932	E
+spending	NOR	Norway	health	PT_B1GQ	2024	9.249	E
+spending	NOR	Norway	health	PT_B1GQ	2025	9.336	E
+spending	NOR	Norway	health	USD_PPP_PS	2000	2794.313	
+spending	NOR	Norway	health	USD_PPP_PS	2001	2938.832	B
+spending	NOR	Norway	health	USD_PPP_PS	2002	3389.226	
+spending	NOR	Norway	health	USD_PPP_PS	2003	3446.63	
+spending	NOR	Norway	health	USD_PPP_PS	2004	3654.467	
+spending	NOR	Norway	health	USD_PPP_PS	2005	3740.873	
+spending	NOR	Norway	health	USD_PPP_PS	2006	3964.539	
+spending	NOR	Norway	health	USD_PPP_PS	2007	4312.114	
+spending	NOR	Norway	health	USD_PPP_PS	2008	4604.504	
+spending	NOR	Norway	health	USD_PPP_PS	2009	4680.34	
+spending	NOR	Norway	health	USD_PPP_PS	2010	4774.102	
+spending	NOR	Norway	health	USD_PPP_PS	2011	4965.184	
+spending	NOR	Norway	health	USD_PPP_PS	2012	5209.577	
+spending	NOR	Norway	health	USD_PPP_PS	2013	5485.288	
+spending	NOR	Norway	health	USD_PPP_PS	2014	5707.159	
+spending	NOR	Norway	health	USD_PPP_PS	2015	5725.456	
+spending	NOR	Norway	health	USD_PPP_PS	2016	5902.381	
+spending	NOR	Norway	health	USD_PPP_PS	2017	6234.379	
+spending	NOR	Norway	health	USD_PPP_PS	2018	6495.078	
+spending	NOR	Norway	health	USD_PPP_PS	2019	6907.682	
+spending	NOR	Norway	health	USD_PPP_PS	2020	7220.869	
+spending	NOR	Norway	health	USD_PPP_PS	2021	7889.755	
+spending	NOR	Norway	health	USD_PPP_PS	2022	8641.832	
+spending	NOR	Norway	health	USD_PPP_PS	2023	9063.33	E
+spending	NOR	Norway	health	USD_PPP_PS	2024	9243.464	E
+spending	NOR	Norway	health	USD_PPP_PS	2025	9204.065	E
+spending	USA	United States	health	PT_B1GQ	2000	12.482	
+spending	USA	United States	health	PT_B1GQ	2001	13.159	
+spending	USA	United States	health	PT_B1GQ	2002	13.991	
+spending	USA	United States	health	PT_B1GQ	2003	14.502	
+spending	USA	United States	health	PT_B1GQ	2004	14.547	
+spending	USA	United States	health	PT_B1GQ	2005	14.577	
+spending	USA	United States	health	PT_B1GQ	2006	14.699	
+spending	USA	United States	health	PT_B1GQ	2007	14.909	
+spending	USA	United States	health	PT_B1GQ	2008	15.198	
+spending	USA	United States	health	PT_B1GQ	2009	16.192	
+spending	USA	United States	health	PT_B1GQ	2010	16.191	
+spending	USA	United States	health	PT_B1GQ	2011	16.139	
+spending	USA	United States	health	PT_B1GQ	2012	16.126	
+spending	USA	United States	health	PT_B1GQ	2013	15.971	
+spending	USA	United States	health	PT_B1GQ	2014	16.188	
+spending	USA	United States	health	PT_B1GQ	2015	16.465	
+spending	USA	United States	health	PT_B1GQ	2016	16.778	
+spending	USA	United States	health	PT_B1GQ	2017	16.729	
+spending	USA	United States	health	PT_B1GQ	2018	16.677	
+spending	USA	United States	health	PT_B1GQ	2019	16.745	
+spending	USA	United States	health	PT_B1GQ	2020	18.734	
+spending	USA	United States	health	PT_B1GQ	2021	17.53	
+spending	USA	United States	health	PT_B1GQ	2022	16.744	
+spending	USA	United States	health	PT_B1GQ	2023	16.87	
+spending	USA	United States	health	PT_B1GQ	2024	17.202	
+spending	USA	United States	health	PT_B1GQ	2025	17.598	E
+spending	USA	United States	health	USD_PPP_PS	2000	4534.731	
+spending	USA	United States	health	USD_PPP_PS	2001	4886.511	
+spending	USA	United States	health	USD_PPP_PS	2002	5316.225	
+spending	USA	United States	health	USD_PPP_PS	2003	5727.067	
+spending	USA	United States	health	USD_PPP_PS	2004	6069.673	
+spending	USA	United States	health	USD_PPP_PS	2005	6431.89	
+spending	USA	United States	health	USD_PPP_PS	2006	6806.112	
+spending	USA	United States	health	USD_PPP_PS	2007	7163.76	
+spending	USA	United States	health	USD_PPP_PS	2008	7381.521	
+spending	USA	United States	health	USD_PPP_PS	2009	7641.851	
+spending	USA	United States	health	USD_PPP_PS	2010	7875.817	
+spending	USA	United States	health	USD_PPP_PS	2011	8073.473	
+spending	USA	United States	health	USD_PPP_PS	2012	8338.512	
+spending	USA	United States	health	USD_PPP_PS	2013	8512.133	
+spending	USA	United States	health	USD_PPP_PS	2014	8928.283	
+spending	USA	United States	health	USD_PPP_PS	2015	9360.445	
+spending	USA	United States	health	USD_PPP_PS	2016	9727.216	
+spending	USA	United States	health	USD_PPP_PS	2017	10045.443	
+spending	USA	United States	health	USD_PPP_PS	2018	10486.068	
+spending	USA	United States	health	USD_PPP_PS	2019	10922.221	
+spending	USA	United States	health	USD_PPP_PS	2020	12076.794	
+spending	USA	United States	health	USD_PPP_PS	2021	12523.743	
+spending	USA	United States	health	USD_PPP_PS	2022	13061.949	
+spending	USA	United States	health	USD_PPP_PS	2023	13932.605	
+spending	USA	United States	health	USD_PPP_PS	2024	14823.139	
+spending	USA	United States	health	USD_PPP_PS	2025	15843.279	E
+waiting	AUS	Australia	CM131_138	WAIT	2014	48	D
+waiting	AUS	Australia	CM131_138	WAIT	2015	50.7	D
+waiting	AUS	Australia	CM131_138	WAIT	2016	48.6	D
+waiting	AUS	Australia	CM131_138	WAIT	2017	48.7	D
+waiting	AUS	Australia	CM131_138	WAIT	2018	47.6	D
+waiting	AUS	Australia	CM131_138	WAIT	2019	52.3	BD
+waiting	AUS	Australia	CM131_138	WAIT	2020	62.4	D
+waiting	AUS	Australia	CM131_138	WAIT	2021	61.8	D
+waiting	AUS	Australia	CM131_138	WAIT	2022	59.1	D
+waiting	AUS	Australia	CM131_138	WAIT	2023	57.8	D
+waiting	AUS	Australia	CM131_138	WAIT	2024	54.8	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2001	88	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2002	88	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2003	83	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2004	92	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2005	93	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2006	93	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2007	87	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2008	84	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2009	86	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2010	90	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2011	89	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2012	89	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2013	79	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2014	83	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2015	92	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2016	85	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2017	87	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2018	84	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2019	98	BD
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2020	172	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2021	158	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2022	133	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2023	118	D
+waiting	AUS	Australia	CM131_138	WAIT_MEDIAN	2024	106	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2014	55.8	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2015	56.9	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2016	56	BD
+waiting	AUS	Australia	CM8151_8153	WAIT	2017	58.6	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2018	58	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2019	58.8	BD
+waiting	AUS	Australia	CM8151_8153	WAIT	2020	66.6	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2021	64.4	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2022	68.3	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2023	62.7	D
+waiting	AUS	Australia	CM8151_8153	WAIT	2024	62.1	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2001	96	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2002	93	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2003	92	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2004	102	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2005	111	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2006	106	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2007	107	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2008	100	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2009	115	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2010	106	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2011	116	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2012	116	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2013	106	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2014	109	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2015	114	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2016	110	BD
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2017	119	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2018	119	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2019	120	BD
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2020	179	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2021	153	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2022	175	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2023	135	D
+waiting	AUS	Australia	CM8151_8153	WAIT_MEDIAN	2024	130	D
+waiting	AUS	Australia	CM8154	WAIT	2014	69.8	D
+waiting	AUS	Australia	CM8154	WAIT	2015	69.9	D
+waiting	AUS	Australia	CM8154	WAIT	2016	70.3	BD
+waiting	AUS	Australia	CM8154	WAIT	2017	72.5	D
+waiting	AUS	Australia	CM8154	WAIT	2018	71.8	D
+waiting	AUS	Australia	CM8154	WAIT	2019	73.6	BD
+waiting	AUS	Australia	CM8154	WAIT	2020	79.9	D
+waiting	AUS	Australia	CM8154	WAIT	2021	78.7	D
+waiting	AUS	Australia	CM8154	WAIT	2022	82.1	D
+waiting	AUS	Australia	CM8154	WAIT	2023	78.3	D
+waiting	AUS	Australia	CM8154	WAIT	2024	77	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2001	131	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2002	137	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2003	134	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2004	152	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2005	178	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2006	162	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2007	160	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2008	147	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2009	179	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2010	173	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2011	184	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2012	196	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2013	194	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2014	191	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2015	188	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2016	195	BD
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2017	198	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2018	209	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2019	223	BD
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2020	308	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2021	293	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2022	308	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2023	265	D
+waiting	AUS	Australia	CM8154	WAIT_MEDIAN	2024	255	D
+waiting	CAN	Canada	CM131_138	WAIT	2024	38	D
+waiting	CAN	Canada	CM131_138	WAIT	2025	37	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2008	50	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2009	48	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2010	52	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2011	49	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2012	47	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2013	47	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2014	49	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2015	58	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2016	68	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2017	66	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2018	65	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2019	67	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2020	133	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2021	72	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2022	73	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2023	66	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2024	68	D
+waiting	CAN	Canada	CM131_138	WAIT_MEDIAN	2025	66	D
+waiting	CAN	Canada	CM8151_8153	WAIT	2024	59	D
+waiting	CAN	Canada	CM8151_8153	WAIT	2025	58	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2008	82	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2009	79	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2010	83	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2011	90	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2012	89	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2013	88	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2014	89	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2015	93	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2016	98	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2017	105	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2018	105	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2019	106	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2020	165	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2021	134	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2022	164	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2023	131	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2024	125	D
+waiting	CAN	Canada	CM8151_8153	WAIT_MEDIAN	2025	120	D
+waiting	CAN	Canada	CM8154	WAIT	2024	64	D
+waiting	CAN	Canada	CM8154	WAIT	2025	63	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2008	99	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2009	94	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2010	99	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2011	108	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2012	107	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2013	105	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2014	101	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2015	110	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2016	118	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2017	129	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2018	122	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2019	121	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2020	197	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2021	159	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2022	198	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2023	161	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2024	151	D
+waiting	CAN	Canada	CM8154	WAIT_MEDIAN	2025	146	D
+waiting	CHL	Chile	CM131_138	WAIT	2012	43	
+waiting	CHL	Chile	CM131_138	WAIT	2013	44	
+waiting	CHL	Chile	CM131_138	WAIT	2014	48	
+waiting	CHL	Chile	CM131_138	WAIT	2015	49	
+waiting	CHL	Chile	CM131_138	WAIT	2016	52	
+waiting	CHL	Chile	CM131_138	WAIT	2017	61	
+waiting	CHL	Chile	CM131_138	WAIT	2018	41	
+waiting	CHL	Chile	CM131_138	WAIT	2019	52	
+waiting	CHL	Chile	CM131_138	WAIT	2020	54.6	
+waiting	CHL	Chile	CM131_138	WAIT	2021	46	
+waiting	CHL	Chile	CM131_138	WAIT	2022	49	
+waiting	CHL	Chile	CM131_138	WAIT	2023	45	
+waiting	CHL	Chile	CM131_138	WAIT	2024	48	
+waiting	CHL	Chile	CM131_138	WAIT	2025	52	B
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2012	79	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2013	81	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2014	88	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2015	89	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2016	96	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2017	119	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2018	97	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2019	97	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2020	109	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2021	84	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2022	87	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2023	77	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2024	84	
+waiting	CHL	Chile	CM131_138	WAIT_MEDIAN	2025	95	B
+waiting	CHL	Chile	CM8151_8153	WAIT	2012	77	
+waiting	CHL	Chile	CM8151_8153	WAIT	2013	92	B
+waiting	CHL	Chile	CM8151_8153	WAIT	2014	88	
+waiting	CHL	Chile	CM8151_8153	WAIT	2015	86	
+waiting	CHL	Chile	CM8151_8153	WAIT	2016	82	
+waiting	CHL	Chile	CM8151_8153	WAIT	2017	85	
+waiting	CHL	Chile	CM8151_8153	WAIT	2018	85	
+waiting	CHL	Chile	CM8151_8153	WAIT	2019	89	
+waiting	CHL	Chile	CM8151_8153	WAIT	2021	85	
+waiting	CHL	Chile	CM8151_8153	WAIT	2022	91	
+waiting	CHL	Chile	CM8151_8153	WAIT	2023	89	
+waiting	CHL	Chile	CM8151_8153	WAIT	2024	87	
+waiting	CHL	Chile	CM8151_8153	WAIT	2025	88	B
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2012	672	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2013	237	B
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2014	232	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2015	237	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2016	236	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2017	240	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2018	240	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2019	252	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2021	406	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2022	997	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2023	334	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2024	292	
+waiting	CHL	Chile	CM8151_8153	WAIT_MEDIAN	2025	303	B
+waiting	CHL	Chile	CM8154	WAIT	2012	58	
+waiting	CHL	Chile	CM8154	WAIT	2013	99.5	B
+waiting	CHL	Chile	CM8154	WAIT	2014	87.1	
+waiting	CHL	Chile	CM8154	WAIT	2015	90.5	
+waiting	CHL	Chile	CM8154	WAIT	2016	90.8	
+waiting	CHL	Chile	CM8154	WAIT	2017	92	
+waiting	CHL	Chile	CM8154	WAIT	2018	93	
+waiting	CHL	Chile	CM8154	WAIT	2019	94	
+waiting	CHL	Chile	CM8154	WAIT	2020	92	
+waiting	CHL	Chile	CM8154	WAIT	2021	94	
+waiting	CHL	Chile	CM8154	WAIT	2022	97	
+waiting	CHL	Chile	CM8154	WAIT	2023	96	
+waiting	CHL	Chile	CM8154	WAIT	2024	87	
+waiting	CHL	Chile	CM8154	WAIT	2025	97	B
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2012	151	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2013	1146	B
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2014	722	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2017	842	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2018	839	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2019	793	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2020	699	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2021	871	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2022	1180	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2023	1167	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2024	797	
+waiting	CHL	Chile	CM8154	WAIT_MEDIAN	2025	912	B
+waiting	CRI	Costa Rica	CM131_138	WAIT	2019	72.4	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2020	64.9	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2021	60.1	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2022	70.6	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2023	75.2	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2024	75.7	
+waiting	CRI	Costa Rica	CM131_138	WAIT	2025	72.7	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2019	235	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2020	181.5	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2021	249	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2022	283	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2023	226	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2024	267	
+waiting	CRI	Costa Rica	CM131_138	WAIT_MEDIAN	2025	251	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2019	72.5	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2020	47.7	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2021	45.8	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2022	63.3	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2023	60.6	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2024	68.1	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT	2025	67.6	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2019	195.5	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2020	71	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2021	35	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2022	292	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2023	245	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2024	335.5	
+waiting	CRI	Costa Rica	CM8151_8153	WAIT_MEDIAN	2025	306	
+waiting	CRI	Costa Rica	CM8154	WAIT	2019	87	
+waiting	CRI	Costa Rica	CM8154	WAIT	2020	79.7	
+waiting	CRI	Costa Rica	CM8154	WAIT	2021	83.4	
+waiting	CRI	Costa Rica	CM8154	WAIT	2022	89.9	
+waiting	CRI	Costa Rica	CM8154	WAIT	2023	92.9	
+waiting	CRI	Costa Rica	CM8154	WAIT	2024	95.5	
+waiting	CRI	Costa Rica	CM8154	WAIT	2025	90.3	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2019	374	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2020	268	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2021	697.5	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2022	902	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2023	1221	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2024	601	
+waiting	CRI	Costa Rica	CM8154	WAIT_MEDIAN	2025	522	
+waiting	DNK	Denmark	CM131_138	WAIT	2005	22.3	D
+waiting	DNK	Denmark	CM131_138	WAIT	2006	28.1	D
+waiting	DNK	Denmark	CM131_138	WAIT	2007	31.5	D
+waiting	DNK	Denmark	CM131_138	WAIT	2008	42.2	D
+waiting	DNK	Denmark	CM131_138	WAIT	2009	44.9	D
+waiting	DNK	Denmark	CM131_138	WAIT	2010	42.6	D
+waiting	DNK	Denmark	CM131_138	WAIT	2011	37.5	D
+waiting	DNK	Denmark	CM131_138	WAIT	2012	29.2	D
+waiting	DNK	Denmark	CM131_138	WAIT	2013	31.7	D
+waiting	DNK	Denmark	CM131_138	WAIT	2014	34.4	D
+waiting	DNK	Denmark	CM131_138	WAIT	2015	34	D
+waiting	DNK	Denmark	CM131_138	WAIT	2016	23	D
+waiting	DNK	Denmark	CM131_138	WAIT	2017	21.1	D
+waiting	DNK	Denmark	CM131_138	WAIT	2018	19.6	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2005	51	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2006	55	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2007	58	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2008	72	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2009	75	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2010	71	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2011	61	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2012	50	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2013	58	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2014	61	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2015	64	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2016	41	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2017	37	D
+waiting	DNK	Denmark	CM131_138	WAIT_MEDIAN	2018	36	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2005	32.1	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2006	27.2	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2007	28.7	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2008	30.1	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2009	25.7	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2010	12.8	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2011	13.5	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2012	13	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2013	14.3	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2014	16.5	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2015	17.1	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2016	15.6	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2017	6.7	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2018	9.9	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2020	27.4	BD
+waiting	DNK	Denmark	CM8151_8153	WAIT	2021	25.4	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2022	37.2	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2023	26.5	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2024	18.9	D
+waiting	DNK	Denmark	CM8151_8153	WAIT	2025	9.3	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2005	65	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2006	61	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2007	62	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2008	60	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2009	54	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2010	38	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2011	39	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2012	36	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2013	40	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2014	41	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2015	41	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2016	37	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2017	29	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2018	35	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2020	59	BD
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2021	50	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2022	69	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2023	49	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2024	44	D
+waiting	DNK	Denmark	CM8151_8153	WAIT_MEDIAN	2025	34	D
+waiting	DNK	Denmark	CM8154	WAIT	2005	36.6	D
+waiting	DNK	Denmark	CM8154	WAIT	2006	36.2	D
+waiting	DNK	Denmark	CM8154	WAIT	2007	40.8	D
+waiting	DNK	Denmark	CM8154	WAIT	2008	36.3	D
+waiting	DNK	Denmark	CM8154	WAIT	2009	31.9	D
+waiting	DNK	Denmark	CM8154	WAIT	2010	19.3	D
+waiting	DNK	Denmark	CM8154	WAIT	2011	17.6	D
+waiting	DNK	Denmark	CM8154	WAIT	2012	15.6	D
+waiting	DNK	Denmark	CM8154	WAIT	2013	16.2	D
+waiting	DNK	Denmark	CM8154	WAIT	2014	19	D
+waiting	DNK	Denmark	CM8154	WAIT	2015	20.1	D
+waiting	DNK	Denmark	CM8154	WAIT	2016	15.6	D
+waiting	DNK	Denmark	CM8154	WAIT	2017	10.4	D
+waiting	DNK	Denmark	CM8154	WAIT	2018	13.8	D
+waiting	DNK	Denmark	CM8154	WAIT	2020	37.2	BD
+waiting	DNK	Denmark	CM8154	WAIT	2021	36.4	D
+waiting	DNK	Denmark	CM8154	WAIT	2022	50.1	D
+waiting	DNK	Denmark	CM8154	WAIT	2023	39.1	D
+waiting	DNK	Denmark	CM8154	WAIT	2024	28.6	D
+waiting	DNK	Denmark	CM8154	WAIT	2025	19	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2005	68	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2006	69	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2007	75	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2008	63	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2009	62	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2010	46	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2011	46	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2012	43	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2013	45	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2014	48	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2015	49	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2016	40	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2017	33	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2018	44	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2020	71	BD
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2021	69	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2022	91	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2023	68	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2024	55	D
+waiting	DNK	Denmark	CM8154	WAIT_MEDIAN	2025	42	D
+waiting	ESP	Spain	CM131_138	WAIT	2013	56.1	
+waiting	ESP	Spain	CM131_138	WAIT	2014	51.4	
+waiting	ESP	Spain	CM131_138	WAIT	2015	50.9	
+waiting	ESP	Spain	CM131_138	WAIT	2016	59.7	
+waiting	ESP	Spain	CM131_138	WAIT	2017	51.3	
+waiting	ESP	Spain	CM131_138	WAIT	2018	48	
+waiting	ESP	Spain	CM131_138	WAIT	2019	45.3	
+waiting	ESP	Spain	CM131_138	WAIT	2020	58	
+waiting	ESP	Spain	CM131_138	WAIT	2021	46	
+waiting	ESP	Spain	CM131_138	WAIT	2022	52.7	
+waiting	ESP	Spain	CM131_138	WAIT	2023	56.8	
+waiting	ESP	Spain	CM131_138	WAIT	2024	52.8	
+waiting	ESP	Spain	CM131_138	WAIT	2025	50.7	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2013	106	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2014	97	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2015	82.5	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2016	82.5	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2017	76	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2018	74	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2019	76	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2020	81	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2021	68	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2022	79	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2023	94	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2024	79.4	
+waiting	ESP	Spain	CM131_138	WAIT_MEDIAN	2025	76.1	
+waiting	ESP	Spain	CM8151_8153	WAIT	2013	69.1	
+waiting	ESP	Spain	CM8151_8153	WAIT	2014	65	
+waiting	ESP	Spain	CM8151_8153	WAIT	2015	58.1	
+waiting	ESP	Spain	CM8151_8153	WAIT	2016	66.7	
+waiting	ESP	Spain	CM8151_8153	WAIT	2017	68.3	
+waiting	ESP	Spain	CM8151_8153	WAIT	2018	66.2	
+waiting	ESP	Spain	CM8151_8153	WAIT	2019	65.6	
+waiting	ESP	Spain	CM8151_8153	WAIT	2020	64.9	
+waiting	ESP	Spain	CM8151_8153	WAIT	2021	65.8	
+waiting	ESP	Spain	CM8151_8153	WAIT	2022	68	
+waiting	ESP	Spain	CM8151_8153	WAIT	2023	69	
+waiting	ESP	Spain	CM8151_8153	WAIT	2024	68.9	
+waiting	ESP	Spain	CM8151_8153	WAIT	2025	68.3	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2013	161	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2014	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2015	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2016	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2017	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2018	118	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2019	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2020	127	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2021	130	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2022	132	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2023	134.1	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2024	132.7	
+waiting	ESP	Spain	CM8151_8153	WAIT_MEDIAN	2025	128.1	
+waiting	ESP	Spain	CM8154	WAIT	2013	77.4	E
+waiting	ESP	Spain	CM8154	WAIT	2014	78.6	E
+waiting	ESP	Spain	CM8154	WAIT	2015	68.8	
+waiting	ESP	Spain	CM8154	WAIT	2016	82.1	
+waiting	ESP	Spain	CM8154	WAIT	2017	81.3	
+waiting	ESP	Spain	CM8154	WAIT	2018	79.4	
+waiting	ESP	Spain	CM8154	WAIT	2019	77	
+waiting	ESP	Spain	CM8154	WAIT	2020	79.4	
+waiting	ESP	Spain	CM8154	WAIT	2021	76	
+waiting	ESP	Spain	CM8154	WAIT	2022	79.1	
+waiting	ESP	Spain	CM8154	WAIT	2023	79.9	
+waiting	ESP	Spain	CM8154	WAIT	2024	80.2	
+waiting	ESP	Spain	CM8154	WAIT	2025	81	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2013	171	E
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2014	162	E
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2015	137	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2016	160	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2017	157	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2018	147	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2019	157	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2020	155	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2021	172	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2022	152	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2023	166.5	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2024	166.3	
+waiting	ESP	Spain	CM8154	WAIT_MEDIAN	2025	164.6	
+waiting	EST	Estonia	CM131_138	WAIT	2006	83.6	
+waiting	EST	Estonia	CM131_138	WAIT	2007	81.8	
+waiting	EST	Estonia	CM131_138	WAIT	2008	82.8	
+waiting	EST	Estonia	CM131_138	WAIT	2009	73.4	
+waiting	EST	Estonia	CM131_138	WAIT	2010	68.1	
+waiting	EST	Estonia	CM131_138	WAIT	2011	66.4	
+waiting	EST	Estonia	CM131_138	WAIT	2012	62.3	
+waiting	EST	Estonia	CM131_138	WAIT	2013	52.7	
+waiting	EST	Estonia	CM131_138	WAIT	2014	47.4	
+waiting	EST	Estonia	CM131_138	WAIT	2015	53.1	
+waiting	EST	Estonia	CM131_138	WAIT	2016	72.9	
+waiting	EST	Estonia	CM131_138	WAIT	2017	80.3	
+waiting	EST	Estonia	CM131_138	WAIT	2018	68.2	
+waiting	EST	Estonia	CM131_138	WAIT	2019	62.8	
+waiting	EST	Estonia	CM131_138	WAIT	2020	49.1	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2006	302	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2007	364	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2008	314	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2009	229	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2010	195	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2011	162	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2012	140	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2013	101	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2014	83	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2015	96	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2016	142	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2017	219	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2018	187	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2019	148	
+waiting	EST	Estonia	CM131_138	WAIT_MEDIAN	2020	89	
+waiting	EST	Estonia	CM8151_8153	WAIT	2006	75.1	
+waiting	EST	Estonia	CM8151_8153	WAIT	2007	75	
+waiting	EST	Estonia	CM8151_8153	WAIT	2008	67.7	
+waiting	EST	Estonia	CM8151_8153	WAIT	2009	67.6	
+waiting	EST	Estonia	CM8151_8153	WAIT	2010	67	
+waiting	EST	Estonia	CM8151_8153	WAIT	2011	71.5	
+waiting	EST	Estonia	CM8151_8153	WAIT	2012	73.5	
+waiting	EST	Estonia	CM8151_8153	WAIT	2013	66.6	
+waiting	EST	Estonia	CM8151_8153	WAIT	2014	60.6	
+waiting	EST	Estonia	CM8151_8153	WAIT	2015	73	
+waiting	EST	Estonia	CM8151_8153	WAIT	2016	75.2	
+waiting	EST	Estonia	CM8151_8153	WAIT	2017	80.3	
+waiting	EST	Estonia	CM8151_8153	WAIT	2018	79.4	
+waiting	EST	Estonia	CM8151_8153	WAIT	2019	77.4	
+waiting	EST	Estonia	CM8151_8153	WAIT	2020	79.9	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2006	244	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2007	263	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2008	205	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2009	188	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2010	185	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2011	167	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2012	196	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2013	155	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2014	145	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2015	202	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2016	211	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2017	286	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2018	282	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2019	253	
+waiting	EST	Estonia	CM8151_8153	WAIT_MEDIAN	2020	287	
+waiting	EST	Estonia	CM8154	WAIT	2006	88	
+waiting	EST	Estonia	CM8154	WAIT	2007	85.2	
+waiting	EST	Estonia	CM8154	WAIT	2008	80.2	
+waiting	EST	Estonia	CM8154	WAIT	2009	77.1	
+waiting	EST	Estonia	CM8154	WAIT	2010	81	
+waiting	EST	Estonia	CM8154	WAIT	2011	82.1	
+waiting	EST	Estonia	CM8154	WAIT	2012	84.5	
+waiting	EST	Estonia	CM8154	WAIT	2013	74.9	
+waiting	EST	Estonia	CM8154	WAIT	2014	72.9	
+waiting	EST	Estonia	CM8154	WAIT	2015	81	
+waiting	EST	Estonia	CM8154	WAIT	2016	86.6	
+waiting	EST	Estonia	CM8154	WAIT	2017	87.7	
+waiting	EST	Estonia	CM8154	WAIT	2018	88.2	
+waiting	EST	Estonia	CM8154	WAIT	2019	90.3	
+waiting	EST	Estonia	CM8154	WAIT	2020	87.7	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2006	381	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2007	408	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2008	306	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2009	296	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2010	313	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2011	291	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2012	288	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2013	216	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2014	229	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2015	286	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2016	366	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2017	442	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2018	461	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2019	472	
+waiting	EST	Estonia	CM8154	WAIT_MEDIAN	2020	441	
+waiting	FIN	Finland	CM131_138	WAIT	2000	79	
+waiting	FIN	Finland	CM131_138	WAIT	2001	79.4	
+waiting	FIN	Finland	CM131_138	WAIT	2002	78.7	
+waiting	FIN	Finland	CM131_138	WAIT	2003	81.1	
+waiting	FIN	Finland	CM131_138	WAIT	2004	76.5	
+waiting	FIN	Finland	CM131_138	WAIT	2005	73.7	
+waiting	FIN	Finland	CM131_138	WAIT	2006	59.8	
+waiting	FIN	Finland	CM131_138	WAIT	2007	70	
+waiting	FIN	Finland	CM131_138	WAIT	2008	77.1	
+waiting	FIN	Finland	CM131_138	WAIT	2009	63.8	
+waiting	FIN	Finland	CM131_138	WAIT	2010	59.8	
+waiting	FIN	Finland	CM131_138	WAIT	2011	61	
+waiting	FIN	Finland	CM131_138	WAIT	2012	62.2	
+waiting	FIN	Finland	CM131_138	WAIT	2013	54	
+waiting	FIN	Finland	CM131_138	WAIT	2014	65.2	
+waiting	FIN	Finland	CM131_138	WAIT	2015	60.5	
+waiting	FIN	Finland	CM131_138	WAIT	2016	51.1	
+waiting	FIN	Finland	CM131_138	WAIT	2017	56	
+waiting	FIN	Finland	CM131_138	WAIT	2018	59.7	
+waiting	FIN	Finland	CM131_138	WAIT	2019	62.7	
+waiting	FIN	Finland	CM131_138	WAIT	2020	58.4	
+waiting	FIN	Finland	CM131_138	WAIT	2021	61.1	
+waiting	FIN	Finland	CM131_138	WAIT	2022	67	
+waiting	FIN	Finland	CM131_138	WAIT	2023	67.9	
+waiting	FIN	Finland	CM131_138	WAIT	2024	71.2	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2000	189	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2001	203	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2002	191	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2003	206	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2004	196	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2005	174	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2006	103	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2007	126	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2008	134	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2009	110	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2010	100	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2011	98	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2012	102	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2013	87	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2014	114	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2015	99	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2016	85	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2017	92	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2018	97	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2019	106	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2020	103	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2021	103	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2022	122	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2023	134	
+waiting	FIN	Finland	CM131_138	WAIT_MEDIAN	2024	142	
+waiting	FIN	Finland	CM8151_8153	WAIT	2000	66.9	
+waiting	FIN	Finland	CM8151_8153	WAIT	2001	67.4	
+waiting	FIN	Finland	CM8151_8153	WAIT	2002	69.6	
+waiting	FIN	Finland	CM8151_8153	WAIT	2003	70.1	
+waiting	FIN	Finland	CM8151_8153	WAIT	2004	68.6	
+waiting	FIN	Finland	CM8151_8153	WAIT	2005	68.1	
+waiting	FIN	Finland	CM8151_8153	WAIT	2006	63.4	
+waiting	FIN	Finland	CM8151_8153	WAIT	2007	61	
+waiting	FIN	Finland	CM8151_8153	WAIT	2008	54.2	
+waiting	FIN	Finland	CM8151_8153	WAIT	2009	52.8	
+waiting	FIN	Finland	CM8151_8153	WAIT	2010	54.3	
+waiting	FIN	Finland	CM8151_8153	WAIT	2011	53.9	
+waiting	FIN	Finland	CM8151_8153	WAIT	2012	56.4	
+waiting	FIN	Finland	CM8151_8153	WAIT	2013	57.7	
+waiting	FIN	Finland	CM8151_8153	WAIT	2014	51.9	
+waiting	FIN	Finland	CM8151_8153	WAIT	2015	52.8	
+waiting	FIN	Finland	CM8151_8153	WAIT	2016	50.4	
+waiting	FIN	Finland	CM8151_8153	WAIT	2017	44.7	
+waiting	FIN	Finland	CM8151_8153	WAIT	2018	42.1	
+waiting	FIN	Finland	CM8151_8153	WAIT	2019	34.3	
+waiting	FIN	Finland	CM8151_8153	WAIT	2020	30.6	
+waiting	FIN	Finland	CM8151_8153	WAIT	2021	36.8	
+waiting	FIN	Finland	CM8151_8153	WAIT	2022	52	
+waiting	FIN	Finland	CM8151_8153	WAIT	2023	62.1	
+waiting	FIN	Finland	CM8151_8153	WAIT	2024	66.3	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2000	138	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2001	139.5	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2002	148	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2003	149	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2004	147	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2005	145	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2006	120	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2007	114	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2008	99	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2009	94	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2010	97	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2011	96	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2012	102	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2013	103	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2014	91.5	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2015	93.5	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2016	90	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2017	81	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2018	77	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2019	65	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2020	51	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2021	69	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2022	93	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2023	134	
+waiting	FIN	Finland	CM8151_8153	WAIT_MEDIAN	2024	142	
+waiting	FIN	Finland	CM8154	WAIT	2000	77.7	
+waiting	FIN	Finland	CM8154	WAIT	2001	77.9	
+waiting	FIN	Finland	CM8154	WAIT	2002	79.8	
+waiting	FIN	Finland	CM8154	WAIT	2003	80.8	
+waiting	FIN	Finland	CM8154	WAIT	2004	79.1	
+waiting	FIN	Finland	CM8154	WAIT	2005	77.5	
+waiting	FIN	Finland	CM8154	WAIT	2006	72	
+waiting	FIN	Finland	CM8154	WAIT	2007	72.5	
+waiting	FIN	Finland	CM8154	WAIT	2008	65.7	
+waiting	FIN	Finland	CM8154	WAIT	2009	63.9	
+waiting	FIN	Finland	CM8154	WAIT	2010	63.8	
+waiting	FIN	Finland	CM8154	WAIT	2011	67.5	
+waiting	FIN	Finland	CM8154	WAIT	2012	67.8	
+waiting	FIN	Finland	CM8154	WAIT	2013	68.9	
+waiting	FIN	Finland	CM8154	WAIT	2014	61.2	
+waiting	FIN	Finland	CM8154	WAIT	2015	62.4	
+waiting	FIN	Finland	CM8154	WAIT	2016	59.3	
+waiting	FIN	Finland	CM8154	WAIT	2017	55.3	
+waiting	FIN	Finland	CM8154	WAIT	2018	55.2	
+waiting	FIN	Finland	CM8154	WAIT	2019	44.6	
+waiting	FIN	Finland	CM8154	WAIT	2020	39.2	
+waiting	FIN	Finland	CM8154	WAIT	2021	48.4	
+waiting	FIN	Finland	CM8154	WAIT	2022	59.9	
+waiting	FIN	Finland	CM8154	WAIT	2023	71.5	
+waiting	FIN	Finland	CM8154	WAIT	2024	78.5	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2000	195	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2001	193	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2002	203	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2003	208	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2004	203	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2005	191.5	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2006	151	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2007	140	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2008	125	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2009	120	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2010	115	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2011	124	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2012	128	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2013	123	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2014	110	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2015	110	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2016	106	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2017	98	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2018	99	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2019	80	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2020	66	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2021	84	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2022	111	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2023	173	
+waiting	FIN	Finland	CM8154	WAIT_MEDIAN	2024	193	
+waiting	GBR	United Kingdom	CM131_138	WAIT	2021	27	D
+waiting	GBR	United Kingdom	CM131_138	WAIT	2022	26.2	D
+waiting	GBR	United Kingdom	CM131_138	WAIT	2023	21.7	D
+waiting	GBR	United Kingdom	CM131_138	WAIT	2024	21.7	D
+waiting	GBR	United Kingdom	CM131_138	WAIT_MEDIAN	2021	42	D
+waiting	GBR	United Kingdom	CM131_138	WAIT_MEDIAN	2022	47	D
+waiting	GBR	United Kingdom	CM131_138	WAIT_MEDIAN	2023	37	D
+waiting	GBR	United Kingdom	CM131_138	WAIT_MEDIAN	2024	34	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT	2021	59.7	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT	2022	63.3	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT	2023	63.5	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT	2024	60.4	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT_MEDIAN	2021	122	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT_MEDIAN	2022	129	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT_MEDIAN	2023	129	D
+waiting	GBR	United Kingdom	CM8151_8153	WAIT_MEDIAN	2024	116	D
+waiting	GBR	United Kingdom	CM8154	WAIT	2021	62.5	D
+waiting	GBR	United Kingdom	CM8154	WAIT	2022	66.8	D
+waiting	GBR	United Kingdom	CM8154	WAIT	2023	66.8	D
+waiting	GBR	United Kingdom	CM8154	WAIT	2024	64.9	D
+waiting	GBR	United Kingdom	CM8154	WAIT_MEDIAN	2021	138	D
+waiting	GBR	United Kingdom	CM8154	WAIT_MEDIAN	2022	146	D
+waiting	GBR	United Kingdom	CM8154	WAIT_MEDIAN	2023	145	D
+waiting	GBR	United Kingdom	CM8154	WAIT_MEDIAN	2024	133	D
+waiting	HUN	Hungary	CM131_138	WAIT	2013	24.4	
+waiting	HUN	Hungary	CM131_138	WAIT	2014	25	
+waiting	HUN	Hungary	CM131_138	WAIT	2015	27	
+waiting	HUN	Hungary	CM131_138	WAIT	2016	14.8	
+waiting	HUN	Hungary	CM131_138	WAIT	2017	10.1	
+waiting	HUN	Hungary	CM131_138	WAIT	2018	12.4	
+waiting	HUN	Hungary	CM131_138	WAIT	2019	10.6	
+waiting	HUN	Hungary	CM131_138	WAIT	2020	18.4	
+waiting	HUN	Hungary	CM131_138	WAIT	2021	21.8	
+waiting	HUN	Hungary	CM131_138	WAIT	2022	22.4	
+waiting	HUN	Hungary	CM131_138	WAIT	2023	15.9	
+waiting	HUN	Hungary	CM131_138	WAIT	2024	16.6	
+waiting	HUN	Hungary	CM131_138	WAIT	2025	17.4	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2013	34	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2014	39	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2015	43.2	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2016	35.9	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2017	34	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2018	36	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2019	30	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2020	29	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2021	25	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2022	38	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2023	28	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2024	31	
+waiting	HUN	Hungary	CM131_138	WAIT_MEDIAN	2025	31	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2013	45.7	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2014	45	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2015	44	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2016	41.6	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2017	39.5	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2018	35.9	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2019	35.7	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2020	32	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2021	28.7	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2022	34.9	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2023	38.3	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2024	39.6	
+waiting	HUN	Hungary	CM8151_8153	WAIT	2025	45.2	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2013	74	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2014	75	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2015	69.9	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2016	63.7	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2017	55	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2018	43	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2019	38	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2020	14	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2021	5	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2022	26	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2023	34	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2024	34	
+waiting	HUN	Hungary	CM8151_8153	WAIT_MEDIAN	2025	64	
+waiting	HUN	Hungary	CM8154	WAIT	2013	55	
+waiting	HUN	Hungary	CM8154	WAIT	2014	57	
+waiting	HUN	Hungary	CM8154	WAIT	2015	58	
+waiting	HUN	Hungary	CM8154	WAIT	2016	56.8	
+waiting	HUN	Hungary	CM8154	WAIT	2017	51.2	
+waiting	HUN	Hungary	CM8154	WAIT	2018	48.6	
+waiting	HUN	Hungary	CM8154	WAIT	2019	50.2	
+waiting	HUN	Hungary	CM8154	WAIT	2020	48.1	
+waiting	HUN	Hungary	CM8154	WAIT	2021	52.5	
+waiting	HUN	Hungary	CM8154	WAIT	2022	51.2	
+waiting	HUN	Hungary	CM8154	WAIT	2023	59.9	
+waiting	HUN	Hungary	CM8154	WAIT	2024	63.8	
+waiting	HUN	Hungary	CM8154	WAIT	2025	72	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2013	110	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2014	114	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2015	123.5	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2016	112.3	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2017	95	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2018	85	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2019	91	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2020	78	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2021	110.5	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2022	101	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2023	155.5	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2024	189	
+waiting	HUN	Hungary	CM8154	WAIT_MEDIAN	2025	229	
+waiting	ISR	Israel	CM131_138	WAIT	2014	38	
+waiting	ISR	Israel	CM131_138	WAIT	2015	46	B
+waiting	ISR	Israel	CM131_138	WAIT	2024	27.2	BD
+waiting	ISR	Israel	CM131_138	WAIT_MEDIAN	2014	58	
+waiting	ISR	Israel	CM131_138	WAIT_MEDIAN	2015	77	B
+waiting	ISR	Israel	CM131_138	WAIT_MEDIAN	2024	50	BD
+waiting	ISR	Israel	CM8151_8153	WAIT	2014	32	
+waiting	ISR	Israel	CM8151_8153	WAIT	2015	33	B
+waiting	ISR	Israel	CM8151_8153	WAIT	2024	32.2	BD
+waiting	ISR	Israel	CM8151_8153	WAIT_MEDIAN	2014	56	
+waiting	ISR	Israel	CM8151_8153	WAIT_MEDIAN	2015	56	B
+waiting	ISR	Israel	CM8151_8153	WAIT_MEDIAN	2024	57	BD
+waiting	ISR	Israel	CM8154	WAIT	2014	45	
+waiting	ISR	Israel	CM8154	WAIT	2015	48	B
+waiting	ISR	Israel	CM8154	WAIT	2024	37.2	BD
+waiting	ISR	Israel	CM8154	WAIT_MEDIAN	2014	82	
+waiting	ISR	Israel	CM8154	WAIT_MEDIAN	2015	85	B
+waiting	ISR	Israel	CM8154	WAIT_MEDIAN	2024	70	BD
+waiting	ITA	Italy	CM131_138	WAIT	2013	18.6	
+waiting	ITA	Italy	CM131_138	WAIT	2014	16.5	
+waiting	ITA	Italy	CM131_138	WAIT	2015	18.4	
+waiting	ITA	Italy	CM131_138	WAIT	2016	20.3	
+waiting	ITA	Italy	CM131_138	WAIT	2017	18.4	
+waiting	ITA	Italy	CM131_138	WAIT	2018	18.7	
+waiting	ITA	Italy	CM131_138	WAIT	2019	18.7	
+waiting	ITA	Italy	CM131_138	WAIT	2020	17.6	
+waiting	ITA	Italy	CM131_138	WAIT	2021	15.3	
+waiting	ITA	Italy	CM131_138	WAIT	2022	17.8	
+waiting	ITA	Italy	CM131_138	WAIT	2023	19.7	
+waiting	ITA	Italy	CM131_138	WAIT	2024	21.8	
+waiting	ITA	Italy	CM131_138	WAIT	2025	22.2	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2013	28	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2014	23	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2015	24	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2016	28	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2017	21	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2018	25	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2019	28	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2020	20	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2021	17	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2022	25	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2023	30	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2024	30	
+waiting	ITA	Italy	CM131_138	WAIT_MEDIAN	2025	30	P
+waiting	ITA	Italy	CM8151_8153	WAIT	2013	31.3	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2014	31.6	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2015	33.1	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2016	33.4	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2017	33.3	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2018	30.5	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2019	29.4	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2020	29.6	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2021	25.8	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2022	27.8	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2023	29.2	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2024	29.8	D
+waiting	ITA	Italy	CM8151_8153	WAIT	2025	29.8	DP
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2013	50	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2014	50	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2015	49	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2016	51	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2017	49	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2018	46	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2019	46	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2020	35	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2021	33	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2022	39	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2023	43	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2024	44	D
+waiting	ITA	Italy	CM8151_8153	WAIT_MEDIAN	2025	45	DP
+waiting	ITA	Italy	CM8154	WAIT	2013	29.8	D
+waiting	ITA	Italy	CM8154	WAIT	2014	29.4	D
+waiting	ITA	Italy	CM8154	WAIT	2015	29.8	D
+waiting	ITA	Italy	CM8154	WAIT	2016	29.8	D
+waiting	ITA	Italy	CM8154	WAIT	2017	29.8	D
+waiting	ITA	Italy	CM8154	WAIT	2018	28.6	D
+waiting	ITA	Italy	CM8154	WAIT	2019	28.1	D
+waiting	ITA	Italy	CM8154	WAIT	2020	28.9	D
+waiting	ITA	Italy	CM8154	WAIT	2021	23.5	D
+waiting	ITA	Italy	CM8154	WAIT	2022	26.8	D
+waiting	ITA	Italy	CM8154	WAIT	2023	28.9	D
+waiting	ITA	Italy	CM8154	WAIT	2024	30.9	D
+waiting	ITA	Italy	CM8154	WAIT	2025	30.7	DP
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2013	45	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2014	43	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2015	42	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2016	42	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2017	41	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2018	41	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2019	42	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2020	34	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2021	30	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2022	38	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2023	42	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2024	45	D
+waiting	ITA	Italy	CM8154	WAIT_MEDIAN	2025	47	DP
+waiting	NLD	Netherlands	CM131_138	WAIT_MEDIAN	2022	63.3	
+waiting	NLD	Netherlands	CM131_138	WAIT_MEDIAN	2023	68.3	
+waiting	NLD	Netherlands	CM131_138	WAIT_MEDIAN	2024	67.6	
+waiting	NLD	Netherlands	CM131_138	WAIT_MEDIAN	2025	60.6	B
+waiting	NLD	Netherlands	CM8151_8153	WAIT_MEDIAN	2022	82.5	D
+waiting	NLD	Netherlands	CM8151_8153	WAIT_MEDIAN	2023	64.3	D
+waiting	NLD	Netherlands	CM8151_8153	WAIT_MEDIAN	2024	60.1	D
+waiting	NLD	Netherlands	CM8151_8153	WAIT_MEDIAN	2025	67.5	BD
+waiting	NLD	Netherlands	CM8154	WAIT_MEDIAN	2022	95.6	D
+waiting	NLD	Netherlands	CM8154	WAIT_MEDIAN	2023	76.3	D
+waiting	NLD	Netherlands	CM8154	WAIT_MEDIAN	2024	68.7	D
+waiting	NLD	Netherlands	CM8154	WAIT_MEDIAN	2025	78.1	BD
+waiting	NOR	Norway	CM131_138	WAIT	2012	62.3	D
+waiting	NOR	Norway	CM131_138	WAIT	2013	56.1	D
+waiting	NOR	Norway	CM131_138	WAIT	2014	47	D
+waiting	NOR	Norway	CM131_138	WAIT	2015	53.1	D
+waiting	NOR	Norway	CM131_138	WAIT	2016	54	D
+waiting	NOR	Norway	CM131_138	WAIT	2017	59.1	D
+waiting	NOR	Norway	CM131_138	WAIT	2018	67	D
+waiting	NOR	Norway	CM131_138	WAIT	2019	64.8	D
+waiting	NOR	Norway	CM131_138	WAIT	2020	71.4	D
+waiting	NOR	Norway	CM131_138	WAIT	2021	65.5	D
+waiting	NOR	Norway	CM131_138	WAIT	2022	75.1	D
+waiting	NOR	Norway	CM131_138	WAIT	2023	81.3	D
+waiting	NOR	Norway	CM131_138	WAIT	2024	86.1	BD
+waiting	NOR	Norway	CM131_138	WAIT	2025	86.5	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2012	110	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2013	100	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2014	84	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2015	95	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2016	97	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2017	108	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2018	132	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2019	124	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2020	147	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2021	128	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2022	155	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2023	172	D
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2024	194	BD
+waiting	NOR	Norway	CM131_138	WAIT_MEDIAN	2025	205	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2012	72.6	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2013	72.2	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2014	70.7	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2015	68.4	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2016	61.2	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2017	64.3	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2018	68	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2019	70.7	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2020	77.9	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2021	79.3	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2022	84.4	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2023	85.3	D
+waiting	NOR	Norway	CM8151_8153	WAIT	2024	85.8	BD
+waiting	NOR	Norway	CM8151_8153	WAIT	2025	82	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2012	134	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2013	135	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2014	132	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2015	125	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2016	110	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2017	114	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2018	123	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2019	130	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2020	147	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2021	151	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2022	169	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2023	176	D
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2024	176	BD
+waiting	NOR	Norway	CM8151_8153	WAIT_MEDIAN	2025	162	D
+waiting	NOR	Norway	CM8154	WAIT	2012	83	D
+waiting	NOR	Norway	CM8154	WAIT	2013	81.9	D
+waiting	NOR	Norway	CM8154	WAIT	2014	80.7	D
+waiting	NOR	Norway	CM8154	WAIT	2015	79	D
+waiting	NOR	Norway	CM8154	WAIT	2016	73.9	D
+waiting	NOR	Norway	CM8154	WAIT	2017	76.7	D
+waiting	NOR	Norway	CM8154	WAIT	2018	79.8	D
+waiting	NOR	Norway	CM8154	WAIT	2019	82.4	D
+waiting	NOR	Norway	CM8154	WAIT	2020	86.5	D
+waiting	NOR	Norway	CM8154	WAIT	2021	85.5	D
+waiting	NOR	Norway	CM8154	WAIT	2022	89.1	D
+waiting	NOR	Norway	CM8154	WAIT	2023	92.2	D
+waiting	NOR	Norway	CM8154	WAIT	2024	91.2	BD
+waiting	NOR	Norway	CM8154	WAIT	2025	90.9	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2012	162	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2013	163.5	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2014	165	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2015	158	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2016	139	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2017	141	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2018	152	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2019	160	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2020	182	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2021	175	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2022	196	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2023	218	D
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2024	222	BD
+waiting	NOR	Norway	CM8154	WAIT_MEDIAN	2025	209	D
+waiting	NZL	New Zealand	CM131_138	WAIT	2003	39.8	
+waiting	NZL	New Zealand	CM131_138	WAIT	2004	33.9	
+waiting	NZL	New Zealand	CM131_138	WAIT	2005	37	
+waiting	NZL	New Zealand	CM131_138	WAIT	2006	36.4	
+waiting	NZL	New Zealand	CM131_138	WAIT	2007	32.5	
+waiting	NZL	New Zealand	CM131_138	WAIT	2008	44.4	
+waiting	NZL	New Zealand	CM131_138	WAIT	2009	50.2	
+waiting	NZL	New Zealand	CM131_138	WAIT	2010	56.9	
+waiting	NZL	New Zealand	CM131_138	WAIT	2011	45.4	
+waiting	NZL	New Zealand	CM131_138	WAIT	2012	47	
+waiting	NZL	New Zealand	CM131_138	WAIT	2013	39.7	
+waiting	NZL	New Zealand	CM131_138	WAIT	2014	36.5	
+waiting	NZL	New Zealand	CM131_138	WAIT	2015	32.7	
+waiting	NZL	New Zealand	CM131_138	WAIT	2016	37	
+waiting	NZL	New Zealand	CM131_138	WAIT	2017	36.6	
+waiting	NZL	New Zealand	CM131_138	WAIT	2018	40.7	
+waiting	NZL	New Zealand	CM131_138	WAIT	2019	34	
+waiting	NZL	New Zealand	CM131_138	WAIT	2020	39.1	
+waiting	NZL	New Zealand	CM131_138	WAIT	2021	52.1	
+waiting	NZL	New Zealand	CM131_138	WAIT	2022	49.6	
+waiting	NZL	New Zealand	CM131_138	WAIT	2023	54.3	
+waiting	NZL	New Zealand	CM131_138	WAIT	2024	55.4	
+waiting	NZL	New Zealand	CM131_138	WAIT	2025	65.2	P
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2003	56	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2004	56	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2005	57	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2006	62	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2007	65	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2008	83	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2009	92	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2010	104	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2011	84	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2012	88	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2013	75	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2014	74	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2015	74	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2016	75	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2017	76	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2018	81	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2019	70	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2020	75	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2021	95	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2022	91	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2023	101	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2024	104	
+waiting	NZL	New Zealand	CM131_138	WAIT_MEDIAN	2025	120	P
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2003	37.2	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2004	33.2	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2005	31.2	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2006	37.2	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2007	42	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2008	43.1	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2009	45.5	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2010	49.8	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2011	48.7	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2012	53.6	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2013	53.6	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2014	45.5	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2015	38	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2016	39.5	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2017	34.8	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2018	42.5	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2019	55.1	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2020	58.3	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2021	62.2	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2022	72.3	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2023	73.3	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2024	70.5	
+waiting	NZL	New Zealand	CM8151_8153	WAIT	2025	72.7	P
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2003	52	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2004	46	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2005	44	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2006	63	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2007	77	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2008	78	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2009	82	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2010	91	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2011	90	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2012	99	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2013	98	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2014	85	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2015	76	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2016	76	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2017	73	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2018	81	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2019	99	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2020	106	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2021	112	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2022	155	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2023	163	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2024	154	
+waiting	NZL	New Zealand	CM8151_8153	WAIT_MEDIAN	2025	158	P
+waiting	NZL	New Zealand	CM8154	WAIT	2003	41.5	
+waiting	NZL	New Zealand	CM8154	WAIT	2004	36.5	
+waiting	NZL	New Zealand	CM8154	WAIT	2005	32	
+waiting	NZL	New Zealand	CM8154	WAIT	2006	38.6	
+waiting	NZL	New Zealand	CM8154	WAIT	2007	43.3	
+waiting	NZL	New Zealand	CM8154	WAIT	2008	43.9	
+waiting	NZL	New Zealand	CM8154	WAIT	2009	46.6	
+waiting	NZL	New Zealand	CM8154	WAIT	2010	53.5	
+waiting	NZL	New Zealand	CM8154	WAIT	2011	52.9	
+waiting	NZL	New Zealand	CM8154	WAIT	2012	59.2	
+waiting	NZL	New Zealand	CM8154	WAIT	2013	61.4	
+waiting	NZL	New Zealand	CM8154	WAIT	2014	51.3	
+waiting	NZL	New Zealand	CM8154	WAIT	2015	41.2	
+waiting	NZL	New Zealand	CM8154	WAIT	2016	41	
+waiting	NZL	New Zealand	CM8154	WAIT	2017	36.5	
+waiting	NZL	New Zealand	CM8154	WAIT	2018	47.6	
+waiting	NZL	New Zealand	CM8154	WAIT	2019	60.8	
+waiting	NZL	New Zealand	CM8154	WAIT	2020	64.2	
+waiting	NZL	New Zealand	CM8154	WAIT	2021	69.4	
+waiting	NZL	New Zealand	CM8154	WAIT	2022	78.1	
+waiting	NZL	New Zealand	CM8154	WAIT	2023	82.1	
+waiting	NZL	New Zealand	CM8154	WAIT	2024	81.3	
+waiting	NZL	New Zealand	CM8154	WAIT	2025	84.8	P
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2003	63	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2004	46	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2005	43	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2006	65	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2007	77	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2008	79	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2009	84	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2010	99	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2011	97	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2012	110	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2013	112	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2014	95	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2015	78	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2016	79	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2017	75	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2018	89	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2019	106	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2020	120	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2021	127	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2022	193	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2023	223	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2024	218	
+waiting	NZL	New Zealand	CM8154	WAIT_MEDIAN	2025	213	P
+waiting	PER	Peru	CM131_138	WAIT	2024	17.7	D
+waiting	PER	Peru	CM131_138	WAIT_MEDIAN	2024	30	D
+waiting	PER	Peru	CM8151_8153	WAIT	2024	24.2	D
+waiting	PER	Peru	CM8151_8153	WAIT_MEDIAN	2024	52	D
+waiting	POL	Poland	CM131_138	WAIT	2012	79	
+waiting	POL	Poland	CM131_138	WAIT	2013	82	
+waiting	POL	Poland	CM131_138	WAIT	2014	84	
+waiting	POL	Poland	CM131_138	WAIT	2015	85	
+waiting	POL	Poland	CM131_138	WAIT	2016	85	
+waiting	POL	Poland	CM131_138	WAIT	2017	80	
+waiting	POL	Poland	CM131_138	WAIT	2018	71	
+waiting	POL	Poland	CM131_138	WAIT	2019	46	
+waiting	POL	Poland	CM131_138	WAIT	2020	26	
+waiting	POL	Poland	CM131_138	WAIT	2021	11	
+waiting	POL	Poland	CM131_138	WAIT	2022	11	
+waiting	POL	Poland	CM131_138	WAIT	2023	10	
+waiting	POL	Poland	CM131_138	WAIT	2024	13	
+waiting	POL	Poland	CM131_138	WAIT	2025	13	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2012	294	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2013	371	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2014	384	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2015	414	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2016	420	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2017	386	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2018	246	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2019	69	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2020	26	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2021	27	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2022	27	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2023	25	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2024	30	
+waiting	POL	Poland	CM131_138	WAIT_MEDIAN	2025	27	
+waiting	POL	Poland	CM8151_8153	WAIT	2012	69	
+waiting	POL	Poland	CM8151_8153	WAIT	2013	71	
+waiting	POL	Poland	CM8151_8153	WAIT	2014	73	
+waiting	POL	Poland	CM8151_8153	WAIT	2015	73	
+waiting	POL	Poland	CM8151_8153	WAIT	2016	77	D
+waiting	POL	Poland	CM8151_8153	WAIT	2017	72	D
+waiting	POL	Poland	CM8151_8153	WAIT	2018	66	D
+waiting	POL	Poland	CM8151_8153	WAIT	2019	57	D
+waiting	POL	Poland	CM8151_8153	WAIT	2020	43	D
+waiting	POL	Poland	CM8151_8153	WAIT	2021	42	D
+waiting	POL	Poland	CM8151_8153	WAIT	2022	41	D
+waiting	POL	Poland	CM8151_8153	WAIT	2023	45	D
+waiting	POL	Poland	CM8151_8153	WAIT	2024	43	D
+waiting	POL	Poland	CM8151_8153	WAIT	2025	51	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2012	205	
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2013	221	
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2014	231	
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2015	243	
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2016	276	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2017	246	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2018	179	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2019	120	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2020	72.5	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2021	66	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2022	66	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2023	75	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2024	68.5	D
+waiting	POL	Poland	CM8151_8153	WAIT_MEDIAN	2025	91	D
+waiting	POL	Poland	CM8154	WAIT	2012	77	
+waiting	POL	Poland	CM8154	WAIT	2013	80	
+waiting	POL	Poland	CM8154	WAIT	2014	82	
+waiting	POL	Poland	CM8154	WAIT	2015	81	
+waiting	POL	Poland	CM8154	WAIT	2016	81	D
+waiting	POL	Poland	CM8154	WAIT	2017	77	D
+waiting	POL	Poland	CM8154	WAIT	2018	72	D
+waiting	POL	Poland	CM8154	WAIT	2019	66	D
+waiting	POL	Poland	CM8154	WAIT	2020	57	D
+waiting	POL	Poland	CM8154	WAIT	2021	54	D
+waiting	POL	Poland	CM8154	WAIT	2022	55	D
+waiting	POL	Poland	CM8154	WAIT	2023	56	D
+waiting	POL	Poland	CM8154	WAIT	2024	56	D
+waiting	POL	Poland	CM8154	WAIT	2025	66	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2012	292	
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2013	328	
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2014	345	
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2015	357	
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2016	382	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2017	335	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2018	253	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2019	176	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2020	112.5	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2021	102	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2022	110	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2023	105	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2024	109	D
+waiting	POL	Poland	CM8154	WAIT_MEDIAN	2025	151	D
+waiting	PRT	Portugal	CM131_138	WAIT	2006	67.3	
+waiting	PRT	Portugal	CM131_138	WAIT	2007	60.9	
+waiting	PRT	Portugal	CM131_138	WAIT	2008	50.5	
+waiting	PRT	Portugal	CM131_138	WAIT	2009	33.4	
+waiting	PRT	Portugal	CM131_138	WAIT	2010	28	
+waiting	PRT	Portugal	CM131_138	WAIT	2011	24	
+waiting	PRT	Portugal	CM131_138	WAIT	2012	37.3	
+waiting	PRT	Portugal	CM131_138	WAIT	2013	40.4	
+waiting	PRT	Portugal	CM131_138	WAIT	2014	46.3	
+waiting	PRT	Portugal	CM131_138	WAIT	2015	49.5	
+waiting	PRT	Portugal	CM131_138	WAIT	2016	56	
+waiting	PRT	Portugal	CM131_138	WAIT	2017	56	
+waiting	PRT	Portugal	CM131_138	WAIT	2018	58.9	
+waiting	PRT	Portugal	CM131_138	WAIT	2019	57.1	
+waiting	PRT	Portugal	CM131_138	WAIT	2020	54.8	
+waiting	PRT	Portugal	CM131_138	WAIT	2021	49.2	
+waiting	PRT	Portugal	CM131_138	WAIT	2022	53.1	
+waiting	PRT	Portugal	CM131_138	WAIT	2023	53.8	
+waiting	PRT	Portugal	CM131_138	WAIT	2024	57.5	
+waiting	PRT	Portugal	CM131_138	WAIT	2025	54.6	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2006	155.1	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2007	135.9	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2008	92.1	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2009	63	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2010	56.1	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2011	48.9	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2012	62.4	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2013	66.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2014	80.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2015	88.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2016	105.5	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2017	105.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2018	118.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2019	107.6	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2020	107.4	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2021	88.4	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2022	96.6	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2023	97.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2024	105.7	
+waiting	PRT	Portugal	CM131_138	WAIT_MEDIAN	2025	101.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2006	51.2	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2007	50.3	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2008	50.6	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2009	45.5	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2010	42.9	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2011	49.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2012	52.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2013	47.9	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2014	48.6	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2015	55.2	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2016	53.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2017	54.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2018	55.9	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2019	56.3	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2020	56.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2021	59.8	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2022	60.9	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2023	65.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2024	64.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT	2025	57.1	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2006	96	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2007	92.1	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2008	92.1	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2009	75.9	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2010	62.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2011	86.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2012	102.6	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2013	82.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2014	84.5	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2015	116.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2016	104.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2017	110.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2018	126.2	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2019	125.7	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2020	136.5	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2021	149.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2022	143.6	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2023	159.6	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2024	151.4	
+waiting	PRT	Portugal	CM8151_8153	WAIT_MEDIAN	2025	119.5	
+waiting	PRT	Portugal	CM8154	WAIT	2006	80.6	
+waiting	PRT	Portugal	CM8154	WAIT	2007	77.9	
+waiting	PRT	Portugal	CM8154	WAIT	2008	78.1	
+waiting	PRT	Portugal	CM8154	WAIT	2009	69.4	
+waiting	PRT	Portugal	CM8154	WAIT	2010	63.1	
+waiting	PRT	Portugal	CM8154	WAIT	2011	74.8	
+waiting	PRT	Portugal	CM8154	WAIT	2012	76.4	
+waiting	PRT	Portugal	CM8154	WAIT	2013	70.8	
+waiting	PRT	Portugal	CM8154	WAIT	2014	75.3	
+waiting	PRT	Portugal	CM8154	WAIT	2015	80.7	
+waiting	PRT	Portugal	CM8154	WAIT	2016	80.6	
+waiting	PRT	Portugal	CM8154	WAIT	2017	81.8	
+waiting	PRT	Portugal	CM8154	WAIT	2018	84.5	
+waiting	PRT	Portugal	CM8154	WAIT	2019	83	
+waiting	PRT	Portugal	CM8154	WAIT	2020	82.5	
+waiting	PRT	Portugal	CM8154	WAIT	2021	76.8	
+waiting	PRT	Portugal	CM8154	WAIT	2022	73.1	
+waiting	PRT	Portugal	CM8154	WAIT	2023	73.3	
+waiting	PRT	Portugal	CM8154	WAIT	2024	66.4	
+waiting	PRT	Portugal	CM8154	WAIT	2025	69.4	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2006	257.1	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2007	207	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2008	195	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2009	161.1	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2010	134.1	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2011	195	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2012	206.6	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2013	181.8	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2014	188.3	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2015	200.4	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2016	202.5	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2017	192.4	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2018	203.8	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2019	183.6	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2020	196.6	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2021	178.4	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2022	167.6	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2023	167.4	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2024	160.7	
+waiting	PRT	Portugal	CM8154	WAIT_MEDIAN	2025	165.4	
+waiting	SWE	Sweden	CM131_138	WAIT	2017	16.2	
+waiting	SWE	Sweden	CM131_138	WAIT	2018	19.9	D
+waiting	SWE	Sweden	CM131_138	WAIT	2019	22.6	D
+waiting	SWE	Sweden	CM131_138	WAIT	2020	17.8	
+waiting	SWE	Sweden	CM131_138	WAIT	2021	20.7	
+waiting	SWE	Sweden	CM131_138	WAIT	2022	29	
+waiting	SWE	Sweden	CM131_138	WAIT	2023	30.7	
+waiting	SWE	Sweden	CM131_138	WAIT	2024	26.9	
+waiting	SWE	Sweden	CM131_138	WAIT	2025	20.4	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2017	48	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2018	51	D
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2019	48	D
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2020	48	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2021	43	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2022	53	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2023	51	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2024	43	
+waiting	SWE	Sweden	CM131_138	WAIT_MEDIAN	2025	39	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2017	35	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2019	29.3	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2020	30.6	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2021	51.4	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2022	45.9	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2023	45.4	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2024	43.7	
+waiting	SWE	Sweden	CM8151_8153	WAIT	2025	39.8	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2017	75	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2019	71	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2020	78	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2021	95	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2022	81	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2023	82	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2024	80	
+waiting	SWE	Sweden	CM8151_8153	WAIT_MEDIAN	2025	75	
+waiting	SWE	Sweden	CM8154	WAIT	2017	46.3	
+waiting	SWE	Sweden	CM8154	WAIT	2019	48.3	
+waiting	SWE	Sweden	CM8154	WAIT	2020	42.8	
+waiting	SWE	Sweden	CM8154	WAIT	2021	73	
+waiting	SWE	Sweden	CM8154	WAIT	2022	65.5	
+waiting	SWE	Sweden	CM8154	WAIT	2023	65.8	
+waiting	SWE	Sweden	CM8154	WAIT	2024	59.3	
+waiting	SWE	Sweden	CM8154	WAIT	2025	55.2	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2017	90	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2019	96	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2020	119	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2021	173	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2022	133	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2023	129	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2024	111	
+waiting	SWE	Sweden	CM8154	WAIT_MEDIAN	2025	101	

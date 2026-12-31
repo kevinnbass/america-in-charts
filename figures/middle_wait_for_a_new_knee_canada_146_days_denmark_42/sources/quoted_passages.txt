@@ -1,0 +1,94 @@
+PASSAGES FROM THE SAVED SOURCES, WORD FOR WORD (addresses and checksums: sources.tsv)
+
+== OECD, Definitions, Sources and Methods 2025, waiting times: Canada
+Methodology: The reference period for the data is April 1 st through September 30th of each year or the nearest
+six month proxy for provinces unable to produce data for the reference period.
+Deviation from the definition: The definition of start date for wait time measurement is defined as follows:
+“Waiting for a health service begins with the booking of a service, which is when the patient and the appropriate
+physician agree to a service, and the patient is ready to receive it.” The definition of finish date for wait time
+measurement was defined as follows: “Waiting for a service ends when the patient receives the service, or the
+initial service in a series of treatments or services.”
+Estimation:
+- The median waiting time is an estimation of weighted median for all procedures with the exception of hip
+fracture repair. The ten provinces provide CIHI with summary level data and volumes.
+
+== the same, Denmark
+Source: The National Patient Register, The Danish Health Data Authority.
+Coverage:
+- Data not available for the year 2019 due to a change in hospital registration and ongoing methodological work.
+   Data for 2018 and earlier years cannot be compared to data for 2020 onwards because of new methodology
+and new waiting time definition.
+- Data for waiting times from specialist assessment to treatment only. Data are not available for waiting times of
+patients on the list.
+- Data include patients in both private and public hospitals (publicly-funded only) and only include active
+waiting time. If the patient thus decides to voluntarily wait longer for a surgery, this is not included.
+Deviation from the definition: From 2020 onwards, the waiting time is measured from the NOMESCO
+Classification of Surgical Procedures (see Methodology above) as the waiting time from referral to treatment
+start based on markers used in The National Patient Register, where the operation is carried out within 3 days of
+the marker for treatment start. This is the methods used to report waiting times in Denmark.
+    Deviation from the definition: Data up until 2018 follow the "referral-to-treatment" waiting time definition.
+For instance, once the patient gets the surgery then the time starts from the GP referral to the specialist visit.
+    Break in time series in 2020 due to a change in methodology and definition.
+
+== the same, Norway
+Waiting times for Norway are longer because they start from the date the GP referral is received, not
+the date the GP referral is assessed. Waiting times from specialist assessment to treatment is defined by the
+difference between the date the patient was added to the waiting list in the hospital, to the date the patient was
+admitted for treatment. This definition differs from the OECD definition because the start of waiting is defined
+by the date the patient is added onto the waiting list, not the date assessment is done. The end of the waiting
+time is the date the treatment is done (according to actual surgical procedures codes). As a consequence, waiting
+times published for Norway are longer than they would be using the OECD definition.
+
+== the same, Australia
+    Methodology: The year reported is the financial year 1 July to 30 June (e.g. 2019-20 is reported as 2019).
+- Data are for patients admitted from elective surgery waiting lists managed by public hospitals. This includes
+private patients in public hospitals and may include public patients treated in private hospitals.
+
+== Waiting for Care in Canada, March 2010, printed page 4
+In 2005, all of the provinces and territories agreed to a National Benchmark of 26 weeks (182
+days) for both hip and knee replacement surgeries. A benchmark is a performance goal used by
+the health system to reflect an agreed upon recommended maximum wait time for health
+services. It is thought that within that specified timeframe, no increased negative outcomes are
+associated with waiting. Benchmarks are not a guarantee that a health service will be carried
+out within the agreed upon wait time, but rather they establish a goal for the length of time in
+which a certain percentage of patients will be treated.
+
+== Simonsen and others 2020, accepted version, page 6
+Only around 1% of knee replacements are performed at a private provider, whereas this is around 18-29% for cataract surgeries (see table 2).
+Table 2, knee replacement, share at a private provider under the guarantee: men 2013 0.006, 2014 0.017, 2015 0.008; women 0.009, 0.014, 0.013
+
+== the same, page 4
+"The extended choice" allows patients to receive publicly funded care at a private hospital in Denmark or abroad.
+
+== the same, page 5
+Second, the waiting time guarantee for hospital treatment was differentiated based on the severity of the patients' (both within and across) illnesses. Patients with a low severity could wait up to two months for treatment, whereas patients with a high severity should wait no longer than one month
+
+== the same, page 6
+Due to data limitations, we are only able to identify publicly funded procedures at private providers if they are performed under the waiting time guarantee.
+
+== the same, page 7
+Passive waiting time refers to delays that occur if the patient cancels the appointment, takes time considering whether to be treated, has a scheduled check-up, has a different condition that needs to be treated first, or is undergoing examinations or treatment
+
+== the same, page 12, table 4, seven operations, average days
+Total waiting time: men 73.66, women 76.49. Passive waiting time: men 9.51, women 9.00
+
+== U.S. Census Bureau, P60-291, first page
+In 2025, 26.7 million people (7.9 percent) were uninsured for the entire year, not statistically different from 2024
+
+== borger.dk, Frit og udvidet frit valg af sygehus
+Hvis ventetiden til behandling på et offentligt sygehus overstiger 30 dage, har du ret til at vælge behandling på et privathospital. I perioden 1. juni 2023 til og med 31. december 2024 er fristen for behandling dog 2 måneder. Det vil sige, at du frit kan vælge at blive henvist til et af de privathospitaler, som har indgået aftale med Danske Regioner. 
+
+== Danish guidance 10109 of December 22, 2023, section 4.3
+I sådanne situationer er patienten endeligt udredt og har ret til udvidet frit sygehusvalg til den pågældende behandling, hvis regionen ikke kan tilbyde behandlingen inden for 30 dage på regionens egne sygehuse eller regionens samarbejdssygehuse.
+
+== the same, section 4.6
+Fristen for udvidet frit sygehusvalg til behandling beregnes fra den dato, hvor patienten er endeligt udredt og ikke fra tidspunktet, hvor patienten faktisk afgiver informeret samtykke til behandling, til den dato, hvor behandlingen tilbydes.
+Fristen for udvidet frit sygehusvalg til behandling, hvor sygehuset modtager en henvisning til behandling, beregnes fra den dato, hvor sygehuset modtager henvisningen, til den dato, hvor behandlingen tilbydes.
+
+== Statistics Canada, release of July 29, 2025
+In the survey, a medical specialist is defined as a medical doctor certified to practice in a specified field, for example, a dermatologist, cardiologist, oncologist, radiologist, psychiatrist, or gynecologist. It excludes optometrists, dentists, pharmacists, family doctors and general practitioners.
+35% reported a wait time of less than a month, while 30% waited from one to less than three months and 36% waited three months or more (see Chart 1).
+
+== Statistics Canada, table 1 of July 29, 2025: wait for a first visit to a specialist, percent
+group	less than 1 month	1 to 3	3 to 6	6 to 12	1 to 2 years	2 years or more
+Total	34.5	29.7	17.6	11.4	4.7	2.1

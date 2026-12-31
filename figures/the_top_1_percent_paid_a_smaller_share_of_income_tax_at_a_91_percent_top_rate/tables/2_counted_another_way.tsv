@@ -1,0 +1,18 @@
+question	tax_year	top_1_percent_share_of_income_tax	top_1_percent_share_of_income	note
+our way tried on a year the IRS published	1986	25.78	11.37	IRS: 25.75 and 11.30
+straight line between groups, not a curve	1946	36.02	11.64	curve: 36.04 and 11.64
+straight line between groups, not a curve	1950	34.35	11.24	curve: 34.51 and 11.31
+straight line between groups, not a curve	1963	19.01	8.20	curve: 19.57 and 8.43
+straight line between groups, not a curve	1980	19.01	8.38	curve: 19.20 and 8.47
+top 1% of all families and single adults, not of returns	1963	20.66	9.07	returns: 19.57 and 8.43
+top 1% of all families and single adults, not of returns	2018	42.02	22.22	returns: 40.08 and 20.93
+positive AGI including dependents	2001	33.89	17.53	IRS table 5; all AGIs excluding dependents: 33.22 and 17.41
+positive AGI including dependents	2002	33.71	16.12	IRS table 5; all AGIs excluding dependents: 33.09 and 16.05
+positive AGI including dependents	2003	34.27	16.77	IRS table 5; all AGIs excluding dependents: 33.69 and 16.73
+positive AGI including dependents	2004	36.89	19.00	IRS table 5; all AGIs excluding dependents: 36.28 and 18.99
+positive AGI including dependents	2005	39.38	21.20	IRS table 5; all AGIs excluding dependents: 38.77 and 21.19
+positive AGI including dependents	2006	39.89	22.06	IRS table 5; all AGIs excluding dependents: 39.36 and 22.10
+positive AGI including dependents	2007	40.42	22.82	IRS table 5; all AGIs excluding dependents: 39.81 and 22.86
+positive AGI including dependents	2008	38.02	20.00	IRS table 5; all AGIs excluding dependents: 37.51 and 20.19
+positive AGI including dependents	2009	36.73	16.93	IRS table 5; all AGIs excluding dependents: 36.34 and 17.21
+assuming net gains are long-term and allocating by AGI	1963	19.57	9.14	average rate 27.3, not 30.2

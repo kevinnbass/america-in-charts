@@ -1,0 +1,17 @@
+# Limits
+- **Who is counted.** Workers with pay in jobs under Social Security, and only that pay. About 93% of workers are covered in 2026. Coverage was narrower in the early years, and the self-employed count since 1951.
+- **Reaching the cap.** The federal table counts workers with "maximum earnings", at the cap or over it. Its sister table 4.B4 prints the share below the cap: 63.9% in 1965.
+- **The sample.** The counts of workers come from a 1 percent sample of the agency's earnings file: hundreds of thousands of workers a year. SSA estimates these shares from a sample.
+- **Missing years.** The table has no 1938, 1939, 1941 to 1944 or 1946 to 1949. The lines run straight across.
+- **2024.** The table has no count of workers reaching the cap for 2024 yet. The 6.3% comes from the agency's Fast Facts, whose other years match the table. The table's 2023 count gives 6.3%, too: 11.5 million of 182.7 million.
+- **Preliminary years.** From 2021 on the numbers are preliminary. Between the 2024 and the 2025 edition the share of pay over the cap in 2023 went from 17.4% to 16.3%. In 2022 it was 17.5%, in 2021 19.1%.
+- **Another count of pay.** The 2026 Trustees Report puts the taxed share of pay at 83.2% for 2023 and 82.9% for 2024. The table has 83.7% and 82.6%.
+- **When the lines crossed.** From 1974 to 1978 they are less than one point apart. Pay over the cap is the bigger share in every year since 1975, by more than 2 points since 1979.
+- **1983 isn't a neutral year.** Congress had voted extra raises of the cap in 1977 to reach 90% of pay. 1982 and 1983 are the lowest years for pay over the cap since 1940.
+- **Why pay over the cap grew after 1983.** The Congressional Research Service says it was mainly that top salaries grew faster than the average wage, to which the cap is tied.
+- **The 75-year shares** are a calculation by PolicyViz from Social Security's published balances. The newsletter The Unseen and the Unsaid (June 24, 2026) gets the same 58%: 2.55 of 4.42 percent of taxable pay. The 4.42 stands in the 2026 Trustees Report. The 45% is PolicyViz's own. The Peterson Foundation's page has 48% for the same change, a different estimate. PolicyViz has larger shares for shorter spans: 82% and 73% over 35 years, 68% and 57% over 50. An older report by the Congressional Research Service, on 2021 numbers, had 73% and 57%: the shortfall has grown since.
+- **The $4,188 a month** needs the whole run of years. For somebody born in 1960, 35 years at the cap that start only in 1992 give about $5 less.
+- **The $3.4 trillion** is an estimate for ten years, 2026 to 2035, on the Peterson Foundation's page, which cites Social Security. It counts the extra pay toward pensions.
+- **The base benefit of $127,150 a month** is our sum. It takes pay that averages $10 million a year over 35 years after wage indexing, and the formula for workers who turn 62 in 2027, before later cost-of-living raises. It shows what the present formula does with no cap. Several earlier bills in Congress would have taxed all pay and paid little or nothing more for it.
+- **The $265 billion** is 12.4% of the pay over the cap in 2024. It leaves out what employers and workers would change if the tax came. It isn't an estimate for ten years.
+- **Pay isn't income.** Dividends, interest and capital gains carry no Social Security tax, with or without the cap.

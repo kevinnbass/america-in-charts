@@ -1,0 +1,9 @@
+families	family_cash_income_billion_dollars	all_federal_taxes_billion_dollars	individual_income_tax_billion_dollars	payroll_taxes_billion_dollars
+all	22615.8	4592.4	2319.9	1610.4
+0 to 10	108.2	0.0	-8.2	6.0
+10 to 20	446.2	-20.6	-63.8	37.3
+20 to 30	667.1	19.2	-51.9	62.0
+30 to 40	879.5	69.0	-18.6	75.7
+40 to 50	1138.7	118.9	11.8	90.8
+99 to 99.9	2249.3	673.2	498.2	77.0
+top 0.1	2207.5	737.8	531.7	26.1

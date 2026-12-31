@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Marijuana is now more common at 65+ than at 12 to 17
+
+![Marijuana use in the past month, 2002 to 2025: ages 12 to 17 fall from 8.2 to 5.1 percent, 65 and older rise from 0.4 to 7.1 percent](figures/marijuana_is_now_more_common_at_65_and_older_than_at_12_to_17/CARD.png)
+
+Marijuana in the past month, 2002 to 2025: at 65 and older it rose from 0.4% to 7.1%, at 12 to 17 it fell from 8.2% to 5.1%. Against it: at 16 and 17 it was still 9.2% in 2025.
+
+Folder: [figures/marijuana_is_now_more_common_at_65_and_older_than_at_12_to_17/](figures/marijuana_is_now_more_common_at_65_and_older_than_at_12_to_17/) · [LIMITS](figures/marijuana_is_now_more_common_at_65_and_older_than_at_12_to_17/LIMITS.md)
+
+#### Middle wait for a new knee: Canada 146 days, Denmark 42
+
+![The middle wait for a knee replacement, 2005 to 2025: Canada 99 days in 2008, 198 in 2022, 146 in 2025; Denmark 91 in 2022 and 42 in 2025](figures/middle_wait_for_a_new_knee_canada_146_days_denmark_42/CARD.png)
+
+Middle wait for a new knee in 2025: 146 days in Canada, 42 in Denmark; both cover everybody and spend about the same a person. Against it: the two clocks start at different points, and in 2024 Australia's middle wait was longer than Canada's, 255 days.
+
+Folder: [figures/middle_wait_for_a_new_knee_canada_146_days_denmark_42/](figures/middle_wait_for_a_new_knee_canada_146_days_denmark_42/) · [LIMITS](figures/middle_wait_for_a_new_knee_canada_146_days_denmark_42/LIMITS.md)
+
 #### Cancer's death rate fell to its lowest since 1909
 
 ![Cancer deaths per 100,000 Americans adjusted for age, 1900 to 2024: 138 in 1909, 216 in 1990, 139 in 2024](figures/cancer_kills_americans_at_the_lowest_rate_since_1909/CARD.png)
@@ -145,6 +161,30 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### The top 1% paid a smaller share of the income tax when the top rate was 91%
+
+![Two lines, 1944 to 2023. Share of the federal individual income tax paid by the top 1% of tax returns: 36 percent in 1946, 20 percent in 1963, 38 percent in 2023. Their share of adjusted gross income: 8 percent in 1963, 21 percent in 2023](figures/the_top_1_percent_paid_a_smaller_share_of_income_tax_at_a_91_percent_top_rate/CARD.png)
+
+The top 1%'s share of the federal income tax, by year, beside the top tax rate: 20% in 1963 at a top rate of 91%, 38% in 2023 at 37%. Against it: the top 1%'s share of the income grew even faster, so out of that income it paid 30% in 1963 and 26% in 2023.
+
+Folder: [figures/the_top_1_percent_paid_a_smaller_share_of_income_tax_at_a_91_percent_top_rate/](figures/the_top_1_percent_paid_a_smaller_share_of_income_tax_at_a_91_percent_top_rate/) · [LIMITS](figures/the_top_1_percent_paid_a_smaller_share_of_income_tax_at_a_91_percent_top_rate/LIMITS.md)
+
+#### Washington funded 67% of U.S. research and development. Now companies fund 75%
+
+![Who paid for U.S. research and development, 1953 to 2024: Washington 67 percent in 1964, then 19; companies 31 percent, then 75](figures/washington_funded_67_percent_of_us_research_and_development_now_companies_fund_75_percent/CARD.png)
+
+Who pays for research and development in America: Washington 67% and companies 31% in 1964, companies 75% and Washington 19% in 2024. Against it: in basic research Washington still pays the most, 41% to 34% in 2023.
+
+Folder: [figures/washington_funded_67_percent_of_us_research_and_development_now_companies_fund_75_percent/](figures/washington_funded_67_percent_of_us_research_and_development_now_companies_fund_75_percent/) · [LIMITS](figures/washington_funded_67_percent_of_us_research_and_development_now_companies_fund_75_percent/LIMITS.md)
+
+#### Workers reaching the Social Security cap: 36% in 1965, 6% in 2024
+
+![Two lines, 1937 to 2024. Workers reaching the cap: 3 percent, 36 percent in 1965, 6 percent in 2024. Pay over the cap: 8 percent, 29 percent in 1965, 17 percent in 2024](figures/36_percent_of_workers_reached_the_social_security_cap_in_1965_and_6_percent_in_2024/CARD.png)
+
+Workers in Social Security who reached its cap: 36% in 1965, the peak, and 6% in 2024. Against it: in 1937 only 3% did, and by share of all pay the tax reaches more than in 1965, 83% against 71%.
+
+Folder: [figures/36_percent_of_workers_reached_the_social_security_cap_in_1965_and_6_percent_in_2024/](figures/36_percent_of_workers_reached_the_social_security_cap_in_1965_and_6_percent_in_2024/) · [LIMITS](figures/36_percent_of_workers_reached_the_social_security_cap_in_1965_and_6_percent_in_2024/LIMITS.md)
 
 #### New York City built more homes in the 1920s than since 2000
 
