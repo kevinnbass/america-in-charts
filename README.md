@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### 1 of 24 big federal agencies had finished the list of its own digital locks
+
+![Three rows of 24 squares: 1 filled for the list, 0 for the bill, 0 for the tests. Below, a line with four dates from 2016 to 2032.](figures/1_of_24_federal_agencies_had_finished_the_list_of_its_own_digital_locks/CARD.png)
+
+For more than a decade the government has told everybody to change their digital locks. When auditors checked in 2025, 1 of 24 big agencies had finished the list of its own, none had worked out the whole bill, and none had fully tested the new locks. Against it: 22 had part of a list, the new locks had no finished standard before August 2024, and the audit is read through two outlets.
+
+Folder: [figures/1_of_24_federal_agencies_had_finished_the_list_of_its_own_digital_locks/](figures/1_of_24_federal_agencies_had_finished_the_list_of_its_own_digital_locks/) · [LIMITS](figures/1_of_24_federal_agencies_had_finished_the_list_of_its_own_digital_locks/LIMITS.md)
+
 #### 35 giant failures of the federal government, and who lost the job
 
 ![35 tiles, one for each failure. Twelve are red: somebody was removed. Five are striped: unclear. Eighteen are gray: no removal on record.](figures/35_giant_failures_and_who_lost_the_job/CARD.png)

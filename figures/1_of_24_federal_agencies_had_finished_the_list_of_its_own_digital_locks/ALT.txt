@@ -1,0 +1,7 @@
+Washington hadn't finished listing its digital locks: 1 of 24 agencies had.
+Three rows of 24 squares. One square is one big agency. Filled means finished by September 2025.
+1 of 24 finished the list of its own locks: one square is filled.
+0 of 24 worked out the whole bill: no square is filled.
+0 of 24 fully tested the new locks: no square is filled.
+Below, a line with four dates. April 2016: "we must begin now". May 2023: lists due. Dec. 30, 2026, in rust: "a risk to some traditional public key cryptography". After 2032: planned end of old locks.
+Small print: Unfilled is not "nothing done": 22 agencies had part of the list, 21 part of the bill, and 1 had begun to prepare tests. The list is for the most important systems. National security systems are not in it. Audit: Government Accountability Office, GAO-27-108740, as reported by Cybersecurity Dive and PostQuantum.com.

@@ -1,0 +1,23 @@
+side	what	file	exact_words
+for	Told everybody for more than a decade	cisa_followup_20261230.html	For more than a decade, and specifically during both of President Trump’s administrations, the U.S. Government has been emphasizing the urgency of moving to PQC standards
+for	The new risk	cisa_followup_20261230.html	mathematical discoveries by U.S. frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography
+for	1 of 24, none, none	csdive_gao.html	only one of the 24 major federal agencies had completed the inventorying step, none had identified all necessary funding and none had fully tested PQC algorithms
+for	When the audit ran	pq_audit.html	ran from February 2024 to September 2025
+for	Marks for the list	pq_audit.html	GAO rated one agency as having fully addressed it, 21 as partially, one as minimally and one as not at all
+for	Marks for the bill	pq_audit.html	GAO rated 21 agencies as having partially addressed the practice and three as not having addressed it
+for	Marks for the tests	pq_audit.html	it rated one agency as having partially addressed the practice and the other 23 as not having addressed it
+for	The list was due	m2302.pdf	By May 4, 2023, and annually thereafter until 2035
+for	Record now, open later	m2302.pdf	encrypted data can be recorded now and later decrypted by operators of a future CRQC
+for	Start now	nistir8105.pdf	we must begin now to prepare our information security systems to be able to resist quantum computing
+before	The last phase of the plan of June 2026	m2615.pdf	Phase 5 (Full Migration – 2035)
+against	Moved up to 2030	eo14412.html	transition all HVAs and high impact systems to use PQC for key establishment by December 31, 2030
+against	Moved up to 2031	eo14412.html	transition all HVAs and high impact systems to use PQC for digital signatures by December 31, 2031
+against	No immediate threat	cisa_joint_20261202.html	recent SI advances do not present an immediate and widespread threat to that cryptography
+against	No such computer known	m2615.pdf	A CRQC is not yet known to exist
+against	National security systems are outside	m2302.pdf	excluding national security systems
+against	Too early to test, 16 agencies said	csdive_gao.html	Sixteen of those agencies told GAO that it was too early for testing because most vendors still hadn’t incorporated the new algorithms into their products
+against	First standards only in 2024	nist_202408.html	are the result of an eight-year effort managed by NIST
+against	An earlier end is planned	csrc_transition_2026.html	After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed
+against	The new dates replace the old ones	csrc_transition_2026.html	Its statuses and dates supersede the transition guidelines in SP 800-131A and NIST IR 8547
+for	No agency had tested	pq_audit.html	none of the 24 had tested PQC in its own environment by the end of the audit
+before	The goal of 2022	nsm10.html	mitigating as much of the quantum risk as is feasible by 2035
