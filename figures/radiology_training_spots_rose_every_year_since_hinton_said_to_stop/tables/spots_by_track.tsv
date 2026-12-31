@@ -1,0 +1,84 @@
+year	specialty	track	offered	filled	report	pdf_page_offered	pdf_page_filled
+2016	diagnostic radiology	first year	151	141	2020	18	28
+2016	diagnostic radiology	second year	982	947	2020	19	29
+2016	diagnostic radiology	physicians with earlier training	35	26	2020	19	29
+2016	interventional radiology	first year	3	3	2020	18	28
+2016	interventional radiology	second year	11	11	2020	19	29
+2016	interventional radiology	physicians with earlier training	1	1	2020	19	29
+2016	radiology-nuclear medicine	second year	3	3	2020	19	29
+2016	radiology-nuclear medicine	physicians with earlier training	1	1	2020	19	29
+2017	diagnostic radiology	first year	121	120	2020	18	28
+2017	diagnostic radiology	second year	932	917	2020	19	29
+2017	diagnostic radiology	physicians with earlier training	37	31	2020	19	29
+2017	interventional radiology	first year	29	27	2020	18	28
+2017	interventional radiology	second year	95	91	2020	19	29
+2017	interventional radiology	physicians with earlier training	1	1	2020	19	29
+2017	radiology-nuclear medicine	second year	2	2	2020	19	29
+2017	radiology-nuclear medicine	physicians with earlier training	0	0	2020	19	29
+2018	diagnostic radiology	first year	125	125	2020	18	28
+2018	diagnostic radiology	second year	944	939	2020	19	29
+2018	diagnostic radiology	physicians with earlier training	30	25	2020	19	29
+2018	interventional radiology	first year	35	35	2020	18	28
+2018	interventional radiology	second year	98	98	2020	19	29
+2018	interventional radiology	physicians with earlier training	3	3	2020	19	29
+2018	radiology-nuclear medicine	second year	3	3	2020	19	29
+2018	radiology-nuclear medicine	physicians with earlier training	0	0	2020	19	29
+2019	diagnostic radiology	first year	123	122	2020	18	28
+2019	diagnostic radiology	second year	965	950	2020	19	29
+2019	diagnostic radiology	physicians with earlier training	29	27	2020	19	29
+2019	interventional radiology	first year	37	37	2020	18	28
+2019	interventional radiology	second year	113	113	2020	19	29
+2019	interventional radiology	physicians with earlier training	1	1	2020	19	29
+2019	radiology-nuclear medicine	second year	2	2	2020	19	29
+2019	radiology-nuclear medicine	physicians with earlier training	0	0	2020	19	29
+2020	diagnostic radiology	first year	123	116	2020	18	28
+2020	diagnostic radiology	second year	990	967	2020	19	29
+2020	diagnostic radiology	physicians with earlier training	33	28	2020	19	29
+2020	interventional radiology	first year	38	37	2020	18	28
+2020	interventional radiology	second year	118	111	2020	19	29
+2020	interventional radiology	physicians with earlier training	0	0	2020	19	29
+2020	radiology-nuclear medicine	second year	3	2	2020	19	29
+2020	radiology-nuclear medicine	physicians with earlier training	0	0	2020	19	29
+2021	diagnostic radiology	first year	122	118	2021	18	28
+2021	diagnostic radiology	second year	986	979	2021	19	29
+2021	diagnostic radiology	physicians with earlier training	31	23	2021	19	29
+2021	interventional radiology	first year	41	38	2021	18	28
+2021	interventional radiology	second year	121	117	2021	19	29
+2021	interventional radiology	physicians with earlier training	2	2	2021	19	29
+2021	radiology-nuclear medicine	second year	2	2	2021	19	29
+2021	radiology-nuclear medicine	physicians with earlier training	1	1	2021	19	29
+2022	diagnostic radiology	first year	132	132	2026	29	44
+2022	diagnostic radiology	second year	997	996	2026	30	45
+2022	diagnostic radiology	physicians with earlier training	26	26	2026	30	45
+2022	interventional radiology	first year	45	45	2026	29	44
+2022	interventional radiology	second year	123	123	2026	30	45
+2022	interventional radiology	physicians with earlier training	1	1	2026	30	45
+2022	radiology-nuclear medicine	second year	3	3	2026	30	45
+2023	diagnostic radiology	first year	143	143	2026	29	44
+2023	diagnostic radiology	second year	1006	1006	2026	30	45
+2023	diagnostic radiology	physicians with earlier training	27	27	2026	30	45
+2023	interventional radiology	first year	51	51	2026	29	44
+2023	interventional radiology	second year	125	123	2026	30	45
+2023	interventional radiology	physicians with earlier training	2	2	2026	30	45
+2023	radiology-nuclear medicine	second year	2	2	2026	30	45
+2024	diagnostic radiology	first year	145	142	2026	29	44
+2024	diagnostic radiology	second year	1017	1016	2026	30	45
+2024	diagnostic radiology	physicians with earlier training	24	24	2026	30	45
+2024	interventional radiology	first year	51	50	2026	29	44
+2024	interventional radiology	second year	137	135	2026	30	45
+2024	interventional radiology	physicians with earlier training	2	2	2026	30	45
+2024	radiology-nuclear medicine	second year	3	3	2026	30	45
+2025	diagnostic radiology	first year	151	147	2026	29	44
+2025	diagnostic radiology	second year	1057	1042	2026	30	45
+2025	diagnostic radiology	physicians with earlier training	28	27	2026	30	45
+2025	interventional radiology	first year	52	52	2026	29	44
+2025	interventional radiology	second year	150	147	2026	30	45
+2025	interventional radiology	physicians with earlier training	11	8	2026	30	45
+2025	radiology-nuclear medicine	second year	2	2	2026	30	45
+2026	diagnostic radiology	first year	156	148	2026	29	44
+2026	diagnostic radiology	second year	1083	1066	2026	30	45
+2026	diagnostic radiology	physicians with earlier training	29	24	2026	30	45
+2026	interventional radiology	first year	70	66	2026	29	44
+2026	interventional radiology	second year	168	162	2026	30	45
+2026	interventional radiology	physicians with earlier training	7	7	2026	30	45
+2026	radiology-nuclear medicine	second year	2	2	2026	30	45

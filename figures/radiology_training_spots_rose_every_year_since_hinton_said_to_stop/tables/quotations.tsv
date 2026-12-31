@@ -1,0 +1,12 @@
+id	who	words	file
+hinton_whole	Geoffrey Hinton at a conference in Toronto, 2016	If you work as a radiologist, you’re like the coyote that’s already over the edge of the cliff but hasn’t looked down so doesn’t realize there’s no ground underneath him. People should stop training radiologists now	booth.html
+hinton_time	the same	It’s just completely obvious that within five years, deep learning is going to do better than radiologists because it’s going to be able to get a lot more experience. It might be 10 years, but we’ve got plenty of radiologists already.	booth.html
+godfather	Chicago Booth Review on Hinton	Geoffrey Hinton, the “godfather of AI” and a Nobel laureate	booth.html
+later	Chicago Booth Review on Hinton’s later word	In a 2025 email to The New York Times , he said he had spoken too broadly in 2016. He meant image analysis, not the entire job of a radiologist, and was wrong about the timing but not the direction.	booth.html
+later_forecast	the same	His forecast now is that most medical images will be interpreted by “a combination of AI and a radiologist.”	booth.html
+technology	Chicago Booth Review on the technology	it was not wrong in terms of the technology. AI has become entrenched in medical imaging.	booth.html
+products	the same	The ACR now lists more than 500 FDA-cleared AI imaging products	booth.html
+witness	Joshua Gans, who was in the room	I was there when Geoff Hinton said this in 2016: People should stop training radiologists now.	gans.html
+conference	Creative Destruction Lab, the host	“Machine Learning and the Market for Intelligence” on October 27th, 2016	cdl.html
+same_conference	Data Skeptic on the conference	At the 2016 Machine Learning and the Market for Intelligence conference, AI pioneer and researcher Geoffrey Hinton made a controversial statement	dataskeptic.html
+offers	AMN Healthcare on what it counts	the Review tracks physician and APP starting salaries and other recruiting incentives, rather than total annual compensation	amn_2026_review.pdf

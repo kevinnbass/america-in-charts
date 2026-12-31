@@ -194,6 +194,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### In 2016 Hinton said to stop training radiologists. The training spots rose every year since.
+
+![Eleven bars, radiology training spots offered in America's residency match: 1,183 in 2016, the year Geoffrey Hinton said that people should stop training radiologists, then more every year, to 1,513 in 2026](figures/radiology_training_spots_rose_every_year_since_hinton_said_to_stop/CARD.png)
+
+In 2016 Geoffrey Hinton, the “godfather of AI,” said that people should stop training radiologists now. America's residency match offered 1,183 radiology training spots that year and 1,513 in 2026, more every year than the year before. Against it: that holds for diagnostic and interventional radiology together, and diagnostic alone fell in 2017; the whole match grew faster, 44 percent against 28; and Hinton has said since that he meant reading images, not the whole job.
+
+Folder: [figures/radiology_training_spots_rose_every_year_since_hinton_said_to_stop/](figures/radiology_training_spots_rose_every_year_since_hinton_said_to_stop/) · [LIMITS](figures/radiology_training_spots_rose_every_year_since_hinton_said_to_stop/LIMITS.md)
+
 #### America's war took 3.7 years. The average highway report took 6.9.
 
 ![1,903 small marks on a line of years from 0 to 23, one for each federal environmental report finished from 2010 to 2024. The 160 of the Federal Highway Administration are red. Upright lines at 1 year ("only about 12 months", Washington in 1981), 3.7 years (America in World War II) and 6.9 years (the average highway report)](figures/the_average_highway_report_took_longer_than_americas_world_war_ii/CARD.png)
