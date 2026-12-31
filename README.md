@@ -654,6 +654,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### 133 cases of research misconduct. Four people banned from federal money.
+
+![133 squares, one for each case of misconduct in federal health research that was closed in 2024 and 2025. Four are red: the bans from federal money. Below, the office's tables: Decline to Pursue 43 in 2024 and 82 in 2025, Findings of Research Misconduct 6 and 2.](figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money/CARD.png)
+
+133 cases in which misconduct was found in federal health research were closed in 2024 and 2025; in 125 of them the federal office made no finding of its own, and four people were banned from federal money. With them all 348 findings printed since 1994: 177 banned, 171 not. Against it: the institutions may have punished people themselves, the office can't ban anybody alone, and half of the printed findings did end in a ban.
+
+Folder: [figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money/](figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money/) · [LIMITS](figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money/LIMITS.md)
+
 #### So far, nobody has stayed on the Moon longer than 75 hours
 
 ![Six bars, the hours from landing to liftoff: Apollo 11 22 hours, Apollo 12 32, Apollo 14 34, Apollo 15 67, Apollo 16 71, Apollo 17 75](figures/so_far_nobody_has_stayed_on_the_moon_longer_than_75_hours/CARD.png)
