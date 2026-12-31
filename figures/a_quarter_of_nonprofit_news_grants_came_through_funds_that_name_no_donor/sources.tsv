@@ -1,0 +1,24 @@
+paper	address	file	read	sha256
+Table, all grants	tables/grants.tsv	grants.tsv		25f7b4c961d73550dad2ee0ff1bb74d1730300e83f7722527ed0533e9b1a676f
+Table, all newsrooms	tables/all_newsrooms.tsv	all_newsrooms.tsv		2a453a3685d59dadce14e31a1b7b1786bc028b42559f001ce44fdc2590814d62
+Table, the funds	tables/funds.tsv	funds.tsv		465e5e690f8022c5e7e2729579382cba13208f692c474eb8a37b6f5e4f0e5929
+Table, outlets left out	tables/left_out.tsv	left_out.tsv		550a00c5fcef817895953a118171770ecd1e835f50d0f9439d5c51bc56ec6053
+Fidelity Investments Charitable Gift Fund, Form 990, year to June 30, 2025	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202622879349301322.xml		3b1b853c073f671f6b6a8d3eb0f8fedaae23d14b714d7fd4ba476b73ea3742a1
+Fidelity Investments Charitable Gift Fund, Form 990, year to June 30, 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202406_990_202521349349310887.xml		ee7bdcc4994c0edf52fb6b3576513d9f8376387314a19cf241476ac4a9c0c7be
+Fidelity Investments Charitable Gift Fund, Form 990, year to June 30, 2023	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202306_990_202441369349301334.xml		b169a66a3d757387f80f615e6ab7df4a432890df23870934be3fe288d37a2d62
+Fidelity Investments Charitable Gift Fund, Form 990, year to June 30, 2022	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202206_990_202430459349302913.xml		9f45f351e24adbbc584bfc08acbaa6f5a5c68e16d9ce6c51dfd31f7508439bef
+States Newsroom, Form 990, 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	own_202513089349300636.xml		5a7c98f5058b7b1294329d5060d0f3c57aee04f3a60839f50e5181a6ed293110
+States Newsroom, Form 990, 2022	https://www.irs.gov/charities-non-profits/form-990-series-downloads	own_202333139349304313.xml		6198d7ca9d543dca272f8a8a163a7bd48629ce2d2c80fa1cde0e150ee125c2de
+DonorsTrust, Form 990, 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202412_990_202513179349312256.xml		e77f50488128682a69ceaa409bb68f513dd1bf80a7dc429eeba4a358a62f0fc1
+DonorsTrust, Form 990, 2023	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202312_990_202423189349304787.xml		142aee6163b1eae22e942a69dc6b347975b60388ca2feb71d7eac205b591b4e8
+Silicon Valley Community Foundation, Form 990, 2022	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202333189349318948.xml		8788d292e8a53b88784a8c40d33954dfe5a9ceca47b0fcc8308724ff17c5cae1
+Silicon Valley Community Foundation, Form 990, 2023	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202312_990_202413129349304911.xml		c84608f827f1e1281368f5f7b66c070ead647298b2b358110d5b92ab630860de
+Silicon Valley Community Foundation, Form 990, 2024	https://www.irs.gov/charities-non-profits/form-990-series-downloads	202412_990_202543149349305759.xml		24fad57059f4fb65b9eb726f0aa83f1eb2a04951844d32ad9fa258e1f23ea706
+IRS, Donor-advised funds	https://www.irs.gov/charities-non-profits/charitable-organizations/donor-advised-funds	irs_daf.html	2026-12-31	15275c18484badd44adb6f32a362b9a2375adee61d9f33e0dd0c0ff3ef1999f6
+IRS, Instructions for Schedule B (Form 990)	https://www.irs.gov/instructions/i990sb	irs_i990sb.html	2026-12-31	e2d30897643b532cb00d15cab64385ea957f22558f8a747d5c5fa0e22cf2bfe7
+Fidelity Charitable, What is a Donor-Advised Fund?	https://www.fidelitycharitable.org/guidance/philanthropy/what-is-a-donor-advised-fund.html	fc_daf.html	2026-12-31	0489c85d15b17c14ac4ac04947bc50e8290bb64b0867bf15f5933fc59b764e0c
+Fidelity Charitable, About us	https://www.fidelitycharitable.org/about-us.html	fc_about.html	2026-12-31	49a3f9cf699afc683bfca6503be5a8534382fed43b056286f8a364bdf2006a67
+DonorsTrust, Who We Are	https://www.donorstrust.org/who-we-are/	dt.html	2026-12-31	a9dcacc45e05fea06bcde588fe9d40838730b679e656742a25ef46ae3461adab
+The Texas Tribune, Donors and Members	https://www.texastribune.org/support-us/donors-and-members/	tt_donors.html	2026-12-31	3d7b1854d994465bfbc074fa5034eef4f663b071876c3da81df843669b661cb7
+The Texas Tribune, About us	https://www.texastribune.org/about/	texastribune_about.html	2026-12-31	02844da486ecf48bd812b82a06d2ccf48cd4443cfec6ceaace319e18bb57dd5e
+Wikipedia, States Newsroom	https://en.wikipedia.org/wiki/States_Newsroom	wiki_statesnewsroom.html	2026-12-31	42f43ec06615477cd9ee744c96cc4ff28be70d07dfad043d2dc095e483308ef6

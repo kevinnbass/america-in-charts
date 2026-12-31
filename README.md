@@ -392,6 +392,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### A quarter of nonprofit news grants came through funds that name no donor
+
+![Bars: the five largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/CARD.png)
+
+Who gave the grants to 277 American nonprofit newsrooms, tax years 2020 to 2024, out of the returns of 2,712 givers: $1,535.3 million, of which 25.3 percent came through funds whose return names no donor. What speaks against a big reading: this is legal, some newsrooms publish their donors themselves, the newsroom mostly knows who gave, and without States Newsroom the share is 21.8 percent.
+
+Folder: [figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/) · [LIMITS](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/LIMITS.md)
+
 #### At 13 news companies, 91 editors gave to Democrats. 2 to Republicans
 
 ![At 13 news companies, 91 editors gave to Democrats and 2 to Republicans; reporters 204 to 21; Fox News, the whole newsroom, 10 to 18](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/CARD.png)
