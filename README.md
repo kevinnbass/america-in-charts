@@ -186,6 +186,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### In Washington, blame rolls downhill
+
+![Two fields of dots: 9 to 12 of 48 agency heads and 36 to 43 of 63 officials below them paid for the failure](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/CARD.png)
+
+30 big failures of the American government, 2001 to mid-2014, on a Brookings scholar's list: at least 9 of 48 agency heads were fired, pushed out or moved because of it, and at least 36 of 63 officials below them were, or got a censure. Against it: many of the lower ones are on the list because somebody blamed them. Counted only for people whom a report itself faults, two readers agree on 4 of 12 heads and 18 of 27 below them.
+
+Folder: [figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/) · [LIMITS](figures/in_36_of_63_cases_the_lower_official_paid_and_in_9_of_48_the_head/LIMITS.md)
+
 #### Rent control helps the tenants inside, and most studies find fewer homes left to rent
 
 ![In San Francisco, future renters paid for rent control: the study's own sentence, 15% less rental housing in the capped buildings, and 12 of 16 studies that found fewer homes to rent](figures/in_12_of_16_studies_rent_control_left_fewer_homes_to_rent/CARD.png)

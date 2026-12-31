@@ -1,0 +1,112 @@
+row	failure	rank	office	faulted_by_a_report	faulted_by_a_report_blind_reader	words	where	first_reader	second_reader	mark	how
+42	September 11	head	FAA administrator	yes	yes	"Did not routinely review the daily intelligence, ""unaware of a great amount of hijacking threat information"""	The 9/11 Commission Report, page 83	left	left	left	
+56	September 11	head	Director of the NSA	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
+102	September 11	head	Acting director of the FBI	yes	no	"""He did not task field offices to try to determine whether any plots were being considered within the United States"""	The 9/11 Commission Report, page 259	left	left	left	
+134	September 11	head	Director of Central Intelligence	yes	yes	"""The DCI did not develop a management strategy for a war against Islamist terrorism before 9/11"""	The 9/11 Commission Report, page 358	rose	rose	rose	
+145	September 11	head	Commissioner of the INS	no	no	The report faults the agency or is silent on the person		left	left	left	
+11	September 11	below	Head of the CIA Counterterrorist Center	yes	yes	Named for a review of individual responsibility	CIA inspector general, 2005, in a news report	rose	rose	rose	
+99	September 11	below	CIA deputy director for operations	yes	yes	Named for a review of individual responsibility	CIA inspector general, 2005, in a news report	left	left	left	
+116	September 11	below	Assistant Secretary of State, consular affairs	no	no	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+62	Iraq's weapons that weren't there	head	Director of the Defense Intelligence Agency	no	no	The report faults the agency or is silent on the person		stayed	left	left	
+136	Iraq's weapons that weren't there	head	Director of Central Intelligence	no	yes	The report faults the agency or is silent on the person		rose	rose	rose	
+40	Iraq's weapons that weren't there	below	Head of WINPAC at the CIA	no	yes	The report faults the agency or is silent on the person		not settled	not settled	not settled	
+82	Iraq's weapons that weren't there	below	Deputy director of central intelligence	no	unclear	The report faults the agency or is silent on the person		left	left	left	
+88	Iraq's weapons that weren't there	below	CIA deputy director for intelligence (all analysis)	no	no	The report faults the agency or is silent on the person		paid	not settled	not settled	
+9	Financial collapse	head	Chairman of the Federal Reserve	yes	yes	"Offered public assurances ""that the turmoil in the subprime mortgage markets would be contained"""	Financial Crisis Inquiry Report, page xxi	rose	rose	rose	
+31	Financial collapse	head	Chairman of the SEC	yes	yes	"Expressed ""comfort about the capital cushions"" days before Bear Stearns collapsed"	Financial Crisis Inquiry Report, page xxi	left	left	left	
+38	Financial collapse	head	Comptroller of the Currency	no	no	The report faults the agency or is silent on the person		left	left	left	
+45	Financial collapse	head	President of the New York Fed	open	no	The report faults the bank and thanks its president		rose	rose	rose	
+98	Financial collapse	head	Secretary of the Treasury	yes	yes	"Offered public assurances ""that the turmoil in the subprime mortgage markets would be contained"""	Financial Crisis Inquiry Report, page xxi	left	left	left	
+107	Financial collapse	head	Director of the Office of Thrift Supervision	open	yes	"Tells the commission of having had ""no clue""; the report sets no blame on the person"		not settled	left	left	
+37	Financial collapse	below	Western director, Office of Thrift Supervision	yes	yes	Approved a backdated $18 million	Treasury inspector general, 2008, in a news report	paid	paid	paid	lost the post
+17	Hurricane Katrina	head	Head of FEMA	yes	yes	"""lacked the leadership skills that were needed"""	S. Rept. 109-322, summary	paid	paid	paid	lost the post
+27	Hurricane Katrina	head	Secretary of Homeland Security	yes	yes	"""failed to adequately prepare the federal government"""	S. Rept. 109-322	stayed	stayed	stayed	
+129	Hurricane Katrina	head	Chief of the Army Corps of Engineers	no	no	The report faults the agency or is silent on the person		left	left	left	
+16	Hurricane Katrina	below	Head of the Homeland Security Operations Center	yes	yes	Did not know of the reports of breaches and massive flooding	S. Rept. 109-322	left	left	left	
+33	Vioxx	head	Acting head of the FDA	no	unclear	The report faults the agency or is silent on the person		rose	rose	rose	
+41	Vioxx	below	Acting head of the FDA drug center	no	unclear	The report faults the agency or is silent on the person		rose	rose	rose	
+10	Gulf oil spill	head	Director of the Minerals Management Service	no	yes	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+95	Gulf oil spill	below	Associate director for offshore, Minerals Management Service	no	no	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+115	Abu Ghraib	head	Secretary of Defense	yes	yes	"""a direct cause of detainee abuse there"""	Senate Armed Services Committee, 2008, conclusion 13	stayed	stayed	stayed	
+39	Abu Ghraib	below	Head of intelligence in Iraq	open	yes	Cleared by the Army; an earlier panel found fault		stayed	rose	stayed	
+64	Abu Ghraib	below	Commander, 800th Military Police Brigade	yes	yes	Blamed for lack of leadership	Taguba report, 2004, in an encyclopedia	paid	paid	paid	lost the post
+97	Abu Ghraib	below	Commander, 205th Military Intelligence Brigade	yes	yes	Authorized the use of dogs in interrogations	Senate Armed Services Committee, 2008	paid	paid	paid	lost the post
+119	Abu Ghraib	below	Commander in Iraq	yes	yes	"""a serious error in judgment"""	Senate Armed Services Committee, 2008, conclusion 17	paid	paid	paid	lost the post
+143	Abu Ghraib	below	Deputy commander in Iraq	open	yes	Cleared by the Army; an earlier panel found fault		stayed	rose	stayed	
+94	Shuttle Columbia	head	NASA administrator	open	no	Employees put the deadline down to the new administrator		left	stayed	stayed	
+6	Shuttle Columbia	below	Head of shuttle systems integration	yes	unclear	Part in the decision not to seek pictures	Columbia Accident Investigation Board, 2003	paid	not settled	paid	lost the post
+36	Shuttle Columbia	below	Shuttle program manager	yes	yes	"Managers ""from Ron Dittemore"" down had become used to foam losses"	Columbia Accident Investigation Board, 2003, page 168	left	left	left	
+53	Shuttle Columbia	below	Chair of the shuttle mission management team	yes	yes	Turned down the request for pictures of the damage	Columbia Accident Investigation Board, 2003	paid	paid	paid	lost the post
+106	Shuttle Columbia	below	Associate administrator for space flight	yes	yes	"Directed that pictures be taken only on a ""not-to-interfere"" basis"	Columbia Accident Investigation Board, 2003	stayed	stayed	stayed	
+113	Shuttle Columbia	below	Head of shuttle vehicle engineering	yes	unclear	Told the program that no pictures were wanted	Columbia Accident Investigation Board, 2003	paid	not settled	paid	lost the post
+76	Mine accidents	head	Head of MSHA (Upper Big Branch)	no	no	The report faults the agency or is silent on the person		stayed	stayed	stayed	
+127	Mine accidents	head	Head of MSHA (Crandall Canyon)	open	yes	The internal review faults how the person in charge spent the time		stayed	stayed	stayed	
+43	Fort Hood	head	Secretary of Defense	no	yes	The report faults the agency or is silent on the person		rose	rose	rose	
+89	Fort Hood	head	Director of the FBI	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
+3	Christmas Day bomb plot	head	Director of the NSA	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
+12	Christmas Day bomb plot	head	Director of National Intelligence	no	no	The report faults the agency or is silent on the person		paid	not settled	not settled	
+73	Christmas Day bomb plot	head	Director of the National Counterterrorism Center	no	no	The report faults the agency or is silent on the person		stayed	stayed	stayed	
+90	Christmas Day bomb plot	head	Director of the FBI	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
+96	Christmas Day bomb plot	head	Director of the CIA	no	no	The report faults the agency or is silent on the person		rose	rose	rose	
+61	Christmas Day bomb plot	below	Assistant Secretary of State, consular affairs	no	no	The report faults the agency or is silent on the person		stayed	stayed	stayed	
+29	Benghazi	head	Secretary of State	yes	yes	"""held no one accountable"""	House Foreign Affairs Committee majority report, 2014	left	left	left	
+14	Benghazi	below	Assistant Secretary of State, diplomatic security	yes	yes	One of four officials cited	the review board named by the Secretary of State, in the House committee report	paid	paid	paid	lost the post
+18	Benghazi	below	Head of the Diplomatic Security Service	yes	yes	One of four officials cited	the review board named by the Secretary of State, in the House committee report	paid	paid	paid	lost the post
+70	Benghazi	below	Deputy assistant secretary for programs	yes	yes	One of four officials cited	the review board named by the Secretary of State, in the House committee report	paid	paid	paid	lost the post
+77	Benghazi	below	Deputy assistant secretary, North Africa	yes	yes	One of four officials cited	the review board named by the Secretary of State, in the House committee report	paid	paid	paid	lost the post
+104	Enron	head	SEC chairman from August 2001	no	no	The report faults the agency or is silent on the person		paid	not settled	not settled	
+120	Healthcare.gov	head	Secretary of Health	no	no	The report faults the agency or is silent on the person		paid	not settled	not settled	
+133	Healthcare.gov	head	Administrator of CMS	no	yes	The report faults the agency or is silent on the person		stayed	left	stayed	
+25	Healthcare.gov	below	Project manager, Medicare agency	no	yes	The report faults the agency or is silent on the person		stayed	left	left	
+124	Healthcare.gov	below	Chief operating officer of CMS	no	unclear	The report faults the agency or is silent on the person		paid	left	left	
+139	Healthcare.gov	below	Chief information officer of CMS	no	no	The report faults the agency or is silent on the person		paid	left	left	
+55	Walter Reed	head	Secretary of the Army	no	unclear	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+67	Walter Reed	below	Army Surgeon General	no	unclear	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+140	Walter Reed	below	Commander of Walter Reed	no	unclear	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+101	VA waiting lists	head	Under Secretary for Health	no	no	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+122	VA waiting lists	head	Secretary of Veterans Affairs	no	no	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+58	VA waiting lists	below	Director, Phoenix VA	open	yes	Removed by the agency on other findings, too		paid	paid	paid	lost the post
+32	Madoff	head	Chairman of the SEC	no	unclear	The report faults the agency or is silent on the person		left	left	left	
+109	Madoff	below	Director of inspections, SEC	open	unclear	Criticized in Congress		not settled	not settled	not settled	
+137	Madoff	below	Director of enforcement, SEC	open	unclear	Criticized in Congress		paid	paid	paid	lost the post
+86	Texas fertilizer plant	head	Head of OSHA	no	no	The report faults the agency or is silent on the person		stayed	left	stayed	
+111	CIA interrogation	below	Acting general counsel of the CIA	open	yes	Told of in the report without a finding on the person		stayed	left	left	
+112	CIA interrogation	below	Head of the CIA clandestine service	open	unclear	Told of in the report without a finding on the person		stayed	left	left	
+52	Haditha	head	Commandant of the Marine Corps	no	unclear	The report faults the agency or is silent on the person		left	left	left	
+28	Haditha	below	Marine battalion commander	open	unclear	The fault is known from the punishment itself		paid	paid	paid	lost the post
+35	Haditha	below	Marine regimental commander	open	unclear	The fault is known from the punishment itself		paid	paid	paid	censured
+59	Haditha	below	Commander, 2nd Marine Division	open	unclear	The fault is known from the punishment itself		paid	paid	paid	censured
+125	Haditha	below	Chief of staff of the division	open	unclear	The fault is known from the punishment itself		paid	paid	paid	censured
+87	IRS and the Tea Party groups	head	Acting commissioner	yes	yes	"""once again, elected to remain silent on the matter"""	S. Rept. 114-119	paid	paid	paid	lost the post
+48	IRS and the Tea Party groups	below	Commissioner, tax exempt division	yes	no	"Received three reports and ""did not routinely read them"""	S. Rept. 114-119	paid	paid	paid	lost the post
+74	IRS and the Tea Party groups	below	Director, exempt organizations	yes	yes	"""failed to adequately manage"""	S. Rept. 114-119	paid	paid	paid	lost the post
+2	NSA leaks	head	Director of the NSA	no	no	The report faults the agency or is silent on the person		left	left	left	
+60	NSA leaks	below	Deputy director of the NSA	no	no	The report faults the agency or is silent on the person		left	rose	rose	
+131	Southwest groundings	head	Acting FAA administrator	no	unclear	The report faults the agency or is silent on the person		left	left	left	
+44	Southwest groundings	below	FAA maintenance supervisor	yes	yes	Blamed by the agency and by two inspectors under oath	House hearing on aviation safety, April 3, 2008	paid	paid	paid	lost the post
+117	Southwest groundings	below	FAA associate administrator for safety	no	unclear	The report faults the agency or is silent on the person		not settled	not settled	not settled	
+130	Southwest groundings	below	FAA division manager	open	unclear	Faulted by an agency official under oath		paid	paid	paid	lost the post
+46	U.S. attorneys fired	head	Attorney General	yes	yes	"""bears primary responsibility for the flawed U.S. Attorney removal process"""	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
+47	U.S. attorneys fired	below	White House liaison, Justice Department	yes	yes	Improperly considered political affiliations	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
+84	U.S. attorneys fired	below	Deputy Attorney General	yes	yes	"""abdicated their responsibility"""	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
+118	U.S. attorneys fired	below	Chief of staff to the Attorney General	yes	yes	"""mishandled the removal process"""	Justice inspector general, testimony of Oct. 3, 2008	paid	paid	paid	lost the post
+128	Chevrolet Cobalt	head	Head of NHTSA 2010 to 2014	no	no	The report faults the agency or is silent on the person		left	left	left	
+66	Tillman cover-up	below	Commander, Army Special Operations	yes	yes	Named among the officers responsible; censured for misleading investigators	Army and Defense inspector general, 2007, in an encyclopedia	paid	paid	paid	censured
+80	Tillman cover-up	below	Commander of the special operations task force	yes	yes	Recommended for discipline with seven others	Defense inspector general, 2007, in an encyclopedia	rose	rose	rose	
+93	Tillman cover-up	below	Commander, 75th Ranger Regiment	open	yes	Named among the officers, punishment not known		rose	not settled	not settled	
+108	Blackwater killings	head	Secretary of State	no	unclear	The report faults the agency or is silent on the person		left	stayed	stayed	
+50	Blackwater killings	below	Assistant Secretary of State, diplomatic security	open	unclear	A House review faults the office		paid	paid	paid	lost the post
+63	GSA conference in Las Vegas	head	GSA administrator	no	no	The report faults the agency or is silent on the person		paid	paid	paid	lost the post
+72	GSA conference in Las Vegas	below	Senior counselor	open	no	Fired on the day of the report		paid	paid	paid	lost the post
+91	GSA conference in Las Vegas	below	Regional commissioner	yes	unclear	Charged with organizing the conference	GSA inspector general, 2012, in a news report	paid	paid	paid	lost the post
+100	GSA conference in Las Vegas	below	Public Buildings commissioner	open	yes	Fired on the day of the report		paid	paid	paid	lost the post
+105	GSA conference in Las Vegas	below	Regional commissioner	open	unclear	Fired; the board put the person back		paid	paid	paid	lost the post
+142	GSA conference in Las Vegas	below	Regional commissioner	open	unclear	Fired; the board put the person back		paid	paid	paid	lost the post
+85	Fast and Furious	head	Acting director of ATF	yes	yes	"Senior officials in Washington ""bore a share of responsibility""; the acting head reassigned"	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	paid	paid	lost the post
+15	Fast and Furious	below	Assistant attorney general	yes	yes	Cited for not alerting superiors	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	left	left	left	
+19	Fast and Furious	below	U.S. attorney for Arizona	yes	yes	"The office shared ""equal responsibility"""	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	paid	paid	lost the post
+24	Fast and Furious	below	Assistant director for field operations, ATF	yes	yes	Firing recommended	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	not settled	not settled	
+83	Fast and Furious	below	Deputy assistant director, ATF	yes	yes	Firing recommended	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	paid	paid	lost the post
+92	Fast and Furious	below	Head of ATF in Phoenix	yes	yes	Firing recommended	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	not settled	paid	lost the post
+141	Fast and Furious	below	Deputy assistant attorney general	yes	yes	Faulted for not identifying the tactics	Justice inspector general, 2012, and the review board of the ATF, in an encyclopedia and a hearing	paid	paid	paid	lost the post
+132	Secret Service in Cartagena	head	Director of the Secret Service	no	yes	The report faults the agency or is silent on the person		left	left	left	
