@@ -1,0 +1,10 @@
+original_file	address	opened	sha256_of_the_original_file	what
+oecd_taxing_wages_comparative_2025.csv	https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/...S_C0.AW100..A?startPeriod=2025&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels	2026-12-31	b724396b1ecc1228c86c97a5e2468019e169ed69b4bf3a00cbe098d7647715ca	the rows of sources/oecd_2025.tsv; the file can be revised
+oecd_taxing_wages_country_tables_2025.csv	https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COU@DF_TW_COU,/all?startPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels	2026-12-31	ce723403ac9e60fb808d7bc490b6e732dc4b7af7b8d447583ef54f3082d7547a	amounts in national money, for the second count
+kff_2026.html	https://www.kff.org/health-costs/2026-employer-health-benefits-survey/	2026-12-31	6a33a07f73553c6eeab1b31c430a9ba499c122c69b1314083226210c8946b0c3	premiums and what workers pay of them
+taxfoundation_europe_2026.html	https://taxfoundation.org/data/all/eu/tax-burden-on-labor-europe/	2026-12-31	8c80dcb9b6bd1d7f2cc924f0e50a4bda604089203427097a94b75d7a2793f74f	what the contributions pay for; who bears them
+boston_college_bc23-02.html	https://crr.bc.edu/project-code/bc23-02	2026-12-31	121f0ce3e603fab70c7e6502716cb94d0c26e51c69f2cfc4ac9c07528a0d0ba8	who bears them, the doubt
+france_payslip.html	https://www.service-public.gouv.fr/particuliers/vosdroits/F559	2026-12-31	d10d165dc3011021bf1b8131edae123a1d5f4e547f93d1f794654f0384942e5b	what a French pay slip has to show
+spain_payslip_order_2014.html	https://www.boe.es/buscar/doc.php?id=BOE-A-2014-11637	2026-12-31	71ba0e94a1b5bbf3ff86841be73822ead71a3944a92d6723ac7dec174cdefc3b	why the Spanish pay slip was changed
+germany_payslip_decree.html	https://www.gesetze-im-internet.de/entgbv/BJNR271200012.html	2026-12-31	b9937586560e5a6df0f2c6f3733849aaa485567e10fc6a6d622dac767afa70bf	what a German pay slip has to show
+colombia_other_taxes.html	https://taxsummaries.pwc.com/colombia/individual/other-taxes	2026-12-31	793db9443c1a489ed884226cc8ce1719482019d032b98a504070c05af009bf40	what a boss in Colombia pays on top of the wage

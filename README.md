@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Seven European countries take more before the paycheck than out of it
+
+![Bars for the 38 members of the OECD, sorted by what is gone before the paycheck: France 27, the United States 7, New Zealand 0](figures/seven_european_countries_take_more_before_the_paycheck_than_out_of_it/CARD.png)
+
+Of every 100 that an average single worker costs the boss, how much is gone before the paycheck, how much is taken out of it, and how much reaches the worker, in all 38 OECD countries. In seven European ones more is taken before than out of it. Against it: in America the boss also buys health insurance, and with a family plan its 7 becomes 27, as much as in France; by the sum of all taxes on work Belgium and Germany are above France.
+
+Folder: [figures/seven_european_countries_take_more_before_the_paycheck_than_out_of_it/](figures/seven_european_countries_take_more_before_the_paycheck_than_out_of_it/) · [LIMITS](figures/seven_european_countries_take_more_before_the_paycheck_than_out_of_it/LIMITS.md)
+
 #### 1 of 24 big federal agencies had finished the list of its own digital locks
 
 ![Three rows of 24 squares: 1 filled for the list, 0 for the bill, 0 for the tests. Below, a line with four dates from 2016 to 2032.](figures/1_of_24_federal_agencies_had_finished_the_list_of_its_own_digital_locks/CARD.png)

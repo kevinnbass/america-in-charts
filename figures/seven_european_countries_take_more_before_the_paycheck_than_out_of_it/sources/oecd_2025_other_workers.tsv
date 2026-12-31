@@ -1,0 +1,305 @@
+household	main_wage	second_wage	code	employer_part_pct_of_labor_cost	income_tax_pct_of_labor_cost	worker_contributions_pct_of_labor_cost	labor_cost_national_money	take_home_national_money
+Couple, 2 children	100% of average wage	100% of average wage	AUS	5.728635	22.175709	0	230555.69459	166220.64
+Couple, 2 children	100% of average wage	100% of average wage	AUT	21.635358	8.918891	14.048541	160924.491194	95421.676856
+Couple, 2 children	100% of average wage	100% of average wage	BEL	21.396007	19.08496	10.73478	158638.691898	82277.361785
+Couple, 2 children	100% of average wage	100% of average wage	CAN	8.7566	17.187071	6.179196	202537.013035	139541.798723
+Couple, 2 children	100% of average wage	100% of average wage	CHE	6.015038	10.557724	6.015038	214320.810264	172342.455645
+Couple, 2 children	100% of average wage	100% of average wage	CHL	0.373599	0	6.973848	28510217.89	26643448.72
+Couple, 2 children	100% of average wage	100% of average wage	COL	0	0	0	63084586	66131492.5
+Couple, 2 children	100% of average wage	100% of average wage	CRI	19.755068	0	7.903509	25772330.19812	18644070.57788
+Couple, 2 children	100% of average wage	100% of average wage	CZE	25.261584	4.870933	8.669656	1564773.974992	957607.660422
+Couple, 2 children	100% of average wage	100% of average wage	DEU	17.262821	10.360127	17.057684	161233.546422	89193.37794
+Couple, 2 children	100% of average wage	100% of average wage	DNK	0.664002	35.093011	0	1081322.230104	724625.702893
+Couple, 2 children	100% of average wage	100% of average wage	ESP	23.412729	11.953783	4.962855	85336.369553	50920.751705
+Couple, 2 children	100% of average wage	100% of average wage	EST	25.261584	16.179372	1.195815	68514.049797	41221.871076
+Couple, 2 children	100% of average wage	100% of average wage	FIN	16.984891	17.430082	7.915256	133619.291544	79454.579193
+Couple, 2 children	100% of average wage	100% of average wage	FRA	26.657181	10.784341	8.294779	125341.184323	69819.661048
+Couple, 2 children	100% of average wage	100% of average wage	GBR	12.018531	15.440891	4.919461	127259.951144	88312.387161
+Couple, 2 children	100% of average wage	100% of average wage	GRC	17.891453	10.492113	10.977913	71171.243212	43157.189914
+Couple, 2 children	100% of average wage	100% of average wage	HUN	11.504425	10.134552	16.371681	19109401.323257	12164992.123864
+Couple, 2 children	100% of average wage	100% of average wage	IRL	10.05172	18.893186	3.687879	133983.174335	93620.73148
+Couple, 2 children	100% of average wage	100% of average wage	ISL	5.970851	25.43667	0.106579	26446111.645213	18314482.705106
+Couple, 2 children	100% of average wage	100% of average wage	ISR	5.900202	7.681038	8.252618	445772.211124	353038.938868
+Couple, 2 children	100% of average wage	100% of average wage	ITA	24.000608	14.54444	7.212342	96300.591891	57080.342944
+Couple, 2 children	100% of average wage	100% of average wage	JPN	13.539685	6.870691	12.709666	13192268.636518	9062983.665009
+Couple, 2 children	100% of average wage	100% of average wage	KOR	9.961887	6.027751	8.467254	126057276.01255	100027584.46351
+Couple, 2 children	100% of average wage	100% of average wage	LTU	1.758522	18.878634	19.157088	57966.595247	37839.226506
+Couple, 2 children	100% of average wage	100% of average wage	LUX	12.010559	16.261167	10.827373	176940.166882	115632.15753
+Couple, 2 children	100% of average wage	100% of average wage	LVA	19.100568	9.639062	8.49444	52709.529227	34283.626098
+Couple, 2 children	100% of average wage	100% of average wage	MEX	9.762382	10.603277	1.285408	486733.204587	381350.275168
+Couple, 2 children	100% of average wage	100% of average wage	NLD	11.193322	15.410566	7.414594	155457.808435	105375.422508
+Couple, 2 children	100% of average wage	100% of average wage	NOR	11.504425	18.072948	6.814159	1811830.694231	1198093.73711
+Couple, 2 children	100% of average wage	100% of average wage	NZL	0	20.814934	0	166146	131562.82
+Couple, 2 children	100% of average wage	100% of average wage	POL	14.0153	4.779011	15.327512	245944.950676	181824.049777
+Couple, 2 children	100% of average wage	100% of average wage	PRT	19.191919	8.757774	8.888889	60028.599585	37914.914883
+Couple, 2 children	100% of average wage	100% of average wage	SVK	24.357035	3.591664	10.136157	51797.08952	33510.242329
+Couple, 2 children	100% of average wage	100% of average wage	SVN	14.236707	8.227263	20.639552	70275.798042	41018.974832
+Couple, 2 children	100% of average wage	100% of average wage	SWE	23.908065	11.900487	5.327292	1464158.628365	893664.628365
+Couple, 2 children	100% of average wage	100% of average wage	TUR	15.626055	12.052155	12.656092	1974828.168512	1178295.029455
+Couple, 2 children	100% of average wage	100% of average wage	USA	7.481956	12.320671	7.07763	158931.337689	116210.185145
+Couple, 2 children	100% of average wage	67% of average wage	AUS	5.728635	20.596624	0	192514.004983	141834.1944
+Couple, 2 children	100% of average wage	67% of average wage	AUT	21.635358	6.678449	14.048541	134371.950147	83722.836633
+Couple, 2 children	100% of average wage	67% of average wage	BEL	21.150833	16.499071	10.825205	132051.425781	72926.012845
+Couple, 2 children	100% of average wage	67% of average wage	CAN	9.249148	15.301157	6.673981	170036.292085	120719.290446
+Couple, 2 children	100% of average wage	67% of average wage	CHE	6.015038	8.623979	6.015038	178957.87657	148427.819464
+Couple, 2 children	100% of average wage	67% of average wage	CHL	0.373599	0	6.973848	23806031.93815	22498908.3412
+Couple, 2 children	100% of average wage	67% of average wage	COL	0	0	0	52675629.31	55722535.81
+Couple, 2 children	100% of average wage	67% of average wage	CRI	19.755068	0	7.903509	21519895.71543	15567798.93253
+Couple, 2 children	100% of average wage	67% of average wage	CZE	25.261584	3.618152	8.669656	1306586.269119	815971.056452
+Couple, 2 children	100% of average wage	67% of average wage	DEU	17.286256	8.187533	17.080492	134668.154035	77361.08913
+Couple, 2 children	100% of average wage	67% of average wage	DNK	0.79417	33.916065	0	904088.762136	620469.427309
+Couple, 2 children	100% of average wage	67% of average wage	ESP	23.412729	10.293771	4.962855	71255.868577	43701.683878
+Couple, 2 children	100% of average wage	67% of average wage	EST	25.261584	13.931014	1.195815	57209.23158	36023.331067
+Couple, 2 children	100% of average wage	67% of average wage	FIN	16.984891	14.709934	7.912905	111572.108439	69777.569083
+Couple, 2 children	100% of average wage	67% of average wage	FRA	25.194288	9.086843	8.460227	102613.170321	60559.806659
+Couple, 2 children	100% of average wage	67% of average wage	GBR	11.81313	13.972328	4.834542	106014.559206	75810.686626
+Couple, 2 children	100% of average wage	67% of average wage	GRC	17.891453	8.655682	10.977913	59427.988082	37127.607174
+Couple, 2 children	100% of average wage	67% of average wage	HUN	11.504425	9.514115	16.371681	15956350.104919	10309435.433426
+Couple, 2 children	100% of average wage	67% of average wage	IRL	10.05172	14.98366	3.687879	111875.950569	83101.530786
+Couple, 2 children	100% of average wage	67% of average wage	ISL	5.970851	23.686655	0.12764	22082503.223752	15865380.295764
+Couple, 2 children	100% of average wage	67% of average wage	ISR	5.666936	5.588473	7.639306	371299.37428	305739.413757
+Couple, 2 children	100% of average wage	67% of average wage	ITA	24.000608	11.645322	7.212342	80410.994229	51403.781659
+Couple, 2 children	100% of average wage	67% of average wage	JPN	13.539685	6.146768	12.709666	11015544.311492	7686935.360283
+Couple, 2 children	100% of average wage	67% of average wage	KOR	9.961887	4.773811	8.467254	105257825.47047	85634902.727362
+Couple, 2 children	100% of average wage	67% of average wage	LTU	1.758522	16.824073	19.157088	48402.107031	33075.305173
+Couple, 2 children	100% of average wage	67% of average wage	LUX	12.010559	12.676294	10.802215	147745.039347	103185.702185
+Couple, 2 children	100% of average wage	67% of average wage	LVA	19.103188	7.8951	8.494165	44013.882504	29592.275791
+Couple, 2 children	100% of average wage	67% of average wage	MEX	10.276555	9.288789	1.238098	408751.287855	323716.950575
+Couple, 2 children	100% of average wage	67% of average wage	NLD	11.226162	11.798926	7.244533	129855.289526	93350.584919
+Couple, 2 children	100% of average wage	67% of average wage	NOR	11.504425	16.427288	6.814159	1512878.629683	1032831.753371
+Couple, 2 children	100% of average wage	67% of average wage	NZL	0	18.517559	0	138731.91	113042.147
+Couple, 2 children	100% of average wage	67% of average wage	POL	14.0153	3.963984	15.327512	205364.033815	156763.854764
+Couple, 2 children	100% of average wage	67% of average wage	PRT	19.191919	6.759127	8.888889	50123.880654	32660.753038
+Couple, 2 children	100% of average wage	67% of average wage	SVK	24.357035	1.841947	10.136157	43250.569749	28975.414978
+Couple, 2 children	100% of average wage	67% of average wage	SVN	14.236707	6.442547	20.88795	58680.291365	35323.055102
+Couple, 2 children	100% of average wage	67% of average wage	SWE	23.908039	10.972114	5.32484	1222572.034684	762837.034684
+Couple, 2 children	100% of average wage	67% of average wage	TUR	15.626055	10.480789	12.656092	1648981.520707	1009787.883906
+Couple, 2 children	100% of average wage	67% of average wage	USA	7.555816	9.936925	7.07198	132813.695971	100188.382378
+Couple, 2 children	100% of average wage	No earnings, unemployed	AUS	5.728635	22.175709	0	115277.847295	90833.72
+Couple, 2 children	100% of average wage	No earnings, unemployed	AUT	21.635358	5.422842	14.048541	80462.245597	53660.838428
+Couple, 2 children	100% of average wage	No earnings, unemployed	BEL	21.396007	10.87777	10.87557	79319.345949	50084.18628
+Couple, 2 children	100% of average wage	No earnings, unemployed	CAN	8.7566	14.337946	6.179196	101268.506518	78894.536361
+Couple, 2 children	100% of average wage	No earnings, unemployed	CHE	6.015038	4.809258	6.015038	107160.405132	95547.307823
+Couple, 2 children	100% of average wage	No earnings, unemployed	CHL	0.373599	0	6.973848	14255108.945	13549728.36
+Couple, 2 children	100% of average wage	No earnings, unemployed	COL	0	0	0	31542293	33065746.25
+Couple, 2 children	100% of average wage	No earnings, unemployed	CRI	19.755068	0	7.903509	12886165.09906	9322035.28894
+Couple, 2 children	100% of average wage	No earnings, unemployed	CZE	25.261584	2.472887	8.669656	782386.987496	532845.830211
+Couple, 2 children	100% of average wage	No earnings, unemployed	DEU	17.262821	0.583005	17.057684	80616.773211	52478.68897
+Couple, 2 children	100% of average wage	No earnings, unemployed	DNK	0.664002	31.554334	0	540661.115052	396661.099447
+Couple, 2 children	100% of average wage	No earnings, unemployed	ESP	23.412729	8.471661	4.962855	42668.184777	26946.134256
+Couple, 2 children	100% of average wage	No earnings, unemployed	EST	25.261584	16.179372	1.195815	34257.024898	21570.935538
+Couple, 2 children	100% of average wage	No earnings, unemployed	FIN	16.984891	17.430082	7.915256	66809.645772	40925.609597
+Couple, 2 children	100% of average wage	No earnings, unemployed	FRA	26.657181	6.989754	8.294779	62670.592161	38190.369506
+Couple, 2 children	100% of average wage	No earnings, unemployed	GBR	12.018531	15.440891	4.919461	63629.975572	45285.086438
+Couple, 2 children	100% of average wage	No earnings, unemployed	GRC	17.891453	10.492113	10.977913	35585.621606	22250.594957
+Couple, 2 children	100% of average wage	No earnings, unemployed	HUN	11.504425	6.994768	16.371681	9554700.661629	6542093.061932
+Couple, 2 children	100% of average wage	No earnings, unemployed	IRL	10.05172	10.310019	3.687879	66991.587167	54240.36574
+Couple, 2 children	100% of average wage	No earnings, unemployed	ISL	5.970851	19.202952	0.106579	13223055.822606	10680361.920877
+Couple, 2 children	100% of average wage	No earnings, unemployed	ISR	5.900202	9.309672	8.252618	222886.105562	175187.469434
+Couple, 2 children	100% of average wage	No earnings, unemployed	ITA	24.000608	13.06989	7.212342	48150.295946	31651.631067
+Couple, 2 children	100% of average wage	No earnings, unemployed	JPN	13.539685	5.782175	12.709666	6596134.318259	4723291.832505
+Couple, 2 children	100% of average wage	No earnings, unemployed	KOR	9.961887	3.217917	8.467254	63028638.006271	54184792.231755
+Couple, 2 children	100% of average wage	No earnings, unemployed	LTU	1.758522	18.878634	19.157088	28983.297623	22120.013253
+Couple, 2 children	100% of average wage	No earnings, unemployed	LUX	12.010559	6.747404	10.827373	88470.083441	70169.912765
+Couple, 2 children	100% of average wage	No earnings, unemployed	LVA	19.100568	6.736361	8.49444	26354.764613	18506.813049
+Couple, 2 children	100% of average wage	No earnings, unemployed	MEX	9.762382	10.603277	1.285408	243366.602293	190675.137584
+Couple, 2 children	100% of average wage	No earnings, unemployed	NLD	11.193322	15.848666	8.897272	77728.904218	55607.55607
+Couple, 2 children	100% of average wage	No earnings, unemployed	NOR	11.504425	18.072948	6.814159	905915.347115	621854.868555
+Couple, 2 children	100% of average wage	No earnings, unemployed	NZL	0	20.814934	0	83073	73604.7
+Couple, 2 children	100% of average wage	No earnings, unemployed	POL	14.0153	0.947227	15.327512	122972.475338	105524.064889
+Couple, 2 children	100% of average wage	No earnings, unemployed	PRT	19.191919	3.673458	8.888889	30014.299793	21759.79913
+Couple, 2 children	100% of average wage	No earnings, unemployed	SVK	24.357035	-4.901151	10.136157	25898.54476	19674.636685
+Couple, 2 children	100% of average wage	No earnings, unemployed	SVN	14.236707	4.034843	21.896599	35137.899021	23404.935477
+Couple, 2 children	100% of average wage	No earnings, unemployed	SWE	23.908065	11.900487	5.327292	732079.314182	462732.314182
+Couple, 2 children	100% of average wage	No earnings, unemployed	TUR	15.626055	12.052155	12.656092	987414.084256	589147.514728
+Couple, 2 children	100% of average wage	No earnings, unemployed	USA	7.481956	5.047331	7.07763	79465.668845	63884.900825
+Couple, no children	100% of average wage	67% of average wage	AUS	5.728635	20.596624	0	192514.004983	141834.1944
+Couple, no children	100% of average wage	67% of average wage	AUT	21.635358	9.655261	14.048541	134371.950147	73448.836633
+Couple, no children	100% of average wage	67% of average wage	BEL	21.150833	17.701523	10.825205	132051.425781	66451.49778
+Couple, no children	100% of average wage	67% of average wage	CAN	9.249148	15.301157	6.673981	170036.292085	116943.673412
+Couple, no children	100% of average wage	67% of average wage	CHE	6.015038	10.698065	6.015038	178957.87657	138284.079464
+Couple, no children	100% of average wage	67% of average wage	CHL	0.373599	0.06651	6.973848	23806031.93815	22041062.9512
+Couple, no children	100% of average wage	67% of average wage	COL	0	0	0	52675629.31	52675629.31
+Couple, no children	100% of average wage	67% of average wage	CRI	19.755068	0	7.903509	21519895.71543	15567798.93253
+Couple, no children	100% of average wage	67% of average wage	CZE	25.261584	6.490064	8.669656	1306586.269119	778447.056452
+Couple, no children	100% of average wage	67% of average wage	DEU	17.286256	12.500357	17.780087	134668.154035	70610.957382
+Couple, no children	100% of average wage	67% of average wage	DNK	0.79417	33.916065	0	904088.762136	590277.427309
+Couple, no children	100% of average wage	67% of average wage	ESP	23.412729	11.628754	4.962855	71255.868577	42750.430075
+Couple, no children	100% of average wage	67% of average wage	EST	25.261584	13.931014	1.195815	57209.23158	34103.331067
+Couple, no children	100% of average wage	67% of average wage	FIN	16.984891	14.88919	7.912905	111572.108439	67180.929083
+Couple, no children	100% of average wage	67% of average wage	FRA	25.194288	10.715484	8.460227	102613.170321	57083.708437
+Couple, no children	100% of average wage	67% of average wage	GBR	11.81313	13.972328	4.834542	106014.559206	73552.900911
+Couple, no children	100% of average wage	67% of average wage	GRC	17.891453	9.810021	10.977913	59427.988082	36441.607174
+Couple, no children	100% of average wage	67% of average wage	HUN	11.504425	13.274336	16.371681	15956350.104919	9390241.433426
+Couple, no children	100% of average wage	67% of average wage	IRL	10.05172	14.98366	3.687879	111875.950569	79741.530786
+Couple, no children	100% of average wage	67% of average wage	ISL	5.970851	23.686655	0.12764	22082503.223752	15505197.506664
+Couple, no children	100% of average wage	67% of average wage	ISR	5.666936	9.714131	7.639306	371299.37428	285824.873549
+Couple, no children	100% of average wage	67% of average wage	ITA	24.000608	11.645322	7.212342	80410.994229	45948.231064
+Couple, no children	100% of average wage	67% of average wage	JPN	13.539685	6.146768	12.709666	11015544.311492	7446935.360283
+Couple, no children	100% of average wage	67% of average wage	KOR	9.961887	5.244085	8.467254	105257825.47047	80339902.727362
+Couple, no children	100% of average wage	67% of average wage	LTU	1.758522	16.824073	19.157088	48402.107031	30135.305173
+Couple, no children	100% of average wage	67% of average wage	LUX	12.010559	12.676294	10.802215	147745.039347	95311.702185
+Couple, no children	100% of average wage	67% of average wage	LVA	19.103188	11.371276	8.494165	44013.882504	26862.275791
+Couple, no children	100% of average wage	67% of average wage	MEX	10.276555	9.288789	1.238098	408751.287855	323716.950575
+Couple, no children	100% of average wage	67% of average wage	NLD	11.226162	12.323404	9.019539	129855.289526	87562.584919
+Couple, no children	100% of average wage	67% of average wage	NOR	11.504425	16.427288	6.814159	1512878.629683	987215.753371
+Couple, no children	100% of average wage	67% of average wage	NZL	0	18.517559	0	138731.91	113042.147
+Couple, no children	100% of average wage	67% of average wage	POL	14.0153	5.046977	15.327512	205364.033815	134739.774764
+Couple, no children	100% of average wage	67% of average wage	PRT	19.191919	9.751713	8.888889	50123.880654	31160.753038
+Couple, no children	100% of average wage	67% of average wage	SVK	24.357035	7.391007	10.136157	43250.569749	25135.414978
+Couple, no children	100% of average wage	67% of average wage	SVN	14.236707	9.067267	20.88795	58680.291365	32748.341902
+Couple, no children	100% of average wage	67% of average wage	SWE	23.908039	10.972114	5.32484	1222572.034684	731037.034684
+Couple, no children	100% of average wage	67% of average wage	TUR	15.626055	10.480789	12.656092	1648981.520707	1009787.883906
+Couple, no children	100% of average wage	67% of average wage	USA	7.555816	13.642717	7.07198	132813.695971	95266.582378
+Single person, 2 children	67% of average wage	Not applicable	AUS	5.728635	18.23978	0	77236.157688	76574.6844
+Single person, 2 children	67% of average wage	Not applicable	AUT	21.635358	-1.884073	14.048541	53909.70455	41962.318205
+Single person, 2 children	67% of average wage	Not applicable	BEL	20.782044	9.579714	10.818419	52732.079832	37646.456361
+Single person, 2 children	67% of average wage	Not applicable	CAN	9.974482	7.297694	7.402608	68767.785567	63723.135179
+Single person, 2 children	67% of average wage	Not applicable	CHE	6.015038	2.659885	6.015038	71797.471438	67682.451641
+Single person, 2 children	67% of average wage	Not applicable	CHL	0.373599	0	6.973848	9550922.99315	9291185.9812
+Single person, 2 children	67% of average wage	Not applicable	COL	0	0	0	21133336.31	22656789.56
+Single person, 2 children	67% of average wage	Not applicable	CRI	19.755068	0	7.903509	8633730.61637	6245763.64359
+Single person, 2 children	67% of average wage	Not applicable	CZE	25.261584	-1.830843	8.669656	524199.281622	391209.226241
+Single person, 2 children	67% of average wage	Not applicable	DEU	17.321207	-3.147006	17.11451	54051.380824	37139.40016
+Single person, 2 children	67% of average wage	Not applicable	DNK	0.987817	28.851925	0	363427.647085	305533.775548
+Single person, 2 children	67% of average wage	Not applicable	ESP	23.412729	0.164603	4.962855	28587.6838	20428.705411
+Single person, 2 children	67% of average wage	Not applicable	EST	25.261584	10.575254	1.195815	22952.206682	18292.395529
+Single person, 2 children	67% of average wage	Not applicable	FIN	16.984891	10.42661	7.909395	44762.462667	33107.799486
+Single person, 2 children	67% of average wage	Not applicable	FRA	22.898983	7.34792	8.719817	39942.57816	32929.964366
+Single person, 2 children	67% of average wage	Not applicable	GBR	11.504773	11.767644	4.707057	42384.583633	32892.105799
+Single person, 2 children	67% of average wage	Not applicable	GRC	17.891453	4.799081	10.977913	21674.878615	15385.283834
+Single person, 2 children	67% of average wage	Not applicable	HUN	11.504425	3.901846	16.371681	6401649.443291	4722536.371494
+Single person, 2 children	67% of average wage	Not applicable	IRL	10.05172	6.531727	3.687879	44884.363402	42821.483039
+Single person, 2 children	67% of average wage	Not applicable	ISL	5.970851	21.074692	0.159073	8859447.401146	7436009.163987
+Single person, 2 children	67% of average wage	Not applicable	ISR	5.316619	0	6.718238	148413.268718	137499.944323
+Single person, 2 children	67% of average wage	Not applicable	ITA	24.000608	7.318282	7.212342	32260.698284	24653.907529
+Single person, 2 children	67% of average wage	Not applicable	JPN	13.539685	5.066287	12.709666	4419409.993234	3573863.899879
+Single person, 2 children	67% of average wage	Not applicable	KOR	9.961887	-1.991275	8.467254	42229187.464202	40087610.495607
+Single person, 2 children	67% of average wage	Not applicable	LTU	1.758522	13.757563	19.157088	19418.809408	17356.09192
+Single person, 2 children	67% of average wage	Not applicable	LUX	12.010559	-0.640856	10.764666	59274.955906	54028.81842
+Single person, 2 children	67% of average wage	Not applicable	LVA	19.107099	0.960342	8.493755	17659.117891	13815.462743
+Single person, 2 children	67% of average wage	Not applicable	MEX	11.03317	7.354497	1.16848	165384.685562	133041.812991
+Single person, 2 children	67% of average wage	Not applicable	NLD	11.275132	5.760107	4.780031	52126.385308	50826.073101
+Single person, 2 children	67% of average wage	Not applicable	NOR	11.504425	13.971079	6.814159	606963.282567	486784.884816
+Single person, 2 children	67% of average wage	Not applicable	NZL	0	16.022903	0	55658.91	61965.8313
+Single person, 2 children	67% of average wage	Not applicable	POL	14.0153	-2.699403	15.327512	82391.558476	80239.638322
+Single person, 2 children	67% of average wage	Not applicable	PRT	19.191919	0.517254	8.888889	20109.580861	17004.990437
+Single person, 2 children	67% of average wage	Not applicable	SVK	24.357035	-7.68519	10.136157	17352.024989	14140.293813
+Single person, 2 children	67% of average wage	Not applicable	SVN	14.236707	2.719931	21.258694	23542.392344	17641.252866
+Single person, 2 children	67% of average wage	Not applicable	SWE	23.908	9.586483	5.32118	490492.720502	331904.720502
+Single person, 2 children	67% of average wage	Not applicable	TUR	15.626055	8.135466	12.656092	661567.436451	420640.369178
+Single person, 2 children	67% of average wage	Not applicable	USA	7.665835	-2.572506	7.063564	53348.027126	46862.564662
+Single person, no children	100% of average wage	Not applicable	AUS	5.728635	22.175709	0	115277.847295	83110.32
+Single person, no children	100% of average wage	Not applicable	AUT	21.635358	11.404529	14.048541	80462.245597	42573.838428
+Single person, no children	100% of average wage	Not applicable	BEL	21.396007	20.085885	11.000304	79319.345949	37690.811666
+Single person, no children	100% of average wage	Not applicable	CAN	8.7566	17.187071	6.179196	101268.506518	68738.158072
+Single person, no children	100% of average wage	Not applicable	CHE	6.015038	10.949352	6.015038	107160.405132	82535.557823
+Single person, no children	100% of average wage	Not applicable	CHL	0.373599	0.111072	6.973848	14255108.945	13191888.97
+Single person, no children	100% of average wage	Not applicable	COL	0	0	0	31542293	31542293
+Single person, no children	100% of average wage	Not applicable	CRI	19.755068	0	7.903509	12886165.09906	9322035.28894
+Single person, no children	100% of average wage	Not applicable	CZE	25.261584	7.268979	8.669656	782386.987496	460041.830211
+Single person, no children	100% of average wage	Not applicable	DEU	17.262821	14.245174	17.755151	80616.773211	40902.41397
+Single person, no children	100% of average wage	Not applicable	DNK	0.664002	35.093011	0	540661.115052	347336.851447
+Single person, no children	100% of average wage	Not applicable	ESP	23.412729	13.068494	4.962855	42668.184777	24984.748951
+Single person, no children	100% of average wage	Not applicable	EST	25.261584	16.179372	1.195815	34257.024898	19650.935538
+Single person, no children	100% of average wage	Not applicable	FIN	16.984891	17.579761	7.915256	66809.645772	38428.969597
+Single person, no children	100% of average wage	Not applicable	FRA	26.657181	12.226101	8.294779	62670.592161	33103.821944
+Single person, no children	100% of average wage	Not applicable	GBR	12.018531	15.440891	4.919461	63629.975572	43027.300723
+Single person, no children	100% of average wage	Not applicable	GRC	17.891453	10.467665	10.977913	32350.565097	19624.813597
+Single person, no children	100% of average wage	Not applicable	HUN	11.504425	13.274336	16.371681	9554700.661629	5622899.061932
+Single person, no children	100% of average wage	Not applicable	IRL	10.05172	18.893186	3.687879	66991.587167	45130.36574
+Single person, no children	100% of average wage	Not applicable	ISL	5.970851	25.43667	0.106579	13223055.822606	9055928.78423
+Single person, no children	100% of average wage	Not applicable	ISR	5.900202	11.915488	8.252618	222886.105562	164783.469434
+Single person, no children	100% of average wage	Not applicable	ITA	24.000608	14.54444	7.212342	48150.295946	26117.977301
+Single person, no children	100% of average wage	Not applicable	JPN	13.539685	6.870691	12.709666	6596134.318259	4411491.832505
+Single person, no children	100% of average wage	Not applicable	KOR	9.961887	6.42043	8.467254	63028638.006271	47366292.231755
+Single person, no children	100% of average wage	Not applicable	LTU	1.758522	18.878634	19.157088	28983.297623	17449.613253
+Single person, no children	100% of average wage	Not applicable	LUX	12.010559	17.322458	10.827373	88470.083441	52940.153765
+Single person, no children	100% of average wage	Not applicable	LVA	19.100568	12.541763	8.49444	26354.764613	15776.813049
+Single person, no children	100% of average wage	Not applicable	MEX	9.762382	10.603277	1.285408	243366.602293	190675.137584
+Single person, no children	100% of average wage	Not applicable	NLD	11.193322	15.848666	8.897272	77728.904218	49793.711254
+Single person, no children	100% of average wage	Not applicable	NOR	11.504425	18.072948	6.814159	905915.347115	576238.868555
+Single person, no children	100% of average wage	Not applicable	NZL	0	20.814934	0	83073	65781.41
+Single person, no children	100% of average wage	Not applicable	POL	14.0153	5.683311	15.327512	122972.475338	79899.984889
+Single person, no children	100% of average wage	Not applicable	PRT	19.191919	11.256583	8.888889	30014.299793	18207.457441
+Single person, no children	100% of average wage	Not applicable	SVK	24.357035	8.225129	10.136157	25898.54476	14835.121165
+Single person, no children	100% of average wage	Not applicable	SVN	14.236707	10.418904	20.639552	35137.899021	19222.130816
+Single person, no children	100% of average wage	Not applicable	SWE	23.908065	11.900487	5.327292	732079.314182	430932.314182
+Single person, no children	100% of average wage	Not applicable	TUR	15.626055	12.052155	12.656092	987414.084256	589147.514728
+Single person, no children	100% of average wage	Not applicable	USA	7.481956	15.41748	7.07763	79465.668845	55644.192572
+Single person, no children	167% of average wage	Not applicable	AUS	5.728635	27.071992	0	192514.004983	129368.2038
+Single person, no children	167% of average wage	Not applicable	AUT	19.762578	17.413572	12.335223	131235.644045	66259.074757
+Single person, no children	167% of average wage	Not applicable	BEL	21.396007	26.421762	10.825407	132463.307734	54782.617614
+Single person, no children	167% of average wage	Not applicable	CAN	6.299932	25.379117	3.799741	164684.38817	106256.358967
+Single person, no children	167% of average wage	Not applicable	CHE	5.899394	15.647019	5.899394	178737.948147	129681.877887
+Single person, no children	167% of average wage	Not applicable	CHL	0.373599	1.365531	6.973848	23806031.93815	21731817.6239
+Single person, no children	167% of average wage	Not applicable	COL	0	0	0	52675629.31	52675629.31
+Single person, no children	167% of average wage	Not applicable	CRI	19.755068	2.265936	7.903509	21519895.71543	15080171.94193
+Single person, no children	167% of average wage	Not applicable	CZE	25.261584	8.850413	8.669656	1306586.269119	747607.056452
+Single person, no children	167% of average wage	Not applicable	DEU	13.299162	23.07886	13.608093	128475.197796	64255.436796
+Single person, no children	167% of average wage	Not applicable	DNK	0.398668	41.429788	0	900498.762136	523834.030037
+Single person, no children	167% of average wage	Not applicable	ESP	23.412729	17.801689	4.962855	71255.868577	38351.851585
+Single person, no children	167% of average wage	Not applicable	EST	25.261584	16.179372	1.195815	57209.23158	32817.062349
+Single person, no children	167% of average wage	Not applicable	FIN	16.984891	24.248403	7.92003	111572.108439	56730.708201
+Single person, no children	167% of average wage	Not applicable	FRA	30.728668	15.777023	7.611803	110811.372044	50843.0332
+Single person, no children	167% of average wage	Not applicable	GBR	12.432626	23.255253	3.634557	106764.559206	64782.134208
+Single person, no children	167% of average wage	Not applicable	GRC	17.891453	16.077394	10.977913	54025.443711	29742.757427
+Single person, no children	167% of average wage	Not applicable	HUN	11.504425	13.274336	16.371681	15956350.104919	9390241.433426
+Single person, no children	167% of average wage	Not applicable	IRL	10.05172	28.197693	3.687879	111875.950569	64958.206137
+Single person, no children	167% of average wage	Not applicable	ISL	5.970851	30.505176	0.06382	22082503.223752	14013590.386046
+Single person, no children	167% of average wage	Not applicable	ISR	6.370272	19.610098	9.488543	374088.53188	241403.397406
+Single person, no children	167% of average wage	Not applicable	ITA	24.000608	23.003413	7.282779	80410.994229	36758.43917
+Single person, no children	167% of average wage	Not applicable	JPN	12.283504	12.243742	11.441425	10857791.514932	6952388.156843
+Single person, no children	167% of average wage	Not applicable	KOR	9.203699	11.297318	7.696481	104378878.26076	74946646.2972
+Single person, no children	167% of average wage	Not applicable	LTU	1.758522	19.648296	19.157088	48402.107031	28768.321794
+Single person, no children	167% of average wage	Not applicable	LUX	12.010559	23.507114	10.87845	147745.039347	79197.069091
+Single person, no children	167% of average wage	Not applicable	LVA	19.095247	14.91844	8.494999	44009.562504	25301.675791
+Single person, no children	167% of average wage	Not applicable	MEX	8.700112	14.248028	1.38315	401693.524143	303956.307596
+Single person, no children	167% of average wage	Not applicable	NLD	7.998784	26.560597	7.687237	125300.000755	72364.989142
+Single person, no children	167% of average wage	Not applicable	NOR	11.504425	24.283241	6.814159	1512878.629683	868364.726115
+Single person, no children	167% of average wage	Not applicable	NZL	0	25.703553	0	138731.91	103072.8797
+Single person, no children	167% of average wage	Not applicable	POL	14.0153	9.835772	15.327512	205364.033815	124905.313806
+Single person, no children	167% of average wage	Not applicable	PRT	19.191919	17.102855	8.888889	50123.880654	27476.075327
+Single person, no children	167% of average wage	Not applicable	SVK	24.357035	10.23778	10.136157	43250.569749	23904.169585
+Single person, no children	167% of average wage	Not applicable	SVN	14.236707	13.898173	20.135227	58680.291365	30355.252074
+Single person, no children	167% of average wage	Not applicable	SWE	23.908039	21.184437	3.721662	1222572.034684	625784.034684
+Single person, no children	167% of average wage	Not applicable	TUR	15.626055	15.242504	12.656092	1648981.520707	931268.082966
+Single person, no children	167% of average wage	Not applicable	USA	7.331634	19.954143	7.08913	132492.395971	86948.257839
+Single person, no children	67% of average wage	Not applicable	AUS	5.728635	18.23978	0	77236.157688	58723.8744
+Single person, no children	67% of average wage	Not applicable	AUT	21.635358	7.044412	14.048541	53909.70455	30874.998205
+Single person, no children	67% of average wage	Not applicable	BEL	20.782044	14.114977	10.818419	52732.079832	28625.377762
+Single person, no children	67% of average wage	Not applicable	CAN	9.974482	12.523931	7.402608	68767.785567	48205.51534
+Single person, no children	67% of average wage	Not applicable	CHE	6.015038	8.042553	6.015038	71797.471438	57385.831641
+Single person, no children	67% of average wage	Not applicable	CHL	0.373599	0	6.973848	9550922.99315	8849173.9812
+Single person, no children	67% of average wage	Not applicable	COL	0	0	0	21133336.31	21133336.31
+Single person, no children	67% of average wage	Not applicable	CRI	19.755068	0	7.903509	8633730.61637	6245763.64359
+Single person, no children	67% of average wage	Not applicable	CZE	25.261584	5.327504	8.669656	524199.281622	318405.226241
+Single person, no children	67% of average wage	Not applicable	DEU	17.321207	10.406765	17.81728	54051.380824	29433.543412
+Single person, no children	67% of average wage	Not applicable	DNK	0.987817	32.165156	0	363427.647085	242940.575862
+Single person, no children	67% of average wage	Not applicable	ESP	23.412729	9.479888	4.962855	28587.6838	17765.681124
+Single person, no children	67% of average wage	Not applicable	EST	25.261584	10.575254	1.195815	22952.206682	14452.395529
+Single person, no children	67% of average wage	Not applicable	FIN	16.984891	10.873413	7.909395	44762.462667	28751.959486
+Single person, no children	67% of average wage	Not applicable	FRA	22.898983	9.554928	8.719817	39942.57816	23496.7297
+Single person, no children	67% of average wage	Not applicable	GBR	11.504773	11.767644	4.707057	42384.583633	30525.600188
+Single person, no children	67% of average wage	Not applicable	GRC	17.891453	6.381558	10.977913	21674.878615	14034.283834
+Single person, no children	67% of average wage	Not applicable	HUN	11.504425	13.274336	16.371681	6401649.443291	3767342.371494
+Single person, no children	67% of average wage	Not applicable	IRL	10.05172	10.764827	3.687879	44884.363402	33885.707596
+Single person, no children	67% of average wage	Not applicable	ISL	5.970851	21.074692	0.159073	8859447.401146	6449268.722434
+Single person, no children	67% of average wage	Not applicable	ISR	5.316619	7.386496	6.718238	148413.268718	119589.404115
+Single person, no children	67% of average wage	Not applicable	ITA	24.000608	7.318282	7.212342	32260.698284	19830.253763
+Single person, no children	67% of average wage	Not applicable	JPN	13.539685	5.066287	12.709666	4419409.993234	3035443.527778
+Single person, no children	67% of average wage	Not applicable	KOR	9.961887	3.488347	8.467254	42229187.464202	32973610.495607
+Single person, no children	67% of average wage	Not applicable	LTU	1.758522	13.757563	19.157088	19418.809408	12685.69192
+Single person, no children	67% of average wage	Not applicable	LUX	12.010559	9.517006	10.764666	59274.955906	40133.75042
+Single person, no children	67% of average wage	Not applicable	LVA	19.107099	9.624421	8.493755	17659.117891	11085.462743
+Single person, no children	67% of average wage	Not applicable	MEX	11.03317	7.354497	1.16848	165384.685562	133041.812991
+Single person, no children	67% of average wage	Not applicable	NLD	11.275132	7.066665	9.201858	52126.385308	37768.873665
+Single person, no children	67% of average wage	Not applicable	NOR	11.504425	13.971079	6.814159	606963.282567	410976.884816
+Single person, no children	67% of average wage	Not applicable	NZL	0	15.088641	0	55658.91	47260.737
+Single person, no children	67% of average wage	Not applicable	POL	14.0153	4.097226	15.327512	82391.558476	54839.789875
+Single person, no children	67% of average wage	Not applicable	PRT	19.191919	7.976385	8.888889	20109.580861	12858.630437
+Single person, no children	67% of average wage	Not applicable	SVK	24.357035	6.146048	10.136157	17352.024989	10300.293813
+Single person, no children	67% of average wage	Not applicable	SVN	14.236707	7.049898	21.258694	23542.392344	13526.211087
+Single person, no children	67% of average wage	Not applicable	SWE	23.908	9.586483	5.32118	490492.720502	300104.720502
+Single person, no children	67% of average wage	Not applicable	TUR	15.626055	8.135466	12.656092	661567.436451	420640.369178
+Single person, no children	67% of average wage	Not applicable	USA	7.665835	12.741431	7.063564	53348.027126	38692.881553

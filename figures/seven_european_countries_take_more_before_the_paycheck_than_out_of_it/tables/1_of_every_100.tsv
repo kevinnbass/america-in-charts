@@ -1,0 +1,39 @@
+country	in_europe	before_the_paycheck	income_tax	workers_contributions	all_out_of_the_paycheck	reaches_the_worker	employer_part_is_the_biggest_of_three	employer_part_is_more_than_all_out_of_the_paycheck
+France	yes	26.7	12.2	8.3	20.5	52.8	yes	yes
+Czechia	yes	25.3	7.3	8.7	15.9	58.8	yes	yes
+Estonia	yes	25.3	16.2	1.2	17.4	57.4	yes	yes
+Slovakia	yes	24.4	8.2	10.1	18.4	57.3	yes	yes
+Italy	yes	24.0	14.5	7.2	21.8	54.2	yes	yes
+Sweden	yes	23.9	11.9	5.3	17.2	58.9	yes	yes
+Spain	yes	23.4	13.1	5.0	18.0	58.6	yes	yes
+Austria	yes	21.6	11.4	14.0	25.5	52.9	yes	no
+Belgium	yes	21.4	20.1	11.0	31.1	47.5	yes	no
+Costa Rica	no	19.8	0.0	7.9	7.9	72.3	yes	yes
+Portugal	yes	19.2	11.3	8.9	20.1	60.7	yes	no
+Latvia	yes	19.1	12.5	8.5	21.0	59.9	yes	no
+Greece	yes	17.9	10.5	11.0	21.4	60.7	yes	no
+Germany	yes	17.3	14.2	17.8	32.0	50.7	no	no
+Finland	yes	17.0	17.6	7.9	25.5	57.5	no	no
+Turkey	no	15.6	12.1	12.7	24.7	59.7	yes	no
+Slovenia	yes	14.2	10.4	20.6	31.1	54.7	no	no
+Poland	yes	14.0	5.7	15.3	21.0	65.0	no	no
+Japan	no	13.5	6.9	12.7	19.6	66.9	yes	no
+United Kingdom	yes	12.0	15.4	4.9	20.4	67.6	no	no
+Luxembourg	yes	12.0	17.3	10.8	28.1	59.8	no	no
+Hungary	yes	11.5	13.3	16.4	29.6	58.8	no	no
+Norway	yes	11.5	18.1	6.8	24.9	63.6	no	no
+Netherlands	yes	11.2	15.8	8.9	24.7	64.1	no	no
+Ireland	yes	10.1	18.9	3.7	22.6	67.4	no	no
+South Korea	no	10.0	6.4	8.5	14.9	75.2	yes	no
+Mexico	no	9.8	10.6	1.3	11.9	78.3	no	no
+Canada	no	8.8	17.2	6.2	23.4	67.9	no	no
+United States	no	7.5	15.4	7.1	22.5	70.0	no	no
+Switzerland	yes	6.0	10.9	6.0	17.0	77.0	no	no
+Iceland	yes	6.0	25.4	0.1	25.5	68.5	no	no
+Israel	no	5.9	11.9	8.3	20.2	73.9	no	no
+Australia	no	5.7	22.2	0.0	22.2	72.1	no	no
+Lithuania	yes	1.8	18.9	19.2	38.0	60.2	no	no
+Denmark	yes	0.7	35.1	0.0	35.1	64.2	no	no
+Chile	no	0.4	0.1	7.0	7.1	92.5	no	no
+Colombia	no	0.0	0.0	0.0	0.0	100.0	no	no
+New Zealand	no	0.0	20.8	0.0	20.8	79.2	no	no
