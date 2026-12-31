@@ -1,0 +1,6 @@
+year	fbi_yearly_table	justice_department_same_years_murders	root_mean_square_error
+2021		52.2	
+2022	52.3	53.3	0.48
+2023	57.8	55.8	0.93
+2024	61.4	59.2	0.53
+2025	68.8	59.5	0.35

@@ -230,6 +230,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### An estimated 335,000 American murders since 1965 were never cleared
+
+![Estimated murders, clearances and annual gaps, 1965 to 2025 excluding 2021](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/CARD.png)
+
+Murders in the United States, 1965 to 2025, and how many police cleared in the same years: an estimated 334,729 more murders than clearances, 31 of every 100. The clearance rate was 91% in 1965, 52% in 2022, 69% in 2025. Against it: 2021 is left out, older cases count in the year they're cleared, and cleared doesn't mean convicted.
+
+Folder: [figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/) · [LIMITS](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/LIMITS.md)
+
 #### El Salvador's murder rate fell from the highest in the world to below America's in eight years
 
 ![Murders a year for every 100,000 people in El Salvador and America, 1994 to 2024. El Salvador stands at 108 in 2015, the highest in the world, and at 5.1 in 2023, below America's 5.8.](figures/el_salvadors_murder_rate_fell_from_highest_in_the_world_to_below_americas/CARD.png)
