@@ -1,0 +1,21 @@
+paper	address	file	sha256
+HUD, count of January 2016, all	https://files.hudexchange.info/reports/published/CoC_PopSub_NatlTerrDC_2016.pdf	hud_count_2016.pdf	6c975166558e26586fb9bb7a0c7b7850ffb44d178c50f1f7950f10aaef5a301e
+HUD, count of January 2025, all	https://files.hudexchange.info/reports/published/CoC_PopSub_NatlTerrDC_2025.pdf	hud_count_2025.pdf	bd69f24e3a0945939dd7908b2b14391419711ab67a0ccf30ec3aa3828ca4a010
+HUD, workbook of the counts 2007 to 2025, as republished in a public collection	https://github.com/datasets/us-homelessness	hud_workbook_places.csv	01dd3ad550a431010f3b2e59a4990d83fdafcaf4b43afd0a71ec36f43fc93ec5
+Congressional Research Service, RL33764, Table 3	https://www.everycrsreport.com/reports/RL33764.html	crs_rl33764.html	950f8f151923a1068ca4ac58b412e625c10b126341c15114cec8ba49eeed96a0
+HUD, budget paper for 2027, page 17-1	https://www.hud.gov/sites/dfiles/CFO/documents/2027_CJ_Program_HAG.pdf	hud_budget_2027.pdf	e24e41cdcd965177281a5631f9a3826695ed2f5959a338f17fabf5ed228b6d0a
+U.S. Interagency Council on Homelessness, budget sheet 2018	https://www.usich.gov/sites/default/files/document/fy2018-budget-enacted-final.pdf	council_budget_2018.pdf	81c91a04a771822a8596cef891b7f63362ab2ae096c761896a8eb6af27bd3025
+The same, budget sheet 2025	https://www.usich.gov/sites/default/files/document/FY%202025%20Proposed%20Federal%20Budget%20for%20Homelessness.pdf	council_budget_2025.pdf	6a01bd4b48fbda28c453386424e8554a111c91b7b869a104a225e15840bb9c3e
+HUD, Continuum of Care awards by State 2016, one sheet a State, sums	https://files.hudexchange.info/reports/published/CoC_AwardComp_State_AK_2016.pdf	awards_2016.txt	619e8268097ae5952ee2de7b3f49cb0d218b26675714cbdcffe407d5f758a161
+HUD, Continuum of Care awards by State 2024	https://www.hud.gov/sites/dfiles/CPD/documents/CoC/CoC-2024-Awards-by-State.pdf	awards_2024.pdf	8e669d8b2c87e131787cb14d4ef44343178e29857c360b8178f24c6169508bf7
+Federal Reserve Bank of Minneapolis, consumer price index	https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-	consumer_prices.html	cdcbbbc375bb1c091496f392cdcae8a8e0176098e23b695f1d7e51de7fdc43d7
+New York State Comptroller, report 2025-S-5	https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2027-25s5.pdf	new_york_audit.pdf	65b34d21c2bbbf1bfd9321c48fc0962f6b2fac8369e02eb814f65dcbd327dd2b
+The same, press release of December 16, 2026	https://www.osc.ny.gov/press/releases/2026/12/dinapoli-audits-find-weaknesses-state-oversight-homeless-services-programs	new_york_release.html	de65b428fa3b9bb187850a2c9faed60489b10d0e1ce291810d08b85ae001ca08
+California State Auditor, report 2023-102.1	https://www.auditor.ca.gov/reports/2023-102-1/	california_audit.pdf	379662a16510e7348b3e8a493ff72bb87979c417b0b73f1d18f0180458aa4dbe
+The same, answers to the report	https://www.auditor.ca.gov/reports/responses-2023-102-1-all/	california_answers.html	1cfc08e87a28fd019b11e381c69a585e2e38345a3fbc84a8215b7dde2d814ef7
+LAist, May 15, 2025	https://laist.com/news/housing-homelessness/court-auditors-say-la-homelessness-services-are-extremely-broken	laist.html	a56d1ac9657e208611d686bb0b59a4b72584e33baec6f7558ce1f25a6dab87b1
+Department of Veterans Affairs, June 25, 2026	https://news.va.gov/147673/veteran-homelessness-continues-downward-trend/	va_count.html	8203ca151145429d3c153241c08bc38d135d2c4ac19c04eee0701318850ad80d
+The same, What is a by-name list?	https://department.va.gov/homeless/what-is-a-by-name-list/	va_list.html	805c8c853a250199e95960a3070a2d8220dd35a42ef8533579920e4e439d1007
+University of California Press, Homelessness Is a Housing Problem	https://www.ucpress.edu/books/homelessness-is-a-housing-problem/paper	rents_book.html	8298a1c7d2cef402abd98657e40e3811ce9aa7eb13b4ba050ddf9a9ef596d847
+HUD, release 26-037	https://www.hud.gov/news/hud-no-26-037	hud_release.html	773df9736f41916a45b5b5adcb1dd5206811e3c5fcd0aa29b757476c97dcffa2
+California Department of Housing and Community Development, early figures for 2026	https://www.hcd.ca.gov/about-hcd/newsroom/erf-1226	california_2026.html	636d11b0c8fe26973245a2806bfce9d685b369e7593b9b4797f69a300b5e9d54

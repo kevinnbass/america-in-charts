@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### More money everywhere. More people without shelter in 44 of 51 places.
+
+![Two bars show Washington's homeless grants, $2.25 billion in 2016 and $4.05 billion in 2025. Below, one bar for each State and Washington, D.C.: people without shelter rose in 44, in red, and fell in 7, in gray.](figures/more_homeless_money_everywhere_more_people_without_shelter_in_44_of_51_places/CARD.png)
+
+Congress's yearly sum for HUD's homeless grants went from $2.25 billion (2016) to $4.05 billion (2025), and the January count of people without shelter from 176,357 to 266,320. All 50 States and Washington, D.C., were awarded more dollars; in 44 of the 51 more people were without shelter, in 7 fewer. With it other start years, ten audits, and homeless veterans, 56 percent fewer since 2010. Against it: none of this shows that the money caused it, money follows need, prices rose 34 percent, and before 2016 the count fell while the money rose.
+
+Folder: [figures/more_homeless_money_everywhere_more_people_without_shelter_in_44_of_51_places/](figures/more_homeless_money_everywhere_more_people_without_shelter_in_44_of_51_places/) · [LIMITS](figures/more_homeless_money_everywhere_more_people_without_shelter_in_44_of_51_places/LIMITS.md)
+
 #### 19 of 20 diet-panel scientists had ties to food or drug companies
 
 ![Five rows of seats, one for each diet panel: 3 of 11 filled in 1995, 7 of 11 in 2000, 11 of 13 in 2005, 9 of 13 in 2010, and below a line 19 of 20 in 2020. Under them the meat sentence that a Senate committee changed in 1977](figures/nineteen_of_twenty_diet_panel_scientists_had_ties_to_food_or_drug_companies/CARD.png)
