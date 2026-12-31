@@ -1,0 +1,19 @@
+README.md	In the Census surveys of 2023 to 2025, {men_without_a_degree_last} of the men aged 40 to 44 without a bachelor's degree had no biological children. For women with one it was {women_with_a_degree_last}.
+README.md	In the surveys of 1986 to 1988 it was the other way around: {men_without_a_degree_first} of the men and {women_with_a_degree_first} of the women.
+README.md	men without a degree {men_without_a_degree_first} to {men_without_a_degree_last}, women with a degree {women_with_a_degree_first} to {women_with_a_degree_last}](CARD.png)
+README.md	| Men without a degree | {men_without_a_degree_first} | {men_without_a_degree_level} | {men_without_a_degree_y2009} | {men_without_a_degree_y2018} | {men_without_a_degree_last} |
+README.md	| Women with a degree | {women_with_a_degree_first} | {women_with_a_degree_level} | {women_with_a_degree_y2009} | {women_with_a_degree_y2018} | {women_with_a_degree_last} |
+README.md	| Men with a degree | {men_with_a_degree_first} | {men_with_a_degree_level} | {men_with_a_degree_y2009} | {men_with_a_degree_y2018} | {men_with_a_degree_last} |
+README.md	| Women without a degree | {women_without_a_degree_first} | {women_without_a_degree_level} | {women_without_a_degree_y2009} | {women_without_a_degree_y2018} | {women_without_a_degree_last} |
+README.md	| Never married | {never_first} | {never_last} |
+README.md	rates of 2023-25, {old_marriage_share} of these men would have no children.
+README.md	who had ever married, {married_men_no_degree_with_children} had children in 2023-25 (standard error {married_men_no_degree_error} points). Of those with a degree who had ever married, {married_men_degree_with_children} (standard error {married_men_degree_error} points).
+README.md	We left out about {left_out_before_1996} of the men without a degree in those surveys.
+README.md	{men_without_a_degree_last} becomes {one_in_five_unreported}.
+README.md	Filled in by marriage, 1986-88 stays at {filled_first}. If every one of them had no children, it would be {all_missing_first}, more than the women's {women_with_a_degree_first}.
+LIMITS.md	In all we excluded {left_out_first} of men without a degree in 1986-88 and {left_out_second} in 1990-93.
+LIMITS.md	In 2023-25, {married_men_no_degree_with_children} of those without a degree had children, with a standard error of {married_men_no_degree_error} points, and {married_men_degree_with_children} of those with one, with {married_men_degree_error}.
+LIMITS.md	the men's {men_without_a_degree_last} would be {june_marriage_share}.
+ALT.txt	Men without a degree go from {men_without_a_degree_first} to {men_without_a_degree_last}. Women with a degree go from {women_with_a_degree_first} to {women_with_a_degree_last}.
+ALT.txt	men with a degree {men_with_a_degree_first}, then {men_with_a_degree_last}; women without one {women_without_a_degree_first}, then {women_without_a_degree_last}.
+ALT.txt	Before 1996 about {left_out_before_1996} of men without a degree were left out.

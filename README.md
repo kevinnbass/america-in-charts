@@ -80,6 +80,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Childless in their early 40s: men without degrees passed women with degrees
+
+![Share of Americans aged 40 to 44 with no children, 1986 to 2025: men without a degree 16% to 32%, women with a degree 19% to 25%](figures/men_without_a_degree_have_no_children_more_often_than_women_with_one/CARD.png)
+
+Shares with no biological children at 40 to 44, men without and women with a bachelor's degree, late 1980s to 2023-2025. Against it: about 8% of the men without a degree were left out of the first surveys, and counting all of them as childless would take away the women's early lead.
+
+Folder: [figures/men_without_a_degree_have_no_children_more_often_than_women_with_one/](figures/men_without_a_degree_have_no_children_more_often_than_women_with_one/) · [LIMITS](figures/men_without_a_degree_have_no_children_more_often_than_women_with_one/LIMITS.md)
+
 #### More American men aged 25 to 29 live with their parents than with a wife
 
 ![Men aged 25 to 29 living with a wife and with their parents, 1970 to 2026: 75 and 11 percent in 1970, 23 and 28 percent in 2026](figures/more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/CARD.png)

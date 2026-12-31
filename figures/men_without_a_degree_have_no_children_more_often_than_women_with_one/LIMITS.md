@@ -1,0 +1,14 @@
+# Limits
+- **It's a survey.** In 2023-25 the count rests on 1,915 survey records from men without a degree and 1,406 from women with one. People can be asked in more than one year. The gap of nearly 8 points has a standard error of about 2.2. In 1986-88 the gap was about 3 points the other way, with a standard error of about 1.7. In 1990-93 it was 5.7 points, with about 1.4.
+- **The standard errors** come from the weights, raised by 15% for the clustered sample. They aren't the Bureau's own.
+- **No children means none so far.** Some have a first child after 44. At 45 to 49, 28.2% of the men without a degree and 21.4% of the women with one had none in 2023-25.
+- **What counts.** Children born to a woman or fathered by a man, from household answers or Census imputations. A man can only name children he knows about.
+- **Missing answers.** Until 1993 a man's number could be "don't know" or blank. In all we excluded 7.5% of men without a degree in 1986-88 and 8.7% in 1990-93. From 1996 the Bureau fills nearly all such gaps itself. In the 1984 file we left out men coded 7 because we suspect that some missing answers were coded 7.
+- **Changes in the survey.** It was redesigned for 1996 and again for 2014. Before 1996 a degree means four finished years of college, after that the degree itself. In 1990 to 1992, where both were asked, the share for these men moves by less than half a point.
+- **Years.** The files of 1984 and 1985 were filled in early 1986, the file of 2008 in 2009. There is no point between 1993 and 1996, 1996 and 2001, 2004 and 2009, 2009 and 2014, 2014 and 2018. The people of the 2014 file were asked again in the three years after it. We counted only the first round of that panel. From 2014 we use December rows with age and marital status at interview.
+- **The Bureau's own table for 2014** has 23.8% of all men aged 40 to 44 without children. This count has 23.5%.
+- **The June survey of women** changed its editing in 2012. The Bureau's paper says that earlier years may have overstated the women without children, so its line can't be read across 2010 and 2012. It's in `tables/5_june_survey_women_40_to_44.tsv`.
+- **With the June survey's marriage share** (29.5% never married instead of 33%), the men's 32% would be 31%.
+- **Men who had ever married.** In 2023-25, 83% of those without a degree had children, with a standard error of 1.5 points, and 81% of those with one, with 1.7. The two shares say nothing on causes.
+- **Cause.** The marriage count is arithmetic, not proof. The study of job markets measures local marriage and birth rates of young women between 1990 and 2014. It can't explain this specific rise among men aged 40 to 44 without a degree.
+- Nothing here says who wanted children.
