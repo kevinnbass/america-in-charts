@@ -6,6 +6,8 @@
 
 **That Pruss's votes would have gone to the Republican,** or that he decided the race in Ohio.
 
+**That "bad science" are Howe's own words.** They are the campaign arm's words about him. His are "the lies about CO2 causing climate change", in a questionnaire of 2024.
+
 **That the ads brought Howe his votes.** A primary and a general election have different voters and different ballots.
 
 **That Howe or Pruss wanted this help,** or had anything to do with it.

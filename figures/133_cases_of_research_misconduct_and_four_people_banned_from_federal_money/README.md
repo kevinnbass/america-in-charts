@@ -66,7 +66,7 @@ That rule governed these cases. [The rule of September 17, 2024](https://www.gov
 | 2020 | $611,857,800 |
 | 2020 without COVID money | $584,028,170 |
 
-NIH alone: $475,036,755 in 2018 and $575,292,296 in 2020 without COVID money. Parts of larger projects are left out of the sums, so that nothing counts twice. Of the sum for 2020, $27,829,630 is marked as COVID money. Without it 2020 is level with 2019 and about $96 million above 2018.
+Parts of larger projects are left out of the sums, so that nothing counts twice. Of the sum for 2020, $27,829,630 is marked as COVID money. Without it 2020 is level with 2019 and about $96 million above 2018. NIH alone: $475,036,755 in 2018 and $575,292,296 in 2020 without COVID money.
 
 **A lifetime ban at Duke.** Federal Register notice 2019-24291 (November 7, 2019) is about a former clinical research coordinator at Duke's medical school. The office found falsified and fabricated data, most of it lung measurements of mice, in 39 published papers. The person admitted it and agreed to be shut out of federal money for life. The settlement of March 2019 was about research with mice by a research technician at Duke.
 

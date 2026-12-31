@@ -1,6 +1,6 @@
 # Big Pharma's job ad: "new and emerging conservative organizations"
 
-![Two passages cut out of a job ad of PhRMA's, the lobby of the big drug companies. The first: cultivating and building partnerships with new and emerging conservative organizations. The second: price controls stand first among the issues. The pay is up to $151,900 a year. Below, six ads for the same team, of which one names a political side; 52 squares for the conservative groups that wrote to Congress, 19 of them marked because they had taken money from PhRMA; and what four groups got from PhRMA in 2024 and 2025. At the foot: PhRMA pays both parties, and no document shows that the ad has to do with the letter.](CARD.png)
+![Two passages cut out of a job ad of PhRMA's, the lobby of the big drug companies. The first: cultivating and building partnerships with new and emerging conservative organizations. The second: price controls stand first among the issues. The pay is up to $151,900 a year. Below, six ads for the same team, of which one names a political side; 19 squares for the groups that had taken money from PhRMA and stood on a letter to Congress with 52 signatures; and what four groups got from PhRMA in 2024 and 2025. At the foot: PhRMA pays both parties, and no document shows that the ad has to do with the letter.](CARD.png)
 
 PhRMA, the lobby of the big drug companies, wanted a director in Washington to build "partnerships with new and emerging conservative organizations". The pay was $110,500 to $151,900 a year. The first issue on the director's list was "price controls". [The ad](https://pac.org/job/director-advocacy-and-strategic-alliance) went up on February 8, 2026, on the job board of the Public Affairs Council.
 
@@ -37,9 +37,9 @@ PhRMA had 47 ads on the board. Six have "Alliance" in the title. Conservatives a
 
 [The six ads as a table](tables/six_alliance_ads.tsv)
 
-## The letter of the 52 groups
+## The letter with 52 signatures
 
-In the same month, 52 groups, nearly all of them conservative, wrote to Congress against President Trump's push to force down drug prices. Their [letter of February 12, 2026](https://www.ipi.org/ipi_issues/detail/free-market-groups-advocates-oppose-codification-of-most-favored-nation-drug-pricing) has Americans for Tax Reform first ([the signed copy, with all names](https://cahc.net/wp-content/uploads/2026/02/2-12-2026-ATR-Coalition-Letter-Against-Codifying-MFN.pdf)). They
+In the same month, a letter with 52 signatures, nearly all of them from conservative groups, went to Congress against President Trump's push to force down drug prices. The [letter of February 12, 2026](https://www.ipi.org/ipi_issues/detail/free-market-groups-advocates-oppose-codification-of-most-favored-nation-drug-pricing) has Americans for Tax Reform first ([the signed copy, with all names](https://cahc.net/wp-content/uploads/2026/02/2-12-2026-ATR-Coalition-Letter-Against-Codifying-MFN.pdf)). We count signatures, not groups: one organization signed twice, under [two names](https://www.60plus.org/about/). The groups
 
 > write in opposition to codifying a Most-Favored-Nation (MFN) prescription drug pricing model into law
 

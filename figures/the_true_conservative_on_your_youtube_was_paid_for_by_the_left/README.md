@@ -12,7 +12,7 @@ By its own notices, the PAC spent $3,244,051 for Oliver and $2,980,275 for [Rand
 
 ## The biggest giver
 
-Between July 2024 and June 2025, Evidence for Impact gave $48,450,000 to Future Forward, [the main super PAC for Kamala Harris](https://en.wikipedia.org/wiki/Future_Forward_PAC), and its nonprofit arm: $10,200,000 to the super PAC and $38,250,000 to the arm. [Every grant on its tax return](tables/grants_of_evidence_for_impact.tsv)
+Between July 2024 and June 2025, Evidence for Impact gave $48,450,000 to Future Forward, [the main PAC behind Kamala Harris](https://en.wikipedia.org/wiki/Future_Forward_PAC), and its nonprofit arm: $10,200,000 to the PAC and $38,250,000 to the arm. [Every grant on its tax return](tables/grants_of_evidence_for_impact.tsv)
 
 ## Two years later, in Alaska
 
@@ -93,7 +93,7 @@ Right for Alaska spent $2,353,093 in the Senate primary of 2026: $1,149,172 agai
 
 ## What speaks against a big reading
 
-1. **Republicans do this to Democrats, too.** The [Campaign Legal Center](https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf) describes five PACs that spent nearly $8.3 million in Democratic primaries in 2026, all funded by Conservative Americans PAC, a Republican-aligned group. In the same Alaska race a Republican PAC backed a Green Party candidate.
+1. **Republicans do this to Democrats, too.** The [Campaign Legal Center](https://campaignlegal.org/sites/default/files/2026-12/Pop%20Up%20Super%20PACs%20in%20the%202026%20Election%20%282026.12.02%29.pdf) describes five PACs that spent nearly $8.3 million in primaries in 2026, all funded by Conservative Americans PAC, a Republican-aligned group. In the same Alaska race a Republican PAC backed a Green Party candidate.
 2. **The Sixteen Thirty Fund gave less than half in Alaska.** Liberty Force Action Fund gave more, $1,285,000. The Campaign Legal Center calls it "untraceable".
 3. **Nobody shows that the Harris campaign was behind it.** The [Free Beacon](https://freebeacon.com/elections/kamala-harris-campaign-attorney-marc-elias-linked-to-swing-state-ads-boosting-libertarian-candidate/) wrote that this was "unclear".
 4. **The biggest giver was known before the vote.** Evidence for Impact's $4,350,000 stood in the PAC's report before the election, and the Free Beacon wrote about it on Oct. 25, 2024. What came out later was the Sixteen Thirty Fund's part.

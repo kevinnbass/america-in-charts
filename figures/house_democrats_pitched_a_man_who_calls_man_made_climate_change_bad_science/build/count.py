@@ -68,7 +68,7 @@ def check(args):
     need(len(G) == 11 and sum(num(g['dollars']) for g in G) == num(N['dollars to the two PACs in 2024']) == 11805000, 'the eleven gifts')
     need(num(N['dollars from October 15 to October 30']) == 6805000 and N['dollars Voter Protection Project spent for Tom Pruss'] == '$423,263', 'the $6.8 million and the $423,263')
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need(page.startswith('# House Democrats pitched a man who calls man-made climate change "bad science"\n') and len(alt) < 1000, 'headline or ALT')
+    need(page.startswith('# House Democrats pitched a man who, they said, believes man-made climate change is "bad science"\n') and len(alt) < 1000, 'headline or ALT')
     lines = set(page.splitlines())
     for n, cols in (('quotations', ('who', 'about', 'document', 'exact words', 'day')), ('what_was_counted', ('what', 'count', 'rule')), ('gifts_of_house_majority_pac', ('day', 'to', 'dollars', 'reported by', 'FEC record')), ('spending_of_the_two_pacs', ('PAC', 'candidate as printed', 'race', 'for or against', 'dollars', 'lines')), ('votes', ('race', 'count', 'candidate', 'party', 'votes'))):
         for r in T[n]:

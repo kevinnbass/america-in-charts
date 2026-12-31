@@ -1,5 +1,5 @@
 document	address	file	day	sha256
-Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	75468b74f41316be6c0837f0c0dc563accee86174a8ed64b63e73e2bcf0fc150
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-31	cd6be1eaa7214b5ca40b5ee66bfc58294bb8385b554e0867f1c75034ad72301e
 Table, the staff slide	tables/the_staff_slide.tsv	the_staff_slide.tsv	2026-12-30	268440a600d24b85fdc4e6bc2c28865dafe866c1c0142dc4b9ec51fb238cc785
 Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	11ff2aff8e98d7180bc059b3b73761210e03ad8e17d07c49c22472eaea3bb18c
 Table, money	tables/money.tsv	money.tsv	2026-12-30	21c150e130b9249fd020bc5e906deeb7009c33d5f513d7c88da4e540fc91eaaf
@@ -14,5 +14,8 @@ Injury Prevention, figure 2, the slides of 2021	https://pmc.ncbi.nlm.nih.gov/art
 Injury Free Coalition for Kids, conference summary	https://www.injuryfree.org/	injuryfree_2024.txt	2024	c8f20b60fb71dde2fabfb3ff57b276be9798c9d345fb7fccf3e741fb9b7157e1
 National Rifle Association, its lobbying arm	https://nraila.org/articles/20201005/ny-hospital-study-shilling-for-the-safe-act	nraila_2020.txt	Oct. 5, 2020	c73bd979fda28cb8cad91b548006cc6b82fe5604d6f8c1ba15bec425f30a9416
 New York Mental Hygiene Law, section 9.46	https://newyork.public.law/laws/n.y._mental_hygiene_law_section_9.46	mhl946.html	as of Dec. 26, 2026	dfb79188908250e911c598c020b00b4d3c45f94364ec313ff509960f9453aaa6
+New York State, gun safety, mental health	https://gunsafety.ny.gov/mental-health	gunsafety_mh.html	as of Dec. 31, 2026	3208c3c29f06717d3d60a144538d2c3bc83456d92c6a16fc81e5ddfef4896c58
+New York State, the Red Flag Law	https://www.ny.gov/programs/red-flag-gun-protection-law	redflag_law.html	as of Dec. 31, 2026	6b37aa7652545aa0d67012d4c59658aa9c3707995e6c0bb55856dee982c01724
+New York Civil Practice Law and Rules, section 6340	https://newyork.public.law/laws/n.y._civil_practice_law_and_rules_section_6340	cplr6340.html	as of Dec. 26, 2026	ad8a29a523fd387b733aea5efc83bef05198b48af9681a09034cec96b867fdbb
 Governor of New York	https://www.governor.ny.gov/news/safer-streets-governor-hochul-announces-nation-leading-initiative-integrate-firearm-injury	ny_governor.txt	March 19, 2026	5b1ab87977aab8626cbbf590206749fbe5b97523f4597213df6574781b178e23
 Journal of General Internal Medicine, University of Michigan	https://pmc.ncbi.nlm.nih.gov/articles/PMC10817861/	skip_pmc10817861.txt	charts of May 2022	d5bfdf5406546c8af4da05e70f599ec6467c4726b7cf608d21a4d5c2c58723b8

@@ -158,7 +158,7 @@ def draw():
     t(L, top+174, 'Evidence for Impact, July 2024 to June 2025, gave', 54, 500, SEC, width=wl)
     t(L-6, top+350, mil(ff), 170, 700, BLUE, serif=True)
     d.rectangle((L, top+386, L+wl, top+456), fill=BLUE)
-    para(L, top+526, 'to Future Forward, the main super PAC for Kamala Harris, and its nonprofit arm', 54, wl, 500, serif=False, lh=1.2)
+    para(L, top+526, 'to Future Forward, the main PAC behind Kamala Harris, and its nonprofit arm', 54, wl, 500, serif=False, lh=1.2)
     t(L-3, top+720, mil(ev), 100, 700, RUST, serif=True)
     d.rectangle((L, top+748, L+round(wl*ev/ff), top+818), fill=RUST)
     t(L+round(wl*ev/ff)+28, top+803, 'to Civic Truth Action, on the same scale', 54, 500)
@@ -199,7 +199,7 @@ def draw():
         t(cols[2], yy, out, 56, 500, width=RR-cols[2])
     y += 194+84+48
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, col in (('Republicans do this to Democrats, too: in 2026 a Republican-aligned PAC paid for five groups that spent nearly $8.3 million in Democratic primaries.', SEC),
+    for s, col in (('Republicans do this to Democrats, too: in 2026 a Republican-aligned PAC paid for five groups that spent nearly $8.3 million in primaries.', SEC),
                    (f'In Alaska the Sixteen Thirty Fund gave less than half, {st2/al2:.0%}. The Campaign Legal Center calls Liberty Force Action Fund “{said("untraceable")}”.', SEC),
                    ('These were real candidates and legal ads. Whether the Harris campaign was involved in the ads of 2024 is “unclear”, the Free Beacon wrote.', SEC),
                    ('Sources: Federal Election Commission, spending from the PAC’s own estimates; tax return of Evidence for Impact; Wikipedia; Politico, quoted in Reason. Yellow is ours.', MUTE)):

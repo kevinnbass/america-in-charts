@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That the ad has to do with the letter of the 52 groups.** No document says so.
+**That the ad has to do with the letter to Congress.** No document says so.
 
 **That a group wrote or signed something because of PhRMA's money.** The page shows who got money, not why a group thinks what it thinks.
 

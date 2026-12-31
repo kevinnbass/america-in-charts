@@ -1,6 +1,6 @@
 document	address	file	day	sha256
 Table, gifts of house majority pac	tables/gifts_of_house_majority_pac.tsv	gifts_of_house_majority_pac.tsv	2026-12-30	bad5f008cd76956980a9cf8f6a8e7802e9fc4913a4d3c7678bd357c289595ae3
-Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	42ed60ea6b0b59d478da3a68faec4a66ce0c12f501b3e9c1954005e70875fc78
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-31	ee6e657e7bbe7a1fe30834eacc1f702e28878036538ccd484d24142c2af4f89a
 Table, spending of the two pacs	tables/spending_of_the_two_pacs.tsv	spending_of_the_two_pacs.tsv	2026-12-30	b43e4712caee819b30b960fa24521b649bc92e0971bc6c9130eb4da52fef656f
 Table, votes	tables/votes.tsv	votes.tsv	2026-12-30	9a1bfe0efb8f528c172c2301dce768cc9ca602e38aaa69511a2e1720a1918abb
 Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	4db02936b5968c13f277dd574fd09e61307d34ba5ee97fbe6f99f47bc61e2a7f
@@ -14,3 +14,7 @@ Federal Election Commission, spending of Vote Alaska Before Party (C00825091)	ht
 Federal Election Commission, spending of Voter Protection Project (C00692319)	https://www.fec.gov/data/committee/C00692319/?cycle=2024	fec_voter_protection_2024_spending.psv	2026-12-30	b9f3e3c970b5eadb849ea1318e6b02b67d9225a2ab6f6ad2e2d9e029e9ba408d
 Wikipedia, 2024 House election in Alaska	https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_election_in_Alaska	wiki_ak24b.txt	2026-12-30	bcbb37acb17a45701f6f69309be8bba4689d5472170778dc465ad90ec8c31b47
 Wikipedia, 2024 House elections in Ohio	https://en.wikipedia.org/wiki/2024_United_States_House_of_Representatives_elections_in_Ohio	wiki24_Ohio.txt	2026-12-30	6c1f4b7e569804f3e9593d46807b5efa3f864282cd37ba14ed94a61b2bc065a3
+Alaska Federation of Natives, 2024 questionnaire for House candidates, John Wayne Howe, the words	https://nativefederation.org/wp-content/uploads/2024/10/JohnWayneHowe-2024CandidateQuestionnaire_AFN.pdf	howe_questionnaire_afn_2024.txt	2026-12-31	1dfbdf0a352620db1242aaedf0b7ccef359361cf31f4c31ef9db64094c3c8cb5
+Alaska Federation of Natives, 2024 questionnaire for House candidates, John Wayne Howe, the PDF	https://nativefederation.org/wp-content/uploads/2024/10/JohnWayneHowe-2024CandidateQuestionnaire_AFN.pdf	howe_questionnaire_afn_2024.pdf	2026-12-31	7324186a155440009c03b535b4f7d7b851ee17ae787d9d83fccbbfcb279bcfe4
+Alaska Division of Elections, 2024 statement of John Wayne Howe, the words	https://elections.alaska.gov/doc/oep/2024/Howe%2C%20John%20Wayne_USRep_Eng_v2.pdf	howe_statement_alaska_elections_2024.txt	2026-12-31	42d959026a52860ae919e49a75d8c64d31d6eb533ec57f4972c0069f121aa331
+Alaska Division of Elections, 2024 statement of John Wayne Howe, the PDF	https://elections.alaska.gov/doc/oep/2024/Howe%2C%20John%20Wayne_USRep_Eng_v2.pdf	howe_statement_alaska_elections_2024.pdf	2026-12-31	d64f73a7afc749082855b7f81db9914b00a9ae6511a79d2976a02ba63b50763a

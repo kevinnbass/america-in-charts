@@ -90,8 +90,8 @@ def draw():
         im.paste(z, (x+40, y+28))
         return y+h
 
-    t(L, 196, 'House Democrats pitched a man who calls', 206, 600, serif=True, width=RR-L)
-    t(L, 408, 'man-made climate change “bad science”', 206, 600, RUST, serif=True, width=RR-L)
+    t(L, 194, 'House Democrats pitched a man who, they said,', 150, 600, serif=True, width=RR-L)
+    t(L, 386, 'believes man-made climate change is “bad science”', 150, 600, RUST, serif=True, width=RR-L)
     t(L, 522, 'The House Democrats’ campaign arm, on its public website, about Alaska’s seat in the House, October 2024', 66, 450, SEC, width=RR-L)
     d.line((L, 572, RR, 572), fill=INK, width=4)
     t(L, 674, '1  Whom the ads for him should reach', 74, 780)
@@ -149,7 +149,7 @@ def draw():
     y += 100
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, col in (('It failed in Alaska: the Republican won. The Republicans’ campaign arm did it, too, with a second Democrat who was in federal prison.', 650, INK),
-                       (f'The money wasn’t all for the two outsiders: ${num(begich)/1e6:.2f} million went against Alaska’s Republican in 2024, and {pruss} was for the Ohio man.', 450, SEC),
+                       (f'The money wasn’t all for the two outsiders: notices list ${num(begich)/1e6:.2f} million against Alaska’s Republican in 2024 and {pruss} for the Ohio man.', 450, SEC),
                        ('Nothing here shows that the campaign arm and the PACs worked together, or whom the Ohio man’s voters would have picked without him.', 450, SEC),
                        (f'The page was public. The Alaska PAC had ${early//10**6} million from the group before the page was in the news on October 14. The yellow marks are ours.', 450, SEC),
                        ('Sources: Must Read Alaska; The Downballot, Oct. 15, 2024; Washington Free Beacon, Oct. 28, 2024; Federal Election Commission; Wikipedia for the votes.', 450, MUTE)):

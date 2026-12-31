@@ -67,6 +67,7 @@ def draw():
     need([r['words'] for r in table('the_staff_slide') if r['side'] == 'NOT'][1] == 'about gun control', 'the slide')
 
     need([r['words'] for r in table('the_staff_slide') if r['side'] == 'IS'][4:] == ['voluntary for patients', 'confidential (with standard exceptions of imminent harm)'], 'the other slide')
+    need('On June 6, 2022' in Q['file22'] and 'registered nurse' in Q['file'] and 'six months' in Q['file'] and 'mental health treatment services' in Q['whom'], 'who can file, who is reported')
     need('shall be required to report' in Q['duty'] and 'part of the state Division of Criminal Justice Services' in Q['justice'], 'the law')
 
     def crop(name, x, y, width, pad=20):
@@ -105,12 +106,13 @@ def draw():
     a = crop('slide.png', L, y+184, 1660)
     t(L, a+62, 'The slides also say “voluntary” and “confidential”, with exceptions for “imminent harm”.', 46, 500, INK, width=1660)
     b = crop('safe_act.png', x, y+184, 1660, 24)
-    t(x, b+118, 'The SAFE Act is New York’s gun control law of 2013.', 72, 650, RUST, width=1660)
-    t(x, b+232, 'An Extreme Risk Protection Order is a red flag order.', 72, 650, RUST, width=1660)
-    y = max(a+84, b+252)+30
+    para(x, b+62, '“Cannot be initiated by healthcare providers” is outdated: a law signed June 6, 2022, lets doctors and nurses who recently treated the patient file, too.', 46, 1660, 500, lh=1.26, serif=False)
+    t(x, b+214, 'The SAFE Act is New York’s gun control law of 2013.', 72, 650, RUST, width=1660)
+    t(x, b+316, 'An Extreme Risk Protection Order is a red flag order.', 72, 650, RUST, width=1660)
+    y = max(a+84, b+336)+30
     d.line((L, y, RR, y), fill=INK, width=4)
 
-    t(L, y+88, '3  What the SAFE Act does: a doctor or nurse has to report a patient likely to do serious harm', 66, 780, width=RR-L)
+    t(L, y+88, '3  The SAFE Act: those who give mental health treatment must report patients they judge likely to do serious harm', 66, 780, width=RR-L)
     t(L, y+158, 'New York Mental Hygiene Law, section 9.46', 50, 600, SEC)
     a = crop('law.png', L, y+184, 2020, 30)
     x = 2190

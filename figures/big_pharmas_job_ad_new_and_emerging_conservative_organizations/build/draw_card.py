@@ -1,4 +1,4 @@
-"""Draws CARD.png and three previews: two passages out of a job ad of PhRMA's, its six ads for the alliance team, the 52 groups of a letter and four receivers of PhRMA's money."""
+"""Draws CARD.png and three previews: two passages out of a job ad of PhRMA's, its six ads for the alliance team, the 19 groups on a letter that had taken PhRMA's money, and four receivers of PhRMA's money."""
 import csv
 import sys
 from functools import lru_cache
@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 W, H, L, RR = 3600, 5200, 100, 3500
-PAPER, INK, SEC, MUTE, RULE, RUST, BLUE, PALE, MARK = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#b23a14', '#2b4a6f', '#d8d2c4', '#f6df8e'
+PAPER, INK, SEC, MUTE, RULE, RUST, BLUE, MARK = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#b23a14', '#2b4a6f', '#f6df8e'
 
 
 def table(n):
@@ -119,17 +119,17 @@ def draw():
     # panel 3: the letter on the left, the tax returns on the right
     xr, top = 1880, y
     wl = 1620
-    t(L, y+84, f'February 2026: {signed} conservative groups', 66, 780, width=wl)
+    t(L, y+84, 'February 2026: conservative groups', 66, 780, width=wl)
     t(L, y+160, 'wrote to Congress against Trump’s push', 66, 780, width=wl)
-    t(L, y+236, 'to force down drug prices', 66, 780, width=wl)
-    cell, n = 114, 13
-    need(signed == 4*n, 'four rows of thirteen')
-    for i in range(signed):
+    t(L, y+236, f'to force down drug prices: {signed} signatures', 66, 780, width=wl)
+    cell, n = 152, 7
+    need(2*n < paid <= 3*n, 'three rows of seven')
+    for i in range(paid):
         cx, cy = L+(i % n)*cell, y+280+(i//n)*cell
-        d.rectangle((cx, cy, cx+94, cy+94), fill=RUST if i < paid else PALE)
-    yl = y+280+4*cell
-    z = t(L, yl+60, f'{paid} of the {signed}', 60, 800, RUST)
-    t(L+z+18, yl+60, 'had taken money from PhRMA,', 60, 600)
+        d.rectangle((cx, cy, cx+132, cy+132), fill=RUST)
+    yl = y+280+3*cell
+    z = t(L, yl+60, f'{paid} groups', 60, 800, RUST)
+    t(L+z+18, yl+60, 'on the letter had taken money from PhRMA,', 60, 600)
     t(L, yl+130, 'just over $9 million from 2019 to 2024', 60, 600)
     t(L, yl+194, 'Counted by the Washington Examiner', 48, 450, MUTE)
 
@@ -158,7 +158,7 @@ def draw():
     t(L, y+166, 'The same day it advertised a second job at the same pay, for think tanks “across the ideological spectrum”.', 56, 450, SEC, width=RR-L)
     y += 204
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, wt, col in (('PhRMA pays both parties. No document shows that the ad has to do with the letter of the 52 groups.', 700, INK),
+    for s, wt, col in (('PhRMA pays both parties. No document shows that the ad has to do with the letter to Congress.', 700, INK),
                        ('Conservative groups may be against price controls anyway. Other PhRMA ads look for lobbyists to work with House Republicans or with Democrats.', 450, SEC),
                        ('Sources: job board of the Public Affairs Council; PhRMA’s tax returns; Washington Examiner, Feb. 24, 2026. Every ad with its address is on the page.', 450, MUTE)):
         y += 68
