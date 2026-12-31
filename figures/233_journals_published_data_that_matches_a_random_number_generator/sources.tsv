@@ -1,0 +1,7 @@
+paper	address	file	day saved	sha256
+Table, the flagged papers by journal	tables/journals.tsv	tables/journals.tsv	2026-12-31	0926f555caedb7fa26b82bf73803b05a635a3bfe38e4b9db77f3235acda46e58
+Table, the sums	tables/summary.tsv	tables/summary.tsv	2026-12-31	0e92bd28b6d3ffa17baa9dde2cad96d7e04b15ecc7eaf9faafa80cf9e0d683dd
+Table, the 844 papers of both lists	tables/the_844_papers.tsv	tables/the_844_papers.tsv	2026-12-31	1ccc7fb45453aa9e6ef5b0e387d7127015b92693fa558a25b1a8a5d45ebf6f88
+Blacklight, "Hundreds of papers report randomly generated numbers as data", Dec. 10, 2026, last change Dec. 18, 2026	https://blacklight.science/posts/papers-report-rng-data/	blacklight.html	2026-12-31	46b0bdfd2b336e9b557468893db1694f3353e6e9cc43f45fb86d935f6ad1314f
+The Metascience Observatory, list of papers	https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng	mso_list.html	2026-12-31	6ae1c8e0d7c216c539ff7ad816b3d8acad57f3796657998b460c0e17c357024d
+The Metascience Observatory, how it screens, and its totals	https://metascienceobservatory.org/scaling-forensic-metascience/findings	mso_findings.html	2026-12-31	f6bd78196813cbbf78501d70bd9af010573597b1a806fe3f76b601422f3f298e

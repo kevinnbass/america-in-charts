@@ -710,6 +710,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### 233 journals published data that matches a random number generator
+
+![One bar for each journal, flagged papers: Nature Communications 196; PLOS One 73; Scientific Reports 39; Sensors 37; PeerJ 30; Communications Biology 21; Nature 20; Frontiers in Psychology 19; Frontiers in Medicine 14; Frontiers in Public Health 10. In orange, 223 other journals with 1 to 8 papers each, together 380.](figures/233_journals_published_data_that_matches_a_random_number_generator/CARD.png)
+
+Two groups that screen science papers with the help of AI, Blacklight and the Metascience Observatory, flagged 839 papers with numbers that match the output of a random number generator. Joined and counted by journal: 196 in Nature Communications, 73 in PLOS One, 20 in Nature, and 380 in 223 journals with 1 to 8 papers each. Against it: a match is a flag, not proof, and some may be placeholders or simulations the paper didn't describe; journals that make authors publish their data turn up most, so this is no ranking; and most of the Observatory's matches were judged by AI only.
+
+Folder: [figures/233_journals_published_data_that_matches_a_random_number_generator/](figures/233_journals_published_data_that_matches_a_random_number_generator/) · [LIMITS](figures/233_journals_published_data_that_matches_a_random_number_generator/LIMITS.md)
+
 #### Nature journals ran 207 papers with numbers matching a random number generator
 
 ![Bars, one for each journal or group of journals, papers on Blacklight's list of 500. Orange: Nature Communications 168, Nature 20, 12 other Nature journals 19. Gray: PLOS One 47, PeerJ 19, Communications Biology 14, Scientific Reports 12, Frontiers in Medicine 10, Frontiers in Psychology 10, Frontiers in Public Health 9, 115 other journals 172.](figures/nature_journals_ran_207_papers_with_numbers_matching_a_random_number_generator/CARD.png)

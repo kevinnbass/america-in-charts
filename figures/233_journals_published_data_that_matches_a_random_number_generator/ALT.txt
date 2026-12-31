@@ -1,0 +1,15 @@
+233 journals published data that matches a random number generator.
+The 839 papers that two AI-assisted reviews flagged, by the journal that published them.
+Nature Communications: 196
+PLOS One: 73
+Scientific Reports: 39
+Sensors: 37
+PeerJ: 30
+Communications Biology: 21
+Nature: 20
+Frontiers in Psychology: 19
+Frontiers in Medicine: 14
+Frontiers in Public Health: 10
+223 other journals, 1 to 8 papers each: 380 (orange)
+A match is a flag, not proof: some may be placeholders or simulations the paper didn't describe. Journals that make authors publish their data, such as Nature Communications, turn up most.
+Source: lists of Blacklight and the Metascience Observatory as of Dec. 31, 2026, joined. Preprint servers left out.
