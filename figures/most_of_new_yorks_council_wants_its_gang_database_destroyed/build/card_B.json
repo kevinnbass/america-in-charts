@@ -1,0 +1,26 @@
+{
+ "title": "Gang and drug shootings: *77% lower odds* of being solved.",
+ "sub": "Boston, 231 nonfatal shootings, 2010 to 2014. Odds of solving the other shootings = 100",
+ "bars": {
+  "head": "",
+  "rows": [
+   {
+    "name": "Other shootings",
+    "value": 100,
+    "label": "100",
+    "red": false
+   },
+   {
+    "name": "Over gangs or drugs",
+    "value": 22.8,
+    "label": "23",
+    "red": true
+   }
+  ]
+ },
+ "under": "*About 60%* of New York's shootings have to do with gangs or crews, the police say.",
+ "foot": [
+  "Odds aren't the share of cases solved. The study doesn't test a gang database. The 60% is for a usual year.",
+  "Sources: Barao, Braga, Turchan and Cook, 2021. New York mayor's office, transcript of April 2, 2026."
+ ]
+}

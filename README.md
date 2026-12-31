@@ -470,6 +470,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Most of New York's City Council wants its gang database destroyed
+
+![Paragraphs b and c of the bill, marked yellow: "no agency shall establish a successor database" and "shall destroy all information contained therein"](figures/most_of_new_yorks_council_wants_its_gang_database_destroyed/CARD.png)
+
+27 of the 51 members of New York's City Council have signed on to a bill that orders the police to "destroy all information contained" in the city's gang database; nobody has voted yet. With the bill by paragraphs, the size of the list, the odds of solving a gang or drug shooting in Boston (77.2% lower than for other shootings) and the murders cleared in 2025 in five places. Against it: the police have no study of what the database does to violent crime, prosecutors told the city's inspector that it's "of limited use" to them, and Los Angeles, which quit California's gang database in 2020, cleared one murder more per 100 than New York.
+
+Folder: [figures/most_of_new_yorks_council_wants_its_gang_database_destroyed/](figures/most_of_new_yorks_council_wants_its_gang_database_destroyed/) · [LIMITS](figures/most_of_new_yorks_council_wants_its_gang_database_destroyed/LIMITS.md)
+
 #### 1% of the people got 63% of the violent crime convictions
 
 ![The most convicted 1% of the people hold 63% of the violent crime convictions, 4% hold all of them, 96% have none](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/CARD.png)

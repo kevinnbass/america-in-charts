@@ -1,0 +1,43 @@
+{
+ "title": "New York clears *79* murders per 100 new ones. America 69.",
+ "sub": "Murders cleared in 2025 for every 100 new murders",
+ "bars": {
+  "head": "",
+  "rows": [
+   {
+    "name": "Los Angeles",
+    "value": 80.4,
+    "label": "80",
+    "red": false
+   },
+   {
+    "name": "New York",
+    "value": 78.9,
+    "label": "79",
+    "red": true
+   },
+   {
+    "name": "Philadelphia",
+    "value": 75.9,
+    "label": "76",
+    "red": false
+   },
+   {
+    "name": "Houston",
+    "value": 74.6,
+    "label": "75",
+    "red": false
+   },
+   {
+    "name": "United States",
+    "value": 68.8,
+    "label": "69",
+    "red": false
+   }
+  ]
+ },
+ "foot": [
+  "Clearances of older murders count in. No proof for a gang database: Los Angeles quit California's in 2020.",
+  "Source: Murder Accountability Project, August 2026."
+ ]
+}

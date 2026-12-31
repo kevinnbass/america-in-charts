@@ -1,0 +1,30 @@
+{
+ "title": "Most of New York's Council wants its gang database *destroyed*.",
+ "sub": "Int. 460 of 2026. 27 of the 51 members have signed on. No vote yet.",
+ "passage": [
+  {
+   "label": "",
+   "crop": "crops/bill_460_paragraphs_b_and_c.png",
+   "yellow": [
+    [
+     389,
+     196,
+     1912,
+     284
+    ],
+    [
+     425,
+     842,
+     1935,
+     930
+    ]
+   ],
+   "says": "b. The criminal group database shall be abolished pursuant to this section and ==no agency shall establish a successor database== that has the same or substantially similar features. c. No later than 2 years after the effective date of the local law that added this section, the commissioner shall abolish the criminal group database and ==shall destroy all information contained therein.=="
+  }
+ ],
+ "under": "*About 60%* of the city's shootings have to do with gangs or crews, the police say.",
+ "foot": [
+  "The 60% is the chief of department's figure for a usual year, April 2, 2026. The bill doesn't mention ordinary case files.",
+  "Source: New York City Council, intro.nyc/0460-2026, paragraphs b and c. The yellow is ours."
+ ]
+}
