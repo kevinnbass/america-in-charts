@@ -17,3 +17,11 @@
 **That anybody was made to watch.** The people in the study agreed to it.
 
 **That later changes to the campaign's reports are in.** The payments are from the Federal Election Commission's bulk file.
+
+**That all 304 collected the money.** It was offered to them. To be paid, they had to pass a quiz.
+
+**That all their views moved left, or stayed there.** The study found shifts "along a number of dimensions" and null effects on others. Two months later the effects had "largely receded".
+
+**That the researchers wanted to turn conservatives.** "Moderation" is the study's word, and the study says what it means by it: "among these conservative participants, leftwards shifts".
+
+**That no study anywhere paid CNN viewers to watch Fox.** The 0 on the third card is about this study.

@@ -7,5 +7,6 @@ Federal Election Commission, bulk file of operating expenditures 2020, payments 
 National Science Foundation, the three kinds of project reports	https://nsf.gov/awards/report-your-outcomes	nsf_report_your_outcomes.html	saved 2026-12-30	e10633faf6a11c20b6c609ffb7064cd8c9f2f1677ad74bdbe099c0db08419268
 Table	tables/how_304_were_found.tsv	how_304_were_found.tsv	made 2026-12-30	441016b7e667f1e150324fb96453fa901a4e39b9f928598e445637d1145f9a4d
 Table	tables/payments_to_the_company.tsv	payments_to_the_company.tsv	made 2026-12-30	a75279468316ee3dd0fe39f41b383b6fc244229492b13b78a35f603a7591b2e7
-Table	tables/quotations.tsv	quotations.tsv	made 2026-12-30	36c96b74da5f55f5a4641ba808822bba43b9346a7dd7e0589cbe57c97ce3146c
+Table	tables/quotations.tsv	quotations.tsv	made 2026-12-31	72af74ea8aebce43fee0088defec0f24c7cbb8dff31aa474688ff8076a11ed1d
 Table	tables/what_was_counted.tsv	what_was_counted.tsv	made 2026-12-30	f166f282e81a9f55418f0271aa0f4aa032d9a101bd932b51fb63b25a7be4a088
+Table	tables/who_was_offered_pay.tsv	who_was_offered_pay.tsv	made 2026-12-31	edf9aa6d1d5805f06c2792e2959eb88250d5ff61d90f1b9e28513be10619018c

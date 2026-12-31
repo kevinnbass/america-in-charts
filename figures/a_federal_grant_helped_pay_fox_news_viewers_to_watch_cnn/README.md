@@ -8,6 +8,16 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
+**A third card: only Fox News viewers were offered the pay, and the study called their move left "moderation".**
+
+![Bar chart. Fox News viewers offered $15 an hour to watch CNN: 304. CNN viewers offered pay to watch Fox: 0. A study by researchers at Yale and Berkeley, helped by a federal grant, 2020. Below it the study's words: 'we also found evidence of moderation (i.e., among these conservative participants, leftwards shifts) along a number of dimensions'. The study says that the budget was too small for a second network. Yale says that Fox was picked because the president was a Republican. The changes had largely faded two months later.](CARD__v3.png)
+
+[That card in words](ALT__v3.txt) · [its two bars as a table](tables/who_was_offered_pay.tsv) · [390 px](preview390__v3.png) · [1000 px](preview1000__v3.png). The sentence stands on page 6 of the PDF of the [study](https://osf.io/preprints/osf/jrw26):
+
+> we also found evidence of moderation (i.e., among these conservative participants, leftwards shifts) along a number of dimensions
+
+The 0 rests on page 31: "we only considered the effect of shifting Fox News viewers to CNN". Not everything moved: on subjects that the networks didn't directly focus on, the study "generally" saw "null effects" (page 24). Draw it again: `python3 -IB build/card_v3/draw.py OUT.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In September 2020, a study offered 304 Fox News viewers $15 an hour to watch CNN, for up to seven hours a week, over four weeks. A [National Science Foundation grant](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1917993) of $666,276 to Yale University helped pay for it. The [study](https://osf.io/preprints/osf/jrw26) says so on page 1 of the PDF, and describes the pay on page 13:
@@ -81,6 +91,10 @@ All 33, from August 24 to December 30, 2020, make $41,373,627.28. Of that, $35,0
 | who they were | "committed Republicans and active voters who liked Donald Trump and disliked CNN" | [Yale News](https://news.yale.edu/2022/04/13/partisan-media-cable-viewers-shift-attitudes-after-changing-channel) |
 | how many were paid | "a 304-person treatment group, in which individuals were paid $15 per hour to watch CNN" | [Yale News](https://news.yale.edu/2022/04/13/partisan-media-cable-viewers-shift-attitudes-after-changing-channel) |
 | Biden's ad agency | "Biden's ad agency, Bully Pulpit Interactive" | [AdExchanger](https://www.adexchanger.com/politics/how-bidens-rebels-blew-up-trumps-death-star/) |
+| who was offered the pay | "n = 304 individuals to a treatment group paid $15 per hour to watch CNN and n = 459 individuals to a control group that received no payment to watch CNN" | [study, page 13 of the PDF](https://osf.io/preprints/osf/jrw26) |
+| one direction only | "we only considered the effect of shifting Fox News viewers to CNN" | [study, page 31 of the PDF](https://osf.io/preprints/osf/jrw26) |
+| the move left | "we also found evidence of moderation (i.e., among these conservative participants, leftwards shifts) along a number of dimensions" | [study, page 6 of the PDF](https://osf.io/preprints/osf/jrw26) |
+| what did not move | "We generally see null effects in these cases." | [study, page 24 of the PDF](https://osf.io/preprints/osf/jrw26) |
 | the report on the grant | "viewers of a cable news network were randomly assigned to either keep watching their standard network or to watch a different network instead for four weeks" | [report on the grant](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1917993) |
 
 "BPI" is the study's short form of the company's name.

@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
@@ -41,7 +42,7 @@ def check(args):
     page, limits = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md')]
     need(page.startswith('# A federal grant helped pay Fox News viewers to watch CNN\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
     Z = {r['what']: r['exact words'] for r in Q}
-    need(len(Z) == len(Q) == 30 and all('| "'+r['exact words']+'" |' in page for r in Q), 'the quotations on the page')
+    need(len(Z) == len(Q) == 34 and all('| "'+r['exact words']+'" |' in page for r in Q), 'the quotations on the page')
     n = [int(r['people']) for r in H]
     words = (Z['the voters'], Z['who answered'].replace(', ', ','), Z['who was asked again'].replace(', ', ','), Z['who agreed'], Z['how many were paid'])
     need(len(n) == 5 and all(f'{k:,}' in w for k, w in zip(n, words)), 'the steps to 304')
@@ -87,6 +88,16 @@ def check(args):
     for name, im in draw_card.pictures():
         with Image.open(ROOT/name) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'the picture differs: '+name)
+    O = draw_card.table('who_was_offered_pay')
+    need([int(r['people']) for r in O] == [n[-1], 0] and [r['exact words'] for r in O] == [Z['who was offered the pay'], Z['one direction only']], 'the two bars of the third card')
+    need(304+459 == n[-2] and 'n = 304 ' in O[0]['exact words'] and 'n = 459 ' in O[0]['exact words'], 'the two groups')
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run([sys.executable, '-IB', str(ROOT/'build/card_v3/draw.py'), t+'/out.png'], check=True)
+        im = Image.open(t+'/out.png').convert('RGB')
+    for name, w in (('CARD__v3.png', im.width), ('preview390__v3.png', 390), ('preview1000__v3.png', 1000)):
+        z = im if w == im.width else im.resize((w, round(im.height*w/im.width)), Image.Resampling.LANCZOS)
+        with Image.open(ROOT/name) as saved:
+            need(saved.size == z.size and ImageChops.difference(saved.convert('RGB'), z).getbbox() is None, 'the picture differs: '+name)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         a, k = line.split('  ', 1)
         need(digest(ROOT/k) == a, 'manifest: '+k)
