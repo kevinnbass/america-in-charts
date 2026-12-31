@@ -322,9 +322,9 @@ Twelve rich countries taxed people's wealth every year in 1990; nine have droppe
 
 Folder: [figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/](figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/) · [LIMITS](figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/LIMITS.md)
 
-#### Half of Americans 25 to 34 owned homes in 1980, and in 2026 it is 30%
+#### Half of Americans 25 to 34 owned homes in 1980, and in 2026 it was 30%
 
-![Homeowners as a share of people that age in each sample, 1980 to 2026: ages 25 to 34 fall from 51 to 30 percent, 65 and older rise from 66 to 75 percent](figures/half_of_americans_25_to_34_owned_homes_in_1980_and_in_2026_it_is_30_percent/CARD.png)
+![Homeowners as a share of people that age in each sample, 1980 to 2026: ages 25 to 34 fall from 51 to 30 percent, 65 and older rise from 66 to 75 percent](figures/half_of_americans_25_to_34_owned_homes_in_1980_and_in_2026_it_is_30_percent/CARD__v2.png)
 
 Americans who own the home they live in, by age, 1980 to 2026: at 25 to 34 it went from 51% to 30%, at 65 and older from 66% to 75%. Against it: 1980 was the peak, 2016 was the low at 29%, fewer people that age are married, and by household the fall is smaller.
 

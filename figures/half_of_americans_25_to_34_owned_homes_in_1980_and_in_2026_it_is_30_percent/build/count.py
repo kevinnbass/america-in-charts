@@ -85,7 +85,7 @@ def said():
     cps = {k[0]: share(P[k], *y25, OWN, HEAD) for k in P if k[1] != 'acs'}; low = min(cps, key=cps.get); acs = share(P[2024, 'acs'], *y25, OWN, HEAD); gap = lambda n: s(n, old) - s(n)
     cells = {name(a).replace('_', ' '): two(lambda n: s(n, a)) for a in ((18, 24), y25, (35, 44), (45, 54), (55, 64), old)}
     cells |= {'Own': two(s), 'Rent': two(lambda n: s(n, y25, RENT)), "In their parents' home": two(lambda n: s(n, y25, None, ('child',))), 'Married': two(lambda n: 100 * ms(n)), 'Owners among the married': two(lambda n: 100 * mo(n)), 'Owners among the others': two(lambda n: 100 * mo(n, 'not married'))}
-    readme = [f"In 1980, {s(1980):.0f}% of Americans 25 to 34 owned their home. In 2026 it's {s(2026):.0f}%. That age group has {mil(None):.0f} million more people now, and {mil(OWN):.0f} million fewer owners.",
+    readme = [f"In 1980, {s(1980):.0f}% of Americans 25 to 34 owned their home. In 2026 it was {s(2026):.0f}%. That age group had {mil(None):.0f} million more people by then, and {mil(OWN):.0f} million fewer owners.",
         f'Americans 65 and older went from {s(1980, old):.0f}% to {s(2026, old):.0f}%.',
         f'1980 to 2026: ages 25 to 34 fall from {s(1980):.0f} to {s(2026):.0f} percent, 65 and older rise from {s(1980, old):.0f} to {s(2026, old):.0f} percent',
         f'On this chart the low for ages 25 to 34 was {cps[low]:.1f}% in {low}.',

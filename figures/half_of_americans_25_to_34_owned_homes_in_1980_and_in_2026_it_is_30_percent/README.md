@@ -1,10 +1,12 @@
-# Half of Americans 25 to 34 owned homes in 1980, and in 2026 it is 30%
+# Half of Americans 25 to 34 owned homes in 1980, and in 2026 it was 30%
 
-In 1980, 51% of Americans 25 to 34 owned their home. In 2026 it's 30%. That age group has 9 million more people now, and 5 million fewer owners.
+In 1980, 51% of Americans 25 to 34 owned their home. In 2026 it was 30%. That age group had 9 million more people by then, and 5 million fewer owners.
 
 Americans 65 and older went from 66% to 75%. Every age group of adults under 65 lost ground.
 
-![Homeowners as a share of people that age in each sample, 1980 to 2026: ages 25 to 34 fall from 51 to 30 percent, 65 and older rise from 66 to 75 percent](CARD.png)
+![Homeowners as a share of people that age in each sample, 1980 to 2026: ages 25 to 34 fall from 51 to 30 percent, 65 and older rise from 66 to 75 percent](CARD__v2.png)
+
+The [older card](CARD.png) stands beside it. Its last line in bold said "it is" for the gap, and the words now say "it was"; the numbers are the same.
 
 An owner is the head of the household (the Census Bureau says householder) or the spouse, in a home that somebody in the household owns, with or without a mortgage. The share is of people that age in each sample, also those who live with their parents. We omit group quarters in 1980 and 1990.
 
@@ -83,6 +85,6 @@ python3 build/count.py --papers FOLDER
 sha256sum -c MANIFEST.sha256
 ```
 
-`--check` makes the five tables again from `sources/` and compares them, and tests the main numbers a second way. It compares each number in the three tables of this page with its own cell. It makes the sentences of this page and of ALT.txt that carry our counts again from the tables and compares them. The other numbers of this page above "Sources" it compares with a fixed list. `--papers` counts 1980 and 2026 again, record by record, from the two raw files (needs numpy). `python3 build/draw.py` draws the card (needs Pillow).
+`--check` makes the five tables again from `sources/` and compares them, and tests the main numbers a second way. It compares each number in the three tables of this page with its own cell. It makes the sentences of this page and of ALT.txt that carry our counts again from the tables and compares them. The other numbers of this page above "Sources" it compares with a fixed list. `--papers` counts 1980 and 2026 again, record by record, from the two raw files (needs numpy). `python3 build/draw__v2.py` draws the card, and `python3 build/draw.py` the older one (both need Pillow).
 
 By hand: open historical table 12 and divide owners by total in the row "Less than 35 years".
