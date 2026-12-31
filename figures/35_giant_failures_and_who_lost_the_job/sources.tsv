@@ -87,3 +87,17 @@ hc_oig60.html	https://oig.hhs.gov/reports/all/2014/an-overview-of-60-contracts-t
 hcgov_oig.html	https://oig.hhs.gov/oei/reports/oei-06-14-00350.asp	1788cbc25753afb16ceb9287a8ef448d7dda2f872ff1cc132a338384be329b59
 ots_pr.pdf	https://www.OCC.treas.gov/static/ots/press-releases/ots-pr-2009-17.pdf	d8ef539a405999f0cccaca825fe92a096677274cf7eb60ef735f9b35ca2424c6
 covid_million.html	https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2022/05/12/a-proclamation-on-remembering-the-1000000-americans-lost-to-covid-19/	ee2df72cdc471cfa4da63dbb77e8180fd5cfc8bc86da837082417a75fc864494
+nhc_katrina.pdf	https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf	e53e9c3a333bb79718f0db218af6e547958e98d3a519762d53b60f7d04868fc6
+fdic_failures.json	https://api.fdic.gov/banks/failures?filters=FIN%3A10539%20OR%20FIN%3A10540%20OR%20FIN%3A10543%20OR%20FIN%3A10007&format=json	19ce045de240547dde9dae9f454174b5c1a4e1715712f305473875785efca5c4
+dol_sba_joint.pdf	https://www.oig.dol.gov/public/reports/oa/2025/19-25-001-03-315.pdf	537e7400d6df4d38ab746af21c7e6fd200a4bc088423a377214164e9504623ed
+census_ig2012.pdf	https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Zinser%20Testimony%207.18.12.pdf	98fb835b1a530554ad1fc1491df9c7db7caf2a9e9df59d83284be17db8047aad
+crs_lcs2014.pdf	https://www.everycrsreport.com/files/20140225_RL33741_77ebc87bbac619088e1e0af79ba1cf35282a05d9.pdf	70330ecf9beebb30db82c5ac385c1ca91a05cf0a60e9171e11c7e0cae70bc3a5
+sipc2013.html	https://www.sipc.org/news-and-media/news-releases/20130401	f0fbdb929e8d241868b418ce6b8538c38474b698867e93834ba73b41eb57ea3c
+trustee.html	https://www.madofftrustee.com/	27fb85001bde81bb63b647c94401e0a1fbed7fc503eecf19de1dafee4f3d8acc
+stanford_b.pdf	https://www.ca5.uscourts.gov/opinions/pub/22/22-10235-CV1.pdf	95e3b0a69cfe6d2f7e1633c85367e37a82388f41652303740d24e2e4817eecbc
+crs_webb.pdf	https://www.everycrsreport.com/files/2018-08-03_IF10940_365fe498c4f60065d078d2825e4225eb6e932e06.pdf	f7b24482f77d0d6b82e35b9cdceb799b4bae70915668ec47bd7687286f828f17
+oil_gao08.html	https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-792R/html/GAOREPORTS-GAO-08-792R.htm	f0de5cdede694fbf7dea119828a69666a4027addc8ffa8b2c838497b3d1d388b
+oil_house2019.html	https://democrats-naturalresources.house.gov/media/press-releases/chair-grijalva-rep-lowenthal-release-gao-report-finding-fossil-fuel-companies-have-avoided-paying-billions-in-taxpayer-royalties-from-offshore-drilling	de90c47fc4e5fa0a7de8df22c0cd6facd1aa5ba1a57c65dd463f0d5fbd473be0
+cdc_covid_total.tsv	https://data.cdc.gov/d/r8kw-7aab	75753443c285c9f40fedbd4bf93d05b2097fc2dc21cd00587bf140dfa72e5708
+opm_fers.html	https://www.opm.gov/retirement-center/fers-information/eligibility/	cd40b9d4c748640f171e6b17a3c1355f984306eaf6fb6a0b39e039a23ad417ad
+census_gao08.html	https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-659T/html/GAOREPORTS-GAO-08-659T.htm	a5c437ee6b3d12d8db900cf8a8fc7595a50c408bad4a1144a85320afe79ac4ae

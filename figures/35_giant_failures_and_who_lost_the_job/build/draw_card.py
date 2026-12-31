@@ -29,7 +29,7 @@ order = {'removed': 0, 'unclear': 1, 'nobody on record': 2}
 rows.sort(key=lambda r: (order[r['mark']], r['said_outright_that_nobody_was_fired'] != 'yes', int(r['no'])))
 n = {k: sum(r['mark'] == k for r in rows) for k in order}
 said = sum(r['said_outright_that_nobody_was_fired'] == 'yes' for r in rows)
-assert (len(rows), n['removed'], n['unclear'], n['nobody on record'], said) == (35, 12, 5, 18, 5)
+assert (len(rows), n['removed'], n['unclear'], n['nobody on record'], said) == (35, 12, 5, 18, 4)
 im = Image.new('RGB', (W, 3980), PAPER)
 d = ImageDraw.Draw(im)
 f = font(196, 650, True)
@@ -83,6 +83,9 @@ for i, r in enumerate(rows):
     c1, c2 = ('#ffffff', '#f6e3da') if k == 'removed' else (INK, SEC)
     d.text((x0+42, y0+92), r['short_name'].replace("'", '\u2019'), font=fit(r['short_name'], 700, 82, tw-64), fill=c1, anchor='ls')
     d.text((x0+42, y0+176), r['size'], font=fit(r['size'], 500, 70, tw-64), fill=c2, anchor='ls')
+note = font(60, 520)  # the free place behind the last tile
+for j, s in enumerate(('Bank losses: FDIC estimate,', 'Sept. 30, 2026')):
+    d.text((L+2*(tw+GAP)+42, y+11*(TH+GAP)+92+j*78), s, font=note, fill=SEC, anchor='ls')
 y += 12*(TH+GAP)+48
 d.rectangle((L, y-46, L+20, y+14), fill=INK)
 g = font(60, 520)

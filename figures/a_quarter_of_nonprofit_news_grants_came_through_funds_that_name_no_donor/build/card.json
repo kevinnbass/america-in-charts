@@ -2,15 +2,16 @@
  "title": "Nonprofit newsrooms' biggest giver: a fund whose tax return *names no donor*",
  "sub": "Grants to 277 American nonprofit newsrooms in five years, 2020 to 2024",
  "bars": {"head": "Red: funds that pass on donors' money under the fund's name. Gray: foundations.", "rows": [
-  {"name": "Fidelity's charitable fund", "value": 187.7, "label": "$188 million", "red": true},
-  {"name": "Silicon Valley Comm. Foundation", "value": 126.5, "label": "$126 million", "red": true},
+  {"name": "Fidelity's charitable fund", "value": 188.3, "label": "$188 million", "red": true},
+  {"name": "Silicon Valley Comm. Foundation", "value": 126.7, "label": "$127 million", "red": true},
   {"name": "Schwab's charitable fund", "value": 78.6, "label": "$79 million", "red": true},
-  {"name": "Ford Foundation", "value": 35.0, "label": "$35 million"},
+  {"name": "Lilly Endowment", "value": 45.5, "label": "$45 million"},
+  {"name": "Ford Foundation", "value": 40.3, "label": "$40 million"},
   {"name": "DonorsTrust", "value": 33.3, "label": "$33 million", "red": true},
-  {"name": "MacArthur Foundation", "value": 27.0, "label": "$27 million"},
-  {"name": "Open Society (Soros)", "value": 16.5, "label": "$17 million"},
-  {"name": "Knight Foundation", "value": 13.3, "label": "$13 million"},
+  {"name": "MacArthur Foundation", "value": 29.7, "label": "$30 million"},
+  {"name": "Open Society (Soros)", "value": 18.5, "label": "$18 million"},
+  {"name": "Knight Foundation", "value": 16.3, "label": "$16 million"},
   {"name": "Gates Foundation", "value": 12.6, "label": "$13 million"}
  ]},
- "foot": ["The five largest givers, then four well-known foundations. One fund's line can hold many donors. It's legal, and newsrooms may name donors themselves. The Silicon Valley foundation also gives money of its own.", "Knight: four of the five years. Source: the givers' IRS returns."]
+ "foot": ["The six largest givers, then four well-known foundations. One fund's line can hold many donors. It's legal, and newsrooms may name donors themselves. The Silicon Valley foundation also gives money of its own.", "Knight: four of the five years. Source: the givers' IRS returns."]
 }

@@ -528,6 +528,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### Governments are terrible at un-publishing things
+
+![Two bars: 20,000 copies of Spycatcher that its publishers had hoped to sell, about 715,000 printed in America by October 1987](figures/governments_are_terrible_at_un_publishing_things/CARD.png)
+
+Three governments that tried to take back what was out: Britain and the memoir "Spycatcher" (about 715,000 copies printed in America by October 1987), a German institute and its report on a weed killer (more than 43,000 requests granted), Boston's transit authority and three students (their report in the public court file half an hour after the judge's order). With 32 bans on knowledge since 1950, marked by two readers apart. Against it: the readers agree that only 11 of the 32 failed and 3 held, most can't be decided, 6,653 American secrecy orders on patent applications were in force in September 2026, and an AI model isn't a book.
+
+Folder: [figures/governments_are_terrible_at_un_publishing_things/](figures/governments_are_terrible_at_un_publishing_things/) · [LIMITS](figures/governments_are_terrible_at_un_publishing_things/LIMITS.md)
+
 #### The Economist wrote that oil may be heading for $5. It passed $30.
 
 ![Thirteen bars, West Texas oil in dollars a barrel, every second month: $12 in February 1999, then in red the $5 that The Economist wrote of in March 1999, then $17 in April 1999, $26 in December 1999, $33 in October 2000 and $28 in December 2000](figures/the_economist_wrote_that_oil_may_be_heading_for_5_dollars_and_it_passed_30/CARD.png)
@@ -544,11 +552,11 @@ The contract of September 29, 2022 says what was in it: "NYT DIGITAL NEWSPAPER, 
 
 Folder: [figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/) · [LIMITS](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/LIMITS.md)
 
-#### A quarter of nonprofit news grants came through funds that name no donor
+#### Almost a quarter of nonprofit news grants came through funds that name no donor
 
-![Bars: the five largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/CARD.png)
+![Bars: the six largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/CARD.png)
 
-Who gave the grants to 277 American nonprofit newsrooms, tax years 2020 to 2024, out of the returns of 2,712 givers: $1,535.3 million, of which 25.3 percent came through funds whose return names no donor. What speaks against a big reading: this is legal, some newsrooms publish their donors themselves, the newsroom mostly knows who gave, and without States Newsroom the share is 21.8 percent.
+Who gave the grants to 277 American nonprofit newsrooms, tax years 2020 to 2024, out of the returns of 3,567 givers: $1,705.8 million, of which 22.8 percent came through funds whose return names no donor. What speaks against a big reading: this is legal, some newsrooms publish their donors themselves, the newsroom mostly knows who gave, and without States Newsroom the share is 19.5 percent.
 
 Folder: [figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/) · [LIMITS](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/LIMITS.md)
 

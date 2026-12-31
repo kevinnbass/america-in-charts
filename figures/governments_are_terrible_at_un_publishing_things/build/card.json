@@ -1,0 +1,24 @@
+{
+ "title": "Britain sued over a spy's memoir. *America printed 715,000 copies.*",
+ "sub": "\"Spycatcher\", by October 1987. Britain went to court to stop the book and newspapers that reported on it.",
+ "bars": {
+  "head": "Copies of the book",
+  "rows": [
+   {
+    "name": "Publisher's hope",
+    "value": 20000,
+    "label": "20,000"
+   },
+   {
+    "name": "Printed in America",
+    "value": 715000,
+    "label": "about 715,000",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "Nearly all of the 715,000 were sold. Britain did not sue in America: it had been advised that it would not succeed.",
+  "Sources: European Court of Human Rights, Sunday Times v. United Kingdom (No. 2), 1991, paragraphs 28 and 38; Literary Review (20,000)."
+ ]
+}

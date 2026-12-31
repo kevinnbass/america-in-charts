@@ -1,0 +1,17 @@
+# Limits
+
+- **"Terrible" is an opinion.** Two readers marked 32 known cases. The first has 17 for, 5 against and 10 unclear, the second 12 for, 3 against, 15 unclear and 2 outside the rule. They agree on 11 for, 3 against and 8 unclear. None of this is a rate of all bans.
+- **Lists collect failures.** A ban that worked leaves a work that nobody knows. The one register that counts quiet orders has 6,653 of them in force (September 30, 2026; 123 new that year, 13 lifted). They are orders on patent applications. Most of the new ones, 95 of 123, are the mildest type, which bars export and allows other disclosure.
+- **By chance.** 10 of the 32 weren't in the lists: by the first reader 5 FOR, 2 AGAINST, 3 UNCLEAR, by the second 5 FOR, 1 AGAINST, 3 UNCLEAR, 1 OUTSIDE. Without them it is 12 FOR, 3 AGAINST, 7 UNCLEAR of 22, or 7 FOR, 2 AGAINST, 12 UNCLEAR, 1 OUTSIDE. The German report and the Boston case are among the 10.
+- **Four that hang together.** PGP and the three encryption lawsuits (cases 5 to 8) hang on one export rule. The first reader has all four as FOR; counted once, that is 14 FOR of 29. The second has none of them as FOR.
+- **A fallen ban isn't a bestseller.** Some papers give copies, others page views or requests, and none counts readers before and after a ban. No paper here proves that a ban itself raised the number of copies.
+- **Weak papers.** 16 of the 32 rest on secondary pages, mostly Wikipedia. One, the bird flu papers, rests on a single quoted sentence.
+- **Before print, courts can side with the censor.** Four American rulings on books and articles by former officials, found after the count, went the government's way: Wilson (2009), McGehee (1983), Berntsen (2009) and Stillman (2007). One British case, Cavendish (1989), went against it.
+- **Spycatcher.** The orders in Britain were against newspapers. The government let single copies come in from abroad (paragraph 29), so the book was never kept out of Britain, though booksellers and public libraries there were stopped from having it. Some claims were won, one against newspapers in Hong Kong. That the lawsuits helped sales is the reviewer's judgment; a memoir by a spy may have sold well without them. The 20,000 rest on that review alone.
+- **The German report.** The institute says that it withheld nothing: a 95-page English paper with the content had been public since 2015, and the case was about copyright. The 43,000 are requests that it granted, not copies. The transparency group asked its readers to send them. Each gave seven days to read, without a download.
+- **Boston.** The students' slides had gone to people at the conference before the order. The authority called what was public of low sensitivity or none, and the students had left out key details. The order is signed 1:30 pm, and the authority's own table has the report with the public at 2:00 PM. When it was handed in isn't shown, so it may have been on its way before the order.
+- **The Commerce Department** wrote "difficult", not impossible, and kept limits on future models open.
+- **A model isn't a book.** It does things. For ready-to-print gun files a federal export rule still stands (case 14).
+- **Downloads aren't people.** One person or machine can download a model many times.
+- **A ban can buy time.** The hydrogen bomb article of 1979 waited six months.
+- **No law is described here that bans open models,** and nobody is said to want one.
