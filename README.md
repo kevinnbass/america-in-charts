@@ -186,6 +186,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Rent control helps the tenants inside, and most studies find fewer homes left to rent
+
+![In San Francisco, future renters paid for rent control: the study's own sentence, 15% less rental housing in the capped buildings, and 12 of 16 studies that found fewer homes to rent](figures/in_12_of_16_studies_rent_control_left_fewer_homes_to_rent/CARD.png)
+
+In San Francisco the published study calls the law of 1994 "a transfer from future renters in the city to renters in 1994". A German economist's count of the studies: in 56 of 65 rent control lowered the rent of the people inside, and in 12 of 16 fewer homes were left to rent. Twenty-two acts one by one: 6 for it, 6 against, 10 unclear. Against it: Paris, where the planning agency found no lasting fall in ads.
+
+Folder: [figures/in_12_of_16_studies_rent_control_left_fewer_homes_to_rent/](figures/in_12_of_16_studies_rent_control_left_fewer_homes_to_rent/) · [LIMITS](figures/in_12_of_16_studies_rent_control_left_fewer_homes_to_rent/LIMITS.md)
+
 #### Big companies backed at least 13 federal laws on their own trade
 
 ![21 asks as marks on a time line from 1903 to 2023: 14 filled, 7 open, and an open mark for AI now. Beside them the words of a federal railroad commissioner of 1905](figures/big_companies_backed_at_least_13_federal_laws_on_their_own_trade/CARD.png)
