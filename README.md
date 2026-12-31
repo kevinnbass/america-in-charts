@@ -528,6 +528,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The Economist wrote that oil may be heading for $5. It passed $30.
+
+![Thirteen bars, West Texas oil in dollars a barrel, every second month: $12 in February 1999, then in red the $5 that The Economist wrote of in March 1999, then $17 in April 1999, $26 in December 1999, $33 in October 2000 and $28 in December 2000](figures/the_economist_wrote_that_oil_may_be_heading_for_5_dollars_and_it_passed_30/CARD.png)
+
+In March 1999 The Economist wrote of oil: "We may be heading for $5." West Texas oil averaged $12 a barrel in February 1999, $26 in December and $33 in October 2000, and it had reached $36 by October 12, 2000. Every month of both years, from the World Bank. Against it: the magazine wrote "may", and it said that a halving needed a change of policy in Saudi Arabia.
+
+Folder: [figures/the_economist_wrote_that_oil_may_be_heading_for_5_dollars_and_it_passed_30/](figures/the_economist_wrote_that_oil_may_be_heading_for_5_dollars_and_it_passed_30/) · [LIMITS](figures/the_economist_wrote_that_oil_may_be_heading_for_5_dollars_and_it_passed_30/LIMITS.md)
+
 #### Biden's Air Force bought a $144,000 New York Times subscription, with cooking and games
 
 ![Ten bars, one for each agency with New York Times contracts in budget year 2022: Air Force $144,000, Securities and Exchange Commission $67,783, White House $37,398, down to the Smithsonian with $6,552](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/CARD.png)

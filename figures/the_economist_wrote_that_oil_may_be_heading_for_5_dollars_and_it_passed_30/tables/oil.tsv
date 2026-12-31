@@ -1,0 +1,25 @@
+month	code	dollars_a_barrel	on_the_card
+January 1999	1999M01	12.5	no
+February 1999	1999M02	12	yes
+March 1999	1999M03	14.7	no
+April 1999	1999M04	17.3	yes
+May 1999	1999M05	17.8	no
+June 1999	1999M06	17.9	yes
+July 1999	1999M07	20.1	no
+August 1999	1999M08	21.3	yes
+September 1999	1999M09	23.9	no
+October 1999	1999M10	22.6	yes
+November 1999	1999M11	24.9	no
+December 1999	1999M12	26.1	yes
+January 2000	2000M01	27.3	no
+February 2000	2000M02	29.3	yes
+March 2000	2000M03	29.9	no
+April 2000	2000M04	25.8	yes
+May 2000	2000M05	28.8	no
+June 2000	2000M06	31.9	yes
+July 2000	2000M07	30	no
+August 2000	2000M08	31.3	yes
+September 2000	2000M09	33.9	no
+October 2000	2000M10	33	yes
+November 2000	2000M11	34.4	no
+December 2000	2000M12	28.4	yes
