@@ -2,6 +2,8 @@
 
 277 American nonprofit newsrooms got $1,705.8 million in grants in the tax years 2020 to 2024. $388.9 million of it, 22.8 percent, came through donor-advised funds. The tax return of such a fund names the newsroom and the dollars. It doesn't name the person whose money it was.
 
+**Public radio and TV are not counted.** Their biggest giver was the Corporation for Public Broadcasting. Its own returns list $2.87 billion in grants for the same five years, most of it to public stations and their networks. With them the biggest giver would be the Corporation, not Fidelity's fund.
+
 ![Bars: the six largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](CARD.png)
 
 [The card in words](ALT.txt) · [What speaks against it](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
@@ -34,7 +36,7 @@ The first six are the six largest of all 3,567 givers. The rest are the best-kno
 | **Donor-advised funds** ([24 of them](tables/funds.tsv)) | **$388.9 million** | **22.8%** |
 | Other nonprofits | $292.6 million | 17.2% |
 | Silicon Valley Community Foundation and Tides, funds that also give money of their own | $130.7 million | 7.7% |
-| Corporation for Public Broadcasting | $0.5 million | 0.0% |
+| Corporation for Public Broadcasting, to these 277 | $0.5 million | 0.0% |
 
 **Why 22.8 percent?** We print the smaller number. With Silicon Valley Community Foundation and Tides it is 30.5 percent. By its own returns, Silicon Valley's grants came to 95.5 percent (2022), 96.9 percent (2023) and 93.5 percent (2024) out of donor-advised funds.
 

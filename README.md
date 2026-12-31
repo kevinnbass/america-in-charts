@@ -564,7 +564,7 @@ Folder: [figures/bidens_air_force_bought_a_144000_new_york_times_subscription_wi
 
 ![Bars: the six largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/CARD.png)
 
-Who gave the grants to 277 American nonprofit newsrooms, tax years 2020 to 2024, out of the returns of 3,567 givers: $1,705.8 million, of which 22.8 percent came through funds whose return names no donor. What speaks against a big reading: this is legal, some newsrooms publish their donors themselves, the newsroom mostly knows who gave, and without States Newsroom the share is 19.5 percent.
+Who gave the grants to 277 American nonprofit newsrooms, public radio and TV not counted, tax years 2020 to 2024, out of the returns of 3,567 givers: $1,705.8 million, of which 22.8 percent came through funds whose return names no donor. What speaks against a big reading: this is legal, some newsrooms publish their donors themselves, the newsroom mostly knows who gave, and without States Newsroom the share is 19.5 percent.
 
 Folder: [figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/) · [LIMITS](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/LIMITS.md)
 
