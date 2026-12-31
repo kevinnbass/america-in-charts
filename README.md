@@ -146,6 +146,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### New York City built more homes in the 1920s than since 2000
+
+![Homes built in New York City by decade: 722,000 in the 1920s, 394,000 in the 1960s, about 615,000 in all from 2000 to June 2026](figures/new_york_city_built_more_homes_in_the_1920s_than_since_2000/CARD.png)
+
+Homes in New York City by decade: 722,000 from the 1920s were still standing in 1950; from 2000 to June 2026 the city built about 615,000. Against it: counted from 1990 to June 2026 it's about 734,000, more than the 1920s.
+
+Folder: [figures/new_york_city_built_more_homes_in_the_1920s_than_since_2000/](figures/new_york_city_built_more_homes_in_the_1920s_than_since_2000/) · [LIMITS](figures/new_york_city_built_more_homes_in_the_1920s_than_since_2000/LIMITS.md)
+
+#### Nine of twelve rich countries have dropped their yearly tax on wealth
+
+![Lines for twelve countries from 1990 to 2026: nine end between 1994 and 2018, three run on](figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/CARD.png)
+
+Twelve rich countries taxed people's wealth every year in 1990; nine have dropped the tax. Norway, Spain and Switzerland still have it, and in 2025 it brought them 1.6%, 0.4% and 4.2% of all their taxes. Against it: in 2017 no country's tax for a single person began above 1.3 million euros, so a tax on billionaires alone is another thing.
+
+Folder: [figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/](figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/) · [LIMITS](figures/nine_of_twelve_rich_countries_dropped_their_wealth_tax/LIMITS.md)
+
 #### Half of Americans 25 to 34 owned homes in 1980, and in 2026 it is 30%
 
 ![Homeowners as a share of people that age in each sample, 1980 to 2026: ages 25 to 34 fall from 51 to 30 percent, 65 and older rise from 66 to 75 percent](figures/half_of_americans_25_to_34_owned_homes_in_1980_and_in_2026_it_is_30_percent/CARD.png)
