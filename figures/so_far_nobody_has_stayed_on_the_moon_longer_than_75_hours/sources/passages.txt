@@ -1,0 +1,10 @@
+# nasa_general_background.html
+Time on Lunar Surface --- --- --- --- 021:36:21 031:31:12 --- 033:30:29 066:54:54 071:02:13 074:59:39
+# nssdc_apollo_landings.html
+Apollo Lunar Landings (1969 - 1972)
+# teslanorth_lunarlink.html
+SpaceX is asking the FCC to approve Lunarlink, a 605-satellite network that would connect the Moon's surface and Starship crews flying there and back.
+"Humanity is ready to establish a permanent presence on the Moon, and we're developing Lunarlink to connect with future explorers and self-growing cities," the company wrote on X on Tuesday morning.
+It would put 288 satellites in circular orbits around the Moon to connect people and machines on the surface.
+Another 317 would sit in cislunar space, which is the area between Earth and the Moon
+The FCC still has to review and approve the application

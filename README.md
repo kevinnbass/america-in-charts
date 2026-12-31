@@ -440,6 +440,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### Biden's Air Force bought a $144,000 New York Times subscription, with cooking and games
+
+![Ten bars, one for each agency with New York Times contracts in budget year 2022: Air Force $144,000, Securities and Exchange Commission $67,783, White House $37,398, down to the Smithsonian with $6,552](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/CARD.png)
+
+The contract of September 29, 2022 says what was in it: "NYT DIGITAL NEWSPAPER, COOKING, AND GAMES SUBSCRIPTION". No other federal agency on USAspending.gov signed for more with the Times that year; all ten together: $394,928. Against it: the House of Representatives paid the Times more, $206,541, and an office of the Pentagon funded the Air Force's contract.
+
+Folder: [figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/) · [LIMITS](figures/bidens_air_force_bought_a_144000_new_york_times_subscription_with_cooking_and_games/LIMITS.md)
+
 #### A quarter of nonprofit news grants came through funds that name no donor
 
 ![Bars: the five largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](figures/a_quarter_of_nonprofit_news_grants_came_through_funds_that_name_no_donor/CARD.png)
@@ -573,6 +581,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### So far, nobody has stayed on the Moon longer than 75 hours
+
+![Six bars, the hours from landing to liftoff: Apollo 11 22 hours, Apollo 12 32, Apollo 14 34, Apollo 15 67, Apollo 16 71, Apollo 17 75](figures/so_far_nobody_has_stayed_on_the_moon_longer_than_75_hours/CARD.png)
+
+All six landings with people on board, 1969 to 1972, from NASA's timelines: every stay was longer than the one before, from 22 hours to 75. Now SpaceX is planning for people who stay, with a network of 605 satellites that it asked the FCC to approve in December 2026. The hours run from landing to liftoff; the walks outside were shorter.
+
+Folder: [figures/so_far_nobody_has_stayed_on_the_moon_longer_than_75_hours/](figures/so_far_nobody_has_stayed_on_the_moon_longer_than_75_hours/) · [LIMITS](figures/so_far_nobody_has_stayed_on_the_moon_longer_than_75_hours/LIMITS.md)
 
 #### New York to Los Angeles is scheduled 40 minutes longer than in 1967
 
