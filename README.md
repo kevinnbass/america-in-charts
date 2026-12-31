@@ -178,6 +178,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Washington's subscription rule is from 1973, and the fix fell six days short
+
+![Two lengths of time to scale: 53 years of the rule of 1973, and the years spent on the fix that a court threw out](figures/washingtons_subscription_rule_is_from_1973_and_the_fix_fell_six_days_short/CARD.png)
+
+The federal rule for sellers who keep charging until you say no is from 1973 and covers no more than 25 sellers today, by the agency's own estimate. A new one took five years to write, and a court threw it out six days before companies had to make canceling easy. Against it: a law of 2010 covers sign-ups online, and under it the government got $2.5 billion from Amazon.
+
+Folder: [figures/washingtons_subscription_rule_is_from_1973_and_the_fix_fell_six_days_short/](figures/washingtons_subscription_rule_is_from_1973_and_the_fix_fell_six_days_short/) · [LIMITS](figures/washingtons_subscription_rule_is_from_1973_and_the_fix_fell_six_days_short/LIMITS.md)
+
 #### Seven European countries take more before the paycheck than out of it
 
 ![Bars for the 38 members of the OECD, sorted by what is gone before the paycheck: France 27, the United States 7, New Zealand 0](figures/seven_european_countries_take_more_before_the_paycheck_than_out_of_it/CARD.png)

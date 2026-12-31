@@ -1,0 +1,12 @@
+# Limits
+
+- **There are other laws.** A law of 2010, the Restore Online Shoppers' Confidence Act, asks for "simple mechanisms" to stop recurring charges on what is sold online. Another FTC rule covers sales by phone, and States such as California, Colorado, Vermont and Virginia have laws of their own. So "only 25 sellers are covered" is true of this rule, not of all law.
+- **The government does win cases.** Amazon settled for $2.5 billion in 2025. The FTC has also brought cases against Vonage, Adobe, Uber, LA Fitness and Instacart. A complaint is not a ruling.
+- **"25 sellers"** is an estimate by the FTC's staff, based on what the industry told it. It counts sellers who are subject to the rule's disclosure requirements. The number is small because few sellers still work this way: the FTC says that some firms leave the market and others sell subscriptions without the advance notices that the rule is about.
+- **"Six days short"** is about the part on canceling. The new rule took effect on Jan. 14, 2025, 175 days before the ruling of July 8, 2025, and in that time its ban on false statements was in force. Companies did not yet have to follow its parts on disclosure, consent and canceling. The old text was printed again in the federal code only on Feb. 12, 2026.
+- **The deadline moved.** It was first May 14, 2025. The FTC moved it to July 14.
+- **The rule of 1973 says something on canceling,** but only for its own kind of plan: a seller has to honor a written request promptly once the buyer has met any minimum purchase.
+- **The court ruled on procedure.** It did not say whether an easy way out is a good idea, and it did not decide the other objections. Two of the five commissioners had voted against the rule. One of them called it an "overbroad rulemaking".
+- **Work goes on.** The FTC asked the public in March 2026 how to improve the rule, "to allow them to cancel such payments without unwarranted obstacles". It says that it has started five cases on such practices since January 2025.
+- **The gym stories** are what two people wrote. The FTC printed them without names. A gym association told the FTC that many clubs offer canceling online.
+- **"Iliad"** is Amazon's internal name for the canceling path. No paper here says why the name was chosen. Amazon's managers testified that they didn't think the path was deceptive, and the judge found the question of whether it was simple open. A shorter, two-page version came in 2023.
