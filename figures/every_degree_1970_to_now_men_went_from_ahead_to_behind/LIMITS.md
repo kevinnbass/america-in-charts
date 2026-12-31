@@ -1,0 +1,23 @@
+# Limits
+- **A share isn't a number of people.** Men earned 451,097 bachelor's degrees in 1970 and 816,827 in 2024. Women went from 341,219 to 1,142,498.
+- **Much of the turn is women catching up.** The girls' rate of going to college rose by 21 points since 1970, the boys' rate is where it was.
+- **Doctorates.** The table counts law, medical and dental degrees with the Ph.D., for all years. Without the professional degrees men had 45% of the research doctorates in 2024, so the turn doesn't hang on law and medicine.
+- **2023 and 2024 are our sums.** The newer official table prints forecasts for these years. The printed count of 2022-23 has 816,989 bachelor's degrees for men, our sum of the revised file has 818,727: ours takes every college in the 50 states and D.C., the printed one only colleges that give degrees and take part in federal student aid. For 2024 the narrower count gives the same whole percentages. The file for 2024 is the first release.
+- **Master's degrees** fell to just above half for men in 1982, went up a little and dropped below half for good in 1987.
+- **No diploma** counts people from 16 to 24 who aren't in school and have neither a diploma nor an equivalency. It comes from a sample. In 2022 the gap was 1.1 points with a standard error of about 0.55. Men were behind in every year from 1977 to 2022. In 11 of the 13 years since 2010 the gap was larger than the error of the sample, and the average of these years is 1.4 points with a standard error of about 0.14. In 1970 the gap was 1.5 points the other way, with a standard error of about 0.6; the boys had the lower number in every year from 1967 to 1976. The table warns that the years before 1992 may not be comparable with the later ones. It leaves out people in prison and in the military, and it counts everybody without a diploma, "regardless of when they left school".
+- **In college by October** comes from a sample too. Standard errors for 2024: 2.9 points for boys, 2.5 for girls. In 1976 the girls were ahead once already. The boys' rate was 63.2% in 1968, 55.2% in 1970, 47.2% in 1976 and 67.5% in 2016, so "the same as in 1970" compares two years and not a flat line.
+- **The list of 33 is ours.** No office publishes one. With one test a subject and without the extra rows for degrees and income there are 24: men behind on 16, ahead on 7, level on 1.
+- **"Ahead" isn't always good news.** High school boys count as ahead on sadness because 24% of them are sad or hopeless, against 43% of the girls.
+- **First years differ.** 1970 where there is one. Work deaths begin in 1992, overdoses in 1999, some tests in 1971, 1973, 1990, 2005 and 2019. Three measures have no old number.
+- **Math at 9 and 13.** The boys' deficit of 2 points in 1973 is inside the error of the test, and that year is an estimate.
+- **Work deaths** count people. Men work more hours, about 55% of all.
+- **Children with one parent** shows where they live, not who has legal custody.
+- **Five measures that a critic would add,** all with men ahead: full professors, engineering degrees, seats in the Senate, poverty of one-parent families and murder by a partner (`tables/5_measures_a_critic_would_add.tsv`). With them it is 38: men behind on 20, ahead on 17, level on 1.
+- **Not in the list:** wealth, seats in Congress, special education, the length of prison sentences.
+- **Life span in 2025** comes from two press reports on the CDC's brief. In 2024 it was 76.5 years for men and 81.4 for women.
+- **Overdose deaths** end in 2022 here. A press report on the CDC's brief for 2025 names fewer overdoses since.
+- **For men there is** a Commission on the Social Status of Black Men and Boys (law of 2020), money for responsible fatherhood in 42 U.S.C. 603 and a section on prostate cancer research in 42 U.S.C. 285a-7. None is a health office.
+- **The women's offices had a reason.** The law on the NIH office also says that women must be "included as subjects" in clinical research (42 U.S.C. 289a-2).
+- **An office in the law** isn't an office with staff.
+- **Two of the 17 bills** were filed in 2026. "None became law" is as of December 2026.
+- **Cause.** These numbers show what happened, not why.

@@ -1,0 +1,41 @@
+file	address	opened	sha256	what
+nces_d12_310.html	https://nces.ed.gov/programs/digest/d12/tables/dt12_310.asp	2026-12-31	a696c2da4bfa519dbace61536674803f9efab46e9e7b184f2a25520a56d6d764	degrees by level and sex, 1970 to 1980
+nces_d23_318.10.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp	2026-12-31	a029b1043e19fe9e5d37cea4d246872364570281921bf15375bc5cd752d31b7a	degrees by level and sex, 1981 to 2022; later rows are forecasts
+C2023_A.zip	https://nces.ed.gov/ipeds/datacenter/data/C2023_A.zip	2026-12-31	651d95b6405bb86c6c14884ed54225a27492199d21d8acd63cda2581aa60838a	degrees by college, level and sex, 2022-23, revised file
+HD2023.zip	https://nces.ed.gov/ipeds/datacenter/data/HD2023.zip	2026-12-31	e11d35af6f50fbe2f51d8ddd5a9d4f49860abbab7d73beae1f8524f13ad8945b	the colleges, 2023
+C2024_A.zip	https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip	2026-12-31	03234cc27fe4e7eb835a66d4f37aaec11bdac8dfa278f971584e1b20d03e1159	degrees by college, level and sex, 2023-24
+HD2024.zip	https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip	2026-12-31	d98425c123d7c0e872aec6e83960dfb501884818bf17385c340790f3d1f28345	the colleges, 2024
+nces_d24_322.20.html	https://nces.ed.gov/programs/digest/d24/tables/dt24_322.20.asp	2026-12-31	dfe7f2fcbf091e746f9263a3f177f53cb7a576ef731edb68e12e709fa0fee799	printed count of bachelor's degrees by sex, 2022-23, the control
+nces_d24_323.20.html	https://nces.ed.gov/programs/digest/d24/tables/dt24_323.20.asp	2026-12-31	6903719599065f6ae0aa4c1c36a3a1357cb078dd42028520830af22fad5b6243	printed count of master's degrees by sex, 2022-23, the control
+nces_d24_324.20.html	https://nces.ed.gov/programs/digest/d24/tables/dt24_324.20.asp	2026-12-31	fc303619f548ae25458b52d7f7a2fc23f97f328319622cb8d8a6e7016d8efe5a	printed count of doctor's degrees by sex, 2022-23, the control
+nces_d23_219.70.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_219.70.asp	2026-12-31	24faa3d9e72230a4bcaeb7d787f267a7e2526522880a9382001897cddfd72a7b	people 16 to 24 without a diploma
+nces_d25_302.10.html	https://nces.ed.gov/programs/digest/d25/tables/dt25_302.10.asp	2026-12-31	f5f62a822eac971792bcc4762273382e2957961aa97ad4f5356c815e07290257	in college the fall after high school
+nces_d23_221.85.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_221.85.asp	2026-12-31	4a811153b312bff6316b9776abf9a7a8c7484850ecccacb39c90973c5b141f01	reading scores
+nces_d23_222.85.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_222.85.asp	2026-12-31	90a3cfb6bf0118b9d9addb5c95883383bbbbe17c2ee3633f28c1b47a8a33e936	math scores
+nces_d23_233.28.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_233.28.asp	2026-12-31	d52d2536969731d0072fa474e2f45b61faffaf59124c683667b918119c332b57	suspensions 2020-21
+nces_d22_233.27.html	https://nces.ed.gov/programs/digest/d22/tables/dt22_233.27.asp	2026-12-31	db66895e30abee13cc6c8c4280dacb6a8cd1c10bb18c71210ff80d01c6734467	suspensions 2017-18
+nces_d23_325.35.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_325.35.asp	2026-12-31	6d4339973f4cf33bbba6daf9b2944681744584bcc15763f39165fb167a6f6198	computer science degrees
+census_hstpov7.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov7.xlsx	2026-12-31	87175e46bc75634af6b45b9aa164ccfca8bcece19b0ee2bf3d51c08238be26ba	poverty by sex and age
+p08ar.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-people/p08ar.xlsx	2026-12-31	3211133ed86115ad7f5e294f5da771c0a3055e456c5b6d0834c4520ffbf7ff78	income by sex and age
+bjs_p23st.txt	https://bjs.ojp.gov/document/p23st.pdf	2026-12-31	c088f00f90098b4007e28904377cd76534bf2376df1e596617c7b23bd90f8814	prison rates 2023, text of the PDF
+bjs_p2581.txt	https://bjs.ojp.gov/content/pub/pdf/p2581.pdf	2026-12-31	304644afcd8c4abf5ca1545bbbb25c80aaa18f63a54fa2fad5a1d2d3a4de59e8	prison rates 1925 to 1981, Justice Department bulletin "Prisoners 1925-81", text of the PDF
+bjs_hvus25.txt	https://bjs.ojp.gov/document/hvus25.pdf	2026-12-31	fc2fde9e0d09e4292af42dcaf16198391bc4101d97c90f8523bacda80746d8b2	homicide victims 2025, text of the PDF
+dqs_suicide_all.json	https://data.cdc.gov/resource/w26f-tf3h.json?$limit=50000	2026-12-31	e440a1041dc109fbf98392aa17105fd5af766df3d88426c4cbefa0ac7429e0c8	suicide rates 2018 to 2024
+wb_imr_male.json	https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.IMRT.MA.IN?format=json&per_page=100	2026-12-31	84df919b141e529a56f1b23e89af3e78501f8dd71c226929ed9fea9b1df7126d	infant death, boys
+wb_imr_female.json	https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.IMRT.FE.IN?format=json&per_page=100	2026-12-31	e11a4f199581a77ea73eab413c2e308d40f79ce29bc1958b0c9bb8b44bd12ead	infant death, girls
+erp2026.pdf	https://www.govinfo.gov/content/pkg/ERP-2026/pdf/ERP-2026.pdf	2026-12-31	c658293fee8b2342b937bc6081d7832154fc3855438a7252f9322d788c5d2845	labor force and unemployment, tables B-25 and B-27
+plaw_116_156_black_men_and_boys.html	https://www.govinfo.gov/content/pkg/PLAW-116publ156/html/PLAW-116publ156.htm	2026-12-31	1fa5ef81a10fd76913ce9390523834f1e5572263a562629313b0235769f2a56d	the commission of 2020
+usc/29_11.html	https://www.law.cornell.edu/uscode/text/29/11	2026-12-31	38c0814654fed683080ad138c679361eef407afa48d2559c0bdcef6917857a8d	29 U.S.C. 11
+usc/15_656.html	https://www.law.cornell.edu/uscode/text/15/656	2026-12-31	2e27f2640c4aace6698a32410ae405177f989f366edabb0e112d129de21e7a78	15 U.S.C. 656
+usc/38_318.html	https://www.law.cornell.edu/uscode/text/38/318	2026-12-31	5efd6c27642f68054054d3d800c689114ae591aa50e6ba2e671315cc607b1908	38 U.S.C. 318
+usc/34_10442.html	https://www.law.cornell.edu/uscode/text/34/10442	2026-12-31	1e8ad4974da12abb3f3a88560c8b568c68ade0544179375d5328bd10347e52dd	34 U.S.C. 10442
+usc/42_603.html	https://www.law.cornell.edu/uscode/text/42/603	2026-12-31	ff5ad026d048c0a1d1d1f4ddf0fab941cc0ed60a5a8507c06ff433fa394f7e35	42 U.S.C. 603
+usc/42_285a-7.html	https://www.law.cornell.edu/uscode/text/42/285a-7	2026-12-31	3e6b8bc94b963d37a8a93be3bcd632e39b165090330d9c015bf56d1854e7640c	42 U.S.C. 285a-7
+usc/50_3802.html	https://www.law.cornell.edu/uscode/text/50/3802	2026-12-31	6a7b380eeeb755962d91bfa5f661e092e92ba13ae7781c947a2f701d2e43d2ea	50 U.S.C. 3802
+usc/12_5452.html	https://www.law.cornell.edu/uscode/text/12/5452	2026-12-31	0991b658276794327b8e7a29921a0e2ea575b9e637540f783402678541d3fa05	12 U.S.C. 5452
+usc/20_1681.html	https://www.law.cornell.edu/uscode/text/20/1681	2026-12-31	00388a8cc1d73356c419385b4749fe9a83c774912a5df9ce8e7a6a26c7b90748	20 U.S.C. 1681
+usc/42_289a-2.html	https://www.law.cornell.edu/uscode/text/42/289a-2	2026-12-31	ca4f8a5864386181e8647d6b813a8a6ae196f6e686aed339c7cbc53426a6990c	42 U.S.C. 289a-2
+nces_d23_315.20.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_315.20.asp	2026-12-31	bada4fc9407c68934b5b4b040e4a450125e9a10c3fce41d8640b0e1c1a510ce5	full professors by sex, 2022
+nces_d23_318.30.html	https://nces.ed.gov/programs/digest/d23/tables/dt23_318.30.asp	2026-12-31	169c20434655cd889c0e95e909584725cb191193484f1fceefa90968705857ff	bachelor's degrees by field and sex, 2021-22
+census_hstpov4.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov4.xlsx	2026-12-31	693b370eb490d0dd3e1ea99fd16803e7daff70f0a054aff77736d06487431087	poverty of families by type
+senate_women.html	https://www.senate.gov/senators/ListofWomenSenators.htm	2026-12-31	4005580086f724caad52a0df71cf3a58f61bb8d9ce67a4aaf169640228db0a58	women in the Senate, 27 of 100 seats

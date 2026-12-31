@@ -80,6 +80,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Every degree, 1970 to now: men went from ahead to behind
+
+![Men's share of degrees at four levels, 1970 to 2024: associate's 57 to 38 percent, bachelor's 57 to 42, master's 61 to 39, doctorates 90 to 41. All four lines start above half and end below it](figures/every_degree_1970_to_now_men_went_from_ahead_to_behind/CARD.png)
+
+Men's share of the degrees at every level, 1970 to 2024 (57 to 38 percent of associate's, 57 to 42 of bachelor's, 61 to 39 of master's, 90 to 41 of doctorates), with 33 official measures from birth to old age: men behind on 20, ahead on 12. What speaks against a big reading: men earn more degrees than in 1970 at every level, still earn more money, and with five measures that a critic would add it's 20 to 17.
+
+Folder: [figures/every_degree_1970_to_now_men_went_from_ahead_to_behind/](figures/every_degree_1970_to_now_men_went_from_ahead_to_behind/) · [LIMITS](figures/every_degree_1970_to_now_men_went_from_ahead_to_behind/LIMITS.md)
+
 #### Childless in their early 40s: men without degrees passed women with degrees
 
 ![Share of Americans aged 40 to 44 with no children, 1986 to 2025: men without a degree 16% to 32%, women with a degree 19% to 25%](figures/men_without_a_degree_have_no_children_more_often_than_women_with_one/CARD.png)
