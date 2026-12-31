@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -35,14 +36,14 @@ def check(args):
     n = {r['what']: float(r['number']) for r in C}
     add = lambda what, year: sum(int(r['dollars']) for r in M if r['what'].startswith(what) and r['day'].startswith(year))
     total, gift = n['dollars raised by the PAC in 2024'], n['dollars from the Good Neighbor Fund in 2024']
-    need(add('gift', '2024') == gift == 1960000 and add('gift', '2026') == n['dollars from the Good Neighbor Fund in September 2026'], 'the gifts')
+    need(add('gift', '2024') == gift == 2015000 and add('gift', '2026') == n['dollars from the Good Neighbor Fund in September and October 2026'], 'the gifts')
     need(add('the PAC pays', '2024') == n['dollars spent on ads for Harris in 2024'], 'the ads')
-    need(abs(total-gift-n['dollars from everybody else in 2024']) < .005 and round(100*gift/total, 1) == n['percent from the Good Neighbor Fund in 2024'] == 88.5, 'the share')
+    need(abs(total-gift-n['dollars from everybody else in 2024']) < .005 and round(100*gift/total, 1) == n['percent from the Good Neighbor Fund in 2024'] == 91.0, 'the share')
     need(len(G) == n['gifts of the fund in its tax year'] and sum(int(r['dollars']) for r in G) == n['dollars given by the fund in its tax year'], 'the eight gifts')
     need(max(G, key=lambda r: int(r['dollars']))['receiver as the return prints it'] == 'EVANGELICALS FOR A BETTER FUTURE', 'the largest gift')
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need(page.startswith('# One fund paid 88% of the bill for "Evangelicals for Harris"\n') and len(alt) < 1100, 'headline or ALT')
-    need(all(f'${int(v):,}' in page for v in (total, gift, total-gift, n['dollars spent on ads for Harris in 2024'])), 'the sums on the page')
+    need(page.startswith('# One fund paid 91% of the bill for "Evangelicals for Harris"\n') and len(alt) < 1100, 'headline or ALT')
+    need(all(f'${int(v):,}' in page for v in (total, gift, total-gift, n['dollars spent on ads for Harris in 2024'], n['dollars from the Good Neighbor Fund in September and October 2026'])), 'the sums on the page')
     need(all(f"| {r['name on the card']} | ${int(r['dollars']):,} | {r['purpose']} |" in page for r in G), 'the eight gifts on the page')
     need(all(f"| {r['day']} | {r['what']} | ${int(r['dollars']):,} |" in page for r in M), 'the days on the page')
     text = ' '.join(q['exact words'] for q in Q)
@@ -68,7 +69,18 @@ def check(args):
             need([re.search('CashGrantAmt>(.*?)<', p)[1] for p in re.findall('<RecipientTable>.*?</RecipientTable>', T[f]) if f'Line1Txt>{who}<' in p] == [sums], 'gift: '+who)
         with (args.papers/'fec_C00887968.tsv').open(encoding='utf-8', newline='') as f:
             rows = [r for r in csv.DictReader(f, delimiter='\t') if r['side'] in ('gift', 'ad payment')]
-        need(sorted((r['day'], r['dollars'], r['image_or_file']) for r in rows) == sorted((r['day'], r['dollars'], r['FEC image number']) for r in M), 'the commission\'s rows')
+        rows = [(r['day'], r['dollars'], r['image_or_file']) for r in rows]
+        gifts = []
+        for y in ('2024', '2026'):
+            d = json.loads((args.papers/f'gnf_{y}.json').read_text(encoding='utf-8'))
+            need(d['pagination']['count'] == len(d['results']) and all((r['contributor_name'], r['committee_id'], r['memo_code']) == ('GOOD NEIGHBOR FUND', 'C00887968', None) for r in d['results']), "the fund's gifts, "+y)
+            gifts += [(r['contribution_receipt_date'], str(int(r['contribution_receipt_amount'])), r['image_number']) for r in d['results']]
+        c = (args.papers/'report_2036283_line17.txt').read_text(encoding='utf-8').strip().split('|')
+        need(c[:2] == ['SA17', 'C00887968'] and c[6] == 'Good Neighbor Fund' and float(c[21]) == n['dollars from the Good Neighbor Fund in September and October 2026'], 'the line of report 2036283')
+        gifts.append((f'{c[19][:4]}-{c[19][4:6]}-{c[19][6:]}', str(int(float(c[20]))), 'report 2036283'))
+        need(len(gifts) == 9 and len(set(rows) & set(gifts)) == 6, 'six gifts in both files')
+        rows = set(rows) | set(gifts)
+        need(sorted(rows) == sorted((r['day'], r['dollars'], r['FEC image number']) for r in M), 'the commission\'s rows')
         need(f'Total receipts ${total:,.2f}' in T['fec_c24.html'], 'total receipts')
         print(len(Q), 'quotations found,', len(G), 'gifts of the return and', len(M), 'rows of the commission compared.')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):

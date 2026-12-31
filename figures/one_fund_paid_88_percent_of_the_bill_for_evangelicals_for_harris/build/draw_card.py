@@ -53,7 +53,7 @@ def draw():
         return y+h
 
     total, gift, rest, ads = [N[k] for k in ('dollars raised by the PAC in 2024', 'dollars from the Good Neighbor Fund in 2024', 'dollars from everybody else in 2024', 'dollars spent on ads for Harris in 2024')]
-    t(L, 206, 'One fund paid 88% of the bill', 224, 600, serif=True, width=RR-L)
+    t(L, 206, 'One fund paid 91% of the bill', 224, 600, serif=True, width=RR-L)
     t(L, 436, 'for “Evangelicals for Harris”', 224, 600, RUST, serif=True, width=RR-L)
     t(L, 552, f'Its PAC raised ${total:,.0f} in 2024. The Good Neighbor Fund gave ${gift:,.0f} of it.', 66, 450, SEC, width=RR-L)
     d.line((L, 600, RR, 600), fill=INK, width=4)
@@ -74,8 +74,8 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
 
     # 2: gifts and ads by day
-    t(L, y+94, '2  Four gifts in five weeks, the last on Election Day', 70, 780)
-    first, last, x0, x1 = date(2024, 8, 13), date(2024, 11, 10), 600, 2880
+    t(L, y+94, '2  Six gifts, four of them by Election Day', 70, 780)
+    first, last, x0, x1 = date(2024, 8, 13), date(2025, 1, 3), 600, 2880
     px = lambda s: x0+(x1-x0)*(date.fromisoformat(s)-first).days/(last-first).days
     top, r1, r2, axis = y+270, y+410, y+712, y+850
     for s, a, line1, line2 in (('2024-08-15', 'l', 'Aug. 15: the founder', 'declines to name major donors'), ('2024-11-05', 'r', 'Nov. 5:', 'Election Day')):
@@ -91,22 +91,27 @@ def draw():
         for r in sorted((m for m in money if m['what'] == what and m['day'] < '2025'), key=lambda m: -int(m['dollars'])):
             v, x = int(r['dollars']), px(r['day'])
             q = 84*(v/1e6)**.5
-            d.ellipse((x-q, yy-q, x+q, yy+q), fill=col, outline=PAPER, width=5)
+            d.ellipse((x-q, yy-q, x+q, yy+q), fill=col, outline=PAPER, width=5 if v > 5000 else 0)
             got += v
             m, dd = int(r['day'][5:7]), int(r['day'][8:])
-            lab, when = f'${v:,}', {9: 'Sept.', 10: 'Oct.', 11: 'Nov.'}[m]+f' {dd}'
-            if v < 30000 or v == 1000000:
-                a, g = ('l', q+(50 if v == 10000 else 22)) if v == 10000 or yy == r2 and v == 1000000 else ('r', -q-22)
+            lab, when = f'${v:,}', {9: 'Sept.', 10: 'Oct.', 11: 'Nov.', 12: 'Dec.'}[m]+f' {dd}'
+            if r['day'] in ('2024-09-27', '2024-10-02', '2024-11-05'):    # beside the dot
+                a, g = ('l', q+50) if v == 10000 else ('r', -q-22)
                 t(x+g, yy-20, lab, 50, 700, col, a)
                 t(x+g, yy+60, when, 50, 500, SEC, a)
             else:
+                side = {'2024-10-23': 1, '2024-10-25': 1, '2024-11-04': -1}.get(r['day'], 0)    # over and under it; two close ones lean apart
                 for s2, y2, w2, c2 in ((lab, yy-q-24, 700, col), (when, yy+q+58, 500, SEC)):
-                    e = d.textlength(s2, font=font(50, w2))/2+8
-                    d.rectangle((x-e, y2-46, x+e, y2+14), fill=PAPER)
-                    t(x, y2, s2, 50, w2, c2, 'm')
+                    e = d.textlength(s2, font=font(50, w2))/2
+                    m2 = x+side*(q-e)
+                    if r['day'] == '2024-10-01' and s2 == when:    # under this dot stands the axis
+                        t(x+q+22, yy+60, s2, 50, w2, c2)
+                        continue
+                    d.rectangle((m2-e-8, y2-46, m2+e+8, y2+14), fill=PAPER)
+                    t(m2, y2, s2, 50, w2, c2, 'm')
         need(got == s, 'the row: '+one)
-        t(RR, yy+24, f'${s/1e6:.2f} million', 64, 750, col, 'r', True, width=RR-x1-20)
-    for m, name in ((9, 'Sept. 1'), (10, 'Oct. 1'), (11, 'Nov. 1')):
+        t(RR, yy+24, f'${s:,.0f}' if yy == r1 else f'${s/1e6:.2f} million', 64, 750, col, 'r', True, width=RR-x1-20)
+    for m, name in ((9, 'Sept. 1'), (10, 'Oct. 1'), (11, 'Nov. 1'), (12, 'Dec. 1')):
         x = px(f'2024-{m:02d}-01')
         d.line((x, axis-16, x, axis), fill=MUTE, width=4)
         t(x, axis+56, name, 46, 500, MUTE, 'm')
@@ -134,8 +139,8 @@ def draw():
     for name, cap in (('fund', 'Tax return, July 2024 to June 2025'), ('afc', 'Tax return for 2024')):
         t(x2, z+48, cap, 50, 600, SEC)
         z = crop(name, x2, z+74, RR, s, 22)+30
-    t(x2, z+56, 'In September 2026 the fund gave the PAC another', 54, 500, SEC, width=RR-x2)
-    a = t(x2, z+160, f"${N['dollars from the Good Neighbor Fund in September 2026']:,.0f}", 104, 700, RUST, serif=True)
+    t(x2, z+56, 'In September and October 2026 the fund gave the PAC another', 54, 500, SEC, width=RR-x2)
+    a = t(x2, z+160, f"${N['dollars from the Good Neighbor Fund in September and October 2026']:,.0f}", 104, 700, RUST, serif=True)
     t(x2+a+30, z+160, 'The PAC’s ads were for Talarico, D-Texas.', 54, 500, SEC, width=RR-x2-a-30)
     y = max(yy+88, z+196)
     d.line((L, y, RR, y), fill=INK, width=4)

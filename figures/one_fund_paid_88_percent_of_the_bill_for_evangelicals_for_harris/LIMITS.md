@@ -16,6 +16,4 @@
 
 **That the PAC and the Harris campaign worked together.** The PAC reported its ads as independent spending. The head of religious outreach told the AP of being in touch with Evangelicals for Harris.
 
-**Why two sums differ.** The election commission has $1,960,000 from the fund in 2024. The fund's return has $2,015,000 for July 2024 to June 2025. Neither document explains the $55,000.
-
-**All of 2026.** The $1,050,000 is what the election commission's file of December 20, 2026 has.
+**All of 2026.** The $1,625,000 is what the PAC's reports have up to October 14, 2026.

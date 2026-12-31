@@ -1,8 +1,8 @@
-# One fund paid 88% of the bill for "Evangelicals for Harris"
+# One fund paid 91% of the bill for "Evangelicals for Harris"
 
-![Three lines of the Good Neighbor Fund's tax return, with the name Evangelicals for a Better Future, the sum 2015000 and the purpose POLITICAL marked. Below, a bar: $1,960,000 of the PAC's $2,214,383 of 2024 came from the fund. A time line has the fund's four gifts and the PAC's four payments for Harris ads. A list has the fund's eight gifts, with the PAC on top. Two tax returns name Liz Jaff. The last panel is a passage from a charity's meeting notes on mobilizing evangelicals.](CARD.png)
+![Three lines of the Good Neighbor Fund's tax return, with the name Evangelicals for a Better Future, the sum 2015000 and the purpose POLITICAL marked. Below, a bar: $2,015,000 of the PAC's $2,214,383 of 2024 came from the fund. A time line has the fund's six gifts and the PAC's four payments for Harris ads. A list has the fund's eight gifts, with the PAC on top. Two tax returns name Liz Jaff. The last panel is a passage from a charity's meeting notes on mobilizing evangelicals.](CARD.png)
 
-The PAC behind Evangelicals for Harris raised [$2,214,383 in 2024](https://www.fec.gov/data/committee/C00887968/?cycle=2024). $1,960,000 of it came from the Good Neighbor Fund, a nonprofit in Washington. That is 88.5%, and the title says 88. The fund's president, Liz Jaff, was also president of Americans for Contraception.
+The PAC behind Evangelicals for Harris raised [$2,214,383 in 2024](https://www.fec.gov/data/committee/C00887968/?cycle=2024). $2,015,000 of it came from the Good Neighbor Fund, a nonprofit in Washington. That is 91%. The fund's president, Liz Jaff, was also president of Americans for Contraception.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -28,10 +28,13 @@ The fund's first gift came 48 days later.
 | 2024-11-04 | gift of the Good Neighbor Fund to the PAC | $450,000 |
 | 2024-11-04 | the PAC pays for ads | $450,000 |
 | 2024-11-05 | gift of the Good Neighbor Fund to the PAC | $10,000 |
+| 2024-12-11 | gift of the Good Neighbor Fund to the PAC | $50,000 |
+| 2024-12-30 | gift of the Good Neighbor Fund to the PAC | $5,000 |
 | 2026-09-02 | gift of the Good Neighbor Fund to the PAC | $400,000 |
 | 2026-09-29 | gift of the Good Neighbor Fund to the PAC | $650,000 |
+| 2026-10-14 | gift of the Good Neighbor Fund to the PAC | $575,000 |
 
-In 2024 the four gifts make $1,960,000 and the four ad payments $2,071,500, all in support of Harris. The two gifts of 2026 make $1,050,000. That year the PAC's ads were for James Talarico. [The PAC's front page](https://www.evangelicalsforabetterfuture.com/) says of the Texas Democrat: "Now, he's headed to the U.S. Senate".
+In 2024 the six gifts make $2,015,000 and the four ad payments $2,071,500, all in support of Harris. The three gifts of 2026 make $1,625,000. That year the PAC's ads were for James Talarico. [The PAC's front page](https://www.evangelicalsforabetterfuture.com/) says of the Texas Democrat: "Now, he's headed to the U.S. Senate".
 
 ## Who else got money from the fund
 
@@ -76,7 +79,7 @@ Jen Butler, its head of religious outreach, told the [Associated Press](https://
 1. **A Baptist minister founded it, and evangelicals worked in it.** The founder is a "Baptist minister and longtime Christian environmental advocate" ([The Christian Post, November 5, 2024](https://www.christianpost.com/news/evangelicals-for-harris-leader-the-lord-is-with-us.html)). The founder "has enlisted the support of evangelical leaders", Sojourners wrote.
 2. **Coefficient's money came a year later and for foreign aid.** The $350,000 is in the tax return for 2025.
 3. **The idea on evangelicals came from a guest of the meeting.** The notes say: "The participants do not necessarily hold all the views set forth below".
-4. **The founder said that the money came from a mix of people.** That was before the fund's first gift. $254,383 of 2024 came from others.
+4. **The founder said that the money came from a mix of people.** That was before the fund's first gift. $199,383 of 2024 came from others.
 5. **The fund gave to other church groups, too.** Black Church PAC and the Black Church Freedom Fund got $450,000 together.
 6. **Big givers are ordinary in American campaigns.** These documents show nothing illegal. The PAC reported the gifts to the election commission.
 
