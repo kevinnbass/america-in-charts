@@ -1,0 +1,14 @@
+# What this can't carry
+- **Only a refused claim.** The two years start with the mailing of the IRS's formal letter, by certified or registered mail, or with a signed waiver of that letter. A return that is still being processed doesn't start them.
+- **Only claims made in time.** The deadline for asking for a refund in the first place is another rule.
+- **Three ways stop the loss.** A payment within the two years, a lawsuit begun in time, or an extension in writing that both sides have signed in time.
+- **337 days.** The average from the request to the decision, in cases outside court, from October 1, 2024, through August 31, 2025. All kinds of tax disputes are in it. The report gives no number for refund claims alone. By the Advocate's blog it includes the review before the case reaches the appeals office.
+- **Two years as 730 days** is our own simplification. With a leap day it is 731.
+- **637,000 letters** are letters, not people and not lost refunds. The Advocate's blog of April 2026 gives about 720,000 for "2025" without naming the exact period; the report's number for the fiscal year is used here.
+- **30 of 100 letters.** A random sample of Letter 105C, which the Advocate calls an informal review. At least one of three things was missing. The report doesn't say how many letters lacked which one, and it doesn't cover letters after July 2025.
+- **316 rejected protests** concern one pandemic business credit. The report doesn't say how many of these claims were valid, or why the time ran out.
+- **The passage on a favorable decision** stands on the IRS page about that credit. The two sections of the law behind it apply to refund claims in general.
+- **28 of 61 visits.** The auditors asked one of three tax questions at each visit: on a share of a joint refund, on the sale of a home and on a college credit. 20, 4 and 4 answers were wrong. Another 30 visits brought no full assistance and are not in the 61. The report says that its sample can't be projected to all offices.
+- **The Taxpayer Advocate** is an office inside the IRS that speaks for taxpayers. Its judgments are its own.
+- **No cause, no intent and no trend** is in these documents.
+- **The documents are of 2025 and 2026.** Later changes of letters, pages or the law are not in them.

@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Messages.** The inspectors count 102 radio transmissions about the search from 5:42 PM to the shots. The report prints a few of them and not a list of all. It does not say how many repeat something already said. The five calls and three texts carried part of the same news, so no share of "all warnings" can be made out of 102 and 8.
+- **Who knew.** "Bodyguards" stands for the protective detail, the agents who controlled Donald Trump's movements. Others in the Secret Service knew of the search.
+- **The time of the picture.** 5:14 PM is the time in the House report and the Senate report of 2024; the panel has 5:10 to 5:15. "About 57 minutes" is arithmetic with whole minutes, and for the first 31 of them only local police had the picture.
+- **First notice.** The Senate report of 2024 puts the first word to the Secret Service's room at about 5:44 PM. The supervisor of the room put it at about 5:51 PM before the House.
+- **The drone.** The inspectors give a flight from 3:51 to 4:00 PM and a working detector from 4:29. The House report gives 11 minutes and about 4:33. The panel finds it likely that a working detector would have led the police to the man; that is its estimate.
+- **The cable.** The company named the broken cable, and the new one made the system run. The House report also names software trouble, missing tests and little training.
+- **The lesson of 20 minutes** is the account of the colleague who gave it. The agent told the Senate that his instruction took less than an hour.
+- **The bodyguards' answer** is what they say they would have done.
+- **Suspensions.** Six people, 10 to 42 days without pay, as of July 2025. For one of the six the chairman's report prints a proposed suspension only. Two people were also moved to other posts. What came later is not in these reports.
+- **Closed and open** are the inspectors' words on June 30, 2026. A closed point says that they accepted the proof of a rule or a process, not how the next rally will go. Later steps of the Secret Service are not in it.
+- **One afternoon.** Nothing here measures how the Secret Service works elsewhere, and nothing here speaks of intent.

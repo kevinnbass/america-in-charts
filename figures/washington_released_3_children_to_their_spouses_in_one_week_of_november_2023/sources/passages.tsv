@@ -1,0 +1,13 @@
+key	source	printed_page	exact_words
+WEEK	AUDIT	8	We further analyzed HHS sponsor release data and determined, of more than 2,400 UACs released to sponsors over 1 week in November 2023, ORR released more than 1,000 UACs to their parent or legal guardian. In this population of more than 2,400 UACs, ORR also released approximately 300 UACs to unrelated sponsors or distant family members.
+SPOUSES	AUDIT	8	Three UACs were released to their spouses, including one spouse who was 40 years old.
+QUALIFIED	AUDIT	8	Although these relatives may have been appropriately qualified based on ORR’s policy, one ERO officer noted the UACs most at risk for trafficking or forced labor are those released to an unrelated sponsor.
+WHO_DECIDES	AUDIT	8	HHS is responsible for sponsor placement decisions.
+DEFINITION	AUDIT	1	a child who has no lawful immigration status in the United States; has not attained 18 years of age; and has no parent or legal guardian in the United States available to provide care and physical custody
+ACCESS	AUDIT	2	This audit’s focus was limited to DHS and ICE. We did not have or obtain access to HHS’ records.
+RELIABILITY	AUDIT	16	We did not assess the reliability of data from sources external to ERO, including DOJ EOIR, HHS ORR, and U.S. Citizenship and Immigration Services.
+CHECK_2023	PROPOSAL	68928	Consistent with ORR’s responsibilities under 8 U.S.C. 1232(c)(3)(A), and with its current policies, suitability assessments would, at minimum, consist of review of the proposed sponsor’s application package described in § 410.1202(a), including verification of the proposed sponsor’s identity and the proposed sponsor’s relationship to the child.
+ORDER_2023	PROPOSAL	68928	further describes a preferred order of release, which ORR follows as a matter of policy.
+CLOSE_RELATIVE	RULE	34585	Close relative means a brother, sister, grandparent, aunt, uncle, first cousin, or other immediate biological relative, or immediate relative through legal marriage or adoption, and half-sibling.
+ORDER_2024	RULE	34591	in the following order of preference, to: (1) A parent; (2) A legal guardian; (3) An adult relative;
+EFFECTIVE	RULE	34384	This final rule is effective: July 1, 2024

@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Not 300 a day, not 300 refusals, not 300 mistakes.** About 300 is the total for January 1 to June 30, 2024. The decisions were yes and no. The report doesn't say how many of these had a mistake.
+- **Documents, not screens.** The records show which documents the reviewer opened in the veteran's electronic claims folder. They don't show what the reviewer saw elsewhere in the computer system, or what other staff had read before.
+- **Some of the about 17,700 documents may have been opened for other reasons** than to review a decision (page 7, note 41). So 28 applications is the most that can have been opened for these sign-offs.
+- **Decisions, claims and veterans are three counts.** The 32 sampled decisions covered 34 claims (page 6, note 37). The 15,599 may include decisions without a rating (page 6, note 36).
+- **Only these six months.** The 84% doesn't hold for the 85,311 claims of three years, for other reviewers or for other offices.
+- **The two grades in CARD_2 count differently.** The VA's score rests on about three cases a month over two fiscal years and its own checklist. The sample counts every decision with at least one mistake of any weight, in six months. They show how far apart the two were. They don't show the same thing measured twice.
+- **Money.** $2,160,514 is a lower limit projected from four decisions, and it adds payments that were too high and payments that were too low. It isn't a net loss.
+- **The October 2023 warning came before the six months.** It was about hundreds of sign-offs a day. The limit of eight to 10 an hour followed around that month.
+- **Minutes.** The average is for whole fiscal years (October to September), not for the six months. The VA supplied it, and the report says that it appeared to run from the first action on the claim to the sign-off (pages 7 and 8).
+- **No motive.** The report names no reason of the reviewer's own, and this page names none.
+- **What was mended.** The first recommendation covered the mistakes in the cases that the inspector general had identified. The web page of the report gives no number of corrected claims or changed payments, and it doesn't say that the other decisions were checked again.

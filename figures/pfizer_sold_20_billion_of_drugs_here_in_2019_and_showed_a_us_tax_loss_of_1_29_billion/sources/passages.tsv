@@ -1,0 +1,26 @@
+key	paper	place	exact_words
+whose_figures	staff_2025	printed page 2, note 4	According to 2019 federal income tax return information provided by Pfizer, Pfizer's "U.S. taxable income excluding income from controlled foreign corporations" was a loss of $1.29 billion.
+sales	staff_2025	printed page 2	Pfizer in 2019 sold more than $20 billion worth of prescription drugs in the United States
+foreign_parts	staff_2025	printed page 2, note 5	Pfizer reported $16.94 billion in GILTI Income (line 17 of Form 1120, Schedule C), $1.12 billion Subpart F Income (line 16a, b, and c on Form 1120, Schedule C), $2.65 billion Section 78 Gross Up (line 18 of Form 1120, Schedule C) and $0.57 billion in foreign income exempt from tax (form 8892, Part II, line 4).
+three_years	staff_2025	printed page 2, note 7	Pfizer reported losses of $7.97 billion , $1.29 billion and $0.62 billion in the U.S. on its 2018, 2019, and 2020 federal income tax returns, respectively
+rate_home	staff_2025	printed page 2	After slashing the corporate tax rate by nearly 40 percent, from 35 percent to 21 percent
+rate_foreign	staff_2025	printed page 2	which cut the tax rate on foreign income down to just 10.5 percent
+merck	staff_2025	printed page 5, note 18 (letter of April 15, 2022, page 3)	With respect to Keytruda, however, because it was discovered outside the United States and its patents have always been owned outside the United States, Merck's operating profit attributable to Keytruda-related intellectual property rights is taxed in jurisdictions outside the United States.
+singapore	staff_2025	printed page 4, note 12 (letter of October 21, 2024, page 6)	the agreements with the government of Singapore contain certain nondisclosure agreements that prevent Pfizer from disclosing specific information about such agreement.
+abbvie_patents	abbvie_2022	printed page 2, note 10 (letter of September 7, 2021)	AbbVie Biotechnology Ltd. is the legal entity that holds the patents, trademark, economic rights, and all other intellectual property rights for sales of Humira in the United States. AbbVie Biotechnology Ltd.'s legal domicile is Bermuda, though it has a significant operating branch in Puerto Rico
+abbvie_people	abbvie_2022	printed page 2, note 11 (letter of March 25, 2022, page 1)	AbbVie Biotechnology Ltd. did not have a requirement for employees in Bermuda for the years 2018 - 2021
+abbvie_branch	abbvie_2022	printed page 3, note 12 (letter of September 7, 2021, page 3)	The Puerto Rico branch manufactures Humira bulk drug substance at its manufacturing facility in Puerto Rico.
+abbvie_foreign	abbvie_2022	printed page 3	Since income from entities based in Puerto Rico are treated as foreign for tax purposes, income from Humira is taxed not at the U.S. corporate rate of 21%, but the much lower GILTI (Global Intangible Low- Tax Income) rate of 10.5%
+abbvie_taxed	abbvie_2022	printed page 3, note 15 (letter of September 7, 2021, page 3)	Further, this income has been subject to U.S. tax on a current basis under the GILTI (Global Intangible Low- Tax Income) rules since 2017 tax law changes.
+abbvie_share	abbvie_2022	printed page 4	despite being headquartered in the U.S. and generating 75% of its sales in the U.S., only 1% of AbbVie's taxable income in 2020 was subject to the U.S. corporate income tax rate of 21%
+revenue_2019	pfizer_2019	table of revenues by geographic area (2019, 2018, 2017)	United States $ 23,852 $ 25,329 $ 26,026
+revenue_world_2019	pfizer_2019	table of revenues by geographic area (2019, 2018, 2017)	Revenues $ 51,750 $ 53,647 $ 52,546
+book_2019	pfizer_2019	Tax Matters, income before taxes (2019, 2018, 2017)	United States $ 7,931 $ (4,403 ) $ (6,879 ) International 9,751 16,288 19,184
+book_why	pfizer_2019	Tax Matters, income before taxes, note (a)	The domestic income in 2019 versus domestic loss in 2018 was mainly related to the completion of the Consumer Healthcare joint venture transaction with GSK
+paid_2019	pfizer_2019	Tax Matters, repatriation tax liability on foreign earnings	The first installment of $750 million was paid in April 2019.
+paid_2025	pfizer_2025	Tax Matters, income taxes paid, net of refunds received	U.S. Federal taxes $ 2,729
+paid_before	pfizer_2025	Tax Matters, cash taxes paid, net of refunds (2024, 2023)	United States $ 2,593 $ 1,923
+incentives	pfizer_2025	Tax Matters, tax rate reconciliation, note (b)	We have Puerto Rican tax incentives pursuant to a grant that expires during 2053. Under such grant, we are partially exempt from income, property and municipal taxes. In Singapore, we have incentive tax rates effective through 2048 on income from manufacturing and other operations.
+audit	pfizer_2025	Status of Tax Matters	Tax years 2019-2022 are under audit.
+law_2026	law_250	amendments of 2025, subsection (a)(1)(B)	substituted "40 percent" for "50 percent" in introductory provisions
+law_from	law_250	effective date of the 2025 amendment	shall apply to taxable years beginning after December 31, 2025

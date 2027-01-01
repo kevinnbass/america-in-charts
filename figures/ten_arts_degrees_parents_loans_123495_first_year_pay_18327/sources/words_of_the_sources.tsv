@@ -1,0 +1,17 @@
+source	place	words
+FieldOfStudyDataDocumentation.pdf	p. 3	The cohort of evaluated graduates for earnings metrics consists of those individuals who received federal financial aid
+FieldOfStudyDataDocumentation.pdf	p. 3	The Department acknowledges that earnings in the early years after graduation may not be indicative of longer-term earnings
+FieldOfStudyDataDocumentation.pdf	p. 4	earnings measured in calendar years 2022 and 2023 were adjusted to 2024 dollars
+FieldOfStudyDataDocumentation.pdf	p. 5	The cumulative loan debt includes only loan disbursement amounts for the relevant loan program and does not capture any accrued interest
+FieldOfStudyDataDocumentation.pdf	p. 7	information about the specific suppression rules is not available to the public
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Data_Dictionary row 41, DEBT_ALL_PP_EVAL_MDN	Median Parent PLUS loan debt disbursed at this institution
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Data_Dictionary row 39, DEBT_ALL_PP_EVAL_N	Student recipient count for average/median Parent PLUS loan debt disbursed at this institution
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Data_Dictionary row 136, EARN_MDN_1YR	Median earnings of graduates working and not enrolled 1 year after completing
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Cohort_Map H24	NSLDS pooled AY2020-21, AY2021-22 cohort
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Cohort_Map I125	Treasury AY2020-21, AY2021-22 pooled earnings cohort measured in CY2022, CY2023, inflation adjusted to 2024 dollars
+CollegeScorecardDataDictionary.xlsx	FieldOfStudy_Cohort_Map I187	Treasury AY2014-2015, AY2015-2016 pooled earnings cohort measured in CY2022, CY2023, inflation adjusted to 2024 dollars
+FSA Handbook 2026-2027, vol. 8, ch. 4	Annual Loan Limits for Direct PLUS Loans	Effective July 1, 2026, all parents of a dependent undergraduate student may only borrow up to $20,000 on behalf of an individual student each academic year.
+FSA Handbook 2026-2027, vol. 8, ch. 4	Annual Loan Limits for Direct PLUS Loans	A parent borrower may continue to receive Direct PLUS Loans at the pre-July 1, 2026 loan limits, if the dependent undergraduate student meets the requirements of the interim exception.
+FSA Handbook 2026-2027, vol. 8, ch. 4	Aggregate Loan Limits for Direct PLUS Loans for Parent Borrowers	may continue to borrow Direct PLUS Loans up to the student’s COA minus OFA
+FSA Handbook 2026-2027, vol. 8, ch. 4	Aggregate Loan Limits for Direct PLUS Loans for Parent Borrowers	have an aggregate loan limit of $65,000
+SUNY Delhi, online programs	list of online undergraduate programs	Nursing: Online (RN-to-BSN) *associate degree or equivalent required

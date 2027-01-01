@@ -1,0 +1,15 @@
+what	value	source	page
+Limit for specialty care, days from the request	28	rule	84 FR 26310
+Limit for primary and mental health care, days	20	rule	84 FR 26310
+Day filled in by the computer, the day of the request counted as day 1	29	report	13
+Days that the setting ran, March 7 to April 11, 2024	36	report	8
+Share of referrals with day 29 before March 7, 2024, percent	1.6	report	21
+Share of referrals with day 29, March 7 to April 11, 2024, percent	28.7	report	21
+Referrals with day 29 while the setting ran, inspector general's count	8517	report	21
+The same, the hospital's count	8484	report	21
+Veterans with such a referral	6029	report	21
+Of them, could go outside for another reason	2096	report	21
+Mental health referrals with day 29 (limit 20 days)	327	report	18
+Extended care referrals with day 29 (limit 20 days)	124	report	18
+Primary care referrals with day 29 (limit 20 days)	85	report	18
+Patients in the hospital's own review	489	report	34

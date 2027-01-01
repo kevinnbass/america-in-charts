@@ -1,0 +1,24 @@
+key	source_key	place	exact_words
+case	audit	p. 4	For example, an applicant filed a claim for child's insurance benefits for an 8-year-old child on the child's deceased mother's earnings record in August 2021. The employee denied the child's claim for failure to establish other requirements for entitlement; specifically, allegations the child murdered the mother. However, the child was age 6 when the mother died. According to SSA policy, absent evidence to the contrary, employees should assume a claimant younger than age 11 at the time of the death was not involved in a homicide.
+case	audit	p. 4	Because SSA's system contained no evidence supporting the allegation of the child's involvement, the employee should have allowed the child's benefits. As a result, SSA will have underpaid the child approximately $94,000 from August 2021 through July 2031—the month before the child will reach age 18.
+why	audit	p. 4	We could not determine why employees did not develop and adjudicate these claims as policy required.
+wrong	audit	p. 4	SSA employees incorrectly denied six claims, which resulted in SSA underpaying the claimants a total of $120,966.
+no_loss	audit	p. 4	SSA employees incorrectly denied six claims; however, the Agency did not underpay the claimants.
+scope	audit	p. 2	We identified 96,957 initial claims for child's insurance benefits filed between January 2019 and July 2023 that SSA employees denied.
+group_1	audit	p. 2	Population 1: 21,533 claims SSA employees approved for benefits in July 2023 or earlier. We randomly selected 100 claims
+group_2	audit	p. 2	Population 2: 75,424 claims SSA employees did not approve for benefits as of July 2023. We randomly selected 100 claims
+result	audit	p. 2	Of the 96,957 claims in our review, we estimate SSA employees correctly denied 37,712 (39 percent) and incorrectly denied 24,555 (25 percent).
+right	audit	p. 3	Of 100 sampled claims, SSA employees appropriately denied 50 (50 percent).
+wrong_12	audit	p. 3	incorrectly denied 12 (12 percent) they should have approved
+unsettled	audit	p. 3	denied 38 (38 percent) that we could not determine were appropriate because employees did not accurately complete all actions required by policy.
+later	audit	p. 3, note 9	We did not determine whether SSA employees correctly approved the 72 claims.
+approved_2	audit	p. 4, note 13	The Agency accurately approved two of these claims after July 2023.
+ask_1	audit	p. 6	Review and correct the 48 claims we identified from Population 2, as appropriate
+agreed	audit	p. 6	SSA agreed to implement our recommendations
+court	law	paragraph (b)	were convicted of a felony or an act in the nature of a felony of intentionally causing that person's death
+court	law	paragraph (b)	were found by a court of competent jurisdiction to have intentionally caused that person's death
+under_11	manual_075	section A	Absent evidence to the contrary, assume that a claimant younger than age 11 at the time of the death was not involved in the homicide.
+no_delay	manual_080	section A	Do not delay adjudication and payment (including the lump sum death payment (LSDP)) except at the request of the claimant, unless readily available information shows that the claimant has been found by a court of competent jurisdiction to killing the worker by an act, that precludes entitlement.
+indictment	manual_080	section A	Do not delay entitlement based on a grand jury indictment or any other official act by law enforcement agencies only charging the claimant in the homicide of the number holder (NH).
+open_fall	fall	pp. 44-45	Denied Child's Insurance Benefit Claims 032317 9/29/2025 2* $92,038,020
+later_72	audit	p. 3 (printed as a picture)	For 72 of 100 sampled claims, SSA subsequently (1) reversed the denials after claimants successfully appealed the Agency's decisions or (2) awarded the claimants benefits after they filed new, similar claims, which we believe indicates employees incorrectly denied their original claims.

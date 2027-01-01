@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Calls, not people.** The report counts "call attempts". Repeated calls by one veteran count each time. The number of veterans is not in the report.
+- **Not proof that each call failed.** The numbers were tested in late 2025, after the year of the calls. The report says that callers "could experience the same issue". It doesn't say since when a number had been wrong, or how each call ended.
+- **The month of the tests.** Pages 7 and 9 say November and December 2025, page 23 says October and November 2025. Here it is "late 2025".
+- **Not a rate for the whole VA.** The 15 medical centers were chosen from 132. Five had such high rates of complaints that they were included automatically. The other ten were drawn from four groups by complaint rate, larger centers with a higher chance. 11 of the 15 were in the group with more complaints and had 73 of the 78 wrong numbers, out of 171 tested. The other four had 5 of 48.
+- **Six kinds of clinics.** Mental health, radiology, optometry, audiology, podiatry and dental care: the six with the most complaints about unanswered calls. Mental health had the fewest of the six, 268. It covers inpatient and outpatient care.
+- **The Veterans Crisis Line is not among them.** Nothing here speaks of it.
+- **Where the numbers were listed** is given for all 78 together. That at least 10 of the 19 mental health numbers were in the operators' directories is arithmetic: 19 less the 9 that were only on websites.
+- **43 of 78 corrected** is what 11 medical centers had reported by April 2026. The report doesn't say how many of the 43 were mental health numbers.
+- **The data.** Part of the call counts come from two systems, TeleMate and Avaya. The inspector general could not validate that part, because the facilities weren't collecting this information. It judged the data sufficient and reliable for its conclusions (page 25).
+- **The 63 percent on page 9** adds the mental health share (47) and the radiology share (16), which are shares of two different totals. It is not used here. Mental health alone had 64% of all calls to wrong numbers, 364,000 of 573,000.
+- **A second count, of calls that were not tracked,** is in the same report: about 125,000 mental health calls. It may overlap with the 364,000, and the two can't be added.
+- **No cause by government.** The year ran from August 2024 through July 2025, under two presidents. The report names neither.
+- **No harm, no intent.** The report says that wrong numbers hindered access. It doesn't count missed care.

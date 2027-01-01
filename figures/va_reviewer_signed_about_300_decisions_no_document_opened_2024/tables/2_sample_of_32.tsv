@@ -1,0 +1,11 @@
+what	number	page_of_the_report
+decisions drawn at random	32	40
+only the written summary opened	31	14
+no document opened	1	14
+at least one mistake	27	14
+no mistake	5	14
+wrong payment, too much or too little	4	42
+projected to all decisions: at least one mistake	13162	42
+lower limit, 90 percent confidence	11437	42
+upper limit, 90 percent confidence	14886	42
+wrong payments, lower limit in dollars	2160514	42

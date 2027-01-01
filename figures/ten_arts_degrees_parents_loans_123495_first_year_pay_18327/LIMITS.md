@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Two groups, not matched families.** The loan median covers graduates whose parents took a Parent PLUS loan. The pay median covers graduates who received federal aid and worked. A graduate can be in one, in both or in neither. The two numbers can't be added, and neither is one family's bill.
+- **Not every parent borrowed.** The loan median says nothing about parents who took no loan.
+- **Who is in the pay.** Graduates with federal aid who worked and were not enrolled in the calendar year after the award year (2022 or 2023). Those without work, those still studying and those without federal aid are out. Work for part of a year counts, in any job, not only in the field of the degree. Wages, deferred compensation and positive self-employment earnings are in it.
+- **Dollars.** Pay is in 2024 dollars. Loans are the amounts as paid out over the years of study, without interest and not adjusted for inflation.
+- **What the loans leave out.** Loans at another school, private loans and the student's own loans. It is the amount paid out, not the balance owed, and says nothing about repayment or default.
+- **Small groups.** In first place are 49 graduates with a parent loan and 107 at work; other rows have fewer than 30. The Department adds random noise to the pay medians for privacy: 64 percent of the first-year medians are off by less than 1 percent, 31 percent by 1 to 4 percent and 5 percent by 5 to 9 percent. Close places could change.
+- **Coverage.** 6,422 programs have a published parent median and 6,340 have both numbers; the files list more than 200,000 combinations of school, field and degree. The Department doesn't publish its suppression rules for loans. "Highest" always means among programs with both numbers published.
+- **One row per school, field and degree.** Branches of a school share one result and are counted once. Fields are the Department's four-digit groups, which can hold several courses of study.
+- **First year only.** Seven-year pay is of earlier graduates, 2014-15 and 2015-16, not of the same people.
+- **Ratio, not gap.** The order is by loan divided by pay. By the loan alone or by the difference in dollars the order is another one.
+- **The low end.** Several nursing degrees there serve people who already work as nurses.
+- **Why pay is low or loans are high** is not measured here, and neither is what the same graduates would have earned with another degree.
+- **The new limits** apply to loans since July 1, 2026 and not to the loans counted here. Students already enrolled can keep the old limit for a time.
+- **"Arts degrees."** Eight of the ten are in the Department's group for visual and performing arts. The two in graphic communications are in its group for communications technologies; both are at art colleges.

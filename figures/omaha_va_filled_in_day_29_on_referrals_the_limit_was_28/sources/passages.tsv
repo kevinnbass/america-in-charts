@@ -1,0 +1,39 @@
+key	source	page	exact_words
+limit_specialty	rule	84 FR 26310	Within 28 days of the date of request unless a later date has been agreed to by the veteran in consultation with the VA health care provider.
+limit_primary_mental	rule	84 FR 26310	Within 20 days of the date of request unless a later date has been agreed to by the veteran in consultation with the VA health care provider.
+limit_right	rule	84 FR 26307	the covered veteran may elect to receive authorized non-VA care under Sec. 17.4020.
+not_the_appointment	report	1-2	This is not the date on which an appointment must be scheduled but is used to determine community care eligibility based on wait-time access standards.
+who_agrees	report	1	The provider and veteran agree on the date for care, which is based on the needs of the patient and should be the soonest appropriate date.
+outside_standard	report	2	if the clinically indicated date is outside the wait-time standards of 20 or 28 days, the veteran is not wait-time eligible for community care, although the veteran may be eligible for community care on other criteria, such as the drive time standard.
+order	report	8	On March 5, 2024, the chief of staff at Omaha VA Medical Center ordered the associate chief of staff, informatics, to change the clinically indicated date field to default to 29 days from the file entry date.
+days	report	8	The default date was implemented on March 7, 2024, and was operational for 36 days.
+warned_director	report	8	told the medical facility director on February 21, 2024, approximately two weeks prior to the implementation of the default date, that the clinically indicated date needs to be manually entered
+not_explicit	report	8	Although VHA policy does not explicitly say the use of a default in the clinically indicated date field is prohibited, this is implied
+no_recall	report	12	she reported she did not recall receiving the email before the default was implemented.
+warned_chief	report	12	the team confirmed the chief of staff was made aware by the associate chief of staff, informatics, on March 4, 2024, that, per the directive, no default should be set for the clinically indicated date.
+disregarded	report	13	The OIG concluded the medical facility director and the chief of staff intentionally disregarded both policy and direction from the VISN when the decision was made to proceed with implementing the default date.
+t_is_day_1	report	13	"T" in the T+28 days default refers to "today" or day 1; so, T+28 is the same as 1+28, which equals 29.
+april_1	report	14	a consult could be entered on April 1, and with the default, the clinically indicated date field would automatically populate to April 29
+restriction	report	14	Using a default date placed an artificial restriction on veterans' access to community care because it automatically fell outside VA's 20- and 28-day wait-time standards.
+reason	report	16	healthcare providers appeared to be assigning unnecessary urgency to their consults.
+nails	report	16	podiatry for routine nail trimmings with a clinically indicated date the same day the consult was requested
+belief	report	17	The chief of staff also reported to the review team that he thought the default of T+28 meant that the clinically indicated date would be within wait-time standards for specialty care because it would be 28 days from the file entry date.
+belief_wrong	report	17	Therefore, this assumption was incorrect.
+twenty_day	report	18	327 mental health consults, 124 extended care consults, and 85 primary care consults governed by the 20-day access standard had a clinically indicated date of 29 days
+not_told	report	19	While some providers took action to override the default date, the OIG review team determined the medical facility director and the chief of staff did not adequately inform all providers that this default date could be changed.
+costs	report	20	the facility requested a change to a default date on most consults to assist with community care costs.
+share	report	21	from 1.6 percent before March 7, 2024, to 28.7 percent from March 7 to April 11, 2024.
+points	report	21	found a 27-percentage-point increase for consults with a clinically indicated date of 29 days
+referrals	report	21	The OIG identified 8,517 consults that had a clinically indicated date of 29 days (or T+28) from March 7, 2024, through April 11, 2024-while the Omaha VA Medical Center identified 8,484 consults
+veterans	report	21	these consults represent 6,029 unique veterans potentially affected by the default date.
+other_way	report	21	the review team identified 2,096 who would have been eligible for community care because of drive time or other criteria.
+deliberate	report	21	The OIG acknowledges the difficulty in determining whether the 29 days was entered intentionally or because of the default.
+unknown	report	22	As a result, the effect on veteran care remains unknown.
+ordered_out	report	22	to remove the default on March 22, 2024
+hold_off	report	22	the chief of staff instructed informatics on March 22, 2024, to "hold off" on removing the default date while the facility "wrestles" with the VISN on the issue because the facility wants to update the consults only once.
+removed	report	22	Informatics employees confirmed that the default was removed on April 11, 2024, 19 days after the VISN group practice manager instructed the facility to remove it.
+policy_now	report	31	On November 22, 2024, VHA published an update to VHA Directive 1232, Consult Management. This update addresses prepopulating the clinically indicated date.
+region_agrees	report	32	I concur with the report findings and recommendations.
+harm_review	report	34	Total number of Veterans reviewed was 489 (Gastroenterology - 58, Urology - 86, Cardiology -94, and Mental Health - 251). No harm related to delay in care was identified.
+harm_groups	report	34	focused on the groups with an increase of a "date to be seen" by four days or greater.
+closed	status	report information	Closure Date November 25, 2025

@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Not "Pfizer paid no tax".** The loss is the U.S. part of taxable income, leaving out controlled foreign corporations. Foreign income was taxed in the United States too, at a lower rate and with credits. The report gives no total of the federal tax that Pfizer paid for 2019.
+- **No sum of tax saved.** The report speaks of billions. It prints no calculation.
+- **No broken law.** The report asks Congress to change the law. Pfizer's annual report for 2025 says that its tax years 2019 to 2022 are under audit by the Internal Revenue Service, and that the company is regularly audited.
+- **Not every sale.** The report says that all profit from U.S. sales went to foreign companies. The printed figures show where taxable income was reported, not which sale it came from.
+- **Not where Pfizer's patents were.** The report doesn't say. The passages on patents are about Merck's Keytruda and AbbVie's Humira.
+- **AbbVie's Bermuda company wasn't empty.** It needed no employees in Bermuda, but it had a branch in Puerto Rico that makes the drug. AbbVie calls the company effectively tax resident in Puerto Rico for these sales.
+- **"$0" is a rounding in words.** The report's heading says $0 of U.S. income. Its notes say a loss of $1.29 billion.
+- **"More than $20 billion" and "a majority".** The report calls the U.S. sales a majority of Pfizer's sales in the world. In the annual report for 2019 the United States had $23.852 billion of $51.750 billion, 46.1 percent, with all products. The report for 2020 leaves out businesses that Pfizer had since parted with and has $20.593 billion of $41.172 billion, half.
+- **Three years only.** 2018, 2019 and 2020. The report has no later tax return.
+- **Three companies aren't an industry.** Pfizer, Merck and AbbVie were asked by the same committee. They aren't a random sample.
+- **Taxes paid in different years** (`tables/3_income_tax_paid_in_the_united_states.tsv`) are in dollars of each year and have different definitions. They aren't a trend.
+- **AbbVie's table and Pfizer's figures** may not follow the same rules. AbbVie's leaves out the one-time tax on older foreign earnings, too.

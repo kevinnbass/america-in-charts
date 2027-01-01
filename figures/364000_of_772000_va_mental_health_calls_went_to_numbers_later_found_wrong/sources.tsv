@@ -1,0 +1,5 @@
+file	address	day_opened	sha256_of_the_official_file	what
+sources/report_table_1.tsv	https://vaoig.gov/sites/default/files/reports/2026-07/vaoig-25-03621-145_final.pdf	2027-01-01	7a3b5a9cf340ab05972d21fd4819056b27272d4af6797afeece166380b229e7b	VA Office of Inspector General, report 25-03621-145, July 23, 2026: table 1 on pages 8 and 9
+sources/report_passages.tsv	https://vaoig.gov/sites/default/files/reports/2026-07/vaoig-25-03621-145_final.pdf	2027-01-01	7a3b5a9cf340ab05972d21fd4819056b27272d4af6797afeece166380b229e7b	the same report: the passages used, word for word, with page; quotation marks set straight
+(no file)	https://vaoig.gov/reports/review/review-medical-facilities-management-specialty-care-calls	2027-01-01	361f876d703836adbe9fab8808668be5095aefd1b5e423fbb14655cfb79fcb8f	the page of the report: all five recommendations marked open
+(no file)	https://www.veteranscrisisline.net/	2027-01-01	064119997ef6b17b0991f58f2f5d027d24cbfe99c0163f1b3cef0b4e726c1283	the Veterans Crisis Line: how to reach it

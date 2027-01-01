@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **No rate for families.** CBP's rule was to offer the test on suspicion: after an interview, because of documents that looked false, or because of how an adult and a child behaved together. A supervisor had to approve. The report doesn't give the reason for each test. 45 of 314 says something about those cases alone.
+- **No number of false claims.** A negative test means no biological parent and child. It doesn't show why the adult said otherwise, and it names no crime.
+- **No other kinship.** The test was not used to check grandparents, uncles, aunts, siblings or guardians. A family unit, as the government defines it, can also be a child with a legal guardian.
+- **Tests, not children.** The report counts tests. It doesn't say how many different adults and children they were.
+- **No outcome.** The report doesn't say what followed the 45 tests. A confirmed negative could lead to a separation and a referral to ICE. Nothing here says how often it did.
+- **Refusals are missing.** CBP couldn't say how many adults were offered the test or how many refused it.
+- **People at each encounter.** The 2,666,367 are people recorded in family units, added up over four fiscal years. One person can be counted more than once. Fiscal 2021 began on October 1, 2020; the tests began on September 12, 2021.
+- **9 of 95 is for the audit period** and for the Southwest border. The report doesn't list the nine. It doesn't say in so many words that all 314 tests were run there.
+- **The counts come from CBP and its lab.** The inspectors didn't test families themselves, and no test was offered while they were on site. They didn't check the encounter counts for errors.
+- **The box is one box.** It was at one processing center. The lab contract had ended in May 2023; the report doesn't tie the handwriting to that or to anything else.
+- **Other tests existed before.** From June 2019 to September 2021, ICE ran 3,516 rapid tests on site, and 300 (8.5 percent) were negative. Cases were chosen differently, so the two shares can't be set side by side.
+- **It ends in 2024.** The report's last test was on August 19, 2024, in the Yuma sector in Arizona. Nothing here counts later tests.

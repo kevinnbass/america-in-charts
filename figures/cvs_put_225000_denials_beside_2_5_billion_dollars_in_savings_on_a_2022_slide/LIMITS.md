@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not "wrongly denied".** Neither report reviewed the 225,000 requests one by one. The slide counts denials, not mistakes.
+- **Not "denied by a computer".** The model of the test could only approve. CVS says that people issued the final denials.
+- **Requests, not patients,** and coverage, not treatment. The slide doesn't say who went without care, who paid and who got something else.
+- **Hospital and other inpatient care.** CVS's "Concurrent Review" holds decisions about admission and length of stay in facilities, and by the report's notes that takes in care after the hospital as well. The slide doesn't split the 225,000 by kind of facility.
+- **No period on the slide.** The presentation is of October 2022, the savings come from an analysis of 2021. The slide doesn't say in which months the requests were decided.
+- **All kinds of plans.** Commercial, Medicaid, Medicare and MMP (people with both). The $1.1 billion for Medicare Advantage in the report is the Senate staff's own sharing out, not CVS's number, and isn't used here.
+- **$11,000 is a division,** the average of a gross estimate. It isn't the price of any one stay, and the slide doesn't say who kept the money.
+- **The slide and the test are two papers.** One is of October 2022 and covers all plans, the other is of November 2019 and its numbers here are for Medicare Advantage. Neither explains the other.
+- **The test was on past requests.** Its net savings and net loss are modeled. CVS told the Senate staff that the models weren't used for decisions on facility admissions in the years of the report, 2019 to 2022.
+- **"Mistake" was measured against CVS's staff,** not against a doctor outside the company.
+- **June 2024 is one month,** skilled nursing in Medicare Advantage only. Decisions count by the day of the first decision.
+- **The 1,788 that nobody appealed.** The inspector general's report names three possibilities: a lower level of care, paying out of pocket, or going without. It doesn't say how many of each.
+- **The report of the Senate is by the majority staff** of the subcommittee. It isn't a court's finding, and it prints CVS's answers in short form.
+- **No cause and no trend.** CVS's share of nursing home requests denied was 18.8 percent in 2019, 19.0 in 2020, 18.0 in 2021 and 19.7 in 2022. The 13.5 percent of June 2024 is from another office with its own count, so the two don't belong on one line.

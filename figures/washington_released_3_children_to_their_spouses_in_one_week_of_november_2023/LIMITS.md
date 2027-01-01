@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **No rate and no trend.** One week in November 2023, chosen for a reason that the report doesn't give. It can't be multiplied into a month or a year, and it isn't shown to be typical or unusual.
+- **No ages of children.** The report gives one age, 40, and it belongs to a spouse. "Under 18" comes from the law's definition of an unaccompanied child.
+- **No word on who they were.** The report doesn't say whether the children were girls or boys, where the marriages took place, or whether a state would recognize them. "Spouses" is the report's word.
+- **No harm and no crime.** The report doesn't say that any of the three was hurt, forced or exploited, and nothing of the kind can be read into it.
+- **"May have been appropriately qualified" is a maybe.** The sentence follows the one on the three spouses and begins "Although these relatives". It can be read to take in the distant family members of the sentence before as well. It isn't a finding that the releases followed the policy, and it isn't a finding that they broke it.
+- **The four groups don't add up to the total.** The report names parents and guardians, unrelated or distant sponsors, and spouses. It doesn't say who took in the rest of the more than 2,400, and it doesn't say whether the three spouses are also inside the group of about 300.
+- **Rounded numbers.** "More than 2,400", "more than 1,000" and "approximately 300" are the report's own roundings. The bars are drawn at 2,400, 1,000 and 300.
+- **What the inspector general had.** The audit was about ICE. Its authors write that they didn't have access to the health department's records. They used release data that came from the health department and didn't assess the reliability of data from outside ICE's deportation branch.
+- **The word count is a word count.** That "spouse" isn't in the 2024 document shows that the rule doesn't single spouses out. It doesn't show what the office's handbooks say. The quoted definition of a close relative was written for letters that turn a sponsor down, and the office called it consistent with its existing policy.
+- **Nothing on today.** These sources don't say whether a child has been released to a spouse since, and they don't say that it has stopped.
+- **Years.** November 2023 is in fiscal year 2024. The report covers fiscal 2019 to 2023 for its main count, so this week is a separate piece of it.

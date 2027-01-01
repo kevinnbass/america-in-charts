@@ -1,0 +1,24 @@
+group	fiscal_year	what	value	page	place
+tests	2021	match	4	6	Figure 3
+tests	2021	no_match	8	6	Figure 3
+tests	2022	match	178	6	Figure 3
+tests	2022	no_match	29	6	Figure 3
+tests	2023	match	73	6	Figure 3
+tests	2023	no_match	8	6	Figure 3
+tests	2024	match	14	6	Figure 3
+tests	2024	no_match	0	6	Figure 3
+people	2021	in_family_units	479728	5	Figure 2
+people	2022	in_family_units	560646	5	Figure 2
+people	2023	in_family_units	821537	5	Figure 2
+people	2024	in_family_units	804456	5	Figure 2
+places	2021-2024	with_tests	9	6	text
+places	2021-2024	all	95	6	text
+tucson	2024	in_family_units	172355	6	text
+tucson	2024	tests	0	6	text
+printed	2021-2024	tests	314	5	text
+printed	2021-2024	no_match	45	5	text
+files	after May 2023	people_tested	14	9	text
+files	after May 2023	forms_that_mention_the_test	4	9	text
+files	after May 2023	forms_with_a_result	0	9	text
+ice	June 2019 to September 2021	tests	3516	3	text
+ice	June 2019 to September 2021	no_match	300	3	text

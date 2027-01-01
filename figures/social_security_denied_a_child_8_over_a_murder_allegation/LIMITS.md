@@ -1,0 +1,15 @@
+# What this can't carry
+- **One child, one page.** The case is an example on page 4 of an audit. The report gives no name, sex, place, year of the death or day of the denial, and it doesn't say who made the allegations.
+- **It says nothing about the death itself.** The report doesn't say how the mother died or who was responsible.
+- **"No evidence" means none in Social Security's system.** That is what the auditors went through.
+- **The policy can be overcome.** Staff should assume that a child under 11 was not involved "absent evidence to the contrary".
+- **The editions of the manual are later than the claim.** The claim was filed in August 2021. The two manual pages are dated August 4 and August 11, 2023. The report uses the first one for this claim and doesn't quote an older edition. It doesn't mention the second one.
+- **The federal rule is about being found guilty.** The report doesn't mention a conviction or a court's finding for this child, and it says that the claim should have been allowed.
+- **About $94,000** is the auditors' projection from August 2021 through July 2031, the month before the child turns 18. Part of it lies in the future. The report doesn't say in which year's dollars it is or give the yearly amounts, so it can't be put into dollars of one year here.
+- **What happened to this child later** is in none of the reports. That the review is off the list of open recommendations is not proof of a payment.
+- **The 100 claims** are a random sample of the claims not approved as of July 26, 2023. Claims that were denied first and approved by then are in the other group.
+- **The 38 open claims are neither right nor wrong.** They should not be added to the 12.
+- **Denials can include other endings.** The agency uses the same codes for some withdrawals, and the auditors kept those in.
+- **The estimate of 24,555** adds two different things: 9,051 from claims that the auditors judged themselves, and 15,504 from claims that succeeded later. The auditors didn't check if those later approvals were correct. The report prints limits for each of the two, not for the sum.
+- **The money estimate of $92.2 million is not used here.** It rests on six underpaid claims worth $120,966 together, and this one child's $94,000 is about 78 percent of that.
+- **The years.** The claims were filed from January 2019 through July 2023, under two presidents. The report names no government as the cause.

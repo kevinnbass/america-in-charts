@@ -1,0 +1,22 @@
+key	source	page	exact_words
+CASE_CLAIM	REPORT	8	In January 2018, VBA received a veteran’s claim for increased compensation based on unemployability.
+CASE_LETTER	REPORT	8	On March 12, 2018, a package was created to send a required follow-up letter to one of the veteran’s former employers requesting evidence to help support the claim.
+CASE_UNSENT	REPORT	8	The employer’s name and address were added to the package, but the package was never sent.
+CASE_DENIED	REPORT	8	On March 29, 2018, the veteran’s claim was prematurely denied since there was no evidence the follow-up letter was sent to the veteran’s employer.
+NOT_DETERMINED	REPORT	8	However, the OIG team could not determine what would have happened in these cases if the letters had been sent.
+NO_EFFECT	REPORT	8	These unsent packages did not affect veterans’ benefits.
+SPOUSE_LETTER	REPORT	8	On April 11, 2022, a package was created to send her a notification letter that the claim was denied, and the claim was closed in the electronic system.
+SPOUSE_UNAWARE	REPORT	9	As a result, the claim was closed prematurely, and the surviving spouse may not be aware that a decision was made, the reasons for the decision, or her rights if she disagreed with the decision.
+CLICK	REPORT	3	Importantly, employees must click a unique “send package” button for each distribution.
+CREATED	REPORT	3	From January 2018 through October 2022, over 37 million packages were created using the application.
+NO_OFFICE	REPORT	4	The deputy under secretary for automated benefits delivery confirmed that no office had been charged with monitoring these unsent packages.
+NOT_EXPECTED	REPORT	4	This occurred because VBA leaders said they did not anticipate that employees would fail to send packages.
+PRINT_CONTROL	REPORT	5	Although VBA devised a control to identify packages that fail to print after employees click “send” in Package Manager, VBA did not develop similar controls for new and draft packages that employees had not sent.
+BANNER	REPORT	6	The assistant director stated that this banner appeared only in certain circumstances and did not require employees to send unsent packages before completing a claims-processing action.
+MAILED_BY_HAND	REPORT	7	The OIG cannot prove that a letter was not sent because a VBA employee could have locally printed and mailed it outside the Centralized Benefits Communication Management Program without documenting doing so.
+POPULATION	REPORT	13	The review population included 470,359 new packages and 1,635,399 draft packages that were created from January 2018 through October 2022 and were still in new state or draft status on November 10, 2022.
+WEEKLY	REPORT	17	On June 3, 2024, the Office of Field Operations (OFO) established a weekly tasker requiring all VA regional offices (RO) to review and take appropriate action based on the Tableau report for the prior week (see Attachment B).
+DELETED_FORMS	REPORT	17	On January 4, 2024, closed ticket that deleted 235,277 Draft Freedom of Information Act / Privacy Act (FOIA/PA) auto-generated letters (see Attachment G).
+RECOMMENDATION_1	STATUS	report page	Implement and periodically monitor the effectiveness of a plan to provide oversight for unsent packages in the Package Manager application.
+RECOMMENDATION_2	STATUS	report page	Implement a plan to address existing unsent packages in the Package Manager application.
+CLOSURE	STATUS	report page	Closure Date: 1/12/2026

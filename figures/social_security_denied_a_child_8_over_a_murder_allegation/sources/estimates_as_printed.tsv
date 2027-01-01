@@ -1,0 +1,4 @@
+table	what	sample	point_estimate	lower_limit_90_percent	upper_limit_90_percent
+C-2	claims denied, then allowed after an appeal or a new claim	72	15504	13717	17074
+C-4	claims denied that should have been approved	12	9051	7488	10613
+C-4	of these, claims with a payment error	6	4525	3744	5307

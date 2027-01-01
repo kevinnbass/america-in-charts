@@ -1,0 +1,29 @@
+key	source	place	exact_words
+two_years	objectives	p. 40	taxpayers have two years from the date the IRS mails the notice of claim disallowance to file a refund suit or receive payment
+clock	objectives	p. 40	Although taxpayers may request reconsideration or pursue an administrative appeal, these actions do not stop the clock.
+lost	objectives	p. 40	they permanently lose the ability to receive their refund even if the claim is valid
+notices	objectives	p. 40, note 1	In fiscal year (FY) 2025, the IRS issued about 637,000 notices of claim disallowance to taxpayers.
+days	objectives	p. 40, note 2	In FY 2025, the average time from a taxpayer's request for an Appeals review to resolve a case was 337 days
+days_period	objectives	p. 40, note 2	Appeals provided data from October 1, 2024, through August 31, 2025.
+days_scope	objectives	p. 40, note 2	These statistics are for non-docketed cases only.
+reminders	objectives	p. 41	the new procedures are only for ERC cases
+all_cases	blog	Why This Matters	the average time from the initial taxpayer request for an appeal to resolution of all cases - not just ERC cases - including both IRS Compliance and Appeals review, was 337 days
+letters	annual	p. 13	In an informal review of 100 notices issued in the first ten months of FY 2025, TAS found that 30 (30%) were missing information on appeal rights, judicial review, Form 907, Agreement to Extend the Time to Bring Suit, or some combination of these items.
+sample	annual	p. 13, note 49	TAS examined a random sample of 100 cases where taxpayers received a 105C letter between October 1, 2024, and July 31, 2025
+rejected	annual	p. 15	The IRS already rejected 316 taxpayer ERC protests because the two-year deadline expired.
+warn	annual	p. 16	requiring Revenue Agents and Appeals Officers to alert taxpayers six months before the deadline that the statute expiration is imminent and explain how to request an extension
+answer	answers	answer to recommendation 1-7	Taxpayers may independently monitor this statutory deadline or consult with authorized representatives.
+answer_why	answers	answer to recommendation 1-7	Taxpayers already receive formal notice of claim disallowance, which clearly establishes the start of the IRC § 6532 two-year period and explains their rights, including the timeframe to file suit.
+favorable	letter	Two-year timeline	If you don't file suit within the two-year period or sign an agreement with the us extending the two-year period to file suit, you will lose your ability to receive a refund, even if Appeals has already made a favorable decision about your claim.
+signed	letter	How to Extend the Two-Year Period	The extension is not valid until the IRS signs it.
+form_appeal	form	p. 1, Important	Requesting an appeal does not extend the two-year period.
+form_sign	form	p. 1, Important	This agreement will not be effective until an authorized IRS employee signs this form on behalf of the Commissioner of Internal Revenue.
+form_suit	form	p. 1, Important	To protect your interests, you may need to bring suit before this agreement is signed.
+form_end	form	p. 1, Important	If the two-year period expires without an agreement, you lose your right to bring a refund suit, and the IRS cannot issue a refund.
+law_clock	law_suit	(a)(4)	Any consideration, reconsideration, or action by the Secretary with respect to such claim following the mailing of a notice by certified mail or registered mail of disallowance shall not operate to extend the period within which suit may be begun.
+law_bar	law_refund	(a)(2)	In the case of a claim filed within the proper time and disallowed by the Secretary, if the credit or refund was made after the expiration of the period of limitation for filing suit, unless within such period suit was begun by the taxpayer.
+visits	audit	p. 3	We made 91 unannounced site visits to 82 TACs nationwide
+not_helped	audit	p. 3	During 30 of the 91 visits (33 percent), we received incomplete or inaccurate responses to our questions or did not receive assistance at all.
+no_projection	audit	p. 3, note 6	a nonprobability sample, the results of which cannot be used to project to the population
+wrong	audit	p. 5	We did not receive the correct answers to our tax law questions during 28 of 61 (46 percent) visits where we received full assistance.
+software	audit	p. 6	In December 2025, the IRS developed and deployed an enhancement to the TAC appointment scheduling system to remind employees to use ITLA to resolve in-scope tax law inquiries.

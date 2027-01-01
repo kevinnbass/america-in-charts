@@ -1,0 +1,4 @@
+group	claims	sample	wrong_in_the_sample	estimated_wrong	lower_limit_90_percent	upper_limit_90_percent
+denied first, approved by July 2023	21533	100	72	15504	13717	17074
+not approved as of July 2023	75424	100	12	9051	7488	10613
+both	96957	200	84	24555	not printed	not printed

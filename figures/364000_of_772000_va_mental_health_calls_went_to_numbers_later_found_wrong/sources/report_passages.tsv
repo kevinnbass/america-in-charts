@@ -1,0 +1,18 @@
+page	key	words_of_the_report
+8	tested	Of the 219 numbers tested, 78 (36 percent) were inaccurate (with 73 of the 78 inaccurate numbers coming from higher-complaint facilities).
+8	groups	(171 from the 11 higher-complaint-facilities and 48 from the four lower-complaint facilities)
+8	what_happened	When calling the inaccurate numbers, the team either reached a different clinic, was automatically disconnected, or received an automated message stating the number was not in service. Veterans calling these numbers or operators transferring calls to these numbers could experience the same issue, preventing seamless access to the specialty care clinics.
+9	when_tested	Source: VA OIG testing of specialty care clinic phone numbers in November and December 2025 and analysis of Cisco Finesse call data from August 2024 through July 2025. Note: Numbers in the table are rounded.
+23	when_tested_appendix	the team called 219 numbers for the reviewed specialty care services in October and November 2025 to test their accuracy.
+10	directories	Of the 78 inaccurate numbers the OIG team identified from its sample of facilities, 67 were listed only on facility operators' internal directories.
+10	websites	Another nine of the incorrect numbers were listed only on facility websites, and two were listed on both directories and websites.
+10	no_policy	The OIG team learned that VHA has no national policy requiring routine reviews or updates of its facility directories.
+11	corrected	The OIG team provided the 15 facilities reviewed with the 78 incorrect numbers, and the facilities indicated they would be corrected. As of April 2026, 11 of these facilities reported 43 of the numbers were corrected
+20	certainty	Five facilities had much higher complaint ratios, so were automatically included in the sample
+25	data	the team could not validate the limited call data from TeleMate and Avaya because facilities were not collecting this information.
+25	data_judged	concluded that the Cisco Finesse, patient advocate, TeleMate, and Avaya data were sufficient and reliable to support the review's objective and conclusions.
+14	untracked	Mental health 125,000 772,000 16%
+19	target	All recommendations are targeted for completion in May 2027.
+19	agreed	In June 2026, the under secretary for health concurred with recommendations 1 and 2 and concurred in principle with recommendations 3 through 5.
+18	recommendation_1	Create a process for facilities to regularly update and verify specialty care clinics' phone numbers listed in internal facility directories and on websites.
+27	answer_1	VHA will begin this work by conducting an enterprise-wide information refresh to collect accurate specialty care contact information from all facilities.

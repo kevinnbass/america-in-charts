@@ -1,0 +1,5 @@
+final_disposition	estimate	margin_of_error	lower_limit	upper_limit	sample_count	sample_size
+No evidence of letter being sent to any recipients	375,027	160,142	214,885	535,169	19	96
+Evidence of letter being sent to at least one but not all recipients	425,684	153,558	272,126	579,242	18	96
+No evidence of letter being sent to at least one recipient	800,711	204,262	596,449	1,004,972	37	96
+Evidence of letter being sent to all recipients or not intended to be sent, or package deleted and unavailable for review	1,305,047	204,262	1,100,786	1,509,309	59	96

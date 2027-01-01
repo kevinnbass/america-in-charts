@@ -1,0 +1,5 @@
+key	file_here	address	opened	sha256_of_the_official_file	what
+ig2026	passages.tsv; inspector_general_2026_page_05.png, _17.png, _20.png	https://www.oig.dhs.gov/sites/default/files/assets/2026-04/OIG-26-04-Apr26.pdf	2027-01-01	ca7b40b5f3826ab4240b485b5e6572d0ced92cc09410ad1b56b0c5df27f5a8bf	Inspector General, OIG-26-04, April 22, 2026, 25 pages
+ig2023	passages.tsv; inspector_general_2023_page_18.png, _19.png	https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-20-Mar23.pdf	2027-01-01	9b96d0037def2ea99805098cbb752950b16751ae787059aa14c5ea09605e580f	Inspector General, OIG-23-20, March 28, 2023
+guidance	passages.tsv	https://www.efsp.unitedway.org/efsp/website/websiteContents/PDFs/Fiscal%20Year%202023%20Humanitarian%20Relief%20Funding%20Guidance.pdf	2027-01-01	6488e281b096437b52876c42da649cbbb5deb4505d9a8a20d3566b3c3f859639	National board, guidance for the $350 million round, March 2023, page 26
+hearing	passages.tsv	https://www.govinfo.gov/content/pkg/CHRG-118hhrg53614/html/CHRG-118hhrg53614.htm	2027-01-01	1b6218636899fba13c69dabc776ba877c9a866c6f1f48cfab62b34f675dd1ff7	House hearing of May 17, 2023, FEMA's written answers, answer to 2.a to 2.f

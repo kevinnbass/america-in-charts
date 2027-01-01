@@ -1,0 +1,4 @@
+payments_fema_tested	number	tested_billion_dollars	found_proper_billion_dollars	percent_proper
+36 payments, fiscal years 2021 and 2022	36	6.854	6.786	99.0
+6 payments, fiscal year 2023	6	0.241	0.241	100.0
+together	42	7.095	7.027	99.0

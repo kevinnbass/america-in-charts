@@ -1,0 +1,32 @@
+key	source_key	page	exact_words
+chair	ig2026	2	FEMA’s Individual Assistance Division Director served as the National Board Chair.
+monitor	ig2026	2	in its role as grantor of EFSP-H funds, FEMA was responsible for monitoring the grants
+purpose	ig2026	1	The grant funds were awarded to provide food, shelter, basic medical care, transportation, and other supportive services
+receivers	ig2026	1	state and local governments and nonprofit organizations (non-Federal entities) assisting aliens encountered and released by the Department of Homeland Security
+award_efsp_2023	ig2026	3	2023 EFSP-H $425.0 Million
+award_ssp_2023	ig2026	3	2023 SSP $363.8 Million
+award_ssp_2024	ig2026	3	2024 SSP $640.9 Million
+paid_out	ig2026	3	the National Board had already disbursed all FY 2023 program funding, and the related subaward spending period ended on December 31, 2024
+closed	ig2026	4	The second recommendation was closed, and the first recommendation remains open.
+not_carried_out	ig2026	4	we found they did not implement the guidance to provide appropriate oversight of EFSP-H expenditures
+zero	ig2026	5	Despite issuing a policy to provide more oversight on how funds were spent, FEMA and the Board did not enforce the new requirement and did not collect any quarterly reports.
+why	ig2026	5	This occurred because FEMA did not ensure the National Board established and implemented a system to collect the quarterly reports.
+review_end	ig2026	5	completes its review, reconciliation, and grant closeout process for EFSP-H subawards, scheduled for completion by September 30, 2026
+cannot_verify	ig2026	5	As a result, FEMA and the National Board cannot verify that $425 million in EFSP-H funding was used for allowable costs.
+own_word	ig2026	7	FEMA and the National Board relied solely on self-certifications from non-Federal entities and did not perform verification to ensure costs were not claimed under both the EFSP-H and SSP programs.
+overlap	ig2026	8	overlapped with the periods of performance for SSP grant awards by up to 22 months
+agreed	ig2026	9	FEMA concurred with all five recommendations, which we consider open and resolved.
+control	ig2026	6	FEMA did not have unilateral authority over the National Board
+final_reports	ig2026	17	After spending periods are closed, final reports and detailed spreadsheets are due to United Way Worldwide, and the review and reconciliation process begins.
+target	ig2026	17	Estimated completion date: December 31, 2026.
+questioned_efsp	ig2026	20	EFSP-H $425 M $0 $425 M
+questioned_ssp	ig2026	20	SSP $16.5 M $0 $16.5 M
+earlier_sample	ig2023	4	The 18 LROs reported using $35.3 million of those funds, of which we reviewed $12.9 million.
+earlier_questioned	ig2023	4	We questioned $7.4 million in humanitarian relief fund spending by LROs because, after several attempts, we were unable to obtain the required supporting documentation.
+earlier_fema	ig2023	9	the EFSP Board determined that the approximately $7.3 million in labor costs we questioned as unsupported was expended in accordance with the terms of the contract
+promise	ig2023	18	This new requirement assists in providing more oversight and more current updates on how funds are being spent, thus reducing risk and increasing transparency.
+ask_close	ig2023	19	We request this recommendation be considered implemented and closed.
+votes	ig2023	18	FEMA is one of seven votes on the EFSP National Board
+rule	guidance	26	Fiscal Agents must report their expenditures quarterly and their long-distance travel data monthly through the EFSP website.
+cr	hearing	answer 2	This is in addition to $75 million used for the EFSP-H during the December 2022 Continuing Resolution.
+annual	hearing	answer 2	DHS directed that $350 million of the $800 million be transferred to FEMA for the EFSP-H.

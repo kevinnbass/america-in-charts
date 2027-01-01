@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Nothing after September 30, 2024.** The report came out on September 29, 2026, but it covers fiscal 2021 to 2024 only.
+- **No blame on one government by the totals.** Fiscal 2021 began in October 2020 and lies under two administrations. The report doesn't split that year. The memo of September 30, 2021 came on the last day of fiscal 2021.
+- **Leads, not a count of people.** The report doesn't say how often one person appears in more than one lead. Customs and Border Protection counted 1,959,753 suspected overstays still in the country in the same four years (the report's figure 1, added up), by air and sea only. The report doesn't explain the distance to 3,145,375.
+- **Suspected, not proven.** The leads are suspicions that ICE then checks. Some people have left, extended their stay or changed their status.
+- **"Overstay" is wider than staying too long.** ICE also counts people who broke the terms of their entry, for example by working without permission or leaving school. Visitors under the Visa Waiver Program have no visa.
+- **Eight arrests is a narrow count.** It holds arrests from the 496 investigations. Cases can take years. Another 263 arrests came from lead investigations opened in earlier years, 196 of them in fiscal 2021. The sum of 271 is ours, from tables 4 and 6, and so is 16,641, from tables 6 and 8.
+- **The 271 and the 3,145,375 don't belong in one percentage.** Part of those arrests goes back to leads from before fiscal 2021.
+- **Priority 1 means a potential threat.** The report says what such a person "may be". It doesn't say how many of the 1,769 were on a watchlist.
+- **Not investigated isn't the same as ignored.** The report gives no fate for each of the other 1,685 top leads. It names bad addresses, few resources and the narrowed priorities.
+- **Arrests aren't deportations.** Detention and removal were outside the audit.
+- **The auditors checked the data** for completeness on all 21,885 viable leads. They checked accuracy on a sample of case files picked by judgment. The report doesn't give the size of that sample.

@@ -1,0 +1,11 @@
+place	school	field	kind_of_school	parents_median_loan	graduates_with_a_parent_loan	median_first_year_pay	graduates_at_work	loan_divided_by_pay	median_pay_seven_years_out_earlier_graduates
+1	School of Visual Arts	Graphic Communications	Private, for-profit	123495	49	18327	107	6.74	37507
+2	Ringling College of Art and Design	Fine and Studio Arts	Private, nonprofit	126806	37	21297	60	5.95	PS
+3	School of Visual Arts	Design and Applied Arts	Private, for-profit	120079	50	22072	154	5.44	60985
+4	American Musical and Dramatic Academy	Dance	Private, nonprofit	126445	PS	24730	55	5.11	PS
+5	American Musical and Dramatic Academy	Drama/Theatre Arts and Stagecraft	Private, nonprofit	131007	238	26244	307	4.99	34728
+6	New York Film Academy	Drama/Theatre Arts and Stagecraft	Private, for-profit	106927	50	22030	76	4.85	32721
+7	Academy of Art University	Design and Applied Arts	Private, for-profit	122494	28	25475	51	4.81	69822
+8	Manhattan School of Music	Music	Private, nonprofit	80000	43	16652	27	4.80	48595
+9	Savannah College of Art and Design	Graphic Communications	Private, nonprofit	115225	229	25130	444	4.59	55803
+10	Manhattan School of Music	Drama/Theatre Arts and Stagecraft	Private, nonprofit	142690	22	31407	32	4.54	PS

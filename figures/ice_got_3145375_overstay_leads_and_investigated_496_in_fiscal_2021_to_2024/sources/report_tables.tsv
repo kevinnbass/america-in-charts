@@ -1,0 +1,34 @@
+table	pdf_page	row	fy2021	fy2022	fy2023	fy2024	total
+2	9	Priority 1	545	409	610	205	1769
+2	9	Priority 2	675	917	883	943	3418
+2	9	Priority 3	7469	8476	10968	11731	38644
+2	9	Priority 4	1542	1651	2055	2569	7817
+2	9	Priority 5	2260	2474	3264	3839	11837
+2	9	Priority 6	2189	1776	2714	2417	9096
+2	9	Priority 7	1169	1861	2259	3120	8409
+2	9	Priority 8	1541	1740	2017	2680	7978
+2	9	Priority 9	3258	3191	3906	4726	15081
+2	9	Total 1-9 Priority	20648	22495	28676	32230	104049
+2	9	Non-Priority 10 Holds	61578	44496	48867	49197	204138
+2	9	Non-Priority 10	507068	724732	820159	785229	2837188
+2	9	Total Non-Priority 10	568646	769228	869026	834426	3041326
+2	9	Total	589294	791723	897702	866656	3145375
+3	9	HSI Overstay Leads	20648	410	615	207	21880
+3	9	ERO Overstay Leads	0	5	0	0	5
+3	9	Total	20648	415	615	207	21885
+4	10	Overstay Leads	20648	415	615	207	21885
+4	10	HSI Leads Investigated	414	24	40	13	491
+4	10	ERO Leads Investigated	0	5	0	0	5
+4	10	Total ICE Leads Investigated	414	29	40	13	496
+4	10	Arrests from Investigations	4	0	2	2	8
+5	10	Priority 1 Overstay Leads	545	409	610	205	1769
+5	10	Priority 1 Investigations	15	23	35	11	84
+5	10	Arrests from Priority 1 Investigations	0	0	1	1	2
+6	11	Arrests from Overstay Leads Initiated in Prior Years	196	8	29	30	263
+6	11	Arrests from HSI Investigations (Other Than Overstay Leads)	60	15	47	61	183
+6	11	Total	256	23	76	91	446
+7	12	Non-Priority 10 Leads from HSI	507068	724732	820159	785229	2837188
+7	12	Non-Priority 10 Leads Deemed a Public Safety Threat	0	5	0	0	5
+7	12	Investigations Conducted	0	5	0	0	5
+7	12	Arrests from Investigations	0	0	1	1	2
+8	14	Arrests from Enforcement Program Operations (Other Than from Overstay Leads)	3110	2565	5338	5445	16458

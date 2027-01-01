@@ -1,0 +1,22 @@
+key	report	printed_page	who_speaks	exact_words
+sheet	oig_25_13	6	inspectors	For example, the first cost estimate totaling approximately $1.1 billion for this project was supported by one sheet of paper with no itemized costs and was not prepared by a licensed Professional Engineer or cost-estimating professional.
+little_data	oig_25_13	6	inspectors	Due to the unprecedented nature of the COVID-19 pandemic, FEMA initially had limited historical data to reference.
+later_estimates	oig_25_13	6	inspectors	Cost estimates for subsequent obligations did not contain sufficient information to validate actual costs incurred from the previous obligations for the project.
+who_made_it	oig_25_13	6	inspectors	FEMA officials stated that they relied on the subrecipient to develop the cost estimates.
+policy_unit_costs	oig_25_13	4	FEMA's policy of April 2018, as the inspectors give it	is based on the unit costs for each component of the scope of work and not on a lump sum amount
+policy_professional	oig_25_13	4	FEMA's policy of April 2018, as the inspectors give it	is prepared by a licensed Professional Engineer or other estimating professional, such as a licensed architect or certified professional estimator who certifies that the estimate was prepared in accordance with industry standards
+not_validated	oig_25_13	5	inspectors	The over-obligation of funds occurred because FEMA did not validate cost estimates or determine cost reasonableness before obligating funds for the medical staffing grant.
+project	oig_25_13	3	inspectors	In September 2020, FEMA awarded an emergency protective measures project for the same state, totaling approximately $853 million, to initially address medical staffing shortages at 236 healthcare facilities statewide.
+too_much	oig_25_13	3	inspectors	As of April 2023, FEMA obligated at least $1.5 billion more than actual expenditures to one state's COVID-19 emergency protective measures grant.
+fund_low	oig_25_13	6	inspectors	Citing the low balance of the Disaster Relief Fund, in August 2023, FEMA prioritized response and immediate recovery efforts while concurrently pausing new obligations that were not essential for lifesaving or sustaining activities.
+drawn	oig_25_13	7	inspectors	As of April 2024, FEMA has not determined the cost allowability of approximately $8.1 billion drawn down by the state for the same medical staffing grant discussed above.
+zero_percent	oig_25_13	7	inspectors	FEMA had a zero percent completion rate on VAYGo reviews for completeness and compliance of drawdowns that began almost 3 years previously.
+questioned_by_fema	oig_25_13	7	inspectors	From the documentation already provided by the state in March 2024, FEMA had questioned $255 million of the $1.3 billion.
+received	oig_25_13	2	inspectors	recipients and subrecipients of the Federal Emergency Management Agency's (FEMA) COVID-19 emergency protective measures grants we reviewed received Federal funds as intended
+not_verified	oig_25_13	10	inspectors	However, we have not verified or performed analysis on any subsequent testing FEMA completed after our close of fieldwork on March 31, 2024.
+fema_in_line	oig_25_13	18	FEMA's answer, September 20, 2024	Actual expenditures during the height of pandemic averaged over $430 million per month, which was in line with the original estimates.
+fema_99	oig_25_13	19	FEMA's answer, September 20, 2024	Based on its testing of 36 disbursements for FYs 2021 and 2022, totaling $6.854 billion, FEMA validated $6.786 billion, or 99 percent of assessed disbursement dollar value as proper.
+fema_100	oig_25_13	22	FEMA's answer, September 20, 2024	In addition, FEMA completed testing of the six FY 2023 sampled transactions totaling $241 million with 100 percent validation which will be reported to DHS in FY 2025.
+audit_advice	oig_26_11	22	inspectors	We recommend the FEMA Administrator conduct an incurred cost audit of all expenditures for the state medical staffing project worksheet and disallow and recover any ineligible costs identified.
+audit_status	oig_26_11	22	inspectors, status of April 2026	Open and Unresolved
+status_date	oig_26_11	11	inspectors, note 18	The data depicted in these tables reflect the status as of April 2026

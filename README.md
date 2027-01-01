@@ -522,6 +522,86 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### The VA packed the letter, never sent it, then denied the veteran
+
+![Two sentences of the report with 17 days between them: the package was never sent; the veteran's claim was prematurely denied](figures/va_letter_never_sent_veteran_denied_17_days_later_801000_packages/CARD.png)
+
+In March 2018 the Department of Veterans Affairs packed a required letter to a veteran's former employer, never sent it and denied the claim 17 days later; of the 2,105,758 letter packages of January 2018 to October 2022 still marked new or draft on November 10, 2022, its inspector general estimates that about 801,000 had no evidence of going to everyone they were meant for. What speaks against a big reading: about 1.3 million of those packages were sent another way, not needed or deleted, the 801,000 is an estimate from a sample of 96 (90% range 596,449 to 1,004,972), a letter mailed by hand without a record would count as missing, and the report couldn't determine what the unsent letter would have changed.
+
+Folder: [figures/va_letter_never_sent_veteran_denied_17_days_later_801000_packages/](figures/va_letter_never_sent_veteran_denied_17_days_later_801000_packages/) · [LIMITS](figures/va_letter_never_sent_veteran_denied_17_days_later_801000_packages/LIMITS.md)
+
+#### The limit was 28 days. Omaha's VA filled in day 29.
+
+![The limit was 28 days, Omaha's VA filled in day 29. A sentence of the inspector general with the words "an artificial restriction on veterans' access to community care" marked, and the number 6,029](figures/omaha_va_filled_in_day_29_on_referrals_the_limit_was_28/CARD.png)
+
+From March 7 to April 11, 2024, the computer at the Omaha VA Medical Center filled in day 29 as the requested date on referrals, one day past the 28-day limit that gives a veteran the choice of an outside specialist; the share of referrals with day 29 went from 1.6 to 28.7 percent, 8,517 referrals for 6,029 veterans. What speaks against a big reading: 2,096 of these veterans could go outside for another reason, doctors could overwrite the date, the report counts no refusals, and the hospital's own review of 489 patients found no harm from delay.
+
+Folder: [figures/omaha_va_filled_in_day_29_on_referrals_the_limit_was_28/](figures/omaha_va_filled_in_day_29_on_referrals_the_limit_was_28/) · [LIMITS](figures/omaha_va_filled_in_day_29_on_referrals_the_limit_was_28/LIMITS.md)
+
+#### About 300 VA disability decisions signed with no document opened, January to June 2024
+
+![About 300 disability decisions signed with no document opened, with the sentence of the inspector general's report](figures/va_reviewer_signed_about_300_decisions_no_document_opened_2024/CARD.png)
+
+From January to June 2024, one senior reviewer in the VA's Philadelphia office signed off on 15,599 disability decisions, about 300 of them with no document opened in the veteran's file, and 27 of 32 decisions drawn at random had at least one mistake. What speaks against a big reading: this is one reviewer in one office, other staff had decided the claims before, some mistakes were only paperwork, and the report doesn't say how many of the about 300 were wrong.
+
+Folder: [figures/va_reviewer_signed_about_300_decisions_no_document_opened_2024/](figures/va_reviewer_signed_about_300_decisions_no_document_opened_2024/) · [LIMITS](figures/va_reviewer_signed_about_300_decisions_no_document_opened_2024/LIMITS.md)
+
+#### About 364,000 calls to VA mental health clinics went to numbers later found wrong
+
+![Share of veterans' calls to six kinds of VA clinics that went to numbers later found wrong: mental health 47 percent, radiology 16, optometry 13, audiology 9, podiatry 3, dental 2](figures/364000_of_772000_va_mental_health_calls_went_to_numbers_later_found_wrong/CARD.png)
+
+At 15 VA medical centers, about 364,000 of 772,000 calls by veterans to mental health clinics from August 2024 through July 2025 (47%) went to phone numbers that the VA's inspector general found wrong in late 2025. What speaks against a big reading: these are calls, not people, the numbers were tested after that year, 11 of the 15 centers were in the group with more complaints, so it is no national rate, and the Veterans Crisis Line is not in the count.
+
+Folder: [figures/364000_of_772000_va_mental_health_calls_went_to_numbers_later_found_wrong/](figures/364000_of_772000_va_mental_health_calls_went_to_numbers_later_found_wrong/) · [LIMITS](figures/364000_of_772000_va_mental_health_calls_went_to_numbers_later_found_wrong/LIMITS.md)
+
+#### CVS counted 225,000 coverage denials as $2.5 billion in savings
+
+![CVS's slide of October 2022 with two cells marked: Denied Volume 225K, 15%, and Medical Cost Savings $2.5B](figures/cvs_put_225000_denials_beside_2_5_billion_dollars_in_savings_on_a_2022_slide/CARD.png)
+
+A CVS slide of October 2022 shows 225,000 denied requests for hospital and other inpatient care, 15 percent of about 1.5 million, beside $2.5 billion in "Medical Cost Savings", and in June 2024 CVS reversed 375 of 382 appealed nursing home denials. What speaks against a big reading: CVS approved 85 percent of those requests, the savings are its gross estimate for all kinds of plans, the slide doesn't say how many denials were appealed, and neither report shows how many were wrong.
+
+Folder: [figures/cvs_put_225000_denials_beside_2_5_billion_dollars_in_savings_on_a_2022_slide/](figures/cvs_put_225000_denials_beside_2_5_billion_dollars_in_savings_on_a_2022_slide/) · [LIMITS](figures/cvs_put_225000_denials_beside_2_5_billion_dollars_in_savings_on_a_2022_slide/LIMITS.md)
+
+#### Pfizer, 2019: more than $20 billion of drugs sold in the United States, and a U.S. taxable loss of $1.29 billion
+
+![Pfizer, tax year 2019: more than $20 billion of drugs sold in the United States, a U.S. taxable loss of $1.29 billion, $21.28 billion of income of its foreign companies](figures/pfizer_sold_20_billion_of_drugs_here_in_2019_and_showed_a_us_tax_loss_of_1_29_billion/CARD.png)
+
+In 2019 Pfizer sold more than $20 billion of prescription drugs in the United States, and its tax return showed a U.S. loss of $1.29 billion, leaving out $21.28 billion of income of its foreign companies, says a March 2025 report by the Democratic staff of the Senate Finance Committee. What speaks against a big reading: sales aren't profit, the foreign income was taxed in the United States too, at a lower rate, the report names no broken law, and Pfizer paid $2.729 billion in U.S. federal income tax in 2025.
+
+Folder: [figures/pfizer_sold_20_billion_of_drugs_here_in_2019_and_showed_a_us_tax_loss_of_1_29_billion/](figures/pfizer_sold_20_billion_of_drugs_here_in_2019_and_showed_a_us_tax_loss_of_1_29_billion/) · [LIMITS](figures/pfizer_sold_20_billion_of_drugs_here_in_2019_and_showed_a_us_tax_loss_of_1_29_billion/LIMITS.md)
+
+#### FEMA took a $1.1 billion COVID estimate backed by one sheet of paper
+
+![The inspectors' sentence on the first cost estimate, with the words "one sheet of paper with no itemized costs" marked; FEMA's policy, which wanted unit costs and not a lump sum; $853 million first set aside on September 29, 2020](figures/fema_covid_estimate_of_1_1_billion_dollars_on_one_sheet_of_paper/CARD.png)
+
+The first cost estimate for one state's COVID medical staffing project, about $1.1 billion, was backed by one sheet of paper with no itemized costs, and FEMA set aside $853 million in September 2020 and $9.55 billion by December 2021. What speaks against a big reading: it is one project, the sheet backed the first estimate only, the inspectors call no payment on it ineligible, and FEMA said in September 2024 that 99 percent of the nearly $7 billion it had tested was proper.
+
+Folder: [figures/fema_covid_estimate_of_1_1_billion_dollars_on_one_sheet_of_paper/](figures/fema_covid_estimate_of_1_1_billion_dollars_on_one_sheet_of_paper/) · [LIMITS](figures/fema_covid_estimate_of_1_1_billion_dollars_on_one_sheet_of_paper/LIMITS.md)
+
+#### The IRS refuses a refund: two years to sue, and an appeal took 337 days
+
+![Two passages from the IRS: an appeal does not extend the two-year period, and after it the refund is lost even with a favorable decision. Below, a bar with 337 of 730 days filled](figures/irs_refund_denied_two_years_to_sue_an_appeal_took_337_days/CARD.png)
+
+When the IRS refuses a refund claim, the taxpayer has two years to be paid or to sue, an appeal inside the IRS doesn't stop that clock, and the average appeal took 337 days in fiscal year 2025; in a random sample of 100 such letters from October 2024 to July 2025, 30 lacked the right to appeal, the right to sue or the form for more time. What speaks against a big reading: the 337 days cover all kinds of cases and not refunds alone, the 100 letters were an informal review, and the reports give no count of valid refunds lost this way.
+
+Folder: [figures/irs_refund_denied_two_years_to_sue_an_appeal_took_337_days/](figures/irs_refund_denied_two_years_to_sue_an_appeal_took_337_days/) · [LIMITS](figures/irs_refund_denied_two_years_to_sue_an_appeal_took_337_days/LIMITS.md)
+
+#### FEMA collected zero quarterly spending reports on $425 million in migrant aid
+
+![Two numbers, $425 million awarded for fiscal 2023 and 0 quarterly reports collected, above two sentences from the audit of April 22, 2026](figures/fema_0_quarterly_spending_reports_on_425_million_for_migrants_2023/CARD.png)
+
+FEMA awarded $425 million for fiscal 2023 to feed, house and move migrants released by Homeland Security, and the department's inspector general found that FEMA and the national board that paid it out collected none of the quarterly spending reports that the program's rules called for. What speaks against a big reading: final reports and spreadsheets were due after the spending closed, the auditors called all $425 million unsupported but $0 ineligible, and no theft or double payment is shown.
+
+Folder: [figures/fema_0_quarterly_spending_reports_on_425_million_for_migrants_2023/](figures/fema_0_quarterly_spending_reports_on_425_million_for_migrants_2023/) · [LIMITS](figures/fema_0_quarterly_spending_reports_on_425_million_for_migrants_2023/LIMITS.md)
+
+#### Social Security denied a child over murder allegations its files didn't support
+
+![The passage on page 4 of the inspector general's report, with the child's age, 6, in large type](figures/social_security_denied_a_child_8_over_a_murder_allegation/CARD.png)
+
+Social Security denied a survivor's claim filed in August 2021 for an 8-year-old over allegations that the child had murdered the mother, who died when the child was 6, and its inspector general found no evidence for it in the agency's system; of 100 denied children's claims drawn at random, 50 were right, 12 were wrong and 38 couldn't be settled. What speaks against a big reading: it is one case, "no evidence" is about the agency's system alone, the projected $94,000 runs to July 2031, and the estimated 24,555 wrong denials on claims filed from January 2019 through July 2023 had many different reasons.
+
+Folder: [figures/social_security_denied_a_child_8_over_a_murder_allegation/](figures/social_security_denied_a_child_8_over_a_murder_allegation/) · [LIMITS](figures/social_security_denied_a_child_8_over_a_murder_allegation/LIMITS.md)
+
 #### Medicare capped free COVID tests at 112 a person and paid for at least 352 each for 673 people
 
 ![Squares, one for each test: 112 tests, the most the cap allowed, beside at least 352 tests paid for each of 673 people](figures/medicare_paid_for_352_covid_tests_each_for_673_people_the_cap_was_112/CARD.png)
@@ -1004,6 +1084,22 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### California's community colleges: administrators up 45 percent, students down 9 percent
+
+![Change at California's community colleges from 2013-14 to 2023-24 in full-time equivalents: administrators up 45 percent, support staff up 7, faculty up 3, students down 9](figures/california_community_colleges_administrators_up_45_percent_students_down_9_percent/CARD.png)
+
+California's 73 community college districts reported 45 percent more administrators, 7 percent more support staff and 3 percent more faculty from 2013-14 to 2023-24, while students fell by 9 percent, all counted in full-time equivalents. What speaks against a big reading: the State Auditor questions how reliable the staff counts are, two districts dispute theirs, most of the reviewed districts name grant programs as a factor, and students were up 26 percent from 2021-22 to 2025-26 by a separate count.
+
+Folder: [figures/california_community_colleges_administrators_up_45_percent_students_down_9_percent/](figures/california_community_colleges_administrators_up_45_percent_students_down_9_percent/) · [LIMITS](figures/california_community_colleges_administrators_up_45_percent_students_down_9_percent/LIMITS.md)
+
+#### Ten arts degrees: parents borrowed over 4 times the first-year pay
+
+![Ten bachelor's degrees with the highest parents' federal loans against first-year pay, from School of Visual Arts graphic communications, $123,495 against $18,327, to Manhattan School of Music drama, $142,690 against $31,407](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/CARD.png)
+
+At the School of Visual Arts, parents who took federal loans for a graphic communications graduate of 2020-21 or 2021-22 borrowed a median of $123,495, while the graduates who worked made a median of $18,327 one year out, the highest ratio of 5,536 bachelor's programs with both numbers published; in 1,281 of them the parents' median loan was larger than the first-year pay. What speaks against a big reading: in 4,255 programs it was not, the two medians come from two groups and not from matched families, the groups at the top are small, and earlier graduates of the same degree had reached $37,507 seven years out.
+
+Folder: [figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/) · [LIMITS](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/LIMITS.md)
+
 #### NYU drama: parents who borrowed took a median $120,468, students $21,500
 
 ![Two bars for NYU drama graduates of July 2022 to June 2024: parents who borrowed took a median $120,468, students who borrowed $21,500](figures/new_york_university_drama_median_parent_loans_120468_student_loans_21500/CARD.png)
@@ -1158,6 +1254,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Police hunted a man at Butler. Trump's bodyguards were never told.
+
+![The passage in the inspector general's report on the 102 radio transmissions, with the number 102 beside it](figures/secret_service_missed_102_radio_messages_at_butler_3_of_7_repairs_closed_by_june_30_2026/CARD.png)
+
+On July 13, 2024, at Donald Trump's rally in Butler, Pennsylvania, 102 radio messages about the police search for a suspicious man did not reach the Secret Service, which received five calls and three texts; by June 30, 2026, three of the seven repairs that the inspectors asked for were closed and four were open. What speaks against a big reading: 102 counts messages and not separate warnings, at least eight Secret Service people knew of the man by 5:52 PM, the first radio message that he was armed came about 22 seconds before the shots, and no report names one single cause.
+
+Folder: [figures/secret_service_missed_102_radio_messages_at_butler_3_of_7_repairs_closed_by_june_30_2026/](figures/secret_service_missed_102_radio_messages_at_butler_3_of_7_repairs_closed_by_june_30_2026/) · [LIMITS](figures/secret_service_missed_102_radio_messages_at_butler_3_of_7_repairs_closed_by_june_30_2026/LIMITS.md)
+
 #### DEA fentanyl arrests: 31 in 2014, 5,586 in 2024
 
 ![Share of drug arrests by DEA agents that were for fentanyl, every fiscal year from 2014 to 2024: 0.1% in 2014, 25% in 2023, 24% in 2024](figures/dea_fentanyl_arrests_31_in_2014_5586_in_2024/CARD.png)
@@ -1297,6 +1401,30 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Only 9 of 95 border posts used the DNA test for parents
+
+![95 squares, one for each Border Patrol station or port of entry at the Southwest border: 9 used the DNA test, 86 didn't](figures/9_of_95_border_stations_and_crossings_used_the_parent_dna_test_2021_to_2024/CARD.png)
+
+From September 2021 to September 2024, the U.S. border agency ran 314 DNA tests to check if an adult was a child's biological parent; 45 showed that the adult was not, and only 9 of 95 stations and crossings at the Southwest border used the test. What speaks against a big reading: agents tested on suspicion, so 14 percent is no rate for families, a negative test proves no crime and doesn't rule out another relative or a guardian, and all 14 tests of fiscal 2024 matched.
+
+Folder: [figures/9_of_95_border_stations_and_crossings_used_the_parent_dna_test_2021_to_2024/](figures/9_of_95_border_stations_and_crossings_used_the_parent_dna_test_2021_to_2024/) · [LIMITS](figures/9_of_95_border_stations_and_crossings_used_the_parent_dna_test_2021_to_2024/LIMITS.md)
+
+#### Washington released 3 children to their spouses in one week of November 2023
+
+![The inspector general's sentence, with the key words marked: released to their spouses, 40 years old, may have been appropriately qualified](figures/washington_released_3_children_to_their_spouses_in_one_week_of_november_2023/CARD.png)
+
+In one week of November 2023 the U.S. health department released more than 2,400 unaccompanied migrant children to sponsors, and three of them went to their spouses, one of whom was 40; Homeland Security's inspector general wrote that such relatives may have been appropriately qualified under the refugee office's policy. What speaks against a big reading: it is three of more than 2,400 in a single week, and the report doesn't give the children's ages, doesn't say that a rule was broken and doesn't say that any of the three was harmed.
+
+Folder: [figures/washington_released_3_children_to_their_spouses_in_one_week_of_november_2023/](figures/washington_released_3_children_to_their_spouses_in_one_week_of_november_2023/) · [LIMITS](figures/washington_released_3_children_to_their_spouses_in_one_week_of_november_2023/LIMITS.md)
+
+#### ICE got 3,145,375 overstay leads and investigated 496, fiscal 2021 to 2024
+
+![ICE got 3,145,375 overstay leads in fiscal 2021 to 2024, judged 21,885 fit to pursue, investigated 496 and made 8 arrests from those investigations](figures/ice_got_3145375_overstay_leads_and_investigated_496_in_fiscal_2021_to_2024/CARD.png)
+
+From fiscal 2021 to 2024, ICE received 3,145,375 leads on suspected overstays, judged 21,885 viable, investigated 496 and arrested eight people from those investigations; of 1,769 leads with its highest threat rating it investigated 84 and arrested two people. What speaks against a big reading: a lead is a record and not a proven danger, 263 more arrests came from lead investigations opened in earlier years and 16,641 from other ICE work, and the report ends with September 2024.
+
+Folder: [figures/ice_got_3145375_overstay_leads_and_investigated_496_in_fiscal_2021_to_2024/](figures/ice_got_3145375_overstay_leads_and_investigated_496_in_fiscal_2021_to_2024/) · [LIMITS](figures/ice_got_3145375_overstay_leads_and_investigated_496_in_fiscal_2021_to_2024/LIMITS.md)
 
 #### Washington released 34 children to two addresses that did not exist
 

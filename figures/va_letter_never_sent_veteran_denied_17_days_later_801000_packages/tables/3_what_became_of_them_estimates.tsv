@@ -1,0 +1,5 @@
+result	estimate	lower_limit_90_percent	upper_limit_90_percent	in_the_sample_of_96	percent_of_the_packages
+No evidence of letter being sent to any recipients	375027	214885	535169	19	17.8
+Evidence of letter being sent to at least one but not all recipients	425684	272126	579242	18	20.2
+No evidence of letter being sent to at least one recipient	800711	596449	1004972	37	38.0
+Evidence of letter being sent to all recipients or not intended to be sent, or package deleted and unavailable for review	1305047	1100786	1509309	59	62.0

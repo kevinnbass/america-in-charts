@@ -1,0 +1,51 @@
+key	source	pdf_page	words
+missed	inspector	23	Secret Service members did not receive 102 radio transmissions that local law enforcement officers in a separate communications room received concerning an increasingly intense search for a suspicious person.
+received	inspector	23	Instead, we found that the Secret Service received only five phone calls and three text messages about Crooks.
+not_alerted	inspector	23	As a result, Secret Service members did not alert President Trump's protective detail about concerns of a suspicious person.
+would_have	inspector	23	Multiple protective detail members said if Secret Service members had informed them of the ongoing search for a suspicious person, they would have protected President Trump by delaying his speech or removing him from the stage.
+apart	inspector	25	we determined the two communications rooms to be 257 yards apart.
+link	inspector	28	but the PSP radio connectivity was intermittent during the event.
+long_gun	inspector	29	they never received three transmissions from local law enforcement that the suspect on the roof had a long gun.
+search_from	inspector	31	members of the local law enforcement communications room were increasingly concerned by the presence of a suspicious individual as early as 5:42 p.m.
+roof_call	inspector	31	warning them of a suspicious person on the AGR complex's roof at 6:09 p.m., the Secret Service communications room supervisor and counter drone operator did not ask for the AGR complex's location.
+roof_recall	inspector	31	"The Secret Service communications room supervisor did not recall learning that the suspicious person was on the roof; he told us he delegated communications about the suspicious person to the counter drone operator because it was a ""busy time"" on Secret Service radios"
+internet	inspector	31	the counter drone operator searched online for it, and was still searching when Crooks fired his first shots.
+shots	inspector	15	At approximately 6:11 p.m., Thomas Crooks climbed onto the roof of an AGR complex building and shot eight times at President Trump, wounding him and others, while also killing one event attendee.
+drone	inspector	16	Crooks flew his drone from 3:51 p.m. to 4:00 p.m., while the counter drone system was inoperable.
+drone_length	inspector	16	Thomas Crooks completed his almost 9-minute drone flight undetected.
+lesson	inspector	19	The operator who provided this training said it lasted 20 minutes.
+weekend	inspector	19	we have limited support during the weekends.
+cable	inspector	20	At approximately 4:20 p.m., the vendor determined that the system's ethernet cable was broken. Based on information from the vendor, the operator replaced the broken ethernet cable with an ethernet cable from President Trump staff's audiovisual booth, which fixed the counter drone system.
+running	inspector	20	At 4:29 p.m., the counter drone operator turned on the counter drone system
+requests	inspector	16	Secret Service personnel made two requests to the TSD to assign a counter drone operator to the event, but TSD members denied one request and did not respond to the other
+trucks	inspector	39	"The site agent counterpart told us she proposed placing the trucks between the AGR complex and the stage, but protectee staff denied the request because the trucks would be ""too close to [President Trump's] press shot."""
+trucks_told	inspector	39	did not inform the lead agent or her supervisors that the protectee's staff rejected
+repairs	inspector	2	We consider recommendations 1, 4, and 6 resolved and closed and recommendations 2, 3, 5, and 7 resolved and open.
+repair_1	inspector	46	develop and implement a process for submitting counter drone operator request denials for leadership review.
+repair_2	inspector	46	create training standards for protective divisions operating counter drone systems, including training on repairing malfunctioning counter drone systems.
+repair_3	inspector	47	coordinate with counter drone vendors to ensure they have sufficient technical support staff available to meet Secret Service protective mission needs.
+repair_4	inspector	47	update policies for planning event security to require communications room staff to inform protective detail about searches for suspicious persons.
+repair_5	inspector	47	develop and implement policy and procedures for receiving and requesting permission to share intelligence with field offices assigned to events
+repair_6	inspector	48	require lead and site agents review and confirm state and local law enforcement's positions before an event.
+repair_7	inspector	48	develop and implement a process to document the identification and blocking of line of sight vulnerabilities and the approval of mitigation plans before events.
+new_guidance	inspector	47	In May 2026, OPO updated guidance requiring Secret Service personnel assigned to command posts and/or security rooms provide protective details with information regarding significant site security changes or incidents, such as suspicious persons in proximity to a protected site.
+wounded	house	5	and gravely wounded attendees
+preventable	house	6	were preventable and should not have happened. There was not, however, a singular moment or decision that allowed
+picture	house	168	1714: Beaver ESU sniper took photographs of Crooks by the AGR building.
+group_text	house	32	sent a text message along with the photographs of Crooks to a group of local snipers.
+text_545	panel	45	5:45 PM: The Local CS Team Leader passes the information he received from Local CS 2, including photos, through two texts to a member of the four-man Secret Service Hercules team
+stage	panel	47	Former President Trump takes the stage.
+never_informed	panel	17	were never informed that a suspicious person in the vicinity of the AGR building had been ranging the rally stage, and that this person had not been located and at times could not be observed.
+drone_likely	panel	17	Had the detection system been operating as intended, it is likely that Crooks' drone operation would have been detected and pinpointed, which would have triggered a law enforcement encounter with him.
+vague_radio	panel	48	"Secret Service radio message to the effect that the ""locals are working something to the 9 o'clock."""
+armed	panel	48	"6:11:03 PM: Local radio message (Ops-3) from Butler Township Officer 2: ""He's armed; I saw him, he's laying down."""
+seconds	senate	10	Approximately 22 seconds before Crooks fired, a local officer sent out a radio alert that the individual on the AGR roof was armed
+two_minutes	senate	10	This information was passed to the USSS Security Room approximately two minutes before Crooks fired.
+local_radio	senate	46	The Counter Sniper Team Leader told the Committee that he intended to pick up a local radio, but did not have time due to technical issues with his USSS radio he needed to resolve first.
+guns_out	senate	58	There were police running, guns out
+not_relayed	senate	58	the USSS Counter Sniper Team Leader did not relay this information to anyone on the radio.
+thought	senate	59	The thought did not cross my mind. It was more find out what's happening, figure out what's happening.
+nobody_fired	chairman	7	No USSS personnel were fired for their role in the planning or execution of the Butler rally.
+suspensions	chairman	6	The disciplinary actions taken by the USSS Office of Integrity span from a ten-day to forty-two-day suspension without pay.
+six	chairman	6	six individuals received disciplinary action from the USSS Office of Integrity
+failure	agency	7	July 13, 2024, was a failure for the Secret Service.

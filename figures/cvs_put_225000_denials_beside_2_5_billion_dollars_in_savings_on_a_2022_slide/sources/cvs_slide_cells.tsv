@@ -1,0 +1,6 @@
+part	kind_of_plan	requests_thousands	approved_thousands	words_on_the_slide
+bar	Commercial	526	442	Commercial 13%; 58k; 442K; 526K
+bar	Medicaid	251	218	Medicaid 0%; 218K; 251K
+bar	Medicare	698	599	Medicare 11%; 63K; 599K; 698K
+bar	MMP	28	19	MMP 0%; 19K; 28K
+head	all	1500	1300	Concurrent Review; Total Volume 1.5M; Approved Volume 1.3M | 85%; Denied Volume 225K | 15%; Medical Cost Savings $2.5B

@@ -1,0 +1,11 @@
+place	school	field	kind_of_school	parents_median_loan	graduates_with_a_parent_loan	median_first_year_pay	graduates_at_work	loan_divided_by_pay	median_pay_seven_years_out_earlier_graduates
+1	SUNY College of Technology at Delhi	Registered Nursing and related	Public	8245	19	95807	246	0.09	111785
+2	Texas Woman's University	Registered Nursing and related	Public	8075	25	80581	699	0.10	95613
+3	Florida National University-Main Campus	Registered Nursing and related	Private, for-profit	9534	29	86303	146	0.11	98579
+4	Pima Medical Institute-Tucson	Health and Medical Administrative Services	Private, for-profit	6179	20	54443	180	0.11	78265
+5	University of Florida	Computer and Information Sciences, General	Public	10631	20	92820	304	0.11	162821
+6	University of Arkansas for Medical Sciences	Allied Health Diagnostic and Treatment	Public	7532	19	65063	120	0.12	77738
+7	Strayer University-District of Columbia	Business/Commerce, General	Private, for-profit	6700	36	56302	3002	0.12	73685
+8	Northwestern State University of Louisiana	Registered Nursing and related	Public	10128	31	83575	408	0.12	95078
+9	Barry University	Registered Nursing and related	Private, nonprofit	10000	35	81778	203	0.12	97952
+10	Baker College	Registered Nursing and related	Private, nonprofit	9853	36	77927	393	0.13	101458
