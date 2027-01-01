@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### 1 in 19 babies had an unmarried mother in 1960. In 2025 it was almost 4 in 10.
+
+![Share of babies born to unmarried mothers, 1940 to 2025: 5% in 1960, 38% in 2025](figures/babies_born_to_unmarried_mothers_5_percent_in_1960_38_percent_in_2025/CARD.png)
+
+In 1960, 5 percent of the babies in America were born to an unmarried mother, in 2025 it was 38 percent, every year since 1940 out of the birth certificates; babies with a married mother went from 4.0 million to 2.2 million. What speaks against a big reading: the share peaked at 41 percent in 2009, most of these mothers live with a partner when the baby comes, and teenage mothers are only 8 in 100 of them.
+
+Folder: [figures/babies_born_to_unmarried_mothers_5_percent_in_1960_38_percent_in_2025/](figures/babies_born_to_unmarried_mothers_5_percent_in_1960_38_percent_in_2025/) · [LIMITS](figures/babies_born_to_unmarried_mothers_5_percent_in_1960_38_percent_in_2025/LIMITS.md)
+
 #### Family, friends or church: from 52% of couples to 27%
 
 ![Share of couples who met through family, friends or church, by the years they met: 52% in the 1950s, 27% from 2015 to 2022](figures/couples_who_met_through_family_friends_or_church_52_percent_in_the_1950s_27_percent_in_2015_to_2022/CARD.png)
@@ -817,6 +825,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Foreign students earned 1 in 9 new PhDs. Now 1 in 3.
+
+![Share of new American doctorates earned by students on temporary visas, every year from 1975 to 2025: 1 in 9, then 1 in 3](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/CARD.png)
+
+In 1975, 11 percent of the new doctorates from American universities went to students on temporary visas, in 2025 it was 33 percent, and in engineering half, every year between out of the government's survey of every new doctorate. What speaks against a big reading: most of the rise came by 2007, citizens and green card holders earned more doctorates too, and three in four of the students on visas say that they plan to stay.
+
+Folder: [figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/) · [LIMITS](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/LIMITS.md)
 
 #### In 1970, 7% of children in America had a parent born in another country. In 2025 it was 26%.
 

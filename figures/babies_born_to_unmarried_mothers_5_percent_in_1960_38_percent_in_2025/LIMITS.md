@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **An unmarried mother is not a mother alone.** About 6 in 10 lived with a partner in 2014 to 2018, and some marry later. Of the parents in the study of big cities, 16% were married to each other five years after the birth.
+- **The share is not the rate.** It also rises when married women have fewer babies. Births for every 1,000 unmarried women went from 21.6 in 1960 to 43.8 in 1996 and 51.8 in 2008, and were 35.5 in 2024. So the rate is now below that of 1996, while the share is above it.
+- **The share is coming down.** 41.0% in 2009, 38.3% in 2025.
+- **Babies with a married mother went up a little in 2024 and 2025.** The lowest year was 2020, with about 2.15 million.
+- **1960 was a year of very many births.** 4.26 million babies were born then, 3.61 million in 2025.
+- **The way of counting changed.** The numbers of 1940 to 1965 are an estimate from the certificates of 34 states and the District of Columbia, carried over to the whole country, and from 40 states for the later 1960s. No correction was made for mothers who were written down as married and were not, so the early numbers may be too low. Later a few states worked it out from other facts on the certificate. In 2025 that was still so for New York outside the city. The children's report says that Michigan and Texas reported too few from 1989 to 1993.
+- **2013:** the report to Congress used a preliminary count (1,605,643). Here the married mothers of that year come from the printed percent.
+- **The study of couples** is of big cities, births of 1998 to 2000, and rests on what the mothers said. It prints no number for married couples to hold beside the 45%.
+- **The survey on couples who live together** covers mothers under 40 and ends in 2018.
+- **The shares differ much between groups of mothers.** The federal tables print them by age and origin. The post is about the whole country and says nothing about any group.
+- **Who or what caused it** is not measured here. That Congress "knew what was being lost" is opinion, resting on the findings in the law.

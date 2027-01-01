@@ -1,0 +1,337 @@
+edition	year	field	all_doctorates	us_citizens_and_permanent_residents	temporary_visa_holders	citizenship_unknown
+2023	1978	Science and engineering	17977	14874	2656	447
+2023	1983	Science and engineering	19130	14963	3532	635
+2023	1988	Science and engineering	21697	15121	5078	1498
+2023	1993	Science and engineering	26486	17397	8332	757
+2023	1998	Science and engineering	28636	19338	8012	1286
+2023	2003	Science and engineering	26759	16867	8694	1198
+2023	2008	Science and engineering	34765	19907	13053	1805
+2023	2013	Science and engineering	39084	23503	13444	2137
+2023	2018	Science and engineering	42144	25436	15204	1504
+2023	2023	Science and engineering	45533	26622	16768	2143
+2023	1978	Agricultural sciences and natural resources	1085	724	342	19
+2023	1983	Agricultural sciences and natural resources	1268	841	400	27
+2023	1988	Agricultural sciences and natural resources	1277	775	423	79
+2023	1993	Agricultural sciences and natural resources	1235	647	567	21
+2023	1998	Agricultural sciences and natural resources	1315	708	562	45
+2023	2003	Agricultural sciences and natural resources	1226	628	524	74
+2023	2008	Agricultural sciences and natural resources	1252	675	516	61
+2023	2013	Agricultural sciences and natural resources	1391	769	539	83
+2023	2018	Agricultural sciences and natural resources	1499	823	630	46
+2023	2023	Agricultural sciences and natural resources	1477	845	580	52
+2023	1978	Biological and biomedical sciences	3516	3139	297	80
+2023	1983	Biological and biomedical sciences	3817	3399	338	80
+2023	1988	Biological and biomedical sciences	4208	3412	566	230
+2023	1993	Biological and biomedical sciences	5212	3844	1277	91
+2023	1998	Biological and biomedical sciences	6011	4455	1351	205
+2023	2003	Biological and biomedical sciences	5927	4250	1434	243
+2023	2008	Biological and biomedical sciences	8145	5405	2364	376
+2023	2013	Biological and biomedical sciences	8707	6044	2211	452
+2023	2018	Biological and biomedical sciences	8782	6396	2157	229
+2023	2023	Biological and biomedical sciences	9575	6906	2299	370
+2023	1978	Computer and information sciences	121	90	27	4
+2023	1983	Computer and information sciences	286	208	74	4
+2023	1988	Computer and information sciences	515	326	176	13
+2023	1993	Computer and information sciences	880	510	348	22
+2023	1998	Computer and information sciences	927	563	326	38
+2023	2003	Computer and information sciences	866	447	379	40
+2023	2008	Computer and information sciences	1787	697	1005	85
+2023	2013	Computer and information sciences	1843	758	990	95
+2023	2018	Computer and information sciences	2000	742	1163	95
+2023	2023	Computer and information sciences	2687	965	1573	149
+2023	1978	Engineering	2423	1588	781	54
+2023	1983	Engineering	2781	1485	1191	105
+2023	1988	Engineering	4186	2150	1730	306
+2023	1993	Engineering	5698	2700	2791	207
+2023	1998	Engineering	5922	3048	2581	293
+2023	2003	Engineering	5279	2180	2913	186
+2023	2008	Engineering	7863	2958	4492	413
+2023	2013	Engineering	9000	3767	4759	474
+2023	2018	Engineering	10164	4213	5575	376
+2023	2023	Engineering	11403	4804	6034	565
+2023	1978	Geosciences, atmospheric, and ocean sciences	578	499	69	10
+2023	1983	Geosciences, atmospheric, and ocean sciences	587	474	97	16
+2023	1988	Geosciences, atmospheric, and ocean sciences	670	494	131	45
+2023	1993	Geosciences, atmospheric, and ocean sciences	721	463	228	30
+2023	1998	Geosciences, atmospheric, and ocean sciences	766	534	202	30
+2023	2003	Geosciences, atmospheric, and ocean sciences	682	451	201	30
+2023	2008	Geosciences, atmospheric, and ocean sciences	865	536	293	36
+2023	2013	Geosciences, atmospheric, and ocean sciences	989	654	290	45
+2023	2018	Geosciences, atmospheric, and ocean sciences	1185	760	392	33
+2023	2023	Geosciences, atmospheric, and ocean sciences	1231	782	395	54
+2023	1978	Health sciences	485	433	36	16
+2023	1983	Health sciences	518	439	58	21
+2023	1988	Health sciences	737	581	97	59
+2023	1993	Health sciences	1016	814	163	39
+2023	1998	Health sciences	1285	987	244	54
+2023	2003	Health sciences	1353	1020	268	65
+2023	2008	Health sciences	1689	1199	372	118
+2023	2013	Health sciences	2109	1539	427	143
+2023	2018	Health sciences	2473	1809	573	91
+2023	2023	Health sciences	2435	1729	564	142
+2023	1978	Mathematics and statistics	838	666	157	15
+2023	1983	Mathematics and statistics	701	459	208	34
+2023	1988	Mathematics and statistics	749	388	307	54
+2023	1993	Mathematics and statistics	1146	590	518	38
+2023	1998	Mathematics and statistics	1177	673	444	60
+2023	2003	Mathematics and statistics	993	517	440	36
+2023	2008	Mathematics and statistics	1400	673	651	76
+2023	2013	Mathematics and statistics	1817	873	843	101
+2023	2018	Mathematics and statistics	2022	994	965	63
+2023	2023	Mathematics and statistics	2167	977	1112	78
+2023	1978	Physical sciences	2611	2167	400	44
+2023	1983	Physical sciences	2801	2189	540	72
+2023	1988	Physical sciences	3316	2239	873	204
+2023	1993	Physical sciences	3681	2317	1261	103
+2023	1998	Physical sciences	3800	2444	1193	163
+2023	2003	Physical sciences	3289	1953	1216	120
+2023	2008	Physical sciences	4081	2138	1734	209
+2023	2013	Physical sciences	4595	2593	1742	260
+2023	2018	Physical sciences	5144	3008	1981	155
+2023	2023	Physical sciences	5460	3176	2076	208
+2023	1978	Psychology	3055	2862	61	132
+2023	1983	Psychology	3346	3116	81	149
+2023	1988	Psychology	3074	2730	85	259
+2023	1993	Psychology	3420	3161	150	109
+2023	1998	Psychology	3673	3275	168	230
+2023	2003	Psychology	3277	2867	196	214
+2023	2008	Psychology	3357	2892	249	216
+2023	2013	Psychology	3592	3067	282	243
+2023	2018	Psychology	3821	3309	284	228
+2023	2023	Psychology	3899	3249	366	284
+2023	1978	Social sciences	3265	2706	486	73
+2023	1983	Social sciences	3025	2353	545	127
+2023	1988	Social sciences	2965	2026	690	249
+2023	1993	Social sciences	3477	2351	1029	97
+2023	1998	Social sciences	3760	2651	941	168
+2023	2003	Social sciences	3867	2554	1123	190
+2023	2008	Social sciences	4326	2734	1377	215
+2023	2013	Social sciences	5041	3439	1361	241
+2023	2018	Social sciences	5054	3382	1484	188
+2023	2023	Social sciences	5199	3189	1769	241
+2023	1978	Non-science and engineering	12898	11809	819	270
+2023	1983	Non-science and engineering	12150	10735	1023	392
+2023	1988	Non-science and engineering	11800	9811	1163	826
+2023	1993	Non-science and engineering	13314	11325	1632	357
+2023	1998	Non-science and engineering	14000	11866	1449	685
+2023	2003	Non-science and engineering	14003	11303	1903	797
+2023	2008	Non-science and engineering	14011	10937	2208	866
+2023	2013	Non-science and engineering	13619	10461	2230	928
+2023	2018	Non-science and engineering	12934	9913	2378	643
+2023	2023	Non-science and engineering	12329	8944	2625	760
+2023	1978	Business	713	572	131	10
+2023	1983	Business	750	578	151	21
+2023	1988	Business	1033	694	258	81
+2023	1993	Business	1281	843	394	44
+2023	1998	Business	1175	853	268	54
+2023	2003	Business	1036	615	356	65
+2023	2008	Business	1421	703	619	99
+2023	2013	Business	1551	831	600	120
+2023	2018	Business	1473	740	642	91
+2023	2023	Business	1560	681	770	109
+2023	1978	Education	7194	6635	414	145
+2023	1983	Education	7174	6408	563	203
+2023	1988	Education	6361	5478	485	398
+2023	1993	Education	6689	5969	554	166
+2023	1998	Education	6569	5748	487	334
+2023	2003	Education	6651	5650	588	413
+2023	2008	Education	6561	5584	567	410
+2023	2013	Education	4934	4118	515	301
+2023	2018	Education	4818	4025	611	182
+2023	2023	Education	4562	3755	546	261
+2023	1978	Humanities and arts	4176	3910	174	92
+2023	1983	Humanities and arts	3451	3094	229	128
+2023	1988	Humanities and arts	3548	2998	309	241
+2023	1993	Humanities and arts	4372	3752	506	114
+2023	1998	Humanities and arts	5308	4497	556	255
+2023	2003	Humanities and arts	5226	4297	694	235
+2023	2008	Humanities and arts	4688	3706	715	267
+2023	2013	Humanities and arts	5662	4493	770	399
+2023	2018	Humanities and arts	5139	4145	739	255
+2023	2023	Humanities and arts	4453	3333	849	271
+2023	1978	Other non-science and engineering	815	692	100	23
+2023	1983	Other non-science and engineering	775	655	80	40
+2023	1988	Other non-science and engineering	858	641	111	106
+2023	1993	Other non-science and engineering	972	761	178	33
+2023	1998	Other non-science and engineering	948	768	138	42
+2023	2003	Other non-science and engineering	1090	741	265	84
+2023	2008	Other non-science and engineering	1341	944	307	90
+2023	2013	Other non-science and engineering	1472	1019	345	108
+2023	2018	Other non-science and engineering	1504	1003	386	115
+2023	2023	Other non-science and engineering	1754	1175	460	119
+2025	1975	Science and engineering	19237	16061	2848	328
+2025	1980	Science and engineering	18190	14959	2814	417
+2025	1985	Science and engineering	19527	14550	4148	829
+2025	1990	Science and engineering	23715	16054	6753	908
+2025	1995	Science and engineering	27704	19915	7230	559
+2025	2000	Science and engineering	27420	18208	7954	1258
+2025	2005	Science and engineering	29621	17211	10769	1641
+2025	2010	Science and engineering	35043	21444	11683	1916
+2025	2015	Science and engineering	41247	24571	14027	2649
+2025	2020	Science and engineering	42561	24919	15997	1645
+2025	2025	Science and engineering	46876	27564	16703	2609
+2025	1975	Agricultural sciences and natural resources	1169	824	340	5
+2025	1980	Agricultural sciences and natural resources	1153	767	376	10
+2025	1985	Agricultural sciences and natural resources	1351	881	426	44
+2025	1990	Agricultural sciences and natural resources	1441	847	543	51
+2025	1995	Agricultural sciences and natural resources	1348	796	540	12
+2025	2000	Agricultural sciences and natural resources	1229	643	545	41
+2025	2005	Agricultural sciences and natural resources	1207	615	508	84
+2025	2010	Agricultural sciences and natural resources	1157	651	432	74
+2025	2015	Agricultural sciences and natural resources	1490	794	582	114
+2025	2020	Agricultural sciences and natural resources	1531	829	658	44
+2025	2025	Agricultural sciences and natural resources	1538	838	636	64
+2025	1975	Biological and biomedical sciences	3497	3106	317	74
+2025	1980	Biological and biomedical sciences	3803	3436	299	68
+2025	1985	Biological and biomedical sciences	3869	3322	436	111
+2025	1990	Biological and biomedical sciences	4430	3468	869	93
+2025	1995	Biological and biomedical sciences	5529	4442	1008	79
+2025	2000	Biological and biomedical sciences	6044	4425	1412	207
+2025	2005	Biological and biomedical sciences	6638	4587	1741	310
+2025	2010	Biological and biomedical sciences	8370	5849	2134	387
+2025	2015	Biological and biomedical sciences	8783	6029	2266	488
+2025	2020	Biological and biomedical sciences	8403	5999	2173	231
+2025	2025	Biological and biomedical sciences	9850	7162	2272	416
+2025	1975	Computer and information sciences				
+2025	1980	Computer and information sciences	218	169	43	6
+2025	1985	Computer and information sciences	310	213	92	5
+2025	1990	Computer and information sciences	705	404	273	28
+2025	1995	Computer and information sciences	997	616	365	16
+2025	2000	Computer and information sciences	860	460	364	36
+2025	2005	Computer and information sciences	1129	468	598	63
+2025	2010	Computer and information sciences	1633	761	760	112
+2025	2015	Computer and information sciences	2003	774	1094	135
+2025	2020	Computer and information sciences	2363	807	1455	101
+2025	2025	Computer and information sciences	3438	1258	1924	256
+2025	1975	Engineering	3002	2138	819	45
+2025	1980	Engineering	2479	1555	861	63
+2025	1985	Engineering	3166	1594	1423	149
+2025	1990	Engineering	4894	2349	2286	259
+2025	1995	Engineering	6008	3343	2527	138
+2025	2000	Engineering	5323	2575	2451	297
+2025	2005	Engineering	6426	2288	3756	382
+2025	2010	Engineering	7578	3332	3866	380
+2025	2015	Engineering	9875	4219	5108	548
+2025	2020	Engineering	10468	4153	5950	365
+2025	2025	Engineering	11536	5069	5791	676
+2025	1975	Geosciences, atmospheric, and ocean sciences	557	463	89	5
+2025	1980	Geosciences, atmospheric, and ocean sciences	588	501	77	10
+2025	1985	Geosciences, atmospheric, and ocean sciences	575	440	112	23
+2025	1990	Geosciences, atmospheric, and ocean sciences	719	517	170	32
+2025	1995	Geosciences, atmospheric, and ocean sciences	726	543	170	13
+2025	2000	Geosciences, atmospheric, and ocean sciences	693	475	182	36
+2025	2005	Geosciences, atmospheric, and ocean sciences	714	444	234	36
+2025	2010	Geosciences, atmospheric, and ocean sciences	862	573	251	38
+2025	2015	Geosciences, atmospheric, and ocean sciences	1057	704	307	46
+2025	2020	Geosciences, atmospheric, and ocean sciences	1241	809	391	41
+2025	2025	Geosciences, atmospheric, and ocean sciences	1227	860	312	55
+2025	1975	Health sciences	437	382	44	11
+2025	1980	Health sciences	545	485	50	10
+2025	1985	Health sciences	602	491	72	39
+2025	1990	Health sciences	784	629	127	28
+2025	1995	Health sciences	1121	893	193	35
+2025	2000	Health sciences	1349	1018	256	75
+2025	2005	Health sciences	1465	1080	304	81
+2025	2010	Health sciences	1792	1312	360	120
+2025	2015	Health sciences	2220	1647	416	157
+2025	2020	Health sciences	2606	1871	596	139
+2025	2025	Health sciences	2487	1793	521	173
+2025	1975	Mathematics and statistics	1147	924	197	26
+2025	1980	Mathematics and statistics	744	583	140	21
+2025	1985	Mathematics and statistics	688	419	240	29
+2025	1990	Mathematics and statistics	892	424	426	42
+2025	1995	Mathematics and statistics	1190	773	384	33
+2025	2000	Mathematics and statistics	1050	575	443	32
+2025	2005	Mathematics and statistics	1205	543	602	60
+2025	2010	Mathematics and statistics	1590	838	686	66
+2025	2015	Mathematics and statistics	1815	889	823	103
+2025	2020	Mathematics and statistics	2024	927	1020	77
+2025	2025	Mathematics and statistics	2175	996	1064	115
+2025	1975	Physical sciences	3076	2560	460	56
+2025	1980	Physical sciences	2521	2035	433	53
+2025	1985	Physical sciences	2916	2178	622	116
+2025	1990	Physical sciences	3493	2318	1070	105
+2025	1995	Physical sciences	3814	2824	921	69
+2025	2000	Physical sciences	3378	2072	1149	157
+2025	2005	Physical sciences	3645	1900	1554	191
+2025	2010	Physical sciences	4133	2287	1633	213
+2025	2015	Physical sciences	4859	2777	1792	290
+2025	2020	Physical sciences	5000	2930	1920	150
+2025	2025	Physical sciences	5362	3147	1977	238
+2025	1975	Psychology	2751	2614	102	35
+2025	1980	Psychology	3098	2911	71	116
+2025	1985	Psychology	3117	2864	81	172
+2025	1990	Psychology	3281	2993	118	170
+2025	1995	Psychology	3429	3184	165	80
+2025	2000	Psychology	3616	3231	164	221
+2025	2005	Psychology	3322	2894	209	219
+2025	2010	Psychology	3420	2874	270	276
+2025	2015	Psychology	3776	3103	260	413
+2025	2020	Psychology	3865	3309	257	299
+2025	2025	Psychology	4076	3273	449	354
+2025	1975	Social sciences	3601	3050	480	71
+2025	1980	Social sciences	3041	2517	464	60
+2025	1985	Social sciences	2933	2148	644	141
+2025	1990	Social sciences	3076	2105	871	100
+2025	1995	Social sciences	3542	2501	957	84
+2025	2000	Social sciences	3878	2734	988	156
+2025	2005	Social sciences	3870	2392	1263	215
+2025	2010	Social sciences	4508	2967	1291	250
+2025	2015	Social sciences	5369	3635	1379	355
+2025	2020	Social sciences	5060	3285	1577	198
+2025	2025	Social sciences	5187	3168	1757	262
+2025	1975	Non-science and engineering	13715	12811	714	190
+2025	1980	Non-science and engineering	12829	11573	882	374
+2025	1985	Non-science and engineering	11768	10161	1104	503
+2025	1990	Non-science and engineering	12350	10565	1387	398
+2025	1995	Non-science and engineering	14043	12147	1601	295
+2025	2000	Non-science and engineering	13949	11744	1713	492
+2025	2005	Non-science and engineering	13764	10734	2063	967
+2025	2010	Non-science and engineering	12985	10158	1953	874
+2025	2015	Non-science and engineering	13639	10500	2102	1037
+2025	2020	Non-science and engineering	12639	9539	2476	624
+2025	2025	Non-science and engineering	12139	8671	2637	831
+2025	1975	Business	787	666	107	14
+2025	1980	Business	640	524	95	21
+2025	1985	Business	789	579	171	39
+2025	1990	Business	1036	668	319	49
+2025	1995	Business	1330	967	338	25
+2025	2000	Business	1065	722	297	46
+2025	2005	Business	1171	631	449	91
+2025	2010	Business	1366	746	499	121
+2025	2015	Business	1582	892	546	144
+2025	2020	Business	1466	708	658	100
+2025	2025	Business	1398	597	668	133
+2025	1975	Education	7360	6934	352	74
+2025	1980	Education	7586	6864	515	207
+2025	1985	Education	6733	5909	577	247
+2025	1990	Education	6509	5789	506	214
+2025	1995	Education	6648	5993	506	149
+2025	2000	Education	6442	5686	539	217
+2025	2005	Education	6227	5255	536	436
+2025	2010	Education	5287	4476	478	333
+2025	2015	Education	5098	4196	539	363
+2025	2020	Education	4712	3895	659	158
+2025	2025	Education	4610	3738	590	282
+2025	1975	Humanities and arts	4938	4641	210	87
+2025	1980	Humanities and arts	3782	3480	179	123
+2025	1985	Humanities and arts	3383	3006	228	149
+2025	1990	Humanities and arts	3828	3352	378	98
+2025	1995	Humanities and arts	4999	4327	584	88
+2025	2000	Humanities and arts	5420	4569	661	190
+2025	2005	Humanities and arts	5144	4002	798	344
+2025	2010	Humanities and arts	4969	3991	659	319
+2025	2015	Humanities and arts	5522	4425	696	401
+2025	2020	Humanities and arts	4924	3908	742	274
+2025	2025	Humanities and arts	4418	3222	902	294
+2025	1975	Other non-science and engineering	630	570	45	15
+2025	1980	Other non-science and engineering	821	705	93	23
+2025	1985	Other non-science and engineering	863	667	128	68
+2025	1990	Other non-science and engineering	977	756	184	37
+2025	1995	Other non-science and engineering	1066	860	173	33
+2025	2000	Other non-science and engineering	1022	767	216	39
+2025	2005	Other non-science and engineering	1222	846	280	96
+2025	2010	Other non-science and engineering	1363	945	317	101
+2025	2015	Other non-science and engineering	1437	987	321	129
+2025	2020	Other non-science and engineering	1537	1028	417	92
+2025	2025	Other non-science and engineering	1713	1114	477	122
