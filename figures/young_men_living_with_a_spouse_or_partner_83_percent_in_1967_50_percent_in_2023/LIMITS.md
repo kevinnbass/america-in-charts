@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Who shares the home, no more.** A man with a girlfriend or a fiancée across town counts as living without a partner. So does a husband whose wife lives elsewhere. The table says nothing about dating, loneliness, or whether somebody will marry later.
+- **Partners, 1967 to 1995.** They were inferred from households of exactly two adults, a man and a woman, 18 or older, not related, with no spouse there. Roommates could be counted as a couple. Couples of the same sex, and couples who shared their home with another adult, weren't counted.
+- **Partners, 1996 to 2006.** Only couples in which one of the two was the householder.
+- **Partners since 2007.** All who say so when asked. Men's partner share went from 8.9% in 2006 to 11.6% in 2007, across that change.
+- **The size of the 1967 number.** Partners are 0.3% in it. The 82.9% is almost only husbands, so the long comparison rests on the spouse column, which doesn't change its meaning in 1996 or 2007. The table gives no number for the couples that were missed in 1967.
+- **Spouse.** A spouse in the same home. Since 2019 the survey processes couples of the same sex in a new way.
+- **In a parent's household** means that a parent is the householder and no spouse or partner lives there. Unmarried students in dormitories are counted at their parents' home.
+- **Who isn't in the survey.** People in prisons and nursing homes, and soldiers who don't live in a household with a civilian adult.
+- **It is a sample.** For 2023 the standard error of men's share with a spouse or partner is about 0.7 points, worked out here from the Bureau's replicate weights. So 50.3% can't be told apart from exactly half. The early years have no such file here.
+- **The survey of 2020.** In-person visits stopped in March 2020, and the answers to the basic survey fell to 73% of households, from 82% a year before. The 48.0% of that year needs care. The rate was 68.9% in March 2023.
+- **2021 has two rows.** The revised one is used, 50.1%; the first one gave 49.7%.
+- **Rounding.** The table prints shares to a tenth. A sum of two can be off by a tenth. The numbers of men in millions are shares times the printed population.
+- **The years 2024 to 2026** are counted here from person files, not by the Bureau. In 2023 this way gives 50.0%, where the official table has 50.3%. Don't put the two on one line.
+- **Separate pictures.** Each year has other men. The points that marriage lost and the points that partners gained are two differences between 1967 and 2023, not the paths of persons.
+- **Why it fell** is not measured here.

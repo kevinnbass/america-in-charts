@@ -1,0 +1,58 @@
+year	men_thousands	either_percent	with_a_spouse_percent	with_an_unmarried_partner_percent	child_of_the_householder_percent	living_alone_percent	with_other_relatives_percent	with_nonrelatives_percent	how_partners_are_counted
+1967	10696	82.9	82.6	0.3	9.1	3.7	2.9	1.4	inferred from who shares the home
+1968	11201	80.7	80.5	0.2	10.3	4.0	3.1	1.8	inferred from who shares the home
+1969	11603	81.3	81.0	0.3	8.8	4.6	3.2	2.0	inferred from who shares the home
+1970	12000	81.5	81.1	0.4	8.6	4.7	3.2	1.9	inferred from who shares the home
+1971	12400	77.8	77.3	0.5	10.4	5.1	4.1	2.6	inferred from who shares the home
+1972	13030	78.5	77.9	0.6	9.5	5.9	3.9	2.2	inferred from who shares the home
+1973	13639	77.8	77.2	0.6	9.0	6.6	4.2	2.4	inferred from who shares the home
+1974	14140	77.3	76.2	1.1	8.8	7.1	2.8	4.1	inferred from who shares the home
+1975	14785	76.1	74.6	1.5	9.0	7.7	2.6	4.6	inferred from who shares the home
+1976	15266	74.7	72.6	2.1	9.6	8.6	2.9	4.1	inferred from who shares the home
+1977	15863	73.7	71.5	2.2	9.9	9.0	2.8	4.7	inferred from who shares the home
+1978	16263	72.0	69.3	2.7	9.3	10.4	3.4	4.9	inferred from who shares the home
+1979	16718	70.5	67.2	3.3	10.5	10.3	3.5	5.3	inferred from who shares the home
+1980	18051	68.7	65.1	3.6	10.8	11.0	3.6	5.9	inferred from who shares the home
+1981	18625	67.8	63.9	3.9	10.8	11.6	3.6	6.1	inferred from who shares the home
+1982	19090	66.2	61.9	4.3	12.0	11.9	4.2	5.7	inferred from who shares the home
+1983	19439	64.2	60.0	4.2	13.2	11.4	4.7	6.5	inferred from who shares the home
+1984	19824	64.5	60.1	4.4	12.4	11.2	4.7	7.2	inferred from who shares the home
+1985	20184	63.3	58.9	4.4	12.7	11.6	5.5	7.0	inferred from who shares the home
+1986	20956	61.5	56.8	4.7	13.8	11.5	5.4	7.7	inferred from who shares the home
+1987	21141	61.8	56.9	4.9	14.1	11.0	5.4	7.7	inferred from who shares the home
+1988	21277	61.1	55.5	5.6	14.1	11.3	6.0	7.5	inferred from who shares the home
+1989	21462	60.2	54.7	5.5	13.8	11.8	6.3	8.0	inferred from who shares the home
+1990	21462	60.1	54.4	5.7	14.1	11.3	6.2	8.3	inferred from who shares the home
+1991	21319	59.2	53.1	6.1	14.0	11.8	6.9	8.1	inferred from who shares the home
+1992	21124	58.4	51.8	6.6	14.3	11.2	7.3	8.8	inferred from who shares the home
+1993	21095	58.9	52.3	6.6	14.4	11.1	7.4	8.2	inferred from who shares the home
+1994	20872	57.9	51.0	6.9	15.0	10.8	7.5	8.7	inferred from who shares the home
+1995	20589	57.9	51.0	6.9	14.9	10.8	7.7	8.7	inferred from who shares the home
+1996	20384	55.2	49.3	5.9	15.2	11.0	7.6	11.0	partner of the householder
+1997	20029	55.6	49.3	6.3	14.0	11.2	8.5	10.8	partner of the householder
+1998	19516	56.8	50.4	6.4	14.1	11.4	7.8	9.9	partner of the householder
+1999	18910	56.6	49.4	7.2	13.5	11.5	7.5	11.0	partner of the householder
+2000	18550	58.1	50.1	8.0	12.4	12.3	7.2	10.0	partner of the householder
+2001	19309	56.7	48.9	7.8	12.5	11.3	8.0	11.5	partner of the householder
+2002	19220	55.8	47.5	8.3	13.2	12.1	8.3	10.6	partner of the householder
+2003	19543	55.9	47.6	8.3	13.5	11.3	9.3	10.0	partner of the householder
+2004	19553	55.8	47.1	8.7	13.3	11.4	9.3	10.3	partner of the householder
+2005	19656	56.5	47.5	9.0	13.1	11.1	9.4	9.9	partner of the householder
+2006	19824	54.7	45.8	8.9	14.0	11.2	9.9	10.2	partner of the householder
+2007	20002	57.4	45.8	11.6	13.4	11.7	9.3	8.1	asked about directly
+2008	20182	56.2	43.5	12.7	14.2	11.7	9.4	8.6	asked about directly
+2009	20419	55.4	42.9	12.5	14.4	11.3	10.0	8.9	asked about directly
+2010	20686	54.8	41.0	13.8	15.1	11.1	10.1	8.9	asked about directly
+2011	20222	55.1	41.1	14.0	15.9	11.4	8.7	9.0	asked about directly
+2012	20458	54.9	40.3	14.6	15.9	11.4	9.6	8.3	asked about directly
+2013	20803	54.2	39.5	14.7	15.7	11.7	9.3	9.0	asked about directly
+2014	21186	53.1	38.4	14.7	16.6	11.7	9.9	8.7	asked about directly
+2015	21416	53.2	38.3	14.9	17.0	11.6	9.5	8.7	asked about directly
+2016	21838	51.3	36.3	15.0	18.5	11.5	9.4	9.3	asked about directly
+2017	22105	50.7	36.7	14.0	18.3	11.4	9.7	9.9	asked about directly
+2018	22477	50.4	35.6	14.8	19.6	11.8	9.4	8.8	asked about directly
+2019	22717	49.9	35.6	14.3	19.4	11.9	9.7	9.1	asked about directly
+2020	22778	48.0	34.2	13.8	20.8	11.9	10.8	8.4	asked about directly
+2021	22549	50.1	33.4	16.7	19.4	11.8	10.7	8.0	asked about directly
+2022	22322	51.4	34.4	17.0	17.8	12.7	9.7	8.3	asked about directly
+2023	22668	50.3	35.0	15.3	18.8	12.6	10.4	7.9	asked about directly

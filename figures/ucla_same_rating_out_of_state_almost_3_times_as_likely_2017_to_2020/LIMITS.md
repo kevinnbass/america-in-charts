@@ -1,0 +1,15 @@
+# What this finding can't carry
+- **One college, one rating.** "Almost three times" holds for UCLA's College of Letters and Science and the rating "Recommend for Admission", and for applicants from other U.S. states against Californians. Not for all of UCLA, not for the whole university, not for international applicants.
+- **The size is the auditor's.** The report prints neither rate and no number of applicants for the two groups, so the comparison can't be worked out again from it. The 18 percent of page 31 is for all applicants with that rating in 2019-20 together, not for Californians.
+- **"Almost three times more likely"** are the auditor's words. They are read here in the smaller sense: almost three times as likely.
+- **The years.** The sentence itself names none. The next one speaks of the academic years 2017-18 to 2019-20, the years of the auditor's review of admissions decisions. Whether the gap was the same in each of them isn't printed.
+- **Freshmen and transfers.** The report covers both unless it says otherwise, and it doesn't split this comparison.
+- **The same rating is not the same file.** Major, courses, time of admission and letters asked for later can differ. The auditor doesn't hold these equal.
+- **Ratings depend on the reader.** The same report says that some readers were too strict and others too lenient (pages 41 to 43).
+- **The data.** Applicants report about themselves, and corrections don't always reach the files. The auditor therefore calls the data "of undetermined reliability", says that this may affect the precision of the numbers, and judges the evidence sufficient in total (page 71).
+- **Lower ratings.** "The campuses denied thousands of resident applicants admission while simultaneously admitting nonresident applicants with lower ratings" is about the campuses together. "Nonresident" there includes international applicants. It doesn't say that each place went from one person to another.
+- **No motive.** The line on tuition is about enrollment in general, from minutes before the change of 2011. The report doesn't say that money decided these cases.
+- **Donors are another matter.** The 64 people whom the audit calls unfairly admitted for their connections are not part of this comparison.
+- **Averages of grades and scores** cover admitted freshmen of all UCLA colleges. They are not split by rating.
+- **Old and new.** The comparison ends with 2019-20. It says nothing about admissions at UCLA after that.
+- **The first sentence and the last one of the post are opinion.** "Second-class" is a judgment, not a term of the audit.

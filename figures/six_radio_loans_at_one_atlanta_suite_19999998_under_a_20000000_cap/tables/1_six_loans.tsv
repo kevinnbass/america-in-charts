@@ -1,0 +1,10 @@
+borrower	loan_number	paid_out	loan_dollars	employees_listed	forgiven_on	forgiven_dollars	bank	row_in_official_file
+Cumulus Broadcasting LLC	8695278602	2021-03-25	9822232	500	2021-10-14	9874617.24	Fifth Third Bank	265939
+CMP Susquehanna LLC	8837408600	2021-03-25	8496322	500	2021-10-20	8543051.77	Fifth Third Bank	265953
+San Francisco Radio Assets LLC	5049768609	2021-03-20	784172	69	2021-10-06	788201.77	Fifth Third Bank	269682
+Chicago FM Radio Assets LLC	5219958600	2021-03-20	420860	36	2021-10-06	423081.21	Fifth Third Bank	273946
+Chicago Radio Assets LLC	5399328606	2021-03-20	253050	22	2021-10-06	254385.54	Fifth Third Bank	280335
+DC Radio Assets LLC	5004718601	2021-03-20	223362	14	2021-10-06	224540.85	Fifth Third Bank	282571
+all six			19999998	1141		20107878.38		
+limit for one corporate group			20000000					
+limit minus the six loans			2					

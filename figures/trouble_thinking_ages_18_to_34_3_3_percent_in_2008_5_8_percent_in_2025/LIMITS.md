@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Answers, not diagnoses.** The form asks whether a person has "serious difficulty concentrating, remembering, or making decisions" because of a physical, mental or emotional condition. Yes or no. It isn't a test, and it says nothing about intelligence, dementia or any illness.
+- **More trouble, or more readiness to report it?** The table can't tell the two apart. The question has stayed the same since 2008. How people understand it, and how freely they say yes, may have changed.
+- **One person can answer for the home.** The form is filled out for everyone living at the address. So "self-reported" isn't exact either.
+- **Ages 65 to 74, not all older people.** At 75 and over the share was 11.27% in 2025. Everybody 65 and over taken together had 7.77%, more than ages 18 to 34, and that was so in every year of the table.
+- **Who is counted.** Civilians living outside institutions. People in nursing homes and prisons aren't in it.
+- **Not the same people.** Each year is a new sample. Nobody is followed from 2008 to 2025, and those who were 18 to 34 in 2008 were 35 to 51 in 2025.
+- **The lead is small and got smaller.** 0.35 points in 2022, 0.86 in 2024, 0.59 in 2025. In 2021 the two shares were almost the same: 5.03% and 5.07%.
+- **It didn't rise every year.** The share of ages 18 to 34 was below the year before in 2010 and in 2025.
+- **2020 is missing.** The Bureau published experimental estimates instead of the standard ones for that year, so the line has a gap between 2019 and 2021. Its guidance for 2021 says that this question can be compared with 2019.
+- **Nothing before 2008.** The question was new in 2008, and the Bureau says that it shouldn't be compared with the earlier one.
+- **A survey has margins of error.** `tables/4_margins_of_error_as_printed.tsv` has the Bureau's margins for the counts of 2008 and 2025. The shares here are worked out from the counts; no test of a difference is made.
+- **Numbers of people.** The country had more young adults in 2025 (76.4 million in the table, against 68.4 million in 2008). That is part of the step from 2.2 to 4.4 million. The shares take it out.
+- **Ages 65 to 74 grew in number, too:** 1,116,096 with the difficulty in 2008 and 1,894,389 in 2025, though their share went down.
+- **Why it changed** isn't measured here.

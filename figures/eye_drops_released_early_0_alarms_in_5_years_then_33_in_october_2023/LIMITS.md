@@ -1,0 +1,17 @@
+# What these papers can't carry
+- **Not Walmart's request.** The letter says "a customer request". Walmart sold the product, and the company also names a distributor, Velocity Pharma. Neither is named as the one who asked.
+- **No pressure and no knowledge is shown.** The papers don't say what the customer asked for, or whether the customer knew that studies were open.
+- **The reason is the factory's own account,** as the FDA reports it.
+- **No count of early bottles.** The letter says "batches". The 33,984 bottles of Equate are all lots in the recall.
+- **The date is likely, not certain.** The inspection form tells of a new product released on August 28, 2023, "to fulfill a customer request", with the studies still open on October 13, 2023. The product's name is blacked out there. The details fit the letter's passage on Equate.
+- **Unfinished studies aren't a failed test.** The letter doesn't say that an Equate batch failed a test.
+- **The recall had another reason,** insanitary conditions. The database gives "Non-Sterility" as the reason for all 22 entries.
+- **The 33 aren't bottles.** They are samples of air, surfaces and workers in the filling areas. Six more were at the lower alert level, which makes 39 in all.
+- **Zero in five years is what the lab reported.** It also reported four results at the alert level. The letter says that results were made up or altered; it doesn't say how many.
+- **The form is a first record.** It says of itself that its observations "do not represent a final Agency determination". The warning letter came five months later and repeats the early release, the made-up results, the 33 and the barefoot workers. The words "standard practice" on working barefoot, and the five years, stand in the form only.
+- **Harm.** That no report had come in by the fall of 2023 doesn't prove that nobody was harmed. No paper here ties an injury to these drops.
+- **The three complaints are complaints.** The form gives a few words of each and blacks out the products. It says that the company didn't properly assess the batches for germs. It doesn't say what caused the complaints, or that they were about Equate.
+- **Two start days.** The database dates the recall November 13, 2023, the letter November 15.
+- **Later changes at the plant aren't in these papers.** The plant stood on the FDA's import alert 66-40 on January 1, 2027. The warning letter's page shows no closing letter on that day.
+- **Totals.** The bottles are what the company's recall covered, added up over 22 entries. They aren't bottles sold, used or returned.
+- **The first line of the post is an opinion.** One factory doesn't measure all drug factories.

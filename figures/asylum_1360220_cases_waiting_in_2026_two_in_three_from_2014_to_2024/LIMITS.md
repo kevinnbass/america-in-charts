@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **Only the immigration service.** Asylum claims before an immigration judge are not in these numbers. Homeland Security counts 885,610 such cases received in fiscal 2024.
+- **Two dates, two tables.** 1,268,810 is the count on January 31, 2025, for cases filed in fiscal 2014 to 2024. 1,360,220 is the count on September 30, 2026, for cases of any year. They come from two offices' tables, so the difference between them isn't a change.
+- **Older cases are missing from the first number.** The table by filing year starts with fiscal 2014.
+- **Cases, not people.** "Each case may include multiple individuals."
+- **Closed isn't decided.** "Closed" holds cases that were administratively closed or terminated. It is counted as finished here, as Homeland Security does.
+- **The 14.7 years** set the pending cases against finished minus new cases of fiscal 2026 alone. USCIS says that some actions, such as administrative closures and transfers, aren't reflected in its report and that pending counts can't be worked out from earlier reports. Another year's pace gives another number.
+- **The 180 days** apply unless there are exceptional circumstances, leave out the appeal, and give nobody a right that a court enforces.
+- **No share of approvals.** Cases granted in a year were often filed in other years, so grants can't be divided by filings.
+- **No comparison with the 1990s.** The OECD's series of asylum seekers gives 148,695 for 1995 and 1,176,050 for 2023, but the two don't count the same thing. The immigration service's Statistical Yearbook for 1995 says of its asylum numbers that they "pertain only to asylum cases filed with INS asylum officers". In the United Nations refugee agency's table, the 2023 number is the sum of people at the immigration service (643,017) and people in the immigration courts (533,034).
+- **No cause.** The tables don't say what part laws, arrivals, staff or money had.

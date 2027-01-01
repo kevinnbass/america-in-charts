@@ -1,0 +1,7 @@
+where	level	last_five_years	read_october_16_to_18_2023
+cleanest zone (Grade A)	action	0	15
+zone around it (Grade B)	action	0	5
+workers	action	0	13
+zone around it (Grade B)	alert		1
+workers	alert		5
+all places together	alert	4	

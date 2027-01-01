@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not an official percentage.** The Census Bureau publishes the records. The shares are our count with its final weight for each person. With the other weight in the file, the one for published labor statistics, construction in November 2026 is 27.0% and computer and math jobs are 30.4%.
+- **November only.** No yearly averages. October 2025 has no file: the survey was not taken during the lapse in federal funding. November 2025 was.
+- **Not "the highest ever" and not "every year".** Construction was highest in November 2024, and the share fell in 12 of the 32 steps from one November to the next. In computer and math jobs November 2026 is the highest of these 24 Novembers.
+- **2002 to 2003.** The industry code for construction went from 60 to 770 with a new code system. Within each system it picks exactly the people whom the broad industry group "Construction" picks, but the borders of the two systems may differ. The share of all workers rose in the same year too, from 13.2% to 14.6%.
+- **Computer and math jobs start in 2003.** The older code covered "mathematical and computer scientists", a narrower group, so the years before don't belong on the same line.
+- **Chance.** With simple sampling, the margin of error (95%) for construction in November 2026 would be about 1.8 points up or down, and for computer and math jobs about 2.5. The survey draws whole households and areas, so the real margins are wider. No test of significance was made. The distance from 10% to 27% is far outside them, a move of a point or two isn't.
+- **New population counts.** The weights are fitted to new population estimates at times, and the files for January 2026 were corrected for that. That can move the numbers from one year to the next. Don't turn the numbers here into a share of new jobs.
+- **New sample.** A sample based on the 2020 census has been coming in step by step since May 2025.
+- **Ages.** Among construction workers 25 to 54 alone the share rose too, from 10.5% to 29.8%. That is one age band, not a full correction for age.
+- **Born abroad isn't the same as new, or as here illegally.** The survey records citizenship. It doesn't record visas or legal status. Somebody who came as a baby counts as born abroad.
+- **Construction isn't only building sites,** and computer jobs aren't only programmers or software companies.
+- **Who is missing.** Armed forces, people in institutions and second jobs.
+- **No cause.** The files don't say why the share rose or fell, and name no government.

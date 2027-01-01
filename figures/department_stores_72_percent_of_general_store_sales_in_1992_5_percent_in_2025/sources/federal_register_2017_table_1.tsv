@@ -1,0 +1,6 @@
+page	code_2012	title_2012	part	code_2017	title_2017
+44887	452111	Department Stores (except Discount Department Stores)		452210	Department Stores
+44887	452112	Discount Department Stores	insignificant perishable grocery sales	452210	Department Stores
+44887	452112	Discount Department Stores	significant perishable grocery sales	452311	Warehouse Clubs and Supercenters
+44887	452910	Warehouse Clubs and Supercenters		452311	Warehouse Clubs and Supercenters
+44887	452990	All Other General Merchandise Stores		452319	All Other General Merchandise Stores

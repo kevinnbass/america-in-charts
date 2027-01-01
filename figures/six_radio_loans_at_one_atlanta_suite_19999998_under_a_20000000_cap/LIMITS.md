@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **Ownership.** The $20,000,000 limit covers companies with a common majority owner. The loan file has no field for owners. Six equal addresses and one bank point to a link, they don't prove a common majority owner. Cumulus Media reports a matching sum, bank and time for its subsidiaries, without loan numbers or names.
+- **Intent.** The distance of two dollars is arithmetic. It says nothing about why the sum is what it is. No authority's finding against these six borrowers is part of these papers.
+- **Who could borrow.** Larger radio groups could qualify location by location, with no more than 500 employees at each and a certification on local or emergency information. Two of the six list 500 employees. The file doesn't say how many locations stand behind that number, so it says nothing on whether the test was met.
+- **The size line.** $41.5 million is the general size standard for radio stations, as an average of yearly receipts. The revenue of Cumulus Media is shown for single years. The rule above made an exception from size for radio groups.
+- **Forgiveness is not the loan.** The limit is about loans. The amounts forgiven, $20,107,878.38 together, can include interest. The file has no field for interest.
+- **Large loans only.** The file holds loans of $150,000 and more, by the current amount. Shares of radio loans don't cover smaller ones. Second loans are left out of the radio sums, too.
+- **Radio stations** are loans with the industry code 515112, as the borrower or the bank entered it.
+- **Dates.** The field DateApproved is the day the loan was funded, by the official list of fields.
+- **Employees** are the number on the loan form. They aren't a count of jobs saved, and one person can work for more than one company.
+- **Two years are no trend.** The program's first loans ran in 2020 and 2021 only.

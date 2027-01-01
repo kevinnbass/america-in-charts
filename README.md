@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### In 1948, 20% of America moved. In 2023, 8% did.
+
+![Share of people in the United States living in a different home than a year earlier, 1948 to 2023: 20.2% in 1948, 21.2% in 1951, 20.2% in 1985, 7.8% in 2023](figures/people_who_moved_within_a_year_20_percent_in_1948_8_percent_in_2023/CARD.png)
+
+Of the people in the United States, 20.2% lived in a different home than a year earlier in 1948 and 7.8% in 2023, and the number of movers fell from 28.7 to 25.6 million while the population counted more than doubled. What speaks against a big reading: the share was back at 20.2% in 1985, the question was reworded in 2004, an older population explains about one of the 12.4 points, and another Census Bureau survey gives a higher share (12.1% in 2023, 11.6% in 2025), though it is falling as well.
+
+Folder: [figures/people_who_moved_within_a_year_20_percent_in_1948_8_percent_in_2023/](figures/people_who_moved_within_a_year_20_percent_in_1948_8_percent_in_2023/) · [LIMITS](figures/people_who_moved_within_a_year_20_percent_in_1948_8_percent_in_2023/LIMITS.md)
+
+#### Young men living with a spouse or partner: 83% in 1967, 50% in 2023
+
+![Share of American men aged 25 to 34 who live with a spouse or an unmarried partner, every year from 1967 to 2023: 83% in 1967, 50% in 2023](figures/young_men_living_with_a_spouse_or_partner_83_percent_in_1967_50_percent_in_2023/CARD.png)
+
+In 1967, 82.9% of American men aged 25 to 34 lived with a spouse or an unmarried partner; in 2023 it was 50.3%, with the share living with a spouse down 47.6 points and the share living with an unmarried partner up 15.0. What speaks against a big reading: the way partners are counted changed in 1996 and 2007, most of the fall came before 1990, the lowest year was 2020 (48.0%), and the number of these men who live with somebody rose, because there are twice as many of them.
+
+Folder: [figures/young_men_living_with_a_spouse_or_partner_83_percent_in_1967_50_percent_in_2023/](figures/young_men_living_with_a_spouse_or_partner_83_percent_in_1967_50_percent_in_2023/) · [LIMITS](figures/young_men_living_with_a_spouse_or_partner_83_percent_in_1967_50_percent_in_2023/LIMITS.md)
+
 #### By 2024, most women 15 to 44 had never given birth: 54%, up from 42% in 1990
 
 ![Share of U.S. women aged 15 to 44 who had never given birth, every survey year from 1990 to 2024: 42% in 1990, 47% in 2010, 50% in 2018, 54% in 2024](figures/women_15_to_44_who_had_never_given_birth_42_percent_in_1990_54_percent_in_2024/CARD.png)
@@ -490,6 +506,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### The big box beat the department store, 84% to 5%
+
+![Share of sales at U.S. general merchandise stores, every full year 1992 to 2025: department stores 72% to 5%, warehouse clubs and supercenters 16% to 84%, crossing in 2003](figures/department_stores_72_percent_of_general_store_sales_in_1992_5_percent_in_2025/CARD.png)
+
+Department stores took 72% of all sales at U.S. general merchandise stores in 1992 and 5% in 2025, while warehouse clubs and supercenters went from 16% to 84%. What speaks against a big reading: a discount store that adds a lot of fresh food is counted as a supercenter instead, so part of the fall can be a new label; the share has held at about 5% since 2021; and it is a share of general merchandise stores, not of all retail or online shopping.
+
+Folder: [figures/department_stores_72_percent_of_general_store_sales_in_1992_5_percent_in_2025/](figures/department_stores_72_percent_of_general_store_sales_in_1992_5_percent_in_2025/) · [LIMITS](figures/department_stores_72_percent_of_general_store_sales_in_1992_5_percent_in_2025/LIMITS.md)
+
+#### Construction workers born abroad: 10% in 1994, 27% in 2026
+
+![Share of people working in U.S. construction who were born abroad, every November from 1994 to 2026: 10 percent in 1994, 30 percent in 2024, 27 percent in 2026. All workers: 19 percent in 2026](figures/construction_workers_born_abroad_10_percent_in_1994_27_percent_in_2026/CARD.png)
+
+Of the people working in U.S. construction, 10.4% were born abroad in November 1994 and 27.2% in November 2026; in computer and math jobs it was 19.3% in November 2003 and 30.4% in November 2026. What speaks against a big reading: the construction share has come down from 30.1% in 2024, the industry codes changed in 2003, the number of native-born workers grew in both groups, more than a third of these immigrants are U.S. citizens now, and the percentages are our own count from survey records that show no cause.
+
+Folder: [figures/construction_workers_born_abroad_10_percent_in_1994_27_percent_in_2026/](figures/construction_workers_born_abroad_10_percent_in_1994_27_percent_in_2026/) · [LIMITS](figures/construction_workers_born_abroad_10_percent_in_1994_27_percent_in_2026/LIMITS.md)
+
 #### Doctors' offices that belong to big firms: about 1 in 700 in 1978, nearly 1 in 4 in 2023
 
 ![Share of U.S. doctors' offices with paid staff that belong to a firm with 1,000 or more employees, every year from 1978 to 2023: 0.1 percent in 1978, 24 percent in 2023](figures/doctors_offices_at_big_firms_1_in_700_in_1978_nearly_1_in_4_in_2023/CARD.png)
@@ -804,6 +836,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### UCLA gave the same rating to both, and Californians got in far less often
+
+![The passage on page 64 of the audit, with the words almost three times more likely to be admitted than California resident applicants who received the same rating marked in yellow](figures/ucla_same_rating_out_of_state_almost_3_times_as_likely_2017_to_2020/CARD.png)
+
+At UCLA's College of Letters and Science, applicants from other U.S. states whom UCLA's own readers rated "Recommend for Admission" were almost three times as likely to be admitted as Californians with the same rating, the California State Auditor found in a 2020 report on admissions for 2017-18 to 2019-20. What speaks against a big reading: it is one rating in one college, the report prints neither rate, most applicants with the highest ratings were admitted wherever they lived, and out-of-state freshmen admitted to UCLA had higher average test scores (1,490 against 1,424 in fall 2019).
+
+Folder: [figures/ucla_same_rating_out_of_state_almost_3_times_as_likely_2017_to_2020/](figures/ucla_same_rating_out_of_state_almost_3_times_as_likely_2017_to_2020/) · [LIMITS](figures/ucla_same_rating_out_of_state_almost_3_times_as_likely_2017_to_2020/LIMITS.md)
+
 #### Berkeley let in 17 low-rated applicants sent by its fundraising office
 
 ![The auditor's sentences on the 17 applicants and on the five with the lowest rating from both readers, key words in yellow](figures/berkeley_admitted_17_applicants_over_donor_ties_5_rated_lowest_by_both_readers/CARD.png)
@@ -1024,6 +1064,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### Six radio companies, one Atlanta suite: $2 under the $20 million cap
+
+![Six loans set end to end, from zero to $19,999,998, against the limit of $20,000,000 for one corporate group](figures/six_radio_loans_at_one_atlanta_suite_19999998_under_a_20000000_cap/CARD.png)
+
+In March 2021, six radio companies that list one office suite in Atlanta got $19,999,998 in loans of the Paycheck Protection Program, two dollars under the $20,000,000 limit for one corporate group, and all six were forgiven in October 2021. What speaks against a big reading: the limit covers companies with one majority owner and the loan file names no owners, Congress had let radio groups qualify location by location, and nothing in the papers says how the sum came about.
+
+Folder: [figures/six_radio_loans_at_one_atlanta_suite_19999998_under_a_20000000_cap/](figures/six_radio_loans_at_one_atlanta_suite_19999998_under_a_20000000_cap/) · [LIMITS](figures/six_radio_loans_at_one_atlanta_suite_19999998_under_a_20000000_cap/LIMITS.md)
+
 #### Governments are terrible at un-publishing things
 
 ![Two bars: 20,000 copies of Spycatcher that its publishers had hoped to sell, about 715,000 printed in America by October 1987](figures/governments_are_terrible_at_un_publishing_things/CARD.png)
@@ -1065,6 +1113,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Asylum: 1,360,220 cases waiting in September 2026, two in three of those filed from 2014 to 2024 still waiting in January 2025
+
+![Asylum cases filed with the immigration service in each fiscal year from 2014 to 2024, and how many were still pending on January 31, 2025: 1,268,810 of 1,896,100](figures/asylum_1360220_cases_waiting_in_2026_two_in_three_from_2014_to_2024/CARD.png)
+
+On September 30, 2026, 1,360,220 asylum applications were awaiting a decision at the federal immigration service, and of the 1,896,100 cases filed there from fiscal 2014 to 2024, two in three (1,268,810) were still pending on January 31, 2025. What speaks against a big reading: 58% of those pending cases had been filed in fiscal 2023 or 2024, the service finished more cases than it received in fiscal 2026 (212,952 against 120,194), and claims in the immigration courts are not in these numbers.
+
+Folder: [figures/asylum_1360220_cases_waiting_in_2026_two_in_three_from_2014_to_2024/](figures/asylum_1360220_cases_waiting_in_2026_two_in_three_from_2014_to_2024/) · [LIMITS](figures/asylum_1360220_cases_waiting_in_2026_two_in_three_from_2014_to_2024/LIMITS.md)
 
 #### Georgia: 0.7% foreign-born in 1850, 0.7% in 1970, 11.7% in 2025
 
@@ -1285,6 +1341,22 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Adults under 35 now report more trouble thinking than ages 65–74
+
+![Share with serious difficulty concentrating, remembering or making decisions, 2008 to 2025: ages 18 to 34 from 3.3% to 5.8%, ages 65 to 74 from 5.6% to 5.2%](figures/trouble_thinking_ages_18_to_34_3_3_percent_in_2008_5_8_percent_in_2025/CARD.png)
+
+In 2008, 3.3% of Americans aged 18 to 34 had serious difficulty concentrating, remembering or making decisions, against 5.6% of those aged 65 to 74; in 2025 it was 5.8% against 5.2%, in the Census Bureau's yearly survey. What speaks against a big reading: at 75 and over it is still far higher (11.3%), and so it is for everybody 65 and over taken together (7.8%), the younger share fell a little in 2025, and these are answers from households, not diagnoses, so the numbers can't tell more trouble from more readiness to report it.
+
+Folder: [figures/trouble_thinking_ages_18_to_34_3_3_percent_in_2008_5_8_percent_in_2025/](figures/trouble_thinking_ages_18_to_34_3_3_percent_in_2008_5_8_percent_in_2025/) · [LIMITS](figures/trouble_thinking_ages_18_to_34_3_3_percent_in_2008_5_8_percent_in_2025/LIMITS.md)
+
+#### Eye drops released early, and a lab with 0 alarms in five years and 33 in three days
+
+![The FDA's sentence on the customer request, marked in yellow, and the three months of shelf tests behind the expiration date](figures/eye_drops_released_early_0_alarms_in_5_years_then_33_in_october_2023/CARD.png)
+
+A factory in India released batches of Equate eye drops, sold at Walmart, before its process studies were finished, "due to a customer request", and its lab, which had reported 0 action-level germ results in five years, had 33 in samples read on October 16 to 18, 2023, during an FDA inspection. What speaks against a big reading: the FDA's letter of March 2024 doesn't name the customer or count the early bottles, the recall of 3,518,460 bottles in November 2023 was over conditions in the plant and not over the early release, and the 33 are samples of rooms and workers, not of drops.
+
+Folder: [figures/eye_drops_released_early_0_alarms_in_5_years_then_33_in_october_2023/](figures/eye_drops_released_early_0_alarms_in_5_years_then_33_in_october_2023/) · [LIMITS](figures/eye_drops_released_early_0_alarms_in_5_years_then_33_in_october_2023/LIMITS.md)
 
 #### Kids' reported autism diagnoses nearly doubled: 2.7% in 2016, 5.4% in 2025
 

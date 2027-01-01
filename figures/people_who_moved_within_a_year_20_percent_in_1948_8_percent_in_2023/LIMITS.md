@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Two days, not all moves.** The survey compares the home on the day of the interview with the home a year before. It counts people, not trips. Who moved twice counts once; who moved away and came back counts as not moved.
+- **Who is in it.** People age 1 and older living in the United States who are civilians of 15 or older or live with one. People in institutions such as prisons and nursing homes are not in it. It counts residents, not citizens. In 1948 it was the civilian population with some soldiers living with their families or off post, in the continental United States.
+- **From abroad.** People who came from another country, Puerto Rico or the Island Areas count as movers. Without them the share is 19.9% in 1948 and 7.4% in 2023.
+- **It is a sample.** For 1948 the Bureau wrote that the share living in the same house, 79.8%, had a chance of about 19 in 20 to lie between 79.3% and 80.3% in a full count. It gives no such range for 2023 in these tables, and no change is tested here.
+- **Years without a number.** The one-year question was not asked from 1972 to 1975 and from 1977 to 1980. Nothing is filled in.
+- **The question changed in 2004**, from March 1 of the year before to one year ago. The Bureau expects no appreciable effect and asks readers to know of it.
+- **Counties around 2000 to 2005.** The Bureau warns against comparing moves within and between counties in those years with other years, because the answers were processed differently. The total isn't named in that warning.
+- **Pandemic years.** The Bureau says that changes in how the survey was done may have influenced 2020, 2021 and 2022.
+- **New population numbers.** Several years stand twice or three times, worked out with older and newer population numbers. The differences in the share are at most 0.3 points.
+- **Ages.** The groups of 1948 and 2023 were joined where they differ: 1 to 13 and 14 to 17 in 1948, 1 to 4, 5 to 9, 10 to 14 and 15 to 17 in 2023. "8.8%" is arithmetic with seven broad groups, not a number of the Bureau. It holds only age constant, not income, family, or who owns and who rents.
+- **The other survey.** The American Community Survey gives higher shares, 12.1% in 2023. It isn't continued from this series and doesn't continue it. It has no standard number for 2020.
+- **Why it fell** is not measured here. The tables don't say whether people were content, stuck or priced out, and name no government.

@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Only general merchandise stores.** The shares are parts of the sales at general merchandise stores (code 452), not of all retail or of all shopping.
+- **Sorted by main business.** Each store counts with its whole sales in one group. Groceries sold at a supercenter are in the supercenter's sales. That is one reason why that line is so large.
+- **The line between the groups is fresh food.** Under the sorting used here, discount department stores with "insignificant perishable grocery sales" are department stores (452210), and those with "significant perishable grocery sales" are warehouse clubs and supercenters (452311). Stores that changed groups, stores that closed and stores that opened are not shown apart.
+- **Online.** Electronic shopping and mail-order houses are a separate line (4541). The tables don't isolate every online sale, and they don't show where a customer of a department store went.
+- **Prices.** Sales are in the dollars of each year and not adjusted for rising prices. That goes for the comparison of department stores in 2000 with clubs and supercenters in 2025, too: 787,350 is 3.4 times 232,475, so prices would have to more than triple to make the two equal.
+- **Estimates.** The numbers come from monthly and annual surveys and administrative records. They are revised later. October 2026 is preliminary and November 2026 is an advance estimate from a smaller sample.
+- **Businesses with paid employees only,** in all years of this edition. Editions before April 2025 included businesses without employees, so their numbers don't fit beside these.
+- **Not every year down.** The full-year share rose in 2021 and in 2023. The lowest full year is 2020, at 4.2%.
+- **Number of stores.** It is from another data set, which ends with 2023. A lower number doesn't say that so many stores closed: some can have moved to another group.
+- **The start year.** The sales table starts with 1992. Nothing here speaks for the years before.
+- **No cause, no company.** The tables name no company and give no reason.
