@@ -1238,7 +1238,7 @@ Folder: [figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/](fi
 
 ![Share of sons with at least as much income at 30 as their father, by the son's year of birth: 95% for 1940, 80% for 1950, 41% for 1984](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/CARD.png)
 
-Of the sons born in 1940, 95 percent had at least as much income at 30 as their fathers had at about that age, of those born in 1984 it was 41 percent, every year of birth between out of the table of Opportunity Insights. What speaks against a big reading: it's an estimate, most of the fall was over by the sons born in 1964, and a count of real families that measures the fathers later in life comes out flat, at 47 and 50 percent.
+Of the sons born in 1940, 95 percent had at least as much income at 30 as their fathers had at about that age, of those born in 1984 it was 41 percent, every year of birth between out of the table of Opportunity Insights; another card has every fourth year as bars. What speaks against a big reading: it's an estimate, most of the fall was over by the sons born in 1964, and a count of real families that measures the fathers later in life comes out flat, at 47 and 50 percent.
 
 Folder: [figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/) · [LIMITS](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/LIMITS.md)
 
