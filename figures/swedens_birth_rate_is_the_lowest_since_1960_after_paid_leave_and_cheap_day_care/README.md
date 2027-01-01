@@ -28,7 +28,7 @@ The loss is an average over the ten years after the first birth, against what th
 **The yardstick changes between the third and the fourth line of the table.** For first births before 1976 the study takes incomes from pension records, where very small incomes count as zero and high ones are capped; from 1976 on it uses the income and tax register. So the post and the card compare from 1976 on.
 
 ## What Sweden offers
-- 480 days of paid parental leave for each child, shared by the parents; 390 of them are based on income (Swedish Social Insurance Agency).
+- 480 days of paid parental leave for a child (660 for twins), shared by the parents; 390 of them are based on income (Swedish Social Insurance Agency).
 - Preschools subsidized by taxes and widely available from the age of one (Swedish Institute).
 - Since 2002 a cap on day care fees (IFAU 2008:29, page 8).
 

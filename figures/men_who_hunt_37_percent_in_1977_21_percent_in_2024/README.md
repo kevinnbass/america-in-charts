@@ -28,7 +28,7 @@ All 27 surveys: `tables/1_every_survey_1977_2024.tsv`.
 Men who grew up in open country or on a farm went from 31% to 15% of all men (`tables/2_men_by_the_place_they_grew_up_in.tsv`).
 
 ## Licenses
-The number of people with a paid hunting license was 16.7 million at the top, in the early 1980s, and 15.8 million for 2024 (`tables/3_license_holders.tsv`). America grew by more than 100 million people in that time.
+The states together counted 16.7 million holders of a paid hunting license at the top, in the early 1980s, and 15.8 million for 2024 (`tables/3_license_holders.tsv`). A hunter with a license in two states counts in both. America grew by more than 100 million people in that time.
 
 ## School money for hunting classes
 In 2022 Congress banned federal school money for training with dangerous weapons. The Education Department read that to cover archery and hunting classes. On September 26, 2023 the House voted 424 to 1 to allow them (216 Republicans and 208 Democrats for it), and on October 6, 2023 it was law.
