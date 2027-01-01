@@ -1,0 +1,3 @@
+party	yes	no	present	not_voting	source
+Democrats	86	98	2	27	https://clerk.house.gov/evs/2025/roll305.xml
+Republicans	199	0	0	20	https://clerk.house.gov/evs/2025/roll305.xml

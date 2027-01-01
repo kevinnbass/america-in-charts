@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **One article.** All sums of the count come from two historians who cite memos of the FBI, among them a memo of September 1965 on the SOLO funds from September 1958 to June 30, 1965. This page doesn't hold the memos themselves. The article states its authors' views, not the position of any part of the government.
+- **Running totals.** The bars show all money up to a date, not the money of one year. The dates are the ones that the article names, so the steps between them are of unequal length: 16 months, 3 years, under 2 years, almost 3 years.
+- **After April 1968.** The article gives the total of more than $28 million on page 25 and no sums in between. It doesn't say when the last money came. The operation officially ended in 1977, and Jack Childs died in August 1980.
+- **Chinese money.** By the end of September 1960 another $50,000 had come from the Chinese Communists. It isn't in the $519,885. The article doesn't say whether it is in the later running totals.
+- **The day of the opinion.** The number for September 1960 is from some days before the case was argued and eight months before it was decided. There is no number here for June 1961.
+- **Who knew.** None of these papers says whom the FBI had told about the cash, or whether the board, the Justice Department or the Court knew of it. This page doesn't say that anybody was misled.
+- **Whose finding.** "No evidence" is the board's finding, which the Court repeats. The board's hearings ended on July 1, 1952. The board went over parts of its record again later, when the courts sent the case back.
+- **Dollars of 2026.** The index is the yearly consumer price index as the Federal Reserve Bank of Minneapolis prints it. Its number for 2026 is the bank's estimate. The $145 million is a floor: 1968 and 1980 are the years with the highest prices in which the money can have come, by the article's dates.
+- **The boxes.** The article cites memos of January and July 1966 for "more than a million dollars stashed in safe-deposit boxes". By September 1963 it was nearly $300,000.
+- **The government bonds.** The idea was "briefly considered". The article doesn't say that any were bought.
+- **People.** The article is about a party and its leaders. It says nothing about what ordinary members knew, and nothing here is about anybody who is a Communist now.
+- **The law.** 50 U.S.C. 841 holds findings of Congress. They are not findings of a court.

@@ -1,0 +1,11 @@
+file_here	address	opened	sha256_of_the_official_file	what
+undp_gender_development_index_2023.tsv	https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_GDI_Table.xlsx	2027-01-01	6bb2e3ec867a4b28782109fa6f1c3af31fde0e7c2cf7413031b2076edc076a0b	UNDP, Human Development Report 2025, Table 4, the 193 ranked countries
+passages.tsv	https://hdr.undp.org/sites/default/files/2025_HDR/hdr2025_technical_notes.pdf	2027-01-01	2a6bb5d222eab4fd9cf4ff6063b351dcd222122c775e3150f515695758a01116	UNDP, Technical notes 2025, p. 8
+passages.tsv	https://hdr.undp.org/sites/default/files/2023-24_HDR/hdr2023-24_technical_notes.pdf	2027-01-01	87d2a0236800bd9264cd7634f8e910241cc2d109f3913787dfe1076f8c4f2a36	UNDP, Technical notes 2023/2024
+passages.tsv	https://hdr.undp.org/sites/default/files/2021-22_HDR/hdr2021-22_technical_notes.pdf	2027-01-01	bc5513c691372a838e4511c0fcc27c69d90d2ee2d00b0c0513caf03a071f8599	UNDP, Technical notes 2021/2022
+passages.tsv	https://bjs.ojp.gov/content/pub/pdf/ntcm_2014.pdf	2027-01-01	8188692acf174802895092badb46ea64880888f1d15df04a432ddded0506caa6	Bureau of Justice Statistics, edition of September 2014
+passages.tsv	https://bjs.ojp.gov/content/pub/pdf/ntcm.pdf	2027-01-01	c8b4a32e3c0ce0f6b3be408c5831a9735dffa3d6d1fc2b42b5d93f3764b77dec	Bureau of Justice Statistics, edition of October 2004
+passages.tsv	https://www.everycrsreport.com/reports/R45410.html	2027-01-01	cd37a534f80862ef0996370137e6f25442e8443d958206d7a6cdbe02b6f187ff	Congressional Research Service, R45410
+passages.tsv	https://www.law.cornell.edu/uscode/text/20/6311	2027-01-01	7d358e2a74feebe695df48392f92983bae410e3ce426b535c3de1e71a5fd63f5	20 U.S.C. 6311
+passages.tsv	https://www.brookings.edu/articles/the-unreported-gender-gap-in-high-school-graduation-rates	2027-01-01	a7b3d5b2524d2b553ec2c2739b70aed6d4aa801dbdd1fb9dc7b67f2585a7d235	Brookings Institution, January 12, 2021
+graduation_table_groups.tsv	https://nces.ed.gov/programs/digest/d23/tables/dt23_219.46.asp	2027-01-01	df51a5b764e1a998b7029fe6ce96f289f23a82ffe5802b5880d7785d33279638	National Center for Education Statistics, Digest 2023, Table 219.46, United States, 2021-22

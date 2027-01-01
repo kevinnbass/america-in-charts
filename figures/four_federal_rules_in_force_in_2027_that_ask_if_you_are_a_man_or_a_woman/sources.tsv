@@ -1,0 +1,16 @@
+key	what_it_is	address	day_opened	sha256_of_the_saved_file
+usc29	U.S. Code, title 29, section 12, in effect on December 17, 2026	https://uscode.house.gov/us/usc/t29/s12/	2027-01-01	8be9eb13eb4ba8d8367f6b6feead12f390e9297a10d8234017418a49d2f8f9e7
+usc42	U.S. Code, title 42, section 300gg-13, in effect on December 17, 2026	https://uscode.house.gov/us/usc/t42/s300gg-13/	2027-01-01	4626c068a36197cdde281e62a9b8346e84a0f6683599041594b5f051ffb7dd11
+hrsa	Health Resources and Services Administration, Federal Register, January 12, 2022, page 1764	https://www.govinfo.gov/content/pkg/FR-2022-01-12/pdf/2022-00364.pdf	2027-01-01	eceb0df1f0a163fcec27261fae51300f6dc403f13701da93ac720fef842c2f39
+hcgov	HealthCare.gov, Birth control benefits	https://www.healthcare.gov/coverage/birth-control-benefits/	2027-01-01	44936f1979da97b37d6b250e25e5de609136b2639bccc2d0366a0e5321c23228
+cfr	Code of Federal Regulations, title 28, section 115.15, edition of July 1, 2025, page 528	https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/pdf/CFR-2025-title28-vol2-sec115-15.pdf	2027-01-01	d3536e0f89627d9bc14f958a95afc9c1b7cee37b97324c30fe596aeffac1ad77
+ecfr	eCFR, list of versions of title 28, part 115: section 115.15 last changed December 29, 2016	https://www.ecfr.gov/api/versioner/v1/versions/title-28.json?part=115	2027-01-01	27bb9f4be8ee5110277f482551de82e7e7c81c6464c5c73fa7f718f478997f37
+ecfrday	eCFR, list of titles: title 28 complete to December 30, 2026	https://www.ecfr.gov/api/versioner/v1/titles.json	2027-01-01	7169a9f82b10c308685240140c838e51454c16b400651ea1b2c05d7ef4a1b9ef
+doj12	Department of Justice, final rule, Federal Register, June 20, 2012, pages 37131, 37132	https://www.govinfo.gov/content/pkg/FR-2012-06-20/html/2012-12427.htm	2027-01-01	d71f3f988e523ef8369945a10c10ddb15e9b08886591dc6c67e3b733188fd34b
+doj26	Department of Justice, proposed rule, Federal Register, December 3, 2026, page 77804	https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24581.pdf	2027-01-01	f1a7f275a4f0e6ce5b1bae23cc88f91c38d038b2dc2533d1e91d3c79bdec1ed0
+bjs	Bureau of Justice Statistics, Characteristics of Sexual Victimization in Prisons Reported by Inmates, 2023-24, October 2026, tables 1.1, 1.4, 2.6	https://bjs.ojp.gov/document/csvpri2324st.pdf	2027-01-01	967770f8f513852e62040a5a334da83112cc5cfed6db429e59252509ff8df4be
+usc8	U.S. Code, title 8, section 1409, in effect on December 17, 2026	https://uscode.house.gov/us/usc/t8/s1409/	2027-01-01	e9b3b8605d07ae7ed837637adebfb008deb2e06430a7b123d5d98c49b2607c2d
+fam	Department of State, Foreign Affairs Manual, 8 FAM 301.7, April 21, 2026	http://fam.state.gov/FAM/08FAM/08FAM030107.html	2027-01-01	322dcd0816042e3811916a07f8b3435b1f802d6b9c689e685149c1a523d45369
+nguyen	Supreme Court, Nguyen v. INS, 533 U.S. 53, June 11, 2001	https://www.law.cornell.edu/supct/html/99-2071.ZO.html	2027-01-01	19a45225178f5357c7c29afa0670200677160242d1e1dfb96dafb4ed6b782b0e
+morales	Supreme Court, Sessions v. Morales-Santana, 582 U.S. 47, June 12, 2017	https://www.supremecourt.gov/opinions/16pdf/15-1191_2a34.pdf	2027-01-01	18f81f07a8ef478879868803767985f15ad3905395c2f1a845b561c7fea3ebc9
+tables	House Office of the Law Revision Counsel, sections changed by the laws of 2026, to Public Law 119-164	https://uscode.house.gov/classification/tbl119cd_2nd.html	2027-01-01	b19ff08681eaee58cf0ec77f47eaa2dc43b0a8446ff07dcee1114535e8baf36c

@@ -33,10 +33,10 @@ class Card:
 def card1():
     c = Card(); n = day(11).year - day(1).year
     y = c.head(f'The Communist Control Act, {n} years', ['Congress never repealed the law', 'against the Communist Party'], ['What courts, Congress and a President did with it since 1954']) + 45
-    rows = [('1954', ["New Jersey's highest court uses it, 7 to 0,", 'to keep a Communist Party candidate off the ballot']), ('1960', ["New York's highest court calls it constitutional"]),
+    rows = [('1954', ["New Jersey's highest court uses it, 7 to 0,", "to keep the Communist Party's label off the ballot"]), ('1960', ["New York's highest court calls it constitutional"]),
             ('1961', ['The U.S. Supreme Court reverses New York over', 'unemployment insurance, leaves the big question open']), ('1968', ['A federal court has grave doubts, but rules on', 'the ballot and not on the Act']),
             ('1973', ['One trial judge in Arizona calls two of its', 'sections unconstitutional']), ('1982', ['An appeals court warns that a law "long ignored', 'may suddenly be resurrected"']),
-            ('1993', ['Congress names it in a law on friendship with', 'Russia, and leaves it on the books']), ('2024', ['All four sections still stand in the U.S. Code']), ('2026', ['The President makes enforcing it a priority'])]
+            ('1993', ['Congress names it in a law on friendship with', 'Russia, and leaves it on the books']), ('2024', ['Sections 841 to 844 still stand in the U.S. Code']), ('2026', ['The President makes enforcing it a priority'])]
     top = y + 55
     c.d.rectangle([566, top, 574, top + sum(118 * len(l) + 62 for _, l in rows[:-1])], fill=GREY)
     for yr, ls in rows:

@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **One year's death rates.** "19 of 100" is what would happen if the death rates of 2024 stayed the same for 65 years. It says nothing certain about any boy. If death rates fall, more will get there.
+- **A model in part.** The World Bank takes the life tables from the United Nations. The World Bank's file doesn't mark which numbers are counted, estimated or projected, 2024 included.
+- **Algeria.** Poorer countries tend to count deaths less well, so its numbers are the least certain of the four. The very high number for 1960 falls in a war.
+- **Small gaps.** Algeria and America are 3 in 100 apart in 2024. In 2009 and 2010 they were almost level, so the year in which Algeria went ahead could be off by some years. The World Health Organization's table has Algeria ahead from 2005.
+- **Albania was ahead before.** In this table Albania stood slightly ahead of America from about 1970 to 1996 as well, and about level around 2000.
+- **Other tables differ a little.** For America the WHO has 20.2 in 2023, the World Bank 19.5. In both, Algeria, Albania and Chile are ahead of America.
+- **China** is ahead of America by less than one in 100, too close to make anything of.
+- **The average of the six** is ours: six countries, each with the same weight, whatever its size.
+- **Places.** The 217 are the World Bank's countries and territories, very small ones included, such as Monaco. The World Bank's regions and groups are left out.
+- **Dollars.** The economy per person is in current dollars of 2024, without evening out local prices.
+- **Causes.** The OECD counts years lost before 75, adjusted to one age structure. It does not say how many boys miss 65 from each cause. Germany has no number for 2023; with it, in 2022, external causes are 56% of the difference. Countries sort causes of death with different care, accidental poisoning above all.
+- **Accidental poisoning** holds drugs and other poisons. An overdose judged to be suicide, or left undetermined, is counted elsewhere.
+- **Why** the gap grew is not measured here.

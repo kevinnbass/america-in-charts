@@ -1,0 +1,20 @@
+key	where	words
+un_reason	UNDP, Human Development Report 2025, Technical note 3, p. 8	The indicators are transformed into indices on a scale of 0 to 1 using the same goalposts that are used for the HDI, except life expectancy at birth, which is adjusted for the average five-year biological advantage that women have over men.
+un_scale_women	the same page, table of goalposts	Life expectancy at birth (years), Female: minimum 22.5, maximum 87.5
+un_scale_men	the same page, table of goalposts	Life expectancy at birth (years), Male: minimum 17.5, maximum 82.5
+un_same_sentence_earlier	Technical note 3 of the reports 2021/2022 and 2023/2024	The same sentence and the same four numbers.
+fbi_count	Bureau of Justice Statistics, The Nation's Two Crime Measures, September 2014, p. 2	Prior to 2013, the UCR Program measured a more limited definition of forcible rape against women only while the NCVS measured a broader definition of rape against both sexes.
+fbi_count_2004	the same paper, edition of October 2004, p. 2	While rape is defined analogously, the UCR Crime Index measures the crime against women only, and the NCVS measures it against both sexes.
+fbi_old_words	Congressional Research Service, R45410, April 23, 2019	the carnal knowledge of a female forcibly and against her will
+fbi_new_words	Congressional Research Service, R45410, April 23, 2019	The new, more inclusive definition includes either male or female victims or offenders
+school_tests	20 U.S.C. 6311(b)(2)(B)(xi), item (V)	gender
+school_groups_A	20 U.S.C. 6311(c)(2)(A)	economically disadvantaged students
+school_groups_B	20 U.S.C. 6311(c)(2)(B)	students from major racial and ethnic groups
+school_groups_C	20 U.S.C. 6311(c)(2)(C)	children with disabilities
+school_groups_D	20 U.S.C. 6311(c)(2)(D)	English learners
+school_graduation	20 U.S.C. 6311(h)(1)(C)(iii)	For all students and disaggregated by each of the subgroups of students, as defined in subsection (c)(2), and for purposes of subclause (II) of this clause, homeless status and status as a child in foster care
+school_cross_table	20 U.S.C. 6311(g)(2)(N)	in an easily accessible and user-friendly manner that can be cross-tabulated by, at a minimum, each major racial and ethnic group, gender, English proficiency status, and children with or without disabilities
+school_cross_table_rule	20 U.S.C. 6311(g)(3)(B)	require or prohibit States or local educational agencies from publicly reporting data in a cross-tabulated manner
+brookings_reason	Brookings Institution, January 12, 2021	We do not know the national high school graduation rates for girls and boys, since states are not required to provide this data
+brookings_estimate	Brookings Institution, January 12, 2021	In 2018, about 88% of girls graduated on time compared to 82% of boys
+brookings_every_state	Brookings Institution, January 12, 2021	in every state for which we collected data, girls graduated at a higher rate than boys

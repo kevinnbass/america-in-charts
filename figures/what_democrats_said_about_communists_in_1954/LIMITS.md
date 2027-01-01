@@ -1,0 +1,14 @@
+# What these quotations can't carry
+- **Both parties voted for the Act of 1954.** The quotations show how leading Democrats spoke, not that Republicans were softer. John Marshall Butler, a Republican, had the bill that Humphrey's text was added to, and Margaret Chase Smith, a Republican, had an earlier bill to outlaw the party (page 14214).
+- **"At first" belongs to the 21 sponsors.** They are the names read out on August 12 (page 14208). On August 16 Humphrey spoke of 23 sponsors (page 14577).
+- **Kennedy's sentence is a question.** He put it to Humphrey, and it points at a contradiction: a party treated as legitimate while many of its members were treated as enemies. He went on: "That situation would be ended if we should adopt the amendment".
+- **Humphrey spoke of members of a party "which has as its main objective the overthrow of this Government",** not of everybody with left-wing ideas. On August 12 he also said: "How one thinks is entirely his own business" (page 14232). "Should be punished" in short texts stands for "should be subject to criminal penalties".
+- **Whether Humphrey's text "outlawed" the party was disputed.** Charles Halleck, a Republican, told the House that the Senate had made membership with an overt act a felony and had not outlawed the party (page 14658). Humphrey said: "We are going to outlaw it this afternoon" (page 14225).
+- **The crime of membership was dropped on August 19, 1954.** The final law takes away the party's legal rights and puts members under the Internal Security Act of 1950.
+- **Celler voted for the House's version on August 16 and for the final text on August 19.** His objection was to one part of the bill; he favored others, above all on unions.
+- **Dingell missed the vote of August 16** and voted yes on August 19.
+- **The vote of 2025 was on socialism, not on communism.** The resolution says that socialist ideology has "collapsed into communist regimes". A no doesn't show that a member is for socialism or communism; the reasons given in the debate were Social Security, Medicare and other programs.
+- **Votes, not views.** 27 Democrats and 20 Republicans didn't vote in 2025, and 2 Democrats voted present. The count is of House members only.
+- **That the old party is gone is an opinion,** not something a roll call can prove.
+- **Nobody living is called a Communist here.**
+- **Words the scan breaks at the end of a line are joined.** Nothing else in the quotations was changed.

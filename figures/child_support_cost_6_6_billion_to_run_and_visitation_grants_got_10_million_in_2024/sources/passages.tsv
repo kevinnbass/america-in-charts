@@ -1,0 +1,28 @@
+key	from	place	words
+cost	https://www.everycrsreport.com/reports/R49014.html	CSE Program Financing	For FY2024, total estimated CSE administrative expenditures (excluding incentive payments) were $6.6 billion, of which $4.0 billion was the federal share and $2.6 billion was the state share. The FY2024 cost effectiveness ratio was $4.24: for every $1 of administrative expenditures, $4.24 of support was collected.
+kept	https://www.everycrsreport.com/reports/R49014.html	CSE Program Financing	TANF cash assistance retained by the states (an estimated total of $356 million for FY2024) and the federal government (an estimated total of $452 million for FY2024)
+grants	https://www.everycrsreport.com/reports/R49014.html	CSE Program Financing	Access and Visitation Program grant funds ($10 million total each fiscal year).
+keep_rule	https://www.everycrsreport.com/reports/R49014.html	Distribution of Child Support	In general, states and the federal government retain any current support and any assigned arrearages (i.e., past-due child support) collected up to the cumulative amount of TANF benefits paid to the family.
+pass_through	https://www.everycrsreport.com/reports/R49014.html	Distribution of Child Support	Based on May 2023 data, 26 states, the District of Columbia, and Puerto Rico have a CSE pass through policy; 24 states, Guam, and the U.S. Virgin Islands do not.
+former	https://www.everycrsreport.com/reports/R49014.html	Distribution of Child Support	the state (with some exceptions) must prioritize paying to the family all current child support
+never	https://www.everycrsreport.com/reports/R49014.html	Distribution of Child Support	Child support collections are fully distributed to families who have never received cash assistance.
+share_by_family	https://www.everycrsreport.com/reports/R49014.html	Child Support Distribution and Cash Assistance Cost Recovery	the share of collections going to these families has increased from 60% in FY1999 to 72% in FY2024
+keep_law	https://www.law.cornell.edu/uscode/text/42/657	42 U.S.C. 657(a)(1)	retain, or pay to the family, the State share of the amount collected
+grants_purpose	https://www.law.cornell.edu/uscode/text/42/669b	42 U.S.C. 669b(a)	programs to support and facilitate noncustodial parents’ access to and visitation of their children
+grants_sum	https://www.law.cornell.edu/uscode/text/42/669b	42 U.S.C. 669b(c)(1)	$10,000,000 for grants under this section for the fiscal year
+grants_year	https://www.law.cornell.edu/uscode/text/42/669b	42 U.S.C. 669b, source note	as added Pub. L. 104–193, title III, § 391
+fathers_grants	https://www.law.cornell.edu/uscode/text/42/603	42 U.S.C. 603(a)(2)(D)(ii)	$75,000,000 for awarding funds for the purpose of carrying out activities promoting responsible fatherhood
+minimal	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93529, Parenting Time	IV-D program costs related to parenting time arrangements must continue to be minimal and incidental to IV-D child support order establishment activities and not have any impact on the Federal budget.
+congress_must	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93529, Parenting Time	not to open up child support funding for a new set of parenting time activities, which Congress must authorize
+prison_quarter	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93526	one-quarter of States continue treating incarceration as ``voluntary unemployment.''
+prison_block	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93526	in effect block the application of the statutory review and adjustment provision
+prison_debt	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93526	incarcerated parents leave prison with an average of $15,000 to $30,000 or more in unpaid child support
+prison_fourteen	https://www.govinfo.gov/content/pkg/FR-2016-12-20/html/2016-29598.htm	81 Fed. Reg. 93527	All but 14 States have eliminated this policy.
+turner_hearing	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part I-B	Turner and Rogers were present, each without representation by counsel.
+turner_debt	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part I-B	The court clerk said that Turner was $5,728.76 behind in his payments.
+turner_sentence	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part I-B	sentence him to twelve months in the Oconee County Detention Center.
+turner_blank	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part I-B	the judge left this statement as is without indicating whether Turner was able to make support payments
+turner_done	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part II	Turner completed his 12-month prison sentence in 2009
+turner_counsel	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part III	to an indigent individual who is subject to a child support order, even if that individual faces incarceration (for up to a year)
+turner_ruling	https://www.law.cornell.edu/supct/html/10-10.ZO.html	Part III	Under these circumstances Turner’s incarceration violated the Due Process Clause.
+custodial	https://www2.census.gov/library/publications/2025/demo/p60-285.pdf	p. 2 of the file	about four in five of the 13.9 million custodial parents were mothers (78.2 percent; Appendix Table 1)

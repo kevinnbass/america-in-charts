@@ -9,7 +9,7 @@
 | Day | Who | What | Where |
 |---|---|---|---|
 | 1954-08-24 | Congress | The Communist Control Act becomes law: the Party is "not entitled to any of the rights, privileges, and immunities" of a legal body | [68 Stat. 776, section 3](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg775.pdf) |
-| 1954-10-11 | New Jersey Supreme Court | Affirms, 7 to 0, a ruling that kept a candidate running under the Communist label off the ballot for a local office | [16 N.J. 216](https://www.courtlistener.com/opinion/1503671/salwen-v-rees/) |
+| 1954-10-11 | New Jersey Supreme Court | Affirms, 7 to 0, a ruling that kept the Communist Party's label off the ballot, in a race for a local office | [16 N.J. 216](https://www.courtlistener.com/opinion/1503671/salwen-v-rees/) |
 | 1960-05-26 | New York Court of Appeals | Holds the Act constitutional as it reads it | [8 N.Y.2d 77, page 84](https://www.courtlistener.com/opinion/5671313/in-re-claim-of-albertson/) |
 | 1961-06-12 | U.S. Supreme Court | Reverses the New York judgment: the Act doesn't bar the Party from unemployment insurance. Leaves the question of the Constitution open | [367 U.S. 389, page 395](https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367389/usrep367389.pdf) |
 | 1968-10-02 | A court of three federal judges in Minnesota | Puts the Communist ticket on the ballot, speaks of grave doubts, doesn't decide on the Act | [290 F. Supp. 642, page 645](https://www.courtlistener.com/opinion/2147035/mitchell-v-donovan/) |

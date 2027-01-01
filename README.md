@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### In France, a private paternity test can bring a year in prison or a fine of 15,000 euros
+
+![French Penal Code, article 226-28, in French and English: one year in prison or a fine of 15,000 euros; 3,750 euros for the father who just orders a test](figures/in_france_a_private_paternity_test_one_year_in_prison_or_15000_euros/CARD.png)
+
+In France a paternity test is allowed only when a judge orders it: whoever makes one without a judge risks a year in prison or a fine of 15,000 euros, and whoever just orders one risks 3,750 euros (Penal Code, articles 226-28 and 226-28-1, read in January 2027). What speaks against a big reading: almost nobody is convicted, the customer faces a fine and no prison, the rule covers mothers as well, other countries punish secret tests too, and the 10,000 secret tests a year are one expert's estimate from 2007.
+
+Folder: [figures/in_france_a_private_paternity_test_one_year_in_prison_or_15000_euros/](figures/in_france_a_private_paternity_test_one_year_in_prison_or_15000_euros/) · [LIMITS](figures/in_france_a_private_paternity_test_one_year_in_prison_or_15000_euros/LIMITS.md)
+
+#### Child support cost $6.6 billion to run in 2024, and visitation grants got $10 million
+
+![Two bars from zero on one scale: running the child support system $6.6 billion, visitation grants $10 million, fiscal 2024](figures/child_support_cost_6_6_billion_to_run_and_visitation_grants_got_10_million_in_2024/CARD.png)
+
+In fiscal 2024 the American child support system cost about $6.6 billion to run, federal and state money together, while the federal grants that help parents see the children they live apart from got $10 million; Washington and the states also kept about $808 million of the child support collected, to pay back cash welfare. What speaks against a big reading: the system brings in $4.24 of support for every dollar it costs, families that never had cash welfare get all of their child support, the $10 million is one grant program beside separate fatherhood grants and the work of state courts, and the laws say "parent", not "father".
+
+Folder: [figures/child_support_cost_6_6_billion_to_run_and_visitation_grants_got_10_million_in_2024/](figures/child_support_cost_6_6_billion_to_run_and_visitation_grants_got_10_million_in_2024/) · [LIMITS](figures/child_support_cost_6_6_billion_to_run_and_visitation_grants_got_10_million_in_2024/LIMITS.md)
+
 #### Within a mile of school, 89% walked or biked in 1969 and 35% in 2009
 
 ![Three bars: 89 percent in 1969, 35 percent in 2009, 40 percent in 2017](figures/within_a_mile_of_school_89_percent_walked_or_biked_in_1969_and_35_percent_in_2009/CARD.png)
@@ -383,6 +399,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### American boys are less likely to reach 65 than boys in Algeria
+
+![Of 100 boys, how many do not live to see 65: Italy 9, Japan 10, Canada 12, Britain 13, Germany 14, France 14, Chile 14, Albania 15, Algeria 16, America 19](figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_in_2024/CARD.png)
+
+At the death rates of 2024, 19 of every 100 American boys do not live to see 65, against 16 in Algeria, 15 in Albania and 14 in Chile, and America's gap to six other rich countries went from 3 in 100 in 1980 to 7 in 2024. What speaks against a big reading: it is a measure of one year's death rates and not a forecast, 2024 was the best year for American boys since the table starts in 1960, American girls trail Albania and Chile too, and poorer countries count deaths less well.
+
+Folder: [figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_in_2024/](figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_in_2024/) · [LIMITS](figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_in_2024/LIMITS.md)
+
+#### Four federal rules in force in 2027 that ask if you are a man or a woman
+
+![Four sentences of federal law with the words that name one sex marked: a woman; sterilization surgery for men; of female inmates; the father](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/CARD.png)
+
+Four federal rules in force on January 1, 2027, name one sex in their own words: the head of the Women's Bureau must be "a woman" (1920), health plans must pay in full for a woman's sterilization and not for a man's (2010), guards of the other sex may not pat down "female inmates" (2012), and an unmarried American father, not a mother, must promise support in writing before a child born abroad is a citizen through him (1986). What speaks against a big reading: these are four picked rules and no count of all, the Justice Department gave reasons for the prison rule, and birth itself proves who the mother is.
+
+Folder: [figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/) · [LIMITS](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/LIMITS.md)
+
+#### Men die younger in all 193 countries. The UN's equality formula puts men ahead on health in 97 of them.
+
+![American women live 81.8 years and American men 76.9; the UN formula gives both a health score of 0.913. The reason, marked: the average five-year biological advantage that women have over men](figures/men_die_younger_in_all_193_countries_un_formula_puts_men_ahead_in_97/CARD.png)
+
+Men die younger than women in all 193 countries of the United Nations' equality table for 2023, and its formula, which sets the scale for men five years lower, still puts men ahead on health in 97 of them; the F.B.I.'s national count of rape left out men and boys until 2013, and the national school law's list of groups for graduation rates has neither boys nor girls. What speaks against a big reading: health is one of three parts of that index, women score lower in the whole index in most countries, the F.B.I. changed its rule, many States publish graduation by sex on their own, and no paper shows a motive.
+
+Folder: [figures/men_die_younger_in_all_193_countries_un_formula_puts_men_ahead_in_97/](figures/men_die_younger_in_all_193_countries_un_formula_puts_men_ahead_in_97/) · [LIMITS](figures/men_die_younger_in_all_193_countries_un_formula_puts_men_ahead_in_97/LIMITS.md)
 
 #### 37% of men said they hunt in 1977. In 2024, 21%.
 
@@ -1590,6 +1630,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Killing a husband cost 6 years in prison. Killing a wife cost 16.5.
+
+![Average prison sentence, cases closed in 1988: husbands who killed their wives 16.5 years, wives who killed their husbands 6 years](figures/killing_a_wife_16_5_years_killing_a_husband_6_years_in_1988/CARD.png)
+
+In the 75 largest counties of the United States, in cases closed in 1988, husbands sent to prison for killing their wives got 16.5 years on average and wives sent to prison for killing their husbands got 6; among those whose spouse had not attacked or threatened them it was 17 and 7. What speaks against a big reading: the cases are of 1988 and a sample, 70% of the husbands but 27% of the wives had an earlier arrest or conviction, 64% of the convicted wives but 46% of the convicted husbands were convicted of manslaughter and not murder, and the report holds neither equal.
+
+Folder: [figures/killing_a_wife_16_5_years_killing_a_husband_6_years_in_1988/](figures/killing_a_wife_16_5_years_killing_a_husband_6_years_in_1988/) · [LIMITS](figures/killing_a_wife_16_5_years_killing_a_husband_6_years_in_1988/LIMITS.md)
+
 #### The wait for an execution went from 6 years to 23
 
 ![Average years from the last death sentence to the execution, every year from 1984 to 2023: about 6 in 1984, about 23 in 2023](figures/wait_for_an_execution_6_years_in_1984_23_years_in_2023/CARD.png)
@@ -1888,11 +1936,19 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Moscow paid America's Communist Party over $28 million in cash
+
+![Six bars of the running count of Soviet cash: about $0.17 million by May 1959, $0.52 million by September 1960, $1.64 million by September 1963, $3.26 million by mid-1965, $5.78 million by April 1968, more than $28 million in all](figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/CARD.png)
+
+From September 1958 on, an FBI informant inside the Communist Party of the United States took in more than $28 million in cash from Moscow: $519,885 by September 1960, $5.78 million by April 1968, the rest later; in June 1961 the Supreme Court still repeated a board's finding of "no evidence" of such aid after about 1940. What speaks against a big reading: the sums rest on one article by two historians who cite the FBI's memos, there are no sums between April 1968 and the total, the board's hearings had ended in 1952, and the FBI itself passed the cash on.
+
+Folder: [figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/](figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/) · [LIMITS](figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/LIMITS.md)
+
 #### The Communist Control Act of 1954: named by Congress in 1993, never repealed
 
 ![Time line of the Communist Control Act from 1954 to 2026: courts in New Jersey, New York, Washington, Minnesota and Arizona, an appeals court, Congress in 1993, the U.S. Code of 2024, the memorandum of 2026](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/CARD.png)
 
-Congress passed the Communist Control Act in 1954, one trial judge in Arizona declared two of its sections unconstitutional in 1973, and in 1993 Congress named it in a law on friendship with Russia, repealed 13 sections of an older law against Communist groups and none of this one; its four sections still stand in the U.S. Code of 2024. What speaks against a big reading: the penalties on members that the Act borrows were repealed by 1993, a federal court had grave doubts about it in 1968, the Supreme Court has never said that it is valid, and New York's ruling for it was reversed on another point.
+Congress passed the Communist Control Act in 1954, one trial judge in Arizona declared two of its sections unconstitutional in 1973, and in 1993 Congress named it in a law on friendship with Russia, repealed 13 sections of an older law against Communist groups and none of this one; sections 841 to 844 still stand in the U.S. Code of 2024. What speaks against a big reading: the penalties on members that the Act borrows were repealed by 1993, a federal court had grave doubts about it in 1968, the Supreme Court has never said that it is valid, and New York's ruling for it was reversed on another point.
 
 Folder: [figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/) · [LIMITS](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/LIMITS.md)
 
@@ -2333,6 +2389,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### What Democrats said about communism in 1954
+
+![Four Democrats of 1954 as the Congressional Record printed them: Mansfield, Kennedy, Humphrey and O'Neill](figures/what_democrats_said_about_communists_in_1954/CARD.png)
+
+In August 1954 Democrats such as John Kennedy, Hubert Humphrey, Mike Mansfield and Tip O'Neill called in Congress for outlawing the Communist Party, and of the 21 first sponsors of Humphrey's text 20 were Democrats, one was an independent and none was a Republican; in November 2025 House Democrats voted 98 to 86 against "Denouncing the horrors of socialism". What speaks against a big reading: Republicans voted for the Act of 1954 too, the vote of 2025 was on socialism and not on communism, and Democrats against it said that it was aimed at programs like Social Security and Medicare.
+
+Folder: [figures/what_democrats_said_about_communists_in_1954/](figures/what_democrats_said_about_communists_in_1954/) · [LIMITS](figures/what_democrats_said_about_communists_in_1954/LIMITS.md)
 
 #### After a TV ad, an advertiser can check if a phone went to a store: Vizio, 28 million opted-in devices
 

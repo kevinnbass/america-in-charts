@@ -1,0 +1,619 @@
+code	country	sex	cause_code	cause	year	years_lost_per_100000	status
+CAN	Canada	F	CICDACCD	Accidents	2023	476.2	
+FRA	France	F	CICDACCD	Accidents	2023	139.1	
+GBR	United Kingdom	F	CICDACCD	Accidents	2023	232.9	
+ITA	Italy	F	CICDACCD	Accidents	2023	109.8	
+JPN	Japan	F	CICDACCD	Accidents	2023	82.2	
+USA	United States	F	CICDACCD	Accidents	2023	863	
+CAN	Canada	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	191.8	
+FRA	France	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	145.7	
+GBR	United Kingdom	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	225.1	
+ITA	Italy	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	115.3	
+JPN	Japan	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	34.5	
+USA	United States	F	CICDAFFE	Certain conditions originating in the perinatal period	2023	208.1	
+CAN	Canada	F	CICDALZH	Alzheimer's disease	2023	6.9	
+FRA	France	F	CICDALZH	Alzheimer's disease	2023	7.1	
+GBR	United Kingdom	F	CICDALZH	Alzheimer's disease	2023	12.2	
+ITA	Italy	F	CICDALZH	Alzheimer's disease	2023	6.3	
+JPN	Japan	F	CICDALZH	Alzheimer's disease	2023	2.8	
+USA	United States	F	CICDALZH	Alzheimer's disease	2023	17.2	
+CAN	Canada	F	CICDASMA	Asthma	2023	7.8	
+FRA	France	F	CICDASMA	Asthma	2023	6.2	
+GBR	United Kingdom	F	CICDASMA	Asthma	2023	11.7	
+ITA	Italy	F	CICDASMA	Asthma	2023	3.3	
+JPN	Japan	F	CICDASMA	Asthma	2023	1.6	
+USA	United States	F	CICDASMA	Asthma	2023	18.7	
+CAN	Canada	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	60.3	
+FRA	France	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	27.8	
+GBR	United Kingdom	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	116.1	
+ITA	Italy	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	19.3	
+JPN	Japan	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	3.4	
+USA	United States	F	CICDBAEM	Chronic obstructive pulmonary diseases	2023	125.4	
+CAN	Canada	F	CICDBLAD	Malignant neoplasms of bladder	2023	6.2	
+FRA	France	F	CICDBLAD	Malignant neoplasms of bladder	2023	8.3	
+GBR	United Kingdom	F	CICDBLAD	Malignant neoplasms of bladder	2023	15.3	
+ITA	Italy	F	CICDBLAD	Malignant neoplasms of bladder	2023	8.2	
+JPN	Japan	F	CICDBLAD	Malignant neoplasms of bladder	2023	5.4	
+USA	United States	F	CICDBLAD	Malignant neoplasms of bladder	2023	8.5	
+CAN	Canada	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	185	
+FRA	France	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	190.4	
+GBR	United Kingdom	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	178.2	
+ITA	Italy	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	138.7	
+JPN	Japan	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	67	
+USA	United States	F	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	174.9	
+CAN	Canada	F	CICDCERV	Cerebrovascular diseases	2023	71.8	
+FRA	France	F	CICDCERV	Cerebrovascular diseases	2023	70.3	
+GBR	United Kingdom	F	CICDCERV	Cerebrovascular diseases	2023	109.3	
+ITA	Italy	F	CICDCERV	Cerebrovascular diseases	2023	74.7	
+JPN	Japan	F	CICDCERV	Cerebrovascular diseases	2023	111.8	
+USA	United States	F	CICDCERV	Cerebrovascular diseases	2023	143.3	
+CAN	Canada	F	CICDCHUT	Accidental falls	2023	20.9	
+FRA	France	F	CICDCHUT	Accidental falls	2023	17.1	
+GBR	United Kingdom	F	CICDCHUT	Accidental falls	2023	22.7	
+ITA	Italy	F	CICDCHUT	Accidental falls	2023	11.4	
+JPN	Japan	F	CICDCHUT	Accidental falls	2023	8.4	
+USA	United States	F	CICDCHUT	Accidental falls	2023	26.1	
+CAN	Canada	F	CICDCIRC	Diseases of the circulatory system	2023	352.1	
+FRA	France	F	CICDCIRC	Diseases of the circulatory system	2023	229.7	
+GBR	United Kingdom	F	CICDCIRC	Diseases of the circulatory system	2023	473.6	
+ITA	Italy	F	CICDCIRC	Diseases of the circulatory system	2023	249.8	
+JPN	Japan	F	CICDCIRC	Diseases of the circulatory system	2023	287.2	
+USA	United States	F	CICDCIRC	Diseases of the circulatory system	2023	787	
+CAN	Canada	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	88.4	
+FRA	France	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	43.2	
+GBR	United Kingdom	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	163.9	
+ITA	Italy	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	21.9	
+JPN	Japan	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	41.4	
+USA	United States	F	CICDCIRR	Chronic liver diseases and cirrhosis	2023	167.1	
+CAN	Canada	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	117.3	
+FRA	France	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	94.1	
+GBR	United Kingdom	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	69.7	
+ITA	Italy	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	86.3	
+JPN	Japan	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	87	
+USA	United States	F	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	134.7	
+CAN	Canada	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	33	
+FRA	France	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	25.6	
+GBR	United Kingdom	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	34.7	
+ITA	Italy	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	22.2	
+JPN	Japan	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	52.4	
+USA	United States	F	CICDCRVX	Malignant neoplasms of cervix uteri	2023	40.6	
+CAN	Canada	F	CICDCVID	Codes for special purposes: COVID-19	2023	28.2	
+FRA	France	F	CICDCVID	Codes for special purposes: COVID-19	2023	15.1	
+GBR	United Kingdom	F	CICDCVID	Codes for special purposes: COVID-19	2023	33.9	
+ITA	Italy	F	CICDCVID	Codes for special purposes: COVID-19	2023	20.6	
+JPN	Japan	F	CICDCVID	Codes for special purposes: COVID-19	2023	21.5	
+USA	United States	F	CICDCVID	Codes for special purposes: COVID-19	2023	43	
+CAN	Canada	F	CICDDBTM	Diabetes mellitus	2023	61.1	
+FRA	France	F	CICDDBTM	Diabetes mellitus	2023	24.2	
+GBR	United Kingdom	F	CICDDBTM	Diabetes mellitus	2023	42.4	
+ITA	Italy	F	CICDDBTM	Diabetes mellitus	2023	31	
+JPN	Japan	F	CICDDBTM	Diabetes mellitus	2023	15.2	
+USA	United States	F	CICDDBTM	Diabetes mellitus	2023	144.9	
+CAN	Canada	F	CICDDIGE	Diseases of the digestive system	2023	172	
+FRA	France	F	CICDDIGE	Diseases of the digestive system	2023	93.5	
+GBR	United Kingdom	F	CICDDIGE	Diseases of the digestive system	2023	282.9	
+ITA	Italy	F	CICDDIGE	Diseases of the digestive system	2023	72.6	
+JPN	Japan	F	CICDDIGE	Diseases of the digestive system	2023	83.1	
+USA	United States	F	CICDDIGE	Diseases of the digestive system	2023	292.8	
+CAN	Canada	F	CICDDMTA	Dementia	2023	13.9	
+FRA	France	F	CICDDMTA	Dementia	2023	3.5	
+GBR	United Kingdom	F	CICDDMTA	Dementia	2023	11.7	
+ITA	Italy	F	CICDDMTA	Dementia	2023	4.8	
+JPN	Japan	F	CICDDMTA	Dementia	2023	1.4	
+USA	United States	F	CICDDMTA	Dementia	2023	13.9	
+CAN	Canada	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	103.4	
+FRA	France	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	64.4	
+GBR	United Kingdom	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	85.7	
+ITA	Italy	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	77	
+JPN	Japan	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	33.6	
+USA	United States	F	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	251.5	
+CAN	Canada	F	CICDEXTC	External causes of mortality	2023	661.7	
+FRA	France	F	CICDEXTC	External causes of mortality	2023	334.6	
+GBR	United Kingdom	F	CICDEXTC	External causes of mortality	2023	394.8	
+ITA	Italy	F	CICDEXTC	External causes of mortality	2023	180.4	
+JPN	Japan	F	CICDEXTC	External causes of mortality	2023	424.6	
+USA	United States	F	CICDEXTC	External causes of mortality	2023	1187.4	
+CAN	Canada	F	CICDGENI	Diseases of the genitourinary system	2023	31.3	
+FRA	France	F	CICDGENI	Diseases of the genitourinary system	2023	15	
+GBR	United Kingdom	F	CICDGENI	Diseases of the genitourinary system	2023	24.7	
+ITA	Italy	F	CICDGENI	Diseases of the genitourinary system	2023	15.6	
+JPN	Japan	F	CICDGENI	Diseases of the genitourinary system	2023	23.2	
+USA	United States	F	CICDGENI	Diseases of the genitourinary system	2023	87.8	
+CAN	Canada	F	CICDHARM	Intentional self-harm	2023	150.7	
+FRA	France	F	CICDHARM	Intentional self-harm	2023	132.8	
+GBR	United Kingdom	F	CICDHARM	Intentional self-harm	2023	131.9	
+ITA	Italy	F	CICDHARM	Intentional self-harm	2023	60.3	
+JPN	Japan	F	CICDHARM	Intentional self-harm	2023	307.7	
+USA	United States	F	CICDHARM	Intentional self-harm	2023	179.1	
+CAN	Canada	F	CICDHIVD	HIV-AIDS	2023	4.8	
+FRA	France	F	CICDHIVD	HIV-AIDS	2023	2.9	
+GBR	United Kingdom	F	CICDHIVD	HIV-AIDS	2023	3.6	
+ITA	Italy	F	CICDHIVD	HIV-AIDS	2023	5.8	
+JPN	Japan	F	CICDHIVD	HIV-AIDS	2023	0	
+USA	United States	F	CICDHIVD	HIV-AIDS	2023	14.3	
+CAN	Canada	F	CICDHOCD	Assault	2023	14.6	
+FRA	France	F	CICDHOCD	Assault	2023	13	
+GBR	United Kingdom	F	CICDHOCD	Assault	2023	5.8	
+ITA	Italy	F	CICDHOCD	Assault	2023	6.6	
+JPN	Japan	F	CICDHOCD	Assault	2023	3.7	
+USA	United States	F	CICDHOCD	Assault	2023	101.3	
+CAN	Canada	F	CICDHODG	Hodgkin’s disease	2023	2.7	
+FRA	France	F	CICDHODG	Hodgkin’s disease	2023	1.9	
+GBR	United Kingdom	F	CICDHODG	Hodgkin’s disease	2023	3	
+ITA	Italy	F	CICDHODG	Hodgkin’s disease	2023	3.1	
+JPN	Japan	F	CICDHODG	Hodgkin’s disease	2023	0.2	
+USA	United States	F	CICDHODG	Hodgkin’s disease	2023	1.9	
+CAN	Canada	F	CICDINFE	Certain infectious and parasitic diseases	2023	55.1	
+FRA	France	F	CICDINFE	Certain infectious and parasitic diseases	2023	39.6	
+GBR	United Kingdom	F	CICDINFE	Certain infectious and parasitic diseases	2023	51.2	
+ITA	Italy	F	CICDINFE	Certain infectious and parasitic diseases	2023	48.6	
+JPN	Japan	F	CICDINFE	Certain infectious and parasitic diseases	2023	34.7	
+USA	United States	F	CICDINFE	Certain infectious and parasitic diseases	2023	140.4	
+CAN	Canada	F	CICDINPN	Influenza	2023	10.5	
+FRA	France	F	CICDINPN	Influenza	2023	4.9	
+GBR	United Kingdom	F	CICDINPN	Influenza	2023	12.7	
+ITA	Italy	F	CICDINPN	Influenza	2023	1.9	
+JPN	Japan	F	CICDINPN	Influenza	2023	6.4	
+USA	United States	F	CICDINPN	Influenza	2023	10.7	
+CAN	Canada	F	CICDISCH	Ischaemic heart diseases	2023	135.8	
+FRA	France	F	CICDISCH	Ischaemic heart diseases	2023	52.3	
+GBR	United Kingdom	F	CICDISCH	Ischaemic heart diseases	2023	175.7	
+ITA	Italy	F	CICDISCH	Ischaemic heart diseases	2023	59.2	
+JPN	Japan	F	CICDISCH	Ischaemic heart diseases	2023	51.2	
+USA	United States	F	CICDISCH	Ischaemic heart diseases	2023	258	
+CAN	Canada	F	CICDLEUK	Leukemia	2023	29.1	
+FRA	France	F	CICDLEUK	Leukemia	2023	30.4	
+GBR	United Kingdom	F	CICDLEUK	Leukemia	2023	28.8	
+ITA	Italy	F	CICDLEUK	Leukemia	2023	37.7	
+JPN	Japan	F	CICDLEUK	Leukemia	2023	26.6	
+USA	United States	F	CICDLEUK	Leukemia	2023	35.6	
+CAN	Canada	F	CICDLIVR	Malignant neoplasms of liver	2023	32.5	
+FRA	France	F	CICDLIVR	Malignant neoplasms of liver	2023	29.4	
+GBR	United Kingdom	F	CICDLIVR	Malignant neoplasms of liver	2023	30.8	
+ITA	Italy	F	CICDLIVR	Malignant neoplasms of liver	2023	22.5	
+JPN	Japan	F	CICDLIVR	Malignant neoplasms of liver	2023	16.7	
+USA	United States	F	CICDLIVR	Malignant neoplasms of liver	2023	35.7	
+CAN	Canada	F	CICDMNBR	Malignant neoplasms of female breast	2023	187.7	
+FRA	France	F	CICDMNBR	Malignant neoplasms of female breast	2023	227	
+GBR	United Kingdom	F	CICDMNBR	Malignant neoplasms of female breast	2023	238.4	
+ITA	Italy	F	CICDMNBR	Malignant neoplasms of female breast	2023	224.8	
+JPN	Japan	F	CICDMNBR	Malignant neoplasms of female breast	2023	180.2	
+USA	United States	F	CICDMNBR	Malignant neoplasms of female breast	2023	205.3	
+CAN	Canada	F	CICDMYOC	Acute myocardial infarction	2023	50.1	
+FRA	France	F	CICDMYOC	Acute myocardial infarction	2023	32.4	
+GBR	United Kingdom	F	CICDMYOC	Acute myocardial infarction	2023	69.9	
+ITA	Italy	F	CICDMYOC	Acute myocardial infarction	2023	35.2	
+JPN	Japan	F	CICDMYOC	Acute myocardial infarction	2023	22.2	
+USA	United States	F	CICDMYOC	Acute myocardial infarction	2023	88.5	
+CAN	Canada	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	96	
+FRA	France	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	82.2	
+GBR	United Kingdom	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	113.8	
+ITA	Italy	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	83.7	
+JPN	Japan	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	108.1	
+USA	United States	F	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	104.5	
+CAN	Canada	F	CICDNEOP	Neoplasms	2023	1019.1	
+FRA	France	F	CICDNEOP	Neoplasms	2023	1045.6	
+GBR	United Kingdom	F	CICDNEOP	Neoplasms	2023	1164.7	
+ITA	Italy	F	CICDNEOP	Neoplasms	2023	1041.1	
+JPN	Japan	F	CICDNEOP	Neoplasms	2023	861	
+USA	United States	F	CICDNEOP	Neoplasms	2023	1109.9	
+CAN	Canada	F	CICDNERV	Diseases of the nervous system	2023	120	
+FRA	France	F	CICDNERV	Diseases of the nervous system	2023	114	
+GBR	United Kingdom	F	CICDNERV	Diseases of the nervous system	2023	148.5	
+ITA	Italy	F	CICDNERV	Diseases of the nervous system	2023	106.5	
+JPN	Japan	F	CICDNERV	Diseases of the nervous system	2023	74.4	
+USA	United States	F	CICDNERV	Diseases of the nervous system	2023	178.1	
+CAN	Canada	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	31.3	
+FRA	France	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	12	
+GBR	United Kingdom	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	24.1	
+ITA	Italy	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	15.4	
+JPN	Japan	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	14	
+USA	United States	F	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	33.9	
+CAN	Canada	F	CICDOVRY	Malignant neoplasms of ovary	2023	58.7	
+FRA	France	F	CICDOVRY	Malignant neoplasms of ovary	2023	48.6	
+GBR	United Kingdom	F	CICDOVRY	Malignant neoplasms of ovary	2023	62.5	
+ITA	Italy	F	CICDOVRY	Malignant neoplasms of ovary	2023	67.4	
+JPN	Japan	F	CICDOVRY	Malignant neoplasms of ovary	2023	67.9	
+USA	United States	F	CICDOVRY	Malignant neoplasms of ovary	2023	55.7	
+CAN	Canada	F	CICDPANC	Malignant neoplasms of pancreas	2023	62.9	
+FRA	France	F	CICDPANC	Malignant neoplasms of pancreas	2023	73.6	
+GBR	United Kingdom	F	CICDPANC	Malignant neoplasms of pancreas	2023	57.5	
+ITA	Italy	F	CICDPANC	Malignant neoplasms of pancreas	2023	62.8	
+JPN	Japan	F	CICDPANC	Malignant neoplasms of pancreas	2023	65.9	
+USA	United States	F	CICDPANC	Malignant neoplasms of pancreas	2023	67.4	
+CAN	Canada	F	CICDPARK	Parkinson's disease	2023	4.3	
+FRA	France	F	CICDPARK	Parkinson's disease	2023	4.2	
+GBR	United Kingdom	F	CICDPARK	Parkinson's disease	2023	4.6	
+ITA	Italy	F	CICDPARK	Parkinson's disease	2023	4.8	
+JPN	Japan	F	CICDPARK	Parkinson's disease	2023	3.4	
+USA	United States	F	CICDPARK	Parkinson's disease	2023	6.8	
+CAN	Canada	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	6	
+FRA	France	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	4	
+GBR	United Kingdom	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	11.3	
+ITA	Italy	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	3	
+JPN	Japan	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	2.7	
+USA	United States	F	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	13.5	
+CAN	Canada	F	CICDPEPT	Peptic ulcer	2023	4.4	
+FRA	France	F	CICDPEPT	Peptic ulcer	2023	2.1	
+GBR	United Kingdom	F	CICDPEPT	Peptic ulcer	2023	10.8	
+ITA	Italy	F	CICDPEPT	Peptic ulcer	2023	1.3	
+JPN	Japan	F	CICDPEPT	Peptic ulcer	2023	2	
+USA	United States	F	CICDPEPT	Peptic ulcer	2023	4.6	
+CAN	Canada	F	CICDPNEU	Pneumonia	2023	31	
+FRA	France	F	CICDPNEU	Pneumonia	2023	16.2	
+GBR	United Kingdom	F	CICDPNEU	Pneumonia	2023	55.1	
+ITA	Italy	F	CICDPNEU	Pneumonia	2023	15.9	
+JPN	Japan	F	CICDPNEU	Pneumonia	2023	20.2	
+USA	United States	F	CICDPNEU	Pneumonia	2023	52.4	
+CAN	Canada	F	CICDPOSN	Accidental poisoning	2023	336.2	
+FRA	France	F	CICDPOSN	Accidental poisoning	2023	15.5	
+GBR	United Kingdom	F	CICDPOSN	Accidental poisoning	2023	154.3	
+ITA	Italy	F	CICDPOSN	Accidental poisoning	2023	6.9	
+JPN	Japan	F	CICDPOSN	Accidental poisoning	2023	9.2	
+USA	United States	F	CICDPOSN	Accidental poisoning	2023	517.5	
+CAN	Canada	F	CICDREPS	Diseases of the respiratory system	2023	145.3	
+FRA	France	F	CICDREPS	Diseases of the respiratory system	2023	91.4	
+GBR	United Kingdom	F	CICDREPS	Diseases of the respiratory system	2023	241.9	
+ITA	Italy	F	CICDREPS	Diseases of the respiratory system	2023	69.9	
+JPN	Japan	F	CICDREPS	Diseases of the respiratory system	2023	63.4	
+USA	United States	F	CICDREPS	Diseases of the respiratory system	2023	286.6	
+CAN	Canada	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	12.8	
+FRA	France	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	13	
+GBR	United Kingdom	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	13.3	
+ITA	Italy	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	13.6	
+JPN	Japan	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	8.3	
+USA	United States	F	CICDSANG	Diseases of the blood and blood-forming organs	2023	32	
+CAN	Canada	F	CICDSKIN	Malignant melanoma of skin	2023	14	
+FRA	France	F	CICDSKIN	Malignant melanoma of skin	2023	16	
+GBR	United Kingdom	F	CICDSKIN	Malignant melanoma of skin	2023	20.2	
+ITA	Italy	F	CICDSKIN	Malignant melanoma of skin	2023	20.7	
+JPN	Japan	F	CICDSKIN	Malignant melanoma of skin	2023	2.7	
+USA	United States	F	CICDSKIN	Malignant melanoma of skin	2023	14.9	
+CAN	Canada	F	CICDSTOM	Malignant neoplasms of stomach	2023	21.7	
+FRA	France	F	CICDSTOM	Malignant neoplasms of stomach	2023	22.9	
+GBR	United Kingdom	F	CICDSTOM	Malignant neoplasms of stomach	2023	20.7	
+ITA	Italy	F	CICDSTOM	Malignant neoplasms of stomach	2023	37.2	
+JPN	Japan	F	CICDSTOM	Malignant neoplasms of stomach	2023	49.6	
+USA	United States	F	CICDSTOM	Malignant neoplasms of stomach	2023	21.8	
+CAN	Canada	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	399.7	
+FRA	France	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	249.3	
+GBR	United Kingdom	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	67.6	
+ITA	Italy	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	95.9	
+JPN	Japan	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	94.9	
+USA	United States	F	CICDSYMP	Symptoms, signs, ill-defined causes	2023	141.5	
+CAN	Canada	F	CICDTBLS	Tuberculosis	2023	2	
+FRA	France	F	CICDTBLS	Tuberculosis	2023	1.3	
+GBR	United Kingdom	F	CICDTBLS	Tuberculosis	2023	2	
+ITA	Italy	F	CICDTBLS	Tuberculosis	2023	1.5	
+JPN	Japan	F	CICDTBLS	Tuberculosis	2023	0.5	
+USA	United States	F	CICDTBLS	Tuberculosis	2023	1	
+CAN	Canada	F	CICDTRAC	Transport accidents	2023	72.2	
+FRA	France	F	CICDTRAC	Transport accidents	2023	39.9	
+GBR	United Kingdom	F	CICDTRAC	Transport accidents	2023	23	
+ITA	Italy	F	CICDTRAC	Transport accidents	2023	63.3	
+JPN	Japan	F	CICDTRAC	Transport accidents	2023	18.1	
+USA	United States	F	CICDTRAC	Transport accidents	2023	224.8	
+CAN	Canada	F	CICDTROU	Mental and behavioural disorders	2023	50.7	
+FRA	France	F	CICDTROU	Mental and behavioural disorders	2023	53.7	
+GBR	United Kingdom	F	CICDTROU	Mental and behavioural disorders	2023	48.4	
+ITA	Italy	F	CICDTROU	Mental and behavioural disorders	2023	23.9	
+JPN	Japan	F	CICDTROU	Mental and behavioural disorders	2023	14.6	
+USA	United States	F	CICDTROU	Mental and behavioural disorders	2023	88.5	
+CAN	Canada	F	CICDTUME	Malignant neoplasms	2023	1004.6	
+FRA	France	F	CICDTUME	Malignant neoplasms	2023	1021.7	
+GBR	United Kingdom	F	CICDTUME	Malignant neoplasms	2023	1146.7	
+ITA	Italy	F	CICDTUME	Malignant neoplasms	2023	1006.9	
+JPN	Japan	F	CICDTUME	Malignant neoplasms	2023	840.2	
+USA	United States	F	CICDTUME	Malignant neoplasms	2023	1090.8	
+CAN	Canada	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	8.8	
+FRA	France	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	4.5	
+GBR	United Kingdom	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	7	
+ITA	Italy	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	2.4	
+JPN	Japan	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	1.9	
+USA	United States	F	PLYLGROS	Complications of pregnancy, childbirth and the puerperium	2023	27.6	
+CAN	Canada	F	_T	Total	2023	3506.6	
+FRA	France	F	_T	Total	2023	2619.4	
+GBR	United Kingdom	F	_T	Total	2023	3368.5	
+ITA	Italy	F	_T	Total	2023	2237.9	
+JPN	Japan	F	_T	Total	2023	2164.6	
+USA	United States	F	_T	Total	2023	5044.2	
+CAN	Canada	M	CICDACCD	Accidents	2023	1165	
+FRA	France	M	CICDACCD	Accidents	2023	501.5	
+GBR	United Kingdom	M	CICDACCD	Accidents	2023	651.3	
+ITA	Italy	M	CICDACCD	Accidents	2023	429.4	
+JPN	Japan	M	CICDACCD	Accidents	2023	237.8	
+USA	United States	M	CICDACCD	Accidents	2023	2240	
+CAN	Canada	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	233.7	
+FRA	France	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	169.7	
+GBR	United Kingdom	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	285.4	
+ITA	Italy	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	136.1	
+JPN	Japan	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	38.7	
+USA	United States	M	CICDAFFE	Certain conditions originating in the perinatal period	2023	251.8	
+CAN	Canada	M	CICDALZH	Alzheimer's disease	2023	4.3	
+FRA	France	M	CICDALZH	Alzheimer's disease	2023	5.6	
+GBR	United Kingdom	M	CICDALZH	Alzheimer's disease	2023	9.2	
+ITA	Italy	M	CICDALZH	Alzheimer's disease	2023	6.1	
+JPN	Japan	M	CICDALZH	Alzheimer's disease	2023	4.2	
+USA	United States	M	CICDALZH	Alzheimer's disease	2023	13.1	
+CAN	Canada	M	CICDASMA	Asthma	2023	5.5	
+FRA	France	M	CICDASMA	Asthma	2023	7	
+GBR	United Kingdom	M	CICDASMA	Asthma	2023	10.4	
+ITA	Italy	M	CICDASMA	Asthma	2023	4.4	
+JPN	Japan	M	CICDASMA	Asthma	2023	3.5	
+USA	United States	M	CICDASMA	Asthma	2023	21	
+CAN	Canada	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	82.5	
+FRA	France	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	51	
+GBR	United Kingdom	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	143.8	
+ITA	Italy	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	40.2	
+JPN	Japan	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	15.4	
+USA	United States	M	CICDBAEM	Chronic obstructive pulmonary diseases	2023	131	
+CAN	Canada	M	CICDBLAD	Malignant neoplasms of bladder	2023	17.7	
+FRA	France	M	CICDBLAD	Malignant neoplasms of bladder	2023	27.4	
+GBR	United Kingdom	M	CICDBLAD	Malignant neoplasms of bladder	2023	27.1	
+ITA	Italy	M	CICDBLAD	Malignant neoplasms of bladder	2023	25	
+JPN	Japan	M	CICDBLAD	Malignant neoplasms of bladder	2023	13.5	
+USA	United States	M	CICDBLAD	Malignant neoplasms of bladder	2023	21.3	
+CAN	Canada	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	200.9	
+FRA	France	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	359.7	
+GBR	United Kingdom	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	215.7	
+ITA	Italy	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	241.3	
+JPN	Japan	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	183	
+USA	United States	M	CICDCANC	Malignant neoplasms of trachea, bronchus, lung	2023	215.1	
+CAN	Canada	M	CICDCERV	Cerebrovascular diseases	2023	100	
+FRA	France	M	CICDCERV	Cerebrovascular diseases	2023	118.6	
+GBR	United Kingdom	M	CICDCERV	Cerebrovascular diseases	2023	155.4	
+ITA	Italy	M	CICDCERV	Cerebrovascular diseases	2023	123.6	
+JPN	Japan	M	CICDCERV	Cerebrovascular diseases	2023	252	
+USA	United States	M	CICDCERV	Cerebrovascular diseases	2023	198.7	
+CAN	Canada	M	CICDCHUT	Accidental falls	2023	43	
+FRA	France	M	CICDCHUT	Accidental falls	2023	49.4	
+GBR	United Kingdom	M	CICDCHUT	Accidental falls	2023	50.2	
+ITA	Italy	M	CICDCHUT	Accidental falls	2023	41.1	
+JPN	Japan	M	CICDCHUT	Accidental falls	2023	27.6	
+USA	United States	M	CICDCHUT	Accidental falls	2023	67	
+CAN	Canada	M	CICDCIRC	Diseases of the circulatory system	2023	826.6	
+FRA	France	M	CICDCIRC	Diseases of the circulatory system	2023	611.4	
+GBR	United Kingdom	M	CICDCIRC	Diseases of the circulatory system	2023	1148.7	
+ITA	Italy	M	CICDCIRC	Diseases of the circulatory system	2023	689	
+JPN	Japan	M	CICDCIRC	Diseases of the circulatory system	2023	868.4	
+USA	United States	M	CICDCIRC	Diseases of the circulatory system	2023	1627.2	
+CAN	Canada	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	151.7	
+FRA	France	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	153.1	
+GBR	United Kingdom	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	300	
+ITA	Italy	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	78.8	
+JPN	Japan	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	144.7	
+USA	United States	M	CICDCIRR	Chronic liver diseases and cirrhosis	2023	298.3	
+CAN	Canada	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	129.4	
+FRA	France	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	96	
+GBR	United Kingdom	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	93.7	
+ITA	Italy	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	103.4	
+JPN	Japan	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	87.2	
+USA	United States	M	CICDCONG	Congenital malformations, deformations and chromosomal abnormalities	2023	147.4	
+CAN	Canada	M	CICDCVID	Codes for special purposes: COVID-19	2023	34.3	
+FRA	France	M	CICDCVID	Codes for special purposes: COVID-19	2023	27.7	
+GBR	United Kingdom	M	CICDCVID	Codes for special purposes: COVID-19	2023	41.2	
+ITA	Italy	M	CICDCVID	Codes for special purposes: COVID-19	2023	37.3	
+JPN	Japan	M	CICDCVID	Codes for special purposes: COVID-19	2023	38.8	
+USA	United States	M	CICDCVID	Codes for special purposes: COVID-19	2023	54.6	
+CAN	Canada	M	CICDDBTM	Diabetes mellitus	2023	114.5	
+FRA	France	M	CICDDBTM	Diabetes mellitus	2023	58.2	
+GBR	United Kingdom	M	CICDDBTM	Diabetes mellitus	2023	79.5	
+ITA	Italy	M	CICDDBTM	Diabetes mellitus	2023	76.8	
+JPN	Japan	M	CICDDBTM	Diabetes mellitus	2023	50.8	
+USA	United States	M	CICDDBTM	Diabetes mellitus	2023	260.3	
+CAN	Canada	M	CICDDIGE	Diseases of the digestive system	2023	263.7	
+FRA	France	M	CICDDIGE	Diseases of the digestive system	2023	268.9	
+GBR	United Kingdom	M	CICDDIGE	Diseases of the digestive system	2023	471.4	
+ITA	Italy	M	CICDDIGE	Diseases of the digestive system	2023	179.8	
+JPN	Japan	M	CICDDIGE	Diseases of the digestive system	2023	246.7	
+USA	United States	M	CICDDIGE	Diseases of the digestive system	2023	465.9	
+CAN	Canada	M	CICDDMTA	Dementia	2023	15.2	
+FRA	France	M	CICDDMTA	Dementia	2023	5	
+GBR	United Kingdom	M	CICDDMTA	Dementia	2023	12.9	
+ITA	Italy	M	CICDDMTA	Dementia	2023	5	
+JPN	Japan	M	CICDDMTA	Dementia	2023	3.4	
+USA	United States	M	CICDDMTA	Dementia	2023	14.8	
+CAN	Canada	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	178.7	
+FRA	France	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	118.2	
+GBR	United Kingdom	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	134.6	
+ITA	Italy	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	148.9	
+JPN	Japan	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	79.7	
+USA	United States	M	CICDENDO	Endocrine, nutritional and metabolic diseases	2023	410.8	
+CAN	Canada	M	CICDEXTC	External causes of mortality	2023	1648.3	
+FRA	France	M	CICDEXTC	External causes of mortality	2023	1088.2	
+GBR	United Kingdom	M	CICDEXTC	External causes of mortality	2023	1131.1	
+ITA	Italy	M	CICDEXTC	External causes of mortality	2023	662.5	
+JPN	Japan	M	CICDEXTC	External causes of mortality	2023	925.5	
+USA	United States	M	CICDEXTC	External causes of mortality	2023	3420.4	
+CAN	Canada	M	CICDGENI	Diseases of the genitourinary system	2023	39.5	
+FRA	France	M	CICDGENI	Diseases of the genitourinary system	2023	25.7	
+GBR	United Kingdom	M	CICDGENI	Diseases of the genitourinary system	2023	25.5	
+ITA	Italy	M	CICDGENI	Diseases of the genitourinary system	2023	25.5	
+JPN	Japan	M	CICDGENI	Diseases of the genitourinary system	2023	45.1	
+USA	United States	M	CICDGENI	Diseases of the genitourinary system	2023	112.9	
+CAN	Canada	M	CICDHARM	Intentional self-harm	2023	390.6	
+FRA	France	M	CICDHARM	Intentional self-harm	2023	413.7	
+GBR	United Kingdom	M	CICDHARM	Intentional self-harm	2023	414.5	
+ITA	Italy	M	CICDHARM	Intentional self-harm	2023	208.3	
+JPN	Japan	M	CICDHARM	Intentional self-harm	2023	625.6	
+USA	United States	M	CICDHARM	Intentional self-harm	2023	650.9	
+CAN	Canada	M	CICDHIVD	HIV-AIDS	2023	8.2	
+FRA	France	M	CICDHIVD	HIV-AIDS	2023	7.1	
+GBR	United Kingdom	M	CICDHIVD	HIV-AIDS	2023	6.9	
+ITA	Italy	M	CICDHIVD	HIV-AIDS	2023	14.4	
+JPN	Japan	M	CICDHIVD	HIV-AIDS	2023	1.8	
+USA	United States	M	CICDHIVD	HIV-AIDS	2023	43.7	
+CAN	Canada	M	CICDHOCD	Assault	2023	47.7	
+FRA	France	M	CICDHOCD	Assault	2023	40	
+GBR	United Kingdom	M	CICDHOCD	Assault	2023	16.2	
+ITA	Italy	M	CICDHOCD	Assault	2023	19.4	
+JPN	Japan	M	CICDHOCD	Assault	2023	4.5	
+USA	United States	M	CICDHOCD	Assault	2023	430.5	
+CAN	Canada	M	CICDHODG	Hodgkin’s disease	2023	3.9	
+FRA	France	M	CICDHODG	Hodgkin’s disease	2023	2.6	
+GBR	United Kingdom	M	CICDHODG	Hodgkin’s disease	2023	3.8	
+ITA	Italy	M	CICDHODG	Hodgkin’s disease	2023	4	
+JPN	Japan	M	CICDHODG	Hodgkin’s disease	2023	0.8	
+USA	United States	M	CICDHODG	Hodgkin’s disease	2023	4	
+CAN	Canada	M	CICDINFE	Certain infectious and parasitic diseases	2023	72.9	
+FRA	France	M	CICDINFE	Certain infectious and parasitic diseases	2023	69.7	
+GBR	United Kingdom	M	CICDINFE	Certain infectious and parasitic diseases	2023	66.3	
+ITA	Italy	M	CICDINFE	Certain infectious and parasitic diseases	2023	87.3	
+JPN	Japan	M	CICDINFE	Certain infectious and parasitic diseases	2023	54	
+USA	United States	M	CICDINFE	Certain infectious and parasitic diseases	2023	199.8	
+CAN	Canada	M	CICDINPN	Influenza	2023	9.7	
+FRA	France	M	CICDINPN	Influenza	2023	6.6	
+GBR	United Kingdom	M	CICDINPN	Influenza	2023	14.8	
+ITA	Italy	M	CICDINPN	Influenza	2023	3	
+JPN	Japan	M	CICDINPN	Influenza	2023	8.1	
+USA	United States	M	CICDINPN	Influenza	2023	10.6	
+CAN	Canada	M	CICDISCH	Ischaemic heart diseases	2023	460.7	
+FRA	France	M	CICDISCH	Ischaemic heart diseases	2023	237	
+GBR	United Kingdom	M	CICDISCH	Ischaemic heart diseases	2023	638.2	
+ITA	Italy	M	CICDISCH	Ischaemic heart diseases	2023	259.7	
+JPN	Japan	M	CICDISCH	Ischaemic heart diseases	2023	252.8	
+USA	United States	M	CICDISCH	Ischaemic heart diseases	2023	719.8	
+CAN	Canada	M	CICDLEUK	Leukemia	2023	42.8	
+FRA	France	M	CICDLEUK	Leukemia	2023	43.9	
+GBR	United Kingdom	M	CICDLEUK	Leukemia	2023	45.9	
+ITA	Italy	M	CICDLEUK	Leukemia	2023	57.1	
+JPN	Japan	M	CICDLEUK	Leukemia	2023	45.3	
+USA	United States	M	CICDLEUK	Leukemia	2023	53.3	
+CAN	Canada	M	CICDLIVR	Malignant neoplasms of liver	2023	59.4	
+FRA	France	M	CICDLIVR	Malignant neoplasms of liver	2023	90.2	
+GBR	United Kingdom	M	CICDLIVR	Malignant neoplasms of liver	2023	59.9	
+ITA	Italy	M	CICDLIVR	Malignant neoplasms of liver	2023	78.1	
+JPN	Japan	M	CICDLIVR	Malignant neoplasms of liver	2023	61	
+USA	United States	M	CICDLIVR	Malignant neoplasms of liver	2023	77.6	
+CAN	Canada	M	CICDMNPR	Malignant neoplasms of prostate	2023	40.5	
+FRA	France	M	CICDMNPR	Malignant neoplasms of prostate	2023	36.4	
+GBR	United Kingdom	M	CICDMNPR	Malignant neoplasms of prostate	2023	54.6	
+ITA	Italy	M	CICDMNPR	Malignant neoplasms of prostate	2023	31.8	
+JPN	Japan	M	CICDMNPR	Malignant neoplasms of prostate	2023	17.3	
+USA	United States	M	CICDMNPR	Malignant neoplasms of prostate	2023	48.6	
+CAN	Canada	M	CICDMYOC	Acute myocardial infarction	2023	172.9	
+FRA	France	M	CICDMYOC	Acute myocardial infarction	2023	142.4	
+GBR	United Kingdom	M	CICDMYOC	Acute myocardial infarction	2023	247.2	
+ITA	Italy	M	CICDMYOC	Acute myocardial infarction	2023	149.4	
+JPN	Japan	M	CICDMYOC	Acute myocardial infarction	2023	112.3	
+USA	United States	M	CICDMYOC	Acute myocardial infarction	2023	228.7	
+CAN	Canada	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	137.6	
+FRA	France	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	118.6	
+GBR	United Kingdom	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	150.6	
+ITA	Italy	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	119.5	
+JPN	Japan	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	161.9	
+USA	United States	M	CICDNCRA	Malignant neoplasms of colon, rectum and anus	2023	153.4	
+CAN	Canada	M	CICDNEOP	Neoplasms	2023	1077	
+FRA	France	M	CICDNEOP	Neoplasms	2023	1388	
+GBR	United Kingdom	M	CICDNEOP	Neoplasms	2023	1241.3	
+ITA	Italy	M	CICDNEOP	Neoplasms	2023	1212.5	
+JPN	Japan	M	CICDNEOP	Neoplasms	2023	1001.6	
+USA	United States	M	CICDNEOP	Neoplasms	2023	1199	
+CAN	Canada	M	CICDNERV	Diseases of the nervous system	2023	154.9	
+FRA	France	M	CICDNERV	Diseases of the nervous system	2023	173.1	
+GBR	United Kingdom	M	CICDNERV	Diseases of the nervous system	2023	199.9	
+ITA	Italy	M	CICDNERV	Diseases of the nervous system	2023	163	
+JPN	Japan	M	CICDNERV	Diseases of the nervous system	2023	119.3	
+USA	United States	M	CICDNERV	Diseases of the nervous system	2023	230	
+CAN	Canada	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	20.4	
+FRA	France	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	17.2	
+GBR	United Kingdom	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	18.7	
+ITA	Italy	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	14.6	
+JPN	Japan	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	15.7	
+USA	United States	M	CICDOSTE	Diseases of the musculoskeletal system and connective tissue	2023	29.2	
+CAN	Canada	M	CICDPANC	Malignant neoplasms of pancreas	2023	80.3	
+FRA	France	M	CICDPANC	Malignant neoplasms of pancreas	2023	101.1	
+GBR	United Kingdom	M	CICDPANC	Malignant neoplasms of pancreas	2023	79.9	
+ITA	Italy	M	CICDPANC	Malignant neoplasms of pancreas	2023	96.7	
+JPN	Japan	M	CICDPANC	Malignant neoplasms of pancreas	2023	106.5	
+USA	United States	M	CICDPANC	Malignant neoplasms of pancreas	2023	93.9	
+CAN	Canada	M	CICDPARK	Parkinson's disease	2023	9.6	
+FRA	France	M	CICDPARK	Parkinson's disease	2023	8	
+GBR	United Kingdom	M	CICDPARK	Parkinson's disease	2023	10.8	
+ITA	Italy	M	CICDPARK	Parkinson's disease	2023	11.9	
+JPN	Japan	M	CICDPARK	Parkinson's disease	2023	7.5	
+USA	United States	M	CICDPARK	Parkinson's disease	2023	14.6	
+CAN	Canada	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	9.6	
+FRA	France	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	5.5	
+GBR	United Kingdom	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	13.4	
+ITA	Italy	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	4.4	
+JPN	Japan	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	5.3	
+USA	United States	M	CICDPEAU	Diseases of the skin and subcutaneous tissue	2023	14	
+CAN	Canada	M	CICDPEPT	Peptic ulcer	2023	10.6	
+FRA	France	M	CICDPEPT	Peptic ulcer	2023	5.9	
+GBR	United Kingdom	M	CICDPEPT	Peptic ulcer	2023	22.1	
+ITA	Italy	M	CICDPEPT	Peptic ulcer	2023	3.5	
+JPN	Japan	M	CICDPEPT	Peptic ulcer	2023	7.4	
+USA	United States	M	CICDPEPT	Peptic ulcer	2023	9.3	
+CAN	Canada	M	CICDPNEU	Pneumonia	2023	50.6	
+FRA	France	M	CICDPNEU	Pneumonia	2023	33.9	
+GBR	United Kingdom	M	CICDPNEU	Pneumonia	2023	88.9	
+ITA	Italy	M	CICDPNEU	Pneumonia	2023	33.4	
+JPN	Japan	M	CICDPNEU	Pneumonia	2023	60.3	
+USA	United States	M	CICDPNEU	Pneumonia	2023	70.4	
+CAN	Canada	M	CICDPOSN	Accidental poisoning	2023	812.8	
+FRA	France	M	CICDPOSN	Accidental poisoning	2023	47.6	
+GBR	United Kingdom	M	CICDPOSN	Accidental poisoning	2023	404.5	
+ITA	Italy	M	CICDPOSN	Accidental poisoning	2023	24.8	
+JPN	Japan	M	CICDPOSN	Accidental poisoning	2023	12.1	
+USA	United States	M	CICDPOSN	Accidental poisoning	2023	1328.5	
+CAN	Canada	M	CICDREPS	Diseases of the respiratory system	2023	197.2	
+FRA	France	M	CICDREPS	Diseases of the respiratory system	2023	163.1	
+GBR	United Kingdom	M	CICDREPS	Diseases of the respiratory system	2023	332.2	
+ITA	Italy	M	CICDREPS	Diseases of the respiratory system	2023	136.1	
+JPN	Japan	M	CICDREPS	Diseases of the respiratory system	2023	168.6	
+USA	United States	M	CICDREPS	Diseases of the respiratory system	2023	335.8	
+CAN	Canada	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	14.7	
+FRA	France	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	16.3	
+GBR	United Kingdom	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	15.4	
+ITA	Italy	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	20.4	
+JPN	Japan	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	11.7	
+USA	United States	M	CICDSANG	Diseases of the blood and blood-forming organs	2023	35.9	
+CAN	Canada	M	CICDSKIN	Malignant melanoma of skin	2023	21.7	
+FRA	France	M	CICDSKIN	Malignant melanoma of skin	2023	24.7	
+GBR	United Kingdom	M	CICDSKIN	Malignant melanoma of skin	2023	25.6	
+ITA	Italy	M	CICDSKIN	Malignant melanoma of skin	2023	30.5	
+JPN	Japan	M	CICDSKIN	Malignant melanoma of skin	2023	2.7	
+USA	United States	M	CICDSKIN	Malignant melanoma of skin	2023	22.3	
+CAN	Canada	M	CICDSTOM	Malignant neoplasms of stomach	2023	36.5	
+FRA	France	M	CICDSTOM	Malignant neoplasms of stomach	2023	50.8	
+GBR	United Kingdom	M	CICDSTOM	Malignant neoplasms of stomach	2023	37.3	
+ITA	Italy	M	CICDSTOM	Malignant neoplasms of stomach	2023	63.9	
+JPN	Japan	M	CICDSTOM	Malignant neoplasms of stomach	2023	96.6	
+USA	United States	M	CICDSTOM	Malignant neoplasms of stomach	2023	32.5	
+CAN	Canada	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	853.3	
+FRA	France	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	625.2	
+GBR	United Kingdom	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	159.5	
+ITA	Italy	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	265.2	
+JPN	Japan	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	247.9	
+USA	United States	M	CICDSYMP	Symptoms, signs, ill-defined causes	2023	221.3	
+CAN	Canada	M	CICDTBLS	Tuberculosis	2023	2.6	
+FRA	France	M	CICDTBLS	Tuberculosis	2023	4	
+GBR	United Kingdom	M	CICDTBLS	Tuberculosis	2023	5	
+ITA	Italy	M	CICDTBLS	Tuberculosis	2023	5.1	
+JPN	Japan	M	CICDTBLS	Tuberculosis	2023	1.5	
+USA	United States	M	CICDTBLS	Tuberculosis	2023	2.3	
+CAN	Canada	M	CICDTRAC	Transport accidents	2023	195.2	
+FRA	France	M	CICDTRAC	Transport accidents	2023	166.4	
+GBR	United Kingdom	M	CICDTRAC	Transport accidents	2023	105.5	
+ITA	Italy	M	CICDTRAC	Transport accidents	2023	247.6	
+JPN	Japan	M	CICDTRAC	Transport accidents	2023	76.6	
+USA	United States	M	CICDTRAC	Transport accidents	2023	624.8	
+CAN	Canada	M	CICDTROU	Mental and behavioural disorders	2023	94.7	
+FRA	France	M	CICDTROU	Mental and behavioural disorders	2023	176.8	
+GBR	United Kingdom	M	CICDTROU	Mental and behavioural disorders	2023	85.1	
+ITA	Italy	M	CICDTROU	Mental and behavioural disorders	2023	50.8	
+JPN	Japan	M	CICDTROU	Mental and behavioural disorders	2023	20.6	
+USA	United States	M	CICDTROU	Mental and behavioural disorders	2023	196.2	
+CAN	Canada	M	CICDTUME	Malignant neoplasms	2023	1059.8	
+FRA	France	M	CICDTUME	Malignant neoplasms	2023	1352.3	
+GBR	United Kingdom	M	CICDTUME	Malignant neoplasms	2023	1219.5	
+ITA	Italy	M	CICDTUME	Malignant neoplasms	2023	1172	
+JPN	Japan	M	CICDTUME	Malignant neoplasms	2023	970.7	
+USA	United States	M	CICDTUME	Malignant neoplasms	2023	1175.3	
+CAN	Canada	M	_T	Total	2023	5849	
+FRA	France	M	_T	Total	2023	5040.7	
+GBR	United Kingdom	M	_T	Total	2023	5463.8	
+ITA	Italy	M	_T	Total	2023	3936.7	
+JPN	Japan	M	_T	Total	2023	3974.9	
+USA	United States	M	_T	Total	2023	8952.1	
