@@ -1,0 +1,4 @@
+food	usda_entry	id	amount	unit	grams	address
+ground cinnamon	Spices, cinnamon, ground	171320	1.0	tsp	2.6	https://fdc.nal.usda.gov/food-details/171320/portions
+peanut butter	Peanut butter, smooth style, without salt	172470	2.0	tbsp	32.0	https://fdc.nal.usda.gov/food-details/172470/portions
+pizza sauce	Sauce, pizza, canned, ready-to-serve	172880	0.25	cup	63.0	https://fdc.nal.usda.gov/food-details/172880/portions

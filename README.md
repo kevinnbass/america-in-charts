@@ -1348,6 +1348,22 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Schools spent $104,000 more per 25 students. Classroom pay got $6,900.
+
+![Where the extra yearly spending went, per 25 students: classroom pay $6,900, their benefits $29,850, rest of instruction $15,550, student and staff support $21,100, offices $14,300, buildings $9,175, buses, meals and other $7,100](figures/schools_spent_104000_dollars_more_per_25_students_classroom_pay_got_6900/CARD.png)
+
+After inflation, U.S. public schools spent $103,950 more a year per 25 students in 2022-23 than in 2000-01, and salaries for instruction, the pay of teachers and classroom aides, got $6,900 of it; in all ten of the biggest districts that pay was a smaller share of running costs in fiscal 2024 than in 2001. What speaks against a big reading: benefits for the same staff got $29,850, counted from 1990-91 classroom pay got 16.8 cents of each new dollar instead of 6.6, and payments to charter schools and pensions blur the shares of single districts.
+
+Folder: [figures/schools_spent_104000_dollars_more_per_25_students_classroom_pay_got_6900/](figures/schools_spent_104000_dollars_more_per_25_students_classroom_pay_got_6900/) · [LIMITS](figures/schools_spent_104000_dollars_more_per_25_students_classroom_pay_got_6900/LIMITS.md)
+
+#### Boys won 72% of the top scholarships. New York changed the rules.
+
+![Boys' share in New York: 47% of the students who competed in 1987, 72% of the top scholarships by the SAT alone in 1987, 62% with grades counted too in 1988. Below it the words of the state education department: to provide for a better balance of male and female winners](figures/boys_won_72_percent_of_new_yorks_top_scholarships_in_1987_then_the_rule_was_changed/CARD.png)
+
+In 1987 boys were 47% of the students who competed for New York State's top scholarship and won 72% of it by the SAT alone; for 1988 the state counted grades for half, "to provide for a better balance of male and female winners", and boys won 62%, and in October 1996, when women were 56% of America's college students, the National Merit test was changed "to help girls catch up". What speaks against a big reading: the SAT wasn't made to measure the high school work that New York's scholarships were meant to reward, the court order of 1989 was preliminary, nobody was found to have broken the law in 1996, the writing part had been planned for 1999 anyway, and two cases don't show how often this happens.
+
+Folder: [figures/boys_won_72_percent_of_new_yorks_top_scholarships_in_1987_then_the_rule_was_changed/](figures/boys_won_72_percent_of_new_yorks_top_scholarships_in_1987_then_the_rule_was_changed/) · [LIMITS](figures/boys_won_72_percent_of_new_yorks_top_scholarships_in_1987_then_the_rule_was_changed/LIMITS.md)
+
 #### Chicago's schools in 2025: $530 million for interest, $439 million for food and transportation
 
 ![Chicago Public Schools, fiscal year 2025: interest $530 million, food $249 million, transportation $189 million, the last two together $439 million](figures/chicago_schools_2025_interest_530_million_food_and_transportation_439_million/CARD.png)
@@ -2091,6 +2107,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### The FDA's line for bugs in food: 400 insect pieces in 50 grams of cinnamon
+
+![Bars: pieces of insect in one ounce at which the FDA calls a food adulterated. Ground pepper 269, ground cinnamon 227, wheat flour 43, macaroni 28, chocolate 17, frozen broccoli 17, peanut butter 8.5, pizza sauce 8.5](figures/the_fda_line_for_bugs_in_food_400_insect_pieces_in_50_grams_of_cinnamon/CARD.png)
+
+The Food and Drug Administration regards ground cinnamon as adulterated at an average of 400 or more pieces of insect in 50 grams, and its Food Defect Levels Handbook, last revised in May 1998, sets such lines for flour, peanut butter, pizza sauce and many other foods. What speaks against a big reading: a line is not what is usually in the food, the handbook says that the real averages are "much lower", and the FDA can act below a line, too.
+
+Folder: [figures/the_fda_line_for_bugs_in_food_400_insect_pieces_in_50_grams_of_cinnamon/](figures/the_fda_line_for_bugs_in_food_400_insect_pieces_in_50_grams_of_cinnamon/) · [LIMITS](figures/the_fda_line_for_bugs_in_food_400_insect_pieces_in_50_grams_of_cinnamon/LIMITS.md)
 
 #### Federal rules let "nondairy" food contain a milk ingredient, and seven more label words
 
