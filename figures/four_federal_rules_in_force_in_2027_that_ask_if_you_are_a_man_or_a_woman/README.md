@@ -64,7 +64,7 @@ More in `LIMITS.md`.
 
 1. U.S. Code, title 29, section 12: https://uscode.house.gov/us/usc/t29/s12/
 2. U.S. Code, title 42, section 300gg-13: https://uscode.house.gov/us/usc/t42/s300gg-13/
-3. Health Resources and Services Administration, Federal Register, January 12, 2022, page 1764: https://www.govinfo.gov/content/pkg/FR-2022-01-12/pdf/2022-00364.pdf
+3. Health Resources and Services Administration, Federal Register, January 12, 2022, page 1764: https://www.govinfo.gov/content/pkg/FR-2022-01-12/pdf/2022-00465.pdf
 4. HealthCare.gov, "Birth control benefits": https://www.healthcare.gov/coverage/birth-control-benefits/
 5. Code of Federal Regulations, title 28, section 115.15, edition of July 1, 2025: https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/pdf/CFR-2025-title28-vol2-sec115-15.pdf
 6. Department of Justice, final rule, June 20, 2012, pages 37131 to 37134: https://www.govinfo.gov/content/pkg/FR-2012-06-20/html/2012-12427.htm

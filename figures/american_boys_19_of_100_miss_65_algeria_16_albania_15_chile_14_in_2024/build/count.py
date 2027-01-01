@@ -17,7 +17,7 @@ def rank(s, among=None): return 1 + sum(miss(c, 2024, s) < miss('USA', 2024, s) 
 BIG = [c for c in NAME if RICH[c]['people'] and float(RICH[c]['people']) >= 1e6]
 LOST = {(r['code'], r['sex'], r['cause_code']): float(r['years_lost_per_100000']) for r in rows('oecd_years_of_life_lost_before_75_2023.tsv')}
 FIVE = ['CAN', 'GBR', 'FRA', 'ITA', 'JPN']
-CAUSES = [('_T', 'All causes'), ('CICDEXTC', 'Everything that is not illness (external causes)'), ('CICDACCD', 'Accidents, all'), ('CICDPOSN', 'of these: accidental poisoning'), ('CICDTRAC', 'of these: transport accidents'), ('CICDHOCD', 'Murder (assault)'), ('CICDHARM', 'Suicide'), ('CICDCIRC', 'Heart and circulation'), ('CICDNEOP', 'Cancer and other tumors'), ('CICDENDO', 'Diabetes and metabolism'), ('CICDCVID', 'Covid')]
+CAUSES = [('_T', 'All causes'), ('CICDEXTC', 'Everything that is not illness (external causes)'), ('CICDACCD', 'Accidents, all'), ('CICDPOSN', 'of these: accidental poisoning'), ('CICDTRAC', 'of these: transport accidents'), ('CICDHOCD', 'Homicide (assault)'), ('CICDHARM', 'Suicide'), ('CICDCIRC', 'Heart and circulation'), ('CICDNEOP', 'Cancer and other tumors'), ('CICDENDO', 'Diabetes and metabolism'), ('CICDCVID', 'Covid')]
 def lost(k, sex='M'):
     """America, mean of the five, times, share of the whole difference in percent"""
     m = lambda q: sum(LOST[c, sex, q] for c in FIVE) / 5; u = LOST['USA', sex, k]; return u, m(k), u / m(k), 100 * (u - m(k)) / (LOST['USA', sex, '_T'] - m('_T'))

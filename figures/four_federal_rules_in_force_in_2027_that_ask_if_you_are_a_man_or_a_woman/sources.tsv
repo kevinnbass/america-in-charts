@@ -1,7 +1,7 @@
 key	what_it_is	address	day_opened	sha256_of_the_saved_file
 usc29	U.S. Code, title 29, section 12, in effect on December 17, 2026	https://uscode.house.gov/us/usc/t29/s12/	2027-01-01	8be9eb13eb4ba8d8367f6b6feead12f390e9297a10d8234017418a49d2f8f9e7
 usc42	U.S. Code, title 42, section 300gg-13, in effect on December 17, 2026	https://uscode.house.gov/us/usc/t42/s300gg-13/	2027-01-01	4626c068a36197cdde281e62a9b8346e84a0f6683599041594b5f051ffb7dd11
-hrsa	Health Resources and Services Administration, Federal Register, January 12, 2022, page 1764	https://www.govinfo.gov/content/pkg/FR-2022-01-12/pdf/2022-00364.pdf	2027-01-01	eceb0df1f0a163fcec27261fae51300f6dc403f13701da93ac720fef842c2f39
+hrsa	Health Resources and Services Administration, Federal Register, January 12, 2022, page 1764	https://www.govinfo.gov/content/pkg/FR-2022-01-12/pdf/2022-00465.pdf	2027-01-01	b09bda66f86cee60314e345d73afbd770690a2444e596ca25395ace00c8ac40e
 hcgov	HealthCare.gov, Birth control benefits	https://www.healthcare.gov/coverage/birth-control-benefits/	2027-01-01	44936f1979da97b37d6b250e25e5de609136b2639bccc2d0366a0e5321c23228
 cfr	Code of Federal Regulations, title 28, section 115.15, edition of July 1, 2025, page 528	https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/pdf/CFR-2025-title28-vol2-sec115-15.pdf	2027-01-01	d3536e0f89627d9bc14f958a95afc9c1b7cee37b97324c30fe596aeffac1ad77
 ecfr	eCFR, list of versions of title 28, part 115: section 115.15 last changed December 29, 2016	https://www.ecfr.gov/api/versioner/v1/versions/title-28.json?part=115	2027-01-01	27bb9f4be8ee5110277f482551de82e7e7c81c6464c5c73fa7f718f478997f37

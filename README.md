@@ -400,6 +400,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### The UN has a day for toilets and none for men or boys
+
+![Calendar of the year with the thirteen UN days for women or girls marked, World Toilet Day on November 19 marked, and zero days for men or boys](figures/un_calendar_13_days_for_women_and_girls_1_for_toilets_0_for_men_or_boys/CARD.png)
+
+On January 1, 2027, the United Nations list of international days and weeks had 249 entries: thirteen days are named for women or girls, one is for toilets, and none is named for men, boys or fathers; in January 2023, 38 of the 50 States had an official body for women and none had a commission for all its boys and men. What speaks against a big reading: the count goes by names, fathers and boys share the days for parents, families, children and youth, the list of the States comes from a think tank, Florida had a council for Black men and boys, and Virginia started a commission for boys and men in 2026.
+
+Folder: [figures/un_calendar_13_days_for_women_and_girls_1_for_toilets_0_for_men_or_boys/](figures/un_calendar_13_days_for_women_and_girls_1_for_toilets_0_for_men_or_boys/) · [LIMITS](figures/un_calendar_13_days_for_women_and_girls_1_for_toilets_0_for_men_or_boys/LIMITS.md)
+
 #### American boys are less likely to reach 65 than boys in Algeria
 
 ![Of 100 boys, how many do not live to see 65: Italy 9, Japan 10, Canada 12, Britain 13, Germany 14, France 14, Chile 14, Albania 15, Algeria 16, America 19](figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_in_2024/CARD.png)

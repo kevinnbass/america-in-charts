@@ -60,14 +60,14 @@ The OECD adds up the years lost by everybody who dies before 75, per 100,000 men
 | Accidents, all | 2,240 | 597 | 3.8 | 40% |
 | of these: accidental poisoning | 1,328 | 260 | 5.1 | 26% |
 | of these: transport accidents | 625 | 158 | 3.9 | 11% |
-| Murder (assault) | 430 | 26 | 16.8 | 10% |
+| Homicide (assault) | 430 | 26 | 16.8 | 10% |
 | Suicide | 651 | 411 | 1.6 | 6% |
 | Heart and circulation | 1,627 | 829 | 2.0 | 19% |
 | Cancer and other tumors | 1,199 | 1,184 | 1.0 | 0% |
 | Diabetes and metabolism | 411 | 132 | 3.1 | 7% |
 | Covid | 55 | 36 | 1.5 | 0% |
 
-Accidents, murder and suicide together are 56% of the difference. In the international list of causes, accidental drug overdoses are counted under accidental poisoning. For women the same three are 34% of the difference. Both: `tables/3_years_of_life_lost_before_75_by_cause_2023.tsv`.
+Accidents, homicide and suicide together are 56% of the difference. In the international list of causes, accidental drug overdoses are counted under accidental poisoning. For women the same three are 34% of the difference. Both: `tables/3_years_of_life_lost_before_75_by_cause_2023.tsv`.
 
 ## What the other side says
 - **"It was Covid."** In 2019, 19.9 of 100 American boys missed 65, against 16.7 in Algeria, 16.3 in Chile and 15.4 in Albania.
