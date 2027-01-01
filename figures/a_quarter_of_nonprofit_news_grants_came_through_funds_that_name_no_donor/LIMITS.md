@@ -8,7 +8,7 @@
 
 **No story was bought here.** Nothing on this page shows that a donor changed a story. The Texas Tribune says: "Editorial decisions are made by journalists alone and are not influenced by donors."
 
-**Nonprofit newsrooms are not the news.** Newspapers, networks and websites that live from readers and advertising are not in it, nor are NPR, PBS and the public stations. That changes the first place: the Corporation for Public Broadcasting lists $2.87 billion in grants on its returns for tax years 2020 to 2024 ($709.2 million, $461.8 million, $494.2 million, $562.6 million and $640.7 million; IRS files 202222249349301622, 202342269349301614, 202422289349300042, 202522259349301427 and 202610449349301651). So "biggest giver" here always means: without public radio and TV.
+**Nonprofit newsrooms are not the news.** Newspapers, networks and websites that live from readers and advertising are not in it, nor are NPR, PBS and the public stations. That changes the first place: the Corporation for Public Broadcasting lists $2.87 billion in grants on its returns for tax years 2020 to 2024 ($709.2 million, $461.8 million, $494.2 million, $562.6 million and $640.7 million; IRS files 202222249349301622, 202342269349301614, 202422289349300042, 202522259349301427 and 202610449349301651). So "biggest giver" here always means: without NPR, PBS and the public stations.
 
 **Most grants name the giver.** More than three of four dollars came from others than such funds, most of it from foundations under their own names. At the newsroom in the middle of the table 9.0 percent of the grants came through such funds.
 

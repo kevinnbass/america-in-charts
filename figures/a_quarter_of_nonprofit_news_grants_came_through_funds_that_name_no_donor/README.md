@@ -2,7 +2,7 @@
 
 277 American nonprofit newsrooms got $1,705.8 million in grants in the tax years 2020 to 2024. $388.9 million of it, 22.8 percent, came through donor-advised funds. The tax return of such a fund names the newsroom and the dollars. It doesn't name the person whose money it was.
 
-**Public radio and TV are not counted.** Their biggest giver was the Corporation for Public Broadcasting. Its own returns list $2.87 billion in grants for the same five years, most of it to public stations and their networks. With them the biggest giver would be the Corporation, not Fidelity's fund.
+**NPR, PBS and the public stations are left out.** Their biggest giver was the Corporation for Public Broadcasting. Its own returns list $2.87 billion in grants for the same five years, most of it to public stations and their networks. With them the biggest giver would be the Corporation, not Fidelity's fund.
 
 ![Bars: the six largest givers to 277 nonprofit newsrooms and four well-known foundations. Fidelity's charitable fund leads with $188 million.](CARD.png)
 
@@ -77,7 +77,7 @@ DonorsTrust says that it has helped "conservative, libertarian, and faith-based 
 
 ## How it was counted
 
-1. **The newsrooms.** Nonprofit newsrooms and magazines, each with a return of its own at the IRS: known ones and those that the Institute for Nonprofit News and the American Journalism Project list as grant receivers on their returns. Public radio and television, journalism charities, universities and religious broadcasters are not in it. [Sixteen more outlets](tables/left_out.tsv), several of them part of a think tank, a political group or a religious publisher, are left out too; [with them the share is larger](LIMITS.md).
+1. **The newsrooms.** Nonprofit newsrooms and magazines, each with a return of its own at the IRS: known ones and those that the Institute for Nonprofit News and the American Journalism Project list as grant receivers on their returns. NPR, PBS and the public stations, journalism charities, universities and religious broadcasters are not in it. Producers of public radio shows with returns of their own are, such as Science Friday Initiative and Futuro Media, and so is the San Francisco Public Press, a newsroom with [a small FM station of its own](https://www.sfpublicpress.org/ksfp/). [Sixteen more outlets](tables/left_out.tsv), several of them part of a think tank, a political group or a religious publisher, are left out too; [with them the share is larger](LIMITS.md).
 2. **The grants.** Every line for them in the grant lists of other organizations' IRS returns (Form 990 Schedule I, Form 990-PF), newest version of each return, matched by tax number, and by name, older names too, where the return gives no number. Money that a journalism charity or a newsroom passed on is left out, so that no dollar counts twice.
 3. **The funds.** Sponsors whose business is donor-advised funds. Community foundations that also run such funds count as "other nonprofit", which makes the share smaller.
 4. **The years** are the givers' tax years. Fidelity's year 2024 ends on June 30, 2025. For the share of income only years count for which the newsroom's own return was there.

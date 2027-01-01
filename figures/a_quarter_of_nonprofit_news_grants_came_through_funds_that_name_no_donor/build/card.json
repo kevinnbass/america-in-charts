@@ -1,6 +1,6 @@
 {
  "title": "Nonprofit newsrooms' biggest giver: its public tax return *names no donor*",
- "sub": "Grants to 277 nonprofit newsrooms, public radio and TV not counted, 2020 to 2024",
+ "sub": "Grants to 277 nonprofit newsrooms, 2020 to 2024. NPR, PBS, public stations left out.",
  "bars": {"head": "Red: funds that pass on donors' money under the fund's name. Gray: foundations.", "rows": [
   {"name": "Fidelity's charitable fund", "value": 188.3, "label": "$188 million", "red": true},
   {"name": "Silicon Valley Comm. Foundation", "value": 126.7, "label": "$127 million", "red": true},
