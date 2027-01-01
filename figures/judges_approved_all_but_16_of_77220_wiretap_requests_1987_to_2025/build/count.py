@@ -16,18 +16,20 @@ def book(name):
 def rows(name):
     with open(SRC + name, encoding='utf-8') as f: return list(csv.DictReader(f, delimiter='\t'))
 def first(b, name): return next(r for r in b if r[0] == name and r[1][:1].isdigit())[1:]   # a head row has words behind its name
-W = book('wiretap_table_7_2015_to_2025.xlsx'); CRIME = book('delayed_notice_table_2_2024.xlsx'); ACT = book('delayed_notice_table_1_2024.xlsx')
+W = book('wiretap_table_7_2015_to_2025.xlsx'); W18 = book('wiretap_table_7_2008_to_2018.xlsx'); CRIME = book('delayed_notice_table_2_2024.xlsx'); ACT = book('delayed_notice_table_1_2024.xlsx')
 def wiretaps():
-    """year -> (requested, approved); where two tables have the same year they must agree"""
+    """year -> (requested, approved); where two tables have the same year they must agree; for 2018 the report of that year stands (2,939 requests), the later ones print 2,937"""
     o = {}
     new = [('2025', y, a, b) for y, a, b in zip(first(W, 'Year of Intercepts'), first(W, 'Intercept applications requested'), first(W, 'Intercept applications authorized'))]
-    for rep, y, a, b in [tuple(r.values()) for r in rows('wiretap_rows_from_the_pdf_tables.tsv')] + new:
+    own = [('2018', y, a, b) for y, a, b in zip(first(W18, 'Year of Intercepts'), first(W18, 'Intercept applications requested'), first(W18, 'Intercept applications authorized'))]
+    assert [r[2:] for r in own + new if r[1] == '2018'] == [('2939', '2937'), ('2937', '2937')]; new = [r for r in new if r[1] != '2018']
+    for rep, y, a, b in [tuple(r.values()) for r in rows('wiretap_rows_from_the_pdf_tables.tsv')] + own + new:
         v = (int(a), int(b)); assert o.get(int(y), v) == v, ('two tables differ', y); o[int(y)] = v
     return dict(sorted(o.items()))
 WT = wiretaps(); YEARS = list(WT); ASKED = sum(v[0] for v in WT.values()); YES = sum(v[1] for v in WT.values()); GAP = ASKED - YES
 DRUGS, TERROR = (int(first(CRIME, k)[2]) for k in ('Drugs', 'Terrorism')); SEARCH = [int(x) for x in first(ACT, 'Total')]   # all, warrants 4, extensions 4
 REST = SEARCH[1] - DRUGS - TERROR
-SPELLED = {1988: 2, 1996: 1, 2012: 2, 2013: 1, 2014: 1, 2016: 2}   # named as denied in a table row or in the text of the report
+SPELLED = {1988: 2, 1996: 1, 1998: 2, 2002: 1, 2005: 1, 2010: 1, 2011: 2, 2012: 2, 2013: 1, 2014: 1, 2016: 2, 2018: 2}   # named as denied in a table row or in the text of the report
 DN = rows('delayed_notice_rows_2007_to_2024.tsv'); FI = rows('intelligence_court_rows_2016_to_2025.tsv')
 def tables():
     T = {'1_wiretap_requests_1987_2025.tsv': [['year', 'requested', 'approved', 'not_approved', 'named_as_denied_in_the_report']] + [[y, a, b, a - b, SPELLED.get(y, 0)] for y, (a, b) in WT.items()] + [['all', ASKED, YES, GAP, sum(SPELLED.values())]],
@@ -52,9 +54,8 @@ def check():
     with open(f'{ROOT}/README.md', encoding='utf-8') as f: page = f.read().splitlines()
     ok('rows of the three tables on the page', [l for l in page if re.match(r'\| (\*\*All|\d{4} )', l)] == page_rows())
     ok('every year from 1987 to 2025', YEARS, list(range(1987, 2026)))
-    ok('wiretaps: asked, approved, not approved', [ASKED, YES, GAP], [77220, 77204, 16])
-    ok('years with a gap', {y: a - b for y, (a, b) in WT.items() if a != b}, {1988: 2, 1996: 1, 1998: 2, 2002: 1, 2005: 1, 2010: 1, 2011: 2, 2012: 2, 2013: 1, 2014: 1, 2016: 2})
-    ok('named as denied', sum(SPELLED.values()), 9)
+    ok('wiretaps: asked, approved, not approved', [ASKED, YES, GAP], [77222, 77204, 18])
+    ok('every gap between asked and approved is named as denied in a report', {y: a - b for y, (a, b) in WT.items() if a != b}, SPELLED)
     ok('average wiretap of 2025: people, communications, incriminating', [round(float(first(W, k)[-1])) for k in ('Avg. number of persons intercepted [2]', 'Average number of intercepted communications [2]', 'Average number of incriminating intercepted communications [2]')], [153, 6504, 1184])
     ok('late notice, 2024', SEARCH, [25217, 17475, 17424, 26, 25, 7742, 7735, 5, 2])
     ok('the year 2024 in the rows is the official table', [int(DN[-1][k]) for k in list(DN[-1])[1:]], SEARCH[1:] + [DRUGS, TERROR])

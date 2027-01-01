@@ -37,7 +37,7 @@ def card1():
     c.t(L, y + 60, f'{ASKED:,}', 250, ACCT, 700); c.t(L + 8, y + 335, 'requests', 92, INK2, 600)
     c.t(L, y + 500, str(GAP), 330, INK, 700); c.t(L + 8, y + 855, 'not approved', 92, INK2, 600)
     px = L + YEARS.index(2015) * step + bw / 2; c.t(px, base - WT[2015][1] / top * H - 20, f'{WT[2015][1]:,}', 76, ACCT, 700, 'mb')
-    c.foot(base + 165, ['Each year as first reported; wiretaps reported late are not in it. The tables have no', 'line for requests that were dropped. Counted from Table 7 of the Wiretap Reports', 'for 1997, 2007, 2014 and 2025, Administrative Office of the U.S. Courts.']); c.save('CARD.png')
+    c.foot(base + 165, ['Each year as first reported; thousands approved and reported late are not in it.', 'The tables have no line for requests that were dropped. Counted from Table 7 of the', 'Wiretap Reports for 1997, 2007, 2014, 2018 and 2025, Administrative Office of the', 'U.S. Courts.']); c.save('CARD.png')
 def card2():
     c = Card(); y = c.head('Federal courts, the year to September 2024', ['Search now, tell later:', f'{DRUGS:,} requests for drugs,', f'{TERROR} for terrorism'], [f'{SEARCH[1]:,} requests to federal judges to search first and give', 'notice later, by the crime named (Patriot Act, section 213)'])
     H = 1340; base = y + 330 + H; g = (R - L) / 3; b = 560

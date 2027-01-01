@@ -1542,11 +1542,11 @@ For an estimated 46.0% of the people killed in the United States in 2025, police
 
 Folder: [figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/) · [LIMITS](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/LIMITS.md)
 
-#### Judges approved all but 16 of 77,220 wiretap requests in 39 years
+#### Judges approved all but 18 of 77,222 wiretap requests in 39 years
 
-![Wiretap requests approved by year, 1987 to 2025, rising from 673 to 4,148 in 2015 and falling to 1,735 in 2025; 77,220 requests, 16 not approved](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/CARD.png)
+![Wiretap requests approved by year, 1987 to 2025, rising from 673 to 4,148 in 2015 and falling to 1,735 in 2025; 77,222 requests, 18 not approved](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/CARD.png)
 
-From 1987 through 2025, federal and state judges in the United States approved all but 16 of 77,220 wiretap requests, and in fiscal 2024 federal judges denied 25 of 17,475 requests to search first and give notice later, of which 12,040 named drugs and 145 terrorism. What speaks against a big reading: a count of refusals is not a count of errors, requests that were dropped or sent back before a ruling are not in these tables, and wiretaps reported late are not in the 77,220.
+From 1987 through 2025, federal and state judges in the United States approved all but 18 of 77,222 wiretap requests, and in fiscal 2024 federal judges denied 25 of 17,475 requests to search first and give notice later, of which 12,040 named drugs and 145 terrorism. What speaks against a big reading: a count of refusals is not a count of errors, requests that were dropped or sent back before a ruling are not in these tables, the reports since 2019 don't mention refusals, and the thousands of wiretaps that were approved and reported late are not in the 77,222.
 
 Folder: [figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/) · [LIMITS](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/LIMITS.md)
 
@@ -2064,7 +2064,7 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ![The FDA's own example of a nondairy creamer with sodium caseinate, a milk derivative, and four more label words with what the rules let them mean](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/CARD.png)
 
-A Minute Maid juice with "Pomegranate Blueberry" on the front was 99.4% apple and grape by the Supreme Court's decision of 2014, and FDA rules in the edition of 2026 let seven more label words mean something a shopper wouldn't guess, from a "nondairy" creamer with a milk derivative to ice cream whose color needn't be named. What speaks against a big reading: these are rules and not a count of products, the small print often has to explain the word, a jury sided with Coca-Cola in 2016, and "Product of USA" on meat was tightened from January 1, 2026.
+A Minute Maid juice with "Pomegranate Blueberry" on the front was 99.4% apple and grape by the Supreme Court's decision of 2014, and FDA rules in the edition of 2026 let six more label words mean something a shopper wouldn't guess, from a "nondairy" creamer with a milk derivative to ice cream whose color needn't be named. What speaks against a big reading: these are rules and not a count of products, the small print often has to explain the word, a jury sided with Coca-Cola in 2016, and "Product of USA" on meat was tightened from January 1, 2026.
 
 Folder: [figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/) · [LIMITS](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/LIMITS.md)
 

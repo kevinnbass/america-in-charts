@@ -1,8 +1,10 @@
-# Judges approved all but 16 of 77,220 wiretap requests in 39 years
+# Judges approved all but 18 of 77,222 wiretap requests in 39 years
 
-**From 1987 through 2025, federal and state judges in the United States got 77,220 requests for a wiretap, as the courts count them in their yearly reports. They approved 77,204. That leaves 16, or 0.02 percent.**
+**From 1987 through 2025, federal and state judges in the United States got 77,222 requests for a wiretap, as the courts count them in their yearly reports. They approved 77,204. That leaves 18, or 0.02 percent.**
 
-![Wiretap requests approved by year, 1987 to 2025, rising from 673 to 4,148 in 2015 and falling to 1,735 in 2025; 77,220 requests, 16 not approved](CARD.png)
+![Wiretap requests approved by year, 1987 to 2025, rising from 673 to 4,148 in 2015 and falling to 1,735 in 2025; 77,222 requests, 18 not approved](CARD.png)
+
+The folder keeps its first name, with 16 and 77,220, so that links to it go on working. Two refusals of 2018 stand in the report for that year and are gone from the later tables; they are counted here now.
 
 | Year | Requested | Approved | Not approved |
 |---|---|---|---|
@@ -37,7 +39,7 @@
 | 2015 | 4,148 | 4,148 | 0 |
 | 2016 | 3,170 | 3,168 | 2 |
 | 2017 | 3,813 | 3,813 | 0 |
-| 2018 | 2,937 | 2,937 | 0 |
+| 2018 | 2,939 | 2,937 | 2 |
 | 2019 | 3,225 | 3,225 | 0 |
 | 2020 | 2,377 | 2,377 | 0 |
 | 2021 | 2,245 | 2,245 | 0 |
@@ -45,9 +47,9 @@
 | 2023 | 2,101 | 2,101 | 0 |
 | 2024 | 2,297 | 2,297 | 0 |
 | 2025 | 1,735 | 1,735 | 0 |
-| **All 39 years** | **77,220** | **77,204** | **16** |
+| **All 39 years** | **77,222** | **77,204** | **18** |
 
-Nine of the 16 are named as denied in the reports themselves (1988, 1996, 2012, 2013, 2014, 2016). The other seven (1998, 2002, 2005, 2010, 2011) are the gap between "requested" and "authorized" in the same table.
+All 18 are named as denied in the reports themselves (1988, 1996, 1998, 2002, 2005, 2010 to 2014, 2016 and 2018). The two of 2011 were reported that year for an earlier one. From the report for 2019 on, the table gives 2,937 requests for 2018, not 2,939. The reports for 2015 to 2018 each say how many requests were denied. Those for 2019 to 2025 don't mention denials, and for those years the table has as many requests as approvals.
 
 ## What it means in plain words
 To listen in on calls, messages or a room, the police need a judge. In the courts' own tables the judge almost always agrees. In 2025 the average installed wiretap caught 153 people and 6,504 communications, of which 1,184 were incriminating. The law has a judge notify the people named in the order, and that notice can be put off for good cause. Others who were on the line are told if the judge decides that it is in the interest of justice.
@@ -108,8 +110,9 @@ Florida tries every criminal case that is not a capital case with six jurors (se
 - Six jurors in Florida must agree, and six other States use fewer than twelve in felony cases (Florida's brief, PDF page 50).
 
 ## What speaks against a big reading
+- The reports for 2019 to 2025 don't mention denials, so a refusal in those years may be missing from the 18.
 - A count of refusals is not a count of errors. Nothing here shows that a single approval was wrong.
-- The tables count wiretaps as first reported. Thousands were reported late, all of them approved, and are not in the 77,220.
+- The tables count wiretaps as first reported. Thousands more were approved and reported late, and they are not in the 77,222. The tables have no line for requests that were denied and reported late.
 - Wiretap requests have fallen: 4,148 in 2015, 1,735 in 2025.
 - Late-notice requests grew from 419 in fiscal 2007 to 19,666 in fiscal 2021 and were 17,475 in fiscal 2024. Fiscal 2007 was the first full year of reporting.
 - Changes short of a refusal are rare in the late-notice reports, too, but they exist: 26 in fiscal 2024.
@@ -126,4 +129,4 @@ More in `LIMITS.md`.
 Every address, day and checksum: `sources.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand: the first rows of the four files `sources/wiretap_table_7_*`, "Intercept applications requested" and "authorized".
+`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand: the first rows of the five files `sources/wiretap_table_7_*`, "Intercept applications requested" and "authorized".
