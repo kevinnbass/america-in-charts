@@ -26,7 +26,7 @@ def main():
     t = rows(ROOT/'tables'/'WHOLE.tsv')
     n = lambda m, p=None: sum(r['mark'] == m and p in (None, r['president_then']) for r in t)
     got = dict(all=len(t), removed=n('removed'), unclear=n('unclear'), quiet=n('nobody on record'), said=sum(r['said_outright_that_nobody_was_fired'] == 'yes' for r in t), left_out=len(rows(ROOT/'tables'/'LEFT_OUT.tsv')))
-    want = dict(all=35, removed=12, unclear=5, quiet=18, said=4, left_out=5)
+    want = dict(all=35, removed=12, unclear=9, quiet=14, said=2, left_out=5)
     need(got == want, f'{got} is not {want}')
     need(len({r['no'] for r in t}) == 35, 'a row stands twice')
     for r in t:
@@ -35,12 +35,12 @@ def main():
         need(r['mark'] == 'nobody on record' or r['deciding_words'] and r['fate_address'].startswith('http'), 'no paper: row '+r['no'])
         need(all(r[k].startswith('http') for k in ('size_address', 'report_address')) and 2001 <= int(r['year_public']) <= 2024, 'address or year: row '+r['no'])
     page, limits, alt = ((ROOT/f).read_text(encoding='utf-8') for f in ('README.md', 'LIMITS.md', 'ALT.txt'))
-    for title, m in (('Somebody removed: 12', 'removed'), ('Unclear: 5', 'unclear'), ('No removal on record: 18', 'nobody on record')):
+    for title, m in (('Somebody removed: 12', 'removed'), ('Unclear: 9', 'unclear'), ('No removal on record: 14', 'nobody on record')):
         part = page.split(f'## {title}\n')[1].split('\n## ')[0]
         need(sum(x.startswith('| **') for x in part.splitlines()) == n(m), 'rows on the page: '+title)
-    need('it is 17 of 35' in limits and 'it is 11 of 35' in limits and n('removed')+n('unclear') == 17, 'the other counts')
+    need('it is 21 of 35' in limits and 'it is 11 of 35' in limits and n('removed')+n('unclear') == 21, 'the other counts')
     need(sum(r['moved_to_another_government_post'] == 'yes' and r['mark'] == 'removed' for r in t) == 7 and 'In seven of the 12' in page, 'moved to another post')
-    need('In four of the 18' in page and 'For the other 14' in page and 'For 14 of the 18' in limits and 'Four of the gray ones' in alt, 'said outright, in words')
+    need('In two of the 14' in page and 'For the other 12' in page and 'For 12 of the 14' in limits and 'Two of the gray ones' in alt, 'said outright, in words')
     need(all(r['short_name'] in alt for r in t), 'a failure is missing in the card in words')
     need(all(f"| {r['size_in_words']} ([paper]({r['size_address']}))" in page for r in t), 'a size on the page is not the one in the table')
     need(round(100*6/7200, 2) == 0.08 and round(0.5/(100*6/7200)) == 6, 'the rate')

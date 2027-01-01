@@ -29,7 +29,7 @@ order = {'removed': 0, 'unclear': 1, 'nobody on record': 2}
 rows.sort(key=lambda r: (order[r['mark']], r['said_outright_that_nobody_was_fired'] != 'yes', int(r['no'])))
 n = {k: sum(r['mark'] == k for r in rows) for k in order}
 said = sum(r['said_outright_that_nobody_was_fired'] == 'yes' for r in rows)
-assert (len(rows), n['removed'], n['unclear'], n['nobody on record'], said) == (35, 12, 5, 18, 4)
+assert (len(rows), n['removed'], n['unclear'], n['nobody on record'], said) == (35, 12, 9, 14, 2)
 im = Image.new('RGB', (W, 3980), PAPER)
 d = ImageDraw.Draw(im)
 f = font(196, 650, True)
