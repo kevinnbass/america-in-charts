@@ -436,6 +436,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### 12th-grade boys below the lowest reading level: 25% in 1992, 37% in 2024
+
+![12th graders below the lowest reading level, 1992 to 2024: boys from 25% to 37%, girls from 16% to 27%](figures/boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/CARD.png)
+
+In 1992, 25 percent of 12th-grade boys were below the lowest level on the national reading test, in 2024 it was 37 percent. Every test since 1992, girls beside boys, boys whose parents finished college, boys' grades and diplomas over the same years. What speaks against a big reading: girls fell too, half of the rise came by 1994, fewer boys drop out now, and nothing here proves that the schools did it.
+
+Folder: [figures/boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/](figures/boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/) · [LIMITS](figures/boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/LIMITS.md)
+
 #### Boys who read for fun almost every day: 30% in 1984, 11% now
 
 ![Boys aged 13 who read for fun almost every day fell from 30% in 1984 to 11% in 2025, and those who never or hardly ever do rose from 11% to 35%](figures/boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/CARD.png)
