@@ -1,0 +1,26 @@
+key	place	about	exact_words
+law	129 Stat. 1732, (e)(1)(A)	refusal	the Secretary of State shall not issue a passport to any individual who has a seriously delinquent tax debt described in such section.
+law	129 Stat. 1732, (e)(1)(B)	exception	the Secretary of State may issue a passport, in emergency circumstances or for humanitarian reasons, to an individual described in such subparagraph.
+law	129 Stat. 1732, (e)(2)(A)	revocation	The Secretary of State may revoke a passport previously issued to any individual described in paragraph (1)(A).
+law	129 Stat. 1730-1731, 7345(e)(1)	court	After the Commissioner notifies an individual under subsection (d), the taxpayer may bring a civil action
+law	129 Stat. 1312	what the law is	To authorize funds for Federal-aid highways, highway safety programs, and transit programs, and for other purposes.
+irs	What are seriously delinquent tax debts?	threshold	legally enforceable, unpaid federal tax debt (including assessed penalties and interest) totaling more than $68,000 (adjusted yearly for inflation)
+irs	What are seriously delinquent tax debts?	lien or levy	The IRS must have filed a Notice of Federal Tax Lien, and all administrative remedies under the law have lapsed or been exhausted, or the IRS must have issued a levy in their efforts to collect these debts.
+irs	How it works	notice	The IRS will send taxpayers a notice CP508C by regular mail to their last known address at the time it certifies seriously delinquent tax debt to the State Department.
+irs	How it works	90 days	the State Department will issue the taxpayer a letter and hold their application open for 90 days
+irs	Reversal of certification	paying part of it	the IRS will not reverse the certification if the debt becomes lower than the threshold amount through partial payments or collection statute expirations
+irs	Reversal of certification	30 days	The IRS will reverse certification and notify the State Department within 30 days of resolving the debt.
+irs	What to do	payment plan	Taxpayers who cannot pay their tax debt in full may qualify to have their certification reversed by entering into an alternative payment arrangement, such as an installment agreement or an offer in compromise
+revproc	section 3.65	threshold	For calendar year 2027, a federal tax liability must be greater than $68,000 to be considered seriously delinquent tax debt under § 7345.
+tigta	p. 9	count	264,306 currently certified taxpayers who owe $49.4 billion in tax liabilities
+tigta	p. 9	count	388,701 taxpayers have been certified as having seriously delinquent tax debt.
+tigta	p. 9, note 16	repeats	The total number of certified taxpayers includes instances of repeat certifications.
+tigta	p. 9	off the list	99,867 taxpayers have been decertified.
+tigta	p. 5	below the line	We identified 19 (21.6 percent) of the 88 taxpayers were certified to the State Department even though their aggregate tax liability without the portion of the CSED tax module(s) was less than the threshold required for certification.
+irs2019	Background	age	On average, taxpayer cases certified to the State Department have been delinquent for 6.9 years.
+irs2019	Background	letters before	taxpayers have multiple opportunities and a lengthy period of time (a minimum 32 weeks, but often up to a year)
+advocate	p. 106	consulates	TAS is aware of numerous instances of taxpayers with seriously delinquent tax debts having their passports revoked, such as certified taxpayers who sought consular services for replacement pages for a passport or for registering the birth of a child.
+advocate	p. 102, note 7	repeats	This number also includes taxpayers who were certified for one tax year, then certified for an additional tax year.
+manual	5.19.25.11	no further notice	The passport of any certified taxpayer may be revoked by the DOS without additional advance notice to the taxpayer or the IRS.
+memo	Attachment 1, 5.19.25.11.1	letter before a request to revoke	Letter 6152 has been issued at least 21 days prior to recommending revocation (60 days if Letter 6152 was mailed to an address outside of the United States)
+rule	22 CFR 51.60(h)	State Department rule	The applicant is certified by the Secretary of the Treasury as having a seriously delinquent tax debt as described in 26 U.S.C. 7345

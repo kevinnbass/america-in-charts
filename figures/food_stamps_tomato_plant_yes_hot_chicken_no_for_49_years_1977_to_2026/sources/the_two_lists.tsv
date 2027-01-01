@@ -1,0 +1,14 @@
+order	list	exact_words
+1	allowed	Fruits and vegetables;
+2	allowed	Meat, poultry, and fish;
+3	allowed	Dairy products;
+4	allowed	Breads and cereals;
+5	allowed	Other foods such as snack foods and non-alcoholic beverages; and
+6	allowed	Seeds and plants, which produce food for the household to eat.
+7	not allowed	Beer, wine, and liquor.
+8	not allowed	Cigarettes and tobacco.
+9	not allowed	Food and drinks containing controlled substances such as cannabis/marijuana and CBD.
+10	not allowed	Vitamins, medicines, and supplements. If an item has a Supplement Facts label, it is considered a supplement and is not eligible for SNAP purchase.
+11	not allowed	Live animals (except shellfish, fish removed from water, and animals slaughtered prior to pick-up from the store).
+12	not allowed	Foods that are hot at the point of sale.
+13	not allowed	Any nonfood items such as: Pet foods Cleaning supplies, paper products, and other household supplies. Hygiene items and cosmetics

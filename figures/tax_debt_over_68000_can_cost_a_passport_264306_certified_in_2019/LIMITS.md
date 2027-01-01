@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Crossing the line alone does nothing.** The debt must be assessed and legally enforceable, and there must be a lien whose appeal rights are used up or lapsed, or a levy. Child support and penalties for unreported foreign accounts don't count toward it.
+- **More than, not exactly.** A debt of exactly $68,000 is not above the line for 2027.
+- **Refusal and revocation are two things.** The law says "shall not issue" for a new passport and "may revoke" for one that exists. The State Department decides, not the IRS.
+- **Exceptions in the law.** Emergencies and humanitarian reasons; a passport limited to the return to the United States.
+- **The list is not a count of lost passports.** The report doesn't say how many certified taxpayers had a passport, applied for one, were refused or had one revoked.
+- **The count is old.** It is from the IRS Passport Program Office as of May 17, 2019, about 16 months after certifications began, and before debts with a more complicated history were included. It says nothing of 2027.
+- **The three totals don't add up to each other.** 388,701 certified less 99,867 taken off is 288,834, not 264,306. The report doesn't explain the gap; it says that the first number includes repeat certifications. The Taxpayer Advocate adds that the number taken off includes some who had been sent a letter but never reached the State Department's list.
+- **One reason a taxpayer.** The table of reasons gives each taxpayer one. Groups here: payment plan is "Installment Agreement" and "Pending Installment Agreement"; settlement is "Accepted Offer in Compromise" and "Pending Offer in Compromise". "Pending Full Pay Adjustment" (224) stands under other reasons, not under paid in full. With it, the share would still be 7%.
+- **Mistakes.** In a sample of 88 taxpayers whose debts were partly too old to collect, the inspector general found 19 who had been certified although the rest of the debt was below the line. That was a special group of 1,814 taxpayers, not the whole list, and the report says that the IRS fixed the program after October 2018.
+- **The average of $187,000** is $49.4 billion divided by 264,306. It hides the spread: a few very large debts can lift it.
+- **6.9 years and 32 weeks** are the IRS's own numbers of October 2019. That page is marked as historical.
+- **The consulate cases** are the Taxpayer Advocate's report to Congress. It writes "numerous instances" and gives no count.
+- **The letter before a request to revoke.** 21 and 60 days stand in an interim memo for the IRS's field collection staff, in force from August 25, 2026, brought in area by area. The State Department can act without that letter.
+- **The votes** were on the whole highway and transit bill.

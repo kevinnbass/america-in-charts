@@ -554,6 +554,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### For 49 years: tomato plant yes, hot chicken no
+
+![The Agriculture Department's two lists side by side, allowed and not allowed, with the lines on seeds and plants and on hot foods marked, and below them the old ban with the four new words](figures/food_stamps_tomato_plant_yes_hot_chicken_no_for_49_years_1977_to_2026/CARD.png)
+
+From October 1977 to December 23, 2026, 49 years, the food stamp law barred hot food that is ready to eat, a hot roast chicken included, while it paid for seeds and plants that grow food (since 1973) and for the same chicken sold cold; the 2026 farm law lets in hot rotisserie chicken with four words. What speaks against a big reading: the ban always had exceptions such as meals at senior centers, it was lifted for a time after disasters (8 states in 2025 and 2026), the new law names only rotisserie chicken, and nothing here counts what people bought.
+
+Folder: [figures/food_stamps_tomato_plant_yes_hot_chicken_no_for_49_years_1977_to_2026/](figures/food_stamps_tomato_plant_yes_hot_chicken_no_for_49_years_1977_to_2026/) · [LIMITS](figures/food_stamps_tomato_plant_yes_hot_chicken_no_for_49_years_1977_to_2026/LIMITS.md)
+
+#### Congress let Washington take your passport over a tax debt
+
+![The line for 2027, $68,000, two sentences of the law of 2015, "shall not issue a passport" and "may revoke a passport", and the 264,306 taxpayers on the IRS list on May 17, 2019](figures/tax_debt_over_68000_can_cost_a_passport_264306_certified_in_2019/CARD.png)
+
+Since a law of 2015 the State Department must refuse a passport to anybody whom the IRS certifies as owing a seriously delinquent tax debt, and may revoke the one that person has: the line is more than $68,000 in 2027, and 264,306 taxpayers were on the list on May 17, 2019. What speaks against a big reading: it takes a lien or a levy first, the average certified case was 6.9 years overdue in 2019, payment plans and hardship are excepted, and the count is of people on the list, not of passports refused or revoked.
+
+Folder: [figures/tax_debt_over_68000_can_cost_a_passport_264306_certified_in_2019/](figures/tax_debt_over_68000_can_cost_a_passport_264306_certified_in_2019/) · [LIMITS](figures/tax_debt_over_68000_can_cost_a_passport_264306_certified_in_2019/LIMITS.md)
+
 #### One dollar over the line costs a couple $29,713 in 2027
 
 ![Five bars, what one dollar over the limit costs in a year: health insurance help $29,713, disability check $12,348, earned income tax credit $8,496, Medicare premium paid by the State $2,513, Medicare surcharge $2,378](figures/one_dollar_over_the_line_costs_a_couple_29713_dollars_in_2027/CARD.png)
