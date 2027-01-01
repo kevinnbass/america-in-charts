@@ -57,7 +57,7 @@ UnitedHealth, June 2024. The patients and the rules for admission differ from on
 
 ## What the other side says
 - **The agency that runs Medicare,** in its answer of May 4, 2026: "the initial denial may still have been warranted if it stemmed from incomplete documentation that was subsequently provided during the appeal" (pp. 21-22).
-- **The insurers' association AHIP** said that the reports leave out that many denials are due to problems in the paperwork, and that they "ignore serious, well-documented concerns about wide variations in the cost and quality of post-acute care" (Healthcare Dive, June 2026).
+- **The insurers' association AHIP** said that the reports "ignore serious, well-documented concerns about wide variations in the cost and quality of post-acute care and skilled nursing facilities" (Xtelligent, June 2026).
 - **What came of it:** the inspector general's list of December 15, 2026 shows that the agency agreed to act on breakdowns in the first reviews and to study the denials for nursing home residents. It didn't agree to study why rates differ between insurers. All three recommendations were open.
 
 ## What speaks against a big reading
@@ -72,7 +72,7 @@ UnitedHealth, June 2024. The patients and the rules for admission differ from on
 - **The numbers:** HHS Office of Inspector General, "Medicare Advantage Organizations Overturned Nearly All Appealed Prior Authorization Denials for Skilled Nursing Facility Admission, Raising Concerns About Initial Denials", OEI-09-24-00331, June 11, 2026: https://oig.hhs.gov/documents/audit/11694/OEI-09-24-00331.pdf
 - **Other kinds of care:** HHS Office of Inspector General, "The Three Largest Medicare Advantage Organizations Denied Requests for Long-Term Acute Care and Inpatient Rehabilitation at Some of the Highest Rates", OEI-09-24-00330, June 11, 2026: https://oig.hhs.gov/documents/audit/11693/OEI-09-24-00330.pdf
 - **What came of it:** HHS Office of Inspector General, Recommendations Tracker, December 15, 2026: https://oig.hhs.gov/reports/recommendations/tracker/?view-mode=report-grouped&search=OEI-09-24-00331&hhs-agency=all
-- **The insurers' answer:** Healthcare Dive, June 2026: https://www.healthcaredive.com/news/medicare-advantage-prior-authorization-denials-hhs-oig-post-acute-care/822724/
+- **The insurers' answer:** Xtelligent, "Top Medicare Advantage plans deny up to 80% of rehab requests", June 15, 2026, now on Healthcare Dive: https://www.healthcaredive.com/news/Top-Medicare-Advantage-plans-deny-up-to-80-of-rehab-requests/877418/
 
 Every file with address, day and checksum: `sources.tsv`.
 

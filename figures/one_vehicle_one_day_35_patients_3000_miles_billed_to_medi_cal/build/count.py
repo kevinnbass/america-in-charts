@@ -47,6 +47,7 @@ def check(report):
     ok('vehicles, patients, long trips, other trips', [int(x) for x in (vehicles, people, long_trips, others)], [1, 35, 9, 26]); ok('long and other trips make all patients', long_trips + others == people)
     ok('nine trips of 340 miles pass 3,000', (int(long_trips * miles), long_trips * miles > auditor_miles), (3060, True)); ok('miles an hour', SPEED, 125)
     ok('miles for one patient, months', (int(trip_miles), months), (300, 5)); ok('dollars for that patient', int(extra_one), 105000); ok('millions claimed', int(claimed), 11)
+    ok('three other providers, millions together', [int(x) for x in get('three_others', r'shows three providers who collectively billed more than \$(\d+) million')], [11])
     ok('providers, millions too much', (int(providers), int(too_much)), (130, 31)); ok('referrals', referrals, 2)
     ok('rates', [str(v) for _, v in RATES], ['1.30', '1.50', '3.55']); ok('the text and the table of rates agree', (over_paid, allowed), (RATES[2][1], RATES[0][1])); ok('too much per mile for a car', str(over_paid - allowed), '2.25')
     if report:

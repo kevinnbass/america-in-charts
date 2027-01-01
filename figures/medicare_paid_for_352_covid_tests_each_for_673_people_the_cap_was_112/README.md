@@ -64,6 +64,7 @@ Medicare's agency, CMS, answered in a letter of December 18, 2024. The emergency
 The inspector general closed the recommendation as implemented on April 24, 2025.
 
 ## What speaks against a big reading
+- **A person may never have ordered them.** Medicare's agency writes that it identified "a significant number of complaints from beneficiaries who received test kits they did not order" (p. 13). Its letter doesn't say whether any of the 673 were among them.
 - **673 people are very few:** about 6 in 100,000 of the 11,830,292 people with a paid test.
 - **Most people over 112 were over by little:** 65% of the 95,955 by 40 tests or fewer.
 - **Most months stayed within the cap:** 24,311,293 of 27,569,561 person-months (88%).

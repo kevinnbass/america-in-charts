@@ -52,7 +52,7 @@ For ordinary rides the usual limit is four round trips a month for certain rides
 - **Claimed is not driven.** The 3,000 miles are on the claims. Whether the trips took place is not established, and the report does not call this driver's claims a fraud.
 - **One by one is the auditor's assumption.** Two patients in the vehicle at once, or a second vehicle that is not on the papers, would change the miles of that day.
 - **He is one example,** picked because his billing stood out. He does not stand for all ride providers.
-- **The $11 million is what he claimed,** not what was overpaid. It can't be added to the $31 million.
+- **The $11 million is what he claimed,** not what was overpaid. It can't be added to the $31 million. The report has a second sum of more than $11 million, billed by three other providers together (pages 11 and 12). The two must never be added.
 - **The $31 million went from health plans to ride providers.** The state pays the plans a fixed amount per patient, so it is not shown that the state lost the same sum.
 - **A complaint against him was not proven.** It alleged that he offered patients payment and gifts for requesting rides they didn't need (page 19). The plan suspected "potential fraud, waste, or abuse" but "could not substantiate misconduct with its available resources". It ended his contract in June 2025 "for business reasons" (page 19).
 - **It is small beside the whole program,** which has about $200 billion in payments a year (page 23).

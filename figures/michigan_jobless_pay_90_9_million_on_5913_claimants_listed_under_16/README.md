@@ -67,6 +67,8 @@ The auditors had asked the agency in February 2016 to analyze its claims data be
 
 > "No, but it is possible that federal or state laws relating to the employment of minors might prohibit an individual from qualifying for PUA."
 
+The answer goes on: people must certify themselves that they are "otherwise able to work and available for work within the meaning of applicable State law" (PDF page 10).
+
 - **The agency in September 2024:**
 
 > "UIA and State law do not discriminate based on age."

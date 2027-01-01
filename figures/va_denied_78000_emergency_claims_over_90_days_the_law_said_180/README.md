@@ -41,7 +41,7 @@ Until 2022 the law named no deadline. The VA had set one itself, 90 days. Then C
 ## What the other side says
 - **The VA's own rule still said 90 days.** The Under Secretary for Health wrote: "The interaction between the amended statute and the still-effective regulatory text presented implementation challenges."
 - **The VA says that it is correcting it:** "reviewing the affected claims, refining internal claims-processing guidance, and expediting necessary policy and regulatory updates".
-- **The 90 days could last longer than the 180.** They ran from the latest of three dates: the discharge, a death in emergency care or on the way there, or the day on which the veteran's efforts to get another payer to pay had failed. The 180 days run from the last treatment. VA officials told the inspector general that the new law could leave less time in some cases.
+- **The 90 days could last longer than the 180.** They ran from the latest of three dates: the discharge, a death in emergency care or on the way there, or the day on which the veteran's efforts to get another payer to pay had failed. The 180 days run from the last treatment. VA officials told the inspector general that the new law could leave less time in some cases. The inspector general adds that the law sets its deadline only for third parties, so "it is unclear what the specific concern involves" (page 3).
 - The inspector general's conclusion was that using the 90 days for hospitals and others "appears inconsistent with the Cleland-Dole Act", the part of the 2022 law with the 180 days.
 
 ## What speaks against a big reading
