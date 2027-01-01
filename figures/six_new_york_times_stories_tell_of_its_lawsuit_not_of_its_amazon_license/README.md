@@ -36,6 +36,10 @@ The story of November 3, 2025 is about a deal between OpenAI and Amazon. It says
 | December 5, 2025 | [New York Times Sues A.I. Start-Up Perplexity Over Use of Copyrighted Work](https://www.nytimes.com/2025/12/05/technology/new-york-times-perplexity-ai-lawsuit.html) | yes | yes |
 | December 8, 2026 | [The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) | yes | yes |
 
+## A newsletter that asks readers to subscribe
+
+On August 10, 2026 the newsletter The World of the Times explained to its readers why they have to pay: [Journalism and Paywalls](https://www.nytimes.com/2026/08/10/world/journalism-us-colombia-quake.html). On A.I. companies it says: "They're taking our journalism to train their models without paying for it". Then: "That's why we're currently suing OpenAI and Microsoft." And at the end of that part: "So if you value our journalism, please subscribe to The New York Times." It doesn't tell the reader of the license with Amazon, announced on May 29, 2025. It doesn't name Amazon, so it isn't one of the six. It speaks of "A.I. companies" and doesn't say that none of them pays.
+
 ## A story that names a lawyer's tie to Amazon
 
 On April 14, 2026 the Times ran [3 Years After a Landmark Law, Some Pregnant Workers Still Don't Get Basic Accommodations](https://www.nytimes.com/2026/04/14/well/live/pregnant-workers-amazon-speedway.html), a story that is hard on Amazon. It quotes a lawyer and tells the reader that the lawyer's firm "has worked with Amazon". It doesn't tell the reader of the Times's own license with Amazon. It isn't a story on A.I. and tells of no lawsuit of the Times, so it isn't one of the six.
@@ -75,5 +79,5 @@ More in `LIMITS.md`.
 
 ## Sources
 
-1. The New York Times, the 17 pieces above and the story of April 14, 2026.
+1. The New York Times, the 17 pieces above, the story of April 14, 2026 and the newsletter of August 10, 2026.
 2. Press Gazette, "News generative AI deals revealed: Who is suing, who is signing?", December 17, 2026, entries of May 29, 2025 and December 15, 2026: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/

@@ -1,10 +1,9 @@
 # Limits
 
-- **The first line of the post is an opinion.** So is its last line.
 - **The speech is quoted from the prepared text**, not from the recording. Spoken words can differ from a prepared text.
-- **That the Times didn't report the speech is Mark Hertsgaard's statement of June 20, 2026.** He names the news, business, opinion and other sections.
+- **That the Times didn't report the speech was Mark Hertsgaard's statement of June 20, 2026**, and it held for the first weeks. On August 10, 2026 a newsletter of the Times quoted the speech and linked to it. The heading of this page is corrected.
 - **His sentence "We (almost) never report on ourselves." is his wording of a view of "newsroom traditionalists".** It isn't a statement of the Times, and it says "almost".
-- **Why the speech wasn't reported, the Times doesn't say in these sources.** Nothing here gives a motive.
+- **The list of places where the Times told of it is a floor.** More pieces may tell of it.
 - **The three pieces on Anthropic are not a full list** of what the Times has printed on the company.
 - **The publisher says "journalism".** He doesn't say in that sentence whose.
 - **His words "unwilling to pay" carry a link to the Times's story on the settlement with book authors**, not to a story on journalism.
