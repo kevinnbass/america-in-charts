@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American men aged 35 to 44 who have never been married, 1890 to 2025. It is 17 percent in 1900, falls to 7.9 percent in 1970 (1 in 13), and climbs to 31.5 percent in 2025 (almost 1 in 3). Source: U.S. Census Bureau.
+CARD_2.png: Line chart of the share of people aged 35 to 64 who live alone, 1967 to 2023. Men go from 5.4 percent in 1970 to 13.0 percent in 2023, women from 8.5 to 11.5 percent. Men are above women in every year since 1995. Source: U.S. Census Bureau.

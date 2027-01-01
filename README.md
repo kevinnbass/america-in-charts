@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Women 25 to 29 who had never given birth: 31% in 1976, 63% in 2024
+
+![Women 25 to 29 who had never given birth rose from 31% in 1976 to 63% in 2024, passing half between the surveys of 2014 and 2016](figures/women_25_to_29_who_had_never_given_birth_31_percent_in_1976_63_percent_in_2024/CARD.png)
+
+In 1976, 31 percent of American women of 25 to 29 had never given birth, in 2024 it was 63 percent. All 28 Census surveys, the ages beside them, what a house and a year of college cost then and now, and what speaks against a big reading: most women still have children later, and no source here measures the reason.
+
+Folder: [figures/women_25_to_29_who_had_never_given_birth_31_percent_in_1976_63_percent_in_2024/](figures/women_25_to_29_who_had_never_given_birth_31_percent_in_1976_63_percent_in_2024/) · [LIMITS](figures/women_25_to_29_who_had_never_given_birth_31_percent_in_1976_63_percent_in_2024/LIMITS.md)
+
+#### Children with no father at home: 11% in 1960, 25% now
+
+![Children with no father at home rose from 11 percent in 1960 to a peak of 28 percent in 1996 and stand at 25 percent in 2026](figures/children_with_no_father_at_home_11_percent_in_1960_25_percent_now/CARD.png)
+
+In 1960, 11 percent of American children under 18 had no father at home, in 2026 it is 25 percent, nearly 18 million children, nearly 9 million of them boys. Every year since 1968, the peak of 28 percent in 1996, boys and girls, widowed mothers then and now, and the rule of the aid law of 1935. Stepfathers and adoptive fathers count as fathers. No source here measures a cause.
+
+Folder: [figures/children_with_no_father_at_home_11_percent_in_1960_25_percent_now/](figures/children_with_no_father_at_home_11_percent_in_1960_25_percent_now/) · [LIMITS](figures/children_with_no_father_at_home_11_percent_in_1960_25_percent_now/LIMITS.md)
+
 #### More money everywhere. More people without shelter in 44 of 51 places.
 
 ![Two bars show Washington's homeless grants, $2.25 billion in 2016 and $4.05 billion in 2025. Below, one bar for each State and Washington, D.C.: people without shelter rose in 44, in red, and fell in 7, in gray.](figures/more_homeless_money_everywhere_more_people_without_shelter_in_44_of_51_places/CARD.png)
@@ -95,6 +111,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Almost 1 in 3 men around 40 has never married
+
+![Share of men aged 35 to 44 who have never been married, 1890 to 2025: 17% in 1900, 7.9% in 1970, 31.5% in 2025](figures/almost_one_in_three_men_around_40_has_never_married/CARD.png)
+
+In 1970, 7.9 percent of American men aged 35 to 44 had never married, in 2025 it was 31.5 percent, 7.2 million men, the highest share since the record began in 1890. Every census and every yearly survey, women beside them (5.7 to 25.5 percent), the men of 45 to 54, who lives alone, and what speaks against a big reading: people marry later, and women went the same way.
+
+Folder: [figures/almost_one_in_three_men_around_40_has_never_married/](figures/almost_one_in_three_men_around_40_has_never_married/) · [LIMITS](figures/almost_one_in_three_men_around_40_has_never_married/LIMITS.md)
 
 #### Every degree, 1970 to now: men went from ahead to behind
 

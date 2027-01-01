@@ -1,0 +1,721 @@
+year	sex	age	status	people	margin_90_percent
+2010	men	35 to 39	never married	2646142	24699
+2010	men	35 to 39	married, spouse present	5656063	33527
+2010	men	35 to 39	separated	285043	10402
+2010	men	35 to 39	married, spouse absent, other	395454	13393
+2010	men	35 to 39	widowed	28757	3057
+2010	men	35 to 39	divorced	1044419	17527
+2010	men	40 to 44	never married	2136949	26375
+2010	men	40 to 44	married, spouse present	6218997	33755
+2010	men	40 to 44	separated	308818	10177
+2010	men	40 to 44	married, spouse absent, other	368410	10728
+2010	men	40 to 44	widowed	52344	4014
+2010	men	40 to 44	divorced	1353202	18258
+2010	men	45 to 49	never married	1929807	21655
+2010	men	45 to 49	married, spouse present	6755120	32386
+2010	men	45 to 49	separated	329184	9599
+2010	men	45 to 49	married, spouse absent, other	350196	11292
+2010	men	45 to 49	widowed	86571	5832
+2010	men	45 to 49	divorced	1719531	18664
+2010	men	50 to 54	never married	1557531	19717
+2010	men	50 to 54	married, spouse present	6788265	31399
+2010	men	50 to 54	separated	289425	8013
+2010	men	50 to 54	married, spouse absent, other	331019	9721
+2010	men	50 to 54	widowed	138697	5997
+2010	men	50 to 54	divorced	1824749	20372
+2010	women	35 to 39	never married	2066487	20860
+2010	women	35 to 39	married, spouse present	6003395	35369
+2010	women	35 to 39	separated	425899	11690
+2010	women	35 to 39	married, spouse absent, other	294627	9375
+2010	women	35 to 39	widowed	75469	4775
+2010	women	35 to 39	divorced	1284909	19310
+2010	women	40 to 44	never married	1652057	19972
+2010	women	40 to 44	married, spouse present	6367057	35170
+2010	women	40 to 44	separated	459527	11612
+2010	women	40 to 44	married, spouse absent, other	277688	10190
+2010	women	40 to 44	widowed	134070	6149
+2010	women	40 to 44	divorced	1656545	24724
+2010	women	45 to 49	never married	1503004	16821
+2010	women	45 to 49	married, spouse present	6854249	29222
+2010	women	45 to 49	separated	438961	12782
+2010	women	45 to 49	married, spouse absent, other	289993	10044
+2010	women	45 to 49	widowed	263530	7814
+2010	women	45 to 49	divorced	2106720	24516
+2010	women	50 to 54	never married	1260926	18144
+2010	women	50 to 54	married, spouse present	6789491	27586
+2010	women	50 to 54	separated	408719	10408
+2010	women	50 to 54	married, spouse absent, other	280441	9946
+2010	women	50 to 54	widowed	433151	9931
+2010	women	50 to 54	divorced	2199753	22313
+2011	men	35 to 39	never married	2658480	28381
+2011	men	35 to 39	married, spouse present	5481774	36697
+2011	men	35 to 39	separated	270675	11879
+2011	men	35 to 39	married, spouse absent, other	384469	13378
+2011	men	35 to 39	widowed	31252	3978
+2011	men	35 to 39	divorced	996099	18349
+2011	men	40 to 44	never married	2178037	22068
+2011	men	40 to 44	married, spouse present	6182040	40212
+2011	men	40 to 44	separated	323251	11196
+2011	men	40 to 44	married, spouse absent, other	384984	13599
+2011	men	40 to 44	widowed	48274	3778
+2011	men	40 to 44	divorced	1368900	22134
+2011	men	45 to 49	never married	1981913	26100
+2011	men	45 to 49	married, spouse present	6530317	30977
+2011	men	45 to 49	separated	323903	10519
+2011	men	45 to 49	married, spouse absent, other	340292	10647
+2011	men	45 to 49	widowed	91819	4487
+2011	men	45 to 49	divorced	1682803	20348
+2011	men	50 to 54	never married	1629006	22524
+2011	men	50 to 54	married, spouse present	6775340	34093
+2011	men	50 to 54	separated	304647	10655
+2011	men	50 to 54	married, spouse absent, other	337352	12612
+2011	men	50 to 54	widowed	142126	5366
+2011	men	50 to 54	divorced	1850575	20377
+2011	women	35 to 39	never married	2093754	26702
+2011	women	35 to 39	married, spouse present	5735474	32281
+2011	women	35 to 39	separated	417166	13054
+2011	women	35 to 39	married, spouse absent, other	301904	11539
+2011	women	35 to 39	widowed	74404	4909
+2011	women	35 to 39	divorced	1265721	23533
+2011	women	40 to 44	never married	1720790	21088
+2011	women	40 to 44	married, spouse present	6306472	39710
+2011	women	40 to 44	separated	468436	12823
+2011	women	40 to 44	married, spouse absent, other	307721	11405
+2011	women	40 to 44	widowed	139651	6913
+2011	women	40 to 44	divorced	1687982	23875
+2011	women	45 to 49	never married	1484978	14847
+2011	women	45 to 49	married, spouse present	6637319	34239
+2011	women	45 to 49	separated	450858	13852
+2011	women	45 to 49	married, spouse absent, other	297392	10971
+2011	women	45 to 49	widowed	248587	8469
+2011	women	45 to 49	divorced	2072171	24851
+2011	women	50 to 54	never married	1332018	17610
+2011	women	50 to 54	married, spouse present	6808630	27845
+2011	women	50 to 54	separated	420213	10320
+2011	women	50 to 54	married, spouse absent, other	292542	10053
+2011	women	50 to 54	widowed	431598	10281
+2011	women	50 to 54	divorced	2186988	21995
+2012	men	35 to 39	never married	2708406	28981
+2012	men	35 to 39	married, spouse present	5413680	35435
+2012	men	35 to 39	separated	259861	7730
+2012	men	35 to 39	married, spouse absent, other	368225	12065
+2012	men	35 to 39	widowed	26754	2994
+2012	men	35 to 39	divorced	984560	17909
+2012	men	40 to 44	never married	2203919	20775
+2012	men	40 to 44	married, spouse present	6210697	40968
+2012	men	40 to 44	separated	313329	9289
+2012	men	40 to 44	married, spouse absent, other	372024	11602
+2012	men	40 to 44	widowed	45601	3444
+2012	men	40 to 44	divorced	1361047	19181
+2012	men	45 to 49	never married	1891546	20292
+2012	men	45 to 49	married, spouse present	6407227	29034
+2012	men	45 to 49	separated	316188	8491
+2012	men	45 to 49	married, spouse absent, other	346295	11154
+2012	men	45 to 49	widowed	83892	4967
+2012	men	45 to 49	divorced	1665409	19904
+2012	men	50 to 54	never married	1649884	19438
+2012	men	50 to 54	married, spouse present	6733343	27075
+2012	men	50 to 54	separated	312669	8274
+2012	men	50 to 54	married, spouse absent, other	335586	10539
+2012	men	50 to 54	widowed	140765	5910
+2012	men	50 to 54	divorced	1879505	18968
+2012	women	35 to 39	never married	2105966	21923
+2012	women	35 to 39	married, spouse present	5676172	34861
+2012	women	35 to 39	separated	409582	9783
+2012	women	35 to 39	married, spouse absent, other	303793	9697
+2012	women	35 to 39	widowed	71421	4235
+2012	women	35 to 39	divorced	1246184	19062
+2012	women	40 to 44	never married	1724317	24543
+2012	women	40 to 44	married, spouse present	6310696	38033
+2012	women	40 to 44	separated	462650	10760
+2012	women	40 to 44	married, spouse absent, other	313990	9499
+2012	women	40 to 44	widowed	127343	6558
+2012	women	40 to 44	divorced	1677869	17524
+2012	women	45 to 49	never married	1447697	20367
+2012	women	45 to 49	married, spouse present	6486456	31393
+2012	women	45 to 49	separated	449462	10101
+2012	women	45 to 49	married, spouse absent, other	296257	8949
+2012	women	45 to 49	widowed	244089	8834
+2012	women	45 to 49	divorced	2043650	21540
+2012	women	50 to 54	never married	1342868	16810
+2012	women	50 to 54	married, spouse present	6729353	28669
+2012	women	50 to 54	separated	423342	10230
+2012	women	50 to 54	married, spouse absent, other	302137	10208
+2012	women	50 to 54	widowed	423777	10478
+2012	women	50 to 54	divorced	2253555	21675
+2013	men	35 to 39	never married	2791967	26142
+2013	men	35 to 39	married, spouse present	5397474	38738
+2013	men	35 to 39	separated	260165	10764
+2013	men	35 to 39	married, spouse absent, other	389063	13363
+2013	men	35 to 39	widowed	29917	3456
+2013	men	35 to 39	divorced	963364	18665
+2013	men	40 to 44	never married	2242837	27029
+2013	men	40 to 44	married, spouse present	6090680	37712
+2013	men	40 to 44	separated	292526	8388
+2013	men	40 to 44	married, spouse absent, other	384899	10986
+2013	men	40 to 44	widowed	54257	4962
+2013	men	40 to 44	divorced	1317618	20276
+2013	men	45 to 49	never married	1860311	20073
+2013	men	45 to 49	married, spouse present	6262123	29846
+2013	men	45 to 49	separated	296652	9441
+2013	men	45 to 49	married, spouse absent, other	350840	11418
+2013	men	45 to 49	widowed	87303	5186
+2013	men	45 to 49	divorced	1620768	20129
+2013	men	50 to 54	never married	1716314	18943
+2013	men	50 to 54	married, spouse present	6691206	30453
+2013	men	50 to 54	separated	304294	10112
+2013	men	50 to 54	married, spouse absent, other	354019	9947
+2013	men	50 to 54	widowed	141701	6310
+2013	men	50 to 54	divorced	1834919	20635
+2013	women	35 to 39	never married	2190313	27658
+2013	women	35 to 39	married, spouse present	5653279	34449
+2013	women	35 to 39	separated	409411	9670
+2013	women	35 to 39	married, spouse absent, other	320435	11901
+2013	women	35 to 39	widowed	76025	5155
+2013	women	35 to 39	divorced	1227405	18611
+2013	women	40 to 44	never married	1757742	21517
+2013	women	40 to 44	married, spouse present	6209134	33374
+2013	women	40 to 44	separated	447655	10724
+2013	women	40 to 44	married, spouse absent, other	324754	10570
+2013	women	40 to 44	widowed	123175	6612
+2013	women	40 to 44	divorced	1654140	18801
+2013	women	45 to 49	never married	1476035	18796
+2013	women	45 to 49	married, spouse present	6323856	31928
+2013	women	45 to 49	separated	423016	11504
+2013	women	45 to 49	married, spouse absent, other	295118	9900
+2013	women	45 to 49	widowed	234908	9210
+2013	women	45 to 49	divorced	1942349	20836
+2013	women	50 to 54	never married	1393587	18673
+2013	women	50 to 54	married, spouse present	6698338	26292
+2013	women	50 to 54	separated	419578	10117
+2013	women	50 to 54	married, spouse absent, other	320620	11110
+2013	women	50 to 54	widowed	402018	10754
+2013	women	50 to 54	divorced	2225110	20749
+2014	men	35 to 39	never married	2915807	29070
+2014	men	35 to 39	married, spouse present	5438000	34178
+2014	men	35 to 39	separated	250837	8878
+2014	men	35 to 39	married, spouse absent, other	395770	11903
+2014	men	35 to 39	widowed	26806	2941
+2014	men	35 to 39	divorced	973914	17765
+2014	men	40 to 44	never married	2196741	26135
+2014	men	40 to 44	married, spouse present	6061922	36119
+2014	men	40 to 44	separated	294560	9587
+2014	men	40 to 44	married, spouse absent, other	384293	11714
+2014	men	40 to 44	widowed	43816	4134
+2014	men	40 to 44	divorced	1292315	19913
+2014	men	45 to 49	never married	1856837	22014
+2014	men	45 to 49	married, spouse present	6134567	27498
+2014	men	45 to 49	separated	289809	8228
+2014	men	45 to 49	married, spouse absent, other	375217	12155
+2014	men	45 to 49	widowed	85927	4993
+2014	men	45 to 49	divorced	1567142	19875
+2014	men	50 to 54	never married	1763841	18737
+2014	men	50 to 54	married, spouse present	6637000	31006
+2014	men	50 to 54	separated	298078	7982
+2014	men	50 to 54	married, spouse absent, other	368105	9895
+2014	men	50 to 54	widowed	147308	6712
+2014	men	50 to 54	divorced	1835419	21474
+2014	women	35 to 39	never married	2297765	24464
+2014	women	35 to 39	married, spouse present	5724062	34065
+2014	women	35 to 39	separated	394950	10296
+2014	women	35 to 39	married, spouse absent, other	321766	10829
+2014	women	35 to 39	widowed	72387	4265
+2014	women	35 to 39	divorced	1217221	18649
+2014	women	40 to 44	never married	1815361	19717
+2014	women	40 to 44	married, spouse present	6119053	35480
+2014	women	40 to 44	separated	434938	12744
+2014	women	40 to 44	married, spouse absent, other	332601	10185
+2014	women	40 to 44	widowed	128780	7060
+2014	women	40 to 44	divorced	1617694	19442
+2014	women	45 to 49	never married	1475977	17587
+2014	women	45 to 49	married, spouse present	6165977	25082
+2014	women	45 to 49	separated	420577	10426
+2014	women	45 to 49	married, spouse absent, other	326241	10940
+2014	women	45 to 49	widowed	219023	7045
+2014	women	45 to 49	divorced	1916192	18664
+2014	women	50 to 54	never married	1411259	17152
+2014	women	50 to 54	married, spouse present	6689915	27740
+2014	women	50 to 54	separated	402827	9793
+2014	women	50 to 54	married, spouse absent, other	335948	10494
+2014	women	50 to 54	widowed	398509	10470
+2014	women	50 to 54	divorced	2231582	22256
+2015	men	35 to 39	never married	3069831	30652
+2015	men	35 to 39	married, spouse present	5554044	30960
+2015	men	35 to 39	separated	256883	10931
+2015	men	35 to 39	married, spouse absent, other	360766	9946
+2015	men	35 to 39	widowed	36303	3969
+2015	men	35 to 39	divorced	957344	17019
+2015	men	40 to 44	never married	2230109	29150
+2015	men	40 to 44	married, spouse present	5934708	37743
+2015	men	40 to 44	separated	273639	8738
+2015	men	40 to 44	married, spouse absent, other	344748	11845
+2015	men	40 to 44	widowed	48511	4476
+2015	men	40 to 44	divorced	1241901	17716
+2015	men	45 to 49	never married	1866452	22553
+2015	men	45 to 49	married, spouse present	6210720	29825
+2015	men	45 to 49	separated	286451	8228
+2015	men	45 to 49	married, spouse absent, other	338194	11573
+2015	men	45 to 49	widowed	78440	4895
+2015	men	45 to 49	divorced	1535014	18652
+2015	men	50 to 54	never married	1799387	18367
+2015	men	50 to 54	married, spouse present	6572956	28330
+2015	men	50 to 54	separated	288683	8680
+2015	men	50 to 54	married, spouse absent, other	343157	10857
+2015	men	50 to 54	widowed	148837	6439
+2015	men	50 to 54	divorced	1804699	19067
+2015	women	35 to 39	never married	2448412	23529
+2015	women	35 to 39	married, spouse present	5852441	38937
+2015	women	35 to 39	separated	390274	12210
+2015	women	35 to 39	married, spouse absent, other	300240	9628
+2015	women	35 to 39	widowed	74136	4711
+2015	women	35 to 39	divorced	1196474	17557
+2015	women	40 to 44	never married	1799560	19957
+2015	women	40 to 44	married, spouse present	6042651	34183
+2015	women	40 to 44	separated	412532	11789
+2015	women	40 to 44	married, spouse absent, other	288955	10612
+2015	women	40 to 44	widowed	128918	6582
+2015	women	40 to 44	divorced	1560750	21001
+2015	women	45 to 49	never married	1478709	21025
+2015	women	45 to 49	married, spouse present	6249764	31654
+2015	women	45 to 49	separated	404552	11968
+2015	women	45 to 49	married, spouse absent, other	276818	9005
+2015	women	45 to 49	widowed	217456	7130
+2015	women	45 to 49	divorced	1882919	21940
+2015	women	50 to 54	never married	1416183	17400
+2015	women	50 to 54	married, spouse present	6622901	27751
+2015	women	50 to 54	separated	408439	10766
+2015	women	50 to 54	married, spouse absent, other	297404	7800
+2015	women	50 to 54	widowed	386885	10424
+2015	women	50 to 54	divorced	2220560	23533
+2016	men	35 to 39	never married	3172563	26035
+2016	men	35 to 39	married, spouse present	5593728	32296
+2016	men	35 to 39	separated	249748	9313
+2016	men	35 to 39	married, spouse absent, other	373677	10621
+2016	men	35 to 39	widowed	30853	3505
+2016	men	35 to 39	divorced	957101	20643
+2016	men	40 to 44	never married	2193435	26512
+2016	men	40 to 44	married, spouse present	5817850	32618
+2016	men	40 to 44	separated	268011	9279
+2016	men	40 to 44	married, spouse absent, other	341793	10017
+2016	men	40 to 44	widowed	40152	3177
+2016	men	40 to 44	divorced	1176730	18650
+2016	men	45 to 49	never married	1878055	22662
+2016	men	45 to 49	married, spouse present	6277413	29433
+2016	men	45 to 49	separated	282526	10472
+2016	men	45 to 49	married, spouse absent, other	331710	11567
+2016	men	45 to 49	widowed	78131	4180
+2016	men	45 to 49	divorced	1527166	19230
+2016	men	50 to 54	never married	1758153	20428
+2016	men	50 to 54	married, spouse present	6429414	30894
+2016	men	50 to 54	separated	280134	8166
+2016	men	50 to 54	married, spouse absent, other	334998	8820
+2016	men	50 to 54	widowed	144734	6300
+2016	men	50 to 54	divorced	1778936	18833
+2016	women	35 to 39	never married	2550117	27841
+2016	women	35 to 39	married, spouse present	5966538	35151
+2016	women	35 to 39	separated	384866	12336
+2016	women	35 to 39	married, spouse absent, other	312686	12115
+2016	women	35 to 39	widowed	80985	5551
+2016	women	35 to 39	divorced	1177364	19366
+2016	women	40 to 44	never married	1776921	22831
+2016	women	40 to 44	married, spouse present	5926404	34182
+2016	women	40 to 44	separated	393155	11002
+2016	women	40 to 44	married, spouse absent, other	282095	9175
+2016	women	40 to 44	widowed	112935	6233
+2016	women	40 to 44	divorced	1475885	20852
+2016	women	45 to 49	never married	1513097	20215
+2016	women	45 to 49	married, spouse present	6292333	28830
+2016	women	45 to 49	separated	402701	9313
+2016	women	45 to 49	married, spouse absent, other	278089	10281
+2016	women	45 to 49	widowed	211854	8067
+2016	women	45 to 49	divorced	1864859	20639
+2016	women	50 to 54	never married	1407944	18421
+2016	women	50 to 54	married, spouse present	6466141	32858
+2016	women	50 to 54	separated	384699	11244
+2016	women	50 to 54	married, spouse absent, other	293961	9494
+2016	women	50 to 54	widowed	385047	10506
+2016	women	50 to 54	divorced	2153495	22205
+2017	men	35 to 39	never married	3317300	32783
+2017	men	35 to 39	married, spouse present	5736612	38650
+2017	men	35 to 39	separated	243240	10962
+2017	men	35 to 39	married, spouse absent, other	398438	12593
+2017	men	35 to 39	widowed	27494	3280
+2017	men	35 to 39	divorced	941080	17276
+2017	men	40 to 44	never married	2216121	28463
+2017	men	40 to 44	married, spouse present	5844469	39513
+2017	men	40 to 44	separated	250494	8499
+2017	men	40 to 44	married, spouse absent, other	332012	10845
+2017	men	40 to 44	widowed	46295	4591
+2017	men	40 to 44	divorced	1118180	15126
+2017	men	45 to 49	never married	1882555	25452
+2017	men	45 to 49	married, spouse present	6308755	33478
+2017	men	45 to 49	separated	280033	8526
+2017	men	45 to 49	married, spouse absent, other	329431	11007
+2017	men	45 to 49	widowed	78800	5938
+2017	men	45 to 49	divorced	1489866	20104
+2017	men	50 to 54	never married	1705239	22247
+2017	men	50 to 54	married, spouse present	6360393	29514
+2017	men	50 to 54	separated	258501	9638
+2017	men	50 to 54	married, spouse absent, other	338696	9726
+2017	men	50 to 54	widowed	136728	6515
+2017	men	50 to 54	divorced	1721892	21131
+2017	women	35 to 39	never married	2625154	29827
+2017	women	35 to 39	married, spouse present	6138632	42186
+2017	women	35 to 39	separated	372872	11745
+2017	women	35 to 39	married, spouse absent, other	330578	11087
+2017	women	35 to 39	widowed	76113	5521
+2017	women	35 to 39	divorced	1165731	18089
+2017	women	40 to 44	never married	1781089	21725
+2017	women	40 to 44	married, spouse present	5963140	40019
+2017	women	40 to 44	separated	366137	11013
+2017	women	40 to 44	married, spouse absent, other	291152	11967
+2017	women	40 to 44	widowed	110209	5806
+2017	women	40 to 44	divorced	1425363	22965
+2017	women	45 to 49	never married	1530404	20779
+2017	women	45 to 49	married, spouse present	6310090	31614
+2017	women	45 to 49	separated	377481	9398
+2017	women	45 to 49	married, spouse absent, other	296976	9765
+2017	women	45 to 49	widowed	206210	7506
+2017	women	45 to 49	divorced	1858289	18709
+2017	women	50 to 54	never married	1358777	19815
+2017	women	50 to 54	married, spouse present	6362411	31359
+2017	women	50 to 54	separated	380757	10481
+2017	women	50 to 54	married, spouse absent, other	295443	10765
+2017	women	50 to 54	widowed	355165	10587
+2017	women	50 to 54	divorced	2108063	22540
+2018	men	35 to 39	never married	3424669	29946
+2018	men	35 to 39	married, spouse present	5772193	41142
+2018	men	35 to 39	separated	233689	10721
+2018	men	35 to 39	married, spouse absent, other	406801	12193
+2018	men	35 to 39	widowed	29906	3534
+2018	men	35 to 39	divorced	923526	17637
+2018	men	40 to 44	never married	2300856	27569
+2018	men	40 to 44	married, spouse present	5838093	36947
+2018	men	40 to 44	separated	243231	9501
+2018	men	40 to 44	married, spouse absent, other	361250	11349
+2018	men	40 to 44	widowed	45227	4282
+2018	men	40 to 44	divorced	1111604	18425
+2018	men	45 to 49	never married	1870917	20187
+2018	men	45 to 49	married, spouse present	6249751	30284
+2018	men	45 to 49	separated	253693	8584
+2018	men	45 to 49	married, spouse absent, other	326688	10465
+2018	men	45 to 49	widowed	84250	5208
+2018	men	45 to 49	divorced	1468495	19194
+2018	men	50 to 54	never married	1645946	23193
+2018	men	50 to 54	married, spouse present	6234782	31930
+2018	men	50 to 54	separated	265252	8347
+2018	men	50 to 54	married, spouse absent, other	334952	10646
+2018	men	50 to 54	widowed	118221	5836
+2018	men	50 to 54	divorced	1667343	20891
+2018	women	35 to 39	never married	2720790	29381
+2018	women	35 to 39	married, spouse present	6143644	36080
+2018	women	35 to 39	separated	358894	9970
+2018	women	35 to 39	married, spouse absent, other	329717	11370
+2018	women	35 to 39	widowed	70947	4596
+2018	women	35 to 39	divorced	1156526	21330
+2018	women	40 to 44	never married	1847188	25639
+2018	women	40 to 44	married, spouse present	5985785	37174
+2018	women	40 to 44	separated	366508	11257
+2018	women	40 to 44	married, spouse absent, other	296088	11491
+2018	women	40 to 44	widowed	116209	7022
+2018	women	40 to 44	divorced	1415112	22070
+2018	women	45 to 49	never married	1527169	19608
+2018	women	45 to 49	married, spouse present	6273327	29087
+2018	women	45 to 49	separated	382715	10133
+2018	women	45 to 49	married, spouse absent, other	300024	10995
+2018	women	45 to 49	widowed	201960	7792
+2018	women	45 to 49	divorced	1794451	21673
+2018	women	50 to 54	never married	1307927	20492
+2018	women	50 to 54	married, spouse present	6269773	30010
+2018	women	50 to 54	separated	362562	11455
+2018	women	50 to 54	married, spouse absent, other	290982	9615
+2018	women	50 to 54	widowed	344913	9078
+2018	women	50 to 54	divorced	2029151	20645
+2019	men	35 to 39	never married	3485868	36422
+2019	men	35 to 39	married, spouse present	5831461	38021
+2019	men	35 to 39	separated	223967	9688
+2019	men	35 to 39	married, spouse absent, other	400726	14333
+2019	men	35 to 39	widowed	32539	3812
+2019	men	35 to 39	divorced	917479	17423
+2019	men	40 to 44	never married	2407685	30017
+2019	men	40 to 44	married, spouse present	5860567	35100
+2019	men	40 to 44	separated	244585	10981
+2019	men	40 to 44	married, spouse absent, other	344779	11406
+2019	men	40 to 44	widowed	45460	4013
+2019	men	40 to 44	divorced	1125599	23345
+2019	men	45 to 49	never married	1827671	24654
+2019	men	45 to 49	married, spouse present	6144348	36901
+2019	men	45 to 49	separated	252830	10694
+2019	men	45 to 49	married, spouse absent, other	341482	10255
+2019	men	45 to 49	widowed	75514	4658
+2019	men	45 to 49	divorced	1437722	23595
+2019	men	50 to 54	never married	1637308	21053
+2019	men	50 to 54	married, spouse present	6097780	31871
+2019	men	50 to 54	separated	257946	10114
+2019	men	50 to 54	married, spouse absent, other	329168	12827
+2019	men	50 to 54	widowed	124659	7154
+2019	men	50 to 54	divorced	1628934	21215
+2019	women	35 to 39	never married	2789968	28236
+2019	women	35 to 39	married, spouse present	6164828	37905
+2019	women	35 to 39	separated	336148	12144
+2019	women	35 to 39	married, spouse absent, other	331686	11117
+2019	women	35 to 39	widowed	74333	5313
+2019	women	35 to 39	divorced	1139256	22303
+2019	women	40 to 44	never married	1973292	21554
+2019	women	40 to 44	married, spouse present	6019873	36210
+2019	women	40 to 44	separated	357977	12111
+2019	women	40 to 44	married, spouse absent, other	282255	9627
+2019	women	40 to 44	widowed	112762	6906
+2019	women	40 to 44	divorced	1411752	21970
+2019	women	45 to 49	never married	1507332	21538
+2019	women	45 to 49	married, spouse present	6194836	26668
+2019	women	45 to 49	separated	360883	13085
+2019	women	45 to 49	married, spouse absent, other	282810	9679
+2019	women	45 to 49	widowed	195315	9916
+2019	women	45 to 49	divorced	1777483	24959
+2019	women	50 to 54	never married	1325695	20960
+2019	women	50 to 54	married, spouse present	6153052	29290
+2019	women	50 to 54	separated	330241	11134
+2019	women	50 to 54	married, spouse absent, other	288267	10881
+2019	women	50 to 54	widowed	314801	10328
+2019	women	50 to 54	divorced	1977030	21085
+2021	men	35 to 39	never married	3728204	31706
+2021	men	35 to 39	married, spouse present	6112614	38869
+2021	men	35 to 39	separated	222990	10547
+2021	men	35 to 39	married, spouse absent, other	380664	12586
+2021	men	35 to 39	widowed	33236	4094
+2021	men	35 to 39	divorced	844089	19427
+2021	men	40 to 44	never married	2638244	27502
+2021	men	40 to 44	married, spouse present	6350390	35423
+2021	men	40 to 44	separated	240500	11796
+2021	men	40 to 44	married, spouse absent, other	328503	12131
+2021	men	40 to 44	widowed	44404	4334
+2021	men	40 to 44	divorced	1100170	22208
+2021	men	45 to 49	never married	1836704	23150
+2021	men	45 to 49	married, spouse present	6126394	31144
+2021	men	45 to 49	separated	235169	10179
+2021	men	45 to 49	married, spouse absent, other	287516	9763
+2021	men	45 to 49	widowed	72301	6060
+2021	men	45 to 49	divorced	1309287	20431
+2021	men	50 to 54	never married	1659219	27599
+2021	men	50 to 54	married, spouse present	6524801	38339
+2021	men	50 to 54	separated	240296	8390
+2021	men	50 to 54	married, spouse absent, other	307165	10718
+2021	men	50 to 54	widowed	124746	5635
+2021	men	50 to 54	divorced	1562408	22276
+2021	women	35 to 39	never married	2884540	35516
+2021	women	35 to 39	married, spouse present	6420072	44343
+2021	women	35 to 39	separated	313931	10232
+2021	women	35 to 39	married, spouse absent, other	281551	10944
+2021	women	35 to 39	widowed	73919	5664
+2021	women	35 to 39	divorced	1075588	17297
+2021	women	40 to 44	never married	2169503	26270
+2021	women	40 to 44	married, spouse present	6360642	46618
+2021	women	40 to 44	separated	341553	10525
+2021	women	40 to 44	married, spouse absent, other	269065	9166
+2021	women	40 to 44	widowed	114557	7355
+2021	women	40 to 44	divorced	1404632	24611
+2021	women	45 to 49	never married	1485066	21022
+2021	women	45 to 49	married, spouse present	6025219	29528
+2021	women	45 to 49	separated	326676	11810
+2021	women	45 to 49	married, spouse absent, other	250434	9883
+2021	women	45 to 49	widowed	185087	9576
+2021	women	45 to 49	divorced	1642472	21984
+2021	women	50 to 54	never married	1331512	20251
+2021	women	50 to 54	married, spouse present	6290644	32187
+2021	women	50 to 54	separated	327650	10656
+2021	women	50 to 54	married, spouse absent, other	252456	9540
+2021	women	50 to 54	widowed	303029	9613
+2021	women	50 to 54	divorced	1967466	19020
+2022	men	35 to 39	never married	3779176	39525
+2022	men	35 to 39	married, spouse present	6118798	39493
+2022	men	35 to 39	separated	203616	8797
+2022	men	35 to 39	married, spouse absent, other	376567	13150
+2022	men	35 to 39	widowed	34565	3871
+2022	men	35 to 39	divorced	809800	18199
+2022	men	40 to 44	never married	2736653	32151
+2022	men	40 to 44	married, spouse present	6506949	40958
+2022	men	40 to 44	separated	238244	10962
+2022	men	40 to 44	married, spouse absent, other	349004	10999
+2022	men	40 to 44	widowed	44876	4670
+2022	men	40 to 44	divorced	1064117	18566
+2022	men	45 to 49	never married	1813128	20615
+2022	men	45 to 49	married, spouse present	6201074	27446
+2022	men	45 to 49	separated	223884	8687
+2022	men	45 to 49	married, spouse absent, other	288804	9526
+2022	men	45 to 49	widowed	74435	5268
+2022	men	45 to 49	divorced	1251873	21442
+2022	men	50 to 54	never married	1652415	22724
+2022	men	50 to 54	married, spouse present	6586126	32051
+2022	men	50 to 54	separated	246991	9523
+2022	men	50 to 54	married, spouse absent, other	321660	11713
+2022	men	50 to 54	widowed	114922	6717
+2022	men	50 to 54	divorced	1525280	19800
+2022	women	35 to 39	never married	2926480	32047
+2022	women	35 to 39	married, spouse present	6360656	40505
+2022	women	35 to 39	separated	301114	11909
+2022	women	35 to 39	married, spouse absent, other	283930	10512
+2022	women	35 to 39	widowed	80464	4752
+2022	women	35 to 39	divorced	1060693	19830
+2022	women	40 to 44	never married	2214786	26855
+2022	women	40 to 44	married, spouse present	6454194	40353
+2022	women	40 to 44	separated	353562	12198
+2022	women	40 to 44	married, spouse absent, other	274885	11956
+2022	women	40 to 44	widowed	103756	6189
+2022	women	40 to 44	divorced	1370759	24653
+2022	women	45 to 49	never married	1521835	23872
+2022	women	45 to 49	married, spouse present	5980646	33014
+2022	women	45 to 49	separated	300092	12482
+2022	women	45 to 49	married, spouse absent, other	236624	8775
+2022	women	45 to 49	widowed	183481	8739
+2022	women	45 to 49	divorced	1565049	25818
+2022	women	50 to 54	never married	1365882	18242
+2022	women	50 to 54	married, spouse present	6227864	30237
+2022	women	50 to 54	separated	319681	11534
+2022	women	50 to 54	married, spouse absent, other	268625	8819
+2022	women	50 to 54	widowed	304761	11280
+2022	women	50 to 54	divorced	1901314	22992
+2023	men	35 to 39	never married	3898173	42024
+2023	men	35 to 39	married, spouse present	6111926	43339
+2023	men	35 to 39	separated	198850	10205
+2023	men	35 to 39	married, spouse absent, other	387808	16392
+2023	men	35 to 39	widowed	31063	3586
+2023	men	35 to 39	divorced	809659	18376
+2023	men	40 to 44	never married	2852327	28084
+2023	men	40 to 44	married, spouse present	6584807	42945
+2023	men	40 to 44	separated	238073	9837
+2023	men	40 to 44	married, spouse absent, other	343282	11952
+2023	men	40 to 44	widowed	48244	4228
+2023	men	40 to 44	divorced	1033964	19205
+2023	men	45 to 49	never married	1865359	24640
+2023	men	45 to 49	married, spouse present	6193214	31328
+2023	men	45 to 49	separated	227899	9534
+2023	men	45 to 49	married, spouse absent, other	306153	9943
+2023	men	45 to 49	widowed	69386	5172
+2023	men	45 to 49	divorced	1231824	20368
+2023	men	50 to 54	never married	1637284	21881
+2023	men	50 to 54	married, spouse present	6526490	34929
+2023	men	50 to 54	separated	233339	9476
+2023	men	50 to 54	married, spouse absent, other	317539	9418
+2023	men	50 to 54	widowed	109725	6005
+2023	men	50 to 54	divorced	1472831	21556
+2023	women	35 to 39	never married	3055914	31133
+2023	women	35 to 39	married, spouse present	6426822	42612
+2023	women	35 to 39	separated	311923	11543
+2023	women	35 to 39	married, spouse absent, other	290449	10658
+2023	women	35 to 39	widowed	69101	5422
+2023	women	35 to 39	divorced	1058411	19390
+2023	women	40 to 44	never married	2338115	27470
+2023	women	40 to 44	married, spouse present	6586093	39031
+2023	women	40 to 44	separated	339695	10232
+2023	women	40 to 44	married, spouse absent, other	281312	10541
+2023	women	40 to 44	widowed	129981	7124
+2023	women	40 to 44	divorced	1350592	20142
+2023	women	45 to 49	never married	1587904	22481
+2023	women	45 to 49	married, spouse present	6040816	31533
+2023	women	45 to 49	separated	301654	10411
+2023	women	45 to 49	married, spouse absent, other	261878	9464
+2023	women	45 to 49	widowed	188378	8952
+2023	women	45 to 49	divorced	1584765	23251
+2023	women	50 to 54	never married	1345126	22974
+2023	women	50 to 54	married, spouse present	6245689	28465
+2023	women	50 to 54	separated	301313	9003
+2023	women	50 to 54	married, spouse absent, other	276116	9725
+2023	women	50 to 54	widowed	298868	10150
+2023	women	50 to 54	divorced	1897621	20984
+2024	men	35 to 39	never married	4108578	44216
+2024	men	35 to 39	married, spouse present	6193756	46302
+2024	men	35 to 39	separated	206124	10156
+2024	men	35 to 39	married, spouse absent, other	413130	12773
+2024	men	35 to 39	widowed	32246	3934
+2024	men	35 to 39	divorced	782511	17535
+2024	men	40 to 44	never married	3032960	32960
+2024	men	40 to 44	married, spouse present	6715033	44983
+2024	men	40 to 44	separated	233540	10492
+2024	men	40 to 44	married, spouse absent, other	369627	10681
+2024	men	40 to 44	widowed	45797	4641
+2024	men	40 to 44	divorced	1030152	24111
+2024	men	45 to 49	never married	1974181	23298
+2024	men	45 to 49	married, spouse present	6281484	34030
+2024	men	45 to 49	separated	224004	9490
+2024	men	45 to 49	married, spouse absent, other	348639	12492
+2024	men	45 to 49	widowed	68942	4959
+2024	men	45 to 49	divorced	1244959	21156
+2024	men	50 to 54	never married	1610987	21848
+2024	men	50 to 54	married, spouse present	6420514	31725
+2024	men	50 to 54	separated	233609	9044
+2024	men	50 to 54	married, spouse absent, other	341707	11187
+2024	men	50 to 54	widowed	108077	6010
+2024	men	50 to 54	divorced	1471244	20395
+2024	women	35 to 39	never married	3274241	37094
+2024	women	35 to 39	married, spouse present	6535629	41266
+2024	women	35 to 39	separated	304884	11798
+2024	women	35 to 39	married, spouse absent, other	319461	11725
+2024	women	35 to 39	widowed	66926	4804
+2024	women	35 to 39	divorced	1018370	18875
+2024	women	40 to 44	never married	2424042	28874
+2024	women	40 to 44	married, spouse present	6749294	43327
+2024	women	40 to 44	separated	336540	12274
+2024	women	40 to 44	married, spouse absent, other	293148	12443
+2024	women	40 to 44	widowed	113467	7058
+2024	women	40 to 44	divorced	1357429	23693
+2024	women	45 to 49	never married	1685017	22287
+2024	women	45 to 49	married, spouse present	6141142	35212
+2024	women	45 to 49	separated	317754	10907
+2024	women	45 to 49	married, spouse absent, other	283015	9315
+2024	women	45 to 49	widowed	183517	7657
+2024	women	45 to 49	divorced	1595547	24667
+2024	women	50 to 54	never married	1401849	21813
+2024	women	50 to 54	married, spouse present	6170562	31777
+2024	women	50 to 54	separated	294899	11764
+2024	women	50 to 54	married, spouse absent, other	287995	10400
+2024	women	50 to 54	widowed	319586	11204
+2024	women	50 to 54	divorced	1813655	20512
+2025	men	35 to 39	never married	4188894	42698
+2025	men	35 to 39	married, spouse present	6082006	46819
+2025	men	35 to 39	separated	193026	11810
+2025	men	35 to 39	married, spouse absent, other	423775	14568
+2025	men	35 to 39	widowed	26293	3073
+2025	men	35 to 39	divorced	744248	19961
+2025	men	40 to 44	never married	2969536	42822
+2025	men	40 to 44	married, spouse present	6480022	44301
+2025	men	40 to 44	separated	213872	9446
+2025	men	40 to 44	married, spouse absent, other	370776	13951
+2025	men	40 to 44	widowed	40476	5388
+2025	men	40 to 44	divorced	995219	23769
+2025	men	45 to 49	never married	2007298	28594
+2025	men	45 to 49	married, spouse present	6185489	37997
+2025	men	45 to 49	separated	240308	10656
+2025	men	45 to 49	married, spouse absent, other	338226	14730
+2025	men	45 to 49	widowed	65417	5187
+2025	men	45 to 49	divorced	1212154	19339
+2025	men	50 to 54	never married	1591948	24960
+2025	men	50 to 54	married, spouse present	6107432	32102
+2025	men	50 to 54	separated	221983	10511
+2025	men	50 to 54	married, spouse absent, other	325915	13313
+2025	men	50 to 54	widowed	103716	6810
+2025	men	50 to 54	divorced	1343978	22455
+2025	women	35 to 39	never married	3408283	43828
+2025	women	35 to 39	married, spouse present	6595633	53088
+2025	women	35 to 39	separated	299920	12883
+2025	women	35 to 39	married, spouse absent, other	326343	11631
+2025	women	35 to 39	widowed	73514	6467
+2025	women	35 to 39	divorced	1026544	23921
+2025	women	40 to 44	never married	2467474	32370
+2025	women	40 to 44	married, spouse present	6731477	45262
+2025	women	40 to 44	separated	350819	13126
+2025	women	40 to 44	married, spouse absent, other	290137	12248
+2025	women	40 to 44	widowed	116380	7073
+2025	women	40 to 44	divorced	1331522	24341
+2025	women	45 to 49	never married	1744054	24969
+2025	women	45 to 49	married, spouse present	6292153	36944
+2025	women	45 to 49	separated	324250	12379
+2025	women	45 to 49	married, spouse absent, other	267005	12899
+2025	women	45 to 49	widowed	180714	8271
+2025	women	45 to 49	divorced	1584550	27248
+2025	women	50 to 54	never married	1401607	25243
+2025	women	50 to 54	married, spouse present	6104957	37469
+2025	women	50 to 54	separated	289031	10621
+2025	women	50 to 54	married, spouse absent, other	279101	11388
+2025	women	50 to 54	widowed	282174	10842
+2025	women	50 to 54	divorced	1764103	31045
