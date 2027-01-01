@@ -412,6 +412,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Boys who read for fun almost every day: 30% in 1984, 11% now
+
+![Boys aged 13 who read for fun almost every day fell from 30% in 1984 to 11% in 2025, and those who never or hardly ever do rose from 11% to 35%](figures/boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/CARD.png)
+
+In 1984, 30 percent of American boys of 13 read for fun almost every day, in 2025 it was 11 percent, and boys who never or hardly ever do went from 11 to 35 percent. All 13 national tests, girls beside them (41 to 17 percent), homework and pages read, and what speaks against a big reading: the boys' score is the same as in 1984, and the test booklet was revised in 2004.
+
+Folder: [figures/boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/](figures/boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/) · [LIMITS](figures/boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/LIMITS.md)
+
 #### Harvard has more managers and professionals than undergraduates
 
 ![Three fields of dots for Harvard: 9,952 managers and professionals, 9,095 undergraduates, 3,721 professors and researchers. Under them two bars for all American colleges: 684,147 managers and other professionals added, 327,548 professors](figures/harvard_has_more_managers_and_professionals_than_undergraduates/CARD.png)
@@ -978,7 +986,7 @@ Folder: [figures/a_foundation_put_up_642016_dollars_to_change_evangelicals_on_cl
 
 #### Bill Gates's son studied "Right Wing Extremism" and gave Democrats $6.6 million
 
-![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 in October 2024 to the big PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went in 2025 and 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/CARD.png)
+![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 in October 2024 to the big PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went from January 2025 to October 14, 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](figures/bill_gatess_son_studied_right_wing_extremism_and_gave_democrats_6_6_million/CARD.png)
 
 In its report for 2024 the Afghanistan War Commission printed that its analyst Rory Gates was finishing a dissertation on psychological warfare and brainwashing with a focus on Right Wing Extremism in America. On October 18, 2024, he gave $3,000,000 to the big PAC that worked to elect Kamala Harris, and from January 2025 on $6,622,700 to Democrats and groups that work for them. With every gift, all receivers and what the two largest spent. Against it: the words are the commission's, about a dissertation, not an attack on the right; he gave to Republicans, too; government workers may give; $615,000 went to groups not counted for a party.
 

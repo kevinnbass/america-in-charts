@@ -35,7 +35,7 @@ def staff():
     for r in rows('dt23_213.10.html'):
         if r[0] in('Number','Percentage distribution','Pupils per staff member'): part=r[0]
         if len(r)>10 and part in('Number','Pupils per staff member'):
-            k=o.setdefault(r[0],{}); k[part]=num(r[1]); k[part+' teachers']=num(r[6])
+            k=o.setdefault(r[0],{}); k[part]=num(r[1]); k[part+' teachers']=num(r[7])
     return o
 def pay():
     return {int(r[0][:4])+1:(num(r[1]),num(r[4]),num(r[6])) for r in rows('dt22_211.50.html') if re.match(r'\d{4}-\d',r[0]) and len(r)>=7}
