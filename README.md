@@ -1888,6 +1888,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Democrats voted 37 to 1 in 1954 to jail Communists
+
+![The Senate roll call of August 17, 1954: 37 Democrats for prison and 1 against, 3 Republicans for and 38 against, Morse, an independent, for](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/CARD.png)
+
+On August 17, 1954, Senate Democrats voted 37 to 1 to make knowing membership in the Communist Party a crime with up to five years in prison, while Republicans voted 38 to 3 against it, and House Democrats voted 151 to 1 the same day to accept the clause. What speaks against a big reading: the crime of membership was dropped two days later, the Republicans feared for an older law that made Communists register, and McCarthy and Goldwater voted for a narrower bill with the same penalty on August 12 and for the whole bill minutes after this vote.
+
+Folder: [figures/democrats_voted_37_to_1_in_1954_to_jail_communists/](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/) · [LIMITS](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/LIMITS.md)
+
 #### ICE paid $17 million for unused hotel beds in 2021, and border officials paid $4.2 million for an empty building in 2022
 
 ![Two bars, each the beds that ICE paid for: the fullest hotel, in Phoenix, used 45 percent, the emptiest, in El Paso, 21 percent](figures/ice_paid_17_million_for_unused_hotel_beds_2021_and_4_2_million_for_an_empty_building_2022/CARD.png)
