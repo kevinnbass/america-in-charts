@@ -1,0 +1,13 @@
+# Limits
+- **What is counted.** Awards whose program labels are all on this list: ADVANCE, Research on Gender in Science and Engineering, Women in Science, Visiting Professorships for Women, Faculty Awards for Women, Professional Opportunities for Women in Research. An award that also carries another program's label is left out, because its record doesn't split the money. So the sum is on the low side.
+- **The label "gender".** The Foundation files its older programs for women and girls under the later label Research on Gender in Science and Engineering. Some of those awards are studies, and a few look at girls and boys.
+- **ADVANCE changed.** Its first awards speak of women. Its last call for proposals speaks of gender, racial and ethnic equity among faculty.
+- **Money awarded, not money paid out.** The amounts are the obligations by fiscal year in each record. 87 ADVANCE awards and the Bowie State award are marked as administratively terminated in 2025; their records still show the full obligation.
+- **Moved awards.** When a professor changes universities, the old record can keep the full total while the rest shows again under a new award. The count uses the obligations by fiscal year, which avoids that. With the totals instead the sum would be larger.
+- **Old records.** Many awards before 1985 have no abstract. They are counted by their program label.
+- **2025 dollars.** Each fiscal year's money is moved with the yearly consumer price index (CPI-U) of the calendar year with the same number.
+- **The awards for male teachers** were found by phrases such as "male teachers", "Black male teachers" and "male STEM teachers". An award that says it in other words isn't in the table. The two grants of the Education Department come from award data of fiscal 2008 to 2022 and 2024 to 2026; fiscal 2023 is missing, and older descriptions are short.
+- **Other departments** also have programs for women in science, such as a grant line of the Agriculture Department. They aren't in the sum.
+- **The 25 percent line** is for the share of workers in an occupation. The 10.7 percent is workers. The 13.0 percent is new graduates, not working nurses.
+- **Elementary teachers** are counted by the grades they teach, whatever the school is called. That is the rule of table 209.22.
+- **How the list was made complete.** The Foundation's search service can shift its pages while they are being read, so some awards come twice and others are missed. The list was loaded in pieces of half a year until each of the service's own totals was reached: 2,408 different awards under the three program names, 1,547 of them with no other program's label.

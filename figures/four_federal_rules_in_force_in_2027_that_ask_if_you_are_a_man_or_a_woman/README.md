@@ -1,13 +1,13 @@
 # Four federal rules in force in 2027 that ask if you are a man or a woman
 
-**Four rules of the United States, all in force on January 1, 2027, name one sex in their own words. The head of the Labor Department's Women's Bureau must be "a woman" (1920). Health plans must pay in full for a woman's sterilization and needn't pay for a man's vasectomy. In adult prisons and jails guards of the other sex may not pat down "female inmates", and men are left out of the ban (2012). An unmarried American father must promise support in writing before his child born abroad is a citizen through him, and an American mother needn't (1986).**
+**Four rules of the United States, all in force on January 1, 2027, name one sex in their own words. The head of the Labor Department's Women's Bureau must be "a woman" (1920). Most health plans must pay in full for a woman's sterilization and needn't pay for a man's vasectomy. In adult prisons and jails guards of the other sex may not pat down "female inmates", and men are left out of the ban (2012). An unmarried American father must promise support in writing before his child born abroad is a citizen through him, and an American mother needn't (1986).**
 
 ![Four sentences of federal law with the words that name one sex marked: a woman; sterilization surgery for men; of female inmates; the father](CARD.png)
 
 | Since | The rule | Its own words | The other sex | Where |
 |---|---|---|---|---|
 | 1920 | Who may run the Women's Bureau | "The Women's Bureau shall be in charge of a director, a woman, to be appointed by the President." | No man may hold the post | 29 U.S.C. 12 |
-| 2010 | Whose sterilization health plans must pay for in full | The law: "with respect to women, such additional preventive care and screenings". The guideline it points to: "Sterilization surgery for women", and in the footnote "with the exception of sterilization surgery for men" | HealthCare.gov: "Plans aren't required to cover [...] services for male reproductive capacity, like vasectomies." | 42 U.S.C. 300gg-13(a)(4); Federal Register, January 12, 2022, page 1764 |
+| 2010 | Whose sterilization most health plans must pay for in full | The law: "with respect to women, such additional preventive care and screenings". The guideline it points to: "Sterilization surgery for women", and in the footnote "with the exception of sterilization surgery for men" | HealthCare.gov: "Plans aren't required to cover [...] services for male reproductive capacity, like vasectomies." | 42 U.S.C. 300gg-13(a)(4); Federal Register, January 12, 2022, page 1764 |
 | 2012 | Who may not be patted down by guards of the other sex | "the facility shall not permit cross-gender pat-down searches of female inmates, absent exigent circumstances." | The Justice Department in 2012: the standard "does not prohibit such searches of male inmates" | 28 CFR 115.15(b) |
 | 1986 | Who must promise money before a child born abroad out of wedlock is a citizen through them | "the father (unless deceased) has agreed in writing to provide financial support for the person until the person reaches the age of 18 years" | Paragraph (c), on the mother, has no such promise | 8 U.S.C. 1409(a)(3) and (c) |
 
@@ -25,7 +25,7 @@ The years are those of the law or rule that first had the words: the Act of June
 
 **The Women's Bureau.** On August 10, 2012, Congress changed this one sentence. It took out ", by and with the advice and consent of the Senate", and "a woman" stayed.
 
-**Sterilization.** The law makes health plans cover, without a copay or deductible, what a government guideline lists for women. Sterilization for women is the first item in the guideline's list of contraceptives. The footnote takes sterilization for men out.
+**Sterilization.** The law makes most health plans cover, without a copay or deductible, what a government guideline lists for women. Sterilization for women is the first item in the guideline's list of contraceptives. The footnote takes sterilization for men out.
 
 **Pat-downs.** The Justice Department wrote in 2012: "A thorough pat-down search requires staff to engage in intimate touching of the inmate's clothed body, including the breasts, buttocks, and genital regions."
 

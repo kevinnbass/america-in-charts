@@ -13,3 +13,4 @@
 - **The new-drug count** covers the main trials of all 231 new drugs, so the kinds of drugs approved move it. It is rounded, and its years are the years of approval.
 - **No cause.** The agency itself wrote in its report on 2011 and 2012 that it is "not entirely clear" what moves the shares from year to year. The law of 1993 came before the first count, but there is no count from before it in this series to compare with.
 - **No judgment on results.** A share of participants says nothing about how well medicine treats women or men.
+- **A row of eight people in 2024.** The sums are the reports as printed. The institute for hearing says on page 6 of its [report](https://report.nih.gov/sites/report/files/docs/NIDCD%20FY22-24%20Triennial%20Inclusion%20Report.pdf) that its 2024 row of 3 women and 5 men is a reporting error. Without them it is 568,131 women and 254,842 men, and no share changes.

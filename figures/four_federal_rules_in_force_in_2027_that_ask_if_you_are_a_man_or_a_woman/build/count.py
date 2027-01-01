@@ -11,7 +11,7 @@ PAS = {r['key']: r for r in tsv('sources/passages')}; SRC = {r['key']: r for r i
 def words(k): return PAS[k]['exact_words']
 RULES = [  # since, what, passage, words that carry it, what the other sex has
     ('1920', "Who may run the Labor Department's Women's Bureau", 'bureau_law', 'a director, a woman,', 'No man may hold the post'),
-    ('2010', 'Whose sterilization health plans must pay for in full', 'plans_footnote', 'sterilization surgery for men', 'For women it is the first item on the list of what must be free'),
+    ('2010', 'Whose sterilization most health plans must pay for in full', 'plans_footnote', 'sterilization surgery for men', 'For women it is the first item on the list of what must be free'),
     ('2012', 'Who may not be patted down by guards of the other sex', 'prison_rule', 'female inmates', 'In adult prisons and jails the ban leaves men out'),
     ('1986', 'Who must promise money in writing before a child born abroad out of wedlock is a citizen through them', 'child_father_money', 'the father', 'Paragraph (c), on the mother, has no such promise')]
 def table():

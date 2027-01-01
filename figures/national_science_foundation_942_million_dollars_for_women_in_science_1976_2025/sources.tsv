@@ -1,0 +1,24 @@
+file	address	day_opened	sha256_of_the_original	what_it_is
+nsf_awards_women_programs.tsv	https://api.nsf.gov/services/v1/awards.json?fundProgramName=ADVANCE	2027-01-01	8fdc0002c1dab8a9f807e1334316dfeb75469c07ea8adba38ef13eeb5c592866	National Science Foundation, award records, program name ADVANCE, all pages joined
+nsf_awards_women_programs.tsv	https://api.nsf.gov/services/v1/awards.json?fundProgramName=GENDER	2027-01-01	d276a284e102c2cf1e60d486b0dc687786461ccbf00a9016738510fe9b543188	the same, program name GENDER
+nsf_awards_women_programs.tsv	https://api.nsf.gov/services/v1/awards.json?fundProgramName=WOMEN	2027-01-01	2aec249d4d72e376d18da19a3d1fa760843388e8c2df6aa1f52780b2b607301c	the same, program name WOMEN
+nsf_awards_male_teachers.tsv	https://api.nsf.gov/services/v1/awards/2201904.json	2027-01-01	d29e2d4bd907bb573e13a3609822927eb1160a8c05b7421703a75f574f36bb6d	the award to Bowie State University
+nsf_awards_male_teachers.tsv	https://api.nsf.gov/services/v1/awards/2425428.json	2027-01-01	364a844fb0232b0daebbf5e44ad13c469795b837c3ab1bdd1e084d77b2e20a96	the award to George Mason University
+nsf_awards_male_teachers.tsv	https://api.nsf.gov/services/v1/awards.json?keyword=%22male+STEM+teachers%22	2027-01-01	817a531c81cacd9b5429ecb8306e99e9b7e4ae8d89aff346481828e219776b1a	awards whose text has the phrase male STEM teachers
+nsf_awards_male_teachers.tsv	https://api.nsf.gov/services/v1/awards.json?keyword=%22male+teachers%22	2027-01-01	c6cc3918c571b7b917e991ebe55870216df77066eab3c413e4a35a8a42d97f4e	awards whose text has the phrase male teachers
+consumer_price_index.tsv	https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-	2027-01-01	f289dea4681dec8392d0859b237ffb3ab77a0ecee2c089fbd32e81f472031ff0	yearly consumer price index
+men_in_two_jobs.tsv	https://nces.ed.gov/programs/digest/d22/tables/dt22_209.22.asp	2027-01-01	3a50827d82be725f3442388718b903412aa85e28e25be0c29e44232c3f32384e	teachers by sex and level
+men_in_two_jobs.tsv	https://nces.ed.gov/programs/digest/d23/tables/dt23_318.30.asp	2027-01-01	8ee7a332f4cf7b4035681375769966c05dbd7110b94f9cb3da0fa460dd50888d	degrees by field and sex
+other_federal_grants.tsv	https://www.usaspending.gov/	2027-01-01	ed949e1f3084fabc28dd3580462f5b20cca51375a062b3de9402a87c3478dc5f	USAspending.gov, award data of fiscal 2022 and 2024, the eleven grants; checksum of the rows here
+law_passages.tsv	https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap16-sec1885.htm	2027-01-01	b83692514a46641a7f0a99fff2657cd9cc7403f72d9d860289918c739b0bfb39	42 U.S.C. 1885
+law_passages.tsv	https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap16-sec1885a.htm	2027-01-01	56b1d2fa5dd4a764f4b255271918f8696a530cceca0c24ea672a881665f0d2ed	42 U.S.C. 1885a
+law_passages.tsv	https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap27-sec2508.htm	2027-01-01	104c503d5af52a4dbab9200fa3bc9fd5bf155f8591952f1ddf659c4b4a3d5229	29 U.S.C. 2508
+law_passages.tsv	https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap27-sec2503.htm	2027-01-01	ec10f8b8979a7e5a6d1c7548e68731c2117eb8ea31a1131e03ffe06ccb805045	29 U.S.C. 2503
+law_passages.tsv	https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap44-sec2302.htm	2027-01-01	7e0d7a3d93c4b2655114c12e9b8c24103df2a8aae807dbac66fd85096ff4bfaf	20 U.S.C. 2302
+law_passages.tsv	https://www.law.cornell.edu/uscode/text/20/1022a	2027-01-01	df68e7fd6312c3b1481be6237ce3c08618d69c459139db5257bea07f31708127	20 U.S.C. 1022a
+law_passages.tsv	https://www.law.cornell.edu/uscode/text/42/296m	2027-01-01	eb3c1887167b3aba4ea611138a6e5f07c80020235567c91a2f90d7f8d01a2d5d	42 U.S.C. 296m
+law_passages.tsv	https://www.law.cornell.edu/uscode/text/10/1154	2027-01-01	7acbce9fbb23a536a6c76304283d06595f62f0b023ed70c5cfc226ae612b8028	10 U.S.C. 1154
+law_passages.tsv	https://www.govinfo.gov/content/pkg/BILLS-119s5029is/html/BILLS-119s5029is.htm	2027-01-01	5c5d6b8a597d2e735916431f79db458fd3ab2512553d92b715cce3fa67e98676	S. 5029 as introduced
+law_passages.tsv	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5029.xml	2027-01-01	e5e35f49960365db0a104639f5724a4e76ecb184a03b4dcf6a7060df6958f6dd	status of S. 5029
+law_passages.tsv	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9765.xml	2027-01-01	ef60493730da495802a567059144547291256eed24f030790dbdb74f0b4fbac6	status of H.R. 9765
+	https://www.nsf.gov/funding/opportunities/advance-organizational-change-gender-equity-stem	2027-01-01	50f84cf5074458acd05b5b769fe14678b5d1caf79f43ea138c827a99a258abb7	ADVANCE, last call for proposals, archived

@@ -452,7 +452,7 @@ Folder: [figures/american_boys_19_of_100_miss_65_algeria_16_albania_15_chile_14_
 
 ![Four sentences of federal law with the words that name one sex marked: a woman; sterilization surgery for men; of female inmates; the father](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/CARD.png)
 
-Four federal rules in force on January 1, 2027, name one sex in their own words: the head of the Women's Bureau must be "a woman" (1920), health plans must pay in full for a woman's sterilization and not for a man's (2010), guards of the other sex may not pat down "female inmates" (2012), and an unmarried American father, not a mother, must promise support in writing before a child born abroad is a citizen through him (1986). What speaks against a big reading: these are four picked rules and no count of all, the Justice Department gave reasons for the prison rule, and birth itself proves who the mother is.
+Four federal rules in force on January 1, 2027, name one sex in their own words: the head of the Women's Bureau must be "a woman" (1920), most health plans must pay in full for a woman's sterilization and not for a man's (2010), guards of the other sex may not pat down "female inmates" (2012), and an unmarried American father, not a mother, must promise support in writing before a child born abroad is a citizen through him (1986). What speaks against a big reading: these are four picked rules and no count of all, the Justice Department gave reasons for the prison rule, and birth itself proves who the mother is.
 
 Folder: [figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/) · [LIMITS](figures/four_federal_rules_in_force_in_2027_that_ask_if_you_are_a_man_or_a_woman/LIMITS.md)
 
@@ -1451,6 +1451,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Washington put $942 million into programs for women in science
+
+![Bars by fiscal year, 1976 to 2025: awards through the Foundation's programs for women in science, 942 million dollars in all, in 2025 dollars](figures/national_science_foundation_942_million_dollars_for_women_in_science_1976_2025/CARD.png)
+
+From 1976 to 2025 the National Science Foundation put $942 million, in 2025 dollars, into its programs for women and on gender in science and engineering, and a law of 1992 sets up grants for jobs where women are 25 percent or less; men were 10.7% of elementary teachers in public schools in 2020-21 and earned 13.0% of registered nursing bachelor's degrees in 2021-22. What speaks against a big reading: another federal law counts a shortage of either sex, a few grants did go to recruiting male teachers, and no paper here shows that the money caused either trend.
+
+Folder: [figures/national_science_foundation_942_million_dollars_for_women_in_science_1976_2025/](figures/national_science_foundation_942_million_dollars_for_women_in_science_1976_2025/) · [LIMITS](figures/national_science_foundation_942_million_dollars_for_women_in_science_1976_2025/LIMITS.md)
 
 #### Girls were 60 percent of America's high school graduates in 1900
 
