@@ -42,7 +42,7 @@ def card1():
     y = c.quote(y, RULE['any_arrest']['words'], 'Any arrest (regardless of arrest offense reported)', 122) + 10
     n = f"{none('United States'):.0f}%"; c.d.rectangle([L, y, R, y + 3], fill=LINE); y += 55; b = c.t(L - 10, y, n, 470, ACCT, 700)
     for j, l in enumerate(('of the people killed in 2025:', 'police had recorded', 'no arrest')): c.t(b[2] + 90, y + 50 + 135 * j, l, 112, INK, 650 if j else 500)
-    c.foot(y + 560, ['The driver must be tied to the robbery. The FBI manual of 2021 has the same rule.', '46% is an estimate, in the best year for clearing murders in a quarter century.', 'Sources: FBI; Bureau of Justice Statistics, table 6; Murder Accountability Project.'], 'CARD.png')
+    c.foot(y + 560, ['The driver must be tied to the robbery. The FBI manual of 2021 has the same rule.', '46% is an estimate. By the FBI\'s own, 2025 was the best year in a quarter century.', 'Sources: FBI; Bureau of Justice Statistics, table 6; Murder Accountability Project.'], 'CARD.png')
 def card2():
     c = Card(); y = c.head('United States, people killed in 2025', ['Police recorded no arrest for 46%', 'of the people killed in 2025'])
     c.t(L, y, 'Percent of victims with no arrest recorded, by age', 92, INK2); y += 150
