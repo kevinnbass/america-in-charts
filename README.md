@@ -136,6 +136,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### 1 in 5 boys was a Scout. Now it's 1 in 26.
+
+![Cub Scouts and Boy Scouts as a share of boys aged 8 to 17, 1970 to 2025: 21% in 1972, 4% in 2025](figures/one_in_five_boys_was_a_scout_now_one_in_26/CARD.png)
+
+In 1972, 1 in 5 American boys aged 8 to 17 was a Cub Scout or a Boy Scout, in 2025 it was 1 in 26, with the girls among the members still counted in. 21 years out of the Scouts' own reports, the boys out of the government's population file. What speaks against a big reading: the steepest fall came after 2019, with the Latter-day Saints' exit, the bankruptcy over 82,209 claims of sexual abuse and the pandemic together; 1972 is the highest of the years counted; Girl Scouts fell, too; and nothing here measures why boys left.
+
+Folder: [figures/one_in_five_boys_was_a_scout_now_one_in_26/](figures/one_in_five_boys_was_a_scout_now_one_in_26/) · [LIMITS](figures/one_in_five_boys_was_a_scout_now_one_in_26/LIMITS.md)
+
 #### 46 percent of American men had served in 1970. Now it's 11 percent.
 
 ![Share of American men who had served in the military, 1960 to 2025: 46% in 1970, 11% in 2025](figures/46_percent_of_american_men_had_served_in_1970_11_percent_now/CARD.png)
