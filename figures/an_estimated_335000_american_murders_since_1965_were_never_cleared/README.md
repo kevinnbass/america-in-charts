@@ -17,7 +17,17 @@ The annual clearance rate was 91% in 1965, 52% in 2022 and 69% in 2025.
 | 2022 | 21,156 | 52.3% | 11,065 | 10,091 |
 | 2025 | 13,471 | 68.8% | 9,268 | 4,203 |
 
-Every year: `tables/1_murders_and_clearances_1965_2025.tsv`. Murder here is the FBI's "murder and nonnegligent manslaughter".
+Every year: [the table](tables/1_murders_and_clearances_1965_2025.tsv). Murder here is the FBI's "murder and nonnegligent manslaughter".
+
+## The same count, five years a bar
+
+![Twelve bars of estimated murders minus police clearances, five years a bar, from 7,577 in 1965 to 1969 to 37,946 in 2020 to 2025 without 2021; they add up to 334,729](CARD__v2.png)
+
+The gap was 7,577 in 1965 to 1969, 40,939 in 1990 to 1994 and 37,946 in 2020 to 2025 without 2021. All twelve bars add up to 334,729. The last bar is no sign that things are getting worse: inside it the yearly gap fell from 10,091 in 2022 to 4,203 in 2025.
+
+[This card in words](ALT__v2.txt) · [the twelve bars as a table](tables/7_five_years_a_bar.tsv) · [What this page does not show](LIMITS.md)
+
+Draw this card again: `python3 -IB build/draw_v2.py OUT.png`.
 
 ## How the sum is made
 
@@ -74,7 +84,10 @@ Philip Cook and Ashley Mancik reviewed the evidence in 2024.
 In 19 states, prison admissions for murder or manslaughter, excluding negligent manslaughter after 1970, went from 34.8 for every 100 homicides of the year before in 1970 to 63.3 in 2000 and 61.2 in 2010.
 
 ## Sources
+All were opened on December 30, 2026. Both cards come from the first one.
+
 - The Project's murder estimates and FBI clearance rates, 1965 to 2025: Murder Accountability Project: https://public.tableau.com/views/ClearanceRates/ClearanceRate_1
+- The Project on the rates of 2024 and 2025, August 24, 2026: https://www.murderdata.org/
 - Murders 1950 to 2005 and clearance rates 1976 to 2005: Bureau of Justice Statistics, Homicide Trends in the U.S.: https://bjs.ojp.gov/content/pub/pdf/htius.pdf
 - 2014 and 2015: Bureau of Justice Statistics, Homicide Victimization in the United States, 2023: https://bjs.ojp.gov/document/hvus23.pdf
 - 2016 to 2025: the same, 2025: https://bjs.ojp.gov/document/hvus25.pdf
@@ -84,7 +97,7 @@ In 19 states, prison admissions for murder or manslaughter, excluding negligent 
 - Why the FBI skipped its usual national clearance table for 2021: Jeff Asher, November 6, 2023: https://jasher.substack.com/p/murder-clearances-were-near-an-all
 - The FBI's estimate for 2025: Jeff Asher, August 14, 2026: https://jasher.substack.com/p/the-fbi-reports-that-murder-officially
 
-Addresses with days and checksums: `sources.tsv`.
+Addresses with days and checksums: [sources.tsv](sources.tsv).
 
 ## How to check
 ```
@@ -95,12 +108,12 @@ sha256sum -c MANIFEST.sha256
 
 The first line covers this and no more:
 
-- the tables: the years, the sums, each year's arithmetic, and that tables 1 to 4 and 6 agree where they overlap; table 5 against its seven pairs of numbers
-- this page: every number above the card, the table under the card, and every number in "How the sum is made"
-- ALT.txt: every number
-- LIMITS.md: every number in the paragraph on clearances made in 2021
+- the tables: the years, the sums, each year's arithmetic, and that tables 1 to 4, 6 and 7 agree where they overlap; table 5 against its seven pairs of numbers
+- this page: every number above the card, the table under the card, every number under the second card, and every number in "How the sum is made"
+- ALT.txt and ALT__v2.txt: every number
+- LIMITS.md: every number in the paragraphs on clearances made in 2021 and on the five-year bars
 
-The second makes all six tables again from the saved sources in FOLDER (needs pdftotext) and compares them, then does the same as the first. `python3 build/draw.py` draws the card (needs Pillow).
+The second makes all seven tables again from the saved sources in FOLDER (needs pdftotext) and compares them, then does the same as the first. `python3 build/draw.py` draws the first card, `python3 -IB build/draw_v2.py OUT.png` the second and compares it with CARD__v2.png pixel for pixel (both need Pillow).
 
 By hand: open the first address and read 1965, 2022 and 2025.
 
@@ -110,4 +123,4 @@ By hand: open the first address and read 1965, 2022 and 2025.
 - The rates come from departments that reported. The sum applies them to the whole country.
 - The series isn't taken from the FBI's reports themselves. It is the one that the Murder Accountability Project keeps, checked against government prints.
 
-More: [LIMITS.md](LIMITS.md).
+What this page does not show: [LIMITS.md](LIMITS.md).

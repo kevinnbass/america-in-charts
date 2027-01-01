@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Murders and clearances in the United States, 1965 to 2025.
-  python3 build/count.py --check            tests the tables, numbers in README.md, LIMITS.md and ALT.txt against each other; exit 1 on any fault
+  python3 build/count.py --check            tests the tables, numbers in README.md, LIMITS.md, ALT.txt and ALT__v2.txt against each other; exit 1 on any fault
   python3 build/count.py --papers FOLDER    makes the tables again from the saved sources (needs pdftotext); add --check to compare instead of writing"""
 import csv, io, os, re, subprocess, sys
 sys.dont_write_bytecode = True
@@ -13,6 +13,13 @@ def pdf(p): return subprocess.run(['pdftotext', '-layout', p, '-'], capture_outp
 # read by eye from scanned pages (they have no text): 1965 Abstract table 202, 1970 Abstract table 222; offenses known, offenses cleared, cities that reported
 SCANS = {1963: (2340, 2140, 91.5, 'Statistical Abstract 1965, table 202, 1,679 cities'), 1968: (4073, 3496, 85.8, 'Statistical Abstract 1970, table 222, 2,530 cities')}
 
+def five_year_steps(rows):
+    """rows of table 1 -> table 7: twelve steps of five years that have numbers, and the whole"""
+    v = [(int(y), int(m), int(g), int(c)) for y, m, _, g, c in rows if m != '']; out = [('years', 'years_counted', 'estimated_murders', 'murders_minus_estimated_clearances', 'estimated_clearances')]
+    for b in [v[i:i + 5] for i in range(0, len(v), 5)] + [v]:
+        a, z = b[0][0], b[-1][0]; out.append((f'{a} to {z}' + (', without 2021' if a < 2021 < z else ''), len(b), *(sum(x[k] for x in b) for k in (1, 2, 3))))
+    return out
+
 def from_papers(P):
     out = {}
     m = {int(r['Year']): (int(num(r['Estimated Homicides'])), num(r['Homicide Clearance Percentage']), int(num(r['Estimated Unsolved Homicides'])))
@@ -20,7 +27,7 @@ def from_papers(P):
     rows = [('year', 'estimated_murders', 'annual_clearance_rate', 'murders_minus_estimated_clearances', 'estimated_clearances')]
     for y in range(1965, 2026):
         rows.append((y, m[y][0], f'{m[y][1]:g}', m[y][2], m[y][0] - m[y][2]) if y in m else (y, '', '', '', ''))
-    out['1_murders_and_clearances_1965_2025.tsv'] = tsv(rows)
+    out['1_murders_and_clearances_1965_2025.tsv'] = tsv(rows); out['7_five_years_a_bar.tsv'] = tsv(five_year_steps(rows[1:]))
     h = pdf(f'{P}/bjs_htius.pdf'); cnt, rate = {}, {}
     for y, n in re.findall(r'^\s*((?:19|20)\d\d)\s+\d+\.\d\s+([\d,]{5,7})\s*$', h, re.M): cnt.setdefault(int(y), int(num(n)))
     part = h[h.index('Homicides\n  Cleared by'):]; part = part[:part.index('Source: FBI')]
@@ -88,6 +95,9 @@ def check():
     six = {x['victims']: [num(x[k]) for k in ('cleared_through_arrest', 'exceptional_clearance', 'not_cleared')] for x in load('6_cleared_by_victim_2025.tsv')}
     ok('2025 by victim: each row adds up to 100, all victims as in table 4', all(abs(sum(x) - 100) < .25 for x in six.values()) and abs(sum(six['all'][:2]) - j[2025][1]) < .01)
     R, A, L = (open(f'{ROOT}/{n}', encoding='utf-8').read() for n in ('README.md', 'ALT.txt', 'LIMITS.md'))
+    s7 = load('7_five_years_a_bar.tsv'); B, whole = s7[:-1], s7[-1]
+    ok('five years a bar: as added up from table 1', tsv([list(s7[0])] + [x.values() for x in s7]) == tsv(five_year_steps([x.values() for x in r])))
+    ok(f'five years a bar: twelve bars of five years, together {sum(int(x[GAP]) for x in B):,}', len(B) == 12 and all(x['years_counted'] == '5' for x in B) and sum(int(x[GAP]) for x in B) == int(whole[GAP]) == N)
     p = lambda y: f'{v[y][1]:.0f}%'; T, share, rough = f'{round(N, -3):,}', f'{100 * N / M:.0f}', f'{round(j[2021][2], -3):,}'
     def same_numbers(what, text, want):
         got = numbers(text); ok(f'{what}: every number, in order' + ('' if got == want else f'; there {got}, from the tables {want}'), got == want)
@@ -98,6 +108,11 @@ def check():
     same_numbers('ALT', A, [T, '1965', '1965', '2025', f'{v[1965][2]:,}', '1965', p(1965), f'{v[2022][2]:,}', '2022', p(2022), f'{v[2025][2]:,}', '2025', p(2025), f'{v[2025][3]:,}', '2021', '2021', share, '100'])
     d = num(two[2025]['fbi_yearly_table']) - num(two[2025][same]); K = j[2021][0]; took = d / 100 * K
     a = L.index('- **Clearances made in 2021 for older murders.**'); same_numbers('LIMITS, clearances made in 2021', L[a:L.index('\n', a)], ['2021', '2025', f'{d:.1f}', f'{d:.1f}', '2021', f'{K:,}', f'{round(took, -2):,.0f}', f'{round(N - took, -2):,.0f}', '330,000', f'{N - 330000:,}', f'{100 * (N - 330000) / (.513 * K):.0f}', '100', '2021', '51.3%', '2021', f'{round(N - .513 * K, -2):,.0f}'])
+    n7 = lambda x: f'{int(x[GAP]):,}'; sh = lambda x: f"{100 * int(x[GAP]) / int(x['estimated_murders']):.0f}"; top = max(B, key=lambda x: int(x[GAP])); Z = B[-1]
+    a = R.index('## The same count, five years a bar'); t = R[a:R.index('\n## ', a + 5)]; t = t[t.index('](CARD__v2.png)') + 15:t.index('Draw this card')].replace('ALT__v2.txt', '').replace('tables/7_', '')
+    same_numbers('README, five years a bar', t, [n7(B[0]), '1965', '1969', n7(top), '1990', '1994', n7(Z), '2020', '2025', '2021', f'{N:,}', f'{v[2022][2]:,}', '2022', f'{v[2025][2]:,}', '2025'])
+    same_numbers('ALT__v2', open(f'{ROOT}/ALT__v2.txt', encoding='utf-8').read(), [T, '1965'] + [q for x in B for q in numbers(x['years']) + [n7(x)]] + [f'{N:,}', '2021', '2026'])
+    a = L.index('- **Five years a bar.**'); same_numbers('LIMITS, five years a bar', L[a:L.index('\n', a)], ['2020', '2025', '2021', f'{v[2022][2]:,}', '2022', f'{v[2025][2]:,}', '2025', f'{v[2022][1]}%', f'{v[2025][1]}%', sh(B[0]), '100', '1965', '1969', sh(top), '1990', '1994', sh(Z)])
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 if __name__ == '__main__':

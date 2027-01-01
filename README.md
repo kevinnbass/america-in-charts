@@ -1930,7 +1930,7 @@ Folder: [figures/in_2025_the_new_york_subway_had_more_felony_assaults_than_robbe
 
 ![Estimated murders, clearances and annual gaps, 1965 to 2025 excluding 2021](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/CARD.png)
 
-Murders in the United States, 1965 to 2025, and how many police cleared in the same years: an estimated 334,729 more murders than clearances, 31 of every 100. The clearance rate was 91% in 1965, 52% in 2022, 69% in 2025. Against it: 2021 is left out, older cases count in the year they're cleared, and cleared doesn't mean convicted.
+Murders in the United States, 1965 to 2025, and how many police cleared in the same years: an estimated 334,729 more murders than clearances, 31 of every 100. The clearance rate was 91% in 1965, 52% in 2022, 69% in 2025. Against it: 2021 is left out, older cases count in the year they're cleared, and cleared doesn't mean convicted. A second card shows the same count, five years a bar.
 
 Folder: [figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/) · [LIMITS](figures/an_estimated_335000_american_murders_since_1965_were_never_cleared/LIMITS.md)
 
