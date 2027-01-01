@@ -53,7 +53,7 @@ def card1():
         c.t(2478, a + h / 2, num(k, bv), 92, MUTE, 500, 'rm'); c.d.line([(2502, a + h / 2), (2548, a + h / 2)], fill=MUTE, width=6); c.d.polygon([(2544, a + h / 2 - 15), (2568, a + h / 2), (2544, a + h / 2 + 15)], fill=MUTE)
         c.t(R, a + h / 2, num(k, s[n]), 112, INK2 if H else ACCT, 700, 'rm')
     y = top + 10 * h
-    c.foot(y, ['First count of fathers: 1960, of births by age: 1976. Newest: 2024 to 2026.', 'Each line has its own scale, from zero. Source: U.S. Census Bureau.']); c.save('CARD.png')
+    c.foot(y, ['Homes raising a child: the parent is the head of the house.', 'First count of fathers: 1960, of births by age: 1976. Newest: 2024 to 2026.', 'Each line has its own scale, from zero. Source: U.S. Census Bureau.']); c.save('CARD.png')
 def card2():
     kids = col('mothers_40_to_44_by_children', 'june_of_year', 'children_a_mother'); c = Card(); y = c.head('United States, then, 1990 and now', ['Families stopped shrinking.', 'They stopped starting.'])
     cx = (1900, 2330, R); y += 5
