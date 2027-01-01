@@ -424,6 +424,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### What worked for boys: Guard camps raised pay 20 percent, and Florida closed its camp in 2026
+
+![Extra pay: New Deal work camps 5 percent for each year in camp, shut in 1942; high school career academies 17 percent, still open; National Guard camps for dropouts 20 percent, Florida shut its camp in 2026](figures/what_worked_for_boys_guard_camps_raised_pay_20_percent_and_florida_closed_its_camp_in_2026/CARD.png)
+
+In a test by lottery the National Guard's camps for dropouts raised pay by 20 percent about three years later, and Florida, one of the ten states in that test, closed its camp in 2026; the House had stopped the money for the New Deal's work camps in 1942, 158 to 151, and high school career academies, which raised young men's pay by 17 percent over eight years, are still open. What speaks against a big reading: the 20 percent is an average of ten camps and not Florida's own, the camps take girls, too, and go on in other states, the study of the New Deal camps had no lottery, and no paper says that anything was closed because it served boys.
+
+Folder: [figures/what_worked_for_boys_guard_camps_raised_pay_20_percent_and_florida_closed_its_camp_in_2026/](figures/what_worked_for_boys_guard_camps_raised_pay_20_percent_and_florida_closed_its_camp_in_2026/) · [LIMITS](figures/what_worked_for_boys_guard_camps_raised_pay_20_percent_and_florida_closed_its_camp_in_2026/LIMITS.md)
+
 #### From school to the grave: four official numbers on which America's men came off worse
 
 ![Four pairs of bars, boys and men against girls and women: suspended from school 6.8 and 3.0 percent, reported sexual misconduct by staff in juvenile lockups 6.1 and 2.9 percent, average prison sentence for killing a spouse 16.5 and 6 years, of 100 born how many miss 65, 19 and 12](figures/from_school_to_the_grave_suspended_6_8_and_3_0_percent_prison_16_5_and_6_years_men_and_women/CARD.png)

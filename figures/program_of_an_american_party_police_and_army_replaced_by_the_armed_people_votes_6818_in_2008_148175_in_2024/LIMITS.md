@@ -8,4 +8,4 @@
 - **2012 has two candidates of the party.** The commission lists them apart; here they are added up. The second one's votes also carry the label Independent.
 - **Ballot lines.** The commission's totals count a candidate over all lines: Liberty Union, Peace and Freedom, Socialism and Liberation, Independent. The party ran its candidate together with others there.
 - **Size.** The papers used here give no number of members.
-- **The web page can change.** The words are those of January 1, 2027. Its checksum is in `sources.tsv`.
+- **The web page can change.** The quotations are from the program as the party's website printed it on January 1, 2027. That page names 2022 as the last amendment. The party's Liberation School names one more, of 2025: https://liberationschool.org/program-of-the-psl/. The checksum of the program page is in `sources.tsv`.

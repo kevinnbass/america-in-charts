@@ -37,7 +37,7 @@ On the government, Part 2: "The present capitalist government [...] will be abol
 Every passage word for word, with its section: `sources/passages.tsv`.
 
 ## What it means in plain words
-The party describes a change of the whole state, not of a law: a revolution, then the end of the present government, a new Constitution, and armed workers in the place of police and army. The program was adopted in February 2010 and amended in 2013, 2016, 2019 and 2022.
+The party describes a change of the whole state, not of a law: a revolution, then the end of the present government, a new Constitution, and armed workers in the place of police and army. The program was adopted in February 2010 and amended in 2013, 2016, 2019, 2022 and 2025.
 
 ## The law beside it
 The Communist Control Act of 1954 names the Communist Party of the United States and its successors. Its section on members (50 U.S.C. 843) also reaches "any other organization" that has among its purposes the overthrow of the government "by the use of force or violence". Those are the law's words. The program speaks of revolution and doesn't use the words "force or violence" for it. On December 31, 2026 the President told the attorney general to prioritize the enforcement of the act against persons and organizations involved with Cuba's government. The memorandum names no American party.

@@ -127,7 +127,7 @@
 - **Poor or not.** From 1998 to 2025 child poverty fell from 18.9% to 13.4%, and the share of children in homes with aid rose from 36.9% to 56.5%. So a growing number of poor children doesn't explain the rise.
 
 ## Is it only that whole schools can eat free?
-No. Under the Community Eligibility Provision a school can feed every child free if at least 25% of its students (40% until October 26, 2023) are already approved without an application, mostly through food stamps, cash aid or Medicaid. The first three states began on July 1, 2011, and every state could from July 1, 2014. The share was 65.3% in fiscal 2010 and 71.6% in fiscal 2014. USDA writes that the rule's formula "is designed to, on average, mirror the free and reduced price percentage". A part of the lunches at such schools is claimed at the full-price rate, although no child there pays.
+No. Under the Community Eligibility Provision a school or a group of schools can feed every child free if at least 25% of its students (40% until October 26, 2023) are already approved without an application, mostly through food stamps, cash aid or Medicaid. The first three states began on July 1, 2011, and every state could from July 1, 2014. The share was 65.3% in fiscal 2010 and 71.6% in fiscal 2014. USDA writes that the rule's formula "is designed to, on average, mirror the free and reduced price percentage". A part of the lunches at such schools is claimed at the full-price rate, although no child there pays.
 
 ## What the other side says
 - Feeding children is what these programs are for, and the law sets their limits above the poverty line on purpose: up to 185% for a reduced-price lunch.
