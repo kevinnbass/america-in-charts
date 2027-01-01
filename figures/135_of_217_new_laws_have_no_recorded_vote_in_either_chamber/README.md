@@ -1,5 +1,12 @@
 # 135 of 217 new laws have no recorded vote in either chamber
 
+**Corrected on December 31, 2026.** The count below misses 54 laws that the White House lists as signed on December 30, 2026, and 19 more that only name something. A second count that night: **271 laws of 2025 and 2026 do more than name a building or order a coin, and on 181 of them, 67 in 100, neither chamber held a recorded vote.** On 46 one chamber did, on 44 both ([every law of the second count](tables/laws_2025_2026_second_count.tsv)).
+
+- 72 of the laws stood only in the White House's own lists of signed bills that night. The government's status files didn't show the signature yet.
+- Two laws in the count became law without a signature (H.R. 6644 and S. 629) and one over a veto (H.R. 185).
+- H.R. 2290 has the title of a memorial and carries a health care package. The House voted on that by a separate resolution (H. Res. 1697, 358 to 6). By the rule of this page, a vote under the bill's own number, it counts as none. With that vote it is 180 of 271.
+- The card and the tables below are the first count. They will be counted again once this Congress has ended, on January 3, 2027.
+
 ![217 squares, one a law of 2025 and 2026: 135 red ones had no recorded vote in either chamber, 38 had one in one chamber, 44 in both. Below, the Congressional Record of December 16, 2026: The question was taken; and (two-thirds being in the affirmative) the rules were suspended and the bill was passed.](CARD.png)
 
 [The card in words](ALT.txt) · [What speaks against it](LIMITS.md) · [390 px](CARD_390.png) · [1000 px](CARD_1000.png)
