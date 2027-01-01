@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Foster children spent the night in government offices 2,698 times, January 2022 to June 2023
+
+![The number 2,698 beside the passage of page 12 of the audit on office stays, with "no other appropriate options were available" and "often lack essential amenities such as beds, showers, and full kitchen facilities" marked in yellow](figures/foster_children_spent_the_night_in_government_offices_2698_times_2022_2023/CARD.png)
+
+Child welfare agencies in 21 states and Washington, D.C., counted 2,698 stays of foster children in government offices from January 2022 through June 2023, and agencies in 17 states counted 1,922 more in hotels, motels and rentals, the longest 251 days. What speaks against a big reading: these are stays and not children, most stays in all kinds of places together lasted four days or less, the agencies' answers were generally not verified, and the numbers say nothing on later years.
+
+Folder: [figures/foster_children_spent_the_night_in_government_offices_2698_times_2022_2023/](figures/foster_children_spent_the_night_in_government_offices_2698_times_2022_2023/) · [LIMITS](figures/foster_children_spent_the_night_in_government_offices_2698_times_2022_2023/LIMITS.md)
+
 #### 143 child deaths called for a review. Michigan picked 35.
 
 ![The passage from page 11 of the audit: 35 child death notifications selected rather than all 143; 108 didn't get that review](figures/michigan_picked_35_of_143_child_deaths_for_its_safety_review/CARD.png)
@@ -513,6 +521,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### One wound product: over 200,000 units billed to Medicare, a few thousand reported sold
+
+![Over 200,000 units billed to Medicare against just a few thousand units that the maker reported selling, April 2023 to June 2024, with the passage of the report](figures/one_wound_patch_over_200000_units_billed_a_few_thousand_reported_sold/CARD.png)
+
+From April 2023 to June 2024, providers billed Medicare for over 200,000 units of one skin substitute, a wound covering, while its maker reported selling just a few thousand, according to the health department's inspector general. What speaks against a big reading: it is one product, an early stockpile or a wrong sales report could explain the gap, the report finds no fraud for it, and it did not verify the claims data independently.
+
+Folder: [figures/one_wound_patch_over_200000_units_billed_a_few_thousand_reported_sold/](figures/one_wound_patch_over_200000_units_billed_a_few_thousand_reported_sold/) · [LIMITS](figures/one_wound_patch_over_200000_units_billed_a_few_thousand_reported_sold/LIMITS.md)
 
 #### The VA denied about 78,000 emergency claims over 90 days. The law said 180
 

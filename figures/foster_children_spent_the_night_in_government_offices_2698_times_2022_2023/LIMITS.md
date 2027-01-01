@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Stays, not children, not nights.** The 2,698 office stays can't be turned into a number of children. The 9,045 children belong to all kinds of places together and to 30 agencies only.
+- **Not a national total.** 51 agencies were asked. 49 answered, 42 used such places, 34 kept a count, and 27 of those said which kind of place it was.
+- **More offices and hotels may stand behind the unsplit numbers.** Maryland said that it used hotels and offices but couldn't split its 164 stays. That is why "17 states" and "21 states and Washington, D.C." mean those with a count.
+- **Generally not verified.** The auditors took the answers as they were given.
+- **Late and partial counts.** Kentucky, Louisiana, Maryland, South Dakota and Tennessee began to count after January 1, 2022. California gave one stay for each child. Vermont gave only summary numbers, so its kinds of places are less certain.
+- **Cut at the end.** A stay that went on after June 30, 2023, was counted as ending on that day.
+- **Nights.** Where the dates were known, only stays that began and ended on different days were counted.
+- **Hospitals, detention centers and jails are left out.** Some agencies said that they used them, but the numbers were incomplete.
+- **Hotel is a wide word here.** It includes motels, apartments and temporary rentals. Where the stay of 251 days was, and when, the audit doesn't say beyond "in a hotel".
+- **Young children.** The 1,496 children aged 5 or younger were in all kinds of places together. How many of them were in an office is not given. 14 agencies didn't give ages for all children.
+- **Georgia's $1,200 a day is an estimate of June 2022** for food, lodging and staff. It is no price of a room, and it is not the bill for the child in the example.
+- **Thanksgiving is taken from the calendar.** The audit says that the child was in hotels for the whole of November 2022. It doesn't mention the holiday.
+- **No cause, no party, no crime.** The audit doesn't say that the stays broke a law, and it blames no government. States led by either party are among the 22.
+- **No trend.** One period can't show a rise or a fall.
+- **The federal answer.** The audit asked the Administration for Children and Families to work with the states on better counts. It agreed on June 5, 2026. On December 15, 2026, the recommendation was listed as open, with an update expected on January 27, 2027.

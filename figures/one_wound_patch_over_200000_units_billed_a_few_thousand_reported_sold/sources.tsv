@@ -1,0 +1,5 @@
+source	address	opened	sha256_of_the_official_file	what
+oig	https://oig.hhs.gov/documents/evaluation/10939/OEI-BL-24-00420.pdf	2027-01-01	02ee870a40371b01f0d018d00c12b9b468cfcc7a966b670954c78cc9593695c6	U.S. Department of Health and Human Services, Office of Inspector General, OEI-BL-24-00420, issued September 3, 2025
+medpac	https://www.medpac.gov/wp-content/uploads/2026/07/July2026_MedPAC_DataBook_Sec10_SEC.pdf	2027-01-01	dd3fbae2e710e31560f1ca189dcd2afa2c33804455251d2a6f6083842f24b071	Medicare Payment Advisory Commission, A Data Book, Section 10, July 2026
+correction	https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21458.pdf	2027-01-01	cdcee9db6cd4ae735f31715ec7170d108d8d880dd6fa1053089156e54209967a	Centers for Medicare & Medicaid Services, Federal Register, November 28, 2025, correction of the physician fee schedule for 2026
+rule	https://www.govinfo.gov/content/pkg/FR-2025-11-05/pdf/2025-19787.pdf	2027-01-01	9e9d49086d214f9e07f6da3c672e902ac43c2bf7d43befe38b71ab61add8a74f	Centers for Medicare & Medicaid Services, Federal Register, November 5, 2025, physician fee schedule for 2026

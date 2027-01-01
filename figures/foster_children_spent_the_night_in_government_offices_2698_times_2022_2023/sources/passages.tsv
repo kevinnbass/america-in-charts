@@ -1,0 +1,28 @@
+key	paper	page	exact_words
+offices	audit	12	Twenty-two State agencies reported a total of 2,698 office stays, whether at the child welfare agencies or other government offices, for children in foster care when no other appropriate options were available.
+offices_lack	audit	12	These facilities are not intended to accommodate children, as they often lack essential amenities such as beds, showers, and full kitchen facilities.
+hotels	audit	12	Seventeen State agencies reported a total of 1,922 hotel room stays for children in foster care when no other appropriate options were available.
+hotel_oversight	audit	12	Typically, State agencies rented rooms to house children and provided oversight, using approaches such as placing staff in adjacent rooms or hiring security personnel.
+hotels_mean	audit	12	For this report, the term "hotels" includes multiple lodging options such as motels, apartments, and temporary rentals.
+other	audit	12	Sixteen State agencies reported using a total 4,412 stays at various other types of facilities for temporary emergency placements, including housing children in cabins in State Parks, in emergency shelters, and in transitional centers.
+type_unknown	audit	12	The State agencies reported a total for 6,673 placements associated with 1 of these types of placements, but we could not determine the specific type used.
+stay	audit	4	A "stay" refers to the period of time that a child spent in a temporary emergency placement, measured in 1 or more consecutive nights.
+used_and_counted	audit	4	Of 42 State agencies that reported using temporary emergency placements to house children in foster care, 34 State agencies tracked their use of such placements and reported a total of 15,705 stays in facilities
+longest	audit	4	with the longest stay lasting 251 days (in a hotel).
+no_count	audit	7	eight State agencies reported that they did not keep records to track children in temporary emergency placements and seven State agencies reported that they did not house children in temporary emergency placements.
+county_systems	audit	7	operate under State-supervised, county-administered systems, which, according to the State agencies, prevented them from being able to track and quantify the frequencies of these placements.
+responsible	audit	3	for all children in foster care for whom the State agencies had legal responsibility for care and placement
+cut_off	audit	3	any stays that extended beyond June 30, 2023, were treated as having ended on that date.
+georgia_child	audit	8	reported that a child was housed in a hotel on five separate occasions during our audit period.
+georgia_days_1	audit	8	the temporary emergency placements consisted of a 40-day hotel stay
+georgia_days_2	audit	9	in May and June 2022 and (for the entirety of November 2022) a 21-day stay and three separate 3-day stays in different hotels.
+average	audit	9	the average length of stay across all reported placements was 7 days.
+youngest	audit	10	a total of 1,496 children aged 5 years old or younger had been housed in temporary emergency placements.
+oldest	audit	10	the largest share of the placements involved children who were 15 to 17 years old.
+level_of_care	audit	14	The most frequently cited (by 33 State agencies) barrier in placing these children involved finding appropriate levels of care
+recruiting	audit	15	All of the 49 State agencies described approaches they took to promote the recruitment and retention of foster care families.
+not_verified	audit	20	We did not generally verify the information that the State agencies provided to us
+no_ban	audit	5	40 State agencies reported that their State laws did not specifically prohibit the
+federal_answer	audit	32	ACF concurs with the recommendation that we collaborate with state agencies to enhance data collection and reporting on temporary emergency placements.
+georgia_cost_1	kff		additional money would ultimately be a better deal for Georgia than to cover what she's called the "staggering" cost of keeping foster kids in a hotel.
+georgia_cost_2	kff		She estimated it costs about $1,200 a day to cover food and lodging and pay for often multiple staff members for each child.

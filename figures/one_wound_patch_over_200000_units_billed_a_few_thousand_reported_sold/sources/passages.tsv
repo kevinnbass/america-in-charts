@@ -1,0 +1,18 @@
+key	source	page	passage
+product_d_sales	oig	8	Over its first five quarters of ASP submissions (i.e., second-quarter 2023 through second-quarter 2024 ASPs), the manufacturer of Product D reported total sales of just a few thousand units.
+product_d_billed	oig	8	During this same period, providers billed for over 200,000 units.
+gap	oig	8	Potential explanations for this huge gap include the following:
+explanation_1	oig	8	Providers purchased hundreds of thousands of units of Product D at much lower prices before the manufacturer began reporting ASPs, holding onto them for over a year before using them on patients.
+explanation_2	oig	8	The manufacturer incorrectly under-reported the number of units sold in its ASP submissions to CMS.
+explanation_3	oig	8	Providers billed Medicare for a product they never actually purchased.
+product_d_rate	oig	8	The ASP-based payment amount for Product D ranged from roughly $1,300 to $1,600 per square cm
+what_it_is	oig	11	a skin substitute is a material used to cover and promote healing of skin wounds by acting as a temporary or permanent replacement for damaged skin.
+limits	oig	10	We did not independently verify the accuracy of Medicare claims data or ASP payment information obtained from CMS.
+advantage	oig	4	total spending for skin substitutes under MA was just 7 percent of spending under Part B that quarter – $192 million in MA compared to $2.9 billion in Part B.
+most_products	oig	12	recharacterize most skin substitutes as “incident-to” supplies
+spending_2023_2024	medpac	156	Between 2023 and 2024, Medicare spending on skin substitutes grew by 128 percent, from $4.4 billion (not shown) to $10.1 billion.
+spending_2021_2025	medpac	157	Between 2021 and 2025, total spending increased in aggregate by roughly 1,690 percent from $1.0 billion to $18.4 billion on a nominal basis (not all data shown).
+preliminary_2025	medpac	157	an estimated $18.4 billion in 2025 (spending based on preliminary claims with a 2025 date of service processed through Week 20 of 2026).
+change_2026	medpac	150	Beginning in 2026, CMS will no longer pay for skin substitutes that are not drugs or biologics based on ASP.
+rate_2026	correction	54590	2026 of $127.14/cm2.
+spending_2019_2024	rule	49486	Part B spending for these products rose from approximately $250 million in 2019 to over $10 billion in 2024

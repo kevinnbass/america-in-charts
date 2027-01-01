@@ -1,0 +1,7 @@
+key	source	page	value	unit	where
+total_part_b_2022	medpac	149	46.9	billion dollars	Chart 10-1, Total
+total_minus_skin_substitutes_2022	medpac	149	45.3	billion dollars	Chart 10-1, Total minus skin substitutes
+patients_2024	medpac	157	67700	patients	Chart 10-6, all skin-substitute products
+patients_2025	medpac	157	68400	patients	Chart 10-6, all skin-substitute products
+per_patient_2024	medpac	157	150000	dollars	Chart 10-6, all skin-substitute products
+per_patient_2025	medpac	157	270000	dollars	Chart 10-6, all skin-substitute products

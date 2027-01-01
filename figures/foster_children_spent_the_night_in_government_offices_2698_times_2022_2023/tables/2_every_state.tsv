@@ -1,0 +1,52 @@
+state	answer	children	stays_in_all_kinds_of_places	hotels	offices	other_unlicensed	kind_not_given	audit_page
+Alabama	counted	65	110		x			22
+Alaska	used_no_count							22
+Arizona	counted	3481	3907			x		22
+Arkansas	counted	194	201		x	x		22
+California	counted	398	398	x	x			22
+Colorado	counted	93	124				x	22
+Connecticut	no_use							22
+Delaware	no_reply							22
+D.C.	counted	17	29		x			22
+Florida	counted		136	x	x	x		22
+Georgia	counted	311	397	x	x			22
+Hawaii	used_no_count							22
+Idaho	counted	163	204				x	22
+Illinois	counted	533	821		x	x		22
+Indiana	used_no_count							22
+Iowa	no_use							22
+Kansas	counted	105	172		x			22
+Kentucky	counted	96	141	x	x	x		22
+Louisiana	counted	41	48				x	22
+Maine	counted	47	91	x		x		22
+Maryland	counted	121	164				x	22
+Massachusetts	no_use							22
+Michigan	counted	120	162		x			22
+Minnesota	counted	10	13	x	x			22
+Mississippi	counted	52	64	x				22
+Missouri	used_no_count							22
+Montana	no_reply							22
+Nebraska	used_no_count							22
+Nevada	counted	9	14	x	x			22
+New Hampshire	counted	13	17	x		x		22
+New Jersey	no_use							22
+New Mexico	counted	69	149	x	x	x		23
+New York	used_no_count							23
+North Carolina	counted		429	x	x	x		23
+North Dakota	counted	63	63	x	x	x		23
+Ohio	used_no_count							23
+Oklahoma	counted	120	130		x	x		23
+Oregon	counted	115	435	x		x		23
+Pennsylvania	used_no_count							23
+Rhode Island	no_use							23
+South Carolina	counted	204	365				x	23
+South Dakota	counted	7	9	x	x			23
+Tennessee	counted		1845				x	23
+Texas	counted	1977	3923				x	23
+Utah	no_use							23
+Vermont	counted		44		x	x		23
+Virginia	counted	88	108	x	x	x		23
+Washington	counted	239	612	x	x	x		23
+West Virginia	counted	287	371	x	x			23
+Wisconsin	counted	7	9		x	x		23
+Wyoming	no_use							23

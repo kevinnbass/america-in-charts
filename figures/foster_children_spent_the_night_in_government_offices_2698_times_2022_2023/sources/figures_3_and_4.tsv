@@ -1,0 +1,10 @@
+figure	page	group	number
+3 length of stay	10	1 to 4 days	9356
+3 length of stay	10	5 to 10 days	2223
+3 length of stay	10	11 days or more	2136
+3 length of stay	10	not known	1990
+4 age of the children	11	0 to 5 years	1496
+4 age of the children	11	6 to 11 years	1613
+4 age of the children	11	12 to 14 years	1526
+4 age of the children	11	15 to 17 years	2739
+4 age of the children	11	not known	1671
