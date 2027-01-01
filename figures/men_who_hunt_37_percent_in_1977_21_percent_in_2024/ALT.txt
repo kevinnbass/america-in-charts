@@ -1,0 +1,2 @@
+CARD.png: Line chart of American men and women who say they go hunting, every survey from 1977 to 2024. Men go from 37 percent in 1977 to 31 percent in 1996, 24 percent in 1998 and 21 percent in 2024. Women stay low, 8 percent in 1977 and 7 percent in 2024. Source: General Social Survey.
+CARD_2.png: Line chart of American men who say they go hunting, by age, 1977 to 2024. Men under 35 go from 45 percent to 20 percent. Men 55 and older are at 20 percent in 1977 and 23 percent in 2024. Source: General Social Survey.

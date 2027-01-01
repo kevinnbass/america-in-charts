@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American men with a job who work in manufacturing, 1940 to 2025. It rises from 24 percent in 1940 to 30 percent in 1960 and 1970 and then falls to 13 percent in 2025. Source: U.S. Census Bureau.
+CARD_2.png: Two bars. In 1970, 47.6 million men had a job, 14.2 million of them in manufacturing. In 2025 it was 86.4 million, and 11.3 million in manufacturing. Source: U.S. Census Bureau.

@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Living with a child is not the same as being a father.** Men whose child lives somewhere else are not in the share, in any year. Part of the fall can be fathers who live apart. No table here says how large that part is.
+- **Later is part of it.** Men aged 40 to 44 went from 70% to 56%, much less than the men of 30 to 34, and have moved between 53% and 59% since 2007.
+- **The way of counting changed.** 1960 and 1970: men who head a family, from a 5 percent sample of the census. 1980 and 1990: families with own children under 18 minus those kept by a woman without a husband, by the age of the householder, who can be the wife. From 2000 on: every man with a child of his own in the home, whoever heads it. Before 2000, fathers who lived in somebody else's home are missing, which makes the older shares a little too low.
+- **2000 is a little too low.** That file names one parent for each child, so fathers who lived with the mother without being married can be missed. Counted that way, 2007 comes out at 47.2% instead of 48.9%.
+- **All men.** 1960 and 1970: everybody, with soldiers abroad, July 1. From 1980 on: the survey, without people in prisons and other institutions.
+- **It is a sample.** In 2026 it asked 4,194 men aged 30 to 34: 34.2%, standard error 0.9 points. 2025 was 32.6%, so the last step is up, by less than two standard errors.
+- **The line is straight between the dots** of 1960, 1970, 1980, 1990, 2000 and 2007. The years between are not counted here.
+- **Head counts of neighboring years** rest on new population estimates of the bureau. In 2026 it has 11.3 million men aged 30 to 34, in 2025 11.8 million.
+- **1960 was the time of the baby boom.** No earlier year stands in these tables.
+- **2014** joins the two halves of that year's sample.
+- **2007 to 2010:** the places of the mother's and the father's line number in those files were found by testing, not read from a record layout. In the files tested (2007, 2008, 2010) the first number leads to a woman and the second to a man.
+- **Why it happened** is not measured here, and no party is to blame by these numbers: the share fell under presidents of both.
+- **Women** aged 30 to 34 live with a child of their own more often than men: 49% in 2026, down from 69% in 2007, by the same count of the same files. Their rows are not on this page.

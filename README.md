@@ -176,6 +176,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### 37% of men said they hunt in 1977. In 2024, 21%.
+
+![Share of men and women who say they go hunting, 1977 to 2024: men 37% and 21%, women 8% and 7%](figures/men_who_hunt_37_percent_in_1977_21_percent_in_2024/CARD.png)
+
+In 1977, 37 percent of American men said that they go hunting, in 2024 it was 21 percent, and among men under 35 it went from 45 to 20 percent; all 27 surveys that asked the question. What speaks against a big reading: the number of people with a hunting license barely fell, fewer men grow up in the country, and a stricter federal survey has 8 percent of men.
+
+Folder: [figures/men_who_hunt_37_percent_in_1977_21_percent_in_2024/](figures/men_who_hunt_37_percent_in_1977_21_percent_in_2024/) · [LIMITS](figures/men_who_hunt_37_percent_in_1977_21_percent_in_2024/LIMITS.md)
+
+#### Young dads at home: 71% in 1960, 34% in 2026
+
+![Share of men aged 30 to 34 who live with a child of their own: 71% in 1960, 34% in 2026](figures/fathers_at_home_at_30_to_34_71_percent_in_1960_34_percent_in_2026/CARD.png)
+
+In 1960, 71 percent of the men aged 30 to 34 lived with a child of their own, in 2026 it was 34 percent, out of the census and the yearly March survey. What speaks against a big reading: dads who live apart from their child are in none of these numbers, men become dads later, and fewer of them marry.
+
+Folder: [figures/fathers_at_home_at_30_to_34_71_percent_in_1960_34_percent_in_2026/](figures/fathers_at_home_at_30_to_34_71_percent_in_1960_34_percent_in_2026/) · [LIMITS](figures/fathers_at_home_at_30_to_34_71_percent_in_1960_34_percent_in_2026/LIMITS.md)
+
 #### 1 in 22 teenage boys was obese in the late 1970s. In 2021 to 2023 it was more than 1 in 4.
 
 ![Share of boys aged 12 to 17 who are obese: 4.5% in 1976-1980, 26.8% in 2021-2023](figures/obese_boys_12_to_17_1_in_22_in_the_late_1970s_more_than_1_in_4_in_2021_to_2023/CARD.png)
@@ -385,6 +401,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### 30% of working men were in manufacturing. In 2025: 13%.
+
+![Share of men with a job who work in manufacturing, 1940 to 2025: 24% in 1940, 30% in 1970, 13% in 2025](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/CARD.png)
+
+In 1970, 30 percent of the working men in America had a job in manufacturing, in 2025 it was 13 percent, out of the censuses since 1940 and the yearly survey of the same office. What speaks against a big reading: factory output doubled from 1980 to 2000 while the share fell, so machines explain a lot until then; women left manufacturing as well, and there are 39 million more working men than in 1970.
+
+Folder: [figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/) · [LIMITS](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/LIMITS.md)
 
 #### 95% of sons out-earned their fathers. Then 41%.
 
@@ -826,6 +850,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### At least eight senators at the FTX hearing had gotten Bankman-Fried's money, and one told the room
+
+![Eight senators at the FTX hearing by what reached their own campaigns and PACs from Sam Bankman-Fried](figures/eight_senators_had_bankman_frieds_money_one_told_the_room/CARD.png)
+
+On December 1, 2022, 17 senators spoke at a hearing on the collapse of FTX, at least eight of them had gotten campaign money from Sam Bankman-Fried, $68,400 in all, and one of the eight said so in the room. Every gift with its report number, and every speaker. What speaks against a big reading: the gifts were reported, no record ties them to a bill, and by December 19 seven of the eight had told the press that they would give the money away, two of them before the hearing.
+
+Folder: [figures/eight_senators_had_bankman_frieds_money_one_told_the_room/](figures/eight_senators_had_bankman_frieds_money_one_told_the_room/) · [LIMITS](figures/eight_senators_had_bankman_frieds_money_one_told_the_room/LIMITS.md)
+
 #### Foreign students earned 1 in 9 new PhDs. Now 1 in 3.
 
 ![Share of new American doctorates earned by students on temporary visas, every year from 1975 to 2025: 1 in 9, then 1 in 3](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/CARD.png)
@@ -1095,6 +1127,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### Three states were dry in 1906, and 32 when the ban was ratified in 1919
+
+![Columns of dry states by year: 7 in 1893, 3 in 1906, 9 in 1913, 32 at the end of 1918](figures/three_states_were_dry_in_1906_and_32_when_the_ban_was_ratified_in_1919/CARD.png)
+
+In 1906 three American states were dry by state law, by January 1919 it was 32, and the ban on alcohol went into the Constitution; the Anti-Saloon League behind it had about 250 field workers in 1908. Every state with its year, the votes in Congress, and the money. What speaks against a big reading: the dry movement was far larger than the League, 46 of 48 states ratified the ban, and many went dry by a vote of the people.
+
+Folder: [figures/three_states_were_dry_in_1906_and_32_when_the_ban_was_ratified_in_1919/](figures/three_states_were_dry_in_1906_and_32_when_the_ban_was_ratified_in_1919/) · [LIMITS](figures/three_states_were_dry_in_1906_and_32_when_the_ban_was_ratified_in_1919/LIMITS.md)
 
 #### The tax break for charity has become a tax break for politics
 

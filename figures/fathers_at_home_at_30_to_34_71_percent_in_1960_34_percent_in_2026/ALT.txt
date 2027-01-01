@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American men aged 30 to 34 who live with a child of their own. It is 71 percent in 1960, 72 percent in 1970, 61 percent in 1980, 49 percent in 1990 and in 2007, and 34 percent in 2026. Fathers who live apart from their child are not in it. Source: Census Bureau.
+CARD_2.png: Two fields of dots, each dot 100,000 men aged 30 to 34. 1960: 59 dots, 42 of them dark for men who live with a child of their own. 2026: 113 dots, 39 of them dark. Source: Census Bureau.
