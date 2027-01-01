@@ -1,0 +1,26 @@
+source	key	heading	exact_words
+policy	day	under the title	Updated: December 10, 2026
+policy	store	Summary Analytics and Reports	the data partner may identify another device that shares an IP address with the VIZIO OS Product or VIZIO Services and analyze: (a) whether a particular website was viewed, or a commercial location was visited by a device with location tracking enabled (e.g., a smartphone) after a related promotion was viewed
+policy	advertiser	Summary Analytics and Reports	For example, a data partner who is an advertiser may want to measure the effectiveness of their promotions, in the aggregate.
+policy	no_person	Summary Analytics and Reports	These summary reports are built from automated analysis of data elements, without connecting the information to any known person.
+policy	playing	Viewing Data	the VIZIO OS Product will use video and audio data to recognize what is playing and communicate that information to VIZIO
+policy	choice	Viewing Data (ACR)	Viewing Data is not collected unless you turn it on during setup or in Settings.
+policy	no_harm	Viewing Data (ACR)	Turning it off will not affect device performance and will trigger deletion of historical Viewing Data logs for that device.
+policy	viewing_off	Tell me more	you can turn off Viewing Data by directing your remote to: All Settings > Privacy & Legal > Viewing Data.
+policy	viewing_off_older	Tell me more	On older TVs, you may direct your remote to All Settings > Admin & Privacy > Viewing Data.
+policy	activity_what	What Personal Information Do We Collect?	Activity Data from VIZIO OS Products, such as settings, inputs, clicks, impressions, whether content was viewed live or later
+policy	activity_stays	Viewing Data (ACR)	even if Viewing Data is turned off, Activity Data will still be collected if you wish to continue using VIZIO OS Product functionality
+policy	activity_off	Tell me more	you can turn off Activity Data by resetting your TV to factory settings and declining the Activity Data consent.
+policy	activity_off_2	Activity Data	you can turn it off during setup or reset your device to factory settings, which disables certain features.
+policy	activity_limit	What Personal Information Do We Collect?	VIZIO will not use Activity Data about the specific streaming content you selected to inform recommendations or advertising unless you have also agreed to Viewing Data.
+policy	no_gps	Approximate Geolocation Data	We do not collect precise geolocation through VIZIO OS Products or through VIZIO Services.
+policy	walmart_choice	When the VIZIO Privacy Policy Applies	VIZIO maintains your VIZIO Data separately from your Walmart account unless and until you opt in to combine it.
+supp	brokers	How Is Viewing Data Used and Shared?	VIZIO may use Viewing Data with information from data brokers or advertisers, such as demographic data, smartphone location, web history, and purchasing history
+supp	permission	How Is Viewing Data Used and Shared?	unless those data partners have received separate permissions from users
+supp	later_ads	REMINDER	for a period of time you may continue to see tailored ads on other devices that were targeted based on Viewing Data that was shared before you turned off collection
+walmart	owner	Transaction Details	VIZIO has become a wholly owned subsidiary of Walmart
+walmart	owner_day	first paragraph	Dec. 3, 2024
+walmart	profit	paragraph on the company since 2002	Platform+ segment, which consists largely of its advertising business, now accounts for all the company's gross profit.
+inscape_q2	devices	note under the findings	panel of over 28 million+ opted-in devices* from April to June of 2026.
+inscape_q2	devices_note	note under the findings	*active within the past 365 days
+platformplus	devices_2	The data behind the biggest screen in the home	28+ million opted-in devices

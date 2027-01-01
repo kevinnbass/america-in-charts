@@ -1,0 +1,6 @@
+key	file_here	address	opened	sha256_of_the_saved_page	what
+policy	sources/passages.tsv	https://www.vizio.com/en/terms/privacy-policy	2027-01-01	791b1d38fbb078e1c196ba46f35a3ada75e2de4a02aa685226bf0c6496896da0	VIZIO, VIZIO Privacy Policy, updated December 10, 2026
+supp	sources/passages.tsv	https://www.vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy	2027-01-01	8dff18ab88f80d8eb592999803b93545c34396f31949817e8f07c38a59885ae5	VIZIO, Viewing Data Supplement to the VIZIO Privacy Policy, undated
+walmart	sources/passages.tsv	https://corporate.walmart.com/news/2024/12/03/walmart-completes-acquisition-of-vizio	2027-01-01	37ab3e186f1da6807dac0d4e8a56eb8843bf6f3020e1b38d66c05b516d6ac315	Walmart, Walmart Completes Acquisition of VIZIO, December 3, 2024
+inscape_q2	sources/passages.tsv	https://www.inscape.tv/resources/insights/2026/report--inscape-tv-market-trends-q2-2026	2027-01-01	69d9eff6a0c5f480e1004b3bfca020377396eed7783a847985f57cb3f7878818	Inscape, Report: Inscape TV Market Trends Q2 2026, public summary
+platformplus	sources/passages.tsv	https://platformplus.vizio.com/data-analysis	2027-01-01	6cca66abf42bcb49909e8a365539bf49444c02d581dc2b0d0dcfbed3742a4951	VIZIO Ads, Data & Analytics

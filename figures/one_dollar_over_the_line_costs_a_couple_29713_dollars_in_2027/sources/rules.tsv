@@ -1,0 +1,16 @@
+key	value	where	words
+credit_2027	8496	IRS, Rev. Proc. 2026-35, section 3.06(1), three or more children	Maximum Amount of Credit
+credit_earnings	18880	IRS, Rev. Proc. 2026-35, section 3.06(1), three or more children	Earned Income Amount
+credit_investment_limit	12600	IRS, Rev. Proc. 2026-35, section 3.06(2)	the earned income tax credit is not allowed under § 32(i) if the aggregate amount of certain investment income exceeds $12,600.
+credit_shrinks_from	32170	IRS, Rev. Proc. 2026-35, section 3.06(1), married filing jointly	Threshold Phaseout Amount
+credit_shrinks_percent	21.06	26 U.S.C. 32(b)(1), three or more children	phaseout percentage
+ssi_month_2027	1029	Social Security Administration, 91 FR 67380, October 26, 2026	monthly amounts for 2027—$1,029, $1,544, and $516
+ssi_savings_limit	2000	42 U.S.C. 1382(a)(3)(B)	and to $2,000 on January 1, 1989
+widow_income_2026	1816	Medicare.gov, Medicare Savings Programs, Qualifying Individual program, limits for 2026	Individual | $1,816 | $9,950
+medicare_premium_2027	209.40	CMS, 2027 Medicare Parts A & B Premiums and Deductibles, November 17, 2026	The standard monthly premium for Medicare Part B enrollees will be $209.40 for 2027
+surcharge_line_couple	224000	CMS, the same page	Greater than $224,000 and less than or equal to $282,000
+surcharge_part_b	83.70	CMS, the same page, first step, a month for each person	$83.70
+surcharge_part_d	15.40	CMS, the same page, first step, a month for each person	$15.40
+poverty_line_two	21640	HHS Poverty Guidelines for 2026, 48 States and D.C., two persons	2 | $21,640
+insurance_limit_percent	400	26 U.S.C. 36B(c)(1)(A)	equals or exceeds 100 percent but does not exceed 400 percent of an amount equal to the poverty line
+insurance_share_percent	10.22	IRS, Rev. Proc. 2026-26, section 3.01	At least 300% but not more than 400%: 10.22% 10.22%

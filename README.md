@@ -546,6 +546,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### One dollar over the line costs a couple $29,713 in 2027
+
+![Five bars, what one dollar over the limit costs in a year: health insurance help $29,713, disability check $12,348, earned income tax credit $8,496, Medicare premium paid by the State $2,513, Medicare surcharge $2,378](figures/one_dollar_over_the_line_costs_a_couple_29713_dollars_in_2027/CARD.png)
+
+In 2027 one dollar over the limit costs a couple aged 60 its whole health insurance credit, $29,713 a year or more in half of 1,984 HealthCare.gov counties, and four other federal limits cost $2,378 to $12,348 a year in the same way. What speaks against a big reading: these are example households exactly at the line, no source counts how many stand there, the couple aged 60 is a costly case, and each limit is there so that help goes to people with little money.
+
+Folder: [figures/one_dollar_over_the_line_costs_a_couple_29713_dollars_in_2027/](figures/one_dollar_over_the_line_costs_a_couple_29713_dollars_in_2027/) · [LIMITS](figures/one_dollar_over_the_line_costs_a_couple_29713_dollars_in_2027/LIMITS.md)
+
 #### The insurance banks picked could cost up to ten times yours
 
 ![Bar chart from zero: your own policy counts as 1, the bank's pick as 2 to 10 times the price](figures/bank_picked_home_insurance_could_cost_2_to_10_times_yours_new_york_2013/CARD.png)
@@ -1219,6 +1227,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Chicago's schools in 2025: $530 million for interest, $439 million for food and transportation
+
+![Chicago Public Schools, fiscal year 2025: interest $530 million, food $249 million, transportation $189 million, the last two together $439 million](figures/chicago_schools_2025_interest_530_million_food_and_transportation_439_million/CARD.png)
+
+Chicago Public Schools spent $530 million on interest in fiscal year 2025, more than the $439 million for food ($249 million) and student transportation ($189 million) together, and in fiscal 2024 it was the only one of the ten biggest U.S. districts where that was so. What speaks against a big reading: grants paid for nearly all of the food, most of the bonds were for building and repairing schools, the gap was wider in 2021 than in 2025, and the transportation line leaves out the pay of the district's own staff.
+
+Folder: [figures/chicago_schools_2025_interest_530_million_food_and_transportation_439_million/](figures/chicago_schools_2025_interest_530_million_food_and_transportation_439_million/) · [LIMITS](figures/chicago_schools_2025_interest_530_million_food_and_transportation_439_million/LIMITS.md)
 
 #### Title IX still lets private colleges pick undergraduates by sex
 
@@ -2029,6 +2045,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### After a TV ad, an advertiser can check if a phone went to a store: Vizio, 28 million opted-in devices
+
+![The passage of Vizio's privacy policy with the store visit marked in yellow, and the number 28 million+ devices opted in](figures/phone_checked_for_a_store_visit_after_a_tv_ad_vizio_28_million_devices/CARD.png)
+
+With the setting Viewing Data on, a Vizio TV tells Vizio what is playing, and Vizio's privacy policy of December 10, 2026 says that an advertiser may then check whether a phone on the same IP address went to a store after the ad; Vizio's data company counts more than 28 million opted-in devices. What speaks against a big reading: it is an example for summary reports tied to no known person, the setting is asked for at setup and has a plain switch on the TV (Vizio's streaming app elsewhere has its own opt-out), the phone's location tracking must be on, and the policy gives no count of phones checked.
+
+Folder: [figures/phone_checked_for_a_store_visit_after_a_tv_ad_vizio_28_million_devices/](figures/phone_checked_for_a_store_visit_after_a_tv_ad_vizio_28_million_devices/) · [LIMITS](figures/phone_checked_for_a_store_visit_after_a_tv_ad_vizio_28_million_devices/LIMITS.md)
 
 #### Three states were dry in 1906, and 32 when the ban was ratified in 1919
 
