@@ -16,6 +16,6 @@
 
 **Anything about Bill Gates's own gifts.** This page is about one giver, Rory Gates.
 
-**Gifts after the file ends.** The federal file is from December 20, 2026. The largest PACs' gifts in it run to September 30, 2026. Later gifts would add to the sum.
+**Gifts after October 14, 2026.** The federal file is from December 20, 2026, and the count ends on October 14. Two later reports, [2058201](https://docquery.fec.gov/dcdev/posted/2058201.fec) of ActBlue and [2054773](https://docquery.fec.gov/dcdev/posted/2054773.fec) of Wheel Dog PAC, have 48 more gifts from him, $288,000, from October 15 to November 23. They would add to the sum.
 
 "For Democrats" means Democratic candidates, party committees and joint funds, and groups that spend for Democrats. The side of each receiver stands in the table.

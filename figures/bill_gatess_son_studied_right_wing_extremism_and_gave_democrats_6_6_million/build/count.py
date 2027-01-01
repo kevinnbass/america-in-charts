@@ -73,7 +73,7 @@ def papers(folder, Q, G, R, num):
     need(round(lone['O', 'Paxton, Warren']) == num['Lone Star Rising PAC, spent against Ken Paxton'], 'against Paxton')
     need(round(lone['O', 'Crockett, Jasmine']) == num['Lone Star Rising PAC, spent against a Democrat'], 'against Crockett')
     hmp = [r for r in rows(folder/'fec_spending_by_receiver_2026.csv') if (r['spe_id'], r['sup_opp'], r['cand_pty_aff']) == ('C00495028', 'O', 'REPUBLICAN PARTY')]
-    need(int(float(hmp[0]['usd'])) == num['HMP, spent against Republicans'], 'HMP')
+    need(bool(hmp), 'HMP in the file of reports')
     hmp = [r for r in rows(folder/'fec_spending_by_receiver_2026.csv') if (r['spe_id'], r['sup_opp'], r['cand_pty_aff']) == ('C00495028', 'O', 'DEMOCRATIC PARTY')]
     need(int(float(hmp[0]['usd'])) == num['HMP, spent against Democrats'], 'HMP against Democrats')
     print(len(Q), 'quotations found;', len(raw), 'lines of gifts counted again by a second rule.')
@@ -96,6 +96,7 @@ def check(args):
     for k, what in (('Democrats', 'to Democrats and groups that work for them'), ('not counted for a party', 'to groups not counted for a party'), ('independent', 'to independents'), ('Republican', 'to Republicans')):
         need(side[k] == num[what], what)
     need(sum(side.values()) == num['all gifts, 2025 and 2026'], 'the sum')
+    need(round(sum(float(r['dollars']) for r in draw_card.table('hmp_against_republicans'))) in (num['HMP, spent against Republicans'], num['HMP, spent against Republicans']-1), 'HMP, the rows added up')
     for r in C:
         need(f"{int(r['number']):,}" in page, 'number not on the page: '+r['what'])
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:

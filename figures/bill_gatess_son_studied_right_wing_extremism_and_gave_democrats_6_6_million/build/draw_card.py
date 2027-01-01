@@ -120,7 +120,7 @@ def draw():
          ('Contest Every Race PAC', pick['CONTEST EVERY RACE PAC'], 1), ('Wheel Dog PAC', pick['WHEEL DOG PAC'], 0), ('Three Democratic victory funds', jf[1], 1), ('Six Democratic state parties', st[1], 1),
          ('Five independents running for Congress', ic[1], 0), ('Three small PACs', sum(pick[n] for n in small), 0), ('Thomas Massie, Republican', num['to Republicans'], 0)]
     need(sum(b[1] for b in B) == total and sum(b[1] for b in B if b[2]) == dem, 'the bars')
-    t(L, y+104, f'Where his {usd(total)} went in 2025 and 2026', 84, 780, width=RR-L)
+    t(L, y+104, f'Where his {usd(total)} went, up to Oct. 14, 2026', 84, 780, width=RR-L)
     z = t(L, y+182, 'Red: for Democrats', 56, 700, RUST)
     t(L+z+40, y+182, 'Gray: everybody else', 56, 700, MUTE)
     y += 214
@@ -139,7 +139,7 @@ def draw():
     d.line((x-60, y0-160, x-60, y-6), fill=RULE, width=4)
     t(x, y0-110, 'What the two biggest spend on', 70, 780, width=RR-x)
     k = y0+60
-    for name, words, v, a, b in (('HMP', '“Fighting for a Democratic Majority in the House”', num['HMP, spent against Republicans'], 'spent against Republicans in 2025-26,', 'with money from all its givers'),
+    for name, words, v, a, b in (('HMP', '“Fighting for a Democratic Majority in the House”', num['HMP, spent against Republicans'], 'against Republicans, fall of 2026,', 'with money from all its givers'),
                                  ('Lone Star Rising PAC', '', num['Lone Star Rising PAC, spent against Ken Paxton'], 'spent against Ken Paxton in Texas,', 'with money from all its givers')):
         t(x, k, name, 64, 780, RUST)
         if words:

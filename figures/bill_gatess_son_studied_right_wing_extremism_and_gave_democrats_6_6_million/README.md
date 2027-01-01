@@ -1,6 +1,6 @@
 # Bill Gates's son studied "Right Wing Extremism" and gave Democrats $6.6 million
 
-![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 in October 2024 to the big PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went in 2025 and 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](CARD.png)
+![A block cut out of a government report. Rory Gates, Analyst: a PhD candidate who is finishing up a dissertation that analyzes the efficacy of psychological warfare and brainwashing with a focus on Right Wing Extremism in America since the Civil War. Beside it: $3,000,000 in October 2024 to the big PAC that worked to elect Kamala Harris, $6,622,700 for Democrats from January 2025 on, $7,000 for one Republican. Below, 17 bars show where $7,272,700 went from January 2025 to October 14, 2026, from $3,500,000 to HMP down to $7,000 to Thomas Massie.](CARD.png)
 
 **A second card, one point only:**
 
@@ -36,7 +36,7 @@ How the identity is put together: the giver's name and job match the commission'
 
 **October 2024.** $3,000,000 on October 18 to FF PAC ([gifts of 2023 and 2024](https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=gates%2C+rory&two_year_transaction_period=2024)). FF PAC [reported](https://www.fec.gov/data/committee/C00669259/?cycle=2024) $495,835,976 of spending for Kamala Harris.
 
-**2025 and 2026.** $7,272,700 in all ([the federal record](https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=gates%2C+rory&two_year_transaction_period=2026), file of December 20, 2026):
+**January 2025 to October 14, 2026.** $7,272,700 in all ([the federal record](https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=gates%2C+rory&two_year_transaction_period=2026), file of December 20, 2026):
 
 - $6,622,700 to Democrats and to groups that work for them. 68 Democratic candidates for Congress got $329,000 of it.
 - $615,000 to groups that aren't counted for a party.
@@ -68,7 +68,7 @@ HMP is the House Majority PAC. [Its home page](https://www.thehousemajoritypac.c
 
 > Fighting for a Democratic Majority in the House
 
-[It reported](https://www.fec.gov/data/committee/C00495028/?cycle=2026) $274,846,341 of spending against Republicans in the 2025-26 cycle. [Lone Star Rising PAC reported](https://www.fec.gov/data/committee/C00918268/?cycle=2026) $31,162,241 against Ken Paxton in Texas. Those sums come from all their givers.
+[It reported](https://www.fec.gov/data/committee/C00495028/?cycle=2026) $276,657,382 of spending against Republicans from September 1 to November 23, 2026 ([against each of them](tables/hmp_against_republicans.tsv)). [Lone Star Rising PAC reported](https://www.fec.gov/data/committee/C00918268/?cycle=2026) $31,162,241 against Ken Paxton in Texas. Those sums come from all their givers.
 
 [Everything that was counted, with the rule](tables/what_was_counted.tsv)
 
