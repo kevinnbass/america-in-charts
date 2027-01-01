@@ -1,0 +1,12 @@
+file_here	address	opened	sha256_of_the_official_file	what
+president_report_teens_at_work.tsv	https://www.govinfo.gov/content/pkg/ERP-2000/pdf/ERP-2000.pdf	2026-12-31	0750f7476ab49584fc54d634d6215f99875a4c14c58a92179ba39b48caf039f7	tables B-34 and B-37, 1950 to 1999
+president_report_teens_at_work.tsv	https://www.govinfo.gov/content/pkg/ERP-2013/pdf/ERP-2013.pdf	2026-12-31	bd85dbf15d6d589ef7f1d4a2177dd700c83146a2ab394880ff98fcb15837057b	table B-36, 1966 to 2012
+president_report_teens_at_work.tsv	https://www.govinfo.gov/content/pkg/ERP-2026/pdf/ERP-2026.pdf	2026-12-31	c658293fee8b2342b937bc6081d7832154fc3855438a7252f9322d788c5d2845	table B-26, both sexes 16 to 19, 1980 to 2025
+historical_statistics_boys_labor_force.tsv	https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chD.pdf	2026-12-31	5ffcbebfccfc28fcea7f7eb7f1d311b27267db89c2900af19b59992a34787e5c	series D 31, labor force and participation rate, read from the scan
+statistical_abstract_civilian_participation.tsv	https://www2.census.gov/library/publications/1982/compendia/statab/103ed/1982_83-04.pdf	2026-12-31	3967cdc5c5084619e974f9c8362029d5422e2bd451a206d3cef0a5fcad5e4438	table 626, read from the scan
+statistical_abstract_civilian_participation.tsv	https://www2.census.gov/library/publications/1991/compendia/statab/111ed/1991-04.pdf	2026-12-31	13cff63ba6b4b9adcf2bd0bcc47b363f3407a70aa8c32d880ca3457c0f652ce1	table 632, read from the scan
+statistical_abstract_civilian_participation.tsv	https://www2.census.gov/library/publications/1995/compendia/statab/115ed/tables/labor.pdf	2026-12-31	d3d96d79f0e9dd56f49eae9499958347f625ddd2c08325cdd68f2cc94548fb04	table 627
+digest_high_school_students_at_work.tsv	https://nces.ed.gov/programs/digest/d23/tables/dt23_503.10.asp	2026-12-31	8beab2e0ca7655cd5309f7f015796b2b61b008596f6617848f6cf2010723ed45	table 503.10, percent employed, male and female
+american_community_survey_2025_b14005.tsv	https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b14005.dat	2026-12-31	c750a17f89a96a1495291f86d73e1e57530d222d8cd76fa0c906d9b95ee1039e	table B14005, whole country
+monthly_survey_our_count.tsv	https://www2.census.gov/programs-surveys/cps/datasets/	2026-12-31	see sources/monthly_files.tsv	394 basic monthly files, January 1994 to November 2026
+october_survey_boys_by_school_our_count.tsv	https://www2.census.gov/programs-surveys/cps/datasets/	2026-12-31	see sources/monthly_files.tsv	the October files

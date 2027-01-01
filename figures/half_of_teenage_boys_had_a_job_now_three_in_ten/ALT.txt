@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American boys aged 16 to 19 who have a job, 1950 to 2026. It moves between 42 and 58 percent until 2001, stands at 52 percent in 1979, falls to 25 percent in 2011 and is 30 percent in 2026. Source: Census Bureau and Bureau of Labor Statistics.
+CARD_2.png: Bar chart of the share of boys aged 16 and 17 who had a job in July, 1994 to 2026. It is 48 percent in 1994, about 21 percent from 2010 to 2013 and 24 percent in 2026. Source: U.S. Census Bureau, Current Population Survey.

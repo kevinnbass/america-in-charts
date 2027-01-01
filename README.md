@@ -120,6 +120,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Half of teenage boys had a job. Now it's 3 in 10.
+
+![Share of boys aged 16 to 19 who have a job, 1950 to 2026: 52% in 1979, 30% in 2026](figures/half_of_teenage_boys_had_a_job_now_three_in_ten/CARD.png)
+
+In 1979, 51.7 percent of American boys aged 16 to 19 had a job, in January to November 2026 it was 29.8 percent. Every year from 1950, girls beside boys, every July since 1994 for ages 16 and 17, high school students since 1970. What speaks against a big reading: girls fell too (45 to 32 percent), the low was 2011 (24.6 percent), more boys stay in school than before 1994, a bigger survey gives 33 percent for 2025, 15 years before 1994 are estimates, and nothing here measures a cause.
+
+Folder: [figures/half_of_teenage_boys_had_a_job_now_three_in_ten/](figures/half_of_teenage_boys_had_a_job_now_three_in_ten/) · [LIMITS](figures/half_of_teenage_boys_had_a_job_now_three_in_ten/LIMITS.md)
+
 #### Half of young men saw a friend on an average day. Now it's 3 in 10
 
 ![Share of men aged 15 to 24 who spent time with a friend on an average day, 2003 to 2025: 49 percent at the start, 29 percent at the end](figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/CARD.png)
