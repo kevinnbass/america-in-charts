@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **The hotline didn't shut down.** The report is about a hired backup. The hotline had its own responders and, for outages and surges, a backup of its own that was still being built.
+- **No count of missed calls.** The report doesn't say how many calls the hired backup should have had. The 10 percent is a share of the calls that came by 988 and then 1 through the contractor, during the contract's hours. Calls that came in through a VA medical center or clinic aren't in it.
+- **"Probably" belongs to the two August calls.** A VA data director judged by their length. Who called and what became of them, the report doesn't say. Two calls don't have to be two people.
+- **No harm shown, and no proof of safety.** In a separate survey for the 2024 report, staff named 10 callers, and the available records showed no adverse outcomes. That survey wasn't about the backup.
+- **No crime and no intent.** The report speaks of weak oversight and late decisions. It doesn't accuse the contractor or an official of fraud.
+- **About.** $9.2, $11.2, $11.5, $11.9, $20.5 and $32.5 million are rounded in the report. Only $677,575 is exact. The invoices themselves aren't published.
+- **"Knew" means the officials in the report:** hotline officials and the official who approved the invoices about a month and a half after the new subcontract began, the contracting officer about three and a half months after. The report doesn't say that anybody higher up knew.
+- **"Satisfactory"** is the word for the contractor's performance in the evaluation of March 2, 2023. The contract also covered call routing and online chat. The report doesn't print the evaluation.
+- **"Renewed"** means that the department used its right to another year of the same contract. The new year began in May 2023, and the backup part was terminated on June 28.
+- **The settlement** was agreed for the backup part only. The report gives no day of payment.
+- **Nothing about today.** The report covers mid-July 2022 through June 2023. It doesn't say what backup the hotline has now.
+- **Open doesn't mean undone.** A recommendation stays open until the inspector general has sufficient evidence. The listing of January 1, 2027 doesn't show if the lawyers have been asked.
+- **Two dates differ a little.** The 2026 report lets the old subcontract end on July 15, 2022, the 2024 report on July 14.
+- **Names.** The contractor isn't named in the 2026 report, so it isn't named here.

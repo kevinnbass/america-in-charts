@@ -1,0 +1,34 @@
+key	report	printed_page	day	what	exact_words
+award	review	1	2019-04	contract awarded	In April 2019, VA awarded a $32.5 million firm-fixed-price contract to provide VCL call responder backup services, manage call routing, and manage and maintain the online chat infrastructure to replace an expiring contract.
+backup_share	review	1-2			The call responder portion of the backup [next page] services represented about $20.5 million (63 percent) of the total contract value.
+checklist	review	6			When the contract was awarded in April 2019, the contracting officer, COR, and information security officer erroneously determined that an authority to operate was not required to safeguard VA sensitive data.
+own_backup	review	2	2022-05	the hotline's own backup, first stage	By May 2022, the internal backup system was minimally operational with additional components to be subsequently added;
+start	review	2	2022-07-15	new subcontractor starts	The contractor engaged a new subcontractor to begin on July 15, 2022, the day before VCL officials adopted the new "988 press 1" hotline number
+duty	review	2			The contract required backup responders to answer 10 percent of calls that flow through the contractor when callers press 1; this was to maintain proficiency among backup responders,
+hours	review	2-3			which was initially 12 hours a day, seven days a week; starting September 8, 2022 (during option year 3), operational time was increased to 24 hours a day, [next page] seven days a week.
+duty_all	review	3			According to the contract, backup responders were also required to handle all calls when the VCL system went down for various reasons such as natural disasters
+paid	review	6			From mid-July 2022 through June 2023, VA paid about $11.2 million for call responder backup services the contractor did not provide.
+notes	review	8	2022-11-02	meeting of hotline and contracting officials	According to the meeting notes, the contractor could not provide backup responder services without an authority to operate.
+staff	review	9			The plan stated that 50 staff would be on board by October 2022, about 2.5 months after the new subcontract began, and the backup center would be fully staffed at 92 call responders by the following month.
+staff_late	review	9			the contractor did not reach 50 staff until eight months after the planned date and did not achieve full staffing levels before the call responder backup services were terminated in June 2023.
+had_to_be_paid	review	9	2022-11-02	the same meeting	The contracting officer told the meeting attendees that the contractor must be given a chance to become compliant and had to be paid.
+ten_november	review	10	2022-11-10	second meeting	According to the meeting notes, the contractor would not be able to receive calls for at least nine to 18 months while pursuing security certifications and exploring alternative solutions.
+told_not_to	review	10			"at one point, someone from VCL told [the contractor], without any official CO [contracting officer] authorization, to not take calls and I don't know who, why or when."
+calls_old	review	10			Based on the data, four calls were directed to the backup center on July 9, 2022, before the new subcontractor started.
+calls_new	review	10	2022-08	two calls sent to the new backup	Two calls were sent to the backup center in August 2022; according to the VCL data and workforce management division director, the two August calls were probably not answered based on the length of each call.
+calls_none	review	10			The data shows, with the exception of the two calls in August, that the contractor did not transfer calls to the call responder backup center from mid-July 2022 through June 2023.
+own_unfinished	review	10	2023-03-01	e-mail of a hotline analyst to the hotline's director	The email also indicated that the internal backup system was not fully developed and implemented.
+satisfactory	review	10	2023-03-02	evaluation for the next contract year	The next day, the COR issued an exercise option year memorandum to the contracting officer with an evaluation that indicated satisfactory contractor performance.
+renewed	review	11	2023-04-05	contract continued	The contracting officer issued the modification to continue the contract on April 5, 2023, meeting the 30-day notice requirement to exercise an option.
+april	review	11			As of the end of that month, VA had paid about $9.2 million for call responder backup services that were not received.
+monthly	review	11			Thus, the COR approved monthly invoices for payments for call responder backup services that were not provided.
+fixed_price	review	11			The COR told the OIG team that invoices were approved for payment based on the contracting officer's advice that payments were justified under the type of contract (firm-fixed-price) and because the contractor was making progress during the implementation phase and working toward an approval for an authority to operate.
+ended	review	11	2023-06-28	backup part ended	The contracting officer issued the termination memorandum on June 28, 2023.
+settlement	review	11			VA and the contractor agreed VA would pay $677,575 in settlement costs for the partial contract termination of the call responder backup services part of the contract.
+total	review	11			Including these settlement costs, VA paid about $11.9 million for services that were not received; however, the OIG team excluded settlement costs from the questioned amounts.
+bills	review	15			The team assessed a universe of 13 invoices for Veterans Crisis Line (VCL) call responder backup services totaling about $11.5 million, dated from July 2022 through June 2023;
+questioned	review	17			Of the $11,200,000 in questioned costs, $0 were unsupported costs.
+answer_money	review	19	2026-07-30	the department's answer	The Office of Acquisition, Logistics, and Construction (OALC) will confer with the Office of General Counsel to determine if VA should assert a claim to recoup those funds.
+answer_system	review	19	2026-07-30	the department's answer	Based on the review conducted, VA does not believe this issue reflects a systemic breakdown in enterprise acquisition or security governance processes.
+own_success	inspection	10			According to a VCL leader, the internal backup option was successful, and the current plan is to continue using this existing resource.
+more_calls	inspection	9			The volume of calls reported when 988 press 1 initiated in July through December 2022 was compared to the prior year interval from July through December 2021. Call volume increased by 12.5 percent.

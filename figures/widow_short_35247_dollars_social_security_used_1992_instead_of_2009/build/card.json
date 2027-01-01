@@ -1,0 +1,12 @@
+{
+ "title": "Social Security used the wrong year, and *a widow paid for it*",
+ "number": {"big": "$35,247", "line": "missing from her benefits by January 2025, after eight years"},
+ "passage": [
+  {"label": "What the auditors found",
+   "text": "When the SSA employee processed the widow's claim, they ==incorrectly used 1992, the year the wage earner died==, to calculate the PIA. The employee ==should have used 2009==, the year the widow was first eligible for widow's benefits, for the eligibility year."}
+ ],
+ "foot": [
+  "One case, from a random sample of 70 in which 11 were underpaid this way. PIA is the base amount of a benefit.",
+  "Source: Social Security's inspector general, report 032409, March 31, 2026, page 3. Set in our type. The yellow is ours."
+ ]
+}

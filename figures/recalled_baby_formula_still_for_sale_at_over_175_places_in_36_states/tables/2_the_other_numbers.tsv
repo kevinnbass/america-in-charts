@@ -1,0 +1,16 @@
+what	value	sentence	source
+Checks at stores after the formula recall, over	4,000	checks	https://www.fda.gov/food/recalls-outbreaks-emergencies/fda-calls-food-industry-leaders-strengthen-recall-compliance-and-ensure-recall-effectiveness
+Places where the recalled formula was still for sale, over	175	checks	https://www.fda.gov/food/recalls-outbreaks-emergencies/fda-calls-food-industry-leaders-strengthen-recall-compliance-and-ensure-recall-effectiveness
+States with such places	36	checks	https://www.fda.gov/food/recalls-outbreaks-emergencies/fda-calls-food-industry-leaders-strengthen-recall-compliance-and-ensure-recall-effectiveness
+Days from the full recall to the sale sign at a Target in Arkansas	9	target_sale	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/target-corporation-720399-12122025
+Discount on that sign, dollars	2.00	target_sale	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/target-corporation-720399-12122025
+Days from the full recall to the sale of a can at a Target in New Hampshire, as an FDA investigator was told	5	target_sold	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/target-corporation-720399-12122025
+Days from the block on the cans to the day the investigator was told	9	target_sold	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/target-corporation-720399-12122025
+Babies ill in the outbreak	48	cases	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+Confirmed cases	28	cases	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+Probable cases	20	cases	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+Babies in hospital	48	cases	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+Deaths	0	cases	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+ByHeart's share of baby formula sold in the United States, percent, about	1	one_percent	https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025
+Days from the notice to Dollar Tree to the last day pouches were found there	51	dt_last	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024
+Days from that notice to the first check by Dollar Tree's outside auditor	45	dt_auditor	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024

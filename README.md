@@ -506,6 +506,54 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### The VA paid about $11.2 million for suicide hotline backup that the contractor did not provide
+
+![Page 6 of the report: "From mid-July 2022 through June 2023, VA paid about $11.2 million for call responder backup services the contractor did not provide." Two calls were sent to that backup](figures/veterans_crisis_line_backup_11_2_million_paid_2_calls_sent/CARD.png)
+
+From mid-July 2022 through June 2023 the Department of Veterans Affairs paid about $11.2 million for Veterans Crisis Line backup responders that its contractor did not provide, two calls were sent to that backup in those months, and ending it added a settlement of $677,575, by its inspector general's report of September 1, 2026. What speaks against a big reading: the hotline had its own staff and an unfinished backup of its own, no harmed caller is tied to the gap, the department calls it an error on a checklist, and it is one part of one contract that ended in June 2023.
+
+Folder: [figures/veterans_crisis_line_backup_11_2_million_paid_2_calls_sent/](figures/veterans_crisis_line_backup_11_2_million_paid_2_calls_sent/) · [LIMITS](figures/veterans_crisis_line_backup_11_2_million_paid_2_calls_sent/LIMITS.md)
+
+#### IRS stimulus payments of January 2025: 300,843 of 1.2 million went to taxpayers who weren't eligible, $447.8 million
+
+![Stimulus payments sent in error in January 2025, by reason: $317.1 million to nonresident aliens, $117.1 million to people who already had their 2021 stimulus, $7.5 million, $5.1 million and $1.1 million to three smaller groups](figures/irs_stimulus_january_2025_300843_payments_447_8_million_dollars_sent_in_error/CARD.png)
+
+In January 2025 the IRS sent 1.2 million automatic payments of 2021 stimulus money, and 300,843 of them, $447.8 million, went to taxpayers who weren't eligible: 225,028 nonresident aliens ($317.1 million), 68,071 who had already been paid ($117.1 million) and three smaller groups. What speaks against a big reading: it was one batch and an administrative error, three of four payments weren't counted as errors, nonresident alien is a tax class and not an immigration status, and $42.2 million had been recovered by May 2025, the last count there is.
+
+Folder: [figures/irs_stimulus_january_2025_300843_payments_447_8_million_dollars_sent_in_error/](figures/irs_stimulus_january_2025_300843_payments_447_8_million_dollars_sent_in_error/) · [LIMITS](figures/irs_stimulus_january_2025_300843_payments_447_8_million_dollars_sent_in_error/LIMITS.md)
+
+#### New York State bought 247,343 medical items for COVID. Three went out during the emergency
+
+![247,343 dots, one for each medical item that New York State bought for COVID-19, and three dots for the items sent out during the emergency](figures/new_york_bought_247343_medical_items_3_went_out_in_the_emergency/CARD.png)
+
+As of November 2020, New York State had bought 247,343 pieces of medical equipment for COVID-19 for $452.8 million, and by the Health Department's records three of them were sent out during the emergency, while 321 went out from the stock owned before COVID. What speaks against a big reading: it is an emergency reserve bought when nobody knew how bad it would get, an oxygen meter counts as much as a ventilator, the three are what the records show, and the last count of the warehouses is of 2024.
+
+Folder: [figures/new_york_bought_247343_medical_items_3_went_out_in_the_emergency/](figures/new_york_bought_247343_medical_items_3_went_out_in_the_emergency/) · [LIMITS](figures/new_york_bought_247343_medical_items_3_went_out_in_the_emergency/LIMITS.md)
+
+#### Nursing homes that looked safest left out 62% of serious falls
+
+![Share of serious falls missing from the nursing homes' own reports, by the fall rate on Medicare's website: 62% in homes with a rate of 0 to 2 percent, 45%, 36%, and 29% in homes with 5 percent or more](figures/nursing_homes_that_looked_safest_left_out_62_percent_of_serious_falls/CARD.png)
+
+From July 2022 to June 2023, American nursing homes left 18,369 of 42,236 falls with a major injury and a hospital stay (43%) out of their own reports to Medicare, 62% in the homes with the lowest fall rates on Medicare's website and 29% in the homes with the highest. What speaks against a big reading: the report doesn't say why they were left out, the gap is twice as large in short stays (54%) as in the long stays (27%) that the public rate covers, a home that leaves out falls gets a lower rate by that alone, and the cases about schizophrenia diagnoses come from 40 hand-picked inspections of 2018 to 2021.
+
+Folder: [figures/nursing_homes_that_looked_safest_left_out_62_percent_of_serious_falls/](figures/nursing_homes_that_looked_safest_left_out_62_percent_of_serious_falls/) · [LIMITS](figures/nursing_homes_that_looked_safest_left_out_62_percent_of_serious_falls/LIMITS.md)
+
+#### A widow was short $35,247 because Social Security used 1992 instead of 2009
+
+![Social Security used the wrong year, and a widow paid for it: $35,247, with the auditors' passage and the two years marked yellow](figures/widow_short_35247_dollars_social_security_used_1992_instead_of_2009/CARD.png)
+
+A Social Security employee used 1992 instead of 2009 to work out a widow's benefit in December 2016, and by January 2025 she was short $35,247; auditors had warned about this kind of mistake in April 2016, and in January 2026 there was still no alert. What speaks against a big reading: it is one case, 59 of the 70 in that sample weren't underpaid this way, mistakes in other samples went in both directions, and Social Security agreed to the auditors' recommendations.
+
+Folder: [figures/widow_short_35247_dollars_social_security_used_1992_instead_of_2009/](figures/widow_short_35247_dollars_social_security_used_1992_instead_of_2009/) · [LIMITS](figures/widow_short_35247_dollars_social_security_used_1992_instead_of_2009/LIMITS.md)
+
+#### Recalled baby formula was still for sale at over 175 places in 36 states
+
+![The FDA's sentence on the sale sign at a Target in Arkansas with the key words marked, under the number 9 days](figures/recalled_baby_formula_still_for_sale_at_over_175_places_in_36_states/CARD.png)
+
+After all ByHeart baby formula was recalled on November 11, 2025, the FDA and the states found it still for sale at over 175 places in 36 states, nine days later even under a "Sale!" sign at a Target in Arkansas, and in 2023 recalled fruit pouches were still on Dollar Tree shelves 51 days after the notice. What speaks against a big reading: it took over 4,000 checks, the days are for whole chains and not for one store, the FDA ties no baby's illness to formula left on a shelf, and these are the FDA's findings, not a court's.
+
+Folder: [figures/recalled_baby_formula_still_for_sale_at_over_175_places_in_36_states/](figures/recalled_baby_formula_still_for_sale_at_over_175_places_in_36_states/) · [LIMITS](figures/recalled_baby_formula_still_for_sale_at_over_175_places_in_36_states/LIMITS.md)
+
 #### The big box beat the department store, 84% to 5%
 
 ![Share of sales at U.S. general merchandise stores, every full year 1992 to 2025: department stores 72% to 5%, warehouse clubs and supercenters 16% to 84%, crossing in 2003](figures/department_stores_72_percent_of_general_store_sales_in_1992_5_percent_in_2025/CARD.png)

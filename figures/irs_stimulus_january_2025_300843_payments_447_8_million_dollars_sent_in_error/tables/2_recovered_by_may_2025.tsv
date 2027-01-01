@@ -1,0 +1,4 @@
+group	payments_sent_in_error	dollars_sent_in_error	payments_recovered	payments_not_recovered	percent_of_payments_recovered
+All errors	300843	447779609	28798	272045	9.6
+Nonresident aliens (by subtraction)	225028	317088834	24219	200809	10.8
+The four other groups	75815	130690775	4579	71236	6.0

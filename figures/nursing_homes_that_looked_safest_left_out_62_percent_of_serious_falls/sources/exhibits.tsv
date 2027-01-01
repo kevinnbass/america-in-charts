@@ -1,0 +1,23 @@
+kind_of_group	group	falls	left_out_percent	printed_page
+public_fall_rate	0 to 2 percent (lowest)		62	10
+public_fall_rate	2 to 3.5 percent		45	10
+public_fall_rate	3.5 to 5 percent		36	10
+public_fall_rate	5 percent or more (highest)		29	10
+overall_stars	1 star (lowest)	10255	43	18
+overall_stars	2 stars	8728	43	18
+overall_stars	3 stars	8798	43	18
+overall_stars	4 stars	7233	44	18
+overall_stars	5 stars (highest)	6696	45	18
+ownership	For-profit	31123	45	18
+ownership	Nonprofit	8726	39	18
+ownership	Government	2033	33	18
+chain	Part of a chain	27988	45	18
+chain	Independent	14248	41	18
+beds	90 or fewer	11197	42	18
+beds	91 to 130	15725	44	18
+beds	131 to 160	5919	44	18
+beds	161 or more	9174	45	18
+place	Rural	10483	31	18
+place	Not rural	31532	48	18
+length_of_stay	Short stay (0 to 100 days)		54	19
+length_of_stay	Long stay (101 days or more)		27	19

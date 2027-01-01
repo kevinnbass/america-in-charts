@@ -1,0 +1,13 @@
+table	page	row	items
+1	13	Pre-COVID-19 inventory	4841
+1	13	Purchases during COVID-19	247343
+1	13	Donated by others or received from the federal government	51
+1	13	Inventory DOH must track (including forward-deployed DME)	252235
+2	16	DOH-owned DME (pre-COVID-19)	4841
+2	16	DME forward deployed pre-COVID-19	-1046
+2	16	Pre-COVID-19 DME forward deployed during COVID-19	-321
+2	16	Purchases and donations	247394
+2	16	COVID-19 acquired DME forward deployed during COVID-19	-3
+2	16	Total DOH-owned DME	252235
+2	16	Total forward-deployed DME	-1370
+2	16	Total DME available for use	250865

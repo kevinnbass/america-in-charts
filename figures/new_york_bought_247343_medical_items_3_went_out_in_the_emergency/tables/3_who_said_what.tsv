@@ -1,0 +1,29 @@
+key	paper	page	exact_words
+bought_and_cost	audit	2	we determined it incurred costs of $452.8 million to procure 247,343 items of DME and received 51 items donated by others or received from the federal government, for a total of 247,394 items procured during the onset of COVID-19 (as of November 2020)
+three	audit	2	only 324 items were distributed during the public health emergency, and only three from the 247,343 DME purchased during COVID-19
+in_boxes	audit	2	This leaves a significant amount of DME purchased during the pandemic (247,340 items) still unused in boxes at warehouses, for which the State continues to incur contracted warehouse management costs.
+what_it_is	audit	7	durable medical equipment (DME), which encompasses repeat-use devices and equipment
+kinds	audit	8	Purchases included pulse oximeters, oxygen tanks, infusion pumps, oxygen concentrators, BiPAP/CPAP machines, ventilators, and X-ray machines.
+still_the_states	audit	8	When OHEP “forward deploys” DME to a hospital or medical facility, DOH retains ownership and may recall the equipment if necessary.
+order_202	audit	7	On March 7, 2020, the former Executive issued Executive Order 202, Declaring a Disaster Emergency in the State of New York.
+who_decided	audit	12	According to DOH officials, the former Executive Chamber ultimately dictated the DME and quantities to be procured early in the pandemic.
+who_projected	audit	12	OGS officials stated McKinsey was responsible for projecting the quantity of DME the State would need to respond to COVID-19.
+not_approved	audit	12-13	DOH officials stated DOH did not approve the type of DME or the quantities procured.
+no_tracing	audit	13	DOH officials stated that they cannot trace a voucher to a specific item of equipment or the inverse
+no_proof	audit	14	we found DOH could not provide proof of delivery for four transactions for 140 pieces of DME totaling $312,644
+old_and_new	audit	15-16	According to DOH records, of the 324 forward-deployed DME items, 321 came from the pre-COVID-19 DME stock and three from the 247,394 DME acquired during COVID-19.
+keep	audit	15	the Steering Committee identified 51,140 DME items to be retained, leaving a surplus of 198,430 DME in State warehouses without a strategic plan for utilization
+survey	audit	16	DOH surveyed 829 medical facilities and received 546 responses. The responses indicated interest in 24,585 items of DME.
+four	audit	16	In August 2023 and February 2024, DOH sent Letters of Agreement and forward deployed four corresponding items of DME to two facilities that responded to the survey.
+contractor	audit	16	The ongoing DHSES contract with LifeScience Logistics to manage the DHSES warehouses’ storing of PPE and DME runs from November 2020 to November 2025.
+state_law	audit	17	stating State Finance Law Section 167 prevents surplus DME from being given to facilities
+oximeters	audit	17-18	we could not locate 12 pulse oximeters that should have been at the Brentwood warehouse. DOH officials said that it is possible that they were put into use at some point and not recorded.
+upkeep	audit	20	at least 4,036 of the 4,468 DME items recommended to receive preventive maintenance (90%) are past due as of December 2024
+pressure	audit	12	those involved in procuring DME were most likely under a great deal of pressure to secure medical equipment for the people of New York
+samples	audit	22	we cannot project the results to the respective populations, even for the samples
+reliable	audit	22	we determined that the data from both these systems were sufficiently reliable for the purposes of this report
+confidence	health_department	2	DOH has confidence in its utilization of surplus DME.
+ascertain_need	health_department	2	The Medical Emergency Response Cache (MERC) Medical Workgroup has identified several entities that could benefit from this surplus DME, and the group is currently working to ascertain need while ensuring compliance with State Finance Law and OGS rules.
+not_involved	health_department	2	DOH was not involved in decisions to order supplies and Durable Medical Equipment (DME) during the onset of the COVID-19 pandemic.
+upkeep_plan	health_department	3	The Request for Proposal (RFP) is currently going through the approval process and will be released to vendors when complete.
+workgroup	general_services	2	The workgroup had its first meeting on August 18, 2025.

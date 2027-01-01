@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **Single cases.** The widow, the woman with the penalty, the child, the unrecorded request and the closed file are examples printed by the auditors. They are not averages.
+- **The widow.** The auditors couldn't tell why the employee used the wrong year. Social Security agreed to act on her case; whether she has been paid since isn't in the report. It calls the man who died the "wage earner"; we say husband.
+- **The widows' sample.** 70 were drawn from 54,843 who had no special calculation on record. It is not a sample of all widows. The auditors estimate 8,618 underpaid by about $50.4 million, with a wide range: $13.6 million to $87.2 million.
+- **The warning of 2016.** The 25,309 and the $224 million are the estimates of an earlier audit, as the report of 2026 repeats them. Social Security was asked to determine whether it should develop an alert, and agreed. Another system does alert employees in one situation: a widow or widower who has the worker's child in their care (032409, page 4).
+- **The correction.** The report was corrected on December 21, 2026. The corrected number belongs to another group of widows, those who might have waited with their own pension. It isn't used here.
+- **The Medicare penalty.** The woman had gaps in her coverage, less than a year in all. The sample holds people who signed up in the general enrollment periods of 2023 and 2024 and were charged a penalty, not everybody on Medicare. 14 of the 23 mistakes had to do with job coverage.
+- **The letters.** All 200 gave the total premium. None gave details of the penalty. Social Security's rules don't demand such words for those who first turned Part B down.
+- **The child.** 46 of 150 cases were wrong, but that counts too much and too little together, and 26 children lost nothing by a wrong date because, for example, the family already had the maximum.
+- **The unrecorded request.** The report doesn't say that the debt of $2,034 was wrong, or what became of the request. In the same sample, 17 requests waited 6 to 31 months for a decision, and collection waited with them.
+- **Debts.** The sample leaves out debts of $1,000 or less, debts on which collection was ended and debts closed by a direct payment. Most of the wrong sums were in the people's favor.
+- **The closed file.** SSI sums still open in September 2024 are the ones that weren't settled. They say nothing about how long a usual SSI payment takes. Estimates for all open sums: about 1.1 million sums, $291 million, living and dead together.
+- **The people who had died.** 24 of the 80 sums should have been paid to them before they died; 47 could no longer be paid to anybody.
+- **The wrong person.** The report gives neither the sum nor the date, only that the debt was set in the budget year 2023. Social Security had to correct it.
+- **No speed contest.** No report here compares how fast Social Security takes with how fast it pays, and the samples can't be added up.
+- **Both parties.** The cases run from 2016 to 2025, under three presidents. The reports name no political cause.
+- **Who wrote it.** The inspector general is part of the agency and independent in its audits. Social Security agreed to its recommendations in all six reports.

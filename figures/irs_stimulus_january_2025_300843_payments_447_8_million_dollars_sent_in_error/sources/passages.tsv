@@ -1,0 +1,20 @@
+key	source	page	kind	exact_words
+batch	audit	2	text	In January 2025, the IRS issued 1.2 million payments totaling $2.4 billion to individual taxpayers who the IRS determined were eligible for the RRC.
+errors	audit	2	text	However, we identified that 300,843 of these payments (25 percent of all payments) totaling $447.8 million were issued to ineligible taxpayers.
+recovered	audit	2	text	As of May 2025, the IRS recovered 28,798 of the 300,843 erroneous payments. The recovered payments total $42.2 million.
+exact	audit	6	text	Our analysis identified 300,843 payments totaling $447,779,609 that were issued to ineligible taxpayers
+others	audit	6	text	These 75,815 payments totaled $130,690,775.
+others_back	audit	6	text	We determined that 4,579 of the 75,815 RRC payments totaling $8,196,647 were recovered by the IRS.
+order	audit	1	text	The Department of the Treasury directed the IRS to issue payments to eligible taxpayers who did not claim the RRC.
+knew	audit	2	text	Taxpayer Services management stated that they identified nonresident aliens as ineligible in the criteria. However, Taxpayer Services management learned after the payments were issued that they had not excluded nonresident aliens from the payments.
+how_back	audit	3	text	As of May 2025, our analysis determined that nearly 29,000 of the erroneous payments had already been recovered by other processes or controls, e.g., voluntary repayment, cancelled checks, undeliverable mail, etc.
+open	audit	3	text	The IRS will use erroneous refund procedures to recover the remaining 272,045 erroneous RRC payments.
+two_years	audit	3	text	Generally, the IRS has two years from the date of the erroneous refund check or direct deposit to recover an erroneous refund.
+no_levy	audit	3	text	However, the IRS cannot use collection procedures such as filing a Notice of Federal Tax Lien or issuance of a levy to recover these payments because the erroneous payment is the result of an IRS administrative error.
+letters	audit	3	text	As of June 2025, the IRS issued 42,033 letters 510C to taxpayers who received an erroneous RRC payment.
+class	audit	11	table	For federal tax purposes, a nonresident alien is an individual who (1) does not possess a permanent resident card, known as a green card, or (2) has not established a substantial presence in the U.S., e.g., foreign athlete or entertainer performing or competing in the U.S., foreign student in the U.S. on scholarship, employee of a foreign government or international organization, etc.
+reply_form	audit	8	scan	When eligible accounts were identified, an oversight in interpreting the eligibility requirements resulted in filers of Form 1040-NR, U.S. Nonresident Alien Income Tax Return, being included in the adjustments file that generated the refund transactions.
+reply_week	audit	8	scan	Additionally, one week of tax year 2021 data had not been loaded to the archives that were used by our research staff to identify eligible taxpayers and calculate the credit due.
+reply_end	audit	10	scan	We will continue to monitor accounts and will close this action upon issuance of Form 1099-C, Cancellation of Debt, to taxpayers who do not repay the debt by the expiration of the recovery period.
+plan	release		text	No action is needed for eligible taxpayers to receive these payments, which will go out automatically in December and should arrive in most cases by late January 2025.
+maximum	release		text	The payments vary depending on several factors, but the maximum payment is $1,400 per individual.

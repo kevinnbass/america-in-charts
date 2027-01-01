@@ -1,0 +1,26 @@
+source	printed_page	passage_word_for_word
+falls	6	nursing homes failed to report 18,369 (43 percent) of the 42,236 falls resulting in a major injury and hospitalization that we identified among Medicare-enrolled nursing home residents, as required in MDS assessments
+falls	4	we did not determine why nursing homes did not report falls
+falls	9	Nursing homes with the lowest fall rates on Care Compare were the least likely to report falls that occurred
+falls	9	This suggests that those nursing homes' low fall rates on Care Compare are driven by a failure to report falls rather than an actual low incidence of falls.
+falls	9	We cannot determine what the rates for falls with major injury on Care Compare would have been if all falls we identified in the Medicare claims were reported as required.
+falls	10	We identified one nursing home that had 13 falls with major injury and hospitalization but only reported 3 of these falls.
+falls	10	The percentage of this nursing home's long-stay residents experiencing a fall with major injury published on the CMS Care Compare website was 1.3 percent. This is much lower than the national average (3.4 percent).
+falls	10	This is a large (more than 200 beds), nonprofit nursing home located in New York with a 5-star overall rating.
+diagnoses	3	We recognize it as a bad practice. It's just what we all know: schizophrenia will fix the Quality Measures.
+diagnoses	3	the nursing home's reported percentage for the antipsychotic quality measure dropping from more than 80 percent to 5 percent. The decrease corresponded with the nursing home systematically adding schizophrenia diagnoses to residents' records, thereby masking the true rate of antipsychotic use.
+diagnoses	5	referred to as a "schizophrenia umbrella." This included more than 200 different medical conditions as varied as alcoholism, epilepsy, coma, anxiety disorders, and attention deficit disorder.
+diagnoses	8	No one told me he has schizoaffective disorder.
+diagnoses	15	This report is based on a purposive sample of surveys. Therefore, we do not determine the extent of inappropriate schizophrenia diagnoses by all nursing homes.
+diagnoses	17	As always, when a survey identifies non-compliance, the deficiencies are immediately addressed, and thus CMS has already addressed the specific instances OIG highlighted in the report.
+diagnoses	18	Therefore, CMS began conducting these audits routinely in early 2023
+drugs	1	These patients face an increased risk of death when treated with these drugs.
+drugs	4	Medication is fastest and easiest.
+drugs	5	Another resident did not like being sprayed by the shower nozzle while being bathed and was much calmer when staff used a cup to pour water on her. This woman was given antipsychotic drugs to manage behaviors, some prompted by shower spraying. The effective and simple non-drug solution of using a cup was not included in the woman's care plan.
+drugs	25	Between 2011 and the fourth quarter of 2024, the national prevalence of antipsychotic medication use among residents residing in a nursing home for 101 or more days was reduced by 38.4 percent.
+guide	1	Effective with the January 2026 refresh, CMS will replace the existing long-stay antipsychotic medication quality measure with a respecified measure that incorporates Medicare and Medicaid claims data and Medicare Advantage encounter data to supplement MDS data.
+guide	23	CMS conducts audits of schizophrenia coding in the MDS.
+manual	37	The Percent of Residents Experiencing One or More Falls with Major Injury (Long-Stay) measure will be publicly reported October 2027.
+manual	39	The legacy FMI measure specifications are used in the Five-Star Quality Rating System.
+test	11	results in an increase in the rate of FMI events at the provider level, from 3.67%
+label	3	Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death.

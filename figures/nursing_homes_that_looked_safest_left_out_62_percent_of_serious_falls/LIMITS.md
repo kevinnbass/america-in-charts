@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **What counts as a serious fall here.** A fall with a broken bone, a dislocated joint, a closed head injury with altered consciousness or bleeding under the skull's lining, and a hospital admission in Medicare's records. Falls without a hospital stay weren't checked.
+- **Medicare patients only.** Traditional Medicare and Medicare Advantage. The hospital records of Medicare Advantage are often less complete, so the count can be too low.
+- **What "left out" means.** The report that the home sent in when the resident left for the hospital showed no fall with a major injury since the report before. A fall entered with too light an injury counts as left out, too.
+- **The report doesn't say why.** The inspector general didn't examine the reasons. Nothing here shows that anybody meant to deceive, or what a family was told in person.
+- **Hospitals' records did show these falls.** They weren't unknown. They were missing from the nursing homes' reports.
+- **It is not 43% of all falls,** and the 43% can't be used to correct a home's fall rate. The rate on the website is for stays of more than 100 days, with all payers and with injuries that needed no hospital stay. The inspector general says that it can't tell what the rates would have been.
+- **The four groups of the first card** are by the long-stay fall rate. Homes without one aren't in it. How many falls each of the four groups had isn't printed.
+- **The years.** The falls are from July 2022 to June 2023, the stars and the homes' features from November 2023. Nothing here says how a home reports or is rated today.
+- **The stars.** 526 of the 42,236 falls are in no star group. The difference between one star and five stars is two points.
+- **The New York home.** Its 13 falls can include short stays, and its 1.3 percent is for long stays only.
+- **The 40 inspections** were picked for how recent they were, for their kind and for what they found, out of 78 on dementia care and schizophrenia. The inspector general didn't check the inspectors' files a second time.
+- **From more than 80 percent to 5 percent** is the home's reported number. How many residents really got the drugs afterward isn't given.
+- **The director of nursing** who said that schizophrenia will "fix" the numbers: the report doesn't say if it was at the same home.
+- **Company officials and the "umbrella":** that is what staff at two homes told the inspectors.
+- **Drugs and falls.** No report here ties these drugs to these falls or to any death.
+- **A wider count points the same way, but measures more.** In a test for Medicare with data of fiscal year 2024, the average home's fall rate was 3.67% by the homes' reports alone and 9.36% with billing records. That test also takes in emergency room visits, so the difference isn't all falls that homes left out.

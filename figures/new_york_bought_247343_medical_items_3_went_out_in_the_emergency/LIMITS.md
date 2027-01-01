@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not "never used" of every single item.** Three is the number that the Health Department's tracking system shows as sent out during the public health emergency. The audit gives neither the kinds of these three items nor the day or the place they went to.
+- **Not "only three ever left".** Four items went to two facilities in August 2023 and February 2024. The audit doesn't say if these four came from the new purchases.
+- **No number of patients.** Nothing here says that a patient went without a machine, or that a hospital asked in the emergency and got none.
+- **No finding of waste, crime or motive.** The audit speaks of missing controls, missing papers and unused stock.
+- **Who decided** rests on what officials of the Health Department and the purchasing office told the auditors. The audit names no person who signed the orders.
+- **247,343 and 247,394.** The first is what was bought. The second also has 51 items that were donated or came from the federal government. The audit's table 2 puts both together; that the three are from the purchases stands on pages 2 and 11.
+- **247,391 and 247,340.** Page 16 of the audit speaks of 247,391 items "purchased". That is 247,394 less three, so it has the 51 others in it. Purchases alone less three are 247,340.
+- **The stocks don't fit to the last item.** Table 2 leaves 250,865 items available. The warehouses held 249,570, counted in March and June 2024. The audit doesn't explain the difference of 1,295.
+- **The cost** is worked out by the auditors from paid bills and card charges. The average of about $1,831 mixes cheap and expensive things and is the price of nothing.
+- **Delivery.** For 140 items worth $312,644, on four card charges, the department had no proof of delivery. That doesn't show that they never came. A paid bill couldn't be traced to a single item.
+- **Samples.** Nine of 80 purchases and 4,728 of 249,570 items were chosen by judgment. The Health Department objects that such samples can't stand for the whole, and the auditors say so themselves. The 247,343 and the three don't come from these samples.
+- **Overdue upkeep doesn't mean broken.** 4,036 of the 4,468 items recommended for scheduled upkeep were past due in December 2024. In October 2025 the department wrote that a new request for bids was "currently going through the approval process".
+- **Storage cost.** The audit says that the state keeps paying a contractor to manage warehouses. It gives no amount, and the contract covers masks and other protective goods, too.
+- **Dates.** "As of November 2020" is the audit's date for the purchases. The state's inventory lists are from January and March 2024.

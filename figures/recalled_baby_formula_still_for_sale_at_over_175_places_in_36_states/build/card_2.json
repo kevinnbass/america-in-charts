@@ -1,0 +1,17 @@
+{
+ "title": "Recalled baby food was *still on the shelf* at five big chains",
+ "sub": "Days from the written notice of the full recall to the last day officials found it there",
+ "bars": {
+  "rows": [
+   {"name": "Dollar Tree, 2023", "value": 51, "label": "51 days"},
+   {"name": "Walmart, 2025", "value": 15, "label": "15 days", "red": true},
+   {"name": "Target, 2025", "value": 9, "label": "9 days", "red": true},
+   {"name": "Kroger, 2025", "value": 8, "label": "8 days", "red": true},
+   {"name": "Albertsons, 2025", "value": 8, "label": "8 days", "red": true}
+  ]
+ },
+ "foot": [
+  "Red: ByHeart baby formula. Gray: WanaBana apple cinnamon pouches, recalled because of lead. Days are counted for the chain, not for one store.",
+  "Our count of days from the FDA's warning letters of June 11, 2024 (Dollar Tree) and December 12, 2025."
+ ]
+}

@@ -1,0 +1,7 @@
+row	description_in_the_audit	short_name	taxpayers	payments_million_dollars	page
+1	Nonresident aliens, i.e., filed Form 1040-NR, U.S. Nonresident Alien Income Tax Return.	Nonresident aliens	225,028	317.1	2
+2	Taxpayers who already received the EIP or RRC for Tax Year 2021.	Already had their 2021 stimulus	68,071	117.1	2
+3	ITIN holders who did not claim a dependent with a valid SSN for Tax Year 2021.	ITIN holders without a qualifying dependent	4,880	7.5	2
+4	U.S. Territory residents.	U.S. territory residents	2,350	5.1	2
+5	Taxpayers whose adjusted gross income exceeded the income levels for Tax Year 2021.	Income above the limit	514	1.1	2
+6	Total	All errors	300,843	447.8	2

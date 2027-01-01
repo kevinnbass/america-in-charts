@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No immigration status.** TIGTA sorted people by the tax return they filed, Form 1040-NR. Nonresident alien is a class of tax law. Nothing here shows who was in the country lawfully or unlawfully.
+- **No fraud and no intent.** These payments were automatic; nobody had to ask for them. The report calls them the result of an IRS administrative error.
+- **No President and no signature.** The report says that the Treasury Department directed the payments. It doesn't say on which day or over whose name. The announcement is of December 20, 2024, the payments are of January 2025, and the report doesn't say how many went out before and after January 20.
+- **Not everybody kept or cashed the money.** Some checks were canceled or couldn't be delivered. They are in the 28,798 recovered payments.
+- **No net loss.** The last count of recovered money is of May 2025. These sources give no number for what came in later. The $130,690,775 in TIGTA's report to Congress of November 2026 is the sum first sent to the four smaller groups, not a new balance.
+- **Not the same sum twice.** The report says that 68,071 had already received the payment or the credit for 2021. It doesn't say that the second payment was as large as the first.
+- **No share of all stimulus payments.** One in four is of the 1.2 million payments of this one batch.
+- **Payments and people.** TIGTA uses the number of payments as the number of taxpayers. A couple with a joint return is one of them, so the number of people can be larger.
+- **Rounding.** The five sums of figure 2 add up to $447.9 million, the total is $447.8 million. The batch is known only as 1.2 million payments and $2.4 billion, so the shares are approximate.
+- **Two years is the general rule.** January 2027 is counted from January 2025. A payment sent again at a later day would have a later end. The IRS gave May 15, 2027 as the day by which it wants to close the matter.
+- **Nonresident aliens recovered, 24,219, is a subtraction:** 28,798 in all less 4,579 in the other groups. The report doesn't print it.
+- **A full comparison, not a sample.** TIGTA set the list of payments against returns and tax accounts. Those records aren't public, so only the printed numbers and the arithmetic can be checked from outside.
+- **Two pages are scans.** The passages of pages 8 and 10 were copied by hand.

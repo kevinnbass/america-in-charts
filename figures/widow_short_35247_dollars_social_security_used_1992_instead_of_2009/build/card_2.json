@@ -1,0 +1,14 @@
+{
+ "title": "Warned in 2016, Social Security *still had no alert* in 2026",
+ "sub": "On widows and widowers whose husband or wife died before 62.",
+ "passage": [
+  {"label": "What the auditors wrote about their warning of 2016",
+   "text": "In a 2016 audit, we found SSA needed to improve its controls [...] We estimated SSA ==underpaid 25,309 widow(er)s approximately $224 million== [...]"},
+  {"label": "What had come of the alert that Social Security put on its list",
+   "text": "As of January 2026, SSA ==had not implemented any system alerts==."}
+ ],
+ "foot": [
+  "The $224 million is the auditors' estimate. Another alert covers some widows who have a child in their care.",
+  "Source: Social Security's inspector general, report 032409, March 31, 2026, pages 1 to 3. Set in our type. The yellow is ours."
+ ]
+}

@@ -1,0 +1,6 @@
+chain	food	first_notice	notice_of_the_full_recall	first_day_of_the_finding	last_day_found_on_a_shelf	days_from_first_notice	days_from_full_notice	states	source
+Dollar Tree	WanaBana apple cinnamon pouches	2023-10-29	2023-10-29	not given	2023-12-19	51	51	not given	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024
+Walmart	ByHeart baby formula	2025-11-08	2025-11-11	2025-11-12	2025-11-26	18	15	21	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walmart-inc-720400-12122025
+Target	ByHeart baby formula	2025-11-08	2025-11-11	2025-11-12	2025-11-20	12	9	20	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/target-corporation-720399-12122025
+Kroger	ByHeart baby formula	2025-11-08	2025-11-11	2025-11-12	2025-11-19	11	8	10	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kroger-company-720464-12122025
+Albertsons	ByHeart baby formula	2025-11-08	2025-11-11	2025-11-12	2025-11-19	11	8	11	https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/albertsons-companies-incorporated-720465-12122025
