@@ -1,0 +1,5 @@
+Same house. Twice as much of a man’s pay as in 1975.
+Price of the same houses, measured in a man’s full-time pay. 1975 counts as 1.
+One bar for every fifth year, in times the share of 1975: 1975 1.0, 1980 1.2, 1985 1.1, 1990 1.3, 1995 1.3, 2000 1.3, 2005 1.8, 2010 1.4, 2015 1.5, 2020 1.6, 2025 2.0. The bar of 2025 is orange, the others are dark grey.
+Since 1975, adjusted for inflation: price times 2.3, his pay times 1.1. For new houses of one kind the Census index gives 1.6, not 2.0.
+Source: Federal Housing Finance Agency, houses sold or refinanced again; Census Bureau, Table P-38, median pay before tax.

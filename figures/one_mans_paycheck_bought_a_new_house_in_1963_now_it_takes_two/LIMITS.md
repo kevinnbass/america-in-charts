@@ -12,3 +12,8 @@
 10. **First-time buyers.** The age is the householder's at the interview, not on the day of purchase. "Moved in" stands for "bought". The meaning of the answer codes in 1985 and 1995 was taken from the 2001 code list, and it fits (the other code gives a median above that of all buyers). A sampling range of about one year either way.
 11. **Causes.** The numbers do not show why. The two White House reports name rules on building as one cause. The one of 2019 speaks of 11 metropolitan areas; the one of 2021 also names land, labor and materials.
 12. **New or revised.** Prices of 2020 to 2023 were revised since the older file. The release of Dec. 23, 2026 gives a median of $411,800 for November 2026, preliminary; there is no income for 2026 yet.
+13. **The same houses (`CARD__v2.png`) show a rise, not years of pay.** 1975 counts as 1. The card does not say how many years of pay such a house costs.
+14. **Another index gives less.** For new houses of one kind the Census Bureau's index gives 1.6 times the share of 1975, not 2.0.
+15. **Why 1975.** The agency's index begins in that year. It was a cheaper year than 1963: a new house of one kind took 2.7 years of a man's pay in 1975, 3.0 in 1963 and 4.2 in 2025. Counted from 1963, that is 1.4 times.
+16. **Every fifth year.** The card leaves out the years between. 2022 stood at 2.04 and 2025 at 2.03, and 1.8 was reached by 2005. All years are in table 5.
+17. **Inflation.** The bars set a price against the pay of the same year, so inflation drops out. The 2.3 and the 1.1 at the foot use the inflation factor of Table P-38. They are rounded: 2.26 / 1.11 = 2.03.
