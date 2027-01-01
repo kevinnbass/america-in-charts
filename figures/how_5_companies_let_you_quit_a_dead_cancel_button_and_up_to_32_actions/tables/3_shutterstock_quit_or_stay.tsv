@@ -1,0 +1,12 @@
+month_of_the_year_contract	fee_to_quit_feb_2021_to_may_2024_dollars	rest_of_the_year_dollars	fee_to_quit_since_may_2024_dollars	old_fee_more_than_staying
+1	20	319	159.50	no
+2	40	290	145	no
+3	60	261	130.50	no
+4	80	232	116	no
+5	100	203	101.50	no
+6	120	174	87	no
+7	140	145	72.50	no
+8	160	116	58	yes
+9	180	87	43.50	yes
+10	200	58	29	yes
+11	220	29	14.50	yes

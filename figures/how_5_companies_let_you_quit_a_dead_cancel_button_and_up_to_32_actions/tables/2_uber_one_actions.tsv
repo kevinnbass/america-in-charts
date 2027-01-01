@@ -1,0 +1,5 @@
+path	actions	passages
+Join at checkout: check the box, press "Start saving"	2	u_box, u_in
+Quit, the normal way, at least	12	u_twelve
+Quit by the Help page in the last 48 hours, at least, then a wait	14	u_short
+Quit in the last 48 hours through the app and then the Help page, as many as, then a wait	32	u_thirtytwo

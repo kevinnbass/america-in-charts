@@ -1,0 +1,17 @@
+# What these papers can't carry
+- **No count of cards.** The release says that employees "destroyed and falsified resident comment cards". It gives no number, no base and no year for them, and it doesn't say what was written on them. They need not all have been complaints.
+- **Cards and repair data together.** Both served to raise the results behind the bonus requests. The release doesn't split the unearned bonuses between them.
+- **Around 2013 to around 2019.** The plea covers those years, and the cards belong to them.
+- **Employees and company.** The release gives the acts to employees. The company pleaded guilty as a company. The parent, Balfour Beatty plc, did not plead.
+- **The $65.4 million is fine and restitution.** It isn't the sum of the unearned bonuses. The civil $35.2 million is credited against it and must not be added.
+- **Restitution went to the military,** not to the families.
+- **55 and 55.** Both papers give the same number of bases. They don't say that not a single base changed in between, and neither speaks of a new contract after the plea.
+- **Joint operation.** The military is a partner in these projects and approves budgets. "Ran housing" means responsible jointly with it.
+- **43,000 homes and 150,000 residents** are the company's own numbers of April 2022. Residents include family members.
+- **The separate comment card at Fort Gordon.** The Senate report also mentions a family's comment card of December 2019 that the company could not locate in its active e-mail. Nothing in the report ties it to the cards of the plea.
+- **One family.** Its requests were logged wrongly by the report's account. The report doesn't call this fraud, and the company was not charged for it. The first request names mold; the later ones describe moisture and damage.
+- **The score of 4.62** covers January 1, 2021 to April 25, 2022 and comes from a survey firm by way of the company. It isn't shown to be false, and the testimony doesn't say if this family was asked.
+- **21 projects are not 21 bases.** The half-year results count projects.
+- **No cause and no blame beyond the company.** The papers don't explain why the military kept it, and no White House is named here. The fraud began in 2013, the plea was in 2021, the monitoring ended in 2026.
+- **"Kept the keys"** is a figure of speech for running the housing. The bases belong to the government.
+- **The Justice Department's release** is quoted from its text as captured by the Internet Archive.

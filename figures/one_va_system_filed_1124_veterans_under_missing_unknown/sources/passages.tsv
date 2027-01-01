@@ -1,0 +1,62 @@
+key	report	page	read_from	exact_words
+removed_2025	ozarks	5	text	The review team identified 412 veterans at the Springfield clinic who were prematurely removed during calendar year 2025.
+removed_elsewhere	ozarks	5	text	with an additional 712 veterans affected in 2025
+removed_all	ozarks	5	text	These 1,124 veterans across the healthcare system were removed on average about 12 months earlier than they should have been.
+removed_by_place	ozarks	7	text	Fayetteville (AR) VA Medical Center 536 Springfield (MO) clinic 412 Branson (MO) clinic 86 Joplin (MO) clinic 62 Harrison (AR) clinic 15 Jay (OK) clinic 11 Fort Smith (AR) clinic 1 Ozark (AR) clinic 1 Total 1,124
+removed_2024	ozarks	6	text	with about 200 veterans in 2024 compared to over 1,100 veterans in 2025
+removed_2026	ozarks	5	text	the team reviewed primary care panel data from January through May 2026
+removed_2026_count	ozarks	5	text	The team identified only eight more veterans
+rule	ozarks	3	text	Established patients become inactive after 36 months without a qualifying health encounter.
+used	ozarks	6	text	veterans who had been inactive for at least 24 months and selected "missing/unknown" when they removed these veterans.
+menu	ozarks	3	text	Reasons in the drop-down list are "discharged from care," "error," "missing/unknown," "no longer needed," "patient relocated," "provider change," and "requested by patient."
+why	ozarks	9	text	was intended to free up panel capacity in primary care to take on more new patients.
+veteran_removed	ozarks	7	text	An 89-year-old veteran was removed from their primary care panel at the Springfield clinic on May 14, 2025, despite having had a primary care visit on May 17, 2023.
+son_asks	ozarks	7	text	On December 16, 2025, when the veteran's son requested a bath aide, a social worker said the veteran must first reestablish care with a VA primary care team before in-home services could be arranged and provided a contact number for eligibility and enrollment.
+missed	ozarks	7	text	After the veteran did not show up for a new patient appointment on February 12, 2026, facility staff could not reach the veteran to reschedule.
+no_order_1	ozarks	7	text	Home health care is arranged through a veteran's
+no_order_2	ozarks	8	text	primary care provider, and because this veteran did not have a primary care provider assigned, no order was placed.
+thirty	ozarks	7	text	All 30 veterans were removed from their panels despite having at least one primary care encounter documented in their electronic health record within 36 months of their removal.
+not_told	ozarks	10	text	facility staff did not attempt to notify 28 of the 30 prematurely removed veterans.
+doctor_checks	ozarks	7	text	The OIG physician found that the 12 veterans did not have a significant clinical impact from being removed from the primary care panel
+va_checks	ozarks	23	text	initiated a comprehensive clinical review of the 1,209 Veterans identified in the access look-back.
+va_finds	ozarks	23	text	No significant clinical impact was identified.
+va_offers	ozarks	23	text	Affected Veterans were offered immediate reestablishment of care.
+first_scan	kansas	4	text	The day of the CT scan, the PACT provider informed the patient the CT scan showed a left sided lung mass that was concerning for lung cancer.
+second_scan	kansas	4	text	The PET scan results were abnormal and consistent with lung cancer with metastatic spread to the lymph nodes of the chest. That same day, the community hospital faxed the abnormal PET scan results to Kansas City VA Medical Center, rather than the system's community care department.
+one_try	kansas	5	text	"one attempt to obtain medical records without timely response from the community provider," and administratively closed the PET consult.
+in_the_record	kansas	5	text	Approximately two weeks later, a Kansas City VA Medical Center staff member uploaded the PET scan results to the patient's EHR; however, the results were not attached to the original PET scan consult created at the system.
+three_tries	kansas	12	text	VHA requires community care staff to make three attempts to retrieve patients' records.
+told_late	kansas	10	text	in late 2023, a Kansas City VA Medical Center provider informed the patient of the abnormal results from the PET scan performed three months earlier.
+no_news	kansas	10	text	the patient reported having no idea there was a problem and had thought that "no news is good news."
+forgot	kansas	10	text	the PACT provider acknowledged forgetting about the patient's PET scan order
+late_finding	kansas	25	text	The OIG substantiated that the patient experienced a delay in the diagnosis of and treatment for lung cancer.
+no_spread	kansas	5	text	The PET scan showed no new distant spread.
+not_only_kansas	kansas	25	text	The OIG learned the system's failure to make additional attempts to retrieve community care records was not unique to the system or VISN.
+lab_all	augusta	6	text	over 36,000 cytopathology and surgical pathology specimens received in the facility laboratory from February 1, 2024, through April 30, 2026.
+lab_late	augusta	6	text	at least 53 percent of all nongynecological cytopathology and 37 percent of all surgical pathology reports completed during this time frame were completed in greater than 7 days, including reports that took up to 506 days to complete.
+lab_limit	augusta	5	text	required turnaround times of seven days for routine nongynecological cytopathology reports and five days for routine surgical pathology reports. In August 2025, the policy was amended to increase turnaround times for routine surgical pathology reports to seven days.
+lab_guide	augusta	5	text	suggests a benchmark turnaround time of two days for routine nongynecological cytopathology and surgical pathology reports
+lab_days	augusta	5	text	defines turnaround time as the number of business days (days) that elapse from when the laboratory receives a specimen to when the test result (report) is released to the patient's EHR.
+lab_window	augusta	8	text	The review covered cytopathology specimens from January 1, 2021, to March 31, 2026, and surgical pathology specimens from October 1, 2025, to March 31, 2026. In total, 38 patients required clinical review. Three patients experienced potential harm
+lab_patients	augusta	9	text	A Thyroid cancer 40 B Metastatic 41 neuroendocrine tumor C Plasma cell 74 abnormality
+lab_delay	augusta	9	text	All three patients experienced a delay in receiving a definitive diagnosis and in initiating oncology follow-up.
+lab_known	augusta	10	text	were aware of delayed turnaround times and specimen backlogs in early 2024 and did not provide oversight to ensure turnaround time delays were corrected.
+lab_fixes	augusta	7	text	recommendations for improvement were presented to facility executive leaders three times between March and August 2024
+lab_ended	augusta	8	text	the former Facility Director ended the performance improvement project without explanation.
+lab_emails	augusta	8	text	from February 2024 to June 2026, a P&LMS staff member sent weekly reports (with the exception of April 2026) to the chief of P&LMS and pathologists identifying pending cases.
+lab_no_answer	augusta	8	text	due to the belief that the emails served as status updates that did not necessitate a response and trusted that pathologists prioritized the oldest cases.
+lab_gone	augusta	9	text	On August 4, 2026, the OIG reviewed pending pathology specimen data from VHA's Corporate Data Warehouse and found cytopathology and surgical pathology backlogs had been resolved.
+hotline_paid	hotline	6	text	From mid-July 2022 through June 2023, VA paid about $11.2 million for call responder backup services the contractor did not provide.
+hotline_calls	hotline	10	text	Two calls were sent to the backup center in August 2022; according to the VCL data and workforce management division director, the two August calls were probably not answered based on the length of each call.
+hotline_own	hotline	10	text	The email also indicated that the internal backup system was not fully developed and implemented.
+emergency	emergency	2	text	VHA's Office of Finance identified about 78,000 claims - with billed charges exceeding $373 million - that had been denied for failing to meet the 90-day time limit since the change in law on December 29, 2022, to 180 days.
+oklahoma	oklahoma	15	text	The review indicates there was no patient harm resulting from the processing delays
+law	benefits	5	text	presumptive disabilities, elements 2 and 3 are assumed to be present and no medical opinion is required.
+benefits_two	benefits	8	text	The team did identify underpayments totaling about $56,700 to two veterans' claims decided during this period
+benefits_sample	benefits	9	text	The OIG team reviewed a statistical sample of 60 in-scope claims
+claim_filed	benefits	12	figure 4, a picture	On January 24, 2023, a veteran filed a claim for prostate cancer due to toxic exposure while serving in Kuwait. Evidence confirmed service in the Southwest Asia theater of operations sufficient to presume toxic exposure
+claim_cancer	benefits	12	figure 4, a picture	The examination completed on April 3, 2023, diagnosed active prostate cancer
+claim_opinion	benefits	12	figure 4, a picture	That medical opinion, completed on July 12, 2023, noted the prostate cancer was not related to toxic exposure during service.
+claim_wrong	benefits	12	figure 4, a picture	The claims processor should not have requested a medical opinion for prostate cancer because the disability is presumptive based on toxic exposure, and service connection should have been granted at 100 percent effective August 10, 2022
+claim_denied	benefits	12	figure 4, a picture	because the medical opinion was ordered and determined the veteran's cancer was not service-connected, the claims processor denied the claim on July 25, 2023.
+claim_short	benefits	12	figure 4, a picture	The incorrect denial of service connection and failure to grant additional compensation resulted in 19 months of underpayments to the veteran, totaling nearly $47,000. Requesting an unwarranted medical opinion resulted in an unnecessary expenditure of $388.

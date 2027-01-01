@@ -1,0 +1,42 @@
+id	source	page	place	status	words
+e_app	equinox	15	paragraph 43	finding, settled without admission	In response to their “Cancel Membership” request, the Equinox Member was not actually allowed to cancel their membership. Instead they were informed that (a) they could only cancel in person, by mail, or by email but (b) that they could “freeze” their account using the app.
+e_else	equinox	15	paragraph 43	finding, settled without admission	The Equinox Member could also chat with an Equinox Concierge but only if the Member selected they needed help with “Something Else.”
+e_chat	equinox	15	paragraph 44	finding, settled without admission	After being connected with the Concierge, the Equinox Member would need to respond to several prompts and at least one “save” attempt before the Concierge would process the cancellation.
+e_desk	equinox	13	paragraph 38(a)	finding, settled without admission	The front desk associate was instructed not to process the cancellation, even if the Member insisted.
+e_manager	equinox	13	paragraph 38(b)	finding, settled without admission	the manager was directed to “TRY TO SAVE THE MEMBER”, including by offering to freeze their membership
+e_three	equinox	16	paragraph 45	finding, settled without admission	the enrollment flow, which required the consumer to navigate through just three pages
+e_end	equinox	16	paragraph 45	finding, settled without admission	Equinox stopped using webchat cancellation in March 2023.
+e_online	equinox	18	paragraph 53	finding, settled without admission	Beginning July 28, 2024, Equinox established an online cancellation option for all New York members
+e_deny	equinox	37	paragraph 108	the settlement's own sentence	Respondents neither admit nor denies the OAG’s Findings
+s_switch	shutterstock	27	paragraph 64	finding, settled without admission	Turning off auto renewal did not end the user’s free trial and prevent their enrollment in a year-long subscription. Instead, turning off auto renewal simply prevented the free trial user from being automatically enrolled in a second year-long subscription (over a year in the future).
+s_popup	shutterstock	27	paragraph 64	finding, settled without admission	they saw a popup with this important timing information in small, thin grey font
+s_second	shutterstock	27	paragraph 63	finding, settled without admission	From approximately March 2020 through June 2023, free trial users were also offered a “Cancel plan early” option during their free trial period.
+s_fee	shutterstock	31	paragraph 73	finding, settled without admission	But if the subscriber were in the eighth month of their subscription, they would be charged $160 to cancel because they had benefitted from eight months of $20 “savings.”
+s_newfee	shutterstock	31	paragraph 74	finding, settled without admission	Since May 2024, users who wished to cancel their annual billed monthly subscription were charged 50% of their remaining annual commitment fees.
+s_trial	shutterstock	32	paragraph 76	a customer's complaint	Before the free trial ended, I decided to end the trial, so I went on my account and disabled the Auto-renewal button.
+s_stay	shutterstock	33	paragraph 76	a customer's complaint	he said it would be better if I just waited out the subscription for the next 3 months, as it would be cheaper than the cancellation fee
+s_one	shutterstock	28	paragraph 68	finding, settled without admission	In June 2023, the “turn off auto renewal” and “cancel plan early” options were consolidated into a single “Cancel plan” button.
+s_deny	shutterstock	35	paragraph 83	the settlement's own sentence	Shutterstock neither admits nor denies the OAG’s Findings
+x_agent	sirius	16	page 16	the court	It is not disputed that Respondents allow for a customer to sign up to a subscription without interacting with a live agent but require that a customer do just that in order to cancel.
+x_seven	sirius	16	page 16	the court	subscribers in actuality may receive as many as seven retention offers in a call, offered one by one. Agents are also instructed to "think of every "No" simply as a request for more information."
+x_delay	sirius	16	page 16	the court	the extent to which Respondents utilize multiple save offers in a call constitutes an unreasonable delay
+x_law	sirius	17	page 17	the court	The policies may not rise to the level of fraud as required for a violation of GBL § 349 or EL § 63(12_, but they do fail the simple mechanism requirement of ROSCA and constitute a violation of that statute.
+x_discount	sirius	2	page 2	the company's position, told by the court	many customers who purportedly call to cancel their subscription are in reality looking to get a discount on their service
+x_fast	sirius	11	page 11	the court	tells agents to be "fast, friendly, and efficient" if they determine that a customer "simply no longer wants SiriusXM"
+x_mother	siriusag	0	paragraph 4	the Attorney General on a complaint	handwritten by a consumer on behalf of her 92-year-old mother — described a maddening phone call with a SiriusXM agent that lasted nearly 40 minutes
+x_appeal	siriusreport	30	page 29	the company's report	On November 6, 2025, the Appellate Division affirmed the New York Court’s Order on all counts.
+u_in	uber	13	paragraph 31	allegation, disputed	Once consumers click “Start saving,” they are immediately enrolled in Uber One
+u_box	uber	12	paragraph 30	allegation, disputed	If the consumer clicks to “check” the box, a pop-up appears
+u_twelve	uber	25	paragraph 56	allegation, disputed	After navigating at least 7 screens that require at least 12 different actions
+u_thirtytwo	uber	4	paragraph 5	allegation, disputed	forcing consumers to take as many as 32 actions and navigate as many as 23 screens, if they guess the right paths to use and only go through the loop described below once
+u_atleast	uber	36	paragraph 75	allegation, disputed	By this point consumers have gone through as many as 23 screens and have taken at least 32 actions (including scrolling, clicking, and typing)
+u_short	uber	36	note to paragraph 75	allegation, disputed	proceed through 10 screens with at least 14 actions, then wait for a response
+u_flip	uber	24	paragraph 54	allegation, disputed	If a consumer intuitively clicks in the same place on both screens to move through the cancellation process, they will inadvertently abandon cancellation and merely pause their membership instead.
+u_gone	uber	22	paragraph 51	allegation, disputed	For a significant part of the relevant time period, this End Membership button was not visible to any consumers in the final 48 hours of their billing cycle.
+u_people	uber	7	paragraph 18	allegation, disputed	As of September 2024, Uber has enrolled more than 28.7 million consumers into Uber One subscriptions
+u_answer	uberanswer	0	paragraph 5	the company	Uber does not sign up or charge consumers without their consent, and cancellations can now be done anytime in-app and take most people 20 seconds or less.
+u_judge	uberorder	27	page 27	the court	In all other respects, the motion is denied.
+a_four	uber	43	paragraph 91	allegation, settled	“a four-page, six-click, fifteen-option cancellation process,”
+a_money	amazonnews	0	paragraph 3	news report	Amazon will pay a $1 billion civil penalty—the largest ever in an FTC rule-violation case—and provide $1.5 billion in refunds
+a_simple	amazonnews	0	paragraph 4	news report	make canceling a membership just as simple as joining the program
+a_always	amazonanswer	0	paragraph 1	the company	Amazon and our executives have always followed the law

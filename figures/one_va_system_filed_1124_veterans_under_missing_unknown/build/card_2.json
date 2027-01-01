@@ -1,0 +1,36 @@
+{
+ "title": "Three veterans waited *40, 41 and 74* business days for biopsy results",
+ "sub": "VA hospital in Augusta, Georgia, cases from 2021 to early 2026",
+ "bars": {
+  "head": "Business days from the lab's desk to the patient's record",
+  "rows": [
+   {
+    "name": "Hospital's limit, routine",
+    "value": 7,
+    "label": "7"
+   },
+   {
+    "name": "Thyroid cancer",
+    "value": 40,
+    "label": "40",
+    "red": true
+   },
+   {
+    "name": "Metastatic tumor",
+    "value": 41,
+    "label": "41",
+    "red": true
+   },
+   {
+    "name": "Abnormal plasma cells",
+    "value": 74,
+    "label": "74",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "Three of 38 patients whose late results the hospital reviewed. It gave all three formal notice of possible harm. The limit is the hospital's longest for routine reports before June 2026. The VA's guide suggests 2 days. The backlog was gone by August 2026.",
+  "Count and source: VA Office of Inspector General, December 17, 2026, pages 5, 8 and 9."
+ ]
+}

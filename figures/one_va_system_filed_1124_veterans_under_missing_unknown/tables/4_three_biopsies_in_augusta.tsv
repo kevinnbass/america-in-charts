@@ -1,0 +1,6 @@
+patient	diagnosis	business_days_from_lab_to_record	page
+A	thyroid cancer	40	9
+B	metastatic neuroendocrine tumor	41	9
+C	plasma cell abnormality	74	9
+	longest limit for routine reports, February 2024 to June 2026	7	5
+	suggested in the VA's guide for routine reports	2	5

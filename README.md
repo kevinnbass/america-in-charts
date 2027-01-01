@@ -522,6 +522,38 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### One VA health system took 1,124 veterans off its doctors' lists too early and filed them under "missing/unknown"
+
+![Two passages of the inspector general's report: an 89-year-old veteran was removed from the list, and no order for home care was placed](figures/one_va_system_filed_1124_veterans_under_missing_unknown/CARD.png)
+
+In 2025 the VA health system of the Ozarks took 1,124 veterans off its primary care lists about 12 months too early on average and filed them under "missing/unknown", and when the son of one of them, aged 89, asked for a bath aide, no order was placed. What speaks against a big reading: it is one health system, the VA's review of 1,209 cases found no serious harm, the veteran later missed an appointment, and the four other cases on the page (Kansas, Augusta, a cancer claim, the suicide hotline, 2021 to 2026) are separate reports and not a sample of the VA.
+
+Folder: [figures/one_va_system_filed_1124_veterans_under_missing_unknown/](figures/one_va_system_filed_1124_veterans_under_missing_unknown/) · [LIMITS](figures/one_va_system_filed_1124_veterans_under_missing_unknown/LIMITS.md)
+
+#### A military landlord's staff destroyed tenants' comment cards, and four months after its guilty plea it still ran housing on 55 bases
+
+![The Justice Department's words of December 22, 2021: "BBC employees altered or manipulated data in property management software and destroyed and falsified resident comment cards". Below: 55 bases where the company still ran housing with the military, four months after its guilty plea](figures/military_landlord_destroyed_comment_cards_still_on_55_bases_after_guilty_plea/CARD.png)
+
+Balfour Beatty Communities, one of the largest landlords on American military bases, pleaded guilty to major fraud in December 2021, after its employees had manipulated data and destroyed and falsified tenants' comment cards between about 2013 and 2019 to get unearned bonuses, and four months later it still ran housing with the military on 55 bases with about 150,000 residents. What speaks against a big reading: the Justice Department gives no number of cards and no base for them, the company paid $65.4 million, changed managers and controls and had an outside monitor until June 2026, and the 150,000 are residents, not victims.
+
+Folder: [figures/military_landlord_destroyed_comment_cards_still_on_55_bases_after_guilty_plea/](figures/military_landlord_destroyed_comment_cards_still_on_55_bases_after_guilty_plea/) · [LIMITS](figures/military_landlord_destroyed_comment_cards_still_on_55_bases_after_guilty_plea/LIMITS.md)
+
+#### Equinox's "Cancel Membership" button didn't cancel, and quitting Uber One took up to 32 actions, the FTC says
+
+![Three pages to join Equinox on the website; to quit in the app, a passage of the settlement with the words "was not actually allowed to cancel their membership" marked](figures/how_5_companies_let_you_quit_a_dead_cancel_button_and_up_to_32_actions/CARD.png)
+
+In the Equinox gyms' app the "Cancel Membership" button didn't cancel up to March 2023, New York's Attorney General found, and the FTC and 21 states say in a complaint of December 2025 that joining Uber One took 2 taps and quitting it as many as 32 actions in the last 48 hours before a payment. What speaks against a big reading: Equinox settled without admitting it, Uber disputes the numbers and a shorter path took at least 14 actions, the ways out have been changed since, and five companies that authorities picked are not all subscriptions.
+
+Folder: [figures/how_5_companies_let_you_quit_a_dead_cancel_button_and_up_to_32_actions/](figures/how_5_companies_let_you_quit_a_dead_cancel_button_and_up_to_32_actions/) · [LIMITS](figures/how_5_companies_let_you_quit_a_dead_cancel_button_and_up_to_32_actions/LIMITS.md)
+
+#### New York says she refused a $22,000 wire, and Citi let it go within ten minutes
+
+![Three passages of New York's complaint against Citibank: a customer denies a $22,000 wire by phone, Citi accepts it at 2:10 p.m., and Citi's letter says she did not take adequate steps](figures/new_york_says_she_refused_a_22000_dollar_wire_and_citi_let_it_go_in_ten_minutes/CARD.png)
+
+New York says in a lawsuit that a Citibank customer refused a $22,000 wire by phone on March 3, 2022 and that Citi accepted it within ten minutes; its letters put it on the customer in all ten cases that the lawsuit tells, and in a separate system, Zelle, three big banks paid back 38 percent of fraud claims in 2023, down from 62 percent in 2019. What speaks against a big reading: the ten stories are allegations that New York picked, most of the ten had clicked a link or given a scammer information, Citi argues that the federal law doesn't cover wires, and a Zelle claim filed as fraud can turn out to be a scam that the law doesn't make a bank pay back.
+
+Folder: [figures/new_york_says_she_refused_a_22000_dollar_wire_and_citi_let_it_go_in_ten_minutes/](figures/new_york_says_she_refused_a_22000_dollar_wire_and_citi_let_it_go_in_ten_minutes/) · [LIMITS](figures/new_york_says_she_refused_a_22000_dollar_wire_and_citi_let_it_go_in_ten_minutes/LIMITS.md)
+
 #### One wound product: over 200,000 units billed to Medicare, a few thousand reported sold
 
 ![Over 200,000 units billed to Medicare against just a few thousand units that the maker reported selling, April 2023 to June 2024, with the passage of the report](figures/one_wound_patch_over_200000_units_billed_a_few_thousand_reported_sold/CARD.png)

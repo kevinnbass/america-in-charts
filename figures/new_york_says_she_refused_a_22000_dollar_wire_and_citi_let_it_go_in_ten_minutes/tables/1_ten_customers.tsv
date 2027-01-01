@@ -1,0 +1,11 @@
+customer	day_of_the_wire	wire_dollars	what_the_customer_had_done_before	refused_the_wire_or_asked_for_a_block_before_citi_accepted_it	reason_in_citis_letter	paid_back_dollars	paid_back_when	paragraphs	pages
+A	2021-10-29	40000	clicked a link, gave no information	0	information or authorization	0	nothing by January 30, 2024	123-138	32-34
+B	2022-03-03	22000	gave personal information to a scammer posing as Citi	1	safeguards	not stated	not stated	139-152	34-36
+C	2022-03-31	37700	nothing stated; a loan company had lost the data	0	safeguards	not stated	not stated	153-158	36-37
+D	2022-04-05	44440	clicked a link	1	safeguards	44440	June 2023	159-167	37-39
+E	2022-04-14	50000	clicked a link	0	safeguards	0	nothing by January 30, 2024	168-181	39-40
+F	2022-04-29	7750	clicked a link, answered three security questions	1	safeguards	7750	June 2023	182-196	41-43
+G	2022-04-29	102000	clicked a link	0	information or authorization	27000	June 2023	197-216	43-46
+H	2022-07-06	35000	read codes to a scammer posing as Citi	0	information or authorization	0	nothing by January 30, 2024	217-231	46-48
+I	2022-07-12	15000	gave the card number and a code to a scammer posing as Citi	1	safeguards	15000	October 2022	232-247	48-51
+J	2022-08-11 and 2022-08-12	39297	read codes to a scammer posing as Citi	0	information or authorization	39297	March 2023	248-262	51-53
