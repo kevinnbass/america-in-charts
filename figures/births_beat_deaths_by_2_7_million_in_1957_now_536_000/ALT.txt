@@ -1,0 +1,1 @@
+Line chart of births minus deaths in the United States for each year from 1941 to 2026. It climbs to 2.7 million in 1957, falls to 1.2 million in the mid-1970s, stands between 1.6 and 2 million from 1980 to 2008 and then drops to 536,000 in 2026, when the country has twice as many people as in 1957. Source: U.S. Census Bureau.

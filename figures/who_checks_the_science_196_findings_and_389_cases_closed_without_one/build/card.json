@@ -1,0 +1,31 @@
+{
+ "title": "We trusted the science. *Washington barely checked it.*",
+ "sub": "Who polices cheating in health research, and what an AI flagged",
+ "bars": {
+  "head": "Washington's misconduct cases in health research, 2006 to 2025",
+  "rows": [
+   {
+    "name": "Misconduct found, no federal finding",
+    "value": 389,
+    "label": "389",
+    "red": true
+   },
+   {
+    "name": "Federal findings of misconduct",
+    "value": 196,
+    "label": "196"
+   }
+  ]
+ },
+ "passage": [
+  {
+   "label": "The BMJ, January 2026:",
+   "text": "Research paper mills ==fabricate and submit manuscripts for their customers.=="
+  }
+ ],
+ "under": "An AI flagged about *one in ten cancer papers* as written like mill work.",
+ "foot": [
+  "In the 389 an institution had found misconduct and may have punished people itself. A flag isn't proof.",
+  "Sources: Office of Research Integrity, case closures and annual reports (2022 and 2023 are fiscal years). The BMJ 2026;392:e087581. The yellow is ours."
+ ]
+}

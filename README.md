@@ -634,6 +634,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Births beat deaths by 2.7 million in 1957. Now it's 536,000.
+
+![Births minus deaths in the United States each year, 1941 to 2026: 2.7 million in 1957, 536,000 in 2026](figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/CARD.png)
+
+In the year to July 1957 births beat deaths in America by 2.7 million, in the year to July 2026 by 536,000, with twice as many people. Every year since 1941, births, deaths and net immigration, and how the newest numbers were revised on December 17, 2026. What speaks against a big reading: two thirds of the fall is more deaths, 1957 is the highest year, and no table here names a cause.
+
+Folder: [figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/](figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/) · [LIMITS](figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/LIMITS.md)
+
 #### 3% of Houston was born abroad in 1970. Now it's 30%.
 
 ![Share of Houston's people born abroad, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/CARD.png)
@@ -781,6 +789,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### In 20 years Washington made 196 findings of misconduct in health research and closed 389 more cases without one
+
+![Two bars, Washington's misconduct cases in health research from 2006 to 2025: 389 cases in which misconduct was found and no federal finding followed, 196 federal findings. Above them a sentence from The BMJ, "Research paper mills fabricate and submit manuscripts for their customers." Below: an AI flagged about one in ten cancer papers as written like mill work](figures/who_checks_the_science_196_findings_and_389_cases_closed_without_one/CARD.png)
+
+From 2006 to 2025 the federal Office of Research Integrity made 196 findings of misconduct in health research and closed 389 more cases without one, after an institution had already found misconduct. Year by year, with the papers behind the post's other numbers: paper mills, the diet panel, sugar money, the survey on AI doom. Against it: the institutions may have punished people themselves, it's health research only, and an AI's flag on a cancer paper isn't proof.
+
+Folder: [figures/who_checks_the_science_196_findings_and_389_cases_closed_without_one/](figures/who_checks_the_science_196_findings_and_389_cases_closed_without_one/) · [LIMITS](figures/who_checks_the_science_196_findings_and_389_cases_closed_without_one/LIMITS.md)
 
 #### An AI read 2.6 million cancer papers and flagged one in ten
 
