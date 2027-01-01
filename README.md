@@ -424,6 +424,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Governments treat a man's body as public property
+
+![The treaty of 1930 on who could still be forced to work, "Only adult able-bodied males", and four laws that asked something of men: Florida, a German town, the United States, Austria](figures/what_governments_asked_of_men_six_laws_1913_to_2027/CARD.png)
+
+The world's treaty against forced labor of 1930 said who could still be forced to work, "Only adult able-bodied males", and five laws from Florida's of 1913 to Austria's of 2027 asked men by name for roadwork without pay, a fire brigade fee, a permission to travel, a place on the draft list and seven or nine months of service, while Malaysia's highest court ruled in April 2026 that sparing women the whip is no bias against men. What speaks against a big reading: the laws were chosen and not counted, a protocol of 2014 deletes the treaty's line, the German fee was ruled against in 1994, the German permission is waived, America has no draft, and some countries, such as Sweden, call women, too.
+
+Folder: [figures/what_governments_asked_of_men_six_laws_1913_to_2027/](figures/what_governments_asked_of_men_six_laws_1913_to_2027/) · [LIMITS](figures/what_governments_asked_of_men_six_laws_1913_to_2027/LIMITS.md)
+
 #### What worked for boys: Guard camps raised pay 20 percent, and Florida closed its camp in 2026
 
 ![Extra pay: New Deal work camps 5 percent for each year in camp, shut in 1942; high school career academies 17 percent, still open; National Guard camps for dropouts 20 percent, Florida shut its camp in 2026](figures/what_worked_for_boys_guard_camps_raised_pay_20_percent_and_florida_closed_its_camp_in_2026/CARD.png)
@@ -2031,6 +2039,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### The American left and its Communists: nine cases from 1940 to 2026
+
+![Six cases by year: American Civil Liberties Union 1940, United Mine Workers 1948, CIO 1949, NAACP 1950, Martin Luther King Jr. 1962, United Auto Workers 2026](figures/the_american_left_and_the_communists_9_cases_1940_to_2026/CARD.png)
+
+From 1940 to 1964 the American Civil Liberties Union, the coal miners' union, the CIO, the NAACP, Martin Luther King Jr. and the Democratic platform each drew a line against Communists, and in May 2026 the auto workers' election rules still named a "Communist, Fascist, or Nazi Organization" among the groups whose members can't be top officers. What speaks against a big reading: nine cases are a selection and not a survey, the ACLU took its rule back in 1967, King also preached that Christians must love communists, and the auto workers' clause covers office and hangs on allegiance to another government.
+
+Folder: [figures/the_american_left_and_the_communists_9_cases_1940_to_2026/](figures/the_american_left_and_the_communists_9_cases_1940_to_2026/) · [LIMITS](figures/the_american_left_and_the_communists_9_cases_1940_to_2026/LIMITS.md)
 
 #### Communism couldn't leave ordinary life alone: a cow, twenty minutes, an insult, a border
 

@@ -1,0 +1,13 @@
+# What these papers can't carry
+
+- **Chosen, not counted.** The laws were picked because they name men. This is no list of all laws that do, and no comparison with laws that name women.
+- **The treaty.** It didn't order or invent forced labor. It set limits for a transition and wanted it gone. Article 2 leaves military service and normal civic duties out of its meaning of forced labor, so Florida's roadwork and a draft aren't forced labor in the treaty's sense. The protocol's preamble says that the transition "has expired" and that Articles 3 to 24 "are no longer applicable"; its Article 7 deletes them between the countries that join. The papers don't say how many men were forced under Article 11.
+- **Ratified.** 178 is the number as of May 2016. The United States isn't on that list. Countries joined at different times.
+- **Florida.** The law is of 1913, the ruling of 1916. The duty held for residents of a county from over 21 to under 45 who weren't exempt. The opinion calls such road duty old and common in England and America. It doesn't say when Florida's law ended, and nothing here says that it is law now.
+- **The fire brigade.** One town, one fee. Three other German states asked for such a payment, and nine made only men serve, by the judgment. "Never called anybody up" is the state of July 1994. The judgment is about one man's fee; it doesn't itself strike the law.
+- **The German permission.** The section has a way out of its own: as long as a man isn't due to be called up, the permission must be given. Men who already live abroad for good are outside it.
+- **The American list.** The law takes effect one year after December 18, 2025. Foreigners on a temporary visa are left out, and there are other exceptions. The agency writes "almost all" men.
+- **Austria.** The months come from the law as printed on December 28, 2026. Who falls under the new model, those first found fit from January 1, 2027, comes from Parliament and the armed forces. The first can be called up in September 2027 at the earliest. Women can volunteer. Civilian service can rise from nine months to eleven if too few men start military service. Basic service was six months before, too.
+- **Malaysia.** This is the general criminal law. Religious courts have rules of their own. Men over 50 are spared except under four sections of the Penal Code. The ruling was two to one; the third judge held whipping unconstitutional but agreed that sparing women isn't discrimination. The applicants had been convicted of grave crimes.
+- **Women in the draft.** Sweden and Denmark are two examples with a paper. They are not the only ones.
+- **Translations** from German, Swedish and Danish were made for this page.
