@@ -1,0 +1,10 @@
+# What this page does not show
+
+1. **That colleges had fewer professors than managers and other professionals, counted as people.** With part-timers it was 1,523,615 professors to 1,044,430 in 2011. From 1976 to 2011 colleges added 890,405 professors and 764,607 managers and other professionals. Of the professors of 2011, 761,996 worked part time, half of them.
+2. **That the second group are all managers.** In 2011 managers held 231,602 of the 931,469 full-time jobs and other professionals 699,867. The two tables do not say which jobs “other professionals” are.
+3. **That “professors” are only people with that title.** The line is “Faculty”. In 2011, 510,753 of the 761,619 were professors, associate professors and assistant professors. The other 250,866 were instructors, lecturers and other faculty. From 1991 on the line also takes in public service staff; in 1976 it was “instruction and research”.
+4. **The whole staff.** The card leaves out nonprofessional staff: 630,511 full-time jobs in 1976 and 742,445 in 2011. In 1976 it also leaves out 28,007 full-time “instruction and research assistants”. From 1991 on the table counts all graduate assistants as part time. Of all full-time jobs, professors held 32.4% in 1976 and 31.3% in 2011.
+5. **The same set of colleges in every year.** The count of 1976 is of accredited colleges. The note on the later table says: “Data through 1995 are for institutions of higher education, while later data are for degree-granting institutions.” It calls the two “very similar”. Beginning in 2007 it includes colleges with fewer than 15 full-time employees.
+6. **The exact year of the change.** Professors were ahead by 1,701 in fall 1999 and behind by 47,948 in fall 2001. The table has no column for fall 2000.
+7. **The years after 2011.** The count on the card ends there. In fall 2012 the Education Department changed the job classes, so later numbers can't be joined to these. Our page on [Harvard](../harvard_has_more_managers_and_professionals_than_undergraduates/README.md) has them apart.
+8. **Why it happened, and what it did to the price of college.** The tables count staff. They give no reasons and no prices.

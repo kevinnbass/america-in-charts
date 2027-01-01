@@ -1668,6 +1668,14 @@ Without its medical school Harvard reported 9,952 managers and professionals, 9,
 
 Folder: [figures/harvard_has_more_managers_and_professionals_than_undergraduates/](figures/harvard_has_more_managers_and_professionals_than_undergraduates/) · [LIMITS](figures/harvard_has_more_managers_and_professionals_than_undergraduates/LIMITS.md)
 
+#### Managers and other professionals overtook professors in full-time college jobs
+
+![Eight bars, full-time jobs at American colleges. 1976: professors 434,071, managers and other professionals 247,322. 1991: 535,623 and 496,174. 2001: 617,868 and 665,816. 2011: 761,619 and 931,469](figures/managers_and_other_professionals_overtook_professors_in_full_time_college_jobs_1976_to_2011/CARD.png)
+
+In fall 1976 American colleges had 434,071 full-time jobs for professors and 247,322 for managers and other professionals, in fall 2011 it was 761,619 and 931,469: 327,548 jobs added for professors and 684,147 for the others. All twelve counts of the Education Department between the two years. What speaks against a big reading: counting people, part-timers too, professors were still ahead in 2011 (1,523,615 to 1,044,430) and colleges had added more of them; most of the second group aren't managers; and professors held 32.4% of all full-time jobs in 1976 and 31.3% in 2011.
+
+Folder: [figures/managers_and_other_professionals_overtook_professors_in_full_time_college_jobs_1976_to_2011/](figures/managers_and_other_professionals_overtook_professors_in_full_time_college_jobs_1976_to_2011/) · [LIMITS](figures/managers_and_other_professionals_overtook_professors_in_full_time_college_jobs_1976_to_2011/LIMITS.md)
+
 #### Most people in default on student loans had borrowed $12,000 or less
 
 ![Two panels. In default at the end of 2019, by what they had borrowed: $12,000 or less 63%, more than $12,000 37%. Defaulted within 12 years, borrowers who started college in 2003-04, by where they stood six years later: out of school, no degree or certificate 45%, certificate 44%, still enrolled at a less-than-4-year school, no degree or certificate 31%, still enrolled at a 4-year school, no degree or certificate 28%, associate's degree 22%, bachelor's degree or higher 8%](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/CARD.png)
