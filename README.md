@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Sweden's birth rate is the lowest since 1960, after paid leave and cheap day care
+
+![Children per woman in Sweden every year, 1960 to 2025: 2.17 in 1960, 1.87 in 1974, 1.42 in 2025](figures/swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care/CARD.png)
+
+Sweden had 1.87 children per woman in 1974, when paid leave for both parents began, and 1.42 in 2025, the lowest since its table starts in 1960; mothers' loss of pay over ten years fell from about 48 percent (first births 1976 to 1980) to 34 percent (2011 to 2015). What speaks against a big reading: the rate went up and down in between, lower day care fees were followed by about 5 percent more births, and no table says what the rate would be without the help.
+
+Folder: [figures/swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care/](figures/swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care/) · [LIMITS](figures/swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care/LIMITS.md)
+
 #### 1 in 19 babies had an unmarried mother in 1960. In 2025 it was almost 4 in 10.
 
 ![Share of babies born to unmarried mothers, 1940 to 2025: 5% in 1960, 38% in 2025](figures/babies_born_to_unmarried_mothers_5_percent_in_1960_38_percent_in_2025/CARD.png)
