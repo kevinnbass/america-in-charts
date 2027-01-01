@@ -13,6 +13,9 @@
 - For sons born from 1961 to 1984 the share was below half in every year but one (1970).
 - Most of the fall came with the sons born from 1940 to 1964. After that it moved between 40% and 52%.
 - The daughters' 43% for 1940 is mostly a matter of the record: see `LIMITS.md`.
+- A son who exactly matches his father counts as having done as well. The authors' formula takes "the same or higher" (page 5 of their paper); in words they write "more" themselves (page 13).
+- The 1940 Census asked for the amount of wages and salaries only, so a farmer's income can stand at zero. In the 1940 group 24.7% of the fathers stand at zero, and every son of theirs counts as having passed him.
+- Without the fathers at zero it is 93.4% for sons born in 1940 and 38.8% for 1984.
 
 All 45 years of birth: `tables/1_every_year_of_birth_1940_1984.tsv`.
 

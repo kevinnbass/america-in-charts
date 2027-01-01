@@ -1,8 +1,8 @@
 # Homes raising a child: 49% in 1960, 24% in 2026
 
-**In 1960, a mom or dad was raising a child under 18 in 49% of American homes. In 2026 it was 24%, the lowest share since the yearly series began in 1950.**
+**In 1960, the head of the home was raising his or her own child under 18 in 49% of American homes. In 2026 it was 24%, the lowest share since the yearly series began in 1950.**
 
-![The share of American homes where a mom or dad is raising a child fell from 49% in 1960 to 24% in 2026](CARD.png)
+![The share of American homes whose head is raising his or her own child under 18 fell from 49% in 1960 to 24% in 2026](CARD.png)
 
 | | 1950 | 1960 | 1980 | 2000 | 2026 |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@ Older householders and people living alone do explain a part of the fall in the 
 - Ages of the whole country: Census Bureau estimates for July 1 of 1950, 1960 and 2025.
 - Everybody and everybody 18 and older, July 1, 2026: Census Bureau, released December 2026. It gives 71.2 million kids. The ages from 18 to 64 aren't out for 2026 yet.
 - Second count for 2025: American Community Survey, tables B11003 and B11005, 24.8% against 24.9% here. Every child under every roof, grandchildren too: 28.0%.
+- With any parent in the home, not only its head, it is 26.2% in 2026: Current Population Survey, public file of March 2026, our count.
 - Second count for 1950, 1960 and 1970: "Historical Statistics of the United States" (1975), series A 353-354, read from the scan. It agrees within 0.1 points.
 - The Census Bureau's release of November 17, 2026 gives 38% as a share of families (not of homes). The same table gives 38.1%.
 

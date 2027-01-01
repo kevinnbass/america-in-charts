@@ -33,6 +33,7 @@ def check():
     ok('fathers in the middle fifth, sons born 1940 and 1984', (r0(fifth(1940, 2)), r0(fifth(1984, 2))), (96, 39))
     ok('by fifth, 1940', [r0(fifth(1940, k)) for k in range(5)], [97, 97, 96, 95, 83]); ok('by fifth, 1984', [r0(fifth(1984, k)) for k in range(5)], [63, 46, 39, 30, 16])
     ok('without fathers at zero, sons 1940 and 1984', (r0(without_zero(SONS, 1940)), r0(without_zero(SONS, 1984))), (93, 39)); ok('without fathers at zero, daughters 1940 and 1984', (r0(without_zero(DAU, 1940)), r0(without_zero(DAU, 1984))), (24, 23))
+    ok('fathers above zero, the average of the 100 income steps, sons 1940 and 1984', [f'{sum(float(PC[y][f"p{i}"]) for i in range(1, 101)) / 100:.1f}' for y in (1940, 1984)], ['93.4', '38.8'])
     ok('daughters 1984', r0(DAU[1984]), 26); ok('children against parents, 1940, 1980, 1984', [round(KIDS[y]) for y in (1940, 1980, 1984)], [92, 50, 50])
     O = other(); ok('by family size, children 1940 and 1984', (r0(O[1940]['divided_by_root_of_family_size']), r0(O[1984]['divided_by_root_of_family_size'])), (93, 60)); ok('inflation 2 points lower, 1940 and 1984', (r0(O[1940]['inflation_2_points_lower_every_year']), r0(O[1984]['inflation_2_points_lower_every_year'])), (95, 69))
     W = {r['name_in_the_table']: float(r['percent']) for r in tsv('table5_what_if.tsv')}; ok('born 1980: as it was, faster growth, growth shared as before', [r0(W[k]) for k in ('abs_mob_1980obs', 'abs_mob_1980hh', 'abs_mob_1980ll')], [50, 62, 80])

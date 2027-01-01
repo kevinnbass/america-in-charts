@@ -33,7 +33,7 @@ def frame(c, top, bottom, hi, ticks, label):
     for y in (1950, 1960, 1980, 2000, 2026): e = y in (1960, 2026); c.t(X(y), bottom + 40, str(y), 92 if e else 76, INK if e else MUTE, 700 if e else 400, 'ma')
     return X, Y, grid
 def card1():
-    c = Card(3750); top = c.head('American homes', ['Homes raising a child:', '49% in 1960, 24% now'], ['Homes where a mom or dad is raising a child under 18'])
+    c = Card(3750); top = c.head('American homes', ['Homes raising a child:', '49% in 1960, 24% now'], ['Homes whose head is raising his or her own child under 18'])
     X, Y, grid = frame(c, top + 40, 3080, 64, (0, 20, 40), lambda q: f'{q}%')
     c.d.polygon([(X(y), Y(share[y])) for y in ys] + [(X(2026), Y(0)), (X(1950), Y(0))], fill=SOFT); grid()
     c.d.line([(X(y), Y(share[y])) for y in ys], fill=ACC, width=26, joint='curve')
@@ -42,7 +42,7 @@ def card1():
     x = X(2026) + 75; c.t(x, Y(share[2026]), f'{share[2026]:.0f}%', 235, ACCT, 700, 'lm'); c.t(x + 8, Y(share[2026]) + 165, 'the lowest', 84, ACCT, 600); c.t(x + 8, Y(share[2026]) + 263, 'on record', 84, ACCT, 600)
     c.foot(3265, ['Every year from 1950 to 2026. Own, step and adopted children count.', 'Source: U.S. Census Bureau, Current Population Survey, tables FM-1 and HH-1.']); c.save('CARD.png')
 def card2():
-    c = Card(3750); top = c.head('American homes since 1960', ['84 million more homes,', '8 million more with kids'], ['All homes, and homes where a mom or dad', 'is raising a child under 18'])
+    c = Card(3750); top = c.head('American homes since 1960', ['84 million more homes,', '8 million more with kids'], ['All homes, and homes whose head is raising', 'his or her own child under 18'])
     X, Y, grid = frame(c, top + 90, 3080, 145, (0, 50, 100), lambda q: f'{q}M' if q else '0')
     a, b = [(X(y), Y(hh[y][0] / 1000)) for y in ys], [(X(y), Y(fm[y][1] / 1000)) for y in ys]
     c.d.polygon(a + [(X(2026), Y(0)), (X(1950), Y(0))], fill='#eeebe2'); c.d.polygon(b + [(X(2026), Y(0)), (X(1950), Y(0))], fill=SOFT); grid()

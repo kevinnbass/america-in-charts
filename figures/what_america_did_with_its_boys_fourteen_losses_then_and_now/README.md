@@ -11,10 +11,10 @@
 | 3 | Cub Scout or Boy Scout, boys 8 to 17 | 21 (1972) | 4 (2025) |  | no number for girls on our page | [page](../one_in_five_boys_was_a_scout_now_one_in_26/) |
 | 4 | Read for fun almost daily, age 13 | 30 (1984) | 11 (2025) | 41, 17 | girls lost about as much or more | [page](../boys_who_read_for_fun_almost_every_day_30_percent_in_1984_11_percent_now/) |
 | 5 | Have a job, ages 16 to 19 | 52 (1979) | 30 (2026) | 45, 32 | boys lost more | [page](../half_of_teenage_boys_had_a_job_now_three_in_ten/) |
-| 6 | Took a full credit of shop, high school graduates | 38 (1990) | 22 (2019) | 5, 3 | boys lost more | [page](../boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/) |
+| 6 | Full credit in a shop subject (construction, manufacturing or transportation), high school graduates | 38 (1990) | 22 (2019) | 5, 3 | boys lost more | [page](../boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/) |
 | 7 | Below lowest reading level, 12th grade | 25 (1992) | 37 (2024) | 16, 27 | girls lost about as much or more | [page](../boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/) |
 | 8 | Never go out on a date, 12th grade | 15 (1976) | 54 (2024) | 16, 54 | girls lost about as much or more | [page](../twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/) |
-| 9 | Saw a friend that day, ages 15 to 24 | 49 (2003 to 2005) | 29 (2023 to 2025) | 44, 23 | girls lost about as much or more | [page](../half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/) |
+| 9 | Saw a friend or neighbor that day, ages 15 to 24 | 49 (2003 to 2005) | 29 (2023 to 2025) | 44, 23 | girls lost about as much or more | [page](../half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/) |
 | 10 | No driver's license, ages 20 to 24 | 7 (1980) | 22 (2024) | 15, 24 | boys lost more | [page](../one_in_five_young_men_has_no_drivers_license/) |
 | 11 | Men among bachelor's degrees, new graduates | 57 (1970) | 42 (2024) | 43, 58 | boys lost, girls gained | [page](../every_degree_1970_to_now_men_went_from_ahead_to_behind/) |
 | 12 | Live with their parents, ages 25 to 34 | 9 (1970) | 20 (2026) | 7, 16 | girls lost about as much or more | [page](../more_men_aged_25_to_29_live_with_their_parents_than_with_a_wife/) |

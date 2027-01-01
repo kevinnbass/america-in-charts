@@ -46,7 +46,7 @@ def card1():
         if a in g: c.t(xg, m, f'{whole(r, 8, a)} → {whole(r, 8, b)}', 78, GIRL, 400, 'rm')
         elif g: c.t(xg, m, f'now {whole(r, 8, b)}', 78, GIRL, 400, 'rm')
         y += step
-    c.foot(y + 5, ['All rows on one scale. Empty at right: no number for girls on our page.', 'Scouts of 2025 include the girls who have joined.', 'Sources: Census Bureau, Labor, Education and Transportation Departments,', 'the Scouts, University of Michigan (V. Singh, NYU). Each row on our page.']); c.save('CARD.png')
+    c.foot(y + 5, ['All rows on one scale. Empty at right: no number for girls on our page.', 'Scouts of 2025 include girls and children under 8.', 'Sources: Census Bureau, Labor, Education and Transportation Departments,', 'the Scouts, University of Michigan (V. Singh, NYU). Each row on our page.']); c.save('CARD.png')
 def card2():
     three = sorted((r for r in rows() if sort(r)[2] is not None), key=lambda r: -sort(r)[2])[:3]; three.sort(key=lambda r: r[1]); name = {'job': 'A first job', 'shop': 'Shop class', 'degree': 'A degree'}
     sub = {'job': ['have a job,', 'ages 16 to 19'], 'shop': ['graduates with a', 'full shop credit'], 'degree': ["share of new", "bachelor's degrees"]}

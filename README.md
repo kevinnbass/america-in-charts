@@ -72,9 +72,9 @@ Folder: [figures/abortion_73_million_a_year_all_deaths_61_million/](figures/abor
 
 #### Homes raising a child: 49% in 1960, 24% in 2026
 
-![The share of American homes where a mom or dad is raising a child fell from 49% in 1960 to 24% in 2026](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/CARD.png)
+![The share of American homes whose head is raising his or her own child under 18 fell from 49% in 1960 to 24% in 2026](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/CARD.png)
 
-In 1960 a mom or dad was raising a child in 49 percent of American homes, in 2026 in 24 percent, the lowest since the yearly count began in 1950. Every year, kids for every 100 adults under 65, and homes with any child under the roof. What speaks against a big reading: America has more children in all than in 1960, more old and single people have a home of their own, and nothing here measures a cause.
+In 1960 the head of the home was raising his or her own child in 49 percent of American homes, in 2026 in 24 percent, the lowest since the yearly count began in 1950. Every year, kids for every 100 adults under 65, and homes with any child under the roof. What speaks against a big reading: America has more children in all than in 1960, more old and single people have a home of their own, and nothing here measures a cause.
 
 Folder: [figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/) · [LIMITS](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/LIMITS.md)
 

@@ -13,8 +13,9 @@
 - **Who sits the reading test.** Fewer boys drop out now, so more weak readers are there to be tested. Half of the boys' rise came between 1992 and 1994.
 - **No job and not looking:** 44% of these men say they are ill or disabled, 17% take care of home or family, 12% are in school, 11% are retired.
 - **Never married doesn't mean alone.** In 2024, 23.2% of these men around 40 lived with a partner.
-- **Shop class** ends with the class of 2019. With engineering counted in, boys go from 48% to 37%.
-- **The Scouts** count themselves, some names of the early 1970s were made up (less than 1%), and the girls of 2025 are in the number.
+- **Shop class** is a full credit in construction, manufacturing or transportation. It ends with the class of 2019. With engineering counted in, boys go from 48% to 37%.
+- **The Scouts** count themselves, some names of the early 1970s were made up (less than 1%), and the girls of 2025 are in the number. So are children under 8: Cub Scouts began at 8 in 1972 and begin at 5 today, and the share is of boys 8 to 17 in both years.
+- **Saw a friend or neighbor** means a friend, neighbor or acquaintance in at least one activity of the day, paid work left out.
 - **The dating numbers** are one professor's count, made with an AI program, and tested on that page against three others.
 - **Whole numbers.** 31 for never married is 7,158,430 of 22,728,143 men, 31.496%; the table prints 31.5. 9 for men who lived with their parents in 1970 is 1,129,000 of 11,929,000, 9.46%; the table prints 9.5. 44 for women who saw a friend is the whole number printed on that page; its table shows 44.5.
 - **Work deaths, church and military service** are in table 3 and not on the card. Work killed 5,774 men in 1992 and 4,657 in 2024. The high shares of men who had served belong to the wars and the draft.
