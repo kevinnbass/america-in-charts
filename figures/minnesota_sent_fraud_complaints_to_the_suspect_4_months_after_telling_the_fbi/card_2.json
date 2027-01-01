@@ -1,0 +1,13 @@
+{
+ "title": "Minnesota told the FBI, then paid the nonprofit *$98.4 million* more",
+ "sub": "State payments to Feeding Our Future, by fiscal year. The state told the FBI of its suspicions in April 2021",
+ "bars": {"head": "", "rows": [
+  {"name": "July 2019 to June 2020", "value": 4.8, "label": "$4.8 million"},
+  {"name": "July 2020 to June 2021", "value": 140.3, "label": "$140.3 million"},
+  {"name": "July 2021 to June 2022", "value": 98.4, "label": "$98.4 million", "red": true}
+ ]},
+ "foot": [
+  "Payments, not losses. Federal meal money, in dollars of each year. The state stopped paying on January 20, 2022, the day the FBI searched the office.",
+  "Source: Minnesota Office of the Legislative Auditor, June 13, 2024, Exhibit 2.2 on page 15, and pages 88 and 94."
+ ]
+}

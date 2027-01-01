@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not "can't read".** Below Basic means a score under 265 of 500. Seniors just under the line and far under it are counted alike.
+- **Levels on trial.** The levels are set by the judgment of a panel of teachers, specialists and members of the public. The department uses them on a trial basis.
+- **No verdict on grade level or on diplomas.** The levels aren't the states' standards for a grade, and the tables don't say who graduated.
+- **Seniors only.** Dropouts and everybody else outside 12th grade aren't tested. The numbers don't describe all Americans of that age.
+- **The sum on dropouts is rough.** It uses the share of people aged 18 and 19 who had dropped out, measured each October, as a stand-in for who was missing from 12th grade. It is a ceiling only if nothing else changed. Other changes in who the seniors are, such as their home language or their parents' schooling, aren't in it.
+- **Different seniors each time.** No pupil was followed. "Lost 24 points" compares the score at the 10th percentile in 1992 with the score at the 10th percentile in 2024.
+- **The percentiles are edges, not averages.** The 10th percentile is the score that 10% of seniors stay under. It isn't the average of the weakest tenth.
+- **Extra help.** Since 1998, pupils with disabilities and English learners may get extra help (accommodations). In 1998 both forms were given: 23.0% without, 23.7% with. The card uses the second. The tests of 1992 and 1994 allowed none.
+- **Tablets.** In 2019 some seniors took the test on a device and some on paper. In 2024 all took it on a tablet or a Chromebook.
+- **Taking part.** In 2024, 68% of the chosen seniors took part after makeup sessions, and 26% of the private schools first chosen. Results are weighted. Private schools alone aren't reported for that reason. In public schools alone the share below Basic was 22% in 1992 and 33% in 2024.
+- **Boys and girls since 2019.** The rise of girls (24.3% to 27.0%) is significant, that of boys (35.4% to 36.5%) isn't. Since 1992 both are.
+- **Other tests say other things.** This is the main test of 12th grade. The department's separate long-term tests of younger pupils have another form and another history.
+- **Spending** is for public schools of all grades, with support services and meals, without buildings. 2022-23 includes federal pandemic money and leaves out prekindergarten in California. The test also covers private schools.
+- **No cause.** Nothing here says what part schools, homes, screens, the pandemic or a change in who the seniors are had.

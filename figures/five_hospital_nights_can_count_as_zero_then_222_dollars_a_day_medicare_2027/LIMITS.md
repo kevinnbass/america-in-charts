@@ -1,0 +1,13 @@
+# What this page can't carry
+- **Five nights is an example.** Medicare's rule names no number of nights. It says that time under observation doesn't count, overnight or not. Five nights under observation therefore add 0 days. The page gives no count of five-night stays.
+- **Original Medicare only.** Private Medicare Advantage plans may drop the 3 days and may charge for days 1 to 20. Their rules are their own.
+- **The 3 days aren't asked of everybody.** Patients of a doctor in an Accountable Care Organization with an approved waiver may not need them.
+- **Three days are needed, but not enough.** The patient must have Part A with days left, need daily skilled nursing or therapy, go to a Medicare-certified nursing home, and generally enter within 30 days of leaving the hospital.
+- **Observation isn't unpaid.** Part B covers it, with a share for the patient. What fails is the later test for the nursing home.
+- **100 days is a limit, not a promise.** It is up to 100 days in each benefit period. A benefit period ends after 60 days in a row without inpatient hospital care or skilled care in a nursing home. It isn't a calendar year.
+- **Day 101.** Medicare says "all costs" and names no amount. The arrow on the second card stands for no number of dollars.
+- **Other insurance.** Medigap, Medicaid and other cover can pay part of the daily $222 or more. The $17,760 is arithmetic, 80 times $222.
+- **The fast appeal** is for patients who were admitted and then changed to observation during the same stay. It doesn't exist for somebody who was under observation throughout. Winning it doesn't settle the other conditions.
+- **The notice.** It is required when observation lasts more than 24 hours. Hospitals may give it earlier, and must do so before hour 36 if the patient leaves, is moved or is admitted.
+- **The counts are of 2012.** They are hospital stays, not people, paid by Original Medicare, without critical access hospitals and some others. They say nothing about today. The 617,702 stays include stays that began under observation and ended with one or two nights as an inpatient. The report doesn't say how many of those patients needed a nursing home.
+- **No cause and no blame.** The 3 days are in the law. Why a doctor or a hospital chose observation in any case isn't measured here.

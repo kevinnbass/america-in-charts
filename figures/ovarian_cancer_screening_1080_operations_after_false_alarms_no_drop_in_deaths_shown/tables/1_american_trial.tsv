@@ -1,0 +1,3 @@
+group	women_assigned	women_with_an_ovary_counted	ovarian_cancer_deaths_median_12.4_years	deaths_per_10000_person_years	ovarian_cancer_deaths_median_17_years	deaths_per_10000_person_years	false_alarms	surgery_after_a_false_alarm	of_them_with_a_serious_complication
+offered_screening	39105	34253	118	3.1	246	4.4	3285	1080	163
+usual_care	39111	34304	100	2.6	209	3.8	not given	not given	not given

@@ -1,0 +1,12 @@
+kind_of_crime	suspects_in_matters_concluded	prosecuted_in_district_court_percent	disposed_of_by_magistrate_percent	declined_percent	sum_of_the_three_percent	median_days_all	median_days_to_prosecute	median_days_to_magistrate	median_days_to_decline
+Fraud	14041	43.7	2.9	52.3	98.9	594	297	416	812
+Regulatory public order	2870	36.2	12.9	50.9	100.0	295	29	27	694
+Other property	1902	48.7	6.5	44.7	99.9	271	98	145	573
+Violent	4094	52.2	6.3	41.5	100.0	145	53	112	386
+Other public order	14395	48	12.4	39.6	100.0	224	69	90	600
+Weapons	12580	67.8	3.4	28.8	100.0	79	42	83	357
+Drug	23380	70.5	6.2	23.4	100.1	104	34	103	679
+Immigration	32218	77.6	20.9	1.5	100.0	20	21	13	611
+Property, total	15943	44.3	3.4	52.4	100.1	552	251	304	791
+Public order, total	17265	46	12.5	41.5	100.0	233	64	82	614
+All offenses	105518	63.6	11	25.4	100.0	47	26	22	627

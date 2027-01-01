@@ -1,0 +1,5 @@
+group	people	percent_of_people	where_from
+no_visit_in_the_year_before	166779	69.5	printed, p. 8
+a_visit_in_the_year_but_fewer_than_two_in_six_months	26306	11.0	worked out: 193,085 - 166,779
+two_or_more_visits_in_the_six_months_before	46859	19.5	worked out: 239,944 - 193,085
+all	239944	100.0	printed, p. 14

@@ -1,0 +1,21 @@
+id	source	page	words
+people	audit	14	These tests were provided to 239,944 enrollees.
+tests	audit	14	for 450,795 genetic tests billed under CPT23 code 81408 that had dates of service from CYs 2018 through 2021.
+relationship	audit	8	of the 239,944 total enrollees associated with the genetic tests billed under CPT code 81408, 193,085 (80 percent) did not have an established relationship with the ordering provider shown on the claim. In addition, of these 193,085 enrollees, 166,779 had not visited the ordering provider in the year before the date of service.
+definition	audit	6	we defined “established relationship” as an enrollee having had at least two visits with the ordering provider in the 6 months before the date of service on the claim.
+rule	audit	7	For a clinical laboratory test to be covered under Medicare Part B, the ordering provider must be treating the enrollee for a specific medical problem and use the results of the test in the management of that problem (42 CFR § 410.32(a)).
+price	audit	4	In 2021, the Medicare payment amount for CPT code 81408 on the CLFS was $2,000, which was the highest payment amount of all of the Tier 1 and Tier 2 MPPs.
+rare	audit	3	The majority of the examples of diseases associated with the 24 genes listed for CPT code 81408 in AMA’s CPT are rare diseases that manifest in childhood
+hypertension	audit	8	Our analysis of claims data identified I10, Essential (primary) hypertension (i.e., high blood pressure), as the principal diagnosis code that was included on the most claims billed under CPT code 81408.
+hypertension_officials	audit	8	MAC officials told us that the use of CPT code 81408 is not reasonable and necessary in connection with hypertension.
+two_contractors	audit	12	the other two MACs (whose payments made up 97 percent ($865.7 million) of the total Medicare Part B payments for CPT code 81408 during our audit period) had LCAs that stated that there were no diagnosis-code limitations for CPT code 81408. During the last 2 months of our audit period, both MACs issued new LCA guidance that limited the use of CPT code 81408. As a result, there were no longer Medicare payments for CPT code 81408 for either MAC by the end of our audit period.
+tests_2021	audit	10	in CY 2021, laboratories billed 137,138 genetic tests under CPT code 81408
+no_medical_review	audit	6	We did not review supporting documentation associated with the Medicare Part A and Part B data or use medical review to determine the accuracy of coding or medical necessity of the genetic tests.
+medicare_answer	audit	22	Without conducting medical or coding reviews, it is important to emphasize that the claims identified by the OIG were identified as being at risk of improper payment and are not confirmed overpayments.
+owner	fall_report	13	The owner of two laboratories was convicted and sentenced to 13 years in prison for his role in a $359 million scheme to bill Medicare for medically unnecessary genetic tests that were induced by kickbacks.
+call_centers	fall_report	13	The scheme used call centers and telemedicine doctors to obtain DNA samples and signed doctors’ orders.
+not_treating	fall_report	13	The providers the owner used to obtain these orders were not the beneficiaries’ treating physicians and did not use the genetic testing results to treat the beneficiaries.
+warning	fraud_alert		Scammers are offering Medicare beneficiaries "free" screenings or cheek swabs for genetic testing to obtain their Medicare information for identity theft or fraudulent billing purposes.
+advice_kit	fraud_alert		If a genetic testing kit is mailed to you, don't accept it unless it was ordered by your physician. Refuse the delivery or return it to the sender.
+advice_doctor	fraud_alert		A physician that you know and trust should assess your condition and approve any requests for genetic testing.
+alert_day	fraud_alert		Last updated: September 27, 2019

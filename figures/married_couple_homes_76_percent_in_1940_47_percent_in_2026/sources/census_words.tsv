@@ -1,0 +1,7 @@
+term	page	words
+householder	7-3	The householder refers to the person (or one of the persons) in whose name the housing unit is owned or rented (maintained) or, if there is no such person, any adult member, excluding roomers, boarders, or paid employees. If the house is owned or rented jointly by a married couple, the householder may be either the husband or the wife.
+household	7-3	The count of households excludes persons living in group quarters, such as military barracks and institutions.
+family	7-1	A family is a group of two persons or more (one of whom is the householder) residing together and related by birth, marriage, or adoption.
+nonfamily householder	7-9	A nonfamily householder (formerly called a primary individual) is a person maintaining a household while living alone or with nonrelatives only.
+related subfamily	7-11	The most common example of a related subfamily is a young married couple sharing the home of the husband's or wife's parents. The number of related subfamilies is not included in the number of families.
+error of the 2026 count	PDF page 369, Appendix G, Table 4	Number of married-couple family households (x) 64,720,000. Standard error 344,000. 90-percent confidence interval 64,150,000 to 65,290,000

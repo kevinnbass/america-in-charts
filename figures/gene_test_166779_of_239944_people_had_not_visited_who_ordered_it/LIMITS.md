@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Claims, not medical records.** The auditors compared the claims for the test with the Medicare Part A and Part B claims of the same people. They did no medical review and no review of the coding. Whether one person needed the test is not judged.
+- **Risk, not proof.** The audit speaks of payments "at risk of improper payment". Medicare's agency stresses that they are not confirmed overpayments. Nothing here is a count of fraud.
+- **Ordering provider.** A physician or another practitioner who may order tests. A visit counts if Medicare's claims show it with that provider. A visit to another doctor, or one that left no such claim, is not in the count.
+- **Two measures.** "Established relationship" is the auditors' own working definition: two visits or more in the six months before. 193,085 people fell short of it. 166,779 of them had no visit in the whole year before. The card shows the narrower number.
+- **Subtraction.** 26,306 and 46,859 are not printed in the audit. They come from 193,085 - 166,779 and 239,944 - 193,085.
+- **One code, four years.** Billing code 81408, dates of service from 2018 through 2021, people with Medicare Part B claims. It says nothing on other gene tests or on later years.
+- **The dollars.** The shares by diagnosis are shares of the money of four years taken together, in the dollars of those years. $2,000 is the price of one test in 2021.
+- **Ten diagnoses of 2,679.** They are the ten with the most money. The descriptions on the card are short plain forms; the official ones are in `tables/2_main_diagnosis_share_of_payments.tsv`. Cancer history, heart muscle disease and genetic risk are reasons for other gene tests. The audit says that none of the ten was listed as an example of a disease commonly associated with the genes of this code.
+- **One printed percent.** The audit prints 3.9% for digestive cancer in the family; its own dollars give 3.848%, which rounds to 3.8%. The table and the card keep the printed number.
+- **Some uses in older people are proper.** The audit names a gene for a dangerous reaction to anesthesia.
+- **The separate case.** One selected example in a report to Congress. The report doesn't say how the $359 million was worked out, how much Medicare paid or how many people were tested. It is not a rate for doctors, laboratories or tests. Its sentence on the use of the results is about the providers used for these orders and nobody else. It doesn't say that they were charged or that results were never sent to anybody.
+- **Patients.** Nothing here says that a patient did anything wrong.

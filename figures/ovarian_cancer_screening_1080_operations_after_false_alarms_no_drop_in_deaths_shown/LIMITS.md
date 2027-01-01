@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **No drop shown, not "no one was helped".** A trial compares groups. It can't say what would have happened to one woman. In the British trial the hazard ratio is 0.96 for the blood test (95% range 0.83 to 1.10) and 0.94 for the ultrasound (0.82 to 1.08).
+- **More deaths in the American screening group prove no harm.** 246 against 209 gives a rate ratio of 1.18 with a 95% range from 0.98 to 1.4. That includes no difference.
+- **Women without symptoms.** Both trials tested women who had not come to a doctor because of complaints. They say nothing against examining a woman who has symptoms.
+- **Family risk.** The British trial left out women with an increased family risk of ovarian cancer. The American trial didn't, and 17.4% of its women reported breast or ovarian cancer in the family. Neither trial settles what helps women with an inherited high risk.
+- **Who was in the trials.** 96% of the British and 88% of the American women were white. British women were 50 to 74 and past menopause, American women 55 to 74.
+- **The two trials tested differently.** The American trial used a fixed limit for the blood test and sent women to their own doctors. The British one followed the change in each woman's blood value and had its own clinicians. The American rate of complications (15.1% of those operated on) doesn't describe the British trial (3.1% and 3.5%).
+- **Operations.** 1,080 is the number of women with surgery after a false alarm. The summary doesn't say how many of them lost an ovary, and doesn't call all of these operations avoidable. It gives no such number for the group with usual care. Ovary removal for any reason was reported by 1,771 women in the screening group (7.7%) and 1,304 in the other (5.8%).
+- **False alarms.** The 3,285 had at least one in up to six rounds. In the British group with the blood test it was 4,513 of 50,031 in the first round and 20,340 of 46,067 in all later rounds together. These two overlap and must not be added. For the ultrasound group only the first round is given: 5,734 of 48,177.
+- **Different lengths of time.** The operations belong to the years of screening and the checks after it, the deaths to a median of 17 years.
+- **How many women.** 39,105 and 39,111 were assigned in the American trial. The card says about 34,000 in each group, because women without ovaries aren't counted: 34,253 and 34,304 in the first report. The summary gives no group sizes for the later count of deaths, only the rates per 10,000 women and year.
+- **Which cancers.** The American count includes cancers of the fallopian tubes and the peritoneum (the lining of the belly). The British long count is ovarian and tubal cancer by a newer classification, which includes cases once called peritoneal.
+- **39% more early cancers.** The article's 39.2% is measured per year of observation. Counted per woman it is 38%. The fall of 10.2% in stage 3 and 4 together has a range that includes no change; the fall of 24.5% in stage 4 alone doesn't.
+- **Two official pages differ.** The National Cancer Institute's page prints 0.94 as the hazard ratio of the British blood test; the article itself prints 0.96. The article's number is used here.
+- **Older treatment.** British screening ended in 2011. The researchers write that newer treatments could have improved outcomes.
+- **All causes of death** are not the subject here.
+- **Not medical advice.**

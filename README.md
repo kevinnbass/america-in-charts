@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Homes headed by a married couple: 76% in 1940, 47% in 2026
+
+![Share of American homes headed by a married couple, 1940 to 2026: 76% in 1940, below 50% for the first time in 2008, 47% in 2026](figures/married_couple_homes_76_percent_in_1940_47_percent_in_2026/CARD.png)
+
+In 1940, 76% of American homes were headed by a married couple; in 2026 it was 47%, and the share fell below half for the first time in 2008. What speaks against a big reading: the number of married homes grew from 26.6 to 64.7 million, the country got older, the share rose a little from 2025 to 2026, and it counts homes, not people.
+
+Folder: [figures/married_couple_homes_76_percent_in_1940_47_percent_in_2026/](figures/married_couple_homes_76_percent_in_1940_47_percent_in_2026/) · [LIMITS](figures/married_couple_homes_76_percent_in_1940_47_percent_in_2026/LIMITS.md)
+
 #### Foster children spent the night in government offices 2,698 times, January 2022 to June 2023
 
 ![The number 2,698 beside the passage of page 12 of the audit on office stays, with "no other appropriate options were available" and "often lack essential amenities such as beds, showers, and full kitchen facilities" marked in yellow](figures/foster_children_spent_the_night_in_government_offices_2698_times_2022_2023/CARD.png)
@@ -521,6 +529,62 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Yearly funding bills: 67.5% of federal spending in 1962, 26.7% in 2025
+
+![Two lines, fiscal years 1962 to 2025, as a share of all federal spending: yearly funding bills fall from 67.5% to 26.7%, federal health programs rise from 2.1% to 31.2%](figures/yearly_funding_bills_67_5_percent_of_federal_spending_in_1962_26_7_in_2025/CARD.png)
+
+Yearly funding bills made up 67.5% of all federal spending in fiscal 1962 and 26.7% in fiscal 2025, while federal health programs went from 2.1% to 31.2%. What speaks against a big reading: Congress can change the other laws whenever it wants, most of the drop (36.5 of 40.8 points) is defense, the yearly bills more than doubled after inflation, and the share was lower in 2021 (24.0%) than in 2025.
+
+Folder: [figures/yearly_funding_bills_67_5_percent_of_federal_spending_in_1962_26_7_in_2025/](figures/yearly_funding_bills_67_5_percent_of_federal_spending_in_1962_26_7_in_2025/) · [LIMITS](figures/yearly_funding_bills_67_5_percent_of_federal_spending_in_1962_26_7_in_2025/LIMITS.md)
+
+#### 166,779 of 239,944 people had not visited the provider who ordered their $2,000 gene test
+
+![Of 239,944 people, 166,779 had no visit to the ordering provider in the year before the test, 26,306 had a visit that year but fewer than two in six months, and 46,859 had two or more visits in six months](figures/gene_test_166779_of_239944_people_had_not_visited_who_ordered_it/CARD.png)
+
+From 2018 through 2021 one $2,000 gene test was billed to Medicare for 239,944 people, and 166,779 of them (69.5%) had not visited the provider who ordered it in the year before. What speaks against a big reading: the federal auditors used claims and judged no medical need, it is one billing code, and the payments for it had stopped by the end of 2021.
+
+Folder: [figures/gene_test_166779_of_239944_people_had_not_visited_who_ordered_it/](figures/gene_test_166779_of_239944_people_had_not_visited_who_ordered_it/) · [LIMITS](figures/gene_test_166779_of_239944_people_had_not_visited_who_ordered_it/LIMITS.md)
+
+#### Medicare's drug plans paid $562 million in prescriptions for an over-the-counter gel
+
+![The passage of the inspectors' report on generic Voltaren, with $562.1 million, almost 16 million and more than 1 year after marked in yellow, and the number 15.9 million filled prescriptions](figures/medicare_drug_plans_paid_562_million_for_an_over_the_counter_gel_2021_to_2023/CARD.png)
+
+From 2021 through 2023, Medicare's drug plans paid pharmacies $562 million for almost 16 million filled prescriptions of generic Voltaren, an arthritis gel, more than a year after the brand went on sale without a prescription in 2020. What speaks against a big reading: the plans followed Medicare's own list and guidance, the inspectors ask for no money back, the sum is no saving because some patients would have needed another drug, and the count ends with 2023.
+
+Folder: [figures/medicare_drug_plans_paid_562_million_for_an_over_the_counter_gel_2021_to_2023/](figures/medicare_drug_plans_paid_562_million_for_an_over_the_counter_gel_2021_to_2023/) · [LIMITS](figures/medicare_drug_plans_paid_562_million_for_an_over_the_counter_gel_2021_to_2023/LIMITS.md)
+
+#### Poverty in 2025: 1.6% of people who worked full time all year, 27.3% of people who didn't work
+
+![Share of people aged 18 to 64 below the official poverty line in 2025: full time all year 1.6%, full time for part of the year 8.7%, part time 13.7%, didn't work 27.3%](figures/full_time_all_year_1_6_percent_poor_no_work_27_3_percent_in_2025/CARD.png)
+
+In 2025, 1.6% of the people aged 18 to 64 in the United States who worked full time all year were below the official poverty line, against 27.3% of those who didn't work. What speaks against a big reading: it is a count and not a cause, a quarter of the people without work were ill or disabled (without them it is 25.0%), poverty is counted by family income, and on the broader supplemental measure the two rates are 4.1% and 31.3%.
+
+Folder: [figures/full_time_all_year_1_6_percent_poor_no_work_27_3_percent_in_2025/](figures/full_time_all_year_1_6_percent_poor_no_work_27_3_percent_in_2025/) · [LIMITS](figures/full_time_all_year_1_6_percent_poor_no_work_27_3_percent_in_2025/LIMITS.md)
+
+#### Ovarian cancer screening: 1,080 operations after false alarms, no drop in deaths shown
+
+![American trial: 209 ovarian cancer deaths without screening, 246 with screening, 1,080 women with surgery after a false alarm](figures/ovarian_cancer_screening_1080_operations_after_false_alarms_no_drop_in_deaths_shown/CARD.png)
+
+In a large American trial of ovarian cancer screening (women assigned 1993 to 2001), 1,080 women had surgery after a false alarm, 163 of them had at least one serious complication, and over a median of 17 years there was no drop in ovarian cancer deaths (246 with screening, 209 without); a British trial with 202,638 women showed no significant drop after 16 years, though a yearly blood test found 39% more cancers early. What speaks against a big reading: "no drop shown" doesn't mean that nobody was helped, the gap between 246 and 209 can be chance, treatment has improved since, and the trials are about women without symptoms, not about women with symptoms or an inherited high risk.
+
+Folder: [figures/ovarian_cancer_screening_1080_operations_after_false_alarms_no_drop_in_deaths_shown/](figures/ovarian_cancer_screening_1080_operations_after_false_alarms_no_drop_in_deaths_shown/) · [LIMITS](figures/ovarian_cancer_screening_1080_operations_after_false_alarms_no_drop_in_deaths_shown/LIMITS.md)
+
+#### Five nights in a hospital bed can count as zero for Medicare
+
+![Medicare's words: time under observation doesn't count toward the 3-day qualifying inpatient hospital stay, even if you're there overnight. Beside it a large 0](figures/five_hospital_nights_can_count_as_zero_then_222_dollars_a_day_medicare_2027/CARD.png)
+
+Before Original Medicare pays for skilled care in a nursing home, it usually asks for 3 days in a row as an admitted hospital patient, and nights "under observation" count as 0 of them; if the days count, day 20 costs $0, day 21 costs $222 in 2027, and from day 101 the patient pays everything. What speaks against a big reading: most observation stays were short (63% had one night or none in 2012), Medicare often paid anyway in 2012, private plans and some doctor groups can drop the 3 days, and the counts of nights are of 2012, not of today.
+
+Folder: [figures/five_hospital_nights_can_count_as_zero_then_222_dollars_a_day_medicare_2027/](figures/five_hospital_nights_can_count_as_zero_then_222_dollars_a_day_medicare_2027/) · [LIMITS](figures/five_hospital_nights_can_count_as_zero_then_222_dollars_a_day_medicare_2027/LIMITS.md)
+
+#### Minnesota suspected fraud, then had the suspect investigate itself
+
+![A passage from the auditor's report with the key words marked: "investigate itself", "roughly four months after sharing its fraud concerns", "with the FBI"](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/CARD.png)
+
+In April 2021 Minnesota's education department told the FBI that it suspected fraud at the nonprofit Feeding Our Future, roughly four months later it referred complaints about that nonprofit back to it, and in the fiscal year from July 2021 it paid it $98.4 million. What speaks against a big reading: sending a sponsor complaints about its sites is often reasonable, for 17 of the 30 numbered complaints the auditor's timeline names another step or none, the department denied about 280 sites and faced a contempt ruling in court, and payments are not losses.
+
+Folder: [figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/) · [LIMITS](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/LIMITS.md)
 
 #### The VA packed the letter, never sent it, then denied the veteran
 
@@ -1084,6 +1148,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### High school seniors below the lowest reading level: 20% in 1992, 32% in 2024
+
+![Share of U.S. 12th graders below the lowest reading level in every test from 1992 to 2024: 20% in 1992, 32% in 2024](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/CARD.png)
+
+In 1992, 20% of American 12th graders scored below Basic, the lowest level of the national reading test; in 2024 it was 32%, and the weakest readers lost the most (down 24 points at the 10th percentile, no significant change at the 90th). What speaks against a big reading: 1992 is the lowest of all tests and the share was already 25% in 1994, it went down in three of the tests since, fewer pupils drop out now so more weak readers are tested, and the levels are used on a trial basis.
+
+Folder: [figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/) · [LIMITS](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/LIMITS.md)
+
 #### California's community colleges: administrators up 45 percent, students down 9 percent
 
 ![Change at California's community colleges from 2013-14 to 2023-24 in full-time equivalents: administrators up 45 percent, support staff up 7, faculty up 3, students down 9](figures/california_community_colleges_administrators_up_45_percent_students_down_9_percent/CARD.png)
@@ -1254,6 +1326,22 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Federal prosecutors declined 52.3 percent of their fraud suspects in fiscal 2024
+
+![Share of suspects declined by federal prosecutors in fiscal 2024, by kind of crime: fraud 52.3 percent, drug 23.4 percent, immigration 1.5 percent](figures/federal_prosecutors_declined_52_percent_of_fraud_suspects_in_fiscal_2024/CARD.png)
+
+Federal prosecutors declined 52.3 percent of their fraud suspects in fiscal 2024, against 23.4 percent of drug suspects and 1.5 percent of immigration suspects; in fiscal 2007 it was 38.2 percent for fraud. What speaks against a big reading: a suspect isn't guilty, the report gives no reasons for 2024, its fraud row adds up to 98.9 percent instead of 100, and 2007 and 2024 come from different editions with no figure for 2017.
+
+Folder: [figures/federal_prosecutors_declined_52_percent_of_fraud_suspects_in_fiscal_2024/](figures/federal_prosecutors_declined_52_percent_of_fraud_suspects_in_fiscal_2024/) · [LIMITS](figures/federal_prosecutors_declined_52_percent_of_fraud_suspects_in_fiscal_2024/LIMITS.md)
+
+#### Oregon courts dismissed 2,296 criminal cases for lack of a lawyer
+
+![Oregon ran short of public defenders. Courts threw out 2,296 cases. By kind: misdemeanors 46%, class C felonies 36%, probation violations 10%, class B felonies 7%, all others less than 1%](figures/oregon_courts_dismissed_2296_criminal_cases_for_lack_of_a_lawyer_529_filed_again/CARD.png)
+
+Oregon courts dismissed 2,296 criminal cases from February through August 2026 because the accused had waited too long for a court-appointed lawyer: 46% were misdemeanors, 43% class B or class C felonies, and by August 31 prosecutors had filed 529 of the cases again (23%). What speaks against a big reading: these are cases, not people, nearly 1,300 of them fell in the first month after a ruling of the state's Supreme Court, a dismissed case can be filed again, and the number of people waiting for a lawyer fell from 4,117 in February 2025 to 787 on November 25, 2026, mostly for other reasons than these dismissals.
+
+Folder: [figures/oregon_courts_dismissed_2296_criminal_cases_for_lack_of_a_lawyer_529_filed_again/](figures/oregon_courts_dismissed_2296_criminal_cases_for_lack_of_a_lawyer_529_filed_again/) · [LIMITS](figures/oregon_courts_dismissed_2296_criminal_cases_for_lack_of_a_lawyer_529_filed_again/LIMITS.md)
+
 #### Police hunted a man at Butler. Trump's bodyguards were never told.
 
 ![The passage in the inspector general's report on the 102 radio transmissions, with the number 102 beside it](figures/secret_service_missed_102_radio_messages_at_butler_3_of_7_repairs_closed_by_june_30_2026/CARD.png)
@@ -1351,6 +1439,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### Facebook told Biden's White House a true story was "still problematic"
+
+![Facebook's meeting notes of March 12, 2021, with the words "is true, but still problematic" and "don't recommend" marked in yellow](figures/facebook_to_the_white_house_march_12_2021_is_true_but_still_problematic/CARD.png)
+
+Facebook's own notes of a March 12, 2021 meeting with the White House say that a true story of a doctor who dies 3 days after getting the Covid vaccine "is true, but still problematic", with the response "don't recommend", and its summary of July 16, 2021 says that it had demoted borderline Covid information "even if it is not false". What speaks against a big reading: these are short notes and an example, not a counted case; the posts stayed up, Facebook was describing its own rules, and the papers don't say how many true posts were held back.
+
+Folder: [figures/facebook_to_the_white_house_march_12_2021_is_true_but_still_problematic/](figures/facebook_to_the_white_house_march_12_2021_is_true_but_still_problematic/) · [LIMITS](figures/facebook_to_the_white_house_march_12_2021_is_true_but_still_problematic/LIMITS.md)
 
 #### Six radio companies, one Atlanta suite: $2 under the $20 million cap
 

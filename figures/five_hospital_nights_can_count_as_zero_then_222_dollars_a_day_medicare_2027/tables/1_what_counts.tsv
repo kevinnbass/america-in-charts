@@ -1,0 +1,4 @@
+time_in_the_hospital	inpatient_days_counted	inpatient_days_needed
+5 nights under observation	0	3
+1 day under observation, then 2 inpatient days (the example of Medicare)	2	3
+3 inpatient days, day of leaving not counted	3	3

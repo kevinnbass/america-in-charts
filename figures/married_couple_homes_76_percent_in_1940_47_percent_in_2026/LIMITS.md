@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Homes, not people.** A married couple is one home and a person living alone is one home. The share of people who live in a married home is another number and isn't here.
+- **Who heads the home.** What counts is whether the householder, the person in whose name the home is owned or rented, lives with a spouse. A young married couple living in the parents' home doesn't make it a married home by itself. Roomers and lodgers don't count either.
+- **A census, then a survey.** 1940 is the census of that year. From 1947 on the numbers come from a yearly sample, the Current Population Survey. The table prints 81 years and has none from 1941 to 1946. It prints them as one series and doesn't say whether the definition of a home was the same in 1940.
+- **No homes in institutions.** People in barracks, nursing homes, prisons and the like are not in the count.
+- **2008 is a close call.** 49.98% comes from a sample, so it can't be told apart from 50%. Below half in every year since 2010 is the firmer statement.
+- **The margin of 2026.** The Census Bureau gives a 90-percent confidence interval of 64,150,000 to 65,290,000 for the 64,720,000 married-couple homes of 2026. It prints no such interval for the share or for the change between two years.
+- **The last step.** The rise from 2025 to 2026 isn't tested here. The table says that changes into 2025 and into 2026 reflect "both demographic change and methodological updates".
+- **Rounding.** From 2026 on the Census Bureau rounds to at most four digits, so the parts don't add up to the exact total.
+- **Two estimates for a year.** The years are 1980, 1984, 1988, 1993, 2011, 2021. The choice between them moves the share by at most 0.18 points.
+- **Age.** The limit of 13.3 points holds for the eight age groups of table HH-3 and for the years since 1960. That table has no ages for 1940. A change of ages inside a group, 75 and older for example, isn't in it. The limit doesn't say how much of the fall age explains.
+- **No cause.** The tables don't say why the share fell: later marriage, divorce, longer lives, money, choice or something else.
+- **No verdict on anybody.** A share of homes doesn't say which home is happier or better.

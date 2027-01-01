@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No cause.** The tables sort people by how they worked in 2025 and count who was poor. They don't show that work alone makes the difference. Health, age, schooling, family and the place where somebody lives differ between the groups.
+- **A family's income, not a wage.** The official measure adds up the cash income of relatives who live together. A low-paid worker with a well-paid wife or husband isn't poor, and the same worker alone with several children can be. Somebody who lives without relatives is counted alone.
+- **Before taxes, cash only.** The official measure leaves out taxes, tax credits, food stamps and housing help. The supplemental one counts them, and gives 4.1% and 31.3%.
+- **People who didn't work are many kinds of people.** Of those aged 18 to 64, 28% gave home or family as the main reason, 25% illness or disability, 22% school, 17% retirement, 5% that they could not find work, and 4% something else. "Unemployed" would be the wrong word for the group.
+- **Illness is what people said.** The reason is the main one each person gave, or one answered for them. Illness can also stand behind another answer.
+- **"Worked, but less than that" isn't "part time".** The bureau's 11.8% mixes people who worked part time with people who worked full time for part of the year. Here "part time" means usually fewer than 35 hours a week, in any number of weeks.
+- **A job for part of 2025 counts as that, whoever ended it.** The table doesn't say why somebody worked fewer than 50 weeks.
+- **It is a survey.** The records hold 45,101 people who worked full time all year and 16,225 who didn't work. All rates have a margin of error at 90% confidence, worked out with the bureau's 160 replicate weights. It is widest in the small groups.
+- **Public records differ a little from the bureau's own.** The bureau changes some details to protect people's privacy. For every group here that the bureau prints itself, the records give the same rate to one decimal.
+- **Who is in it.** People in homes, citizens or not, and some military households. Nobody in prisons or nursing homes. Age and family are those of March 2026, work and income those of 2025.
+- **Schooling, ages 25 to 64.** Younger people are left out there because many are still in school.
+- **2024.** The bureau worked out 2024 anew with newer population numbers, so 1.8% here can differ from older prints. The fall to 1.6% is statistically significant, the bureau says.
+- **Earlier years are another group.** The long table (`tables/5_...`) counts everybody aged 16 and over. There the rate for full time all year was 2.4% in 1987, as high as 2.9% in several years, most lately in 2014, 1.6% in 2020, 1.8% from 2021 to 2024 and 1.6% in 2025. The questions changed in 2013 and the processing in 2017; both versions are in the table.
+- **No party and no law.** Nothing here measures a tax, a program or a government.

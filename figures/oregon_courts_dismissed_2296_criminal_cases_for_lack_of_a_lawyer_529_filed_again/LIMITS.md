@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **No number of people.** The commission writes: "Roberts dismissal data is only available at the case level, not the individual level." Nobody can be counted from 2,296 cases, and the audit's "more than 1,400 individual's charges" comes without a list or a method.
+- **No number of releases.** A dismissed case doesn't say whether the person was in jail, and a person can have other cases.
+- **No verdict.** A dismissal without prejudice is no acquittal and no proof of guilt. The charges can be filed again.
+- **Nothing after August 31, 2026, as an exact total.** The November report gives an average of 157 dismissals a month after February and 18% of exits since February. Both are rounded, so an exact later total can't be worked out from them.
+- **Months.** The reports draw the months as bars without numbers. In words they give "nearly 1,300" for February. The 261 for July and August is the difference between the two totals, 2,296 and 2,035, which stand in two reports.
+- **Shares by kind are rounded** for February through August. Exact cases by kind are printed for February 5 to June 30 only. "Probation violations" are counted among the criminal cases, as the commission does.
+- **"Filed again" is a count on one day.** Cases dismissed in August had little time to be filed again by August 31. More can have followed.
+- **Two counts to June 30.** The courts' budget book says "more than 1,800", the commission 2,035. The first is a lower bound, so the two don't contradict each other. The 546 cases filed before 2025 belong to the first.
+- **Filed before 2025** is the age of the case. It doesn't say how long the person had been without a lawyer.
+- **People waiting.** Three of the five days leave out people with warrants; for the other two the paper doesn't say. They don't make one line.
+- **The money** ($512 million) is for two years and covers lawyers and expenses for adult trial cases, among them experts and investigators. It doesn't say what the dismissed cases cost.
+- **No single cause.** The reports don't say what part pay, caseloads, numbers of charges or management had in the shortage.

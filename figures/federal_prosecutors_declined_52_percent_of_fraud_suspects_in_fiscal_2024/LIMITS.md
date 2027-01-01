@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No guilt.** A suspect is somebody named in a referral. That a matter was declined doesn't show that a crime went unpunished.
+- **Not a count of people.** One person can be a suspect in several matters, and one matter can have several suspects.
+- **Not all fraud.** A matter counts only when an attorney spent an hour or more on it. Quicker refusals, matters still open and frauds that nobody referred aren't in it. Tax fraud is in another group.
+- **No number of declined suspects.** The Bureau prints shares for 2024, and the fraud row leaves 1.1 points open, so an exact number can't be worked out from it.
+- **The 1.1 points.** 43.7 + 2.9 + 52.3 = 98.9. Three rounded shares can miss 100 by 0.15 at most. 53.4 would fit the two other shares and the property total. That is arithmetic; the Bureau has printed 52.3 in the report and in the workbook, and 52% in the report's text.
+- **The order at the top.** Fraud (52.3) stands 1.4 points above regulatory offenses (50.9). The property total is printed as 52.4, but it contains fraud and isn't a kind of its own.
+- **Not one unbroken series.** There is no figure for 2017 in these reports. Through 2016 the group is "Fraudulent" in table 2.2, without tax fraud. The 2018 edition names tax fraud in two groups, "fraudulent property" and "public order." From 2019 on it stands only under public order. The 2024 edition names the CaseView system as its source, the earlier ones the National LIONS system; the reports don't measure what that changes. The 2020 edition was revised on July 18, 2023.
+- **Not a steady rise.** The share fell in 2008, 2010, 2011, 2015, 2019, 2021 and, as printed, in 2024. 53.6 percent in 2023 was higher than 2024.
+- **Fiscal years.** Fiscal 2024 ran from October 1, 2023 to September 30, 2024. Many of the matters decided in it had been referred years earlier.
+- **Median days** are for matters decided in the year. They don't say how long open matters will take. Medians by kind of crime aren't in the table used for 2007 to 2016.
+- **Declined doesn't mean that nobody acted.** A state, another federal district or a civil proceeding can follow. The 2024 report doesn't say how often.
+- **Reasons** are for all offenses in fiscal 2016. They can't be carried over to fraud or to 2024.
+- **The conviction rate** of 91.3 percent is for felony defendants sorted by their most serious offense when the case ended. It can't be set against the suspects' table.
+- **No cause and no blame.** The tables name no administration and no motive.

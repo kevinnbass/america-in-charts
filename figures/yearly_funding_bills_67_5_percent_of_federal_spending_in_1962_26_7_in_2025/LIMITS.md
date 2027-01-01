@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not a measure of power.** The share shows how much of the spending comes out of yearly funding bills. It doesn't show how much Congress can decide: it can change benefit laws, too, among other ways through the procedure called reconciliation.
+- **Spending, not votes.** Congress votes on the authority to spend. The payments of a year can come out of a funding bill of an earlier year. So 26.7% isn't "the part that was voted on in 2025".
+- **The border isn't clean.** Some benefit programs, food assistance (SNAP) among them, get their money in a yearly bill although another law decides who gets it. OMB counts them under the other laws.
+- **Two ways of sorting the same money.** The health line cuts across both kinds of law. Medicare and Medicaid are nearly all under other laws, while part of the medical care for veterans and the military comes out of the yearly bills. The health share can't be added to the share of the yearly bills or of defense.
+- **What counts as a health program.** OMB's broad count: Medicare after the premiums that people pay, Medicaid, military and veterans' care, coverage of federal employees, help with insurance, and other health programs. It leaves out what states and private people spend. Military health care is missing before 1980. Without the $60.7 billion of military care, 2025 would be about 30.3%.
+- **Medicare** is counted after the premiums that people pay, in both tables. In table 8.3 its small running costs out of the yearly bills are under "everything else in the yearly bills".
+- **Defense on the second card** is defense in the yearly bills. All of national defense, as table 3.1 counts it, was 49.0% in 1962 and 13.1% in 2025. Benefits for veterans are not in either.
+- **Net interest** is interest paid after interest received.
+- **Shares, not sizes.** When one part grows, the share of every other part falls. No share here says that money was moved from one purpose to another, or why.
+- **Fiscal years.** Up to 1976 they ended on June 30, since 1977 on September 30. Fiscal 2025 ran from October 1, 2024 to September 30, 2025, under two presidents. The three months between the old and the new calendar in 1976 are left out.
+- **The last year.** 2025 is the last finished year in these tables. OMB's numbers for 2026 and later are estimates and are not used.
+- **The start.** These tables begin with 1962, and nothing here says what came before.
+- **No cause and no blame.** The tables don't say what part age, prices, new programs, wars or interest rates had, and they say nothing about waste.

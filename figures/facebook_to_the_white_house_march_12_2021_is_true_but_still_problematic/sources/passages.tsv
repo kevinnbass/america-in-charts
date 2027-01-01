@@ -1,0 +1,14 @@
+order	date	who	to_whom	kind_of_paper	exact_words	source_key	printed_page
+1	2021-03-12	Facebook, its product policy lead	the White House	meeting notes of Facebook	True but shocking stories – here we get into mainstream news content – e.g. doctor dies 3 days after getting COVID vaccine – may be a barrier, is true, but still problematic – appropriate response – don't recommend, when people come across – inform them about vaccine safety, etc.	house	162
+2	2021-03-12	Facebook, its product policy lead	the White House	meeting notes of Facebook	Want to walk you through barriers to vaccination content and how our interventions can encourage people to get vaccine.	house	162
+3	2021-03-21	Facebook	the White House	e-mail	You also asked us about our levers for reducing virality of vaccine hesitancy content.	house	226
+4	2021-03-21	Facebook	the White House	e-mail	As you know, in addition to removing vaccine misinformation, we have been focused on reducing the virality of content discouraging vaccines that does not contain actionable misinformation.	house	226
+5	2021-03-21	Facebook	the White House	e-mail	This is often-true content, which we allow at the post level because experts have advised us that it is important for people to be able to discuss both their personal experiences and concerns about the vaccine, but it can be framed as sensation, alarmist, or shocking.	house	226
+6	2021-03-21	Facebook	the White House	e-mail	We'll remove these Groups, Pages, and Accounts when they are disproportionately promoting this sensationalized content.	house	226
+7	2021-03-22	A White House official	Facebook	e-mail	If you're downranking sensational stuff – great – but I want to know how effective you've seen that be from a market research perspective.	house	225
+8	2021-03-22	A White House official	Facebook	e-mail	As I've said: this is not to play gotcha. It is to get a sense of what you are doing to manage this.	house	225
+9	2021-07-16	Facebook	its own staff	summary of a meeting with the staff of the Surgeon General	We also explained that we have	house	526
+10	2021-07-16	Facebook	its own staff	summary of a meeting with the staff of the Surgeon General	substantially demoted borderline COVID information, even if it is not false in order to promote responsible actions to address the threat of COVID	house	526
+11	2021-07-16	Facebook	the staff of the Surgeon General	draft of an e-mail after the meeting	We also reduce the reach of Posts, Pages, Groups and accounts that share other false claims that do not violate our policies but may present misleading or sensationalized information about COVID-19 and vaccines.	house	525
+12	2025-01-07	Meta	the public	statement on its website	We want to undo the mission creep that has made our rules too restrictive and too prone to over-enforcement.	meta	
+13	2025-01-07	Meta	the public	statement on its website	We also demote too much content that our systems predict might violate our standards.	meta	

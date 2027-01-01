@@ -1,0 +1,7 @@
+drug	brand_switched	filled_prescriptions	paid_dollars	share_of_dollars_percent	paid_per_filled_prescription_dollars	drug_codes
+Voltaren (diclofenac sodium)	2/14/2020	15870464	562073487	95.64	35.42	12
+Pataday (olopatadine hydrochloride)	2/14/2020	885950	25506367	4.34	28.79	16
+Astepro (azelastine hydrochloride)	6/17/2021	2414	95703	0.02	39.64	5
+Lastacaft (alcaftadine)	12/10/2021	13	3413	0.00	262.54	1
+Sklice (ivermectin)	10/27/2020	6	1469	0.00	244.83	1
+Total		16758847	587680439	100.00	35.07	35

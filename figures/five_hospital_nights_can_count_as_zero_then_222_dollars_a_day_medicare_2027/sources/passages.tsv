@@ -1,0 +1,33 @@
+id	passage	place	source
+three_days	inpatient hospital stay of at least 3 days in a row (starting the day you were admitted as an inpatient, but not including the day you leave the hospital)	Coverage details	snf
+observation_zero	Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count toward the 3-day qualifying inpatient hospital stay, even if you're there overnight.	Coverage details	snf
+example_2	You came to the ED and spent one day getting observation services. Then, you were formally admitted to the hospital as an inpatient for 2 more days. Is my SNF stay covered? No.	Coverage details, example situations, situation 2	snf
+waiver	You may not need a 3-day minimum inpatient hospital stay if your doctor participates in an Accountable Care Organization (ACO) that's approved for a "Skilled Nursing Facility 3-Day Rule Waiver."	Coverage details	snf
+private_plans	may also waive the 3-day minimum inpatient hospital stay. Contact your plan for more information.	Coverage details	snf
+private_plans_charge	you may be charged	Costs	snf
+days_1_20	Days 1–20: You pay $0 each day after you pay the $1,736	Costs	snf
+deductible_2027	($1,776 in 2027)	Costs	snf
+days_21_100	Days 21–100: You pay $217 each day ($222 in 2027).	Costs	snf
+day_101	Days 101 and beyond: You pay all costs.	Costs	snf
+limit_100	Part A limits SNF coverage to 100 days in each	Costs	snf
+within_30	You enter the SNF within a short time (generally 30 days) of leaving the hospital.	Who's eligible	snf
+daily_need	Your doctor or other health care provider has decided that you need daily skilled care	Who's eligible	snf
+each_day	Each day you have to stay, you or your caregiver should ask the hospital and/or your doctor, a hospital social worker, or a patient advocate if you're an inpatient or outpatient.	above the table of common situations	status
+same_bed	Remember, even if you stay overnight in a regular hospital bed, you might be an outpatient.	below the table of common situations	status
+notice_24_36	The MOON must be delivered to a beneficiary who receives observation services as an outpatient for more than 24 hours, and must be delivered not later than 36 hours after observation services begin.	section 400.3.4, PDF page 175	manual
+appeal_who	The expedited determination process is available to beneficiaries in Original Medicare who, after formally being admitted as an inpatient, have subsequently been reclassified by the hospital as an outpatient receiving observation services.	section 450.2, PDF page 179	manual
+appeal_three_days	For beneficiaries with Medicare Part B, their stay in the hospital must last at least three days.	section 450.2, PDF page 179	manual
+appeal_when	The beneficiary must contact the BFCC-QIO before leaving the hospital for a timely request.	section 450.4.1.1, PDF page 183	manual
+change_notice	you should get a "Medicare Change of Status Notice (CMS-10868)" before you leave the hospital. If you don't get this notice, ask for it.	second paragraph	fast
+best_in_hospital	If possible, it's best to file an appeal while you're still in the hospital.	fourth paragraph	fast
+form_warning	After you leave the hospital, Medicare may not pay if you go to a skilled nursing facility.	page 1	moon
+release_222	For beneficiaries in skilled nursing facilities, the daily coinsurance for days 21 through 100 of extended care services in a benefit period will be $222 in 2027 ($217 in 2026).	Medicare Part A Premium and Deductible	cms
+law_three_days	extended care services furnished an individual after transfer from a hospital in which he was an inpatient for not less than 3 consecutive days before his discharge from the hospital	subsection (i)	law
+nights_2012_0	0 nights (1 calendar day) 126,264 8%	page 10, table 2	oig2013
+nights_2012_1	1 night 833,583 55%	page 10, table 2	oig2013
+nights_2012_2	2 nights 385,830 26%	page 10, table 2	oig2013
+nights_2012_3	At least 3 nights 166,198 11%	page 10, table 2	oig2013
+nights_2012_all	Total 1,511,875 100%	page 10, table 2	oig2013
+paid_2012	For 4 percent, or 25,245, of the 617,702 hospital stays, beneficiaries received SNF services following their discharge from the hospital, even though they did not qualify for these services under Medicare. For 23,148 of these hospital stays, Medicare inappropriately paid for the SNF services	page 15	oig2013
+liable_2012	For the remaining 2,097 hospital stays, Medicare did not pay for the SNF services and the beneficiary was fully liable for the SNF charges. These charges totaled $22 million, for an average of $10,503.	page 15	oig2013
+agency_2016	CMS noted that while it will analyze the potential impacts of such a policy change, it currently lacks the statutory authority to make the policy change.	page 19	oig2016

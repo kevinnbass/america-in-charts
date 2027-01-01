@@ -1,0 +1,4 @@
+group	women	stage_1_cancers	stage_2_cancers	stage_3_cancers	stage_4_cancers	stage_unknown	all_cancers	deaths
+blood_test_first	50625	155	42	242	78	5	522	296
+ultrasound	50623	121	36	253	105	2	517	291
+no_screening	101314	212	73	510	208	13	1016	619

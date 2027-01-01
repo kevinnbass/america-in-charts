@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **The count is the inspectors'.** The report prints totals, not the single payments. The sums can be checked, the choice of each payment can't.
+- **The generic versions, not the brand.** The money went for generics labeled prescription-only. What stood on the shelf without a prescription since 2020 was the brand, with the same active ingredient.
+- **The day of the switch.** The report uses February 14, 2020, the day of the FDA's approval. The FDA's drug directory gives May 13, 2020 as the day the brand gel's marketing began. Either way, the count is of payments more than a year later, but the report doesn't say which of the two days its count started from.
+- **Filled prescriptions, not people or tubes.** One patient with refills counts several times. The report gives no number of patients and no grams.
+- **No price comparison.** $35.42 is the average paid by the plans for a filled prescription. It can't be set against a price on a shelf, because the size isn't given.
+- **Paid by the plans.** Medicare's plans are private insurers, paid by Medicare and by their members' premiums. The sum is what the plans paid to pharmacies, not a bill to the Treasury to the dollar.
+- **No saving.** Without these payments, some patients would have bought the gel themselves and others would have been given another drug.
+- **"Ineligible" is the inspectors' word.** The same report says that the payments complied with Medicare's list and guidance, and it asks for no money back.
+- **By year only for five drugs together.** 2021 is not a full year, because the first year after the switch is left out. Dollars are of each year, without an adjustment for prices.
+- **Some makers.** That some generic makers went on producing under old labels is said of the five drugs in general. The report names none of them, and the sentence on the eight generic versions of Voltaren follows as its example.
+- **2021 through 2023.** The report doesn't count later years.
