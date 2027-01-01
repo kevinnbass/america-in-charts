@@ -1,0 +1,17 @@
+level	group	offense	prisoners	percent_printed
+group	Total	Total	143644	100
+group	Violent	Violent	10435	7.3
+offense	Violent	Homicide	2400	1.7
+offense	Violent	Robbery	4044	2.8
+offense	Violent	Sexual abuse	1534	1.1
+offense	Violent	Other	2457	1.7
+group	Property	Property	5466	3.8
+offense	Property	Burglary	239	0.2
+offense	Property	Fraud	4078	2.8
+offense	Property	Other	1149	0.8
+group	Drug	Drug	65976	45.9
+group	Public order	Public order	61394	42.7
+offense	Public order	Immigration	6423	4.5
+offense	Public order	Weapons	30062	20.9
+offense	Public order	Other	24909	17.3
+group	Other/unspecified	Other/unspecified	373	0.3

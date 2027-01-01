@@ -530,6 +530,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Removal by honor system: 168 of 383 didn't come back
+
+![The passage of the report: at least 383 released from custody, verbally instructed to return, at least 168 did not](figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/CARD.png)
+
+At one U.S. airport, Customs released at least 383 travelers it had found inadmissible in fiscal years 2021 to 2023 and told them to come back for their removal flights; at least 168 of them (44 percent) did not. What speaks against a big reading: it is one airport, whose name the report blacks out, a missed flight is no proof that somebody is still in the country, the detention beds were kept for people who pose public safety or national security threats, and the inspector general had closed its three recommendations by March 2025.
+
+Folder: [figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/](figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/) · [LIMITS](figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/LIMITS.md)
+
+#### Personal income tax: 14% of federal revenue in 1934, 53% in 2026
+
+![Two lines, fiscal years 1934 to 2026: the individual income tax rises from 14% to 53% of federal revenue, excise taxes fall from 46% to 2%](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/CARD.png)
+
+The individual income tax brought in 14.2% of all federal receipts in fiscal year 1934 and 52.7% in fiscal year 2026, while excise taxes went from 45.8% to 2.0%. What speaks against a big reading: 1934 was in the Depression and most of the climb was over by 1948 (46.5%), the share fell in 37 of the 92 yearly steps and was higher in 2022 (53.7%), returns of $200,000 or more carried 68.3% of the income tax in 2023, and these are shares of federal revenue, not of anyone's pay.
+
+Folder: [figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/) · [LIMITS](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/LIMITS.md)
+
 #### Yearly funding bills: 67.5% of federal spending in 1962, 26.7% in 2025
 
 ![Two lines, fiscal years 1962 to 2025, as a share of all federal spending: yearly funding bills fall from 67.5% to 26.7%, federal health programs rise from 2.1% to 31.2%](figures/yearly_funding_bills_67_5_percent_of_federal_spending_in_1962_26_7_in_2025/CARD.png)
@@ -1325,6 +1341,22 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### 91% of federal defendants pleaded guilty in 2024, 0.3% were acquitted
+
+![How the cases of 74,253 federal defendants ended in fiscal 2024: 91% pleaded guilty, 6.6% dismissed, 2% convicted at trial, 0.3% acquitted at trial](figures/federal_defendants_2024_91_percent_pleaded_guilty_03_percent_acquitted/CARD.png)
+
+Of 74,253 defendants whose federal criminal cases ended in fiscal 2024, 91% pleaded guilty, 6.6% had the case dismissed, 2% were convicted at trial and 0.3% were acquitted at trial; in the year to June 1990, 14% of federal defendants got a verdict at trial, in fiscal 2024 2%. What speaks against a big reading: 0.3% is a share of all defendants and not the chance of winning a trial, which ended in an acquittal for about one in eight of the few who had one; prosecutors declined a quarter of the suspects, so many of the cases they did bring may have been strong, and the tables don't say why defendants pleaded guilty.
+
+Folder: [figures/federal_defendants_2024_91_percent_pleaded_guilty_03_percent_acquitted/](figures/federal_defendants_2024_91_percent_pleaded_guilty_03_percent_acquitted/) · [LIMITS](figures/federal_defendants_2024_91_percent_pleaded_guilty_03_percent_acquitted/LIMITS.md)
+
+#### 3.6% of state prisoners were in for drug possession, 62.3% for violence
+
+![Share of state prisoners by most serious offense, end of 2022: violence 62.3%, property 12.6%, public order 11.8%, other drug crimes 9.0%, drug possession 3.6%, other 0.7%](figures/state_prisoners_2022_drug_possession_3_6_percent_violence_62_3_percent/CARD.png)
+
+At the end of 2022, drug possession was the most serious conviction of 3.6% of American state prisoners sentenced to more than one year (37,790 of 1,039,540), and a violent offense was the most serious one of 62.3% (647,585). What speaks against a big reading: it is a count of one day, in which short sentences weigh less (possession was 8.6% of first releases in 2018), a plea deal can hide a possession charge or make one, and federal prisons are not in it, where drugs of all kinds were 45.9%.
+
+Folder: [figures/state_prisoners_2022_drug_possession_3_6_percent_violence_62_3_percent/](figures/state_prisoners_2022_drug_possession_3_6_percent_violence_62_3_percent/) · [LIMITS](figures/state_prisoners_2022_drug_possession_3_6_percent_violence_62_3_percent/LIMITS.md)
 
 #### Federal prosecutors declined 52.3 percent of their fraud suspects in fiscal 2024
 

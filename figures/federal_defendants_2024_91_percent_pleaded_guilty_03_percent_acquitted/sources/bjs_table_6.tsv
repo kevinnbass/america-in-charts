@@ -1,0 +1,11 @@
+fiscal_year	group	defendants	convicted_percent	pleaded_guilty_percent	convicted_at_trial_percent	not_convicted_percent	acquitted_at_trial_percent	dismissed_percent	address
+2019	All offenses	84782	92.3	90.4	2.0	7.7	0.4	7.3	https://bjs.ojp.gov/content/pub/pdf/fjs19.pdf
+2020	All offenses	71126	92.6	90.9	1.7	7.4	0.3	7.1	https://bjs.ojp.gov/content/pub/pdf/fjs20.pdf
+2021	All offenses	63380	91.9	90.5	1.4	8.1	0.3	7.7	https://bjs.ojp.gov/media/68351/download
+2022	All offenses	71542	91.5	89.6	1.9	8.5	0.5	8.0	https://bjs.ojp.gov/document/fjs22.pdf
+2023	All offenses	71866	91.1	88.9	2.2	8.9	0.4	8.5	https://bjs.ojp.gov/document/fjs23.pdf
+2023	Felony	66854	93.5	91.2	2.3	6.5	0.4	6.1	https://bjs.ojp.gov/document/fjs23.pdf
+2023	Misdemeanor	5012	59.4	58.3	1.1	40.6	0.2	40.4	https://bjs.ojp.gov/document/fjs23.pdf
+2024	All offenses	74253	93.0	91.0	2.0	7.0	0.3	6.6	https://bjs.ojp.gov/document/fjs24.pdf
+2024	Felony	64061	94.2	91.9	2.3	5.8	0.4	5.5	https://bjs.ojp.gov/document/fjs24.pdf
+2024	Misdemeanor	10192	86.0	85.4	0.6	14.0	0.1	13.9	https://bjs.ojp.gov/document/fjs24.pdf

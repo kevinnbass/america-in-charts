@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **State prisons only.** People under the authority of a state prison system with a sentence of more than one year, wherever they are held. Federal prisoners and people held on local authority alone are not counted. "More than one year" is the sentence, not the time already served.
+- **Convictions, not conduct.** The table shows the most serious offense a prisoner was convicted of. It doesn't show what the person did, what the first charge was, or what a plea deal changed. It measures neither how often a deal removes possession nor how often a deal leaves it.
+- **What "most serious" means.** The offense with the longest sentence. States can report up to three offenses. Where a state doesn't name the one with the longest sentence, the bureau ranks violent offenses first, then property, drug and public order. A possession conviction can stand behind another one and is then not seen here.
+- **A count of one day.** People with long sentences pile up in it. It says nothing about how many people are arrested, charged or sent to prison for possession in a year.
+- **The releases of 2018** are first releases from a sentence of more than one year in 44 states, 3,266 deaths included. Re-releases after a parole violation, transfers and escapes are out. They don't cover the same states as the count of prisoners, so the two shares are set side by side and not divided.
+- **Estimates.** Records without an offense are left out, and the rest is weighted to the number of prisoners. The report prints no margin of error for these rows.
+- **Possession** is a row of its own in the table. The kind of drug and the amount are not given. "Other drug offenses" holds trafficking, other and unspecified drug offenses, so not all of it is dealing.
+- **Murder** includes nonnegligent manslaughter.
+- **Federal and state** differ in day, in the length of sentence counted and in who is counted (federal: in custody of federal prisons or private ones under contract). The federal table has no row for possession.
+- **The years.** The state offense numbers come a year late: the report for 2023 has the offenses of 2022. The next one, for 2024, is on the bureau's schedule for the first quarter of 2027. The early years are 1991, 2001, 2006 and 2011 from one report; 2012 to 2022 come from eleven yearly reports, and methods changed between them.
+- **If everyone in for possession had left** is arithmetic on that one day, not a forecast.
+- **Why the shares moved** is not measured here.

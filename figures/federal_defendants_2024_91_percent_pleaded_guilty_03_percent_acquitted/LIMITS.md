@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not the chance at trial.** The 0.3% has all defendants under it, those who pleaded guilty and those whose case was dismissed included.
+- **Defendants in cases, not people.** Somebody with two cases counts twice.
+- **Federal district courts only.** Felonies and Class A misdemeanors, before a district judge or a magistrate judge, and lesser misdemeanors only if a district judge handled them. State courts, where other rules hold, are not in it, nor are suspects who were never charged, nor open cases.
+- **The year a case was decided, not the year of the charge.** Half of the cases decided in fiscal 2024 took 292 days or more from the filing (the bureau counts up to the sentencing for those convicted), so many had begun in an earlier year.
+- **Guilty pleas** include pleas of no contest, in which the defendant doesn't admit guilt.
+- **Dismissals** are cases "dismissed or otherwise concluded by the judge or prosecutor". They can be provisional. The table doesn't say why a case was dismissed.
+- **Two counts.** The bureau has 74,253 defendants in fiscal 2024, the courts 74,684. Both rest on the courts' records; the reports don't explain the difference of 431. The bureau prints shares and not the number of acquittals, so the 220 of the courts is not the bureau's 0.3%. Fiscal 2022 shows it: 0.5% acquitted in the bureau's table, 0.4% in the courts'.
+- **Years before 2015.** The courts write: "Due to a change in methodology, numbers for years prior to 2015 may not match numbers previously published in this table." The rows for 1990, 1995, 2005, 2010, 2015 and 2020 to 2024 come from the edition of 2024. The other years come from older editions: fiscal 2000 from 2020 (76,484 defendants; the edition of 2014 had 75,071), 2001 to 2004 from 2005, 2006 to 2009 from 2010, 2011 to 2014 from 2014, 2016 to 2018 from 2020, 2019 from 2023.
+- **Missing years.** The courts' summary tables have no rows for 1991 to 1994 and 1996 to 1999. Nothing is filled in.
+- **1990** is the year to June 30, the others end on September 30. The year to June 2026 shares three months with fiscal 2025 and is no fiscal year.
+- **A verdict at trial** is a conviction or an acquittal by a judge or a jury. A trial that stopped before a verdict, by a plea or a dismissal, is counted there.
+- **Judge or jury.** Judges acquitted a larger share than juries, 26.3% and 10.7% in fiscal 2024. The cases differ, so it doesn't show that the same defendant would do better before a judge.
+- **Why** trials became rare and why defendants pleaded guilty is not measured here. The tables name no government as the cause.

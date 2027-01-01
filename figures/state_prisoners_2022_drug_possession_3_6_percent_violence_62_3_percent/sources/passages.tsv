@@ -1,0 +1,15 @@
+what	passage	report_address	pdf_page
+most serious offense	For prisoners convicted of more than one offense, BJS defines the most serious offense as the offense with the longest sentence.	https://bjs.ojp.gov/document/p23st.pdf	32
+offenses a state can report	States can report up to three offenses in the National Corrections Reporting Program (NCRP) and are asked to single out the offense with the longest sentence.	https://bjs.ojp.gov/document/p23st.pdf	32
+if the state names none	If they do not identify the offense with the longest sentence, BJS assumes an order of sentencing that prioritizes violent offenses, followed by property, drug, and public order offenses.	https://bjs.ojp.gov/document/p23st.pdf	32
+who is counted, state	Counts are based on persons with a sentence of more than 1 year in prison.	https://bjs.ojp.gov/document/p23st.pdf	29
+whose prisoner	Jurisdiction refers to the legal authority of state correctional officials over a prisoner, regardless of where the prisoner is held.	https://bjs.ojp.gov/document/p23st.pdf	29
+other drug offenses, state	Includes trafficking, other drug offenses, and unspecified drug offenses.	https://bjs.ojp.gov/document/p23st.pdf	29
+murder, state	Includes nonnegligent manslaughter.	https://bjs.ojp.gov/document/p23st.pdf	29
+records without an offense	Prisoners missing offense data in the NCRP were excluded from the analysis prior to the weighting.	https://bjs.ojp.gov/document/p23st.pdf	44
+why 2022	the most recent year for which state prison offense data were available	https://bjs.ojp.gov/document/p23st.pdf	29
+who is counted, federal	Counts are based on prisoners who were convicted, sentenced to 1 year or more, and in the custody of Federal Bureau of Prisons (BOP) facilities or private prisons under contract with the BOP on September 30, 2022.	https://bjs.ojp.gov/document/p22st.pdf	34
+drug offenses, federal	Includes trafficking, possession, and other drug offenses.	https://bjs.ojp.gov/document/p22st.pdf	34
+releases in 2018	Initial release does not refer to first-time offenders but to offenders' first release from a given sentence	https://bjs.ojp.gov/document/tssp18st.pdf	1
+releases in 2018, which states	Statistics are based on 44 states, and data exclude state prisoners with sentences of one year or less	https://bjs.ojp.gov/document/tssp18st.pdf	1
+1991 to 2011	Estimates may vary from those previously published due to differences in methodology.	https://bjs.ojp.gov/redirect-legacy/content/pub/pdf/p12tar9112.pdf	5

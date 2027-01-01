@@ -1,0 +1,23 @@
+group	offense	prisoners	percent_printed	percent_counted_again
+Total	Total	1039540	100	100.0
+Violent	Violent	647585	62.3	62.3
+Violent	Murder (with nonnegligent manslaughter)	157619	15.2	15.2
+Violent	Negligent manslaughter	19839	1.9	1.9
+Violent	Rape/sexual assault	163088	15.7	15.7
+Violent	Robbery	115659	11.1	11.1
+Violent	Aggravated/simple assault	150682	14.5	14.5
+Violent	Other violent	40697	3.9	3.9
+Property	Property	130824	12.6	12.6
+Property	Burglary	71773	6.9	6.9
+Property	Larceny/theft	24458	2.4	2.4
+Property	Motor vehicle theft	7974	0.8	0.8
+Property	Fraud	11233	1.1	1.1
+Property	Other property	15386	1.5	1.5
+Drug	Drug	131352	12.6	12.6
+Drug	Drug possession	37790	3.6	3.6
+Drug	Other drug offenses, dealing included	93563	9.0	9.0
+Public order	Public order	122797	11.8	11.8
+Public order	Weapons	47906	4.6	4.6
+Public order	Drunk or drugged driving	16018	1.5	1.5
+Public order	Other public order	58872	5.7	5.7
+Other/unspecified	Other/unspecified	6981	0.7	0.7

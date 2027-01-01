@@ -1,0 +1,23 @@
+level	group	offense	prisoners	percent_printed
+group	Total	Total	1039540	100
+group	Violent	Violent	647585	62.3
+offense	Violent	Murder	157619	15.2
+offense	Violent	Negligent manslaughter	19839	1.9
+offense	Violent	Rape/sexual assault	163088	15.7
+offense	Violent	Robbery	115659	11.1
+offense	Violent	Aggravated/simple assault	150682	14.5
+offense	Violent	Other	40697	3.9
+group	Property	Property	130824	12.6
+offense	Property	Burglary	71773	6.9
+offense	Property	Larceny/theft	24458	2.4
+offense	Property	Motor vehicle theft	7974	0.8
+offense	Property	Fraud	11233	1.1
+offense	Property	Other	15386	1.5
+group	Drug	Drug	131352	12.6
+offense	Drug	Possession	37790	3.6
+offense	Drug	Other	93563	9.0
+group	Public order	Public order	122797	11.8
+offense	Public order	Weapons	47906	4.6
+offense	Public order	DUI/DWI	16018	1.5
+offense	Public order	Other	58872	5.7
+group	Other/unspecified	Other/unspecified	6981	0.7
