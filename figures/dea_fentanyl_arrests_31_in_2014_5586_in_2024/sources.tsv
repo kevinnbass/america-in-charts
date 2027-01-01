@@ -1,0 +1,8 @@
+file_here	address	opened	sha256_of_the_official_file	what
+fjs24_appendix_table_4_page_30.tsv	https://bjs.ojp.gov/document/fjs24.pdf	2027-01-01	48ece3a02b27b80e6afb1b48a093e6c99bdc2c48f4dacd9b39831dc9fc753ec8	Bureau of Justice Statistics, Federal Justice Statistics, 2024, appendix table 4 on page 30, the 11 rows of counts
+words_of_the_report.tsv	https://bjs.ojp.gov/document/fjs24.pdf	2027-01-01	48ece3a02b27b80e6afb1b48a093e6c99bdc2c48f4dacd9b39831dc9fc753ec8	the same report, passages from pages 5, 24 and 30, word for word
+fjs24f04_figure_4.tsv	https://bjs.ojp.gov/document/fjs24.zip	2027-01-01	50fc9156552f446da47e667378f94899d255070d77e2d83867b35571cd68ba3f	the Bureau's data tables, workbook fjs24f04.xlsx, rows of counts
+fjs24f05_figure_5.tsv	https://bjs.ojp.gov/document/fjs24.zip	2027-01-01	50fc9156552f446da47e667378f94899d255070d77e2d83867b35571cd68ba3f	the Bureau's data tables, workbook fjs24f05.xlsx, rows of counts
+fjs24at04_worksheet.tsv	https://bjs.ojp.gov/document/fjs24.zip	2027-01-01	50fc9156552f446da47e667378f94899d255070d77e2d83867b35571cd68ba3f	the Bureau's data tables, workbook fjs24at04.xlsx, rows of counts, with the extra line for 2025
+fjs23_appendix_table_4_page_30.tsv	https://bjs.ojp.gov/document/fjs23.pdf	2027-01-01	496a2dafba98f4c6521354d571db8968696dfd04cbcd6f913eb7b8695cc69abb	Bureau of Justice Statistics, Federal Justice Statistics, 2023, appendix table 4 on page 30, the 11 rows of counts
+(no file)	https://bjs.ojp.gov/library/publications/federal-justice-statistics-2024	2027-01-01	595237127050bfe81468a23d93ec48424903d24ae3690d059536e1afed0c3ded	the Bureau's page of the report: published December 28, 2026

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not "childless for life".** Each June counts births so far. Many of the women are young, and some of them will have children later. The table can't say how many.
+- **Not a count of homes without children.** Adopted children, foster children and stepchildren don't count as births, and stillbirths don't count either. A woman counted here as never having given birth can be raising a child.
+- **Nothing about wishes or health.** The table doesn't say who wants children, who can't have them and who decided against them.
+- **No cause.** It names no reason: not money, not housing, not work, not the pandemic, not any law or government.
+- **Not a birth rate.** Births per year are another measure.
+- **Teenagers are included.** At 15 to 19 it was 91.9% in 1990 and 97.8% in 2024. Ages 20 to 44 alone are in the table of the page.
+- **It is a sample.** For 2024, the bureau's own formula gives a range of about 53.4% to 54.8% at 90 percent confidence for women aged 15 to 44, from sampling alone. The single age groups are less certain: about 1.6 points either way at 25 to 29 and 1.3 at 40 to 44. The small steps between two surveys are not tested here, and some may be chance.
+- **Who is asked.** Women in civilian households. Active-duty military and people in institutions such as prisons and nursing homes are left out. Women's answers can also come from another adult in the household, and missing answers are filled in by the bureau.
+- **2012.** From that survey on, the bureau has checked answers against the biological children listed in the household. A staff paper says the earlier shares may have been somewhat too high. The question itself stayed the same.
+- **2020.** In June 2020, 35.1% of the households in the basic survey didn't take part, against 15.7% in 2018. A staff paper sees possible bias in several of that year's shares. The surveys of 2022 (52.5%) and 2024 (54.1%) also stand above half.
+- **The start.** 1990 is the first year in the table in which the column covers 15 to 44. From 1976 to 1988 it covers 18 to 44 and can't be joined to the line. In those years it was between 35.1% and 38.2%.
+- **Years between the surveys.** The table has June figures for 18 years from 1990 to 2024. The year in which the line crossed one half can't be dated more closely than between the surveys of 2018 (49.8%) and 2020 (52.8%).
+- **Millions of women** are worked out here from rounded shares and rounded numbers of women. They are good to about the first decimal.
+- **The newest survey in it is June 2024.** Nothing here speaks for later years.

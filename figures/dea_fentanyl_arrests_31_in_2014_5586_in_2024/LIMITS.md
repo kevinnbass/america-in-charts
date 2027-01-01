@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **One agency.** These are arrests by DEA agents. They aren't all drug arrests in the United States and give no national arrest rate.
+- **Arrests, not people and not convictions.** "Suspects are counted more than once in a fiscal year if they are arrested multiple times by the DEA during the period" (page 24 of the report).
+- **State and federal cases together.** The DEA's data "do not describe whether a DEA arrest is a state or federal case". The report says they should not be compared with the bookings of the U.S. Marshals Service, and the two overlap (page 5).
+- **The drug is the recorded type.** The table gives no rule for an arrest with several drugs. It doesn't say that the drug was tested or how much there was. An arrest listed under another drug may have involved fentanyl too.
+- **No use, supply or deaths.** More arrests for a drug can come from more of it, from agents who look for it, or from better recording. The table can't tell these apart.
+- **The line isn't a steady climb to the end.** Count and share rose every year through 2023 and fell in 2024.
+- **Heroin started higher the year after.** Heroin arrests were 4,852 in 2014 and 6,340 in 2015. Heroin and fentanyl together were 4,883 in 2014, 6,400 in 2015 and 6,219 in 2024, so they are up from 2014 and down from 2015.
+- **All opioids.** Their share was 23.4% in 2014 and 27.6% in 2024. It was lower in 2021 (22.7%) and higher in 2023 (30.3%). The number fell from 6,900 to 6,520.
+- **Powder cocaine** arrests rose by 7.2% in 2024 and are still 11.8% below 2014. Crack cocaine arrests fell by 9.6% in 2024.
+- **Missing drug types.** 1 record in 2014 and 55 in 2015 have no drug. They are in the totals.
+- **An older edition sorts it differently.** The report for 2023 put fentanyl inside "other opioids". The new edition shows it on its own back to 2014. The two columns add up to the old one in every year from 2014 to 2023.
+- **One workbook doesn't fit.** The data file `fjs24at04.xlsx` in the Bureau's zip has an extra line for fiscal 2025: 22,146 drug arrests, 5,205 of them for fentanyl (23.5%). That is a fall of 6.8% from 2024, but the sheet prints the 11.5% of the year before. Two of its numbers for 2024 (marijuana, other nonopioids) also differ from the printed table. The report and both figure files end with 2024, so this page does too. The line stands in `sources/fjs24at04_worksheet.tsv`.
+- **No government is named.** Fiscal 2014 to 2024 ran under presidents of both parties, and the table gives no cause.

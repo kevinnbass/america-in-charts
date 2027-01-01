@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Two groups, not the same families.** Each year has its own one-earner families and its own two-earner families. Nobody was followed from year to year, and the numbers don't say what a family gains when a second member starts to work.
+- **Why it changed** is not measured here: no cause, no policy, no government.
+- **Not adjusted.** Families differ in age, size, schooling and hours worked, and the mix changed over 78 years. One-earner families include single parents, married couples and older couples where one still works.
+- **An earner is not always a parent or a spouse, and not always full time.** Any member aged 15 or older with wages or self-employment counts, even for part of the year. The glossary used is that of the 2026 survey; it doesn't say that the same rule held unchanged in 1947.
+- **Two earners need not have worked at the same time of the year.**
+- **Income is money income before taxes.** Social Security, pensions and interest are in it. Capital gains, food stamps and health benefits are not. So "one earner" doesn't mean that one wage was the family's only income.
+- **No cost of living.** The table says nothing about what a family could pay for with one income, in 1947 or in 2025.
+- **Families only.** A family is at least two related people living together. People living alone or with unrelated roommates are not in it. Since the 1980 survey, unrelated subfamilies are no longer counted as families.
+- **It is a survey.** The table prints no margins of error, and the bureau rounds its estimates. Small steps, such as 50.5% in 2024 to 51.8% in 2025 or $62,050 in 1973 to $61,880 in 2014, are no proof of a change.
+- **Changes in the survey.** The questions on income were expanded for 1949. For 2013 the table has one row with the old questions and one with the new, from separate parts of the sample; for 2017 one row with the old data processing and one with the new. The cards break the line there. From 1974 to 1988, income is for families with civilian members.
+- **The years 1973 and 2014.** They were chosen because the one-earner median was nearly the same in both. It was lower in most years between, slightly higher in 2006 ($62,190), and above the 1973 level in every year from 2015.
+- **Inflation.** The bureau turns all years into 2025 dollars, with one price index before 2000 and another from 2000. Shares of one median in the other for the same year don't depend on that; the gap in dollars does.
+- **1952.** Table F-12 gives 41,830 thousand families for that year, Table F-11 gives 40,830 thousand. The page shows each table as printed. With the smaller number, the one-earner share of 1952 would be 52.7% instead of 51.4%.
+- **1953.** There is no count of families by number of earners for that year, only the median incomes.

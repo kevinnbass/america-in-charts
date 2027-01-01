@@ -1,0 +1,18 @@
+key	value	unit	what	audit	page
+offer	2021-03-05	day	Family Endeavors e-mails an offer of emergency help	A-03-22-00353	4
+proposal	2021-03-13	day	Family Endeavors e-mails an unsolicited proposal	A-03-22-00353	4
+quote	2021-03-15	day	price quote without details or support	A-03-22-00353	11
+award	2021-03-16	day	contract awarded without competitive bidding	A-03-22-00353	4
+plan	2021-05-25	day	acquisition plan signed	A-03-22-00353	13
+check	2021-06-06	day	written price evaluation	A-03-22-00353	11
+contract	529533833	dollars	contract including both options, 12 months	A-03-22-00353	18
+lease	2880000	dollars	price evaluation: earlier lease of a shelter site in Texas	A-03-22-00353	11
+care	184090243	dollars	price evaluation: direct care and supervision, government estimate	A-03-22-00353	11
+management	57854032	dollars	price evaluation: facility management, government estimate	A-03-22-00353	11
+total	244824275	dollars	price evaluation: total for 12 months	A-03-22-00353	11
+beds	2000	beds	space in the contract	A-03-22-00353	4
+changes	15	changes	changes to the contract, which moved its end to May 15, 2022	A-03-22-00353	4
+value_after_changes	795.4	million dollars	value after the 15 changes	A-03-22-00353	4
+spent	713.9	million dollars	spending recorded by February 3, 2025	A-03-22-00353	4, note 13
+bidding_months	3	months	time the agency estimated for a contract with full competition	A-03-22-00353	7
+waiting	4000	children (nearly)	in Border Patrol stations by March 13, 2021	A-03-22-00353	10

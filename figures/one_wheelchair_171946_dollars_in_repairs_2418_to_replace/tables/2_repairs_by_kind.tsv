@@ -1,0 +1,12 @@
+type_of_repair	claim_lines	paid_by_medicare	percent_of_the_money	paid_per_line
+Drive-wheel motor and gearbox	56	57117	33.2	1020
+Expandable controller	49	50482	29.4	1030
+Combination tilt-and-recline system	3	20085	11.7	6695
+Battery	39	9542	5.5	245
+Nonexpandable controller	14	8438	4.9	603
+Drive-wheel motor	10	7568	4.4	757
+Other	117	6333	3.7	54
+Power leg elevation system	6	5420	3.2	903
+Shock absorber	21	4119	2.4	196
+Tire	34	2842	1.7	84
+All	349	171946	100.0	493

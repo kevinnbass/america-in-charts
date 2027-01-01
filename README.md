@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### By 2024, most women 15 to 44 had never given birth: 54%, up from 42% in 1990
+
+![Share of U.S. women aged 15 to 44 who had never given birth, every survey year from 1990 to 2024: 42% in 1990, 47% in 2010, 50% in 2018, 54% in 2024](figures/women_15_to_44_who_had_never_given_birth_42_percent_in_1990_54_percent_in_2024/CARD.png)
+
+In June 1990, 41.6% of women aged 15 to 44 in the United States had never given birth; in June 2024 it was 54.1%, and about 5.6 million women in their twenties had given birth, against about 9.4 million in 1990. What speaks against a big reading: teenagers are included, at ages 40 to 44 the share moved only from 16.0% to 18.8% and was 20.4% in 2006, many of the younger women may still have children, and the survey changed its checks in 2012 and had far fewer answers in 2020.
+
+Folder: [figures/women_15_to_44_who_had_never_given_birth_42_percent_in_1990_54_percent_in_2024/](figures/women_15_to_44_who_had_never_given_birth_42_percent_in_1990_54_percent_in_2024/) · [LIMITS](figures/women_15_to_44_who_had_never_given_birth_42_percent_in_1990_54_percent_in_2024/LIMITS.md)
+
+#### One-earner families fell from 73% to 52% of two-earner income
+
+![Median income of families with one earner as a share of that of families with two earners, every year: 73% in 1947, 81% in 1960, 52% in 2025](figures/one_earner_families_73_percent_of_two_earner_income_in_1947_52_percent_in_2025/CARD.png)
+
+In 1947 the median income of American families with one earner was 73% of that of families with two earners, and in 2025 it was 52%, while families with one earner went from 59% to 31% of all families. What speaks against a big reading: both medians rose after inflation, the ratio was already 51.5% in 2007, the number of one-earner families grew, and nothing is adjusted for age or family size.
+
+Folder: [figures/one_earner_families_73_percent_of_two_earner_income_in_1947_52_percent_in_2025/](figures/one_earner_families_73_percent_of_two_earner_income_in_1947_52_percent_in_2025/) · [LIMITS](figures/one_earner_families_73_percent_of_two_earner_income_in_1947_52_percent_in_2025/LIMITS.md)
+
 #### Sweden pays for children. Strict religious communities have them.
 
 ![Two panels of bars. Children per woman at the birth rates of a year: Sweden 1.42, United States 1.62, Iran 1.70, secular Jews in Israel 1.85, Haredim in Israel 6.04. Children already born to women aged 40 and over: other American women since 2000 2.19, Mormons since 2000 2.97, Mormons before 2000 3.92, four Amish churches 5.8, 6.1, 7.8 and 8.7](figures/sweden_pays_for_children_strict_religious_communities_have_them/CARD.png)
@@ -474,6 +490,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### One wheelchair: $171,946 in repairs, $2,418 to replace
+
+![Medicare's payments for repairs of one wheelchair: $12,191 in 2018, $21,576 in 2019, $49,599 in 2020, $88,580 in 2021, next to $2,418 for a new one](figures/one_wheelchair_171946_dollars_in_repairs_2418_to_replace/CARD.png)
+
+From May 2018 through December 2021, Medicare paid one company $171,946 for 349 repair charges on one patient's wheelchair, and federal auditors put the cost of replacing that chair at $2,418. What speaks against a big reading: it is one example the auditors picked out of 77,774 chairs, they didn't judge whether the repairs were needed, and they don't say whether the $2,418 covers powered seating; without the charges for powered seating, $146,441 is left.
+
+Folder: [figures/one_wheelchair_171946_dollars_in_repairs_2418_to_replace/](figures/one_wheelchair_171946_dollars_in_repairs_2418_to_replace/) · [LIMITS](figures/one_wheelchair_171946_dollars_in_repairs_2418_to_replace/LIMITS.md)
+
+#### A $529 million shelter contract without bidding, and a price check 82 days later
+
+![Two bars: the contract, awarded March 16, 2021, $529 million; the agency's own estimate in its price check of June 6, 2021, $245 million. Below, a passage from the inspector general's audit](figures/shelter_contract_529_million_no_bidding_price_check_82_days_later/CARD.png)
+
+In March 2021 the federal health department awarded a $529 million shelter contract in Pecos, Texas, without bidding, and its written price check, 82 days later, put 12 months of that work at $245 million. What speaks against a big reading: the $245 million was the agency's own estimate and no company's offer, nearly 4,000 children were waiting in Border Patrol stations, and the agency said that emergencies cost more and that it had made an earlier estimate, which it could not find.
+
+Folder: [figures/shelter_contract_529_million_no_bidding_price_check_82_days_later/](figures/shelter_contract_529_million_no_bidding_price_check_82_days_later/) · [LIMITS](figures/shelter_contract_529_million_no_bidding_price_check_82_days_later/LIMITS.md)
+
 #### HOAs cover 64% of new houses, up from 46% in 2009
 
 ![Share of newly finished single-family houses in a homeowners association, every year: 46% in 2009, 67% in 2021 and 2024, 64% in 2025](figures/new_houses_in_an_hoa_46_percent_in_2009_64_percent_in_2025/CARD.png)
@@ -869,6 +901,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### DEA fentanyl arrests: 31 in 2014, 5,586 in 2024
+
+![Share of drug arrests by DEA agents that were for fentanyl, every fiscal year from 2014 to 2024: 0.1% in 2014, 25% in 2023, 24% in 2024](figures/dea_fentanyl_arrests_31_in_2014_5586_in_2024/CARD.png)
+
+Fentanyl went from 31 of 29,549 drug arrests by DEA agents in fiscal 2014 (0.1%) to 5,586 of 23,608 in fiscal 2024 (23.7%), while heroin arrests fell from 4,852 to 633. What speaks against a big reading: the share peaked in 2023 at 25.1%, these are arrests by one agency and not a measure of drug use, supply or deaths, all its drug arrests fell by 20.1%, and the table gives no reason for the change.
+
+Folder: [figures/dea_fentanyl_arrests_31_in_2014_5586_in_2024/](figures/dea_fentanyl_arrests_31_in_2014_5586_in_2024/) · [LIMITS](figures/dea_fentanyl_arrests_31_in_2014_5586_in_2024/LIMITS.md)
 
 #### Burglary in America is down 81% since 1993
 

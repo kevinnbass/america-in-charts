@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **349 charges, not 349 repairs in the everyday sense.** The audit calls every claim line a repair: "one repair for an enrollee's wheelchair on a single date of service". Parts, labor and loaner chairs count. The charges fall on 79 days.
+- **56 charges for a drive-wheel motor and gearbox don't show 56 motors put in.** A power wheelchair has two such motors (audit, note 25). Whether a part was installed can't be read from a claim line.
+- **No finding of fraud, of needless work or of a bad chair.** The auditors "did not review supplier documentation or determine whether repairs were reasonable and necessary". They write that such costs may mean that repairs weren't reasonable or that a chair wasn't good enough to last.
+- **$2,418 is the auditors' figure.** It comes from Medicare's fee schedule of October 2021, which they call the most conservative choice because it put the chairs' costs higher. The audit gives neither the billing code of the chair nor its place, so the figure can't be worked out again from the report. It doesn't say whether powered seating is in it. Three charges for a tilt-and-recline system came to $20,085, about $6,695 each, more than the whole $2,418.
+- **71 times is a comparison, not a saving.** It sets what Medicare paid against what a new chair would have cost. A new chair needs repairs, too. The audit gives no number for what a replacement would have saved.
+- **The patient's share.** $42,809 in coinsurance belongs to the part above the 60 percent line. Other insurance may have paid it. What the patient paid isn't in the audit.
+- **2018 starts in May.** That bar holds eight months, the others twelve.
+- **Two companies may be involved.** The one that repairs a chair isn't always the one that supplied it, and only the supplier owes a replacement. The audit doesn't say whether they were the same here. Medicare has also said that a supplier may not owe one if the patient abused or neglected the chair (audit, note 27).
+- **The 60 percent line.** Contractors may consider it for chairs bought through rental. For chairs bought outright, $16,720,148 of the $30,051,107, the replacement rule doesn't apply.
+- **Not every wheelchair in Medicare.** The audit holds chairs that patients owned, bought from 2016 through 2021, in their first five years. Chairs still rented and certain specialized, pediatric and ultra-lightweight manual chairs aren't in it.
+- **An example doesn't show what is usual.** The next example in the audit has 217 chairs of one company above the line, with $3,523 each on average.
+- **Nothing after 2021.** The payments end there. Only the state of the recommendations is from January 1, 2027.
+- **No government of one party.** The payments ran from 2018 through 2021, the first request is of 2010, the last of 2023, and the requests are open in January 2027.
