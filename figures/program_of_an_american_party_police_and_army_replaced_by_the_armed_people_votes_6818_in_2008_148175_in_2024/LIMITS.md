@@ -1,0 +1,11 @@
+# What this page can't carry
+- **No crime is charged.** The page quotes a program. It doesn't say that the party or a member broke a law, plans violence or is a successor of the Communist Party. Whether any law reaches the party is for a court.
+- **The party's own name.** It calls itself the Party for Socialism and Liberation and speaks of socialism. Communism is named as what comes after it.
+- **"Abolished" and "disbanded" are about the time after a revolution.** The program doesn't say how the revolution happens, beyond a mass movement of millions of people.
+- **Free speech.** The program extends it to all and names two exceptions: efforts to eliminate racism, xenophobia and bigotry, and preventing the return of the capitalist system. It doesn't spell out how either would work.
+- **2024 is a floor, not a total.** It adds the votes that the Clerk of the House prints on a line with the party's name (14 states) and the votes that certificates of seven more states print for its candidate. Votes in other states, most of them write-ins, aren't in it. Published nationwide totals differ from each other and lie between about 166,000 and 172,000.
+- **2008 to 2020 are totals for the whole country**, so the step from 2020 to 2024 is at least as large as the card shows.
+- **2012 has two candidates of the party.** The commission lists them apart; here they are added up. The second one's votes also carry the label Independent.
+- **Ballot lines.** The commission's totals count a candidate over all lines: Liberty Union, Peace and Freedom, Socialism and Liberation, Independent. The party ran its candidate together with others there.
+- **Size.** The papers used here give no number of members.
+- **The web page can change.** The words are those of January 1, 2027. Its checksum is in `sources.tsv`.

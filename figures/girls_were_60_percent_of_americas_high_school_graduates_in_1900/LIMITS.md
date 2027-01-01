@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not every year.** The Education Department's table splits 39 school years by sex: 13 between 1870 and 1980, and every one from 1998 to 2023. "Girls led every year since 1870" can't be taken from it. The Census list has 92 classes from 1870 to 1970 and leaves out 1939, 1941, 1943, 1945, 1947, 1949, 1951, 1953 and 1955.
+- **Boys have been ahead elsewhere.** The 1993 report of the same Department has 59 years with both sexes, and boys lead in 1991, 1,257,000 to 1,254,000. Its numbers by sex from 1984 on are estimates, and the newer table doesn't carry them. The household survey (people aged 16 to 24 who finished in the year, with equivalency certificates) has boys ahead in 16 of 65 years, all from 1991 on. It is a sample, and many of its gaps are smaller than its error.
+- **Two kinds of rows.** Up to 1980 the numbers by sex cover public and private schools, from 1998 public schools only. About one graduate in ten comes from a private school, and the table doesn't give their sex.
+- **Estimated years.** The Department estimated the classes of 2014 to 2018 and of 2020 to 2022. For 2023 it filled in Arizona's split by sex. The lead of 1,205 is smaller than such a fill-in can shift.
+- **Later tables change old years.** For 1976 the 1993 report has 1,596,000 girls and the newer table 1,590,000. For 1980 it is 1,491,000 boys and 1,552,000 girls against 1,503,000 and 1,539,000. Girls lead both ways. For 1870 to 1950 the three sources agree within rounding.
+- **The yearly reports of the 1800s** themselves aren't compared here, only the lists printed in 1975, 1993 and 2024. Up to 1930 those lists exclude public high schools that failed to report.
+- **More boys than girls are born.** With as many diplomas as the girls, boys are still a little behind for their number: in 2024, 91% of the men and 94% of the women aged 20 to 24 had finished high school.
+- **Graduates per 100 people aged 17** sets graduates of all ages against one age. It isn't a graduation rate.
+- **Labor force in 1900** means people who told the census they had a gainful occupation, as adjusted later to the 1940 census. It can include people out of a job at the time. It isn't the same measure as "neither in school nor working" in 2024, so the two don't belong on one line.
+- **No cause.** No table here says why boys left school.
+- **Who finished.** These lists don't say how many Black children or farm children had a high school within reach.
+- **Bachelor's degrees** up to 1960 include degrees in law, medicine and dentistry (note 7 of table 301.20, https://nces.ed.gov/programs/digest/d22/tables/dt22_301.20.asp). The share of 2023 comes from a newer table than the years before it.
+- **Neither in school nor working** comes from the American Community Survey. It counts people who look for a job, care for children, are ill or are in prison. "Finished high school" includes equivalency certificates.

@@ -1,0 +1,5 @@
+key	place	year	what	value	give_or_take	source_key
+ohio_women	Ohio	2023	women of 15 to 50 with a birth in the past 12 months who were unmarried when asked	51180	5111	census
+ohio_all	Ohio	2023	all women of 15 to 50 with a birth in the past 12 months	145372	7594	census
+ohio_share	Ohio	2023	percent of them who were unmarried when asked	35.2	2.5	census
+us_share	United States	2023	percent of all births that were to unmarried women, from birth certificates	40.0		childstats

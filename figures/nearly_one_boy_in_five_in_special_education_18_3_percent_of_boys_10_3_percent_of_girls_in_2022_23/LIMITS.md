@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **No reason.** The table counts who gets special education. It doesn't say why more boys do, whether a child is there rightly, or whether a school could have done something else first.
+- **Who is counted.** Children served under the Individuals with Disabilities Education Act, Part B. Children who only have a plan under another law (Section 504) are not in these numbers.
+- **Ages and the base.** For 2022-23 the children are 5 to 21 years old, and the share is taken of all boys, or all girls, in kindergarten to 12th grade in public schools. The office says that its enrollment by sex is unpublished, so the shares here are the office's own, as printed.
+- **The break in the series.** Up to 2019-20 the table has ages 6 to 21 and grades 1 to 12. For 2019-20 some children of 5 in kindergarten are already in. From 2020-21 the children of 5 in kindergarten are in for all. The 2020-21 edition still names grades 1 to 12 as the base. So the rise from 16.4% to 18.3% isn't measured alike from end to end.
+- **Years.** The editions of 2013 and 2014 don't split by sex. No edition covers 2016-17. The latest year here is 2022-23.
+- **Borrowed numbers.** Some States' data are from an earlier year in some editions, such as Wisconsin from 2017-18 to 2019-20 and Louisiana in 2020-21. For Iowa and South Carolina the split by kind in 2022-23 is estimated from an earlier year.
+- **About 1 percent missing.** Children without a record of both sex and kind are left out of the numbers by sex.
+- **One short.** In the 2014-15 edition the 13 kinds of the girls add up to one child fewer than the printed total.
+- **One kind a child.** A child with several disabilities is counted under one kind or under "multiple disabilities".
+- **Boys for every girl** compares numbers of children. There are a few more boys than girls in school, so an even share would come out slightly above 1.
+- **Attention disorders** are inside "other health impairment", with asthma, diabetes, epilepsy and others. The table doesn't give them alone. A child can have an attention disorder and be counted elsewhere, or not get special education at all.
+- **Diagnoses outside the schools' count.** In the parents' survey boys have more attention diagnoses, too. So that part of the gap isn't made by this table.
+- **Suspensions** are counts of pupils suspended out of school at least once. The table doesn't give what they did. 2020-21 was a year in which many schools taught at home.
+- **Held back a year** and the parents' answers are estimates from surveys, with margins. In 2024, 15.6% of boys (range 14.2 to 17.1) and 8.2% of girls (7.2 to 9.3) had ever been diagnosed with an attention disorder.
+- **Medicine for attention** isn't on this page: no number by sex is in these tables.

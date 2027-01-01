@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Whose trials.** Trials that the National Institutes of Health (NIH) pays for or runs. Trials paid for by companies, other countries or charities are not in it. The new-drug number is a separate count by the Food and Drug Administration's staff.
+- **Which trials.** What NIH defines as phase III. Under that definition also fall trials of screening, prevention and behavior, and a study of Facebook messages.
+- **People can be counted more than once.** Each year gives all the people enrolled so far in the trials reported that year. A trial of five years stands in five years. So the years can't be added up to a number of persons, and the 51.1% over ten years is a sum of yearly reports.
+- **1996 and 1997 print the same numbers** of women, men and not stated, in four of the agency's reports. One of the two may be a copy. Without one of them it is 19 counts of 19.
+- **The year.** Fiscal years, by the year of the report; until 2010 the agency notes that the research was paid for in the year before.
+- **Against the report of each year.** The women and men of 1995 to 2007 are the same in the reports on 2006-2007, 2007-2008, 2008-2009 and 2009-2010, those of 2003 to 2010 also in the one on 2011-2012, and the auditors print the same percentages for 2011 and 2012. The reports printed from 1995 to 2005 themselves were not compared.
+- **2015 to 2021 are missing.** From 2016 on a law asks for a report every three years, and the institutes report one by one. Nothing here says what the share was in those years.
+- **2022 to 2024 are our sum, not a number of the agency.** It adds the table of each institute for extramural and intramural phase III research. Institutes without such trials in these years (biomedical imaging, general medicine, the library) are not in it. The center for translational sciences had one such trial in 2022, with no separate number in the text of its report, and it is not in the sum. The intramural program's own report isn't added, because the tables of the institutes include intramural trials.
+- **2022** is ruled by one study with 86,410,077 people at the institute on aging. **2023** includes a trial that the diabetes institute calls a reporting error; the institute had 61,355 people with it, 10,824 the year before.
+- **Trials of one sex after 2012.** Several institutes print them, but not all in the same way, so they are not added up. The 58% for 2024 leaves out two whole institutes instead. It doesn't leave out every trial of women only.
+- **"Women" and "men"** are the agency's "females" and "males". Girls and boys are included.
+- **The new-drug count** covers the main trials of all 231 new drugs, so the kinds of drugs approved move it. It is rounded, and its years are the years of approval.
+- **No cause.** The agency itself wrote in its report on 2011 and 2012 that it is "not entirely clear" what moves the shares from year to year. The law of 1993 came before the first count, but there is no count from before it in this series to compare with.
+- **No judgment on results.** A share of participants says nothing about how well medicine treats women or men.

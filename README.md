@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### An unmarried father has no custody until a court acts, in Ohio and 5 more States
+
+![Ohio's sentence with the words "sole residential parent and legal custodian" marked, and the number 51,000: unmarried women in Ohio with a new baby, by a survey of 2023](figures/an_unmarried_father_has_no_custody_until_a_court_acts_in_ohio_and_5_more_states/CARD.png)
+
+In Ohio, the mother of a child born outside marriage has sole custody from birth until a court orders otherwise, a rule that Ohio kept when it rewrote its custody law in December 2026; Massachusetts, Michigan, Minnesota, South Carolina and Wisconsin have it too, even after the father signs the paternity form, and in 2023, 40.0 percent of American births were to unmarried women. What speaks against a big reading: the rule is a starting point that any of these courts can change, and the page quotes ten States' laws, not fifty.
+
+Folder: [figures/an_unmarried_father_has_no_custody_until_a_court_acts_in_ohio_and_5_more_states/](figures/an_unmarried_father_has_no_custody_until_a_court_acts_in_ohio_and_5_more_states/) · [LIMITS](figures/an_unmarried_father_has_no_custody_until_a_court_acts_in_ohio_and_5_more_states/LIMITS.md)
+
 #### In France, a private paternity test can bring a year in prison or a fine of 15,000 euros
 
 ![French Penal Code, article 226-28, in French and English: one year in prison or a fine of 15,000 euros; 3,750 euros for the father who just orders a test](figures/in_france_a_private_paternity_test_one_year_in_prison_or_15000_euros/CARD.png)
@@ -1420,6 +1428,22 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Girls were 60 percent of America's high school graduates in 1900
+
+![Boys' share of America's high school graduates, 1870 to 2023: 40 percent in 1900, 50 percent in 2023](figures/girls_were_60_percent_of_americas_high_school_graduates_in_1900/CARD.png)
+
+Girls were 60 percent of America's high school graduates in 1900 (56,808 girls, 38,075 boys), and they lead in 38 of the 39 school years that the Education Department's table splits by sex between 1870 and 2023; boys lead in 2023, by 1,205 diplomas out of 3.4 million at public schools. What speaks against a big reading: a household survey that also counts equivalency certificates has boys ahead in 16 of the 65 years from 1960 to 2024, only about 6 people in 100 finished high school in 1900, men still earned 81 percent of that year's bachelor's degrees, and among people aged 20 to 24 without a diploma in 2024 more women (42 percent) than men (34 percent) were neither in school nor working.
+
+Folder: [figures/girls_were_60_percent_of_americas_high_school_graduates_in_1900/](figures/girls_were_60_percent_of_americas_high_school_graduates_in_1900/) · [LIMITS](figures/girls_were_60_percent_of_americas_high_school_graduates_in_1900/LIMITS.md)
+
+#### Special education: nearly one boy in five, one girl in ten
+
+![Two stacked bars, 2022-23: 18.3% of boys and 10.3% of girls in special education, split by what they get it for](figures/nearly_one_boy_in_five_in_special_education_18_3_percent_of_boys_10_3_percent_of_girls_in_2022_23/CARD.png)
+
+In the school year 2022-23, 18.3% of the boys and 10.3% of the girls in America's public schools were in special education, 4.5 million boys and 2.4 million girls, and the gap was about eight points in all nine editions of the government's table since 2013-14. What speaks against a big reading: special education is help, the table gives no reason for the gap, boys also have more attention diagnoses in parents' answers to a health survey, and girls who need help may be overlooked.
+
+Folder: [figures/nearly_one_boy_in_five_in_special_education_18_3_percent_of_boys_10_3_percent_of_girls_in_2022_23/](figures/nearly_one_boy_in_five_in_special_education_18_3_percent_of_boys_10_3_percent_of_girls_in_2022_23/) · [LIMITS](figures/nearly_one_boy_in_five_in_special_education_18_3_percent_of_boys_10_3_percent_of_girls_in_2022_23/LIMITS.md)
+
 #### Black colleges had fewer Black men in 2022 than in 1976
 
 ![Black men and Black women enrolled at historically Black colleges, 1976 to 2022: men 84,492 in 1976, 101,605 in 2010 and 76,518 in 2022; women 105,813 and 142,809](figures/black_men_at_black_colleges_84492_in_1976_76518_in_2022/CARD.png)
@@ -1960,6 +1984,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### An American party wants police and army replaced by "the armed people"
+
+![Two sentences of the program with the key words in yellow, and five bars with the votes for the party's candidates for President from 2008 to 2024](figures/program_of_an_american_party_police_and_army_replaced_by_the_armed_people_votes_6818_in_2008_148175_in_2024/CARD.png)
+
+The program of the Party for Socialism and Liberation, last amended in 2022, says that police and army "must be disbanded and replaced by the armed people" and that capitalism "cannot be voted out of power", while the votes for its candidates for President went from 6,818 in 2008 to 85,685 in 2020 and at least 148,175 in 2024. What speaks against a big reading: the party is small (0.05 percent of the vote in 2020), the program describes a state after a revolution and names no plan or date, and a vote for a candidate isn't a vote for every sentence of a program.
+
+Folder: [figures/program_of_an_american_party_police_and_army_replaced_by_the_armed_people_votes_6818_in_2008_148175_in_2024/](figures/program_of_an_american_party_police_and_army_replaced_by_the_armed_people_votes_6818_in_2008_148175_in_2024/) · [LIMITS](figures/program_of_an_american_party_police_and_army_replaced_by_the_armed_people_votes_6818_in_2008_148175_in_2024/LIMITS.md)
+
 #### The 14 points: the checklist for juries in the Communist Control Act of 1954
 
 ![The 14 points of 50 U.S.C. 844, numbered, in the words of the law; numbers 2 (dues), 8 (signal, semaphore, sign) and 12 (a willingness to carry out in any manner) marked in yellow](figures/communist_control_act_1954_checklist_of_14_points_for_juries/CARD.png)
@@ -2283,6 +2315,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Women were the majority in every yearly count of the government's late-stage trials, 1995 to 2014
+
+![Women's share of the people in the late-stage trials of the National Institutes of Health, 1995 to 2014 and 2022 to 2024, every point above the 50 percent line](figures/women_were_the_majority_in_every_count_of_government_late_stage_trials_1995_to_2014/CARD.png)
+
+In each of the 20 yearly counts from 1995 to 2014, more than half of the people in the late-stage trials of the National Institutes of Health were women (53.0% to 74.8%), and the reports of its institutes for 2024 add up to 68.7%. What speaks against a big reading: much of the majority comes from trials with only women; in the trials with both sexes women were 51.1% over 2003 to 2012 and less than half in seven of those ten years, and 2015 to 2021 are missing.
+
+Folder: [figures/women_were_the_majority_in_every_count_of_government_late_stage_trials_1995_to_2014/](figures/women_were_the_majority_in_every_count_of_government_late_stage_trials_1995_to_2014/) · [LIMITS](figures/women_were_the_majority_in_every_count_of_government_late_stage_trials_1995_to_2014/LIMITS.md)
 
 #### Medicine was sure first and checked later: babies slept face down for 49 years
 
