@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not what patients were charged.** A Medicare patient doesn't owe the difference between bill and payment. The finding is about the number on the bill, not about a loss of the patient.
+- **Who is in it.** Hospitals paid by Medicare per kind of stay (3,044 in 2024), and stays in Original Medicare. Medicare Advantage, private insurance, people without insurance and very small rural hospitals with their own payment rules are not in it.
+- **What "paid" holds.** By the description of the file: the amount for the kind of stay, daily amounts, extra money for very costly cases, the patient's deductible and coinsurance, and what another insurer paid first.
+- **The bill isn't wholly without effect.** Extra payments for very costly cases are worked out with the help of the bill.
+- **No cost.** The files don't say what a stay cost the hospital.
+- **An average of all stays.** It is the sum of all bills divided by all stays. Large hospitals count more. At the hospital in the middle it was $3.97 billed for each dollar paid in 2024.
+- **Sicker patients don't explain the rise.** With the 697 kinds of stay that exist in both years, weighted as in 2013, it goes from $3.83 to $4.99; weighted as in 2024, from $3.79 to $4.95.
+- **Two files, two dollars apart.** The national file by kind of stay gives $93,691 for 2024 instead of $93,689, and the same $18,728 paid. It has 1,258 more stays.
+- **Twenty rows left out.** In 2013 to 2022, twenty very small hospitals have a number of stays but no amounts.
+- **Hip and knee replacement.** Group 470 is without major complications and without hip replacements after a broken hip, which have groups of their own in the 2024 file (521 and 522). Patients still differ between hospitals. Medicare pays more where wages are higher and to teaching hospitals. In 2022 and 2023 CJW billed $260,699 and $281,320 on average for this group, Beverly $20,220 and $19,972.
+- **Names as the file prints them.** A hospital number can cover more than one building.
+- **The list of fines is a list of notices.** Three of the 28 are marked by a notice that the dispute is resolved, one is under review, and 22 hospitals appealed by the case file. Nothing here says that a fine was paid.
+- **Cases aren't hospitals.** One hospital can have several cases. The case file ends on March 31, 2026. "Closed" means a closure notice or an administrative closure; the file doesn't say why a case was closed.
+- **The quotation of 2019 describes a practice, with no count.** It doesn't say how many patients were billed the list price or paid it.

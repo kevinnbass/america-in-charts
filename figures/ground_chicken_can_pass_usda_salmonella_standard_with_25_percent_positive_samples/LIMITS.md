@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **A limit, not a finding.** The table gives the most positive samples a plant may have. It doesn't say how many plants come near it or what share of chicken in stores is positive.
+- **"Ground" is the plain word for "comminuted".** USDA's word covers products that are ground, mechanically separated, or deboned and then chopped, flaked or minced. Ground chicken is in it, and so are others. In its notice of 2016, FSIS left mechanically separated poultry out of this standard for the time being.
+- **Samples, not packages.** FSIS tests 325 grams of ground product at a time. It judges a plant on the samples of the last 52 weeks. A plant with fewer than 52 samples gets a limit in the same proportion, and at least 10 samples are needed for ground chicken.
+- **Present or absent.** The standard doesn't measure how much Salmonella is there or which type.
+- **Which day.** The standards are as printed on August 7, 2024. In a notice of December 2, 2025 FSIS speaks of them as its current approach. In June 2026 it announced a pilot in which some plants are judged on windows from 13 weeks up. In the summer of 2026 a USDA official described a new plan that would build on the existing standards, and called it not yet decided.
+- **The seal.** "Based solely on" is USDA's wording: a failed standard can lead to reviews and then, with other findings, to suspended inspection. A court ruling of 2001 limited USDA's power to enforce the standard directly.
+- **Two exceptions.** Salmonella at 1 unit per gram or more makes raw breaded stuffed chicken adulterated. Any raw poultry linked to an outbreak counts as adulterated.
+- **Inspection does more than look for Salmonella.** Inspectors take out birds with signs of disease or visible filth, and they check the plant's records and cleanliness. Nothing here says that this work is useless.
+- **140 a minute is a ceiling.** The share of 94% is the share of chickens slaughtered in plants under the new system in 2024. It doesn't say how fast each line ran. "0.43 seconds" is 60 divided by 140. Inspectors can order a slower line.
+- **Waivers.** Plants with a waiver may run at up to 175. They had 33% of all young chickens in 2024.
+- **Not law yet.** On February 19, 2026 FSIS proposed 175 for every plant under the new system. The Federal Register's monthly lists of changed rules show no final rule on it through December 31, 2026.
+- **Illnesses.** 125,115 is FSIS's model for Salmonella illnesses from all chicken. FSIS calls it the best available estimate and names its uncertainty.
+- **The survey.** 1,504 adult grocery shoppers, asked on the web, published in 2017. The 11.7% is of those who own a thermometer and cooked such patties. Many of the others judged by color or firmness.
+- **Why illnesses didn't fall with the positive samples** isn't settled in the paper. It names several possible reasons.

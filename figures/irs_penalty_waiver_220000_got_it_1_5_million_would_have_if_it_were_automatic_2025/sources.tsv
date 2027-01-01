@@ -1,0 +1,16 @@
+file_here	address	opened	sha256_of_the_official_file	what
+passages.tsv	https://www.irs.gov/taxtopics/tc415	2027-01-01	e91af32ee52f41c3427bc3abac0a0ffda6b91341a8c750af85567b8796227f4a	IRS, Topic no. 415, Renting residential and vacation property
+passages.tsv	https://www.irs.gov/publications/p527	2027-01-01	8ee43319a8e5174d15d2ebd00bfd36c0010858f4375171368c82a25d95f2354e	IRS, Publication 527 (2025), Residential Rental Property
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/280A	2027-01-01	a1d75ddaede69169ce895ddf0d2260c81c4c9eaa941c754322e459b88c29c465	26 U.S.C. 280A, Cornell Law School copy
+passages.tsv	https://www.irs.gov/pub/irs-drop/rp-26-35.pdf	2027-01-01	87b383c6ce6e616fd006a61f5eed46fe67099b9c23fb1e1c42ff5359474513b8	IRS, Revenue Procedure 2026-35, numbers for tax year 2027
+passages.tsv	https://www.irs.gov/taxtopics/tc409	2027-01-01	8593a8743b45c8e41a94f4c516b461c474f7f2a811caaa825fb2279ecfbd2b0f	IRS, Topic no. 409, Capital gains and losses
+passages.tsv	https://www.irs.gov/filing/time-irs-can-collect-tax	2027-01-01	fd01236d66c6900e5d7e97a72a87f95d7e068fd4659607d37ec29d3be4ba20fe	IRS, Time IRS can collect tax
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/6502	2027-01-01	63c7bc72c365db706671453493298b51acd41b44806e90064d17b980da1d5c82	26 U.S.C. 6502, Cornell Law School copy
+passages.tsv	https://www.irs.gov/payments/administrative-penalty-relief	2027-01-01	35580245712a6758e77918119723d0059916af7abe48bd039332694784f577ae	IRS, Administrative penalty relief
+passages.tsv	https://www.taxpayeradvocate.irs.gov/news/nta-blog/long-awaited-taxpayer-win-irs-implements-automatic-penalty-relief/2026/07	2027-01-01	5bac62cafe545043b59eff2e84056f2f85ece88f11049426eff4116d825876bd	National Taxpayer Advocate, blog of July 8, 2026, on automatic penalty relief
+passages.tsv	https://www.irs.gov/pub/lanoa/PMTA-2018-2.pdf	2027-01-01	90eb162e2e2d66da256ca4814b6acbddc73dc719ae9db1c311b79098eca9ca3e	IRS Office of Chief Counsel, memorandum PMTA 2018-2 of September 28, 2017
+passages.tsv	https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027	2027-01-01	0f80528fa41e2187a2f1d14e2d3a075e39a4034d3e6dadaa37f96fa2ac236247	IRS, news release IR-2026-148, December 3, 2026
+passages.tsv	https://www.irs.gov/credits-deductions/savers-match	2027-01-01	ef60c3a41999d982ad85987404585c00e135a08b074e7dca9b805aed08e517cf	IRS, Saver's Match
+passages.tsv	https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables	2027-01-01	27f7a1e51e4db8b30327531085395039c542062d6e73cf83afcdcabce64bf2e5	IRS, Earned income and EITC tables
+passages.tsv	https://www.irs.gov/newsroom/irs-joins-national-partners-to-launch-eitc-awareness-day	2027-01-01	e2a6ce1327ab192363becd8bcd49f36cce97d1f5b1d9b4a2855aeea15bbff128	IRS, news release IR-2026-11, January 23, 2026
+eitc_national.tsv, passages.tsv	https://www.irs.gov/tax-professionals/eitc-central/eitc-participation-rate-by-state	2027-01-01	b39fb24986d642ffa08d9a7dc336d00dde5885183391a269bc842e15cd4f3482	IRS, EITC participation rate by state

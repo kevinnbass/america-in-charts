@@ -570,6 +570,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Hospitals billed $93,689 for a Medicare stay in 2024 and were paid $18,728
+
+![Average Medicare hospital stay in 2024: $93,689 on the bill, $18,728 paid](figures/hospitals_billed_93689_dollars_for_a_medicare_stay_in_2024_and_were_paid_18728/CARD.png)
+
+American hospitals billed an average of $93,689 for a stay in Original Medicare in 2024 and were paid $18,728, which is $5.00 on the bill for each dollar paid, up from $3.85 in 2013. What speaks against a big reading: at the hospital in the middle it was $3.97, Medicare sets its own payment whatever the list price, the files don't give the cost of care, and private insurance and people without insurance aren't in them.
+
+Folder: [figures/hospitals_billed_93689_dollars_for_a_medicare_stay_in_2024_and_were_paid_18728/](figures/hospitals_billed_93689_dollars_for_a_medicare_stay_in_2024_and_were_paid_18728/) · [LIMITS](figures/hospitals_billed_93689_dollars_for_a_medicare_stay_in_2024_and_were_paid_18728/LIMITS.md)
+
+#### The IRS forgave penalties, but you had to know to ask
+
+![Two bars: nearly 220,000 taxpayers got the waiver, over 1.5 million would have gotten it if it had been automatic](figures/irs_penalty_waiver_220000_got_it_1_5_million_would_have_if_it_were_automatic_2025/CARD.png)
+
+In fiscal 2025 nearly 220,000 taxpayers got an IRS penalty for filing or paying late waived, and over 1.5 million would have if the waiver had been automatic, the National Taxpayer Advocate estimates; with six federal tax rules for 2026 and 2027, each with its catch. What speaks against a big reading: the 1.5 million is an estimate that counts people and businesses, the IRS announced automatic waivers in July 2026, and no paper here counts how many people miss the other rules, except the Earned Income Tax Credit (about one in five).
+
+Folder: [figures/irs_penalty_waiver_220000_got_it_1_5_million_would_have_if_it_were_automatic_2025/](figures/irs_penalty_waiver_220000_got_it_1_5_million_would_have_if_it_were_automatic_2025/) · [LIMITS](figures/irs_penalty_waiver_220000_got_it_1_5_million_would_have_if_it_were_automatic_2025/LIMITS.md)
+
 #### 103.6 million matured savings bonds had not been cashed in November 2026
 
 ![Line of U.S. savings bonds that stopped earning interest and were not cashed, every month from January 2019 to November 2026: 67.3 million, then 103.6 million](figures/matured_savings_bonds_103_6_million_uncashed_in_november_2026/CARD.png)
@@ -1486,6 +1502,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### The Supreme Court ruled that 2 hours and 45 minutes of near silence didn't use the right to remain silent
+
+![Card: To use your right to silence, you have to speak. Beside it the words of the ruling: he did not invoke his right to remain silent](figures/supreme_court_silence_for_2_hours_45_minutes_did_not_use_the_right_to_silence/CARD.png)
+
+In 2010 the Supreme Court ruled 5 to 4 that a murder suspect who said almost nothing to the police for about 2 hours and 45 minutes had not used his right to remain silent, and six other rulings from 1973 to 2013 show what else a person has to say, or isn't told, and where no words help. What speaks against a big reading: one clear sentence ends the questioning in custody, police may not force an answer, these are seven chosen rulings and not all of them, and many States protect people more than the Constitution does.
+
+Folder: [figures/supreme_court_silence_for_2_hours_45_minutes_did_not_use_the_right_to_silence/](figures/supreme_court_silence_for_2_hours_45_minutes_did_not_use_the_right_to_silence/) · [LIMITS](figures/supreme_court_silence_for_2_hours_45_minutes_did_not_use_the_right_to_silence/LIMITS.md)
+
 #### First immigration cases that were terminated: 11% in 2018, 48% in 2022, 10% in 2026
 
 ![Share of completed first immigration cases that were terminated, every fiscal year from 2018 to 2026: 11% in 2018, 48% in 2022, 10% in 2026](figures/immigration_court_cases_terminated_11_percent_in_2018_48_percent_in_2022_10_percent_in_2026/CARD.png)
@@ -1987,6 +2011,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Ground chicken can pass USDA's Salmonella standard with 25% of samples positive
+
+![The most Salmonella-positive samples a plant may have and still meet the standard: ground chicken 25%, chicken parts 15.4%, ground turkey 13.5%, whole chickens 9.8%, whole turkeys 7.1%](figures/ground_chicken_can_pass_usda_salmonella_standard_with_25_percent_positive_samples/CARD.png)
+
+Under USDA's Salmonella standards, in use for ground products since 2016 and printed as current in August 2024, a plant's ground chicken can pass with 13 of 52 samples positive, 25%, and USDA wrote that a failed standard alone can't cost chicken its seal. What speaks against a big reading: 25% is a limit for a plant and not the share of ground chicken with Salmonella, any trace counts as positive, cooking to 165 degrees kills it, and USDA can review a plant that fails and act after 90 days.
+
+Folder: [figures/ground_chicken_can_pass_usda_salmonella_standard_with_25_percent_positive_samples/](figures/ground_chicken_can_pass_usda_salmonella_standard_with_25_percent_positive_samples/) · [LIMITS](figures/ground_chicken_can_pass_usda_salmonella_standard_with_25_percent_positive_samples/LIMITS.md)
 
 #### Ten or more malpractice payouts: 748 of 1,254 doctors had no state license action on file
 

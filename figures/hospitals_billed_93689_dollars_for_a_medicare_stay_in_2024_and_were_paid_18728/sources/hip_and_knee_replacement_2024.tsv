@@ -1,0 +1,1213 @@
+hospital_number	hospital	city	state	stays	average_billed	average_paid
+010006	North Alabama Medical Center	Florence	AL	19	75606.947368	13111.947368
+010012	Dekalb Regional Medical Center	Fort Payne	AL	25	170252.04	14305.24
+010016	Shelby Baptist Medical Center	Alabaster	AL	16	164325.25	14250.25
+010023	Baptist Medical Center South	Montgomery	AL	32	44748.71875	14717.34375
+010029	East Alabama Medical Center	Opelika	AL	160	30585.8375	15074.1375
+010033	University Of Alabama Hospital	Birmingham	AL	24	103696.33333	27608.291667
+010036	Andalusia Health	Andalusia	AL	17	93977.647059	15938.764706
+010039	Huntsville Hospital	Huntsville	AL	90	106848.96667	14861.477778
+010040	Gadsden Regional Medical Center	Gadsden	AL	19	219126.57895	13017.105263
+010046	Riverview Regional Medical Center	Gadsden	AL	12	137177.58333	11868.083333
+010049	Medical Center Enterprise	Enterprise	AL	35	178381.05714	13060.885714
+010055	Flowers Hospital	Dothan	AL	127	147430.38583	13382.496063
+010056	St Vincent's Birmingham	Birmingham	AL	23	57897.043478	14132.565217
+010065	Russell Medical Center	Alexander City	AL	16	27518.5625	14320.625
+010078	Northeast Alabama Regional Medical Center	Anniston	AL	71	122348.38028	13818.760563
+010079	Athens Limestone Hospital	Athens	AL	68	35851.602941	12801.955882
+010083	Baldwin Health	Foley	AL	23	161513.13043	15189.869565
+010090	Providence Hospital	Mobile	AL	21	35638.238095	12737.809524
+010100	Thomas Hospital	Fairhope	AL	39	54496.512821	14076.769231
+010103	Princeton Baptist Medical Center	Birmingham	AL	17	176455	14079.647059
+010104	Grandview Medical Center	Birmingham	AL	107	225951.61682	15181.046729
+010113	Mobile Infirmary Medical Center	Mobile	AL	19	48204.894737	14595.210526
+010144	Springhill Memorial Hospital	Mobile	AL	14	34718.071429	12448.428571
+010168	Jack Hughston Memorial Hospital	Phenix City	AL	75	41901.32	15161.706667
+020017	Alaska Regional Hospital	Anchorage	AK	122	188419.72131	17945.877049
+020024	Central Peninsula General Hospital	Soldotna	AK	18	98676.444444	31007.722222
+020026	Alaska Native Medical Center	Anchorage	AK	105	63358.485714	26024.190476
+030006	Tucson Medical Center	Tucson	AZ	72	44196.25	15234.875
+030011	St Joseph's Hospital	Tucson	AZ	34	308825.38235	14912.411765
+030012	Yavapai Regional Medical Center	Prescott	AZ	53	74673.698113	16142.150943
+030014	Honorhealth John C. Lincoln Medical Center	Phoenix	AZ	20	117496.75	15087.65
+030023	Flagstaff Medical Center	Flagstaff	AZ	51	53349.372549	25566.823529
+030037	Honorhealth Tempe Medical Center	Tempe	AZ	14	88613.142857	17156.785714
+030038	Honorhealth Scottsdale Osborn Medical Center	Scottsdale	AZ	101	128058.61386	14913.524752
+030043	Canyon Vista Medical Center	Sierra Vista	AZ	34	138180.32353	18537.588235
+030062	Summit Healthcare Regional Medical Center	Show Low	AZ	18	97582	19122.944444
+030065	Banner Desert Medical Center	Mesa	AZ	11	103468.63636	15165.454545
+030069	Havasu Regional Medical Center	Lake Havasu City	AZ	18	145118.55556	14452.5
+030083	Abrazo Scottsdale Campus	Phoenix	AZ	24	140718.75	14649.833333
+030085	Northwest Medical Center	Tucson	AZ	21	119734.57143	14339.809524
+030087	Honorhealth Scottsdale Shea Medical Center	Scottsdale	AZ	71	131982.04225	13774.535211
+030088	Banner Baywood Medical Center	Mesa	AZ	17	73247	13793.176471
+030092	Honorhealth Deer Valley Medical Center	Phoenix	AZ	25	131565.12	14529.64
+030093	Banner Del E. Webb Medical Center	Sun City West	AZ	19	92634.157895	14100.210526
+030094	Abrazo Arrowhead Campus	Glendale	AZ	19	211130.89474	16068.473684
+030101	Western Arizona Regional Medical Center	Bullhead City	AZ	32	285273.375	14260.4375
+030103	Mayo Clinic Hospital	Phoenix	AZ	55	74952.909091	22687.836364
+030107	Arizona Spine And Joint Hospital	Mesa	AZ	124	87187.983871	13623.725806
+030108	The Core Institute Specialty Hospital	Phoenix	AZ	22	81947.954545	13431.818182
+030112	Arizona Specialty Hospital	Phoenix	AZ	156	84420.602564	13456.974359
+030114	Oro Valley Hospital	Oro Valley	AZ	66	131517.60606	13814.030303
+030119	Mercy Gilbert Medical Center	Gilbert	AZ	41	125534.02439	14312.731707
+030121	Honorhealth Mountain Vista Medical Center	Mesa	AZ	32	103602.4375	17434.625
+030123	Honorhealth Scottsdale Thompson Peak Med Ctr	Scottsdale	AZ	83	126955.26506	16008.855422
+030131	O.A.S.I.S. Hospital	Phoenix	AZ	83	77878.939759	13225.807229
+030146	Honorhealth Sonoran Crossing Medical Center	Phoenix	AZ	32	131816.75	13993.15625
+040017	North Arkansas Regional Medical Center	Harrison	AR	20	43909.8	14373.75
+040027	Baxter Health	Mountain Home	AR	41	36106.121951	11947.658537
+040036	Baptist Health Medical Center North Little Rock	North Little Rock	AR	17	63054.647059	15807.411765
+040041	St Marys Regional Medical Center	Russellville	AR	19	102373.68421	13267.473684
+040062	Mercy Hospital Fort Smith	Fort Smith	AR	22	31854.681818	14132
+040067	Magnolia Regional Medical Center	Magnolia	AR	13	34499.153846	15581.538462
+040078	National Park Medical Center	Hot Springs	AR	31	123984.03226	13130.129032
+040084	Saline Memorial Hospital	Benton	AR	15	105852.2	13170.666667
+040114	Baptist Health Medical Center-Little Rock	Little Rock	AR	20	88740.9	12894.85
+040147	Arkansas Surgical Hospital	No Little Rock	AR	96	42455.979167	11853.770833
+050002	St Rose Hospital	Hayward	CA	57	127792.91228	22197.315789
+050007	Mills-Peninsula Medical Center	Burlingame	CA	49	108909.30612	24669.367347
+050013	Adventist Health St Helena	Saint Helena	CA	16	234888.625	20123.0625
+050017	Mercy General Hospital	Sacramento	CA	45	157297.08889	19901.266667
+050022	Riverside Community Hospital	Riverside	CA	20	228990.55	23815.55
+050025	Uc San Diego Health Hillcrest - Hillcrest Med Ctr	San Diego	CA	52	122076.07692	28201.653846
+050026	Grossmont Hospital	La Mesa	CA	32	174610.625	19448.125
+050030	Oroville Hospital	Oroville	CA	79	55738.240506	18520.341772
+050038	Santa Clara Valley Medical Center	San Jose	CA	18	91503.722222	28442.055556
+050039	Enloe Health	Chico	CA	25	127170.2	18024.56
+050043	Alta Bates Summit Medical Center	Oakland	CA	68	128716.23529	25440.705882
+050055	California Pacific Medical Center - Mission Bernal	San Francisco	CA	107	97491.140187	26621.88785
+050058	Glendale Mem Hospital & Hlth Center	Glendale	CA	16	125500.1875	20460.8125
+050063	Hollywood Presbyterian Medical Center	Los Angeles	CA	69	102106.86957	20381.362319
+050069	Providence St. Joseph Hospital	Orange	CA	25	85474.68	23965.08
+050077	Scripps Mercy Hospital	San Diego	CA	85	165226.29412	21958.105882
+050082	St Johns Regional Medical Center	Oxnard	CA	28	121433.78571	18750
+050093	Saint Agnes Medical Center	Fresno	CA	27	89111.481481	20853
+050100	Sharp Memorial Hospital	San Diego	CA	20	161375.6	21420.45
+050101	Sutter Solano Medical Center	Vallejo	CA	68	109458.54412	30013.808824
+050103	Adventist Health White Memorial	Los Angeles	CA	17	144156.41176	20884.058824
+050107	Marian Regional Medical Center	Santa Maria	CA	67	116376.62687	20014.552239
+050108	Sutter Medical Center, Sacramento	Sacramento	CA	52	106113.71154	27191.673077
+050110	Lompoc Valley Medical Center	Lompoc	CA	23	64810.652174	20218.869565
+050112	Santa Monica - Ucla Med Ctr & Orthopaedic Hospital	Santa Monica	CA	82	116740.73171	22698.463415
+050115	Palomar Health Downtown Campus	Escondido	CA	12	108980.83333	16512.833333
+050116	Northridge Hospital Medical Center	Northridge	CA	57	138346.19298	20128.649123
+050125	Regional Medical Center Of San Jose	San Jose	CA	14	383606.42857	25483.928571
+050126	Valley Presbyterian Hospital	Van Nuys	CA	21	71156.666667	20822.047619
+050128	Tri-City Medical Center	Oceanside	CA	14	107798.71429	18145
+050131	Novato Community Hospital	Novato	CA	30	100872.9	22349.9
+050132	San Gabriel Valley Medical Center	San Gabriel	CA	22	111041.45455	19039.181818
+050135	Southern California Hospital At Hollywood	Hollywood	CA	11	105951.90909	20197.454545
+050136	Petaluma Valley Hospital	Petaluma	CA	12	160560.25	20039.583333
+050145	Community Hospital Of The Monterey Peninsula	Monterey	CA	60	129393.63333	23549.75
+050152	Saint Francis Memorial Hospital	San Francisco	CA	14	149640.14286	26933.571429
+050159	Ventura County Medical Center	Ventura	CA	33	93452.818182	22004.30303
+050168	Providence St. Jude Medical Center	Fullerton	CA	13	68609.692308	20222.076923
+050174	Providence Santa Rosa Memorial Hospital	Santa Rosa	CA	39	209683.74359	21709.74359
+050179	Emanuel Medical Center	Turlock	CA	19	308506.94737	19438.105263
+050180	John Muir Medical Center - Walnut Creek Campus	Walnut Creek	CA	244	200133.90574	21619.241803
+050195	Washington Hospital	Fremont	CA	60	171833.7	21282.983333
+050197	Sequoia Hospital	Redwood City	CA	153	166386.34641	20601.529412
+050204	Palmdale Regional Medical Center	Palmdale	CA	14	239758.57143	19391.285714
+050222	Sharp Chula Vista Medical Center	Chula Vista	CA	16	160230.5625	19625.625
+050228	Zuckerberg San Francisco General Hosp & Trauma Ctr	San Francisco	CA	28	156917.5	33950.571429
+050232	French Hospital Medical Center	San Luis Obispo	CA	20	105063	17925.4
+050234	Sharp Coronado Hospital And Hlthcr Ctr	Coronado	CA	19	124493.63158	20301.736842
+050235	Providence Saint Joseph Medical Ctr	Burbank	CA	42	102542.09524	19161.380952
+050236	Adventist Health Simi Valley	Simi Valley	CA	37	129282.94595	17737.081081
+050238	Usc Arcadia Hospital	Arcadia	CA	81	111398.12346	15909.728395
+050239	Glendale Adventist Medical Center	Glendale	CA	44	154341.63636	20586.977273
+050254	Marshall Medical Center	Placerville	CA	23	190148.17391	19104.304348
+050272	Redlands Community Hospital	Redlands	CA	18	109641.55556	18590.611111
+050278	Providence Holy Cross Medical Center	Mission Hills	CA	11	102702.27273	19810.727273
+050280	Mercy Medical Center Redding	Redding	CA	36	96299.5	20686.722222
+050283	Stanford Health Care Tri-Valley	Pleasanton	CA	24	143011.5	21114.25
+050290	Saint John's Health Center	Santa Monica	CA	505	77201.269307	18077.352475
+050291	Sutter Santa Rosa Regional Hospital	Santa Rosa	CA	79	107000.08861	24005.392405
+050292	Riverside University Health System-Medical Center	Moreno Valley	CA	22	97672.045455	24746.590909
+050305	Alta Bates Summit Medical Center - Alta Bates Camp	Berkeley	CA	56	104429.53571	24275.535714
+050308	El Camino Hospital	Mountain View	CA	49	210854.53061	21274.040816
+050324	Scripps Memorial Hospital La Jolla	La Jolla	CA	63	160383.74603	18571.428571
+050327	Loma Linda University Medical Center	Loma Linda	CA	23	164081.91304	29131.173913
+050348	Uci Health-Orange	Orange	CA	73	115370.43836	29812.917808
+050351	Torrance Memorial Medical Center	Torrance	CA	262	123344.84733	18248.717557
+050353	Providence Little Company Of Mary Med Ctr Torrance	Torrance	CA	40	117575.3	19096
+050357	Goleta Valley Cottage Hospital	Santa Barbara	CA	105	97558.504762	18419.304762
+050360	Marinhealth Medical Center	Greenbrae	CA	39	218901.46154	21353.384615
+050376	Lac/Harbor-Ucla Med Center	Torrance	CA	15	58887.866667	37685.666667
+050380	Good Samaritan Hospital	San Jose	CA	52	327882.32692	20833.326923
+050382	Emanate Health Inter-Community Hospital	Covina	CA	52	66299.826923	20576.211538
+050394	Community Memorial Hospital - Ventura	Ventura	CA	63	90740.793651	21283.079365
+050396	Santa Barbara Cottage Hospital	Santa Barbara	CA	100	110477.26	19672
+050414	Mercy Hospital Of Folsom	Folsom	CA	24	163568.79167	18757.458333
+050424	Scripps Green Hospital	La Jolla	CA	475	125804.71368	21624.202105
+050438	Huntington Hospital	Pasadena	CA	84	103586.55952	19489.5
+050441	Stanford Health Care	Stanford	CA	191	250769.18325	30882.565445
+050454	Ucsf Medical Center	San Francisco	CA	157	149465.41401	32372.866242
+050457	St Mary's Medical Center	San Francisco	CA	46	132780.36957	26469.152174
+050471	Pih Health Good Samaritan Hospital	Los Angeles	CA	26	133895.46154	21179.615385
+050481	Ucla West Valley Medical Center	West Hills	CA	55	292337.96364	20759.254545
+050485	Memorialcare Long Beach Medical Center	Long Beach	CA	14	115197.71429	20392.714286
+050488	Eden Medical Center	Castro Valley	CA	16	112224.375	21435
+050492	Clovis Community Medical Center	Clovis	CA	24	102191.70833	18514.375
+050496	John Muir Medical Center - Concord Campus	Concord	CA	104	165832.78846	24799.115385
+050503	Scripps Memorial Hospital - Encinitas	Encinitas	CA	65	162843.18462	18476.153846
+050516	Mercy San Juan Medical Center	Carmichael	CA	23	147072.43478	20086.826087
+050517	Victor Valley Global Medical Center	Victorville	CA	27	77678.296296	19273.518519
+050549	Los Robles Hospital & Medical Center	Thousand Oaks	CA	104	281248.03846	19960.076923
+050551	Uci Health-Los Alamitos	Los Alamitos	CA	13	217971.38462	17631.692308
+050557	Memorial Medical Center	Modesto	CA	73	107186.69863	21468.013699
+050567	Providence Mission Hospital	Mission Viejo	CA	20	115640.85	18346.6
+050570	Uci Health-Fountain Valley	Fountain Valley	CA	35	246396.57143	19593.257143
+050573	Eisenhower Medical Center	Rancho Mirage	CA	146	87546.506849	20903.554795
+050581	Uci Health-Lakewood	Lakewood	CA	17	177514.41176	18049.117647
+050588	San Dimas Community Hospital	San Dimas	CA	18	125629.83333	18171.277778
+050599	University Of California Davis Medical Center	Sacramento	CA	96	188254.30208	26314.125
+050625	Cedars-Sinai Medical Center	Los Angeles	CA	212	285219.36792	24562
+050633	Adventist Health Twin Cities	Templeton	CA	13	216223.38462	18099.846154
+050636	Palomar Medical Center Poway	Poway	CA	16	104858.5	11128.5625
+050678	Memorialcare Orange Coast Medical Center	Fountain Valley	CA	29	97139.37931	19482.689655
+050689	San Ramon Regional Medical Center	San Ramon	CA	20	202370.55	19941.15
+050696	Keck Hospital Of Usc	Los Angeles	CA	91	142037.13187	26230.615385
+050701	Southwest Healthcare Rancho Springs Hospital	Murrieta	CA	11	111685.18182	20641.363636
+050704	Mission Community Hospital	Panorama City	CA	17	159826.82353	20570.705882
+050708	Fresno Surgical Hospital	Fresno	CA	53	51936.622642	17512.679245
+050709	Desert Valley Hospital	Victorville	CA	22	99739.954545	18944.5
+050714	Sutter Maternity & Surgery Center Of Santa Cruz	Santa Cruz	CA	13	101369.38462	21088.692308
+050735	Whittier Hospital Medical Center	Whittier	CA	12	100665.25	19738.416667
+050740	Cedar-Sinai Marina Del Rey Hospital	Marina Del Rey	CA	15	116400.8	18382.933333
+050745	Chapman Global Medical Center	Orange	CA	25	96808.28	18179.6
+050761	Providence Cedars Sinai Tarzana Medical Center	Tarzana	CA	45	120473.93333	19324.155556
+050764	Shasta Regional Medical Center	Redding	CA	46	165737.54348	18072.282609
+050766	Sutter Surgical Hospital - North Valley	Yuba City	CA	25	96494.96	19506.24
+050769	Hoag Orthopedic Institute	Irvine	CA	303	85750.541254	17492.950495
+050780	Foothill Regional Medical Center	Tustin	CA	11	132667.54545	18589.181818
+050782	Casa Colina Hospital	Pomona	CA	17	73137.176471	17619.176471
+050785	Docs Surgical Hospital	Los Angeles	CA	40	115340.55	17382.8
+060008	San Luis Valley Health	Alamosa	CO	25	49929.68	16441.92
+060010	Poudre Valley Hospital	Fort Collins	CO	27	101735.96296	14998.037037
+060012	St Mary-Corwin Hospital	Pueblo	CO	14	103010.28571	19176.071429
+060014	Hca Healthone Presbyterian St Lukes	Denver	CO	12	273060.25	22000.333333
+060024	University Of Colorado Hospital Authority	Aurora	CO	19	146997.15789	19575.210526
+060027	Foothills Hospital	Boulder	CO	39	117349.66667	13828.102564
+060031	Penrose Hospital	Colorado Springs	CO	78	87967.25641	14891.564103
+060032	Hca Healthone Rose	Denver	CO	101	196215.56436	15258.336634
+060034	Hca Healthone Swedish	Englewood	CO	29	250056.65517	15130.413793
+060044	St Elizabeth Hospital	Fort Morgan	CO	24	75692.125	18640.583333
+060064	Adventhealth Porter	Denver	CO	13	89612	19427.076923
+060100	Hca Healthone Aurora	Aurora	CO	25	236739.2	16152.64
+060112	Hca Healthone Sky Ridge	Lone Tree	CO	63	241460.84127	15927.333333
+060114	Adventhealth Parker	Parker	CO	13	109790.23077	14174.461538
+060125	Adventhealth Castle Rock	Castle Rock	CO	12	114856.83333	14018.5
+060130	Uchealth Grandview Hospital	Colorado Springs	CO	14	103766.21429	14729.571429
+060133	St Francis Hospital - Interquest	Colorado Springs	CO	17	78193.588235	14490.705882
+070002	Saint Francis Hospital & Medical Center	Hartford	CT	37	64144.513514	19552.243243
+070006	Stamford Hospital	Stamford	CT	73	86389.191781	19812.945205
+070017	Midstate Medical Center	Meriden	CT	66	40622.984848	16515.545455
+070018	Greenwich Hospital Association -	Greenwich	CT	25	90717.2	19182.72
+070020	Middlesex Hospital	Middletown	CT	36	60230.722222	17543.444444
+070022	Yale-New Haven Hospital	New Haven	CT	34	67279.794118	29399.558824
+070024	William W Backus Hospital	Norwich	CT	66	43041.121212	16917.969697
+070025	Hartford Hospital	Hartford	CT	131	42941.022901	20147.045802
+070028	St Vincent's Medical Center	Bridgeport	CT	42	65897.452381	19246
+070031	Griffin Hospital	Derby	CT	110	89673.845455	18889.172727
+070033	Danbury Hospital	Danbury	CT	21	75209.333333	19082.857143
+070035	Hospital Of Central Connecticut, The	New Britain	CT	14	46412.142857	17537.142857
+080001	Christianacare	Newark	DE	77	58520.896104	16993.779221
+090001	George Washington Univ Hospital	Washington	DC	28	159832.39286	22493.892857
+090004	Medstar Georgetown University Hospital	Washington	DC	28	90450.642857	23222.642857
+090005	Sibley Memorial Hospital	Washington	DC	51	66616.058824	14929.176471
+090011	Medstar Washington Hospital Center	Washington	DC	25	116619	21259.08
+100001	Uf Health Jacksonville	Jacksonville	FL	13	150336.30769	24771.461538
+100002	Bethesda Hospital East	Boynton Beach	FL	16	124779.0625	15161.0625
+100006	Orlando Health Orlando Regional Medical Center	Orlando	FL	444	155264.54955	17776.227477
+100007	Adventhealth Orlando	Orlando	FL	89	170098.44944	18435.988764
+100012	Lee Memorial Hospital	Fort Myers	FL	237	108508.27004	15155.894515
+100014	Adventhealth New Smyrna Beach	New Smyrna Beach	FL	14	63931.571429	15950.571429
+100017	Halifax Health Medical Center	Daytona Beach	FL	19	113692.36842	15852.631579
+100018	Naples Community Hospital	Naples	FL	142	77543.359155	14016.478873
+100019	Holmes Regional Medical Center	Melbourne	FL	39	112879.94872	13743.461538
+100022	Jackson Memorial Hospital	Miami	FL	11	71818.090909	25737.272727
+100023	Hca Florida Citrus Hospital	Inverness	FL	27	196549.85185	16335.481481
+100025	Ascension Sacred Heart Pensacola	Pensacola	FL	29	84067.241379	15134.310345
+100028	Parrish Medical Center	Titusville	FL	11	77307.909091	15490.454545
+100030	Orlando Health-Health Central Hospital	Ocoee	FL	16	143293.375	16950.25
+100032	Orlando Health Bayfront Hospital	Saint Petersburg	FL	11	154503.18182	19503.090909
+100034	Mount Sinai Medical Center Of Florida, Inc	Miami Beach	FL	21	61522.47619	17026.333333
+100040	Ascension St Vincent's Riverside	Jacksonville	FL	33	128904.66667	14215.969697
+100044	Cleveland Clinic Martin North Hospital	Stuart	FL	15	75737.733333	12615.733333
+100051	Orlando Health South Lake Hospital	Clermont	FL	45	149520.71111	14896.244444
+100057	Adventhealth Waterman	Tavares	FL	11	94353.454545	14778.909091
+100068	Adventhealth Daytona Beach	Daytona Beach	FL	30	92020.666667	14208.333333
+100069	Adventhealth Carrollwood	Tampa	FL	27	168979.44444	16946.185185
+100073	Holy Cross Hospital	Fort Lauderdale	FL	64	76813.421875	15531.984375
+100080	Hca Florida Jfk Hospital	Atlantis	FL	32	199406.28125	16852.09375
+100084	Uf Health Leesburg Hospital	Leesburg	FL	24	79578.916667	12804.791667
+100086	Broward Health North	Pompano Beach	FL	26	60481.653846	16137.923077
+100087	Sarasota Memorial Hospital	Sarasota	FL	253	107257.60474	14229.632411
+100088	Baptist Medical Center Jacksonville	Jacksonville	FL	49	108289.95918	15838.102041
+100090	Flagler Hospital	Saint Augustine	FL	19	55937.526316	15082.789474
+100093	Baptist Hospital	Pensacola	FL	61	115908.86885	14203.163934
+100105	Cleveland Clinic Indian River Hospital	Vero Beach	FL	15	68432.066667	13350
+100109	Adventhealth Sebring	Sebring	FL	13	91737.538462	17608.846154
+100113	Uf Health Shands Hospital	Gainesville	FL	37	105264.40541	19701.837838
+100117	Baptist Medical Center - Beaches	Jacksonville Beach	FL	17	129657.94118	14351.823529
+100118	Adventhealth Palm Coast	Palm Coast	FL	14	103105.35714	15743.428571
+100124	Santa Rosa Medical Center	Milton	FL	28	126352.5	15005.535714
+100126	Hca Florida Pasadena Hospital	Saint Petersburg	FL	20	254499.1	15983.25
+100127	Morton Plant Hospital	Clearwater	FL	30	96272.266667	14272.1
+100128	Tampa General Hospital	Tampa	FL	37	138625.91892	17952.189189
+100131	Hca Florida Aventura Hospital	Aventura	FL	13	156193.38462	17692.923077
+100135	Tallahassee Memorial Hospital	Tallahassee	FL	49	85207.734694	16133.530612
+100137	Adventhealth Heart Of Florida	Davenport	FL	20	238026.7	15320.95
+100150	Lower Keys Medical Center	Key West	FL	11	149424.72727	19825.727273
+100151	Mayo Clinic	Jacksonville	FL	26	72439.769231	18792.538462
+100157	Lakeland Regional Medical Center	Lakeland	FL	69	80916.521739	15377.898551
+100166	Hca Florida Sarasota Doctors Hospital	Sarasota	FL	141	185894.78723	13378.695035
+100168	Boca Raton Regional Hospital	Boca Raton	FL	41	121769.31707	14384.853659
+100173	Adventhealth Tampa	Tampa	FL	20	179793.9	19187.4
+100176	Palm Beach Gardens Medical Center	Palm Beach Gardens	FL	18	206569.88889	12535.555556
+100179	Hca Florida Memorial Hospital	Jacksonville	FL	11	237217.18182	25173.909091
+100191	Hca Florida Trinity Hospital	Trinity	FL	17	241032.11765	17528.117647
+100204	Hca Florida North Florida Hospital	Gainesville	FL	98	225599.73469	17482.520408
+100212	Hca Florida Ocala Hospital	Ocala	FL	64	172241.92188	17256.75
+100213	Hca Florida Blake Hospital	Bradenton	FL	62	142314.22581	16237.935484
+100220	Gulf Coast Medical Center	Fort Myers	FL	12	130685.5	13294.333333
+100223	Hca Florida Fort Walton-Destin Hospital	Fort Walton Beach	FL	13	224928.15385	13860.923077
+100224	Hca Florida Woodmont Hospital	Tamarac	FL	16	157916.875	16466.1875
+100231	Hca Florida West Hospital	Pensacola	FL	34	206492	15568.441176
+100236	Hca Florida Fawcett Hospital	Port Charlotte	FL	30	243377.8	13621.2
+100238	Hca Florida Northside Hospital	Saint Petersburg	FL	14	201222.21429	17624.428571
+100242	Hca Florida Gulf Coast Hospital	Panama City	FL	34	214269.85294	14128.323529
+100244	Cape Coral Hospital	Cape Coral	FL	35	116256.31429	13823.171429
+100246	Hca Florida Lawnwood Hospital	Fort Pierce	FL	12	192560.33333	16456.416667
+100249	Tampa General Hospital Crystal River	Crystal River	FL	24	161669.41667	13207.208333
+100253	Jupiter Medical Center	Jupiter	FL	77	87486.207792	12822.909091
+100254	Hca Florida Capital Hospital	Tallahassee	FL	27	165713.55556	19671.074074
+100256	Hca Florida Bayonet Point Hospital	Hudson	FL	23	191732.3913	16609.26087
+100258	Delray Medical Center	Delray Beach	FL	22	212530.90909	12074.954545
+100259	Hca Florida South Shore Hospital	Sun City Center	FL	19	181554.84211	12599.263158
+100260	Hca Florida St Lucie Hospital	Port Saint Lucie	FL	68	250512.32353	14870.735294
+100264	Hca Florida Oak Hill Hospital	Brooksville	FL	24	222345.20833	16967.625
+100267	Hca Florida Englewood Hospital	Englewood	FL	12	191377.41667	12678.166667
+100286	Physicians Regional Medical Center - Pine Ridge	Naples	FL	46	208232.52174	12809.434783
+100287	Good Samaritan Medical Center	West Palm Beach	FL	36	223206.27778	12837.666667
+100288	St Mary's Medical Center	West Palm Beach	FL	16	230610.3125	15521.875
+100289	Cleveland Clinic Hospital	Weston	FL	19	64070.736842	14853.789474
+100290	Uf Health Spanish Plaines Hospital	The Villages	FL	40	79600.125	12476.1
+100291	Orlando Health Melbourne Hospital	Melbourne	FL	66	191583.57576	13382.757576
+100296	Doctors Hospital	Coral Gables	FL	26	102227.42308	14406.461538
+100299	Lakewood Ranch Medical Center	Bradenton	FL	24	225284.45833	12483.791667
+100307	Ascension St Vincent's Southside	Jacksonville	FL	35	122637.17143	13965.885714
+100315	Viera Hospital	Melbourne	FL	37	104279.7027	12717.108108
+100316	Palm Bay Hospital	Palm Bay	FL	11	111797.45455	13763.272727
+100319	Adventhealth Wesley Chapel	Wesley Chapel	FL	15	159116.86667	12469.866667
+100329	Oviedo Medical Center	Oviedo	FL	12	188696.25	18084.666667
+100359	Sarasota Memorial Hospital - Venice	North Venice	FL	47	116044.3617	12536.361702
+100360	Hca Florida University Hospital	Davie	FL	12	160314.75	15968.083333
+100361	Ascension St Vincent's St Johns County	St Johns	FL	18	128596.61111	13076.666667
+110005	Northside Hospital Forsyth	Cumming	GA	35	139976.91429	17778.714286
+110006	St Mary's Hospital	Athens	GA	42	69798.02381	16083
+110007	Phoebe Putney Memorial Hospital	Albany	GA	14	89977.714286	18145.642857
+110008	Northside Hospital Cherokee	Canton	GA	36	114460.41667	14957.722222
+110010	Emory University Hospital	Atlanta	GA	25	70957.24	25338.2
+110018	Piedmont Newton Hospital	Covington	GA	12	135914.75	15001.333333
+110025	Southeast Georgia Health System- Brunswick Campus	Brunswick	GA	34	52560.058824	17252.117647
+110029	Northeast Georgia Medical Center, Inc	Gainesville	GA	11	152086.45455	17014.727273
+110035	Wellstar Kennestone Regional Medical Center	Marietta	GA	14	105692.64286	22821.357143
+110036	Memorial Health University Medical Center	Savannah	GA	11	123584.72727	15294
+110043	St Joseph's Hospital - Savannah	Savannah	GA	30	69079.866667	12625.966667
+110051	Union General Hospital	Blairsville	GA	21	44410.428571	13488.190476
+110054	Atrium Health Floyd Medical Center	Rome	GA	15	155922.73333	16951.333333
+110069	Houston Healthcare	Warner Robins	GA	49	49893.877551	13959.857143
+110075	East Georgia Regional Medical Center	Statesboro	GA	13	134853.46154	13213.076923
+110078	Emory University Hospital Midtown	Atlanta	GA	13	66519.615385	20307.230769
+110083	Piedmont Hospital, Inc	Atlanta	GA	19	110530.10526	17811.210526
+110095	Tift Regional Medical Center	Tifton	GA	14	75663.571429	14891.142857
+110105	Colquitt Regional Medical Center	Moultrie	GA	11	57436.181818	14997.909091
+110107	Atrium Health Navicent The Medical Center	Macon	GA	31	86280.387097	17334.741935
+110161	Northside Hospital	Atlanta	GA	55	122056.30909	18429.4
+110168	Adventhealth Redmond	Rome	GA	19	155003.26316	14727.368421
+110191	Piedmont Henry Hospital	Stockbridge	GA	11	108139.09091	14964.727273
+110215	Piedmont Fayette Hospital	Fayetteville	GA	21	122605.90476	14476.761905
+110229	Piedmont Newnan Hospital, Inc	Newnan	GA	17	123138.64706	16471.117647
+110230	Emory Johns Creek Hospital	Johns Creek	GA	11	57686.909091	15382.090909
+110252	Northside Hospital Duluth	Duluth	GA	12	124703.33333	14878.25
+120001	The Queens Medical Center	Honolulu	HI	63	92919.984127	21587.634921
+120007	Kuakini Medical Center	Honolulu	HI	51	35647.313725	19775.784314
+130006	St Luke's Regional Medical Center	Boise	ID	34	91133.647059	14854.176471
+130007	Saint Alphonsus Regional Medical Center	Boise	ID	28	57699.285714	16225.607143
+130013	Saint Alphonsus Medical Center - Nampa	Nampa	ID	20	62002.9	15269.25
+130018	Eastern Idaho Regional Medical Center	Idaho Falls	ID	15	122281.4	15333.6
+130028	Portneuf Medical Center	Pocatello	ID	13	148842	19633.230769
+130049	Kootenai Health	Coeur D'alene	ID	13	72762.538462	14458.153846
+130065	Mountain View Hospital	Idaho Falls	ID	35	42919.2	13353.457143
+140002	Alton Memorial Hospital	Alton	IL	35	64101.371429	14616.257143
+140010	Northshore University Healthsystem Evanston Hosp	Evanston	IL	366	67089.136612	16168.718579
+140011	Herrin Hospital	Herrin	IL	13	98721.230769	26309.615385
+140013	Carle Health Proctor Hospital	Peoria	IL	30	95430.066667	13162.066667
+140015	Blessing Hospital	Quincy	IL	16	117577.6875	14807.625
+140029	Rush Copley Medical Center	Aurora	IL	17	85250.470588	15148.764706
+140046	Good Samaritan Regional Hlth Center	Mount Vernon	IL	122	79267.97541	15104.057377
+140048	Advocate Trinity Hospital	Chicago	IL	11	91813.727273	16332.909091
+140062	Palos Community Hospital	Palos Heights	IL	44	82830.931818	14479.704545
+140065	Uchicago Medicine Adventhealth La Grange	La Grange	IL	46	68995.130435	14508.086957
+140067	Saint Francis Medical Center	Peoria	IL	54	93720.833333	18173.981481
+140080	Presence Saint Francis Hospital	Evanston	IL	24	120104.79167	19112.458333
+140082	Louis A Weiss Memorial Hospital	Chicago	IL	15	108740.93333	19488.466667
+140091	The Carle Foundation Hospital	Urbana	IL	15	71596.933333	15198.666667
+140101	Morris Hospital & Healthcare Centers	Morris	IL	27	88052.444444	14381.555556
+140110	Osf Saint Elizabeth Medical Center	Ottawa	IL	12	88561.416667	15021.5
+140116	Northwestern Medicine Mchenry Hospital	Mchenry	IL	36	88269.972222	16596.333333
+140119	Rush University Medical Center	Chicago	IL	100	73065.67	24138.9
+140127	Carle Bromenn Medical Center	Normal	IL	19	49177.263158	13773.473684
+140130	Northwestern Lake Forest Hospital	Lake Forest	IL	32	136692.3125	15525.40625
+140135	Decatur Memorial Hospital	Decatur	IL	15	94217.066667	15538.866667
+140150	University Of Illinois Hospital And Clinics	Chicago	IL	21	114497.52381	32599.285714
+140155	Presence St Marys Hospital	Kankakee	IL	17	114218.64706	14403.882353
+140162	St Joseph Medical Center	Bloomington	IL	25	80685.56	13471.96
+140180	Presence Saints Mary And Elizabeth Medical Center	Chicago	IL	13	88917.846154	17300.615385
+140185	Memorial Hospital	Belleville	IL	50	52696.04	14043.96
+140189	Sarah Bush Lincoln Health Center	Mattoon	IL	114	75821.27193	14204.596491
+140191	Ingalls Memorial Hospital	Harvey	IL	12	73629.916667	15444.75
+140200	Elmhurst Memorial Hospital	Elmhurst	IL	165	87778.315152	14795.10303
+140202	Advocate Condell Medical Center	Libertyville	IL	19	82565.736842	15605.631579
+140208	Advocate Christ Hospital & Medical Center	Oak Lawn	IL	38	68230.289474	17443.078947
+140213	Silver Cross Hospital  And Medical Centers	New Lenox	IL	14	52081.571429	13710
+140223	Advocate Lutheran General Hospital	Park Ridge	IL	39	58356.076923	19979.692308
+140231	Edward Hospital	Naperville	IL	72	68831.555556	17104.986111
+140233	Saint Anthony Medical Center	Rockford	IL	50	72863.38	14724.06
+140252	Northwest Community Hospital 1	Arlington Heights	IL	195	62337.030769	14774.102564
+140258	Alexian Brothers Medical Center 1	Elk Grove Village	IL	30	65243.833333	14271.633333
+140275	Mercyone Genesis Silvis Medical Center	Silvis	IL	21	38357.190476	13942.333333
+140276	Loyola University Medical Center	Maywood	IL	45	56457.111111	23185.2
+140280	Trinity Rock Island	Rock Island	IL	12	54721.25	13511
+140281	Northwestern Memorial Hospital	Chicago	IL	145	113969.35172	19429.062069
+140288	Advocate Good Samaritan Hospital	Downers Grove	IL	18	70139.333333	13601.888889
+140290	St Alexius Medical Center	Hoffman Estates	IL	92	69039.163043	14834.586957
+140291	Advocate Good Shepherd Hospital	Barrington	IL	20	62212.75	13196.55
+140294	Deaconess Illinois Crossroads	Mount Vernon	IL	11	147152.36364	15567.363636
+150005	Hendricks Regional Health	Danville	IN	20	59334.15	14050.95
+150007	Community Howard Regional Health Inc	Kokomo	IN	28	82457.142857	13852.535714
+150010	Ascension St Vincent Kokomo	Kokomo	IN	11	116228	14567.636364
+150012	Saint Joseph Regional Medical Center	Mishawaka	IN	18	78447.555556	14970
+150015	Franciscan Health Michigan City	Michigan City	IN	19	92505.578947	14498.894737
+150023	Union Hospital Inc	Terre Haute	IN	14	89803.857143	14381.714286
+150030	Henry County Memorial Hospital	New Castle	IN	36	73683.583333	17602.472222
+150034	St Mary Medical Center Inc	Hobart	IN	74	50105.297297	14137.675676
+150035	Northwest Health- Porter	Valparaiso	IN	35	169259.05714	13338.257143
+150042	Good Samaritan Hospital	Vincennes	IN	13	56882.615385	16224.538462
+150048	Reid Health	Richmond	IN	24	65996.583333	15563.958333
+150056	Indiana University Health	Indianapolis	IN	35	148017.05714	18488.4
+150057	Franciscan Health Mooresville	Mooresville	IN	26	80896.115385	16752.538462
+150058	Memorial Hospital Of South Bend	South Bend	IN	11	139235.54545	16753.545455
+150059	Riverview Health	Noblesville	IN	13	77060.153846	13859.307692
+150074	Community Hospital East	Indianapolis	IN	15	84941.266667	15499.6
+150082	Deaconess Hospital Inc	Evansville	IN	78	41843.705128	13934.205128
+150084	Ascension St Vincent Hospital	Indianapolis	IN	18	107497.05556	17619.888889
+150088	Ascension St Vincent Anderson	Anderson	IN	18	108388.55556	14732.666667
+150089	Indiana University Health Ball Memorial Hospital	Muncie	IN	27	134245.44444	15220.814815
+150100	Ascension St Vincent Evansville	Evansville	IN	370	92592.767568	14152.237838
+150104	Witham Health Services	Lebanon	IN	17	75736.352941	15771.294118
+150109	Franciscan Health Lafayette	Lafayette	IN	14	142958.71429	14192.071429
+150112	Columbus Regional Hospital	Columbus	IN	17	57276.647059	14196.705882
+150115	Memorial Hospital And Health Care Center	Jasper	IN	77	53969.311688	15455.298701
+150125	Community Hospital	Munster	IN	27	64206.444444	15999.740741
+150126	Franciscan Health Crown Point	Crown Point	IN	15	83116.4	13478.8
+150128	Community Hospital South	Indianapolis	IN	32	75215.03125	13983.25
+150158	Iu Health West Hospital	Avon	IN	17	129983.11765	14508
+150160	Orthoindy Hospital	Indianapolis	IN	142	45842.591549	12813.704225
+150166	Pinnacle Hospital	Crown Point	IN	42	150720.71429	13043.357143
+150168	The Orthopaedic Hospital Of Lutheran Health Networ	Fort Wayne	IN	27	169489.18519	13569.555556
+150169	Community Hospital North	Indianapolis	IN	29	83145.931034	14076.206897
+150173	Indiana University Health Arnett Hospital	Lafayette	IN	23	150330.56522	14084.304348
+160030	Mary Greeley Medical Center	Ames	IA	18	46104.388889	12476.388889
+160033	Mercyone Genesis	Davenport	IA	134	45206.276119	13249.402985
+160040	Mercyone Cedar Falls Medical Center	Cedar Falls	IA	25	85996.2	12268.92
+160045	St Lukes Hospital	Cedar Rapids	IA	19	51960.894737	12909.684211
+160047	Methodist Jennie Edmundson	Council Bluffs	IA	14	43751.857143	13474.857143
+160058	University Of Iowa Health Care Medical Center	Iowa City	IA	34	82160.264706	17773.705882
+160064	Mercyone North Iowa Medical Center	Mason City	IA	41	67184.536585	14545.341463
+160067	Mercyone Waterloo Medical Center	Waterloo	IA	55	78593.945455	14121.309091
+160069	Mercyone Dubuque Medical Center	Dubuque	IA	12	53392.25	13114.166667
+160079	Mercy Medical Center - Cedar Rapids	Cedar Rapids	IA	34	47880.735294	12974.941176
+160082	Unitypoint Health - Des Moines Iowa Methodist Medi	Des Moines	IA	79	69008.544304	13679.21519
+160083	Mercyone Des Moines Medical Center	Des Moines	IA	36	60834.666667	13122.472222
+160112	Spencer Municipal Hospital	Spencer	IA	53	41934.283019	15347.358491
+160117	Finley Hospital	Dubuque	IA	13	49625.230769	12640.076923
+160124	Lakes Regional Healthcare	Spirit Lake	IA	34	43361.529412	13677.441176
+170006	Mercy Hospital Pittsburg, Inc	Pittsburg	KS	13	43302.615385	15026.692308
+170012	Salina Regional Health Center	Salina	KS	32	66135.9375	14757.3125
+170016	University Of Kansas Hlth System St Francis Campus	Topeka	KS	38	75474.473684	13701.473684
+170027	Pratt Regional Medical Center	Pratt	KS	169	37593.088757	19570.934911
+170040	University Of Kansas Hospital	Kansas City	KS	14	122904.07143	16164.428571
+170068	Southwest Medical Center	Liberal	KS	34	66236.911765	18938
+170086	Stormont Vail Hospital	Topeka	KS	36	67304.027778	15105.555556
+170104	Adventhealth Shawnee Mission	Shawnee Mission	KS	46	124599.08696	14257.043478
+170122	Ascension Via Christi Hospitals Wichita, Inc.	Wichita	KS	24	61750.125	15332.958333
+170123	Wesley Medical Center	Wichita	KS	48	214911.95833	16096.916667
+170137	Lmh	Lawrence	KS	38	63017.421053	14845.5
+170142	Ascension Via Christi Hospital Manhattan, Inc	Manhattan	KS	21	56803.619048	13440.095238
+170146	Providence Medical Center	Kansas City	KS	14	95402.285714	13591.571429
+170176	Overland Park Reg Med Ctr	Overland Park	KS	25	100812.36	15037
+170182	Menorah Medical Center	Overland Park	KS	140	87484.214286	13912.264286
+170183	Kansas Surgery & Recovery Center	Wichita	KS	70	34098.642857	11800.014286
+170187	Salina Surgical Hospital	Salina	KS	326	30063.361963	14457.567485
+170188	Kansas City Orthopaedic Institute	Leawood	KS	501	55860.854291	12155.393214
+170190	Manhattan Surgical Hospital Llc	Manhattan	KS	54	54583.574074	12001.092593
+170196	Kansas Spine & Specialty Hospital, Llc	Wichita	KS	45	61407.2	12084.266667
+170198	Summit Surgical, Llc	Hutchinson	KS	169	37486.591716	11809.556213
+180011	Chi Saint Joseph London	London	KY	12	62482.666667	12892.75
+180019	Meadowview Regional Medical Center	Maysville	KY	12	116189.25	14082.166667
+180024	Spring View Hospital	Lebanon	KY	16	71877.9375	15177.5625
+180027	Murray-Calloway County Hospital	Murray	KY	18	54940.666667	15033.333333
+180029	Hazard Arh Regional Medical Center	Hazard	KY	15	72081.933333	13800.733333
+180038	Owensboro Health Regional Hospital	Owensboro	KY	17	95045.588235	16182.882353
+180040	Uofl Health - Jewish Hospital	Louisville	KY	54	99170.666667	14710.907407
+180045	St Elizabeth Florence	Florence	KY	25	48626.16	12733.56
+180051	Jennie Stuart Medical Center	Hopkinsville	KY	18	63530.888889	14896.277778
+180088	Norton Hospital / Norton Healthcare Pavilion / Nor	Louisville	KY	38	193766.65789	17409.631579
+180102	Mercy Health Lourdes Hospital	Paducah	KY	98	77219.285714	13166.653061
+180124	Tristar Greenview Regional Hospital	Bowling Green	KY	33	91928.636364	14226.878788
+180130	Baptist Health Louisville	Louisville	KY	78	116960.33333	12516.397436
+180143	Chi Saint Joseph East	Lexington	KY	14	45922	14319.642857
+190002	Ochsner Lafayette General Medical Center	Lafayette	LA	117	84660.623932	13216.615385
+190013	West Calcasieu Cameron Hospital	Sulphur	LA	12	19194	13415.25
+190034	Abbeville General Hospital	Abbeville	LA	12	43781.5	14654
+190045	St Tammany Parish Hospital	Covington	LA	11	145131	14460.727273
+190065	Baton Rouge General Medical Center	Baton Rouge	LA	16	56669.25	14835.375
+190111	Willis Knighton Medical Center, Inc	Shreveport	LA	29	92115.241379	13309.551724
+190176	East Jefferson General Hospital	Metairie	LA	14	136095.64286	15680.357143
+190256	Sterling Surgical Hospital	Slidell	LA	30	75246.766667	11772.633333
+190278	Specialists Hospital Shreveport	Shreveport	LA	14	52963.142857	11486.357143
+190298	Christus Central Louisiana Surgical Hospital	Alexandria	LA	57	157981.17544	12093.561404
+200008	Northern Light Mercy Hospital	Portland	ME	11	72165.909091	14613.545455
+200009	Mainehealth Maine Medical Center	Portland	ME	43	86988.348837	18639.511628
+200039	Mainegeneral Medical Center	Augusta	ME	11	59999.454545	19194
+210001	Meritus Medical Center	Hagerstown	MD	12	27249.75	25015.333333
+210004	Holy Cross Hospital	Silver Spring	MD	21	28553.52381	26005.904762
+210008	Mercy Medical Center Inc	Baltimore	MD	29	27820.758621	24194.206897
+210009	Johns Hopkins Hospital, The	Baltimore	MD	14	44401.357143	39012.642857
+210011	Saint Agnes Hospital	Baltimore	MD	31	29859.548387	26017.580645
+210012	Sinai Hospital Of Baltimore	Baltimore	MD	35	39906.542857	35542.457143
+210015	Medstar Franklin Square Medical Center	Rosedale	MD	17	24687.764706	22544.294118
+210016	Adventist Healthcare White Oak Medical Center	Silver Spring	MD	12	36059.166667	32240.416667
+210017	Garrett Regional Medical Center	Oakland	MD	50	27996.48	24967.46
+210018	Medstar Montgomery Medical Center	Olney	MD	17	23238.941176	20601.941176
+210019	Tidalhealth Peninsula Regional, Inc	Salisbury	MD	16	30131.25	27221.3125
+210022	Suburban Hospital	Bethesda	MD	65	22938.369231	20520.876923
+210023	Luminis Health Anne Arundel Medical Center, Inc	Annapolis	MD	140	21429.621429	19777.464286
+210024	Medstar Union Memorial Hospital	Baltimore	MD	101	31513.039604	27999.722772
+210027	U P M C Western Maryland	Cumberland	MD	20	29368.3	26026.85
+210029	Johns Hopkins Bayview Medical Center	Baltimore	MD	23	36015.478261	31274.347826
+210032	Union Hospital Of Cecil County	Elkton	MD	12	47818.583333	42204.75
+210035	University Of Md Charles Regional  Medical Center	La Plata	MD	15	32498.666667	34608.333333
+210044	Greater Baltimore Medical Center	Baltimore	MD	34	33159.764706	29288.441176
+210048	Johns Hopkins Howard County Medical Center	Columbia	MD	32	25514.53125	23353.0625
+210049	University Of Md Upper Chesapeake Medical Center	Bel Air	MD	17	35354.764706	31995.117647
+210051	Luminis Health Doctors Community Medical Ctr, Inc	Lanham	MD	20	32290.8	29890.1
+210057	Adventist Healthcare Shady Grove Medical Center	Rockville	MD	48	31251	27562.229167
+210063	University Of Md St Joseph Medical Center	Towson	MD	113	20699.424779	18420.141593
+210065	Holy Cross Germantown Hospital	Germantown	MD	17	27366.882353	24258.117647
+220002	Mount Auburn Hospital	Cambridge	MA	45	26689.266667	19315.022222
+220008	Sturdy Memorial Hospital	Attleboro	MA	29	44955.931034	15537.931034
+220010	Lawrence General Hospital	Lawrence	MA	15	41370.866667	17975.4
+220011	Cambridge Health Alliance	Cambridge	MA	21	20964.857143	27365.333333
+220012	Cape Cod Hospital	Hyannis	MA	29	40148.275862	19442.482759
+220015	Cooley Dickinson Hospital Inc,the	Northampton	MA	16	54000.875	15385.1875
+220020	Brown University Health Saint Anne's Hospital	Fall River	MA	184	46027.630435	16162.61413
+220024	Holyoke Medical Center	Holyoke	MA	15	38894.933333	16103.066667
+220029	Anna Jaques Hospital	Newburyport	MA	80	24247.7875	15690.5125
+220031	Boston Medical Center Corporation-	Boston	MA	16	51676.8125	29796.1875
+220033	Beverly Hospital Corporation	Beverly	MA	195	22193.917949	16152.041026
+220035	North Shore Medical Center -	Salem	MA	67	48737.164179	18242.477612
+220036	St Elizabeth's Medical Center	Brighton	MA	27	47804.481481	21738.555556
+220046	Berkshire Medical Center Inc - 1	Pittsfield	MA	56	50823.089286	19912.285714
+220060	Beth Israel Deaconess Hospital - Plymouth	Plymouth	MA	157	40802.942675	15803.598726
+220063	Lowell General Hospital	Lowell	MA	20	32972.9	17566.15
+220071	Massachusetts General Hospital	Boston	MA	97	82926.494845	24357.14433
+220073	Brown University Health Morton Hospital	Taunton	MA	54	35614.481481	15756.111111
+220074	Southcoast Hospital Group, Inc	Fall River	MA	203	56415.980296	16911.413793
+220077	Baystate Medical Center	Springfield	MA	192	39654.822917	20082.567708
+220080	Holy Family Hospital	Methuen	MA	14	35689.928571	16323.5
+220084	Emerson Hospital -	W Concord	MA	11	38268.727273	15191.454545
+220086	Beth Israel Deaconess Medical Center	Boston	MA	81	39399	23806.580247
+220088	New England Baptist Hospital	Boston	MA	882	36463.20068	16418.395692
+220090	Umass Memorial Health-Milford Regional Medical Ctr	Milford	MA	23	28685.478261	16385.521739
+220095	Heywood Hospital -	Gardner	MA	17	40279.529412	15701.588235
+220098	Nashoba Valley Medical Center	Ayer	MA	15	48550.533333	16552.933333
+220100	South Shore Hospital	South Weymouth	MA	45	30120.911111	16692.288889
+220101	Newton-Wellesley Hospital	Newton	MA	132	46608.242424	17516.727273
+220105	Winchester Hospital	Winchester	MA	64	31714.171875	16108.59375
+220108	Beth Israel Deaconess Hospital-Milton Inc	Milton	MA	330	26351.206061	15289.172727
+220110	Brigham And Women's Hospital	Boston	MA	167	85391.700599	23664.91018
+220111	Good Samaritan Medical Center	Brockton	MA	46	46654.391304	15822.586957
+220116	Tufts Medical Center	Boston	MA	26	54113.5	24722.923077
+220119	Brigham And Women's Faulkner Hospital	Boston	MA	88	45547.011364	19073.704545
+220135	Falmouth Hospital	Falmouth	MA	35	42242	15137.857143
+220163	Umass Memorial Medical Center Inc	Worcester	MA	73	89894.410959	23150.890411
+220171	Lahey Hospital & Medical Center, Burlington	Burlington	MA	79	32855.822785	21307.949367
+220176	St Vincent Hospital	Worcester	MA	50	124797.74	20825.56
+230002	Trinity Health Livonia Hospital	Livonia	MI	15	68838.066667	18443.866667
+230017	Bronson Methodist Hospital	Kalamazoo	MI	12	41094.916667	16797.083333
+230019	Ascension Providence Hospital	Southfield	MI	50	53720.14	15824.44
+230020	Corewell Health Dearborn Hospital	Dearborn	MI	54	80480.518519	17184.722222
+230021	Corewell Health Lakeland Hospitals St Joseph Hospi	St Joseph	MI	16	56045	15283.4375
+230029	Trinity Health Oakland Hospital	Pontiac	MI	20	64127.75	16076.75
+230030	Mymichigan Medical Center Alma	Alma	MI	16	26997.8125	15495
+230036	Mymichigan Medical Center Alpena	Alpena	MI	31	37489.806452	16179.83871
+230038	Corewell Health Grand Rapids Hospitals Butterworth	Grand Rapids	MI	30	51262.633333	16099.433333
+230041	Mclaren Bay Region	Bay City	MI	27	66682.259259	12710.740741
+230046	University Of Michigan Health	Ann Arbor	MI	30	86185.266667	23498.233333
+230054	Up Health System - Marquette	Marquette	MI	20	114884.45	16931
+230059	Trinity Health Grand Rapids Hospital	Grand Rapids	MI	22	47978.636364	16217.636364
+230066	Trinity Health Muskegon Hospital	Muskegon	MI	19	66758.736842	15949.684211
+230070	Covenant Medical Center	Saginaw	MI	22	54310.181818	14114.227273
+230075	Bronson Battle Creek Hospital	Battle Creek	MI	37	44523.918919	15277.567568
+230089	Corewell Health Beaumont Grosse Pointe Hospital	Grosse Pointe	MI	26	72759.230769	13724.461538
+230097	Munson Medical Center	Traverse City	MI	26	40782.807692	16226.384615
+230099	Promedica Monroe Regional Hospital	Monroe	MI	12	41744.75	15712.333333
+230104	Harper University Hospital	Detroit	MI	19	117421.26316	21881.684211
+230105	Mclaren Northern Michigan	Petoskey	MI	12	39016.833333	15585.5
+230117	Ascension Borgess Hospital	Kalamazoo	MI	12	68307.916667	17508.166667
+230130	Corewell Health William Beaumont University Hospit	Royal Oak	MI	57	72462.77193	17460.982456
+230132	Hurley Medical Center	Flint	MI	11	78038.181818	16977.090909
+230141	Mclaren Flint	Flint	MI	15	74212.733333	15672.2
+230151	Corewell Health Farmington Hills Hospital	Farmington Hills	MI	12	89183.75	19138.583333
+230156	Trinity Health Ann Arbor Hospital	Ann Arbor	MI	249	56680.907631	16262.080321
+230167	Mclaren Greater Lansing	Lansing	MI	24	64564.416667	16881.958333
+230195	Ascension Macomb Oakland Hosp-Warren Campus	Warren	MI	14	61443.071429	15716.5
+230197	Henry Ford Health Genesys Hospital	Grand Blanc	MI	22	60889.954545	16267.772727
+230216	Mclaren Port Huron	Port Huron	MI	22	46061.409091	12794.818182
+230222	Mymichigan Medical Center Midland	Midland	MI	21	33503.285714	15719.238095
+230244	Garden City Hospital	Garden City	MI	22	105159.63636	17253.5
+230254	Henry Ford Health Rochester Hospital	Rochester	MI	46	56342.086957	14861.369565
+230259	Chelsea Hospital	Chelsea	MI	18	61099.611111	16611.666667
+230269	Corewell Health Beaumont Troy Hospital	Troy	MI	52	66294.538462	13080.326923
+230277	Huron Valley-Sinai Hospital	Commerce Township	MI	16	131870.875	15163.25
+240010	Mayo Clinic Hospital Rochester	Rochester	MN	68	77901.647059	26909.632353
+240020	Cambridge Medical Center	Cambridge	MN	14	53428.714286	16557.285714
+240030	Alomere Health	Alexandria	MN	54	43788.777778	16694.87037
+240036	St Cloud Hospital	Saint Cloud	MN	64	53480.046875	18463.875
+240038	United Hospital	Saint Paul	MN	105	49685.914286	15015.590476
+240047	St Lukes Hospital	Duluth	MN	85	49260.247059	14356.635294
+240052	Lake Region Healthcare Corporation	Fergus Falls	MN	13	45436	16079.307692
+240053	Park Nicollet Methodist Hospital	Saint Louis Park	MN	54	55179.388889	15498.925926
+240056	Ridgeview Medical Center	Waconia	MN	42	42686.928571	13639.333333
+240057	Abbott Northwestern Hospital	Minneapolis	MN	95	59339.494737	15053.631579
+240066	Lakeview Memorial Hospital	Stillwater	MN	35	44084.057143	14327.857143
+240069	Owatonna Hospital	Owatonna	MN	16	50493.875	16420.375
+240076	Buffalo Hospital	Buffalo	MN	32	48035.0625	17905.1875
+240078	M Health Fairview Southdale Hospital	Edina	MN	11	68367.181818	13808.454545
+240080	M Health Fairview University Of Mn Medical Center	Minneapolis	MN	26	85520.807692	20982.576923
+240093	Mayo Clinic Health System - Mankato	Mankato	MN	19	49664.842105	15719.526316
+240104	St Francis Regional Medical Center	Shakopee	MN	35	49894.942857	14700.714286
+240106	Regions Hospital	Saint Paul	MN	25	60312.6	17276.24
+240115	Mercy Hospital	Coon Rapids	MN	48	53703.0625	14744.916667
+240213	M Health Fairview Woodwinds Hospital	Woodbury	MN	34	54707.088235	15384.970588
+250001	University Of Mississippi Med Center	Jackson	MS	29	61746.655172	19228.103448
+250004	North Mississippi Medical Center	Tupelo	MS	26	57650.923077	13683.692308
+250009	Magnolia Regional Health Center	Corinth	MS	75	87657.52	14261.96
+250034	Baptist Memorial Hospital North Ms	Oxford	MS	14	55157.428571	13794.428571
+250040	Singing River Health System	Pascagoula	MS	25	88045	12294.76
+250048	St Dominic-Jackson Memorial Hospital	Jackson	MS	40	55272.875	12724.925
+250058	South Central Reg Med Ctr	Laurel	MS	24	35610.833333	13088.375
+250069	Ochsner Rush Hospital	Meridian	MS	14	47232.714286	13301.785714
+250078	Forrest General Hospital	Hattiesburg	MS	117	46885.82906	13071.384615
+250094	Merit Health Wesley	Hattiesburg	MS	26	115054.19231	15939.692308
+250099	Greenwood Leflore Hospital	Greenwood	MS	15	28237.333333	14820.066667
+250102	Mississippi Baptist Medical Center	Jackson	MS	68	65062.75	12285.308824
+250104	Anderson Regional Medical Center	Meridian	MS	30	45887.366667	12495
+250138	Merit Health River Oaks	Flowood	MS	106	246386.48113	12864.056604
+260017	Phelps Health	Rolla	MO	20	100322.05	17076.5
+260020	Mercy Hospital St Louis	Saint Louis	MO	72	41748.152778	14654.944444
+260022	Northeast Regional Medical Center	Kirksville	MO	13	141741.84615	22454.230769
+260023	Mercy Hospital Jefferson	Festus	MO	25	47969.36	13582.36
+260025	Hannibal Regional Hospital	Hannibal	MO	24	91719	15166.75
+260032	Barnes Jewish Hospital	Saint Louis	MO	33	87908.69697	20098.424242
+260040	Cox Medical Centers	Springfield	MO	19	85717.789474	14336.947368
+260057	Cameron Regional Medical Center	Cameron	MO	15	65701.4	15864.533333
+260065	Mercy Hospital Springfield	Springfield	MO	41	46622.560976	13531.756098
+260068	Boone Hospital Center	Columbia	MO	64	52372.09375	11930.265625
+260077	Mercy Hospital South	Saint Louis	MO	24	36755.791667	14295.666667
+260081	Ssm Health St Clare Hospital - Fenton	Fenton	MO	17	52783.941176	12902.352941
+260091	Ssm Health St Mary's Hospital - St Louis	Richmond Heights	MO	11	52749.909091	18589.181818
+260095	Centerpoint Medical Center	Independence	MO	17	141973.41176	13407.588235
+260096	North Kansas City Hospital	North Kansas City	MO	106	62830.886792	13417.622642
+260097	Western Missouri Medical Center	Warrensburg	MO	18	45575.333333	20014.444444
+260104	Ssm Health Depaul Hospital St Louis	Bridgeton	MO	32	47787.125	14455.65625
+260108	Missouri Baptist Medical Center	Town And Country	MO	59	56387.559322	12630.288136
+260137	Freeman Health System - Freeman West	Joplin	MO	53	78008.962264	13371.792453
+260138	St Lukes Hospital Of Kansas City	Kansas City	MO	11	112930.36364	19888
+260141	University Of Missouri Health Care	Columbia	MO	36	99912.583333	16852.944444
+260162	Barnes-Jewish West County Hospital	Creve Coeur	MO	31	54448.193548	14166.870968
+260175	Golden Valley Memorial Hospital	Clinton	MO	24	44976.875	17702.583333
+260176	St Luke's Des Peres Hospital	Saint Louis	MO	58	62952.137931	14048.327586
+260177	Liberty Hospital	Liberty	MO	24	72542.5	13256.625
+260179	St Lukes Hospital	Chesterfield	MO	64	46642.75	13420.25
+260180	Christian Hospital Northeast-Northwest	Saint Louis	MO	19	57205.052632	14655.368421
+260190	Lee's Summit Medical Center	Lees Summit	MO	17	95243	13697.411765
+260191	Barnes-Jewish St Peters Hospital	Saint Peters	MO	26	47591.269231	12299.538462
+260214	Belton Regional Medical Center	Belton	MO	13	136253.30769	12291.230769
+260216	Saint Luke's East Hospital	Lees Summit	MO	11	85266.545455	14002.272727
+260219	Progress West Hospital	O Fallon	MO	16	53173	15255.875
+270003	St Peters Health	Helena	MT	16	39830.1875	14352
+270004	Billings Clinic Hospital	Billings	MT	54	39674.277778	15364.925926
+270049	Intermountain Health St Vincent Regional Hospital	Billings	MT	59	55474.542373	14331.542373
+270051	Logan Health Medical Center	Kalispell	MT	11	57419.181818	12855.181818
+270057	Bozeman Health Deaconess Regional Medical Center	Bozeman	MT	58	69308.034483	13972.862069
+270086	Great Falls Clinic Hospital	Great Falls	MT	23	81696.173913	13276.086957
+280003	Bryan Medical Center	Lincoln	NE	35	77706.571429	14359.171429
+280013	The Nebraska Medical Center	Omaha	NE	11	66352.545455	18008.545455
+280020	Chi Health St Elizabeth	Lincoln	NE	28	52315.821429	14628.928571
+280040	Methodist Hospital	Omaha	NE	79	50846.987342	14230.253165
+280065	Great Plains Health	North Platte	NE	25	86129.4	16274.56
+280077	Methodist Fremont Health	Fremont	NE	32	72867.53125	18632.1875
+280127	Lincoln Surgical Hospital	Lincoln	NE	15	40199.866667	13128.866667
+280130	Chi Health Lakeside	Omaha	NE	19	77129.578947	12640.473684
+280131	Midwest Surgical Hospital Llc	Omaha	NE	18	58676.222222	12520.777778
+280132	Bellevue Medical Center, Llc	Bellevue	NE	32	63569.5	13961.03125
+280134	Kearney Regional Medical Center	Kearney	NE	17	78884.823529	12992.941176
+290003	Sunrise Hospital And Medical Center	Las Vegas	NV	41	232798.60976	19945.97561
+290032	Northern Nevada Medical Center	Sparks	NV	17	185561.82353	17736.705882
+290039	Mountainview Hospital	Las Vegas	NV	50	184305.38	21885.02
+290045	Saint Rose Dominican Hospitals - Siena Campus	Henderson	NV	58	144221.51724	16278.172414
+290046	Spring Valley Hospital Medical Center	Las Vegas	NV	29	240018.03448	18275.62069
+290047	Southern Hills Hospital And Medical Center	Las Vegas	NV	24	188962.70833	19301.625
+290049	Renown South Meadows Medical Center	Reno	NV	20	68781.65	16947.9
+290054	Centennial Hills Hospital Medical Center	Las Vegas	NV	40	236311.775	18867.7
+290057	Henderson Hospital	Henderson	NV	22	174557.36364	17683.090909
+300001	Concord Hospital	Concord	NH	77	63690.493506	15157.207792
+300003	Mary Hitchcock Memorial Hospital	Lebanon	NH	26	65740.846154	22814.346154
+300011	St Joseph Hospital	Nashua	NH	31	73485.677419	15095.322581
+300012	Elliot Hospital	Manchester	NH	56	55558.035714	15628.821429
+300018	Wentworth-Douglass Hospital	Dover	NH	45	80670.311111	14045.955556
+300019	Cheshire Medical Center	Keene	NH	15	53095.4	17589.866667
+300029	Portsmouth Regional Hospital	Portsmouth	NH	12	175573.91667	21539.333333
+300034	Catholic Medical Center	Manchester	NH	17	87755	14322.352941
+310001	Hackensack University Medical Center	Hackensack	NJ	23	81125.173913	22808.956522
+310005	Hunterdon Medical Center	Flemington	NJ	121	54973.438017	15945.173554
+310010	Penn Medicine Princeton Medical Center	Plainsboro	NJ	49	76983.77551	15970.22449
+310011	Cape Regional Medical Center, Inc	Cape May Court House	NJ	11	81475.818182	14815.272727
+310012	Valley Hospital	Paramus	NJ	11	80514.636364	16135
+310014	Cooper University Hospital	Camden	NJ	14	96163	19497.642857
+310015	Morristown Medical Center	Morristown	NJ	188	88006.68617	18378.239362
+310019	St Joseph's University Medical Center Inc	Paterson	NJ	24	154787.91667	23226.791667
+310022	West Jersey Hospital	Voorhees	NJ	39	172513.38462	15171.410256
+310034	Riverview Medical Center	Red Bank	NJ	51	64041.647059	15187.764706
+310041	Community Medical Center	Toms River	NJ	69	56891.246377	17118.710145
+310044	Capital Health Medical Center - Hopewell	Pennington	NJ	18	226756.38889	17490.388889
+310045	Englewood Hospital	Englewood	NJ	31	240863.25806	19239.354839
+310047	Shore Medical Center	Somers Point	NJ	14	84036.785714	15138.714286
+310048	Robert Wood Johnson University Hospital Somerset	Somerville	NJ	25	82857.8	15617.52
+310050	Saint Clare's Hospital	Denville	NJ	39	155728.71795	17719.384615
+310051	Overlook Medical Center	Summit	NJ	66	90220.348485	18221.712121
+310054	Hackensack Meridian Mountainside Medical	Montclair	NJ	31	67568.516129	18196.774194
+310064	Atlanticare Regional Medical Center - City Campus	Atlantic City	NJ	96	83296.645833	16930.635417
+310073	Jersey Shore University Medical Center	Neptune	NJ	67	73354.19403	16775.343284
+310075	Monmouth Medical Center	Long Branch	NJ	60	67374	20447.216667
+310076	Cooperman Barnabas Medical Center	Livingston	NJ	18	67057.777778	19274.888889
+310086	Jefferson Stratford Hospital	Stratford	NJ	26	92684.769231	17822.346154
+310110	Robert Wood Johnson University Hospital Hamilton	Hamilton	NJ	32	75295.875	15092.4375
+310118	Hudson Regional Hospital	Secaucus	NJ	38	116174.13158	16578.263158
+310130	Hackensack Meridian Health Pascack Valley Medical	Westwood	NJ	17	80883.941176	16528.176471
+320004	Christus Southern New Mexico	Alamogordo	NM	103	251233.58252	22822
+320009	Lovelace Medical Center	Albuquerque	NM	19	142622.15789	13059.894737
+320017	Lovelace Women's Hospital	Albuquerque	NM	11	128804.72727	13992.181818
+320021	Presbyterian Hospital	Albuquerque	NM	18	61882.166667	16022.722222
+320022	Plains Regional Medical Center	Clovis	NM	28	56574.392857	17147
+320091	Three Crosses Regional Hospital Llc	Las Cruces	NM	41	71880.04878	12130.682927
+330005	Kaleida Health	Buffalo	NY	17	64544.941176	19772.235294
+330006	St Joseph's Medical Center	Yonkers	NY	11	63505.363636	21525.909091
+330011	Our Lady Of Lourdes Memorial Hospital, Inc	Binghamton	NY	71	63632.84507	17526.732394
+330024	Mount Sinai Hospital	New York	NY	158	70474.28481	27622.329114
+330043	South Shore University  Hospital	Bay Shore	NY	102	78825.72549	28653.127451
+330045	Huntington Hospital	Huntington	NY	128	67959.203125	17855.453125
+330046	Mount Sinai West	New York	NY	99	74060.575758	24679.666667
+330049	Northern Dutchess Hospital	Rhinebeck	NY	64	49958.921875	19001.84375
+330055	New York-Presbyterian/Queens	Flushing	NY	124	74243.435484	23332.217742
+330056	Brooklyn Hospital Center - Downtown Campus	Brooklyn	NY	12	102834.91667	27727.916667
+330057	St Peter's Hospital	Albany	NY	44	50932.227273	16143.340909
+330059	Montefiore Medical Center	Bronx	NY	186	121569.86022	31015.155914
+330079	Adirondack Medical Center - Saranac Lake	Saranac Lake	NY	178	42069.393258	17594
+330090	Arnot Ogden Medical Center	Elmira	NY	29	42612.37931	21640.931034
+330094	Columbia Memorial Hospital	Hudson	NY	13	33726.846154	16952.615385
+330101	New York-Presbyterian Hospital	New York	NY	304	98543.605263	24852.273026
+330104	Nyack Hospital	Nyack	NY	26	80132.730769	16709.538462
+330106	North Shore University Hospital	Manhasset	NY	242	94640.115702	26043.433884
+330107	Peconic Bay Medical Center	Riverhead	NY	229	72226.580786	18856.266376
+330119	Lenox Hill Hospital	New York	NY	136	99540.742647	26238.029412
+330125	Rochester General Hospital	Rochester	NY	23	45903.391304	20120.826087
+330126	Garnet Health Medical Center	Middletown	NY	35	65987.285714	20409.085714
+330136	Mary Imogene Bassett Hospital	Cooperstown	NY	15	52948.733333	20008.2
+330140	St Joseph's Hospital Health Center	Syracuse	NY	69	50773.927536	17105.043478
+330141	Long Island Community Hospital	Patchogue	NY	18	243304.16667	17711.277778
+330158	Good Samaritan Hospital Of Suffern	Suffern	NY	25	145400.76	16901.16
+330160	Staten Island University Hospital	Staten Island	NY	32	80013.84375	23344.65625
+330164	Highland Hospital	Rochester	NY	51	45610.078431	19758.568627
+330169	Mount Sinai Beth Israel	New York	NY	11	102724.18182	23380.090909
+330182	St Francis Hospital, Roslyn	Roslyn	NY	329	89228.62614	18231.860182
+330184	Montefiore New Rochelle Hospital	New Rochelle	NY	101	62907.158416	21283.49505
+330185	John T Mather Memorial Hospital  Of Port Jefferson	Port Jefferson	NY	41	79796.560976	18957.731707
+330191	Glens Falls Hospital	Glens Falls	NY	15	57915	16154.933333
+330194	Maimonides Medical Center	Brooklyn	NY	50	97745.1	24050.64
+330195	Long Island Jewish Medical Center	New Hyde Park	NY	184	95060.548913	24325.858696
+330203	Crouse Hospital	Syracuse	NY	19	35556.947368	17120.473684
+330205	St Anthony Community Hospital	Warwick	NY	12	156930	15843.666667
+330214	Nyu Langone Hospitals	New York	NY	940	224069.04149	25402.624468
+330219	Erie County Medical Center	Buffalo	NY	32	35825.1875	20556.90625
+330222	Saratoga Hospital	Saratoga Springs	NY	21	51391.809524	16797
+330224	Healthalliance Hospital Marys Avenue Campus	Kingston	NY	15	93199.466667	17315.666667
+330226	Unity Hospital Of Rochester	Rochester	NY	58	36464.137931	18193.913793
+330234	Westchester Medical Center	Valhalla	NY	52	168503.44231	21877.288462
+330241	University Hospital S U N Y Health Science Center	Syracuse	NY	107	81971.046729	21436.71028
+330246	St Charles Hospital	Port Jefferson	NY	51	79880.823529	17429.647059
+330250	The University Of Vermont Health Network  - Champl	Plattsburgh	NY	12	57374.083333	19335.083333
+330259	Mercy Medical Center	Rockville Centre	NY	14	102071.14286	17317.071429
+330267	Hudson Valley Hospital Center	Cortlandt Manor	NY	34	59911.764706	18438.970588
+330270	Hospital For Special Surgery	New York	NY	1332	120504.93318	25506.694444
+330273	Putnam Hospital Center	Carmel	NY	13	70505.846154	16007.153846
+330286	Good Samaritan Hospital Medical Center	West Islip	NY	26	107541.53846	19034.384615
+330304	White Plains Hospital Center	White Plains	NY	71	98653.549296	16513.71831
+330331	Plainview Hospital	Plainview	NY	23	81861.608696	18832.608696
+330332	St Joseph Hospital	Bethpage	NY	18	98934.055556	15882.388889
+330393	Stony Brook University Hospital	Stony Brook	NY	452	68909.60177	23872.042035
+330394	United Health Services Hospitals, Inc	Binghamton	NY	43	39574.813953	17526.465116
+340001	Atrium Health Cabarrus	Concord	NC	29	106446.55172	14604.689655
+340002	Memorial Mission Hospital And Asheville Surgery Ce	Asheville	NC	95	97610.621053	14667.957895
+340013	Rutherford Regional Medical Center	Rutherfordton	NC	74	100598.64865	15473.297297
+340014	Novant Health Forsyth Medical Center	Winston-Salem	NC	310	56862.416129	14471.377419
+340015	Novant Health Rowan Medical Center	Salisbury	NC	46	86386.847826	13866.956522
+340016	Harris Regional Hospital	Sylva	NC	18	87425.777778	14665.777778
+340017	Margaret R Pardee Memorial Hospital	Hendersonville	NC	71	49586.309859	13236.380282
+340021	Atrium Health Cleveland	Shelby	NC	13	96591.384615	13935.461538
+340023	Adventhealth Hendersonville	Hendersonville	NC	15	87984.6	13813.666667
+340028	Cape Fear Valley Medical Center	Fayetteville	NC	12	75232.833333	15808.916667
+340030	Duke University Hospital	Durham	NC	128	55756.289063	20913.179688
+340032	Caromont Regional Medical Center	Gastonia	NC	50	81107.98	14038.2
+340040	Ecu Health Medical Center	Greenville	NC	61	56176.836066	16617.688525
+340041	Caldwell Memorial Hospital	Lenoir	NC	16	47969.6875	13300
+340047	North Carolina Baptist Hospital	Winston-Salem	NC	12	122327.33333	23336.166667
+340049	North Carolina Specialty Hospital	Durham	NC	40	42319.075	12491.525
+340051	Watauga Medical Center	Boone	NC	46	54819.304348	17508.543478
+340053	Novant Health Presbyterian Medical Center	Charlotte	NC	203	83494.413793	14612.192118
+340061	Unc Hospitals	Chapel Hill	NC	51	57989.941176	23765.078431
+340068	Columbus Regional Healthcare System	Whiteville	NC	18	61111	13470.277778
+340069	Wakemed	Raleigh	NC	12	96829.833333	17441.166667
+340073	Duke Health Raleigh Hospital	Raleigh	NC	20	58643.55	14527.2
+340091	Cone Health	Greensboro	NC	70	52370.314286	16082.571429
+340096	Lexington Memorial Hospital Inc	Lexington	NC	14	68229.5	14471.642857
+340098	Atrium Health Pineville	Charlotte	NC	62	103251.27419	14428.967742
+340113	Carolinas Medical Center/Behav Health	Charlotte	NC	44	115832.15909	21264.136364
+340114	Rex Hospital	Raleigh	NC	41	73623.195122	13125.560976
+340115	Firsthealth Moore Regional Hospital	Pinehurst	NC	58	67594.534483	13556.241379
+340129	Lake Norman Regional Medical Center	Mooresville	NC	11	134693.36364	13298.545455
+340130	Atrium Health Union	Monroe	NC	20	102544.65	17698.8
+340131	Carolina East Medical Center	New Bern	NC	15	55326	17001.266667
+340141	Novant Health New Hanover Regional Medical Center	Wilmington	NC	210	66792.3	15850.528571
+340142	Carteret General Hospital	Morehead City	NC	85	40126.2	15895.623529
+340147	Unc Health Nash	Rocky Mount	NC	45	41594.2	13556.133333
+340151	Ecu Health North Hospital	Roanoke Rapids	NC	12	35192.833333	16591.25
+340155	Duke Regional Hospital	Durham	NC	37	59046.432432	16364.459459
+340158	Novant Health Brunswick Medical Center	Supply	NC	21	99270.380952	14339.952381
+340171	Novant Health Matthews Medical Center	Matthews	NC	36	90649.722222	13399.083333
+340173	Wakemed	Cary	NC	15	82202.466667	13457.333333
+340183	Novant Health Huntersville Medical Center	Huntersville	NC	24	93253.5	14127.583333
+340184	Haywood Regional Medical Center	Clyde	NC	13	79412.923077	13289.153846
+350002	Chi St Alexius Health	Bismarck	ND	13	50996	13958.307692
+350011	Sanford	Fargo	ND	39	56200.512821	16002.076923
+350070	Essentia Health Fargo	Fargo	ND	14	47462.071429	15693
+360006	Riverside Methodist Hospital	Columbus	OH	82	93217.792683	15686.914634
+360008	Southern Ohio Medical Center	Portsmouth	OH	19	106947.36842	17994.894737
+360011	Marion General Hospital	Marion	OH	24	103204.45833	13367.375
+360016	The Jewish Hospital-Mercy Health	Cincinnati	OH	16	97419	17161.9375
+360017	Grant Medical Center	Columbus	OH	52	100459.84615	17292.961538
+360020	Summa Health System	Akron	OH	18	118089.05556	16364.944444
+360025	Firelands Regional Medical Center	Sandusky	OH	20	82864.5	14091.65
+360027	Akron General Medical Center	Akron	OH	30	60294.666667	15177
+360029	Wood County Hospital	Bowling Green	OH	48	38701.479167	13060.791667
+360036	Wooster Community Hospital	Wooster	OH	13	38971.307692	12750
+360051	Miami Valley Hospital	Dayton	OH	35	105306.2	14491.171429
+360059	Metrohealth System	Cleveland	OH	13	41646.384615	12770.153846
+360068	Toledo Hospital The	Toledo	OH	33	104116.66667	15774.575758
+360070	Mercy Medical Center	Canton	OH	25	59315.44	12665.72
+360071	Van Wert County Hospital	Van Wert	OH	11	35380.454545	18865.363636
+360072	Fairfield Medical Center	Lancaster	OH	23	56531.26087	13559.782609
+360085	Ohio State University Hospitals	Columbus	OH	49	82986.877551	17665.408163
+360087	Lutheran Hospital	Cleveland	OH	38	50031.315789	14903.605263
+360091	Medina Hospital	Medina	OH	39	60300.512821	12315.487179
+360095	Blanchard Valley Hospital	Findlay	OH	18	43936.944444	12367.166667
+360098	Lake Health	Concord	OH	12	68355.5	12320.25
+360112	Mercy Health St Vincent Medical Center	Toledo	OH	22	122871.13636	16595.590909
+360123	Uh St John Medical Center	Westlake	OH	13	70039.230769	21369.846154
+360125	Ashtabula County Medical Center	Ashtabula	OH	32	51449.9375	14761.9375
+360131	Alliance Community Hospital	Alliance	OH	11	48292.272727	15789.545455
+360133	Kettering Health Dayton	Dayton	OH	13	115059.92308	16180.384615
+360134	Good Samaritan Hospital	Cincinnati	OH	22	52104.227273	15607.227273
+360143	Marymount Hospital	Garfield Heights	OH	15	58843.2	12546.4
+360145	University Hospitals - Elyria Medical Center	Elyria	OH	22	56959.681818	12696
+360155	Southwest General Health Center	Middleburg Heights	OH	67	49795.522388	11654.074627
+360159	Adena Regional Medical Center	Chillicothe	OH	14	122585	14753
+360163	Christ Hospital	Cincinnati	OH	16	66659.5625	15679.125
+360179	Bethesda North	Cincinnati	OH	43	54380.162791	14604.116279
+360180	Cleveland Clinic	Cleveland	OH	136	73324.647059	19466.720588
+360211	Trinity Medical Ctr East &trinity Medical Ctr West	Steubenville	OH	14	38199.928571	14977
+360230	Hillcrest Hospital	Mayfield Heights	OH	56	60409.892857	12677.214286
+360263	Institute For Orthopaedic Surgery	Lima	OH	151	74891.211921	11849.834437
+360266	Mount Carmel New Albany Surgical Hospital	New Albany	OH	50	90997.48	12371.36
+360348	Dublin Methodist Hospital	Dublin	OH	16	112833.4375	16430.0625
+360351	Crystal Clinic Orthopaedic Center	Akron	OH	304	57230.611842	11829.115132
+360352	Surgical Hospital At Southwoods	Youngstown	OH	69	58318.202899	11754.710145
+360354	West Chester Hospital, Llc	West Chester	OH	20	62129.65	14084.05
+370001	Hillcrest Medical Center	Tulsa	OK	21	119912.95238	14391.285714
+370006	Integris Health Ponca City	Ponca City	OK	14	111402.28571	15213.785714
+370008	Norman Regional	Norman	OK	33	79476.363636	13845.787879
+370013	Mercy Hospital Oklahoma City, Inc	Oklahoma City	OK	33	38304.181818	13184.181818
+370014	Alliancehealth Durant	Durant	OK	12	225758.58333	13480.583333
+370022	Jackson County Memorial Hospital Authority	Altus	OK	63	41815.68254	15744.095238
+370023	Duncan Regional Hospital, Inc	Duncan	OK	12	81425.75	12954.5
+370025	Saint Francis Hospital Muskogee	Muskogee	OK	21	79601.857143	13207.190476
+370026	St Mary's Regional Medical Center	Enid	OK	26	94998.423077	13158.807692
+370034	Mcalester Regional Health Center	Mcalester	OK	58	32242.637931	14924.637931
+370037	Ssm Health St Anthony Hospital - Oklahoma City	Oklahoma City	OK	130	62646.138462	15217.115385
+370049	Stillwater Medical Center	Stillwater	OK	28	70217.928571	13865.285714
+370054	Grady Memorial Hospital	Chickasha	OK	11	65067.818182	17557.636364
+370056	Comanche County Memorial Hospital	Lawton	OK	56	80673.857143	13663.75
+370089	Northeastern Health System	Tahlequah	OK	26	47122.576923	13342.615385
+370091	Saint Francis Hospital, Inc	Tulsa	OK	57	66842.122807	14870.473684
+370093	Ou Health University Of Oklahoma Medical Center	Oklahoma City	OK	32	208738.90625	21640.4375
+370094	Ssm Health St Anthony Hospital - Midwest	Midwest City	OK	21	144039.57143	14272.047619
+370106	Integris Southwest Medical Center	Oklahoma City	OK	17	156337.41176	14830.235294
+370201	Surgical Hospital Of Oklahoma	Oklahoma City	OK	43	76335.186047	15899.906977
+370203	Community Hospital, Llc	Oklahoma City	OK	34	111069.79412	12538.147059
+370210	Oklahoma Surgical Hospital, Llc	Tulsa	OK	58	44327.551724	12154.724138
+370218	Saint Francis Hospital South, Llc	Tulsa	OK	11	63132.363636	12630.727273
+370220	Onecore Health	Oklahoma City	OK	32	56258.375	12651.8125
+370222	Mcbride Orthopedic Hospital	Oklahoma City	OK	48	45552.5	12481.104167
+370235	Ascension St John Broken Arrow	Broken Arrow	OK	90	63152.277778	12724.922222
+380004	Providence St Vincent Medical Center	Portland	OR	38	51339.289474	17774.684211
+380009	Ohsu Hospital And Clinics	Portland	OR	13	104677.38462	24225.692308
+380017	Legacy Good Samaritan Medical Center	Portland	OR	23	48501.913043	19625.434783
+380020	Mckenzie-Willamette Medical Center	Springfield	OR	32	86796.875	15542.5625
+380038	Providence Willamette Falls Medical Center	Oregon City	OR	19	49157.842105	17407.263158
+380047	St Charles Bend Campus	Bend	OR	51	87274.078431	19743.803922
+380050	Sky Lakes Medical Center	Klamath Falls	OR	19	71870.842105	21324.578947
+380051	Salem Hospital	Salem	OR	20	65804.25	19649.1
+380061	Providence Portland Medical Center	Portland	OR	18	51259.944444	19616.111111
+380075	Providence Medford Medical Center	Medford	OR	41	62545.121951	20119.926829
+380089	Legacy Meridian Park Medical Center	Tualatin	OR	20	49709.55	15616.3
+380090	Bay Area Hospital	Coos Bay	OR	44	51020.454545	20958.5
+380102	Sacred Heart Medical Center  Riverbend	Springfield	OR	51	78680.627451	17142.313725
+390001	Geisinger Community Medical Center	Scranton	PA	19	168259.15789	13692.842105
+390004	Penn State Health Holy Spirit Medical Center	Camp Hill	PA	17	122439.88235	13123.882353
+390006	Geisinger Medical Center	Danville	PA	11	204904	20079.636364
+390009	Saint Vincent Hospital	Erie	PA	30	116804.86667	16444.066667
+390027	Temple University Hospital	Philadelphia	PA	28	194250.46429	24620.357143
+390030	Lehigh Valley Hospital-Schuylkill	Pottsville	PA	29	117065.58621	14719.344828
+390035	St Luke's Hospital - Upper Bucks Campus	Quakertown	PA	25	151475.52	16073.88
+390042	Upmc Washington	Washington	PA	15	43456	14587.6
+390044	Reading Hospital	West Reading	PA	123	70642.707317	16476.626016
+390045	Upmc Williamsport	Williamsport	PA	39	78195.153846	13787.076923
+390049	St Luke's Hospital Bethlehem	Bethlehem	PA	81	128396.37037	18710.407407
+390050	Allegheny General Hospital	Pittsburgh	PA	18	91333.722222	17676.5
+390057	Grand View Health	Sellersville	PA	18	41829.055556	13285.611111
+390058	Upmc Carlisle	Carlisle	PA	14	40416.642857	12866.714286
+390063	Upmc Hamot	Erie	PA	22	105718.77273	16666.863636
+390067	Upmc Pinnacle Hospitals	Harrisburg	PA	117	50806.230769	16137.82906
+390068	Upmc Lititz	Lititz	PA	16	48397.5	15824.0625
+390079	Robert Packer Hospital	Sayre	PA	11	58517.363636	16220.454545
+390086	Penn Highlands Dubois	Dubois	PA	39	36345.487179	13703.435897
+390097	Holy Redeemer Hospital And Medical Center	Meadowbrook	PA	43	43822.744186	14141.44186
+390100	Lancaster General Hospital	Lancaster	PA	63	48938.52381	15094.68254
+390101	Upmc Memorial	York	PA	26	43694.307692	13313.576923
+390102	Upmc St Margaret	Pittsburgh	PA	51	105859.07843	14808.764706
+390107	Upmc Passavant	Pittsburgh	PA	29	91318.275862	12847.724138
+390113	Meadville Medical Center	Meadville	PA	102	43160.970588	14074.470588
+390114	Magee Womens Hospital Of Upmc Health System	Pittsburgh	PA	38	68130.763158	16104.526316
+390115	Jefferson Health-Northeast	Philadelphia	PA	17	51642.823529	15755.117647
+390123	Pottstown Hospital	Pottstown	PA	24	82258.541667	13477
+390125	Wayne Memorial Hospital	Honesdale	PA	16	73074.75	15957.3125
+390133	Lehigh Valley Hospital	Allentown	PA	186	107790.77957	16471.655914
+390137	Wilkes-Barre General Hospital	Wilkes-Barre	PA	33	152166.60606	13699.363636
+390139	Bryn Mawr Hospital, The	Bryn Mawr	PA	103	63426.699029	15181.563107
+390145	Independence Health System Westmoreland Hospital	Greensburg	PA	119	33139.882353	12982.193277
+390153	Paoli Hospital	Paoli	PA	53	70505.09434	14351.377358
+390164	Upmc Presbyterian Shadyside	Pittsburgh	PA	68	126827.98529	18145.514706
+390174	Thomas Jefferson University Hospital	Philadelphia	PA	126	73332.460317	20391.412698
+390178	Upmc Horizon	Greenville	PA	27	73810.592593	13700.481481
+390179	Chester County Hospital	West Chester	PA	79	60319.987342	13859.417722
+390185	Lehigh Valley Hospital - Hazleton	Hazleton	PA	16	100739.125	13411.1875
+390195	Lankenau Medical Center	Wynnewood	PA	52	58655.480769	17277.442308
+390201	Lehigh Valley Hospital - Pocono	East Stroudsburg	PA	20	84346.75	14481.4
+390203	Doylestown Hospital	Doylestown	PA	100	55846.39	13886.98
+390211	Sharon Regional Health System	Sharon	PA	14	103430.78571	13232.142857
+390219	Independence Health System Latrobe Hospital	Latrobe	PA	13	39766.923077	19028.769231
+390222	Riddle Memorial Hospital	Media	PA	146	64981.541096	13653.184932
+390223	Penn Presbyterian Medical Center	Philadelphia	PA	235	104799.71489	20711.395745
+390226	Pennsylvania Hospital	Philadelphia	PA	159	91868.842767	18278.18239
+390228	St Clair Hospital	Pittsburgh	PA	13	47229.923077	12269.076923
+390231	Jefferson Abington Hospital	Abington	PA	27	55190.555556	15421.111111
+390256	Milton S Hershey Medical Center	Hershey	PA	21	123534.42857	18718.47619
+390265	Jefferson Hospital	Jefferson Hills	PA	16	62985.0625	13469.875
+390268	Mount Nittany Medical Center	State College	PA	13	76577.076923	16740.615385
+390316	Surgical Institute Of Reading	Wyomissing	PA	91	66019.802198	12491.637363
+390322	Rothman Orthopaedic Specialty Hospital Llc	Bensalem	PA	103	58262.601942	13350.417476
+390323	Advanced Surgical Hospital	Washington	PA	164	43550.231707	12491.536585
+390324	Physician's Care Surgical Hospital	Royersford	PA	30	54939.3	12973.566667
+390325	Oss Orthopaedic Hospital	York	PA	238	43958.768908	12822.773109
+390328	Upmc East	Monroeville	PA	23	100299.21739	13290
+390329	Jefferson Einstein Montgomery Hospital	East Norriton	PA	14	75681	17452.857143
+390330	St Luke's Hospital - Monroe Campus	Stroudsburg	PA	16	152486.4375	13223.9375
+390335	St Luke's Hospital - Carbon Campus	Lehighton	PA	21	127426.61905	14592.714286
+390336	Penn State Health Hampden Medical Center	Enola	PA	14	127271.42857	14456.142857
+390338	Lehigh Valley Hospital - Dickson City	Dickson City	PA	89	100944.59551	13820.011236
+390339	Penn State Health Lancaster Medical Center	Lancaster	PA	17	119911.94118	13847.176471
+410006	Newport Hospital	Newport	RI	18	32210.166667	14973.111111
+410008	South County Hospital Inc	Wakefield	RI	51	41161.27451	14859.313725
+410012	The Miriam Hospital	Providence	RI	161	31533.403727	17626.726708
+420004	Musc Medical Center	Charleston	SC	24	112343.375	19935.458333
+420007	Spartanburg Medical Center	Spartanburg	SC	36	75791.722222	17767.611111
+420009	Prisma Health Oconee Memorial Hospital	Seneca	SC	21	91630.095238	15659.52381
+420023	St Francis-Downtown	Greenville	SC	49	105354.59184	13073.591837
+420026	Musc Health Columbia Medical Center Downtown	Columbia	SC	33	125599.12121	12650.848485
+420048	Kershaw Medical Center	Camden	SC	11	75424.909091	15526.545455
+420051	Mcleod Regional Medical Center-Pee Dee	Florence	SC	21	82021	13421.238095
+420071	Self Regional Healthcare	Greenwood	SC	14	70019.571429	18051.642857
+420073	Lexington Medical Center	West Columbia	SC	18	98560.166667	13339.444444
+420079	Trident Medical Center	Charleston	SC	19	200140.36842	14198.052632
+420085	Grand Strand Regional Medical Center	Myrtle Beach	SC	26	145408.69231	15417.5
+420086	Prisma Health Baptist	Columbia	SC	33	116305.15152	17847.333333
+420087	Roper Hospital	Charleston	SC	89	59478.47191	12341.41573
+420089	East Cooper Medical Center	Mount Pleasant	SC	22	123583	11697.409091
+420098	Tidelands Waccamaw Community Hospital	Murrells Inlet	SC	22	60038.590909	13747.772727
+420102	Prisma Health  Patewood Hospital	Greenville	SC	33	81716.757576	13452.969697
+420104	Mount Pleasant Hospital	Mount Pleasant	SC	37	60077.72973	11821.27027
+420105	Mcleod Loris  Hospital	Loris	SC	31	92796.580645	13983.967742
+420110	Roper St Francis Hospital-Berkely Inc	Summerville	SC	20	72209.1	13220.45
+430005	Prairie Lakes Hospital	Watertown	SD	29	62359.344828	15072.62069
+430012	Avera Sacred Heart Hospital	Yankton	SD	20	60904.3	16235.75
+430014	Avera St Lukes	Aberdeen	SD	62	53634.919355	13146.451613
+430015	Avera St Mary's Hospital	Pierre	SD	18	56683.5	16664.333333
+430016	Avera Mckennan Hospital & University Health Center	Sioux Falls	SD	69	78560.188406	14573.376812
+430027	Sanford Usd Medical Center	Sioux Falls	SD	12	81360.333333	15395.583333
+430077	Monument Health Rapid City Hospital	Rapid City	SD	18	90375.666667	18425.388889
+430090	Sioux Falls Specialty Hospital Llp	Sioux Falls	SD	30	56375.7	13015.366667
+430091	Black Hills Surgical Hospital Llc	Rapid City	SD	420	43438.92619	13127.240476
+440002	Jackson-Madison County General Hospital	Jackson	TN	11	102834.54545	15453.363636
+440009	Cumberland Medical Center	Crossville	TN	32	36075.0625	13385.71875
+440011	Blount Memorial Hospital	Maryville	TN	14	62559.714286	13316.285714
+440012	Bristol Regional Medical Center	Bristol	TN	19	81897.263158	14696.789474
+440015	University Of Tn Medical Center (The)	Knoxville	TN	26	65224.5	17434.923077
+440017	Holston Valley Medical Center	Kingsport	TN	38	95382.947368	15458.447368
+440018	Sycamore Shoals Hospital	Elizabethton	TN	29	83153.448276	11945.896552
+440029	Williamson Medical Center	Franklin	TN	23	71832.956522	11928.73913
+440034	Methodist Medical Center Of Oak Ridge	Oak Ridge	TN	14	48253.142857	12538.785714
+440039	Vanderbilt University Medical Center	Nashville	TN	64	95194.5	19231.25
+440048	Baptist Memorial Hospital	Memphis	TN	51	55149.941176	13966.647059
+440049	Methodist Hospitals Of Memphis	Memphis	TN	64	76990.859375	16195.15625
+440053	Ascension Saint Thomas Rutherford Hospital	Murfreesboro	TN	47	74637.042553	14551.808511
+440063	Johnson City Medical Center	Johnson City	TN	22	109846.13636	14839.318182
+440073	Maury Regional Hospital	Columbia	TN	51	69464.137255	13050.607843
+440082	Ascension Saint Thomas Hospital	Nashville	TN	92	78576.869565	14923.804348
+440091	Memorial Healthcare System, Inc	Chattanooga	TN	82	63230.963415	12815.060976
+440104	Erlanger Health System	Chattanooga	TN	138	43357.007246	16702.224638
+440120	Tennova Healthcare North Knoxville Medical Center	Powell	TN	35	78655.742857	13317.685714
+440125	Fort Sanders Regional Medical Center	Knoxville	TN	12	42679.583333	12904.833333
+440150	Tristar Summit Medical Center	Hermitage	TN	15	122156	13157.6
+440156	Parkridge Medical Center	Chattanooga	TN	54	106023.25926	13790.425926
+440161	Tristar Centennial Medical Center	Nashville	TN	105	118989.67619	14392.066667
+440173	Parkwest Medical Center	Knoxville	TN	85	44808.894118	12847.682353
+440183	St Francis Hospital	Memphis	TN	58	163407.10345	13845.310345
+440185	Bradley Medical Center	Cleveland	TN	19	215830.84211	13046.842105
+440193	Vanderbilt Wilson County Hospital	Lebanon	TN	31	83935.580645	13738.322581
+440194	Tristar Hendersonville Medical Center	Hendersonville	TN	13	112337	13345.307692
+440227	Tristar Stonecrest Medical Center	Smyrna	TN	25	112562.16	13901.32
+450011	Chi St Joseph Health Regional Hospital	Bryan	TX	22	114576.72727	15724.318182
+450021	Baylor University Medical Center	Dallas	TX	46	68363.130435	19039.282609
+450042	Ascension Providence Depaul	Waco	TX	20	88648.75	16281.75
+450044	Ut Southwestern University Hospital	Dallas	TX	30	73717.166667	15247.166667
+450046	Christus Spohn Hospital Corpus Christi	Corpus Christi	TX	11	114964.81818	17607.636364
+450054	Baylor Scott & White Medical  Center - Temple	Temple	TX	39	58817.179487	19890.615385
+450056	Ascension Seton Medical Center Austin	Austin	TX	77	207283.57143	17047.090909
+450058	Baptist Medical Center	San Antonio	TX	79	200997.49367	14934.455696
+450083	Ut Health East Texas Tyler Regional Hospital	Tyler	TX	152	92796.25	14617.039474
+450090	North Texas Medical Center	Gainesville	TX	13	67292.692308	16471.846154
+450097	Hca Houston Healthcare Southeast	Pasadena	TX	19	257577	22893.789474
+450101	Baylor Scott & White Medical Center - Hillcrest	Waco	TX	35	59884.6	16032.171429
+450104	Guadalupe Regional Medical Center	Seguin	TX	19	36774.684211	14041.526316
+450107	Las Palmas Medical Center A Campus Of Lpds Healthc	El Paso	TX	12	280168.5	17530.166667
+450124	Dell Seton  Med Center At The University Of Tx	Austin	TX	21	238931.71429	28493.333333
+450128	Knapp Medical Center	Weslaco	TX	14	143494.35714	16567.5
+450196	Paris Regional Health	Paris	TX	77	85441.727273	14120.857143
+450203	Medical City Weatherford	Weatherford	TX	16	234281.6875	21069.0625
+450211	Chi St Lukes Health Memorial Lufkin	Lufkin	TX	11	129001.81818	14285.090909
+450229	Hendrick Medical Center	Abilene	TX	105	188167.40952	16289.580952
+450231	Bsa Hospital	Amarillo	TX	19	85189.105263	13483
+450352	Hunt Regional Healthcare	Greenville	TX	24	50511.375	14666.166667
+450358	Houston Methodist Hospital	Houston	TX	80	141207.8	18080.325
+450388	Methodist Hospital	San Antonio	TX	162	146741.98148	14724.314815
+450403	Medical City Mckinney	Mckinney	TX	78	314537.69231	16841.576923
+450422	Baylor Scott And White Medical Center Uptown	Dallas	TX	15	47896.666667	12462.533333
+450431	St David's Medical Center	Austin	TX	43	205599.37209	17415.511628
+450462	Texas Health Presbyterian Hospital  Dallas	Dallas	TX	52	71245.711538	15607.961538
+450563	Baylor Scott & White Medical Center  Grapevine	Grapevine	TX	14	64270.071429	12452.571429
+450571	Shannon Medical Center	San Angelo	TX	11	51932.909091	14161.636364
+450587	Hendrick Medical Center Brownwood	Brownwood	TX	34	134465.35294	14177.176471
+450610	Memorial Hermann Memorial City Medical Center	Houston	TX	12	75559.333333	20931.916667
+450617	Hca Houston Healthcare Clear Lake	Webster	TX	27	154297.2963	17144.296296
+450634	Medical City Denton	Denton	TX	15	291744.66667	15253.933333
+450638	Hca Houston Healthcare Northwest	Houston	TX	11	272607.27273	26865.181818
+450647	Medical City Dallas	Dallas	TX	21	291873.2381	17107.142857
+450651	Medical City Plano	Plano	TX	67	341611.98507	16916.149254
+450656	Nacogdoches Medical Center	Nacogdoches	TX	29	168043.27586	13886.689655
+450668	Sierra Medical Center	El Paso	TX	33	211937.45455	13511.606061
+450672	Medical City Fort Worth	Fort Worth	TX	31	297191.80645	18831.580645
+450702	Longview Regional Medical Center	Longview	TX	13	198641.69231	13338.307692
+450718	Round Rock Medical Center	Round Rock	TX	14	344846.92857	14415.928571
+450730	Carrollton Regional Medical Center	Carrollton	TX	11	58272.636364	13063.909091
+450742	Baylor Scott And White Medical Center Lake Pointe	Rowlett	TX	19	58586.157895	15160.842105
+450771	Texas Health Presbyterian Hospital Plano	Plano	TX	24	87496.041667	14166.916667
+450774	Tops Surgical Specialty Hospital	Houston	TX	43	65492.116279	15331.604651
+450775	Hca Houston Healthcare Kingwood	Kingwood	TX	12	237931.25	16187.583333
+450801	Christus St Michael Health System	Texarkana	TX	55	106269.41818	13697.672727
+450804	Texas Orthopedic Hospital	Houston	TX	43	221816.7907	12920
+450809	North Austin Medical Center	Austin	TX	17	200254.70588	14521.058824
+450820	Houston Methodist Sugarland Hospital	Sugar Land	TX	26	167382.11538	13982.653846
+450834	Physicians Centre,the	Bryan	TX	117	38018.452991	11963.051282
+450853	Baylor Medical Center At Frisco	Frisco	TX	30	67550.7	13670.5
+450855	Harlingen Medical Center	Harlingen	TX	22	100830.81818	13739.363636
+450856	South Texas Spine And Surgical Hospital	San Antonio	TX	187	59157.887701	13255.780749
+450864	Baylor Scott & White Texas Spine & Joint Hospital	Tyler	TX	157	57952.636943	12040.464968
+450869	Doctors Hosptal At Renaissance	Edinburg	TX	18	64205.833333	17945.111111
+450874	Baylor Scott And White Surgical Hospital Las Colin	Irving	TX	37	49888.27027	13809.189189
+450875	Quail Creek Surgical Hospital	Amarillo	TX	47	60655.404255	12045.617021
+450880	Baylor Scott And White Surgical Hospital Fortworth	Fort Worth	TX	13	54049.615385	12351.538462
+450883	Baylor Medical Center At Trophy Club	Trophy Club	TX	24	48489.333333	12494.5
+450889	Texas Institute For Surgery At Presbyterian Hospit	Dallas	TX	40	53871.075	14152.225
+460001	Intermountain Health Utah Valley Hospital	Provo	UT	22	68244.772727	16736.363636
+460004	Mckay-Dee Hospital	Ogden	UT	31	67803.677419	15479.225806
+460005	Ogden Regional Medical Center	Ogden	UT	13	134100.23077	15439.461538
+460006	Lds Hospital	Salt Lake City	UT	34	53595.029412	16321.764706
+460009	University Of Utah Hospital And Clinics	Salt Lake City	UT	131	42423.015267	19262.335878
+460011	Castleview Hospital	Price	UT	85	103696.4	19147.529412
+460013	Mountain View Hospital	Payson	UT	17	100528.76471	13617.705882
+460015	Logan Regional Hospital	Logan	UT	15	53533.866667	14135.933333
+460017	Brigham City Community Hospital	Brigham City	UT	12	87694.25	17137.583333
+460021	St George Regional Hospital	St George	UT	64	48717.109375	15747.984375
+460041	Holy Cross Hospital-Davis	Layton	UT	12	52187.583333	14153.833333
+460042	Lakeview Hospital	Bountiful	UT	12	95170.416667	13676.25
+460057	Park City Hospital	Park City	UT	26	49148.269231	15216.423077
+460060	Lone Peak Hospital	Draper	UT	16	133294.5	12730.3125
+470001	Central Vermont Medical Center	Berlin	VT	13	43983.153846	6416.3076923
+470003	University Of Vermont Medical Center	Burlington	VT	29	58334.241379	9520.1034483
+470011	Brattleboro Memorial Hospital	Brattleboro	VT	19	34508.842105	19421.789474
+490004	Sentara Rmh Medical Center	Harrisonburg	VA	20	45220.85	15874.2
+490005	Winchester Medical Center	Winchester	VA	85	38953.282353	15714.117647
+490009	Uva Health Sciences Center	Charlottesville	VA	74	67781	24333.472973
+490018	Augusta Health	Fishersville	VA	22	89738.409091	17893.727273
+490021	Centra  Health, Inc	Lynchburg	VA	59	83842.118644	14924.491525
+490022	Mary Washington Hospital, Inc	Fredericksburg	VA	19	38889.105263	15071.052632
+490023	Fauquier Hospital	Warrenton	VA	41	113941.43902	13481.902439
+490024	Carilion Roanoke Memorial Hospital	Roanoke	VA	23	96717.608696	14984.608696
+490032	Medical College Of Virginia Hospitals	Richmond	VA	74	86175.054054	20543.324324
+490033	Warren Memorial Hospital	Front Royal	VA	13	46004.230769	17388.615385
+490040	Inova Alexandria Hospital	Alexandria	VA	34	52180.764706	15690.558824
+490041	Bon Secours Mary Immaculate Hospital	Newport News	VA	22	87028.318182	13161
+490043	Inova Loudoun Hospital	Leesburg	VA	13	53699.230769	14019.384615
+490044	Sentara Obici Hospital	Suffolk	VA	16	61180.25	13089.25
+490046	Sentara Leigh Hospital	Norfolk	VA	37	54978.675676	13976
+490048	Lewisgale Medical Center	Salem	VA	33	196582.39394	16652.181818
+490050	Virginia Hospital Center	Arlington	VA	26	68745.923077	15328.038462
+490057	Sentara Virginia Beach General Hospital	Virginia Beach	VA	24	67784.083333	13000.333333
+490059	Bon Secours St Marys Hospital	Richmond	VA	72	104298.65278	14110.763889
+490066	Sentara Williamsburg Regional Medical Center	Williamsburg	VA	18	52733.888889	16576.833333
+490069	Bon Secours Memorial Regional Medical Center	Mechanicsville	VA	32	97178.8125	15133.15625
+490077	Sentara Martha Jefferson Hospital	Charlottesville	VA	22	41177.954545	13483.545455
+490093	Sentara Careplex Hospital	Hampton	VA	11	57166	14084.454545
+490101	Inova Fair Oaks Hospital	Fairfax	VA	17	52541.411765	14250.529412
+490107	Reston Hospital Center	Reston	VA	47	118059	15125.468085
+490110	Lewisgale Hospital Montgomery	Blacksburg	VA	15	236695.73333	16183.666667
+490112	Cjw Medical Center	Richmond	VA	108	312022.50926	13531.490741
+490118	Henrico Doctors' Hospital	Richmond	VA	39	308170.61538	13850.307692
+490120	Chesapeake General Hospital	Chesapeake	VA	24	65125.666667	13634.625
+490122	Inova Mount Vernon Hospital	Alexandria	VA	20	66190.4	15385.45
+490130	Riverside Walter Reed Hospital	Gloucester	VA	29	41246.206897	12728.62069
+490136	Bon Secours St Francis Medical Center	Midlothian	VA	27	97948.148148	13994.518519
+490143	Riverside Doctors' Hospital Of Williamsburg	Williamsburg	VA	44	41810.954545	14086.181818
+490145	Stonesprings Hospital Center	Dulles	VA	35	114984.71429	15958.4
+500002	Providence St Mary Medical Center	Walla Walla	WA	21	68151.095238	14924.904762
+500003	Skagit Valley Hospital	Mount Vernon	WA	11	80452	17291.818182
+500005	Virginia Mason Medical Center	Seattle	WA	51	65009.45098	19805.705882
+500007	Island Hospital	Anacortes	WA	12	56080.083333	16548.583333
+500008	University Of Washington Medical Ctr	Seattle	WA	50	78555.5	19590.54
+500014	Providence Regional Medical Center Everett	Everett	WA	51	82166.509804	16235.470588
+500016	Confluence Health Hospital	Wenatchee	WA	37	76229.297297	17057.081081
+500021	St Clare Hospital	Lakewood	WA	14	116849.71429	17946.142857
+500024	Providence St Peter Hospital	Olympia	WA	30	109952.13333	17373.166667
+500027	Swedish Medical Center	Seattle	WA	64	112814.21875	19480.765625
+500030	Peacehealth St Joseph Medical Center	Bellingham	WA	49	79305.632653	20142.367347
+500031	Grays Harbor Community Hospital	Aberdeen	WA	37	135808.59459	16470.756757
+500036	Yakima Valley Memorial	Yakima	WA	12	45379	15689.666667
+500039	St Michael Medical Center	Bremerton	WA	56	116050.26786	18562.714286
+500041	Peacehealth St John Medical Center	Longview	WA	16	113438.625	16429.625
+500044	Multicare Deaconess Hospital	Spokane	WA	18	104855.05556	16785.333333
+500050	Peacehealth Southwest Medical Cente	Vancouver	WA	121	80383.85124	18100.77686
+500051	Overlake Hospital Medical Center	Bellevue	WA	23	129907.78261	15766.130435
+500053	Trios	Kennewick	WA	11	95118.181818	17197.818182
+500054	Prov Sacred Hrt Med Ctr & Childs Hosp.	Spokane	WA	17	86531.647059	16770.647059
+500058	Kadlec Regional Medical Center	Richland	WA	26	84551.692308	15930.884615
+500079	Multicare Good Samaritan Hospital	Puyallup	WA	12	94165.25	15643.833333
+500119	Multicare Valley Hospital	Spokane	WA	12	102743	18820.416667
+500124	Evergreenhealth Medical Center	Kirkland	WA	49	73496.897959	15643.959184
+500129	Tacoma General Allenmore Hospital	Tacoma	WA	32	90664.03125	17959.75
+500151	St Anthony Hospital	Gig Harbor	WA	15	133030.6	15282.8
+510001	West Virginia University Hospitals, Inc	Morgantown	WV	106	74465.396226	17465.556604
+510006	United Hospital Center, Inc	Bridgeport	WV	32	59906.375	14593.40625
+510008	Berkeley Medical Center	Martinsburg	WV	26	69651.461538	13690.076923
+510013	Reynolds Memorial Hospital	Glen Dale	WV	18	52858.555556	12728.666667
+510024	Mon Health Medical Center	Morgantown	WV	29	82751.137931	14337.137931
+510029	Thomas Memorial Hospital	South Charleston	WV	27	72131.148148	14650.296296
+510046	Princeton Community Hospital	Princeton	WV	14	61411.285714	13160.357143
+510050	Wheeling Hospital, Inc	Wheeling	WV	42	55837.571429	13463.285714
+510055	Cabell Huntington Hospital, Inc	Huntington	WV	55	64462.927273	17533.163636
+510058	Camden Clark Medical Center	Parkersburg	WV	42	45835.642857	13785.309524
+520021	Froedtert Pleasant Prairie Hospital	Pleasant Prairie	WI	12	87992.583333	15925.75
+520030	Aspirus Wausau Hospital	Wausau	WI	33	53526.121212	13527
+520037	Marshfield Medical Center	Marshfield	WI	28	61254.892857	16579.107143
+520062	Prohealth Oconomowoc Memorial Hospital	Oconomowoc	WI	29	73270.724138	12642.586207
+520063	Froedtert West Bend Hospital	West Bend	WI	11	77587.272727	12487.545455
+520070	Mayo Clinic Health System In Eau Claire	Eau Claire	WI	32	39396.1875	14467.65625
+520083	Ssm Health St Mary's Hospital - Madison	Madison	WI	29	59689.758621	14315.758621
+520096	Ascension All Saints Hospital	Racine	WI	17	69131.529412	16495.764706
+520098	University Of Wi  Hospitals & Clinics Authority	Madison	WI	90	69609.011111	20018.155556
+520103	Froedtert Menomonee Falls Hospital	Menomonee Falls	WI	25	83460.92	14206.8
+520136	Ascension Se Wisconsin Hospital - St Joseph Campus	Milwaukee	WI	34	58883.911765	15740.588235
+520138	Aurora St Lukes Medical Center	Milwaukee	WI	42	93710.119048	16345.52381
+520139	Aurora West Allis Medical Center	West Allis	WI	15	98415.933333	14779.6
+520160	Thedacare Regional Medical Center - Appleton Inc	Appleton	WI	40	40101.175	14438.375
+520177	Froedtert Memorial Lutheran Hospital	Milwaukee	WI	20	136287.75	25381.9
+520194	Orthopaedic Hospital Of Wisconsin	Glendale	WI	195	74454.097436	13010.133333
+520196	Oakleaf Surgical Hospital	Altoona	WI	23	48531.434783	12446.347826
+520202	Marshfield Medical Center - Weston	Weston	WI	12	57740.25	12804.666667
+520205	Midwest Orthopedic Specialty Hospital	Franklin	WI	83	52363.915663	13197.012048
+520207	Aurora Medical Center	Grafton	WI	20	95081.1	13879.85
+530006	Sheridan Memorial Hospital	Sheridan	WY	19	50369.210526	22542.421053
+530012	Wyoming Medical Center	Casper	WY	18	85368.333333	17489.111111
+530014	Cheyenne Regional Medical Center	Cheyenne	WY	29	90225.724138	20799.275862
+530015	St Johns Medical Center	Jackson	WY	37	49170.972973	25189.675676
+530025	Ivinson Memorial Hospital	Laramie	WY	16	51256.625	24182.625
+670005	Memorial Hermann Surgical Hospital Kingwood	Kingwood	TX	34	37846.176471	12430.411765
+670008	Memorial Hermann Houston Physicians Hospital	Webster	TX	153	81400.267974	13132.464052
+670023	Methodist Mansfield Medical Center	Mansfield	TX	20	44969.25	14281.25
+670034	Scott & White Hospital-Round Rock	Round Rock	TX	23	67893.73913	13988.826087
+670041	Ascension Seton Williamson	Round Rock	TX	16	216831.0625	14420.625
+670043	Cedar Park Regional Medical Center	Cedar Park	TX	36	134786.27778	14584.944444
+670049	North Central Surgical Center Llp	Dallas	TX	199	41423.452261	12485.175879
+670055	Methodist Hospital  Stone Oak	San Antonio	TX	43	163144.97674	12912.953488
+670067	Baylor Scott And White Orthopedic And Spine Hospi	Arlington	TX	409	60892.273839	14495.493888
+670069	Methodist Mckinney Hospital	Mckinney	TX	52	51692.711538	13366.884615
+670077	Houston Methodist West Hospital	Houston	TX	27	159246.92593	14946
+670082	Baylor Scott And White  Medical Center  Mckinney	Mc Kinney	TX	18	58111.944444	14274.166667
+670088	Baylor Scott & White Medical Center- College Stati	College Station	TX	19	68525.789474	15641.894737
+670108	Baylor Scott & White Medical Center - Marble Falls	Marble Falls	TX	14	63298.071429	14189.571429
+670122	Houston Methodist The Woodlands Hospital	The Woodlands	TX	30	152149.9	13546.8

@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **An estimate.** The Taxpayer Advocate's "over 1.5 million" says how many would have gotten relief if the new automatic rule had been in place in fiscal 2025. The paper doesn't print the method.
+- **Taxpayers, not families.** The waiver covers individual, partnership and corporate income tax returns and employment tax returns. The paper doesn't split people from businesses.
+- **Not everybody without a waiver missed it by not asking.** The Advocate names four reasons: not knowing, not understanding how, not getting through, no professional. It gives no number for each.
+- **The old and the new rule differ a little.** The automatic rule largely keeps the conditions of the old one. Tax, interest and other penalties remain due.
+- **The memorandum of 2017** counts penalties, not taxpayers, and was written about a project. It isn't a count of a past year, and it may not be cited as precedent.
+- **Federal only.** States and cities have their own rules on rent, gains and lodging taxes.
+- **Renting a home.** The home must also be used as a residence: more than 14 days of own use, or more than 10% of the rented days if that is more. Days let to others below a fair price, and days of family members, can count as own use.
+- **Zero rate on gains.** The limit is on taxable income, and the gain is part of it. Gains above the line are taxed at 15%. Collectibles and some property have rates of their own. $135,300 is our sum of $102,100 and the standard deduction of $33,200, for a couple under 65 that doesn't itemize.
+- **Ten years.** The clock runs from the assessment, not from the tax year. Without a return or an assessment it hasn't started. Each assessment has its own date, and many events stop or lengthen it. The IRS can go to court before the time is over.
+- **Saver's Match.** Money taken out of retirement accounts lowers it. The form can be sent for the first time with the 2027 return, in 2028. The income lines rise with prices after 2027.
+- **Earned Income Tax Credit.** The highest amount goes to families with three or more children inside the income limits. The average for tax year 2024 was $2,916. The shares are estimates from surveys matched with tax records.
+- **No cause is measured.** The papers don't test whether an automatic credit would reach the one in five.

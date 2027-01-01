@@ -1,0 +1,125 @@
+hospital	city	state	stays	average_billed	average_paid	billed_for_each_dollar_paid
+Cjw Medical Center	Richmond	VA	108	312023	13531	23.06
+Cedars-Sinai Medical Center	Los Angeles	CA	212	285219	24562	11.61
+Los Robles Hospital & Medical Center	Thousand Oaks	CA	104	281248	19960	14.09
+Christus Southern New Mexico	Alamogordo	NM	103	251234	22822	11.01
+Stanford Health Care	Stanford	CA	191	250769	30883	8.12
+Merit Health River Oaks	Flowood	MS	106	246386	12864	19.15
+Grandview Medical Center	Birmingham	AL	107	225952	15181	14.88
+Nyu Langone Hospitals	New York	NY	940	224069	25403	8.82
+John Muir Medical Center - Walnut Creek Campus	Walnut Creek	CA	244	200134	21619	9.26
+Hca Healthone Rose	Denver	CO	101	196216	15258	12.86
+Alaska Regional Hospital	Anchorage	AK	122	188420	17946	10.50
+Hendrick Medical Center	Abilene	TX	105	188167	16290	11.55
+Hca Florida Sarasota Doctors Hospital	Sarasota	FL	141	185895	13379	13.89
+Sequoia Hospital	Redwood City	CA	153	166386	20602	8.08
+John Muir Medical Center - Concord Campus	Concord	CA	104	165833	24799	6.69
+Orlando Health Orlando Regional Medical Center	Orlando	FL	444	155265	17776	8.73
+Ucsf Medical Center	San Francisco	CA	157	149465	32373	4.62
+Flowers Hospital	Dothan	AL	127	147430	13382	11.02
+Methodist Hospital	San Antonio	TX	162	146742	14724	9.97
+Honorhealth Scottsdale Osborn Medical Center	Scottsdale	AZ	101	128059	14914	8.59
+Scripps Green Hospital	La Jolla	CA	475	125805	21624	5.82
+Torrance Memorial Medical Center	Torrance	CA	262	123345	18249	6.76
+Montefiore Medical Center	Bronx	NY	186	121570	31015	3.92
+Hospital For Special Surgery	New York	NY	1332	120505	25507	4.72
+Tristar Centennial Medical Center	Nashville	TN	105	118990	14392	8.27
+Northwestern Memorial Hospital	Chicago	IL	145	113969	19429	5.87
+Santa Barbara Cottage Hospital	Santa Barbara	CA	100	110477	19672	5.62
+Lee Memorial Hospital	Fort Myers	FL	237	108508	15156	7.16
+Lehigh Valley Hospital	Allentown	PA	186	107791	16472	6.54
+Sarasota Memorial Hospital	Sarasota	FL	253	107258	14230	7.54
+Penn Presbyterian Medical Center	Philadelphia	PA	235	104800	20711	5.06
+Lenox Hill Hospital	New York	NY	136	99541	26238	3.79
+New York-Presbyterian Hospital	New York	NY	304	98544	24852	3.97
+Goleta Valley Cottage Hospital	Santa Barbara	CA	105	97559	18419	5.30
+California Pacific Medical Center - Mission Bernal	San Francisco	CA	107	97491	26622	3.66
+Long Island Jewish Medical Center	New Hyde Park	NY	184	95061	24326	3.91
+North Shore University Hospital	Manhasset	NY	242	94640	26043	3.63
+Ut Health East Texas Tyler Regional Hospital	Tyler	TX	152	92796	14617	6.35
+Ascension St Vincent Evansville	Evansville	IN	370	92593	14152	6.54
+Pennsylvania Hospital	Philadelphia	PA	159	91869	18278	5.03
+Griffin Hospital	Derby	CT	110	89674	18889	4.75
+St Francis Hospital, Roslyn	Roslyn	NY	329	89229	18232	4.89
+Morristown Medical Center	Morristown	NJ	188	88007	18378	4.79
+Elmhurst Memorial Hospital	Elmhurst	IL	165	87778	14795	5.93
+Eisenhower Medical Center	Rancho Mirage	CA	146	87547	20904	4.19
+Menorah Medical Center	Overland Park	KS	140	87484	13912	6.29
+Arizona Spine And Joint Hospital	Mesa	AZ	124	87188	13624	6.40
+Hoag Orthopedic Institute	Irvine	CA	303	85751	17493	4.90
+Brigham And Women's Hospital	Boston	MA	167	85392	23665	3.61
+Ochsner Lafayette General Medical Center	Lafayette	LA	117	84661	13217	6.41
+Arizona Specialty Hospital	Phoenix	AZ	156	84421	13457	6.27
+Novant Health Presbyterian Medical Center	Charlotte	NC	203	83494	14612	5.71
+University Hospital S U N Y Health Science Center	Syracuse	NY	107	81971	21437	3.82
+Memorial Hermann Houston Physicians Hospital	Webster	TX	153	81400	13132	6.20
+Peacehealth Southwest Medical Cente	Vancouver	WA	121	80384	18101	4.44
+Good Samaritan Regional Hlth Center	Mount Vernon	IL	122	79268	15104	5.25
+South Shore University  Hospital	Bay Shore	NY	102	78826	28653	2.75
+Naples Community Hospital	Naples	FL	142	77543	14016	5.53
+Saint John's Health Center	Santa Monica	CA	505	77201	18077	4.27
+Sarah Bush Lincoln Health Center	Mattoon	IL	114	75821	14205	5.34
+Institute For Orthopaedic Surgery	Lima	OH	151	74891	11850	6.32
+West Virginia University Hospitals, Inc	Morgantown	WV	106	74465	17466	4.26
+Orthopaedic Hospital Of Wisconsin	Glendale	WI	195	74454	13010	5.72
+New York-Presbyterian/Queens	Flushing	NY	124	74243	23332	3.18
+Thomas Jefferson University Hospital	Philadelphia	PA	126	73332	20391	3.60
+Cleveland Clinic	Cleveland	OH	136	73325	19467	3.77
+Rush University Medical Center	Chicago	IL	100	73066	24139	3.03
+Peconic Bay Medical Center	Riverhead	NY	229	72227	18856	3.83
+Reading Hospital	West Reading	PA	123	70643	16477	4.29
+Mount Sinai Hospital	New York	NY	158	70474	27622	2.55
+Stony Brook University Hospital	Stony Brook	NY	452	68910	23872	2.89
+Huntington Hospital	Huntington	NY	128	67959	17855	3.81
+Northshore University Healthsystem Evanston Hosp	Evanston	IL	366	67089	16169	4.15
+Novant Health New Hanover Regional Medical Center	Wilmington	NC	210	66792	15851	4.21
+Riddle Memorial Hospital	Media	PA	146	64982	13653	4.76
+Bryn Mawr Hospital, The	Bryn Mawr	PA	103	63427	15182	4.18
+Alaska Native Medical Center	Anchorage	AK	105	63358	26024	2.43
+Montefiore New Rochelle Hospital	New Rochelle	NY	101	62907	21283	2.96
+North Kansas City Hospital	North Kansas City	MO	106	62831	13418	4.68
+Ssm Health St Anthony Hospital - Oklahoma City	Oklahoma City	OK	130	62646	15217	4.12
+Northwest Community Hospital 1	Arlington Heights	IL	195	62337	14774	4.22
+Baylor Scott And White Orthopedic And Spine Hospi	Arlington	TX	409	60892	14495	4.20
+South Texas Spine And Surgical Hospital	San Antonio	TX	187	59158	13256	4.46
+Rothman Orthopaedic Specialty Hospital Llc	Bensalem	PA	103	58263	13350	4.36
+Baylor Scott & White Texas Spine & Joint Hospital	Tyler	TX	157	57953	12040	4.81
+Crystal Clinic Orthopaedic Center	Akron	OH	304	57231	11829	4.84
+Novant Health Forsyth Medical Center	Winston-Salem	NC	310	56862	14471	3.93
+Trinity Health Ann Arbor Hospital	Ann Arbor	MI	249	56681	16262	3.49
+Southcoast Hospital Group, Inc	Fall River	MA	203	56416	16911	3.34
+Kansas City Orthopaedic Institute	Leawood	KS	501	55861	12155	4.60
+Doylestown Hospital	Doylestown	PA	100	55846	13887	4.02
+Duke University Hospital	Durham	NC	128	55756	20913	2.67
+Hunterdon Medical Center	Flemington	NJ	121	54973	15945	3.45
+Upmc Pinnacle Hospitals	Harrisburg	PA	117	50806	16138	3.15
+United Hospital	Saint Paul	MN	105	49686	15016	3.31
+Forrest General Hospital	Hattiesburg	MS	117	46886	13071	3.59
+Newton-Wellesley Hospital	Newton	MA	132	46608	17517	2.66
+Brown University Health Saint Anne's Hospital	Fall River	MA	184	46028	16163	2.85
+Orthoindy Hospital	Indianapolis	IN	142	45843	12814	3.58
+Mercyone Genesis	Davenport	IA	134	45206	13249	3.41
+Oss Orthopaedic Hospital	York	PA	238	43959	12823	3.43
+Advanced Surgical Hospital	Washington	PA	164	43550	12492	3.49
+Black Hills Surgical Hospital Llc	Rapid City	SD	420	43439	13127	3.31
+Erlanger Health System	Chattanooga	TN	138	43357	16702	2.60
+Meadville Medical Center	Meadville	PA	102	43161	14074	3.07
+Hartford Hospital	Hartford	CT	131	42941	20147	2.13
+University Of Utah Hospital And Clinics	Salt Lake City	UT	131	42423	19262	2.20
+Adirondack Medical Center - Saranac Lake	Saranac Lake	NY	178	42069	17594	2.39
+North Central Surgical Center Llp	Dallas	TX	199	41423	12485	3.32
+Beth Israel Deaconess Hospital - Plymouth	Plymouth	MA	157	40803	15804	2.58
+Baystate Medical Center	Springfield	MA	192	39655	20083	1.97
+Physicians Centre,the	Bryan	TX	117	38018	11963	3.18
+Pratt Regional Medical Center	Pratt	KS	169	37593	19571	1.92
+Summit Surgical, Llc	Hutchinson	KS	169	37487	11810	3.17
+New England Baptist Hospital	Boston	MA	882	36463	16418	2.22
+Independence Health System Westmoreland Hospital	Greensburg	PA	119	33140	12982	2.55
+The Miriam Hospital	Providence	RI	161	31533	17627	1.79
+Medstar Union Memorial Hospital	Baltimore	MD	101	31513	28000	1.13
+East Alabama Medical Center	Opelika	AL	160	30586	15074	2.03
+Salina Surgical Hospital	Salina	KS	326	30063	14458	2.08
+Beth Israel Deaconess Hospital-Milton Inc	Milton	MA	330	26351	15289	1.72
+Beverly Hospital Corporation	Beverly	MA	195	22194	16152	1.37
+Luminis Health Anne Arundel Medical Center, Inc	Annapolis	MD	140	21430	19777	1.08
+University Of Md St Joseph Medical Center	Towson	MD	113	20699	18420	1.12
