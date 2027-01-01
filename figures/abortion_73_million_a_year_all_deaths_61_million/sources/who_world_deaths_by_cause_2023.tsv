@@ -1,0 +1,227 @@
+DIM_GHECAUSE_CODE	DIM_GHECAUSE_TITLE	FLAG_LEVEL	FLAG_RANKABLE	VAL_DTHS_COUNT_NUMERIC	VAL_DTHS_COUNT_LOW	VAL_DTHS_COUNT_HIGH
+0	All Causes	0	0	61071367.15	51067494.6	73049568.24
+10	Communicable, maternal, perinatal and nutritional conditions	1	0	11112348.58	6202357.47	18566114.54
+20	Infectious and parasitic diseases	2	0	5049105.13	2367639.78	9494285.02
+30	Tuberculosis	3	1	1113811.92	791954.32	1493754.46
+40	STDs excluding HIV	3	0	76994.39	27380.47	159220.76
+50	Syphilis	4	1	70263.22	51842.71	93377.02
+60	Chlamydia	4	1	1182.02	464.21	2627.22
+70	Gonorrhoea	4	1	540.74	175.65	1392.58
+80	Trichomoniasis	4	1	0.0	0.0	0.0
+85	Genital herpes	4	1	0.0	0.0	0.0
+90	Other STDs	4	0	5008.42	2268.13	10314.57
+100	HIV/AIDS	3	1	637512.43	372288.8	1010858.48
+110	Diarrhoeal diseases	3	1	1248111.72	645880.6	2177469.14
+120	Childhood-cluster diseases	3	0	283926.28	71878.0	699000.44
+130	Whooping cough	4	1	153159.53	91455.76	241612.18
+140	Diphtheria	4	1	5234.43	2817.62	9378.44
+150	Measles	4	1	93224.2	52846.45	139459.79
+160	Tetanus	4	1	32308.11	14929.04	64627.98
+170	Meningitis	3	1	308199.92	186440.76	489354.43
+180	Encephalitis	3	1	77887.36	41696.29	143201.64
+185	Hepatitis	3	0	126986.35	43931.01	279939.24
+186	Acute hepatitis A	4	1	48973.99	24674.46	90615.81
+190	Acute hepatitis B	4	1	56584.32	25991.25	106476.74
+200	Acute hepatitis C	4	1	15774.36	6719.66	32396.51
+205	Acute hepatitis E	4	1	5653.68	2261.18	13186.59
+210	Parasitic and vector diseases	3	0	724916.28	255755.43	1498699.54
+220	Malaria	4	1	600557.27	433598.84	801213.64
+230	African trypanosomiasis	4	1	1440.56	620.46	2749.23
+240	Chagas disease	4	1	6555.25	5113.21	8210.48
+250	Schistosomiasis	4	1	13807.65	4598.9	30646.42
+260	Leishmaniasis	4	1	4970.52	1650.04	11121.34
+261	Visceral leishmaniasis	5	0	4970.52	2134.77	9638.69
+262	Cutaneous and mucocutaneous leishmaniasis	5	0	0.0	0.0	0.0
+270	Lymphatic filariasis	4	1	4.35	4.35	4.35
+280	Onchocerciasis	4	1	0.0	0.0	0.0
+285	Cysticercosis	4	1	12451.51	1090.43	38880.55
+295	Echinococcosis	4	1	1765.41	502.0	4053.59
+300	Dengue	4	1	59429.54	22397.31	150391.94
+310	Trachoma	4	1	1.01	1.01	1.01
+315	Yellow fever	4	1	5864.64	1516.44	18458.83
+320	Rabies	4	1	18068.55	5154.75	44055.18
+330	Intestinal nematode infections	3	0	19026.12	6358.34	41734.26
+340	Ascariasis	4	1	6484.56	4120.36	9405.73
+350	Trichuriasis	4	1	1.0	1.0	1.0
+360	Hookworm disease	4	1	2.28	2.28	2.28
+362	Food-bourne trematodes	4	1	12538.29	12538.29	12538.29
+365	Leprosy	3	1	181.67	181.67	181.67
+370	Other infectious diseases	3	0	436521.22	279201.03	660200.86
+380	Respiratory infections	2	0	3672891.66	2408682.63	5439992.79
+390	Lower respiratory infections	3	1	2714173.82	1795521.73	3899637.54
+395	COVID-19	3	1	922144.4	687612.12	1200123.23
+400	Upper respiratory infections	3	1	35545.19	16917.36	83508.56
+410	Otitis media	3	1	1028.25	213.53	3592.84
+420	Maternal conditions	2	1	208725.66	114577.0	382479.58
+490	Neonatal conditions	2	0	1812681.32	1036145.77	2856026.59
+500	Preterm birth complications	3	1	882086.17	643055.91	1125493.55
+510	Birth asphyxia and birth trauma	3	1	507028.18	364917.76	651907.89
+520	Neonatal sepsis and infections	3	1	237794.06	167890.58	310014.71
+530	Other neonatal conditions	3	1	185772.92	142742.92	229323.11
+540	Nutritional deficiencies	2	0	363974.29	216637.21	574846.27
+550	Protein-energy malnutrition	3	1	288057.46	191448.07	406190.9
+560	Iodine deficiency	3	1	46.06	46.06	46.06
+570	Vitamin A deficiency	3	1	10.07	10.07	10.07
+580	Iron-deficiency anaemia	3	1	26010.1	26010.1	26010.1
+590	Other nutritional deficiencies	3	0	49850.6	26449.54	85598.52
+600	Noncommunicable diseases	1	0	45175019.14	29416898.87	67606887.68
+610	Malignant neoplasms	2	0	9594771.12	6899487.29	13019775.48
+620	Mouth and oropharynx cancers	3	1	386004.08	263915.34	552808.39
+621	Lip and oral cavity	4	0	218034.22	151441.04	308867.6
+622	Nasopharynx	4	0	66993.44	43226.21	98806.85
+623	Other pharynx	4	0	100976.43	70210.03	143044.7
+630	Oesophagus cancer	3	1	441570.47	310912.94	607644.92
+640	Stomach cancer	3	1	642070.75	446486.27	891119.6
+650	Colon and rectum cancers	3	1	913910.47	701121.29	1166777.4
+660	Liver cancer	3	1	726653.69	449955.6	1119386.11
+661	Liver cancer secondary to hepatitis B	4	0	361380.84	228671.37	546920.19
+662	Liver cancer secondary to hepatitis C	4	0	168447.64	104158.47	257800.47
+663	Liver cancer secondary to alcohol use	4	0	148999.41	91511.59	232688.0
+664	Other liver cancer	4	0	47825.81	28055.71	76519.12
+670	Pancreas cancer	3	1	473361.54	370355.9	587674.3
+680	Trachea, bronchus, lung cancers	3	1	1801165.24	1361223.97	2316741.97
+690	Melanoma and other skin cancers	3	1	129845.87	91550.4	178903.24
+691	Malignant skin melanoma	4	0	62105.28	46645.45	82119.44
+692	Non-melanoma skin cancer	4	0	67740.59	44702.68	96762.52
+700	Breast cancer	3	1	704102.47	514160.94	933007.78
+710	Cervix uteri cancer	3	1	315646.73	197435.07	482512.61
+720	Corpus uteri cancer	3	1	102388.97	75049.87	137623.34
+730	Ovary cancer	3	1	200459.07	144109.63	269667.09
+740	Prostate cancer	3	1	415616.47	312570.67	535237.77
+742	Testicular cancer	3	1	10024.91	6989.04	13950.81
+745	Kidney cancer	3	1	158990.73	118876.03	209080.25
+750	Bladder cancer	3	1	218100.06	162520.38	286951.8
+751	Brain and nervous system cancers	3	1	255168.4	183053.42	353251.51
+752	Gallbladder and biliary tract cancer	3	1	133690.47	94439.74	185649.03
+753	Larynx cancer	3	1	99060.53	67936.61	142538.08
+754	Thyroid cancer	3	1	48536.15	33397.35	67877.83
+755	Mesothelioma	3	1	23671.38	18460.75	29887.38
+760	Lymphomas, multiple myeloma	3	1	390900.09	277566.09	536081.18
+761	Hodgkin lymphoma	4	0	21575.96	12957.15	33819.73
+762	Non-Hodgkin lymphoma	4	0	247123.81	177354.84	335563.29
+763	Multiple myeloma	4	0	122200.32	86830.3	165594.39
+770	Leukaemia	3	1	302707.06	221075.67	405529.22
+780	Other malignant neoplasms	3	0	701125.5	438553.37	1075081.87
+790	Other neoplasms	2	0	188597.82	134461.11	256308.26
+800	Diabetes mellitus	2	1	2037794.69	1357671.39	2926478.46
+810	Endocrine, blood, immune disorders	2	0	408780.57	253977.23	708460.78
+811	Thalassaemias	3	1	13573.94	7680.03	24557.47
+812	Sickle cell disorders and trait	3	1	50459.56	22432.24	121380.65
+813	Other haemoglobinopathies and haemolytic anaemias	3	0	81337.4	43616.07	170509.38
+814	Other endocrine, blood and immune disorders	3	0	263409.67	191157.31	347207.61
+820	Mental and substance use disorders	2	0	385296.09	268955.27	548821.41
+830	Depressive disorders	3	1	0.0	0.0	0.0
+831	Major depressive disorder	4	0	0.0	0.0	0.0
+832	Dysthymia	4	0	0.0	0.0	0.0
+840	Bipolar disorder	3	1	1336.46	1336.46	1336.46
+850	Schizophrenia	3	1	8651.58	8651.58	8651.58
+860	Alcohol use disorders	3	1	173739.63	127854.44	237550.47
+870	Drug use disorders	3	1	199042.04	129544.43	297319.93
+871	Opioid use disorders	4	0	143171.24	97877.97	204723.26
+872	Cocaine use disorders	4	0	20884.51	12394.15	33136.08
+873	Amphetamine use disorders	4	0	14984.7	8009.82	25875.18
+874	Cannabis use disorders	4	0	0.0	0.0	0.0
+875	Other drug use disorders	4	0	20001.59	11262.48	33586.21
+880	Anxiety disorders	3	1	224.33	224.33	224.33
+890	Eating disorders	3	1	65.75	18.7	189.53
+900	Autism and Asperger syndrome	3	1	0.0	0.0	0.0
+910	Childhood behavioural disorders	3	1	0.0	0.0	0.0
+911	Attention deficit/hyperactivity syndrome	4	0	0.0	0.0	0.0
+912	Conduct disorder	4	0	0.0	0.0	0.0
+920	Idiopathic intellectual disability	3	1	2235.21	2235.21	2235.21
+930	Other mental and behavioural disorders	3	0	1.08	1.08	1.08
+940	Neurological conditions	2	0	3011300.41	1108620.09	6752614.34
+950	Alzheimer disease and other dementias	3	1	2139281.97	501208.04	5518597.76
+960	Parkinson disease	3	1	409943.77	304679.84	534255.33
+970	Epilepsy	3	1	172521.36	104958.43	268647.83
+980	Multiple sclerosis	3	1	19833.8	14327.73	28152.3
+990	Migraine	3	1	22.84	22.84	22.84
+1000	Non-migraine headache	3	1	0.0	0.0	0.0
+1010	Other neurological conditions	3	0	269696.67	186306.23	387984.51
+1020	Sense organ diseases	2	0	1127.69	1127.69	1127.69
+1030	Glaucoma	3	1	75.08	75.08	75.08
+1040	Cataracts	3	1	19.45	19.45	19.45
+1050	Uncorrected refractive errors	3	1	1.04	1.04	1.04
+1060	Macular degeneration	3	1	0.0	0.0	0.0
+1070	Other vision loss	3	1	0.0	0.0	0.0
+1080	Other hearing loss	3	1	37.78	37.78	37.78
+1090	Other sense organ disorders	3	0	994.34	994.34	994.34
+1100	Cardiovascular diseases	2	0	19937905.09	13653532.13	27937568.93
+1110	Rheumatic heart disease	3	1	411441.92	189042.76	766628.29
+1120	Hypertensive heart disease	3	1	1600066.46	934746.51	2499396.99
+1130	Ischaemic heart disease	3	1	9469357.2	7019299.51	12365184.87
+1140	Stroke	3	1	6839698.63	4429532.04	9959320.42
+1141	Ischaemic stroke	4	0	3438837.68	2284700.73	4889336.21
+1142	Haemorrhagic stroke	4	0	3400860.96	2150004.54	5058023.69
+1150	Cardiomyopathy, myocarditis, endocarditis	3	1	476993.81	297681.44	739223.56
+1160	Other circulatory diseases	3	0	1140347.06	798544.89	1576044.9
+1170	Respiratory diseases	2	0	4478444.06	2791274.77	7112163.14
+1180	Chronic obstructive pulmonary disease	3	1	3622773.7	2350919.32	5502729.0
+1190	Asthma	3	1	465641.35	202236.2	964768.88
+1200	Other respiratory diseases	3	0	390029.01	239324.36	634992.63
+1210	Digestive diseases	2	0	2430258.58	1467676.08	3802299.22
+1220	Peptic ulcer disease	3	1	232747.69	140075.07	377257.43
+1230	Cirrhosis of the liver	3	1	1206138.69	700697.8	1920424.46
+1231	Cirrhosis due to hepatitis B	4	0	327962.69	194293.42	512542.59
+1232	Cirrhosis due to hepatitis C	4	0	307976.88	180369.67	483475.43
+1233	Cirrhosis due to alcohol use	4	0	385516.07	245069.45	575589.7
+1234	Other liver cirrhosis	4	0	184683.04	91578.15	327149.16
+1240	Appendicitis	3	1	31734.58	14279.59	62586.99
+1241	Gastritis and duodenitis	3	1	45521.78	19203.23	85827.03
+1242	Paralytic ileus and intestinal obstruction	3	1	230855.71	141518.19	352976.66
+1244	Inflammatory bowel disease	3	1	29851.24	17351.97	49237.72
+1246	Gallbladder and biliary diseases	3	1	142073.02	91993.19	213033.67
+1248	Pancreatitis	3	1	126807.81	80436.32	196458.02
+1250	Other digestive diseases	3	0	384528.06	281767.57	514762.31
+1260	Genitourinary diseases	2	0	1830106.86	1047835.57	2924638.65
+1270	Kidney diseases	3	1	1414803.31	780182.24	2315827.35
+1271	Acute glomerulonephritis	4	0	10585.19	4289.09	21348.35
+1272	Chronic kidney disease due to diabetes	4	0	389798.53	206772.2	655412.71
+1273	Other chronic kidney disease	4	0	1014419.6	569625.55	1636323.48
+1280	Benign prostatic hyperplasia	3	1	9228.24	9228.24	9228.24
+1290	Urolithiasis	3	1	19431.42	10621.95	32502.7
+1300	Other urinary diseases	3	0	374490.01	250689.35	530679.42
+1310	Infertility	3	1	0.0	0.0	0.0
+1320	Gynecological diseases	3	1	12153.87	3848.49	26210.08
+1330	Skin diseases	2	1	160001.93	71620.63	318196.35
+1331	Dermatitis	3	0	0.0	0.0	0.0
+1332	Psoriasis	3	0	0.0	0.0	0.0
+1333	Fungal skin diseases	3	0	0.0	0.0	0.0
+1334	Viral skin diseases	3	0	0.0	0.0	0.0
+1335	Acne vulgaris	3	0	0.0	0.0	0.0
+1336	Alopecia areata	3	0	0.0	0.0	0.0
+1337	Other specified skin diseases	3	0	148351.2	70180.11	281796.09
+1339	Other skin and subcutaneous diseases	3	0	11650.73	3873.27	30120.12
+1340	Musculoskeletal diseases	2	0	187842.96	116422.8	286485.2
+1350	Rheumatoid arthritis	3	1	48488.02	25092.0	82723.31
+1360	Osteoarthritis	3	1	5135.02	5135.02	5135.02
+1370	Gout	3	1	792.1	792.1	792.1
+1380	Back and neck pain	3	1	8183.7	8183.7	8183.7
+1390	Other musculoskeletal disorders	3	0	125244.11	81009.15	185202.58
+1400	Congenital anomalies	2	1	496938.76	222871.61	971869.12
+1410	Neural tube defects	3	0	35603.95	24216.07	49852.34
+1420	Cleft lip and cleft palate	3	0	2359.21	1495.22	3269.07
+1430	Down syndrome	3	0	27040.36	14174.0	44874.77
+1440	Congenital heart anomalies	3	0	260915.69	172318.27	364637.34
+1450	Other chromosomal anomalies	3	0	18942.53	13054.47	26160.8
+1460	Other congenital anomalies	3	0	152077.02	94447.74	224400.95
+1470	Oral conditions	2	1	1840.05	1840.05	1840.05
+1480	Dental caries	3	0	21.0	21.0	21.0
+1490	Periodontal disease	3	0	88.64	88.64	88.64
+1500	Edentulism	3	0	0.0	0.0	0.0
+1502	Other oral disorders	3	0	1730.42	1730.42	1730.42
+1505	Sudden infant death syndrome	2	1	24012.45	16442.99	31803.06
+1510	Injuries	1	0	4783998.44	3003068.01	7229646.12
+1520	Unintentional injuries	2	0	3483121.35	2089406.46	5399183.78
+1530	Road injury	3	1	1223711.02	823700.07	1747290.9
+1540	Poisonings	3	1	79238.78	45958.41	125162.77
+1550	Falls	3	1	841606.67	534323.87	1228677.52
+1560	Fire, heat and hot substances	3	1	163410.64	88993.38	273949.19
+1570	Drowning	3	1	324021.33	197872.11	499815.97
+1575	Exposure to mechanical forces	3	1	122474.39	65557.44	208811.66
+1580	Natural disasters	3	1	89829.08	81793.5	98751.11
+1590	Other unintentional injuries	3	0	638829.45	360533.87	1060611.27
+1600	Intentional injuries	2	0	1300877.08	906712.05	1841479.64
+1610	Self-harm	3	1	745881.45	509729.51	1046169.49
+1620	Interpersonal violence	3	1	384035.47	264404.27	561151.56
+1630	Collective violence and legal intervention	3	1	170960.16	133922.73	227109.67

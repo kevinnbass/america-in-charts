@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Abortion: 73 million a year. All deaths from every cause: 61 million
+
+![Abortion at 73 million a year beside the ten largest causes of death and all deaths, 61 million](figures/abortion_73_million_a_year_all_deaths_61_million/CARD.png)
+
+The World Health Organization puts abortions at around 73 million a year. In 2023, 61 million people died of all causes together, 33 million of them of the ten largest. What speaks against a big reading: WHO doesn't count an abortion as a death, that step is our judgment; the 73 million is a model's estimate for 2015 to 2019 with a range of 66.7 to 82 million; WHO's own range for all deaths, 51 to 73 million, overlaps it.
+
+Folder: [figures/abortion_73_million_a_year_all_deaths_61_million/](figures/abortion_73_million_a_year_all_deaths_61_million/) · [LIMITS](figures/abortion_73_million_a_year_all_deaths_61_million/LIMITS.md)
+
 #### Homes raising a child: 49% in 1960, 24% in 2026
 
 ![The share of American homes where a mom or dad is raising a child fell from 49% in 1960 to 24% in 2026](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/CARD.png)
