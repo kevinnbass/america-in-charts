@@ -8,7 +8,7 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
-Rory Gates is an analyst at the Afghanistan War Commission. In its report for 2024 the commission printed that he was finishing a dissertation on psychological warfare and brainwashing, with a focus on "Right Wing Extremism in America". On October 18, 2024 he gave $3,000,000 to the big PAC that worked to elect Kamala Harris. From January 2025 on he gave $6,622,700 to Democrats and to groups that work for them.
+Rory Gates was an analyst at the Afghanistan War Commission. Its report of August 20, 2026 still lists him; its staff page, changed on December 30, 2026, doesn't. In its report for 2024 the commission printed that he was finishing a dissertation on psychological warfare and brainwashing, with a focus on "Right Wing Extremism in America". On October 18, 2024 he gave $3,000,000 to the big PAC that worked to elect Kamala Harris. From January 2025 on he gave $6,622,700 to Democrats and to groups that work for them.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 

@@ -74,7 +74,7 @@ def draw():
 
     t(L, 184, 'Bill Gates’s son studied “Right Wing Extremism”', 190, 600, serif=True, width=RR-L)
     t(L, 372, 'and gave Democrats $6.6 million', 190, 600, RUST, serif=True, width=RR-L)
-    t(L, 480, 'Rory Gates is an analyst at the Afghanistan War Commission, which Congress created to study 20 years of war.', 64, 450, SEC, width=RR-L)
+    t(L, 480, 'Rory Gates was an analyst at the Afghanistan War Commission, which Congress created to study 20 years of war.', 64, 450, SEC, width=RR-L)
     y = 524
     d.line((L, y, RR, y), fill=INK, width=4)
 

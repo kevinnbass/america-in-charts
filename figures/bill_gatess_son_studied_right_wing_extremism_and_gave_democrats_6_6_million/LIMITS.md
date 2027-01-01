@@ -2,7 +2,7 @@
 
 **That the dissertation is about conservatives.** The commission's sentence says "Right Wing Extremism". It gives no result of the work.
 
-**That he shaped the commission's study.** The reports list him as an analyst. They don't say which part he works on.
+**That he shaped the commission's study.** The reports list him as an analyst. They don't say which part he worked on, and no paper here says when or why the name went from the commission's staff page.
 
 **That the report and the $3,000,000 came in one month.** The cover of the report says August 22, 2024, its file is of October 15, 2024, and the gift is of October 18.
 
