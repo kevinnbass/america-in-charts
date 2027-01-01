@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **The family, not the child.** The question is about anyone in the family. The share is of children whose family got such meals, not of children who ate them, and it counts no meals.
+- **One month is enough.** A family that got the meals for one month of the past 12 counts like one that got them all year.
+- **No finding of cheating.** Schools, groups of schools and districts in the Community Eligibility Provision can serve free meals to all enrolled students without household applications. A well-off family at such a school can answer yes and have broken no rule.
+- **No cause.** The survey doesn't ask why a family got the meals. During the pandemic there were nationwide child nutrition waivers (88 FR 65785, note 20). On October 26, 2023, the share of students certified for free meals without an application that a school, a group of schools or a district needs to enter the Community Eligibility Provision went from 40% to 25%. That came after the peak of 2022. How much either did to this share is not measured here, and no president or party is to blame or to thank by these numbers.
+- **Poorer children.** Nothing here shows that they lost meals to others. Below the poverty line the share went from 77.6% to 71.7%, and it moved up and down in between.
+- **The start year matters.** Measured from 2016, 2019 or 2023 to 2025, the share rises. Measured from 2022, it falls. It went down in 2019 and in 2023.
+- **The form changed in 2022.** Since then there is a separate line for "School meal debit/Electronic Benefits Transfer (EBT) cards", right after the line on meals. The 2021 form had no such line. What that did to the answers is not measured. The card line is not counted here.
+- **It is a sample.** At four times the poverty line or more, 15,300 children of 2016 and 14,614 of 2025 stand behind the shares. Standard error: 0.6 points in 2016, 0.8 in 2025. Every year is a new sample, so the small steps of 2016 to 2019 mean nothing.
+- **Missing answers are left out:** 2.0% of the group in 2016, 2.9% in 2025.
+- **Income is partly estimated.** Where income is missing, the Census Bureau fills it in, in six versions. The shares here are the average of the six.
+- **Income and meals are not from the same months.** The 2025 survey asks for the income of 2024 and the meals of the past 12 months. It ran from June 2025 to March 2026.
+- **The group grew,** from about 14.3 to 17.6 million children aged 6 to 17, by the weights of the survey. The shares allow for that.
+- **Age is not the reason.** With the ages of 2016, the share of 2025 would be 18.0%.
+- **Who is in it:** children aged 6 to 17 who live in homes, not in institutions, whether they go to school or not.
+- **Nothing before 2016.** The survey was redesigned that year, and the Census Bureau says older rounds should not be compared with it.

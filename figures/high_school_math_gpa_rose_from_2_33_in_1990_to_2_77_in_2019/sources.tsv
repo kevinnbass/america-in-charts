@@ -1,0 +1,8 @@
+file_here	address	opened	sha256_of_the_official_file	what
+report_2022_pieces.txt	https://www.nationsreportcard.gov/hstsreport/static/js/main.c7fa23b3.js	2026-12-31	55411fe4cdb1f62123cb3e222e6ba696f8cf780ba53822bd869903bb4172c7b3	the file that holds the tables and texts of the report of 2022; tables T2, T6, T16, T37, the home chart T35 and five pieces of text, word for word
+report_2011_figure_9_math.tsv	https://nces.ed.gov/nationsreportcard/pdf/studies/2011462.pdf	2026-12-31	e0190118ba1b185b70a75334be7fd604fa8547247403eed084066941014c91ae	report of 2011, page 14, figure 9, the line for mathematics, copied by eye
+grade_points.tsv	https://nces.ed.gov/nationsreportcard/hsts/howgpa.aspx	2026-12-31	09444ed8b7f24ddd9b4ced0bbb35271b931dd442001ad17c90478c4a81369340	points for each grade, credit of 120 hours, pass/fail and audited courses left out
+(no file)	https://www.nationsreportcard.gov/hstsreport/	2026-12-31	0b60cba4dd81c463379f51776d58f79ad9739563a9d6ecadd977bd2b5e332bee	first page of the report of 2022: about 47,000 graduates, about 1,400 schools
+(no file)	http://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2022/20220311_NAGB_HSTSpressrelease_vF.pdf	2026-12-31	8cb244bb98272161c5990a5389ab3a665aa0da0af6399af0d8e30ec851533ba2	news release of March 16, 2022: day of the release, 4.2 math credits, 1.0 more than in 1990
+(no file)	https://www.nationsreportcard.gov/report_archive.aspx	2026-12-31	ddf69a616c26021681456fe55a8410fc7657ecac98845be497ae202310514ee4	list of reports: day of the release of the report of 2011
+(no file)	https://nces.ed.gov/nationsreportcard/hsts/	2027-01-01	9867f79f22c6fed9eb046ffe7579fc09f9b2aea414b27a90e5f2c9aa01478b3c	the study of 2019 is the most recent one; page updated July 29, 2024

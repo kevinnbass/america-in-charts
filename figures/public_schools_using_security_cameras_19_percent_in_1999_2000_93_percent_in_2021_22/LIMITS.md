@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **What the cameras do.** The question is about one or more cameras used to monitor the school. It doesn't ask for their number, their place, their hours, whether somebody watches, or whether faces are recognized. Nothing here says that cameras are in classrooms.
+- **Schools, not students.** A school with 150 students counts like one with 2,000. The share of students in schools with cameras is not in these tables.
+- **The schools answered for themselves.** The principal or the person who knew most about crime and safety at the school filled in the form. Nobody counted cameras on site.
+- **Ten surveys, not 23 years.** There is no number for the years between. "It rose every year" can't be said; each of the ten surveys is above the one before.
+- **The last step is small.** 91.1% to 92.6%, with standard errors of 0.79 and 0.62 points. No claim is made that this step is more than chance.
+- **2013–14 is another survey,** the Fast Response Survey System. It was smaller, and schools could answer on paper or online. The office says this may have affected its results.
+- **The form moved online.** All schools in the main survey answered on paper before 2017–18. Some could answer online in 2017–18. In 2019–20 and 2021–22 it was mostly online.
+- **The pandemic.** It affected the collection of 2019–20, and the office asks for caution when that year is compared with others.
+- **Who is not in it.** Private schools. In 2021–22 also virtual, alternative, vocational and special education schools. Charter and magnet schools are in it.
+- **Who didn't answer.** In 2021–22, 2,687 of 4,800 sampled schools sent a completed form, a weighted response rate of 60.1%. Without weights 94.4% of them said yes, with weights 92.6%. Six of the yes answers were missing and were filled in by the office from similar schools.
+- **Kinds of schools.** The office sorts elementary, middle and high schools differently since 2019–20. For a comparison over time the page uses the number of students. In the table of 1999–2000 some schools are left out of the groups because data on them were missing.
+- **The newer numbers don't join the line.** 93%, 95% and 97% for November 2022, April 2024 and April 2025 come from the School Pulse Panel, another sample of schools. The office calls it experimental and warns of changes in its questionnaire. A second file of the same panel, for Guam and the other island territories, has much lower numbers; it isn't the country.
+- **Why, and with what effect.** The survey doesn't ask why a school has cameras, what they cost, or whether they made it safer. No president, party or law is credited or blamed by these numbers.
+- **1999–2000 is the first year of the survey,** not the first year of cameras in schools.

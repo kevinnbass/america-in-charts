@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Not the average age of wives, and not the age of the brides at a given year's weddings.** The bureau estimates the median from age and marital status on the day of the census or survey.
+- **Not half of all women.** The middle is taken among women expected ever to marry. Women who never will are not among them.
+- **It doesn't follow one generation through life.** Each number is a picture of one year.
+- **It didn't rise every year.** From one number to the next, the women's line goes up 48 times, stays level 22 times and goes down 15 times.
+- **28.6 is not a new high.** 2021 and 2024 have the same number, the highest in the table.
+- **The starting year matters.** From 1890 the rise is 6.6 years, from the low of 1956 it is 8.5, from 1980 it is 6.6, from 2021 it is zero.
+- **Years without a number:** nothing between the censuses of 1890, 1900, 1910, 1920, 1930 and 1940, and nothing for 1941 to 1946. The cards leave these gaps open.
+- **Two sources.** Up to 1940 the census, from 1947 on the Current Population Survey. The table doesn't say how much of the step from 21.5 (1940) to 20.5 (1947) comes from the change of source.
+- **Who is in the survey:** civilians in the United States outside institutions, and members of the armed forces who live off post or with their families on post.
+- **Same-sex married couples** are in the estimates from 2019 on. The table doesn't show the numbers without them.
+- **Two years are printed twice,** 2011 and 2021. The revised lines are used here. Women: 26.4 instead of 26.5 in 2011, 28.6 both times in 2021 (`tables/2_years_printed_twice.tsv`).
+- **2025 and 2026 carry a warning by the bureau:** the change from the year before reflects new population estimates and methods as well as real change.
+- **It is a sample from 1947 on.** The table prints no margin of error, so a step of a few tenths from one year to the next proves little.
+- **Men and women are two separate medians.** The space between them is not the age difference between husband and wife.
+- **No reason is given.** The table doesn't say why people marry later, whether it is good or bad, what it does to births, or who is responsible.

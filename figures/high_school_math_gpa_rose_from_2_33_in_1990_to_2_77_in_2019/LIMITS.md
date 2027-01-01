@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No cause.** The study measures grades, courses and test scores. It has no measure of grading standards, so a higher GPA is no proof of easier grading, and no proof of better math.
+- **Courses changed.** Average math credits went from 3.2 to 4.2. The share with credit in Algebra II went from 56% to 85%. Calculus went from 7% to 18% in 2009, then to 16% in 2019.
+- **Four classes, not every year.** The report of 2022 has 1990, 2000, 2009 and 2019. The bars stand alone because nothing is measured between them in that series. No yearly trend can be read from it.
+- **Two series.** The report of 2011 also has 1994, 1998 and 2005. Its numbers for 1990 and 2000 are 0.01 higher (2.34 and 2.60). The reports don't say why.
+- **New course codes in 2019.** The study changed its system of course codes. Courses of earlier classes were recoded to match. Who counts in the earlier classes still follows the old definition of an English course; 2019 follows the new one.
+- **Graduates only.** A standard or honors diploma, at least three years of courses on the transcript, a course in the study year, at least 16 credits and credit in English. Dropouts are not in it.
+- **A sample.** The standard error of the math GPA is 0.014 points in 1990 and 0.007 in 2019. The rise is far larger.
+- **Pass/fail and audited courses** don't count in the GPA.
+- **Not the same students.** Each class is a new group. Nobody is followed over time.
+- **The test scores are for a part of the graduates:** those with a usable transcript and a completed test. They are not the national average of all 12th graders. The chart for all graduates has only 2009 and 2019, so it says nothing about scores since 1990.
+- **The drop in scores depends on the start.** From 2009 to 2019 the lower three quarters by math GPA fell. Against 2005, no quarter differs significantly.
+- **2019 is the latest study.** It was before the pandemic and says nothing about grades today.
+- **No party is to blame or to praise by these numbers.** The GPA was higher in each of the four classes than in the one before.

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Only houses built for sale.** Not in it: houses built for rent, houses built for owners on land they already own, apartments, and older houses that are sold again. All new single-family houses together went from 15% (197,000 of 1,270,000) in 1999 to 11% (107,000 of 1,005,000) in 2025.
+- **Houses built for rent have no table of their own here.** The bureau includes them in the total and says "not shown separately".
+- **Owner-built houses went the other way:** 15% in 1999, 27% in 2025. Owner-built means the owner is the general contractor.
+- **Built for sale isn't sold.** It means the house was meant to be sold. A buyer can sign before the building starts. The year is the year the house was finished: when the finished flooring was in, or when somebody moved in before that.
+- **Land.** The workbook describes a house sold together with its land. The bureau's list of terms also counts some others, such as houses on a rented lot.
+- **It didn't fall every year.** The share stood at 11% from 2001 to 2004 and at 8% from 2006 to 2010. The lowest was 3%, in 2015 to 2018 and in 2022 and 2023. It was 4% in 2024 and 5% in 2025.
+- **The latest rise is small.** From 2024 to 2025 the share went from 4% to 5% and the count from 32,000 to 33,000. The standard error of the share is 1 percentage point, so this step alone proves nothing.
+- **The start year.** The table of sizes begins in 1999. Beginning in 2010 it is 8% to 5%, in 2019 it is 4% to 5%.
+- **A new sample in 2005.** The survey took a new set of about 900 permit offices in January 2005, in place of the one chosen in 1985. The bureau asks for caution in comparing 2004 (11%) with 2005 (9%). It calls the estimates from both samples statistically correct.
+- **Whole percents, rounded thousands.** The bureau works out the percents before it rounds the counts, so a percent worked out from the counts can differ a little.
+- **The counts are estimates, too.** The bureau gives a relative standard error of 12% for the number of small houses built for sale. For the Northeast in 2025 the number is about 1,000 of 37,000 houses, so its 2% is rough.
+- **Size isn't price.** No table here shows what a house cost, who bought it or whether it was a first home.
+- **No cause.** No table here says why the share changed.
+- **Square feet** are measured to the outside of the walls and count finished space only: finished attics and basements are in, garages, porches and unfinished rooms are out.

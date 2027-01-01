@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **No cause.** The tables count staff. They don't say why officials grew faster than teachers, what the officials do, what they cost or whether pupils gained or lost by it.
+- **Full-time equivalents, not people.** Two half-time jobs count as one. The number of persons is not in these tables.
+- **Not a chain of command.** 36 teachers per official is a division of national totals. Nobody is said to lead 36 teachers, and a small district can look quite different from a large one.
+- **A narrow group.** "Officials and administrators" are those of the school district. Principals and assistant principals (196,788 in 2022), instruction coordinators (100,715), instructional aides (905,181) and administrative support staff (252,257) are counted apart.
+- **Sorting between groups can move the line.** From 2005 to 2006 officials fell from 62,464 to 53,722 while coordinators rose from 58,700 to 64,985. From 2019 to 2020 officials rose from 77,875 to 83,821 while coordinators fell from 104,603 to 82,984. The tables don't say whether the jobs changed or only their names. With both groups together it is 30.2 teachers in 2000 and 17.1 in 2022.
+- **The start year.** From 1995 to 1999 the number was between 52.5 and 55.0, so 2000 isn't an unusually high start. In 2010 it was 48.0. In 1980 it was 37.5.
+- **1980 is only roughly comparable.** The office says so itself: "Because of classification revisions, categories other than teachers, principals, librarians, and guidance counselors are only roughly comparable to figures for years after 1980." For 1990 it doesn't give officials and coordinators apart.
+- **No steady fall.** It rose in seven of the 22 steps: 2002, 2004, 2005, 2006, 2011, 2015 and 2018. The highest fall was 2006, with 58.9.
+- **2001 is from an older edition.** The 2023 edition leaves that fall out. In the falls that both editions have, the counts are the same except for 2007, which was revised later; the newer count is used.
+- **Estimates since 2020.** The office filled in missing staff counts for some states in 2020, 2021 and 2022. In 2022 these are all kinds of staff in Utah and prekindergarten teachers in California.
+- **Teachers include special education teachers.** Aides are not teachers here.
+- **It ends with fall 2022,** the last one in this table. Nothing here speaks for later years.

@@ -1,0 +1,6 @@
+file_here	address	opened	sha256_of_the_official_file	what
+association_cust.xls	https://www.census.gov/construction/chars/xls/association_cust.xls	2026-12-31	35aac12a7d0c72a53d0fa334c986a82a473ec5c8516f191b659fda6664861526	Census Bureau, Homeowners' Association for New Single-Family Houses Completed, 2009 to 2025, the whole official workbook
+census_words.tsv	https://www.census.gov/construction/soc/definitions.html	2026-12-31	8dc539621f3ede7ee98bca0ecbb921b5d26026f326cd3b77d13262242aac038f	Census Bureau, Survey of Construction, definitions: association, completed house, single-family house
+census_words.tsv	https://www.census.gov/construction/soc/methodology.html	2026-12-31	19898478c7d852381986646be81a6389b61c67169b5e5903c8c33beb18a4cd7a	Census Bureau, Survey of Construction, method: sample, answers that are missing, standard errors
+census_words.tsv	https://www.census.gov/construction/pdf/socqisf.pdf	2026-12-31	52409f18a19287c5a56db00d4cc5c8a87ab07ab0092f183057ac670f579d9f82	Census Bureau, form SOC-QI/SF.1 of April 7, 2021, page 1: the question on the association
+census_words.tsv	https://www.census.gov/construction/chars/current.html	2026-12-31	b3cc8d8bd993107f2232a23e771cdf7f76975642034352013b8ff9459de26876	Census Bureau, current data: day of the release, July 1, 2026

@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **Not chronic absence.** That term is about a whole school year. This is one question about one month.
+- **Not checked against school records.** The students answer for themselves. Some may remember wrongly.
+- **No reasons.** The question doesn't ask why. Sick days, family trips and skipped days can all be in it.
+- **No cause.** Nothing here says why the share fell, or why it rose after 2023. No government is to blame or to praise by these numbers.
+- **Not a reason for test scores.** Students with no day missed scored higher in reading in 2025. The agency itself writes that this relationship "is not causal." The average reading score at age 13 showed no significant change from 2023 to 2025, while the share with no day missed went up.
+- **Six surveys, not 22 years.** 2004, 2008, 2012, 2020, 2023 and 2025. The table has no number for the years between them. It did not fall every time: 2008 was above 2004, and 2025 was above 2023.
+- **Part of the fall is older than the pandemic.** The share was 54% in 2012 and 49% in 2020, a survey the agency calls pre-pandemic.
+- **"Fewer" and "more" are about shares,** not about head counts.
+- **"2025" is the name of the survey.** The students of age 13 were asked from October to December 2024, in the 2024–25 school year. So it is a month in the fall, not in the winter.
+- **Who is 13.** The 2025 survey took students born in 2011, who were 13 on January 1, 2025. 60% were in 8th grade and 40% in 7th grade or below.
+- **Students only.** Public and private schools. Children who were not enrolled in school are not in it. Each survey asks other children; nobody is followed over time.
+- **It is a sample.** About 8,200 students in 440 schools took the 2025 reading test. How many of them answered this question is not printed in these tables. The results are weighted to stand for the country.
+- **Who took part in 2025.** 89% of the chosen students did. Of the schools it was 85%, and 35% of the private ones (weighted by students, before replacement schools).
+- **Sampling error.** The agency writes that the share rose from 2023 to 2025. A test of the whole way from 2004 to 2025 is not printed on its page, and none is given here.
+- **Same question, same form of the survey.** All six come from the form in use since 2004, so there is no break to mark in the charts.
+- **Adding up.** "Three days or more" is the sum of three answers: 3 to 4 days, 5 to 10 days, more than 10 days. Sums and differences use the unrounded numbers.

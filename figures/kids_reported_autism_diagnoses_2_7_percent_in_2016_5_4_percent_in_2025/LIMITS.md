@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Not how many children have autism.** The question is whether a doctor or other health care provider EVER told the parent or caregiver. A child with autism and no diagnosis counts as no. A child once told and no longer described so counts as yes; "has it now" is its own column: 2.44% in 2016, 5.12% in 2025.
+- **No cause.** Screening and recognition affect who gets a diagnosis. These answers can't separate that from a change in autism itself, and they measure no exposure, no policy and no government.
+- **Not new cases.** The year is the year of the survey, not of the diagnosis.
+- **No medical records.** These are the answers as parents and caregivers gave them.
+- **It didn't rise every year.** 2018 (2.88%) was below 2017 (3.27%), 2020 (2.94%) below 2019 (3.09%). 2017 has the smallest sample and the largest sampling error, 0.33 points.
+- **The last step is uncertain.** 2024 to 2025 is +0.58 points, with a 95 percent range of -0.10 to +1.27. From 2016 to 2025 it is +2.68 (+2.04 to +3.31), or 1.98 times (1.70 to 2.32). These ranges cover sampling error only.
+- **Girls with a yes are few.** 236 girls in the 2016 sample, 621 in 2025. Their rise is 2.9 times with a 95 percent range of 2.1 to 4.0; for boys it is 1.7 times (1.5 to 2.1). In points boys gained more: 3.1 against 2.2.
+- **Many homes don't answer.** The weighted overall response rate of 2025 was 34.7%. The bureau's analysis "did not find strong or consistent evidence of nonresponse bias." Homes that stay out can still differ.
+- **Missing answers.** 251 of the children aged 3 to 17 in 2016 and 188 in 2025 have no answer and are left out. Even if all of them were yes in 2016 and no in 2025, it would be 3.45% against 5.37%.
+- **Ages.** With the ages of 2016, 2025 would be 5.43%.
+- **Who is in it.** Children living in homes, one drawn from each household. Children in institutions are not in it. Children under 3 are left out here; with all ages the shares are lower. It is a share of children, not of parents.
+- **Same question, new weights.** The question has the same words on the forms of every year from 2016 to 2025. The bureau gave the files of 2016 to 2021 new weights later, so that the years can be compared. Those new files are used here. The older ones should not be mixed with them.
+- **Nothing before 2016.** The survey was rebuilt that year, and the bureau says the years before should not be compared with it.
+- **The time of year.** The 2025 survey ran from June 2025 to March 2026.

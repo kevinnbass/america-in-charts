@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Burglaries known to police, not all burglaries.** What nobody reported is not in the line, in 1993 or in 2025. If people report more or less often than they used to, the line moves with that.
+- **They are estimates.** Not every agency reports, and not every agency reports all twelve months. The missing part is worked out from agencies that are alike.
+- **The ranges are not equally wide.** In most years before 2021 they are narrow. In 1995 to 1998 they are wide: 860.2 to 978.8 for 1997.
+- **A new reporting system since 2021.** In it police send in each incident with all its offenses. For the long line the reports are converted to the older form by a rule that ranks the offenses of an incident. The bureau makes this line to show trends that begin before 2021. The table doesn't say how much of a small step around 2021 comes from the change.
+- **2022 is not a proven rise.** The ranges are 271.3 to 282.1 for 2021 and 276.3 to 293.8 for 2022. They overlap.
+- **Homes and businesses together.** The rate doesn't say how many homes were entered, and it isn't the chance that a given person or home is hit.
+- **Offenses, not victims.** One incident can have several offenses and several victims.
+- **Three measures, three numbers.** The long line has 202.6 for 2025, the count by incident 197.6, both per 100,000 residents. The household survey has 7.6 per 1,000 households. They count different things and can't be joined into one line. The survey was redesigned; its 2024 and 2025 numbers both come from the new version, and 2025 is preliminary, with weights adjusted for interviews missing in October and November.
+- **Burglary only.** Other thefts are not in it. Motor vehicle theft went the other way for some years: from 219.4 per 100,000 in 2019 to 323.4 in 2023, then fell to 202.5 in 2025.
+- **The whole country.** A city or a state can have gone another way.
+- **The table starts in 1993.** It says nothing about the years before.
+- **No cause.** Nothing here measures why the rate fell, and no party or government gets credit or blame from it.
+- **The workbook has no day of release on it.** The file was last changed on October 28, 2026.

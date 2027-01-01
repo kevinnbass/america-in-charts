@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Who is foreign-born.** Today: everybody who was not a U.S. citizen at birth. People born in Puerto Rico or the U.S. island areas, or abroad to at least one American parent, count as native. Naturalized citizens stay foreign-born: 673,281 of Georgia's 1,326,029 in 2025 (50.8%). The other 652,748 are not citizens. The tables don't say who among them is here legally.
+- **Not new arrivals.** The share counts everyone who lives in the state, whenever they came. It says nothing about border crossings or about how many came in a year.
+- **The definition was different in 1850.** People born abroad to American parents have counted as native since the census of 1890, and not every census taker followed that rule at first. In 1850 people whose place of birth was not reported counted as native.
+- **People held in slavery.** The totals for 1850 and 1860 include them: 381,682 of 906,185 in 1850, 462,198 of 1,057,286 in 1860. Against free people only, the foreign-born of those years are 1.2% and 2.0%, if none of them was held in slavery. The 0.7% for 1850 is a share of everybody. From 1870 to 1970 eleven censuses in a row are under 1%.
+- **The two 0.7% are rounded.** 0.716% in 1850, 0.719% in 1970. In between the share was 1.1% in 1860 and 0.4% in 1940, so it did not stand still.
+- **Census and survey.** To 1940 the numbers count every resident, from 1950 to 2000 they come from a sample of the census. From 2005 on they come from a yearly survey, the American Community Survey. The line on the card is broken between the two.
+- **2005** leaves out people in dormitories, prisons, nursing homes and other group quarters. They came into the survey in 2006. So 2005 is a hollow dot apart from the line.
+- **2020** is missing. The bureau put out only experimental numbers for that year and advises against comparing them with the others.
+- **The margin.** In 2025 the foreign-born count is 1,326,029, give or take 31,010; in 2024 it was 1,333,177, give or take 25,980. The step down of 7,148 is smaller than either, so it shows no proven fall.
+- **Where you start matters.** Up to 2025 the share rose by 11.0 points from 1970 and by 4.7 points from 2000.
+- **Adults and children.** Among adults it was 14.1% in 2025 (12.4% in 2018), among children under 18 it was 3.3% (2.7% in 2018).
+- **Against the country.** The national share was 4.7% in 1970 and 14.7% in 2025. Georgia was under it in both years.
+- **Cause.** No table here says why the share rose, and nothing here ties it to a president, a party or a law.

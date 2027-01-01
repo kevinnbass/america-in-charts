@@ -1,0 +1,5 @@
+file_here	address	opened	sha256_of_the_official_file	what
+census_square_feet_new_single_family_houses.xls	https://www.census.gov/construction/chars/xls/squarefeet_cust.xls	2026-12-31	81c9156cde3dcfc43e5cc97c827fd83c1f076d5fc621feb6f50ba955c44e5735	the official workbook, unchanged: new single-family houses finished each year by size; sheets SFForSaleSqFt (built for sale), SFTotalSqFt (all), SFOwnerSqFt (owner-built), SFForSaleMedAvgSqFt (median)
+(no file)	https://www.census.gov/construction/chars/current.html	2026-12-31	c7e66863f9ecf0ee4ba1a1844f23e411edc1c615b13cca7369e028d1c284279f	the numbers for 2025 were published on July 1, 2026
+(no file)	https://www.census.gov/construction/soc/definitions.html	2026-12-31	709067602c4d64aeb0da5bf522ccde6c4405a2e76b9017137cabca103a3f467c	what built for sale, finished, single-family and square feet of floor area mean
+(no file)	https://www.census.gov/construction/soc/methodology.html	2026-12-31	8b02a70b271d2231be0c736cd92ee2e6736c98e1b0cc7a620e05a459069660b5	the new sample of permit offices of January 2005, and sampling error

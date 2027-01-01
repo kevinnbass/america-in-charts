@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **New houses only.** Each year counts the private single-family houses finished in that year. Nothing here says what share of all American homes, households, buyers or sales is in an association.
+- **What counts as a single-family house.** Detached houses, and attached ones such as townhouses if they meet the bureau's rules. Apartments and manufactured (mobile) homes are not in it. Houses built for rent are in the total, but the table doesn't show them on their own.
+- **It is a sample.** The bureau lists a standard error of 3 points for the national share, 4 for houses built for sale, 4 for those built by a contractor on the owner's land and 2 for those built by the owner. It gives no standard error for a change between two years. So neither the rise of 18 points nor the step from 67% in 2024 to 64% in 2025 is tested here; that last step is no larger than the 3 points and doesn't prove a turn.
+- **The two small groups.** 20% to 24% and 12% to 14% are changes no larger than their standard errors.
+- **Missing answers.** Where a house has no answer to a question, the bureau spreads it in proportion to the houses that have one.
+- **The question.** The form of April 7, 2021 asks: "Will this house be part of a community or homeowner's association?" Yes or no. The table shows all years as one series and marks no break. It doesn't say whether the question had the same words in 2009.
+- **The first year.** The table starts with 2009, when few houses were built: 520,000, against 1,005,000 in 2025. Counted from 2010, the rise is 14 points instead of 18; counted from 2019, it is 2.
+- **Numbers of houses.** They nearly doubled overall, so both groups grew: in an association from about 241,000 to about 644,000, outside from about 279,000 to about 361,000.
+- **The mix.** "About 58%" is arithmetic with rounded numbers, not a number of the bureau. It holds the weights of four groups at 2009: built for sale, by a contractor, by the owner, and the rest. It doesn't account for region, size or kind of development.
+- **Regions.** The regional shares rest on smaller samples, with standard errors of 7 points in the Northeast and the Midwest, 4 in the South and 6 in the West. There are no states or cities in this table.
+- **Yes or no, no more.** The table says nothing about fees, about how strictly rules are enforced, about what buyers want or about prices.
+- **Why it rose** is not measured here.

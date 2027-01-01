@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Women now first marry at 28.6. In 1890 it was 22.
+
+![Women's estimated median age at first marriage: 22 in 1890, 20.1 in 1956, 28.6 in 2026](figures/womens_age_at_first_marriage_22_in_1890_28_6_in_2026/CARD.png)
+
+Women's estimated median age at first marriage in the United States rose from 22.0 years in 1890 to 28.6 in 2026. What speaks against a big reading: it first fell to 20.1 in 1956 and was back at 22.0 in 1980, it has hardly changed since 2021 (28.6 then, too), the numbers come from the census up to 1940 and from a yearly survey since 1947, and men marry later as well (26.1 and 30.5).
+
+Folder: [figures/womens_age_at_first_marriage_22_in_1890_28_6_in_2026/](figures/womens_age_at_first_marriage_22_in_1890_28_6_in_2026/) · [LIMITS](figures/womens_age_at_first_marriage_22_in_1890_28_6_in_2026/LIMITS.md)
+
 #### They came to Israel young and almost caught up in children
 
 ![Children per woman by age on arrival: about 1.5 against 2.6 for women who came at about 38, about 2.2 against 2.4 for women who came at about 18](figures/they_came_to_israel_young_and_almost_caught_up_in_children/CARD.png)
@@ -458,6 +466,38 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### HOAs cover 64% of new houses, up from 46% in 2009
+
+![Share of newly finished single-family houses in a homeowners association, every year: 46% in 2009, 67% in 2021 and 2024, 64% in 2025](figures/new_houses_in_an_hoa_46_percent_in_2009_64_percent_in_2025/CARD.png)
+
+Of the single-family houses finished in the United States in 2009, 46% were in a homeowners association; of those finished in 2025, 64% were. What speaks against a big reading: the share was already 64% in 2018 and higher in 2021 and 2024 (67%), part of the rise comes from more houses being built for sale, new houses outside an association grew in number too (279,000 to 361,000), and it counts new houses only, not all homes.
+
+Folder: [figures/new_houses_in_an_hoa_46_percent_in_2009_64_percent_in_2025/](figures/new_houses_in_an_hoa_46_percent_in_2009_64_percent_in_2025/) · [LIMITS](figures/new_houses_in_an_hoa_46_percent_in_2009_64_percent_in_2025/LIMITS.md)
+
+#### Free or reduced-cost school meals in better-off families: 6% in 2016, 18% in 2025
+
+![Share of children aged 6 to 17 in families at four times the poverty line or more whose family got free or reduced-cost school meals: 6% in 2016, 22% in 2022, 18% in 2025](figures/school_meals_better_off_families_6_percent_in_2016_18_percent_in_2025/CARD.png)
+
+Among American children aged 6 to 17 in families with at least four times the poverty-line income, 6.1% in 2016 and 18.2% in 2025 had a family that got free or reduced-cost school meals in the past 12 months. What speaks against a big reading: the share is down from 22.2% in 2022, it is 71.7% below the poverty line, and some schools serve all students free whatever the income, so a yes breaks no rule.
+
+Folder: [figures/school_meals_better_off_families_6_percent_in_2016_18_percent_in_2025/](figures/school_meals_better_off_families_6_percent_in_2016_18_percent_in_2025/) · [LIMITS](figures/school_meals_better_off_families_6_percent_in_2016_18_percent_in_2025/LIMITS.md)
+
+#### Small houses built for sale got rare: 14% in 1999, 5% in 2025
+
+![Share of new single-family houses built for sale with less than 1,400 square feet, every year from 1999 to 2025: 14% in 1999, 5% in 2025](figures/new_houses_for_sale_under_1400_square_feet_14_percent_in_1999_5_percent_in_2025/CARD.png)
+
+In 1999, 14% of new single-family houses built for sale in the United States measured under 1,400 square feet; in 2025, 5% did. What speaks against a big reading: counting also houses built for rent or for owners on their own land, the share went only from 15% to 11%, and since 2019 the share among houses built for sale has gone up, from 4% to 5%.
+
+Folder: [figures/new_houses_for_sale_under_1400_square_feet_14_percent_in_1999_5_percent_in_2025/](figures/new_houses_for_sale_under_1400_square_feet_14_percent_in_1999_5_percent_in_2025/) · [LIMITS](figures/new_houses_for_sale_under_1400_square_feet_14_percent_in_1999_5_percent_in_2025/LIMITS.md)
+
+#### Nearly half of America's poor now live below half the poverty line
+
+![Share of people in official U.S. poverty with cash income before tax below half the poverty line, every year: 29.9 percent in 1975, 48.0 percent in 2025](figures/poor_americans_below_half_the_poverty_line_29_9_percent_in_1975_48_0_percent_in_2025/CARD.png)
+
+Among Americans in poverty, 29.9% lived below half the poverty line in 1975 and 48.0% in 2025. What speaks against a big reading: this is cash income before tax, without food stamps, housing aid and tax credits; among everyone in the country the share below half the line was 3.7% in 1975 and 4.9% in 2025, down from 6.7% in 2010; and the highest year was 2020, not 2025.
+
+Folder: [figures/poor_americans_below_half_the_poverty_line_29_9_percent_in_1975_48_0_percent_in_2025/](figures/poor_americans_below_half_the_poverty_line_29_9_percent_in_1975_48_0_percent_in_2025/) · [LIMITS](figures/poor_americans_below_half_the_poverty_line_29_9_percent_in_1975_48_0_percent_in_2025/LIMITS.md)
+
 #### 30% of working men were in manufacturing. In 2025: 13%.
 
 ![Share of men with a job who work in manufacturing, 1940 to 2025: 24% in 1940, 30% in 1970, 13% in 2025](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/CARD.png)
@@ -700,6 +740,38 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Public schools using security cameras: 19% in 1999–2000, 93% in 2021–22
+
+![Share of U.S. public schools that said they used security cameras, ten surveys: 19% in 1999–2000, 61% in 2009–10, 93% in 2021–22](figures/public_schools_using_security_cameras_19_percent_in_1999_2000_93_percent_in_2021_22/CARD.png)
+
+The share of American public schools that said they used security cameras to monitor the school went from 19% in 1999–2000 to 93% in 2021–22. What speaks against a big reading: one camera is enough for a yes, the survey doesn't ask where cameras hang or whether anybody watches, 61% of schools already used them in 2009–10, and 60% of the sampled schools took part in 2021–22.
+
+Folder: [figures/public_schools_using_security_cameras_19_percent_in_1999_2000_93_percent_in_2021_22/](figures/public_schools_using_security_cameras_19_percent_in_1999_2000_93_percent_in_2021_22/) · [LIMITS](figures/public_schools_using_security_cameras_19_percent_in_1999_2000_93_percent_in_2021_22/LIMITS.md)
+
+#### A month without missing school at 13: 53% in 2004, 42% in 2025
+
+![Share of students aged 13 who said they missed no school day in the last month: 53% in 2004, 56% in 2008, 54% in 2012, 49% in 2020, 38% in 2023, 42% in 2025](figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/CARD.png)
+
+At age 13, 53% of American students said they had missed no day of school in the last month in 2004, 42% in the 2025 survey. What speaks against a big reading: the share rose from 38% in 2023, and it is the students' own answer about one month, with no reason given, not a school's attendance record.
+
+Folder: [figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/](figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/) · [LIMITS](figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/LIMITS.md)
+
+#### High school math GPA rose from 2.33 to 2.77
+
+![Average math GPA of US high school graduates: 2.33 in 1990, 2.59 in 2000, 2.65 in 2009, 2.77 in 2019](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/CARD.png)
+
+High school graduates’ average math GPA rose from 2.33 in 1990 to 2.77 in 2019. What speaks against a big reading: the graduates of 2019 also took more math (4.2 credits against 3.2) and more of them had Algebra II (85% against 56%), and the study doesn't measure how strictly teachers grade.
+
+Folder: [figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/) · [LIMITS](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/LIMITS.md)
+
+#### Teachers per district official: 51 in 2000, 36 in 2022
+
+![Teachers per school district official or administrator in U.S. public schools, every fall from 2000 to 2022: 51 in 2000, 59 in 2006, 36 in 2022](figures/teachers_per_district_official_51_in_2000_36_in_2022/CARD.png)
+
+American public schools had 51 teachers for each school district official or administrator in fall 2000 and 36 in fall 2022, both counted in full-time equivalents. What speaks against a big reading: fall 1980 had about 38, though only roughly comparable, the number rose in seven of the years between and was highest in 2006, teachers themselves grew by 10%, and the counts of some states are estimated from 2020 on.
+
+Folder: [figures/teachers_per_district_official_51_in_2000_36_in_2022/](figures/teachers_per_district_official_51_in_2000_36_in_2022/) · [LIMITS](figures/teachers_per_district_official_51_in_2000_36_in_2022/LIMITS.md)
+
 #### Girls got their teams, and boys kept theirs
 
 ![Boys' places on high school teams, 1971-72 to 2025-26: 3.7 million, then 4.8 million](figures/boys_places_on_high_school_teams_3_7_million_in_1971_4_8_million_in_2025/CARD.png)
@@ -789,6 +861,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### Burglary in America is down 81% since 1993
+
+![Burglaries known to police per 100,000 U.S. residents, every year from 1993 to 2025: 1,093 in 1993, 203 in 2025](figures/us_burglaries_per_100000_residents_1093_in_1993_203_in_2025/CARD.png)
+
+Burglaries known to police in the United States fell from 1,093 per 100,000 residents in 1993 to 203 in 2025. What speaks against a big reading: burglaries that nobody reported are not in it, the reporting system changed in 2021, and most of the fall is older, with the rate already 69% below 1993 by 2019.
+
+Folder: [figures/us_burglaries_per_100000_residents_1093_in_1993_203_in_2025/](figures/us_burglaries_per_100000_residents_1093_in_1993_203_in_2025/) · [LIMITS](figures/us_burglaries_per_100000_residents_1093_in_1993_203_in_2025/LIMITS.md)
 
 #### Most of New York's City Council wants its gang database destroyed
 
@@ -905,6 +985,22 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Georgia: 0.7% foreign-born in 1850, 0.7% in 1970, 11.7% in 2025
+
+![Foreign-born share of everyone in Georgia, 1850 to 2025: 0.7% in 1850, 0.7% in 1970, 7.1% in 2000, 11.7% in 2025](figures/georgia_foreign_born_0_7_percent_in_1850_and_1970_11_7_percent_in_2025/CARD.png)
+
+Georgia's foreign-born share was 0.7% in 1850 and 0.7% in 1970, and an estimated 11.7% in 2025. What speaks against a big reading: Georgia is still under the national 14.7%, the 1850 total counts people held in slavery (among free people it was 1.2%), and the share was already 7.1% in 2000.
+
+Folder: [figures/georgia_foreign_born_0_7_percent_in_1850_and_1970_11_7_percent_in_2025/](figures/georgia_foreign_born_0_7_percent_in_1850_and_1970_11_7_percent_in_2025/) · [LIMITS](figures/georgia_foreign_born_0_7_percent_in_1850_and_1970_11_7_percent_in_2025/LIMITS.md)
+
+#### Pending immigration court cases: 187,357 in 2008, 2,479,600 in 2023
+
+![Pending cases in U.S. immigration courts at the end of every fiscal year from 2008 to 2023: 187,357 in 2008, 2,479,600 in 2023](figures/pending_immigration_court_cases_187357_in_2008_2479600_in_2023/CARD.png)
+
+Pending cases in U.S. immigration courts rose from 187,357 at the end of fiscal year 2008 to 2,479,600 at the end of fiscal year 2023, up in every year between. What speaks against a big reading: the official table ends in 2023, and another count, by TRAC, had 2,979,301 pending in October 2026 with more cases completed than received that month; these are cases, not people, and the country grew by 10.7% in the same years.
+
+Folder: [figures/pending_immigration_court_cases_187357_in_2008_2479600_in_2023/](figures/pending_immigration_court_cases_187357_in_2008_2479600_in_2023/) · [LIMITS](figures/pending_immigration_court_cases_187357_in_2008_2479600_in_2023/LIMITS.md)
 
 #### At least eight senators at the FTX hearing had gotten Bankman-Fried's money, and one told the room
 
@@ -1109,6 +1205,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Kids' reported autism diagnoses nearly doubled: 2.7% in 2016, 5.4% in 2025
+
+![Share of children aged 3 to 17 with a reported autism diagnosis, every year from 2016 to 2025: 2.7% in 2016, 5.4% in 2025](figures/kids_reported_autism_diagnoses_2_7_percent_in_2016_5_4_percent_in_2025/CARD.png)
+
+The share of American children aged 3 to 17 whose parent or other caregiver says a doctor or other health care provider ever told them the child has autism went from 2.7% in 2016 to 5.4% in 2025. What speaks against a big reading: these are caregivers' answers in a sample survey, not medical records, they can't tell more autism from more screening and recognition, 2018 and 2020 were lower than the year before, and only 34.7% answered in 2025 (weighted response rate).
+
+Folder: [figures/kids_reported_autism_diagnoses_2_7_percent_in_2016_5_4_percent_in_2025/](figures/kids_reported_autism_diagnoses_2_7_percent_in_2016_5_4_percent_in_2025/) · [LIMITS](figures/kids_reported_autism_diagnoses_2_7_percent_in_2016_5_4_percent_in_2025/LIMITS.md)
 
 #### In 20 years Washington made 196 findings of misconduct in health research and closed 389 more cases without one
 

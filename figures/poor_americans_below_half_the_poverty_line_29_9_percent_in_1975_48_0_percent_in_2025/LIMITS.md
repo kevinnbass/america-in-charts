@@ -1,0 +1,23 @@
+# What these numbers can't carry
+- **Not all Americans.** 48.0% is a share of the people in official poverty. Of everyone in the country, 4.9% had income below half the poverty line in 2025.
+- **Not the same people.** Each year is a new picture. Nothing here follows a family from one year to the next.
+- **Not every year up.** The share fell in 22 of 50 years: 1976, 1984, 1985, 1987, 1989, 1993 to 1995, 1998, 1999, 2002, 2004, 2006, 2007, 2011 to 2013, 2018, 2019 and 2021 to 2023.
+- **Not the highest year.** 2020 was 48.04%, 2025 was 47.96%. Such a small distance means nothing in a survey.
+- **Cash income only.** Official poverty counts money income before tax: earnings, unemployment pay, Social Security, Supplemental Security Income, public assistance, pensions, interest, child support and some more. It leaves out food stamps, housing aid, health benefits, tax credits and capital gains. So it does not show all that people have to live on.
+- **The supplemental measure is another measure.** It counts some of that aid and tax credits, takes off taxes and expenses, sets other lines and groups people who share a home differently. The 32% is 4.2 divided by 13.1, two rounded numbers, so it is approximate. The series begins in 2009 and can't show 1975.
+- **No cause.** The tables do not say why the share rose. It rose over time under presidents of both parties.
+- **Income is misreported.** The bureau writes that many people misreport or do not report all types of income. In 2026 the weighted response rate was 61.3%. The bureau gives no number for how far this moves the share, or in which direction.
+- **Who is missing.** People in prisons, nursing homes and other institutions, homeless people outside shelters, and children under 15 who live without relatives. Noncitizens are in it.
+- **It is a sample.** For 2025 the bureau gives 16.55 million people below half the line, plus or minus 593,000 (90 percent margin of error). It gives no margin for the share of the poor, and none was calculated here.
+- **Changes the bureau notes.**
+  - 1979: more questions on sources of income.
+  - 1981: three technical changes to the definition of poverty.
+  - 1993: interviews by computer instead of paper; higher limits for the amounts that can be recorded.
+  - 2013: new income questions. Old questions 43.84%, new ones 43.85%.
+  - 2017: new processing of the answers. Old 46.70%, new 46.01%.
+  - New census counts and samples came in several other years.
+- **Older people.** Poor people aged 65 and over are less often below half the line, and they are a larger part of the poor now: 12.8% in 1975, 18.5% in 2025. With the part of 1975, the share in 2025 would be about 48.5%. This holds only that one thing constant.
+- **Rounded inputs.** From 1980 on the tables give most large counts to four digits. The shares here come from those counts, not from the rounded percentages.
+- **Table 5 has 1985 and 1986 the other way round.** It prints a poverty rate of 13.6% for 1985 and 14.0% for 1986. The counts in Tables 3 and 6 give 14.0% and 13.6%. The poverty rates on this page are divided from the counts. The share below half the line does not use Table 5.
+- **2024 is the revised number.** The bureau counted 2024 again with newer population figures. The old version is not in the table.
+- **Income year.** Every year is the year of the income. The people were asked in the spring after it.

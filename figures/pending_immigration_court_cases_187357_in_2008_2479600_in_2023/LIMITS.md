@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Nothing after September 30, 2023.** The Bureau's report came out on September 17, 2026, but it rests on an extract of the courts' case system made on May 8, 2024 and ends with fiscal year 2023. "The highest ever" or "still rising" can't be taken from it.
+- **A later count by somebody else.** TRAC had 2,979,301 pending cases at the end of October 2026, with 45,888 new and 97,874 completed cases in that month. That is one month, from another publisher with its own count. It's no continuation of the Bureau's line.
+- **Nothing before 2008.** The table starts there.
+- **Cases, not people.** "Each case is counted separately, so individuals with more than one case over time are counted more than once" (note under figure 1 of the report).
+- **All case types.** 187,357 and 2,479,600 hold first and later Notice to Appear cases and "other case types": notices of referral, review cases and others. With Notice to Appear cases alone it is 186,104 and 2,459,798, the numbers in the report's figure 1.
+- **In minus out isn't the change.** In 2023 the courts received 715,664 more cases than they completed, but the number of pending cases rose by 678,653. The table doesn't explain the difference of 37,011. There is one in every year, from 3,727 in 2020 to 53,639 in 2016 (`tables/2_received_and_completed_every_year.tsv`). So pending cases can't be worked out from the other two columns.
+- **Received and completed went up and down.** Fewer cases were received in 2013 (220,974) than in 2008, and fewer were completed in 2021 (126,897) than in any other year of the table. Only the pending cases rose in every year.
+- **Judges.** A judge counts when they completed at least five cases in the year. The table of judges starts in 2018 and holds Notice to Appear cases only, so its numbers per judge don't apply to all case types.
+- **Days to completion** are for first Notice to Appear cases of people who weren't detained, and only for cases that were completed in that year. They don't say how long a case that is still open will take. Detained people's cases were much faster: a median of 46 days in 2023.
+- **Residents.** The number per million sets the cases of September 30 against the residents of July of the same year. It measures the work of the courts against the size of the country. It isn't a share of residents who have a case.
+- **No cause.** The tables don't say what part laws, arrivals, arrests, judges or closings had.
