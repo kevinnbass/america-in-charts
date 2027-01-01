@@ -21,7 +21,7 @@ Every year: `tables/1_gallup_ages_18_29_1999_2023.tsv`. Women passed one third i
 
 ## Not college, and not just a word
 - Gallup compared 2008-2016 with 2017-2024. Liberals grew by 8 points among young women with college and by 9 among those without.
-- Gallup compared answers on 54 questions about issues. Young women stood closer to liberals aged 30 and older than to conservatives on 63% of them in 2001-2007 and on 87% in 2017-2024. For young men it was 47% and 50%, with 57% in between.
+- Gallup compared answers on 54 questions about issues. Young women stood closer to liberals aged 30 and older than to conservatives on 63% of the 49 used for 2001-2007 and on 87% in 2017-2024. For young men it was 47% and 50%, with 57% in between.
 
 ## What speaks against a big reading
 **The General Social Survey sees young men turn right after 2018.** It asks another question, on a scale of seven points, and has far fewer young people.

@@ -8,7 +8,7 @@
 
 **That a giver asked for anything** beyond the line on its return.
 
-**Gifts that aren't in electronic returns.** Paper returns are missing, above all in the early years. The set begins with the tax year 2014, and 2025 isn't complete. The first of the 25 gifts is from 2016.
+**Gifts that aren't in electronic returns.** Paper returns are missing, above all in the early years. The set begins with the tax year 2014, and 2025 isn't complete. The first of the 25 gifts is from 2016. Two electronic returns for 2015 with the same words are not in the set: [the Streisand Foundation's](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201643149349101459_public.xml), $12,000 to Media Matters, and [another foundation's](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201603209349103540_public.xml), $50,000. So the count and the sums are for 2016 to 2025.
 
 **That 24.9 million is a number of different gifts.** It is the number of lines. Corrected returns and gifts approved for later are in it. None of the 25 is of that kind.
 

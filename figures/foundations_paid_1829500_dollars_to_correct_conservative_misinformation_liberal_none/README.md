@@ -14,7 +14,7 @@
 
 [That card in words](ALT__v3.txt) · [the ten years as a table, with every IRS file](tables/media_matters_ten_years.tsv). These are all donations that Media Matters reported for 2016 to 2025, $169,322,072, from any giver and for any purpose. The $1,829,500 below is another measure: only the gifts of foundations that wrote "conservative misinformation" beside them. Draw it again: `python3 -IB build/card_v3/draw.py OUT.png`.
 
-Foundations paid Media Matters $1,829,500 in 25 gifts and wrote "conservative misinformation" on their tax returns, in the line for what the money was for. "Liberal misinformation" stands on none of the 24,931,515 gift lines in the electronic returns. Five of the 25 gifts, $55,500, are from Barbra Streisand's foundation:
+From 2016 to 2025 foundations paid Media Matters $1,829,500 in 25 gifts and wrote "conservative misinformation" on their tax returns, in the line for what the money was for. "Liberal misinformation" stands on none of the 24,931,515 gift lines in our set of the electronic returns. Five of the 25 gifts, $55,500, are from Barbra Streisand's foundation:
 
 > TO PROVIDE SUPPORT TO HELP ANALYZE AND CORRECT CONSERVATIVE MISINFORMATION IN THE U.S. MEDIA
 
@@ -78,7 +78,7 @@ Foundations paid Media Matters $1,829,500 in 25 gifts and wrote "conservative mi
 
 | What | Count | Rule |
 | --- | ---: | --- |
-| gift lines in the electronic tax returns | 24,931,515 | every line of gifts in the returns sent to the IRS electronically, tax years 2014 to 2025; corrected returns and gifts approved for later are in it |
+| gift lines in the electronic tax returns | 24,931,515 | every line of gifts in our set of the returns sent to the IRS electronically, tax years 2014 to 2025; corrected returns and gifts approved for later are in it |
 | returns | 1,518,205 | different files with at least one gift |
 | lines with "conservative misinformation" | 26 | the two words side by side in the purpose, any capitals; all were opened in the original returns |
 | of these, gifts to Media Matters | 25 | the receiver is Media Matters; all are gifts paid, none is from a corrected return |
