@@ -13,3 +13,14 @@
 - **What McKinsey did since:** it stopped work on opioid business in 2019, dismissed two senior partners and agreed to new rules on records and clients (Justice Department release).
 - **It is not new.** The staff of a House committee wrote about the overdose rebates and about McKinsey's work for the FDA in April 2022 (`sources.tsv`).
 - **The title and the verdict of the post are opinion.** The documents are about one firm and one client, not about all consultants.
+
+## The short post
+
+- **"In American health care, even your overdose has a price" is opinion.** The paper under it is about one proposal, by one consulting firm, for one drug maker, in 2017. It doesn't show that overdoses have a price across American health care, or that one is paid today.
+- **"Price" is our word.** The statement says "rebate" and "penalty". The $7,000 is no measure of what a life is worth. Nor is it the cost of treatment: McKinsey itself put the "excess medical costs" of one event at about $14,000, twice as much (paragraph 181).
+- **"Pays" is what the plan says.** Purdue did not implement it, so no insurer got the $7,000.
+- **"Per overdose" is shorter than the paper.** The $7,000 was for each "event", an OxyContin-related overdose or an OxyContin-related opioid use disorder (paragraph 181). It was not for overdoses on other drugs.
+- **Keeping the pill covered was not the only purpose in the paper.** McKinsey also told Purdue that the rebates would help "address the opioid crisis" (paragraph 179).
+- **The rebate was one of several options.** Another was a contract based on lower daily doses of opioids (paragraph 178).
+- **"Not you" is a reading.** It rests on the payee that paragraph 179 names, "insurance company payors". The statement doesn't discuss whether patients should be paid, or what insurers would have done with the money.
+- **The slides themselves are not on this page.** It quotes what the signed statement says about them.

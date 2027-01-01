@@ -1,6 +1,8 @@
 # Boys won 72% of the top scholarships. New York changed the rules.
 
-**In 1987 New York State gave its top scholarship by one test, the SAT. Boys were 47% of the students who competed and won 72% of the scholarships. For 1988 the state counted grades for half, and its education department told high school principals why: "to provide for a better balance of male and female winners". Boys still won 62%. In October 1996, when women were 56% of America's college students, the test for the National Merit Scholarships was changed as well, "to help girls catch up".**
+**In 1987 New York State gave its top scholarship by one test, the SAT. Boys were 47% of the students who competed and won 72% of the scholarships. For 1988 the state counted grades for half, and its education department told high school principals why: "to provide for a better balance of male and female winners". Boys still won 62%. In October 1996, when women were 56% of America's college students and boys led on the test for the National Merit Scholarships, the College Board agreed to change that test as well, "to help girls catch up".**
+
+The 1996 test alone, with the paper for each sentence: [The claim about 1996, sentence by sentence](#the-claim-about-1996-sentence-by-sentence).
 
 ![Boys' share in New York: 47% of the students who competed in 1987, 72% of the top scholarships by the SAT alone in 1987, 62% with grades counted too in 1988. Below it the words of the state education department: to provide for a better balance of male and female winners](CARD.png)
 
@@ -41,6 +43,51 @@ The American Civil Liberties Union had filed the complaint for FairTest, a group
 > "We're trying to do everything we can to help girls catch up, and introducing the writing test should be helpful, as well as sending a message that writing is important," he said.
 
 That fall, 8,014,695 of 14,367,520 college students were women, 55.8%.
+
+## The claim about 1996, sentence by sentence
+
+> Boys are not supposed to win.
+>
+> In 1996 boys led on the National Merit scholarship test.
+>
+> Women were already 56% of college students.
+>
+> The College Board changed the test "to help girls catch up."
+>
+> Washington settled a complaint about the test without ruling that it was unfair.
+
+**1. "Boys are not supposed to win."** This is opinion, the author's reading of the four facts below it. It isn't a quotation, and no paper here says it.
+
+**2. "In 1996 boys led on the National Merit scholarship test."** Fact. The test is the PSAT, in full the Preliminary SAT/National Merit Scholarship Qualifying Test.
+
+- [The New York Times, October 2, 1996, page B8](https://chance.dartmouth.edu/course/Syllabi/96Dartmouth/girls.html), paragraph 20: "The top 15,000 scorers, 60 percent of whom are boys, automatically become National Merit semifinalists."
+- [Education Week, October 9, 1996](https://www.edweek.org/teaching-learning/psat-to-add-writing-test-to-settle-bias-case/1996/10), paragraph 11: "Girls’ scores lag behind those of boys on both the verbal and math sections of the PSAT, as they do on the SAT."
+- The averages in the Times, paragraph 16, are those of "last year", on a scale of 20 to 80:
+
+| Part of the test | Boys | Girls | Boys ahead by |
+|---|---|---|---|
+| Verbal | 48.8 | 48.6 | 0.2 |
+| Math | 50.8 | 47.4 | 3.4 |
+| Scholarship score: verbal twice, math once | 148.4 | 144.6 | 3.8 |
+
+[The same numbers as a table file](tables/4_national_merit_test_averages_1995.tsv). The last row is worked out here from the two above it. The rule for it, "counting the verbal score twice and the math score only once", is in paragraph 17 of the Times.
+
+**3. "Women were already 56% of college students."** Fact, rounded. Fall 1996: 8,014,695 women of 14,367,520 students, 55.8%. [U.S. Department of Education, Digest of Education Statistics 2024, table 303.10](https://nces.ed.gov/programs/digest/d24/tables/dt24_303.10.asp), the row for 1996, columns "Total enrollment", "Female" and "Percent female". The table was prepared in December 2024.
+
+**4. "The College Board changed the test 'to help girls catch up.'"** Fact, with the words of the College Board's own president.
+
+- The words: the Times, paragraph 4. They were said of the scores on this test. The same paragraph goes on: "But this may not be enough. We can't predict the outcomes."
+- The agreement, October 1996: the Times, paragraph 1: "the College Board has agreed to modify its Preliminary Scholastic Assessment Test, the main determinant in awarding the scholarships".
+- The month of the new test: Education Week, paragraph 18: "the College Board must offer the revised PSAT in October 1997 and include on it a multiple-choice test of written English".
+- It was given: [FairTest, "Gender Gap Narrows on Revised PSAT"](https://fairtest.org/article/gender-gap-narrows-revised-psat/), dated June 27, 2007 on the site, third paragraph under the title: "The sole content change on the October 1997 PSAT/NMSQT was the addition of a “Writing Skills” section containing 39 multiple-choice questions."
+
+**5. "Washington settled a complaint about the test without ruling that it was unfair."** Fact. "Washington" is the civil rights office of the U.S. Department of Education. "Unfair" is the plain word here for breaking Title IX, the law against sex discrimination in schools.
+
+- The settlement: Education Week, paragraph 2: "The U.S. Department of Education announced the three-way settlement last week among its office for civil rights; the New York City-based College Board, which co-sponsors the test; and the Educational Testing Service".
+- The complaint: Education Week, paragraph 9: "The settlement attempts to resolve the complaint filed with the OCR in 1994." OCR is that civil rights office.
+- No ruling: the Times, paragraph 15: "The civil rights office did not determine whether any rights violations under Title IX of the Education Amendments of 1972 had occurred." Education Week, paragraph 3: "The civil rights office did not come to a conclusion about wrongdoing."
+
+**What speaks against the claim.** Girls had the better grades. The Times, paragraph 16: "Although girls receive higher grades on average than boys in both high school and college, girls have long earned lower scores on both the standardized tests." That was the point of the complaint. Education Week, paragraph 11: "The complaint asserted that relying solely on PSAT scores to winnow the pool of scholarship candidates denies girls an equal opportunity to receive the college aid." The College Board denied that the test was biased (Education Week, paragraph 3) and said that it had planned the writing part for 1999 in any case (the Times, paragraph 18). Its president gave a second reason for it, too: "sending a message that writing is important".
 
 ## What it means in plain words
 
@@ -168,3 +215,12 @@ Every address, day and checksum: `sources.tsv`. The passages behind this page, w
 ## How to check
 
 `python3 build/count.py --check` counts again from `sources/` and stops on one changed digit. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand: in the ruling, go to the page marks *352, *353 and *355.
+
+For 1996, by hand:
+- **60%, 48.8, 48.6, 50.8 and 47.4:** open the Times copy and search for "15,000" and "48.8". Then 2 × 48.8 + 50.8 = 148.4, 2 × 48.6 + 47.4 = 144.6, and the difference is 3.8.
+- **56%:** open table 303.10, go to 1996 and divide 8,014,695 by 14,367,520.
+- **"to help girls catch up":** search the Times copy for "catch up".
+- **No ruling:** search the Times copy for "did not determine" and Education Week for "wrongdoing".
+- **October 1997:** search Education Week and the FairTest page for "October 1997".
+
+Paragraphs are counted from the first one of each article, without headings. In the Times copy, two paragraphs run together in the fourth; it is counted as one, as it stands there.

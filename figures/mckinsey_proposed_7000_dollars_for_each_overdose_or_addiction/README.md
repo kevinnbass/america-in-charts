@@ -6,6 +6,30 @@
 
 McKinsey also worked for the FDA, which paid it to assess the system that watches the safety of all prescription drugs. In 2014 it had told the FDA: "It is McKinsey's long-standing policy to serve competing clients and clients with potentially conflicting interests". The sentence goes on and says that it does so "without compromising McKinsey's professional responsibility to maintain the confidentiality of client information." The next one promises that consultants who served the FDA would typically stay away from a competitively sensitive project for two years.
 
+## The short post, sentence by sentence
+
+> In American health care, even your overdose has a price.
+>
+> McKinsey's 2017 plan, never carried out, to keep insurers covering OxyContin: its maker pays them $7,000 per overdose.
+>
+> Not you.
+
+Everything in the table is from one paper, the [Agreed Statement of Facts in United States v. McKinsey](https://www.justice.gov/usao-ma/media/1380236/dl) of December 13, 2024. The PDF has 71 pages, and each page has its number at the foot.
+
+| Words of the post | Fact or opinion | What the paper says | Where |
+|---|---|---|---|
+| In American health care, even your overdose has a price. | **Opinion**, a verdict on a whole industry | The fact under it is one proposal by one firm for one drug maker: "a proposed $7,000 rebate per OD/OUD". OD is overdose, OUD is opioid use disorder | page 59, paragraph 181 |
+| McKinsey's 2017 plan | Fact. "Plan" is our word | "In 2017, MCKINSEY proposed several options for innovative contracts". The $7,000 was on a slide of December 2017 | page 57, paragraph 178; pages 58 and 59, paragraph 181 |
+| never carried out | Fact | "Purdue Pharma did not implement MCKINSEY's proposals." | page 59, paragraph 183 |
+| to keep insurers covering OxyContin | Fact | "to show payors that their interests were aligned with Purdue Pharma and that they should therefore keep covering OxyContin." The paper names a second purpose, too: to "align incentives with payors to address the opioid crisis." | page 57, paragraph 177; page 58, paragraph 179 |
+| its maker pays them | Fact about the plan; no such payment was made | "The event-based rebates would have Purdue Pharma pay insurance company payors a penalty (through a specified rebate) in the event of an OxyContin-related overdose." Purdue "manufactured, distributed, and sold" the pill | page 58, paragraph 179; page 2, paragraph 4 |
+| $7,000 per overdose | Fact, and not the whole: the same sum was proposed for each opioid use disorder | "included a proposed $7,000 rebate per OD/OUD" | page 59, paragraph 181 |
+| Not you. | Our reading of who gets the money | The payee that the paper names is "insurance company payors" | page 58, paragraph 179 |
+
+Both sides agreed to the facts: "The parties stipulate and agree the facts set forth in this Statement of Facts are true and correct." (page 68, paragraph 225)
+
+To check it by hand, open the PDF, go to pages 57 to 59 and read paragraphs 177 to 183.
+
 ## The record in order
 
 | When | What | Paragraph |
@@ -49,6 +73,6 @@ It is due with interest in five installments, the last one on December 16, 2028 
 
 ## How to check
 
-`python3 build/count.py --check` adds up the money and tests every number of the tables, the card and this page. Save the documents under the names in `sources.tsv` and run `python3 build/count.py --check --papers FOLDER`: it looks up every quotation on its page. `python3 build/draw.py card.json CARD.png` draws the card (needs Pillow).
+`python3 build/count.py --check` adds up the money and tests every number of the tables, the card and this page. Save the documents under the names in `sources.tsv` and run `python3 build/count.py --check --papers FOLDER`: it looks up every quotation on its page. The first command also tests that every quotation under "The short post, sentence by sentence" stands in `tables/1_what_the_papers_say.tsv`. `python3 build/draw.py card.json CARD.png` draws the card (needs Pillow).
 
 What speaks against a big reading: `LIMITS.md`. All addresses, days and checksums: `sources.tsv`.

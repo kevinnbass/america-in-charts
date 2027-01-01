@@ -19,7 +19,7 @@ def ok(what, got, want=True):
     print('OK ' if got == want else 'BAD', what, '' if got == want else f'{got}, wanted {want}')
     if got != want: bad.append(what)
 T = {r['what']: r for r in tsv('tables/1_what_the_papers_say.tsv')}
-PIN = {'Jobs for Purdue': '75', 'What Purdue paid McKinsey, about': '$93,546,499', 'The promise to the FDA': 'two years', 'The price': '$7,000',
+PIN = {'Jobs for Purdue': '75', 'What Purdue paid McKinsey, about': '$93,546,499', 'The promise to the FDA': 'two years', 'The price': '$7,000', 'The range for one event': '~$6k (cost of OxyContin) to ~$14k (excess medical costs)',
     'The possible cost, seven biggest payer accounts': '$52.8 million to $123 million', 'What the FDA paid for the project': '$5,092,242.46',
     'The settlement': '$650 million', 'The sentence of one former senior partner': 'six months'}
 for k, v in PIN.items():
@@ -35,6 +35,11 @@ for p in card['passage']: ok('card: ' + p['label'], any(flat(p['text'].replace('
 ok('card: the price in the title', '$7,000' in card['title']); ok('card: not done', "Purdue didn't do it." in card['sub'])
 R = flat(read('README.md'))
 for v in ('$7,000', '$52.8 million to $123 million', '$5,092,242.46', '$93,546,499', '$323,020,647.75', '$231,432,853.25', '$650 million', 'did not implement'): ok('README has ' + v, v in R)
+post = R.split('## The short post, sentence by sentence')[1].split('## The record in order')[0]; quotes = re.findall(r'"([^"]+)"', post)
+quotes = [q for q in quotes if q != 'Plan']     # the word of the post itself
+ok('the post: quotations in its table', len(quotes), 10)
+for q in quotes: ok('the post, quoted from table 1: ' + q[:60], q in words.replace('"', ''))
+ok('control: a made-up quotation is not in table 1', 'Purdue Pharma paid $7,000 to each patient' in words.replace('"', ''), False)
 if '--papers' in sys.argv:
     D = sys.argv[sys.argv.index('--papers') + 1]; text = {}
     for s in tsv('sources.tsv'):

@@ -15,6 +15,14 @@
 - **The settlement itself** isn't shown here. Two newspapers tell what was in it, and they agree.
 - **The New York Times article** is used as copied on a Dartmouth course page.
 - **4.5 and 2.7 points** come from the group that complained, which cites the College Board. The averages that The New York Times printed for the year before the settlement give a gap of 3.8 points by the same formula, verbal twice and math once. FairTest's page doesn't name the year of the 4.5, so how much was the new part and how much one year against another stays open.
+- **"In 1996 boys led" rests on what the two newspapers reported in October 1996.** The averages they had were those of the year before, 1995. The averages of the test given in October 1996 aren't on this page.
+- **Boys led by a little in the verbal part and by more in math:** 0.2 and 3.4 points on a scale of 20 to 80. These are averages. Many girls scored higher than many boys.
+- **60% appears twice.** The complaint of 1994 gives it as an estimate. The Times prints it in 1996 as a plain fact, without a source. The spokeswoman's "somewhat more than half" is less exact and may be lower.
+- **Who took the test.** Boys were the smaller group, 44% in the year before by the College Board. The papers don't say why they led.
+- **Agreed in 1996, given in 1997.** The College Board agreed to the change in October 1996. The first test with the writing part was that of October 1997.
+- **"To help girls catch up" is about scores on this test,** not about places in college. It is one half of a sentence. The other half gives a second aim, "sending a message that writing is important", and the next words are "But this may not be enough."
+- **No ruling means neither yes nor no.** The civil rights office didn't say that the test was unfair, and it didn't say that it was fair.
+- **"Boys are not supposed to win" is opinion.** Nobody in these papers says it, and they don't show that anybody wanted boys to lose. The same president said: "But we can't discriminate against men in the process."
 - **The average isn't the top.** The scholarships go to the highest scores. A smaller average gap doesn't say how many more girls won.
 - **The College Board changed the test in a settlement.** It had planned a writing part for 1999, so the settlement decided the date, 1997, and not the whole idea.
 

@@ -21,8 +21,12 @@ def tables():
     c = nums('complaint'); g = nums('gap')
     t = {'1_new_york_scholarships_1987_1988.tsv': [['year', 'decided_by', 'top_scholarship_boys_percent', 'top_scholarship_girls_percent', 'regents_scholarship_boys_percent', 'regents_scholarship_girls_percent']] + [[y, rule[y]] + list(WON[y].values()) for y in sorted(WON)],
          '2_national_merit_test.tsv': [['what', 'number', 'whose_number'], ['boys among those who took the test, percent', c[0], 'the complaint of 1994'], ['boys among the semifinalists and finalists, percent', c[1], 'the complaint of 1994'], ['average gap before the writing part, points', g[0], 'FairTest, on numbers of the College Board'], ['average gap on the first test with it, points', g[1], 'FairTest, on numbers of the College Board'], ['gap smaller by, percent', round(100 * (g[0] - g[1]) / g[0]), 'worked out from the two']],
-         '3_women_among_college_students_1947_2024.tsv': [['year', 'all_students', 'men', 'women', 'women_percent', 'table']] + [[y, a, m, w, f'{100 * w / a:.1f}', t] for y, a, m, w, p, t in COLLEGE]}
+         '3_women_among_college_students_1947_2024.tsv': [['year', 'all_students', 'men', 'women', 'women_percent', 'table']] + [[y, a, m, w, f'{100 * w / a:.1f}', t] for y, a, m, w, p, t in COLLEGE],
+         '4_national_merit_test_averages_1995.tsv': [['part', 'boys', 'girls', 'boys_ahead_by']] + [list(r) for r in averages()]}
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in t.items()}
+def averages():
+    bv, bm, _, _, gv, gm = nums('averages_1995')
+    return [(n, round(b, 1), round(g, 1), round(b - g, 1)) for n, b, g in (('Verbal', bv, gv), ('Math', bm, gm), ('Scholarship score: verbal twice, math once', 2 * bv + bm, 2 * gv + gm))]
 def page_rows(): return [f'| {y} | {a:,} | {m:,} | {w:,} | {100 * w / a:.1f}% |' for y, a, m, w, p, t in COLLEGE]
 def check():
     bad = []
@@ -48,8 +52,12 @@ def check():
     ok('complaint, percent', nums('complaint')[:2], [45, 60])
     ok('gap smaller by, percent', round(100 * (nums('gap')[0] - nums('gap')[1]) / nums('gap')[0]), 40)
     ok('gap from the averages in the newspaper, points', round(gap_before(), 1), 3.8)
-    for n in ('help_girls', 'not_against_men', 'not_made_for_it', 'preliminary', 'not_decided', 'planned', 'state_says'): ok('on the page word for word: ' + n, SAID[n] in page)
+    for n in ('help_girls', 'not_against_men', 'not_made_for_it', 'preliminary', 'not_decided', 'planned', 'state_says', 'boys_top', 'boys_scores', 'agreed', 'when', 'given', 'not_enough', 'settled', 'resolves', 'no_conclusion', 'equal_chance', 'girls_grades'): ok('on the page word for word: ' + n, SAID[n] in page)
     ok('on the page word for word: the letter', 'to provide for a better balance of male and female winners' in page and 'to provide for a better balance of male and female winners' in SAID['letter'])
+    ok('averages on the page', all(f'| {n} | {b} | {g} | {x} |' in lines for n, b, g, x in averages()))
+    ok('boys among the top scorers of the test, percent', nums('boys_top')[-1] if ',' in SAID['boys_top'] else 0, 60)
+    ok('women, fall 1996, on the page', all(f'{w:,} women of {a:,} students, {100 * w / a:.1f}%' in page for y, a, m, w, p, t in COLLEGE if y == 1996))
+    ok('the five sentences of the claim', all(page.count(s) == 2 for s in ('Boys are not supposed to win.', 'In 1996 boys led on the National Merit scholarship test.', 'Women were already 56% of college students.', 'Washington settled a complaint about the test without ruling that it was unfair.')) and '> The College Board changed the test "to help girls catch up."' in page)
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' in sys.argv: sys.exit(check())
