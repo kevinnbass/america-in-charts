@@ -1,7 +1,8 @@
 file	what it is	address	sha256
-congressional_record_19711101_p38639-38641.pdf	the letters of Harvard, Princeton, Dartmouth and Smith	https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt29/pdf/GPO-CRECB-1971-pt29-5.pdf	e1d6b72b5b19d2d91cd191c632495b402d604c94c161e39b5421410bb5212498
+congressional_record_19711101_p38639-38641.pdf	John Erlenborn's plan, and the letters of Harvard, Princeton, Dartmouth and Smith	https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt29/pdf/GPO-CRECB-1971-pt29-5.pdf	e1d6b72b5b19d2d91cd191c632495b402d604c94c161e39b5421410bb5212498
 congressional_record_19711104_p39248-39263.pdf	the debate, Mink's speech and the first vote	https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt30/pdf/GPO-CRECB-1971-pt30-3.pdf	5deea0f7746d922b9dc95966c24b4f3fa4d56d167ba610cda740467551808a4f
 congressional_record_19711104_p39352-39353.pdf	the second vote	https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt30/pdf/GPO-CRECB-1971-pt30-3.pdf	2e2fd66b556af267dae68df98e639dc0867664a746c21d09cabd30e03403b00d
+congressional_record_19720228_p5803-5815.pdf	the Senate debate: Birch Bayh's amendment, its reason and the vote	https://www.govinfo.gov/content/pkg/GPO-CRECB-1972-pt5/pdf/GPO-CRECB-1972-pt5-4.pdf	df6f9f8c9eb3e0dd45ef283ad6bcf41c442b805aa573b64250c20181df8e2efc
 statute86.pdf	Public Law 92-318, section 901(a)(1), June 23, 1972	https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg235.pdf	eb965c0586790e37474f36ba39abec9f450591b69c5a747d2743e8796e47cdf5
 uscode1681.html	20 U.S.C. 1681(a)(1), the law today	https://www.law.cornell.edu/uscode/text/20/1681	00388a8cc1d73356c419385b4749fe9a83c774912a5df9ce8e7a6a26c7b90748
 statute116_1734.pdf	Public Law 107-255, Oct. 29, 2002	https://www.govinfo.gov/content/pkg/STATUTE-116/pdf/STATUTE-116-Pg1734.pdf	505196a94679b60ea7668ec7526a87904c79b8ffbedf639d759463c07adb27ee
@@ -37,7 +38,7 @@ IC2013.zip	U.S. Department of Education, IPEDS, admissions, file of 2013	https:/
 all_colleges_by_kind.tsv	table of this page	tables/all_colleges_by_kind.tsv	47c6a29f9495478b126c17c04e1be8f56286b2e6c223f852de2ae1f531dfbc66
 brown_mit_harvard_2001_to_2023.tsv	table of this page	tables/brown_mit_harvard_2001_to_2023.tsv	81759a123add28f7f93115765b78a7fbf6e473c9a141fe33b962eaef2ca3abd0
 the_46_colleges.tsv	table of this page	tables/the_46_colleges.tsv	3f1dbeb2b162be596bbf5817e06fc79038557b80372e00b749ee5f1582952766
-the_sentences.tsv	table of this page	tables/the_sentences.tsv	3774a2f42568be64cf7299d843ee9857aa6564e47b31fb8a199218dee1e9aa3c
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	34087adf3417a4bcfd659d969d2884a2563d2de35303cd33a44b84fa2ad935ee
 the_votes.tsv	table of this page	tables/the_votes.tsv	da62d3916772afa190141bc6d0d108664d714ada23b405e86ae6f1be28a966bd
 letter_four_times.png	cut out of Harvard's letter, Congressional Record, page 38639	build/crops/letter_four_times.png	5234a1c2cc6a10cee96fce2ce086611e9017cfae341455fd5e685da2fca569ad
 letter_longer_run.png	cut out of Harvard's letter, Congressional Record, page 38639	build/crops/letter_longer_run.png	156f73e3023c44477e41433e825d7f261d107747b0e988454c4324d293abced6

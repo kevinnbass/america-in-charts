@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TITLE = 'Title IX still lets private colleges pick undergraduates by sex'
 FOUR = ('men who applied', 'men admitted', 'women who applied', 'women admitted')
 CODES = ('APPLCNM', 'ADMSSNM', 'APPLCNW', 'ADMSSNW')
-COLUMNS = [('-x', str(x), '-y', '0', '-W', '182', '-H', '800') for x in (32, 207, 383)]
+COLUMNS = [('-x', str(x), '-y', '0', '-W', '182', '-H', '800') for x in (32, 200, 207, 383)]
 IDS = {'Brown': '217156', 'MIT': '166683', 'Harvard': '166027'}
 
 
@@ -89,7 +89,7 @@ def again(papers, S, C, K, Y):
         p = papers/r['saved file']
         if p.name not in text:
             if p.suffix == '.pdf':
-                t = ''.join(subprocess.run(['pdftotext', *o, str(p), '-'], capture_output=True, text=True, check=True).stdout for o in ((), ('-layout',), *COLUMNS))
+                t = ''.join(subprocess.run(['pdftotext', *o, str(p), '-'], capture_output=True, text=True, check=True).stdout for o in ((), ('-layout',), *COLUMNS)).replace('<', ' ')
                 if p.name.startswith('usccr'):
                     t = re.sub(r'(?m)^\s*(\d{1,2}\b|Page \d+|Neal R\. Gross.*|202-234-4433)', ' ', t)
             else:
@@ -107,7 +107,7 @@ def again(papers, S, C, K, Y):
 def check(args):
     S, C, K, Y, V = [draw_card.table(n) for n in ('the_sentences', 'the_46_colleges', 'all_colleges_by_kind', 'brown_mit_harvard_2001_to_2023', 'the_votes')]
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need((len(S), len(C), len(K), len(Y), len(V)) == (35, 46, 3, 69, 2), 'a row is missing')
+    need((len(S), len(C), len(K), len(Y), len(V)) == (45, 46, 3, 69, 2), 'a row is missing')
     for r in C+Y+K:
         m, w = [100*int(r[b])/int(r[a]) for a, b in (FOUR[:2], FOUR[2:])]
         need(abs(m-float(r['men admitted, percent'])) < .051 and abs(w-float(r['women admitted, percent'])) < .051, 'a rate: '+str(list(r.values())[:3]))

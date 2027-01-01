@@ -14,6 +14,8 @@
 
 **Only admissions.** Once a student is in, Title IX covers private colleges that take federal money, too. A public college that has always been for one sex is also left out of the rule on admissions.
 
-**Harvard's letter is one of several.** It opposed this rule in its present form and gave more than one reason.
+**Harvard's letter is one of several.** It opposed this rule in its present form and gave more than one reason. John Erlenborn had announced the House amendment before Harvard wrote. The exception for private colleges alone came in the Senate's version of 1972, which Birch Bayh proposed.
 
 **Stanford's words come from Patsy Mink.** Mink told the House what the letter said.
+
+**Mink's sentence is of 1971.** It is quoted as Mink said it to the House that day. In 1998 Mink stood for affirmative action in admissions. On May 6, 1998, Mink voted against an amendment that would have barred public colleges from preferring anybody in admissions by race or sex. It failed, 171 to 249 ([roll call 133](https://clerk.house.gov/Votes/1998133)).

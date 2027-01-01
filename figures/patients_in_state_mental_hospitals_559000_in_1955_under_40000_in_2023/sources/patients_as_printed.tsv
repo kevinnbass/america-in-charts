@@ -1,0 +1,59 @@
+year	day	patients	printed_as	source	place	use	note
+1950	end of year	513000	thousands	Census	page 84, series B 426	line	
+1950	end of year	512501	persons	Mechanic and Rochefort	Table 1, page 307	compare	
+1950	end of year	512504	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1951	end of year	520000	thousands	Census	page 84, series B 426	line	
+1952	end of year	532000	thousands	Census	page 84, series B 426	line	
+1953	end of year	545000	thousands	Census	page 84, series B 426	line	
+1953	end of year	545045	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1954	end of year	564000	thousands	Census	page 84, series B 426	line	
+1954	end of year	553979	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1955	end of year	559000	thousands	Census	page 84, series B 426	line	
+1955	end of year	558922	persons	Mechanic and Rochefort	Table 1, page 307	compare	
+1955	end of year	558922	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1956	end of year	551000	thousands	Census	page 84, series B 426	line	
+1956	end of year	551390	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1957	end of year	549000	thousands	Census	page 84, series B 426	line	
+1957	end of year	548626	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1958	end of year	545000	thousands	Census	page 84, series B 426	line	
+1959	end of year	542000	thousands	Census	page 84, series B 426	line	
+1960	end of year	536000	thousands	Census	page 84, series B 426	line	
+1960	end of year	535540	persons	Mechanic and Rochefort	Table 1, page 307	compare	
+1960	end of year	535540	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1961	end of year	527000	thousands	Census	page 84, series B 426	line	
+1962	end of year	516000	thousands	Census	page 84, series B 426	line	
+1962	end of year	515540	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1963	end of year	505000	thousands	Census	page 84, series B 426	line	
+1963	1963	504604	persons	NIMH 1976	chapter II	compare	
+1963	1963	504600	about	GAO 1977	page 8	compare	
+1964	end of year	490000	thousands	Census	page 84, series B 426	line	
+1965	end of year	475000	thousands	Census	page 84, series B 426	line	
+1965	end of year	475202	persons	Mechanic and Rochefort	Table 1, page 307	compare	
+1965	end of year	475202	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1966	end of year	452000	thousands	Census	page 84, series B 426	line	
+1967	end of year	426000	thousands	Census	page 84, series B 426	line	
+1968	end of year	399000	thousands	Census	page 84, series B 426	line	
+1969	end of year	370000	thousands	Census	page 84, series B 426	line	
+1969	end of year	369969	persons	NRI 2017	Table 13, page 47	compare	public hospitals without veterans hospitals
+1970	end of year	338000	thousands	Census	page 84, series B 426	line	
+1970	end of year	337619	persons	Mechanic and Rochefort	Table 1, page 307	compare	
+1970	one day	369969	persons	NRI 2017	Table 9, page 28	compare	printed for 1970, the same number that Table 13 prints for 1969
+1972	nine years from 1963	275995	persons	NIMH 1976	chapter II	line	
+1974	June 30	215500	about	GAO 1977	page 8	line	
+1975	end of year	193436	persons	Mechanic and Rochefort	Table 1, page 307	line	
+1975	one day	193436	persons	NRI 2017	Table 9, page 28	compare	
+1979	one day	140355	persons	NRI 2017	Table 9, page 28	line	
+1980	end of year	132164	persons	Mechanic and Rochefort	Table 1, page 307	line	
+1983	one day	117084	persons	NRI 2017	Table 9, page 28	line	
+1985	end of year	109939	persons	Mechanic and Rochefort	Table 1, page 307	compare	the text of the same article gives this number for the end of 1986
+1986	one day	111135	persons	NRI 2017	Table 9, page 28	line	
+1988	one day	100615	persons	NRI 2017	Table 9, page 28	line	
+1990	one day	90572	persons	NRI 2017	Table 9, page 28	line	
+1994	one day	72096	persons	NRI 2017	Table 9, page 28	line	
+1998	one day	63765	persons	NRI 2017	Table 9, page 28	line	
+2000	one day	56716	persons	NRI 2017	Table 9, page 28	line	
+2002	one day	52612	persons	NRI 2017	Table 9, page 28	line	
+2010	one day	43854	persons	NRI 2017	Table 9, page 28	line	
+2014	one day	39907	persons	NRI 2017	Table 9, page 28	line	
+2016	first day of the year	40845	persons	NRI 2017	Table 14, page 50	line	state hospitals, without Pennsylvania
+2023	one day	40000	fewer than	NRI 2025	slides 7 and 23	line	"less than 40,000 patients today", with a curve to 2023; the mark is drawn at 40,000, the upper limit

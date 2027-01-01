@@ -1,0 +1,17 @@
+# What these numbers can't carry
+
+- **Patients, not beds.** The line counts patients on one day. The Treatment Advocacy Center counts beds, 36,150 in 2023. The two are never mixed here.
+- **State and county hospitals only.** Federal, veterans, private and general hospitals and nursing homes are left out. The counts from 2016 on are of state hospitals.
+- **Several sources make one line.** 1950 to 1970 is the Census Bureau's yearly series, rounded to thousands. The later years come from the National Institute of Mental Health (NIMH), GAO and NRI. Most are for the end of the year, 1974 is June 30, 2016 is the first day of the year. Years without a dot have no count on this page.
+- **Where the prints differ.** For 1954 the Census has 564,000 and NRI 553,979, so the highest year is 1954 in one and 1955 in the other. For 1970 NRI's Table 9 has 369,969, the number that its Table 13 gives for 1969; the Census and NIMH have about 338,000, and the line uses that. The article of 1990 gives 109,939 once for 1985 and once for 1986; NRI has 111,135 for 1986, and the line uses NRI's. The count for 2016 leaves out Pennsylvania.
+- **The last mark.** NRI's slides of July 2025 say "less than 40,000 patients today" and show a curve that ends in 2023 without printing its values. The mark is drawn at 40,000, the upper limit.
+- **"Repealed".** The budget law repealed the Community Mental Health Centers Act and moved one section of it to another law. Parts of the Mental Health Systems Act of 1980 stayed.
+- **"Smaller".** NIMH's yearbook calls the block grant a "more limited set of funds". It gives no amount beside the word.
+- **The centers.** "Needed" is an estimate of NIMH. "More than 700" and "roughly half" are from the review of 1990. NIMH's own table has 691 federally funded centers for 1980. In July 1975, 603 had grants and 507 were running.
+- **The cases of 1974.** About 29,300 of 780,400 additions to centers had been referred by public mental hospitals. An addition is a case, and one person can be more than one. The number doesn't say how many released patients found help elsewhere. GAO also says that the centers helped to reduce admissions to state hospitals.
+- **Medicaid.** The clause of 1965 was loosened in 1972 for people under 21, and general hospitals were always covered. Exceptions and waivers came later. Medicaid paid only for people who were eligible. Its rule on nursing homes shut out homes that were mainly for the mentally ill.
+- **Staff money.** In poor areas Washington's share went from 90 to 70 percent. Kennedy had asked for a little over four years; the later grants ran for eight.
+- **The plan and the fall.** A review of studies found no statistical link between the centers and the fall of the 1970s, but one with Medicaid's money for nursing homes. Nothing here says that Kennedy or his law caused the fall.
+- **Mississippi.** The count is from the dockets of 19 of 82 counties and was made by two newsrooms. Most of these people were held for mental illness, some for addiction. The newsrooms found no other state that does this routinely. A later state law set limits.
+- **Waiting in jail.** Thirty-three states gave a number; four of them gave zero. Most of these people were found unfit for trial and were not convicted. The group that collected the numbers wants more hospital beds.
+- **Men in jail.** 25.5 percent is a screening score from the answers of inmates about 30 days, no diagnosis, from 2011 and 2012. Among women in jail it was 32.3 percent. The report says that its findings can't show a cause.

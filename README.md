@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Medicaid billed the dead. In 2019 it got back half a cent per dollar.
+
+![The words "They call it the 'vulture bill.'" cut out of a federal report of 1988, over two bars to scale: $133 billion paid by Medicaid for long-term care in fiscal 2019, $0.7 billion collected from the estates of the dead](figures/medicaid_billed_the_dead_and_got_733_million_back_of_133_billion/CARD.png)
+
+In fiscal 2019 the states collected $733 million from the estates of dead Medicaid patients, about half a cent for every dollar of the $133 billion that Medicaid spent directly on long-term care, under an order that Congress gave in 1993 and that Michigan's lawmakers had called the "vulture bill" in 1988. What speaks against a big reading: the money collected pays back care of earlier years, nothing is taken while a husband or wife lives, and who pays and who escapes rests on a survey of ten states and on interviews.
+
+Folder: [figures/medicaid_billed_the_dead_and_got_733_million_back_of_133_billion/](figures/medicaid_billed_the_dead_and_got_733_million_back_of_133_billion/) · [LIMITS](figures/medicaid_billed_the_dead_and_got_733_million_back_of_133_billion/LIMITS.md)
+
+#### Oklahoma set out to cut divorce by 33%. It fell 12%, and a PR firm got $41 million
+
+![Two pairs of bars. Drop in Oklahoma's divorce rate from 1999 to 2010: the governor's goal 33%, what came 12%. Couples still together in Washington's test: 81.5% of those offered marriage classes, 81.5% of those not offered them](figures/oklahoma_set_out_to_cut_divorce_33_percent_it_fell_12_and_a_pr_firm_got_41_million/CARD.png)
+
+In 1999 Oklahoma set out to cut its divorce rate by a third by 2010; it fell about 12 percent, Washington's test of marriage classes ended with 81.5 percent of couples still together, whether or not they had been offered them, and the PR firm that ran Oklahoma's program was awarded $41.4 million in federal marriage and fatherhood grants from 2008 to 2026, the most of 420 receivers. What speaks against a big reading: the classes made couples a little happier, Oklahoma City's own couples did somewhat better than the average of the test, the firm won its state contract by competitive bid, and $41.4 million is about 2 of every 100 dollars of the program.
+
+Folder: [figures/oklahoma_set_out_to_cut_divorce_33_percent_it_fell_12_and_a_pr_firm_got_41_million/](figures/oklahoma_set_out_to_cut_divorce_33_percent_it_fell_12_and_a_pr_firm_got_41_million/) · [LIMITS](figures/oklahoma_set_out_to_cut_divorce_33_percent_it_fell_12_and_a_pr_firm_got_41_million/LIMITS.md)
+
 #### An unmarried American father must promise support in writing before his child born abroad is an American. A mother needn't.
 
 ![Two passages of 8 U.S.C. 1409. The father: a promise in writing, to pay until the child is 18. The mother: no promise asked for](figures/unmarried_father_must_promise_18_years_of_support_before_child_born_abroad_is_american/CARD.png)
@@ -705,6 +721,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Nuclear power got a safety agency. Then America stopped ordering reactors.
+
+![Reactors ordered in America each year from 1953 to 1989, those that ran and those that never ran: 41 in 1973, 13 from 1975 to 1978 of which none was finished, zero from 1979 to 1989; of four licensed in 2012, two were finished](figures/reactors_ordered_41_in_1973_then_13_from_1975_to_1978_none_of_the_13_finished/CARD.png)
+
+American power companies ordered 41 nuclear reactors in 1973; the Nuclear Regulatory Commission opened in January 1975, 13 more were ordered from 1975 to 1978 and none of the 13 was finished, and from 1979 to 1989 none was ordered. What speaks against a big reading: orders were already falling before the agency opened (28 in 1974), companies named lower demand (52) and money (44) more often than the rules (38) for 100 canceled reactors, and the order in time doesn't prove a cause.
+
+Folder: [figures/reactors_ordered_41_in_1973_then_13_from_1975_to_1978_none_of_the_13_finished/](figures/reactors_ordered_41_in_1973_then_13_from_1975_to_1978_none_of_the_13_finished/) · [LIMITS](figures/reactors_ordered_41_in_1973_then_13_from_1975_to_1978_none_of_the_13_finished/LIMITS.md)
 
 #### Patients paid 20% of hospital spending in 1960 and 2% in 2025
 
@@ -1725,6 +1749,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### America emptied its mental hospitals, then repealed the law to replace them
+
+![Patients in state and county mental hospitals, 1950 to 2023: 559,000 in 1955, fewer than 40,000 in 2023, with marks at 1963, when John F. Kennedy signed the law for local mental health centers, and at 1981, when Congress repealed it](figures/patients_in_state_mental_hospitals_559000_in_1955_under_40000_in_2023/CARD.png)
+
+State and county mental hospitals had 558,922 patients at the end of 1955 and fewer than 40,000 in 2023; by 1980 about half of the 1,500 local mental health centers projected for the country had been funded, and in August 1981 Congress repealed the law of 1963 behind them. What speaks against a big reading: the fall began in the 1950s, before the law of 1963, about four fifths of it came before the repeal, other hospitals and nursing homes took many patients, a block grant followed the repeal, and no record here shows that the people in jail are those who would once have been in a hospital.
+
+Folder: [figures/patients_in_state_mental_hospitals_559000_in_1955_under_40000_in_2023/](figures/patients_in_state_mental_hospitals_559000_in_1955_under_40000_in_2023/) · [LIMITS](figures/patients_in_state_mental_hospitals_559000_in_1955_under_40000_in_2023/LIMITS.md)
 
 #### California voted twice on ending the death penalty. It said no twice.
 

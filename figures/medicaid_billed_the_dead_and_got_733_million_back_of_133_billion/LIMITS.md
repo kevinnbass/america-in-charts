@@ -1,0 +1,17 @@
+# What these numbers and papers can't carry
+- **The share is an upper limit.** The $133.1 billion leaves out long-term care paid through managed care plans. The collections can include claims for such plans. With that spending added, the share would be lower than 0.55%.
+- **Two sums of one year.** The money collected in 2019 pays back care of earlier years. It is not the share that will ever come back of the care of 2019.
+- **All long-term care, all ages.** The spending covers nursing homes, care at home and homes for people with intellectual disabilities, also for patients under 55, from whose estates the law mostly asks nothing.
+- **As the states reported it.** The sums are from the states' expense reports as of June 15, 2020. Delaware and Vermont show nothing from 2016 to 2019. Michigan shows nothing for 2017; the report doesn't say why.
+- **Rounding.** The 51 rows add up to $733,436 thousand against the printed $733,440 thousand. In the other years the difference is at most 5 thousand dollars. One number in the printed table has a typing error ("9,544912", Pennsylvania, 2016); it is read as 9,544,912, and with it the column adds up.
+- **Fiscal 2019 is the year of this table.** The report has no later year.
+- **Dollars of each year.** No sum here is adjusted for prices. The $42 million of 1988 and the $733 million of 2019 can't be compared without that.
+- **One cent.** Four of the ten states that answered MACPAC (Iowa, New York without New York City, Oregon, Wisconsin) gave $0.01 as the smallest sum recovered. A contractor told MACPAC that such sums could be what was left in a patient's account at the nursing home.
+- **The statements of 1988** are what the states' Medicaid staff told the inspectors. They are printed with the state and without a name. "Every year they vote it down" is Michigan's own account.
+- **The hope of 1988** is the inspectors'. It is written beside a plan that would have tied the house to the debt from the start. No paper here says that Congress passed the law because of this report, or that Congress wanted to frighten anybody. The court of 2002 names rapidly rising medical costs.
+- **Insurance.** "Negligible" is the answer of one researcher, Marc A. Cohen, to a senator's written question, about states that made a greater effort. It is no finding of the Senate.
+- **A house given away.** The five years are the federal rule since a law of 2005; the report of 1988 speaks of two years. Trusts and gifts have rules of their own, a house above a state's value limit can block the care, and states may define the estate more widely than a will does. This page is no legal advice.
+- **The claim before the heirs.** State law sets the order of debts. Funeral and court costs often come first.
+- **The courts.** The appeals court decided only that the whole law isn't coercive on its face, because Washington may also take a smaller part of the money. It left open what would hold if all Medicaid money were at stake.
+- **Bill Clinton** signed a large budget law; this duty is one section of it. The appeal was argued for Washington in October 2001, under George W. Bush.
+- **It is still the law** in the 2024 edition of the United States Code.

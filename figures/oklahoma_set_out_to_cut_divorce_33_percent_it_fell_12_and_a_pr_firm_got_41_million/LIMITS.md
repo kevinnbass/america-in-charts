@@ -1,0 +1,18 @@
+# What these numbers can't carry
+- **Rate and number.** The goal was the divorce rate. The state's table for 1995 to 2010 gives 6.0 per 1,000 people in 1999 and 5.3 in 2010, both rounded; the drop is 11.7% from the rounded rates. The number of divorces fell 4.2%.
+- **Two editions.** The state's later table gives 5.9 for 2000 and 5.2 for 2010, a drop of about 12% instead of 10% for those ten years. It counts annulments in every year. It has no 1999.
+- **Weak state figures.** There is no state total for 2001 and 2002, when several counties changed their software. Divorces are counted where they were granted, so couples from other states are in and Oklahomans who divorced elsewhere are out.
+- **The national rate** leaves out some states in some years. Its table here starts in 2000, so the comparison with Oklahoma does, too. The copy comes from a database, not from the CDC's page itself.
+- **No cause.** That Oklahoma's rate fell about as much as the country's doesn't measure what the state program did. From 2006 on there were federal marriage programs in other states as well.
+- **After 2010** Oklahoma's rate went on falling, to 3.8 in 2018. The country's fell to 2.9.
+- **"Still together"** means married or in a committed relationship with the same partner. The couples had low incomes and children or a child on the way. Only 82% said later that they had been married when they entered.
+- **Offered, not attended.** 83% of the couples who were offered the classes went to at least one workshop. The comparison group could use other services in town.
+- **The cost** of $11,500 a couple was the running cost of that place in the years of the test, in the money of that time. It is the highest of eight places. The firm's place also gave couples the most hours, 33 on average.
+- **The firm's two parts in the test.** It ran the classes in one of eight places and was one of four subcontractors of MDRC, the research group that led the study. Nothing in the reports says that the firm handled the results.
+- **Awarded, not paid.** The sums are awards minus take-backs under federal program 93.086, marriage and fatherhood together, from October 2007 to March 2026. Earlier awards, the state's own payments to the firm and pay for work on the study aren't in them.
+- **Newest awards.** HHS's register shows $1,250,000 on August 27, 2026 and $250,000 on September 24, 2026 on top. They aren't in the $41.4 million.
+- **Two counts.** The yearly award files give $41,374,296 of $1,932,840,156 for 420 receivers. The service of USAspending gives $41,385,910 of $1,936,020,026 for 430. Public Strategies is first in both.
+- **Names.** Receivers are counted as USAspending names them. A group that changed its name can stand there twice. Healthy Relationships California ($31.0 million) and California Healthy Marriages Coalition ($4.8 million) would together still be below Public Strategies.
+- **Dollars of 2025** use the yearly consumer price index for the fiscal year of each award. 2026 is an estimate.
+- **The preference of 2010** was for fiscal year 2011 only. It isn't shown that it decided any award.
+- **"Public relations firm"** is what the HHS brief of 2008 calls it. The MDRC report of 2012 calls it a "private, for-profit project management firm".
