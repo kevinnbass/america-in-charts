@@ -1,0 +1,10 @@
+group	kind	cleared_through_arrest_percent	exceptional_clearance_percent	not_cleared_percent	rmse_arrest	rmse_exceptional	rmse_not_cleared
+United States	all	54.0	5.5	40.5	0.44	0.13	0.5
+Male	sex	54.2	3.4	42.4	0.59	0.1	0.61
+Female	sex	53.1	12.3	34.6	0.54	0.22	0.56
+11 or younger	age	56.9	7.4	35.7	1.16	0.91	1.37
+12 to 17	age	54.9	3.6	41.5	0.96	0.26	0.88
+18 to 24	age	50.7	3.9	45.5	0.63	0.17	0.64
+25 to 34	age	50.6	4.7	44.8	0.51	0.18	0.6
+35 to 64	age	56.2	6.1	37.7	0.34	0.31	0.35
+65 or older	age	58.9	10.6	30.5	0.57	0.38	0.56

@@ -1,0 +1,18 @@
+# What these numbers can't carry
+- **Lunches, not children.** The USDA table counts lunches served. It doesn't say what share of all children eats them. Children who bring lunch from home aren't in it.
+- **Full price is subsidized, too.** The program also pays schools a smaller amount for each full-price lunch.
+- **The first two years.** In 1969 and 1970 reduced-price lunches are counted with the free ones.
+- **Pandemic.** In fiscal 2021 and 2022 waivers let schools serve most meals free: 98.9% and 95.5%. The table adds meals of a second program in these years, so the share of lunches and the share of children a day differ by up to 1.6 points in 2022 (1.0 or less in the other years).
+- **2026 is preliminary**, and USDA says that all its data can be revised.
+- **Whole schools.** At schools under the Community Eligibility Provision the free share is worked out by a formula: the share of students approved without an application, times 1.6. The rest is claimed at the full-price rate though no child pays. The table doesn't show how many lunches come from such schools. Older options that let a school serve everybody free existed before 2011.
+- **Homes, not children.** "In a home with aid" means that somebody in the household got school lunch aid, food stamps, Medicaid, cash aid or housing aid at some time in the year. Not every child got it.
+- **The lunch question.** The 2026 survey asks which children got free or reduced-price lunches "because they qualified for the Federal School Lunch Program or their school provided free lunches to all students". So a child of a well-off family at such a school counts. The column without school lunch leaves all of that out.
+- **The survey changed.** The table for 2013 comes from a part of the sample that got new income questions, and the bureau has used a new system to process the answers since the data for 2018. The tables are set side by side here as printed. A step from one year to the next can come from the method.
+- **A sample.** The Census figures are estimates from a survey, and people forget aid that they got.
+- **Poverty** is the official measure: cash income before taxes against a line that depends on the size of the family. Food stamps, Medicaid and free lunches aren't counted as income. Nothing here says what the aid did to poverty. Where the bureau prints a year twice, the upper row is used.
+- **The start year.** The table on homes starts here with 1998, the first year in this set. Counted from 2014 the share went from 53.3% to 56.5%, and without school lunch it fell from 46.8% to 39.0%.
+- **Formula.** The half is an estimate from surveys on breastfeeding, for 2020, and not a count of sales. Partly breastfed babies count half.
+- **Births.** KFF counts birth certificates on which Medicaid is the payer.
+- **No child is followed.** Births, babies, lunches and homes are four counts of different groups.
+- **The laws** are those of the 2024 edition of the United States Code and the rules of January 1, 2026. States choose whether to take part in the summer program.
+- **Why it rose** is not measured here.

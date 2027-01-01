@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **A record at one time.** The report counts what police had sent in by its cutoff. Later arrests and late reports change a year: the first report for 2024 had 45.2% of homicides not cleared, the next one 40.8%. First and later versions shouldn't be compared as a trend.
+- **Estimates.** About 23% of police agencies sent in no data for 2025; those that did cover 90% of the population. For the first count of 2021, after the change of the system, it was 62% of the agencies, covering 65% of the population. The rest is filled in by weights.
+- **How exact.** The root mean square error of the 54.0% is 0.44 points, so the 46.0% is good to about 1 point either way. By age it is about 1 to 2 points. For trafficking the margin is about 4 points.
+- **People, not cases.** Table 6 counts victims. A killing with three victims counts three times.
+- **What is a homicide.** Murder and nonnegligent manslaughter. Justifiable homicide, negligence, suicide and accidents are not in it. Federal agencies are not in it.
+- **An arrest isn't a conviction,** and no arrest doesn't mean that police don't know who did it.
+- **The rules and the counts are two things.** No table says how many clearances came from a summons or from an arrest for another offense. Nothing here says that it is common in homicides.
+- **The five thieves and the infant** are examples in the handbook of 2004, which was written for the older way of counting. The manual of 2025 keeps the rule that the first arrest clears the case, and that a prosecutor's refusal can clear it without one. A refusal for lack of probable cause doesn't count.
+- **The boy** is an illustration of the rule for juveniles and minor offenses. It needs the same four conditions as every clearance without an arrest.
+- **Trafficking, 2022,** is one year, and only cases known to police. Labor trafficking: the share cleared without an arrest was too unreliable to print.
+- **The FBI's rate of 68.8%** is given here as the Murder Accountability Project reports it, not out of the FBI's table. Why it is higher than the bureau's number for the same year isn't explained in these documents.
+- **The draft for 2027** (dated April 29, 2026) has the same words on the summons, the drunk driver and the whole case. It is a draft.

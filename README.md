@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### 57% of American children live in a home on aid, 13% are poor (2025)
+
+![Share of children in a home with aid, 37% in 1998 and 57% in 2025, and in poverty, 19% and 13%](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/CARD.png)
+
+In 2025, 56.5% of American children lived in a home where somebody got aid from programs for low incomes (36.9% in 1998), and 13.4% were poor (18.9% in 1998); of the lunches served in the school lunch program, 72.8% were free or reduced-price in fiscal 2026 (preliminary), against 15.1% in 1969. What speaks against a big reading: one person in the home and one free lunch are enough to count, the lunch share has hardly moved since 2014 (71.6%), and with school lunch left out the share of children in homes with aid is 39.0%, down from 46.8% in 2014.
+
+Folder: [figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/) · [LIMITS](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/LIMITS.md)
+
 #### Live together: $28,339 in help. Get married: $0.
 
 ![Two bars, federal help with health insurance a year: living together $28,339, married $0](figures/the_price_of_a_wedding_28339_dollars_for_two_people_of_60_in_2027/CARD.png)
@@ -1517,6 +1525,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### No arrest for 46 of 100 people killed in 2025, and how the FBI clears a crime
+
+![The FBI's manual of June 2025, page 160: a drunk-driving arrest is entered as the arrest for a robbery. Beside it: 46% of the people killed in 2025, no arrest recorded](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/CARD.png)
+
+For an estimated 46.0% of the people killed in the United States in 2025, police had recorded no arrest (40.5% open cases, 5.5% cleared without an arrest) in the best year for clearing murders in a quarter century, and the FBI's manual of June 2025 lets a drunk-driving arrest or a court summons clear a crime. What speaks against a big reading: an arrest can come later, no table says how often a summons or an arrest for another offense cleared a case, and the numbers are estimates.
+
+Folder: [figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/) · [LIMITS](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/LIMITS.md)
 
 #### Judges approved all but 16 of 77,220 wiretap requests in 39 years
 
