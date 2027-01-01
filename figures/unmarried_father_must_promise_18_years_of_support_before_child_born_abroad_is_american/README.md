@@ -2,7 +2,7 @@
 
 **When a child is born outside the United States to an American and a foreigner who aren't married, federal law treats the two American parents differently. If the American is the father, he must have "agreed in writing to provide financial support" until the child is 18. He must also prove the blood tie by "clear and convincing evidence", and one of three further steps must happen before the child's 18th birthday. If the American is the mother, the law asks for none of the three.**
 
-![Two passages of 8 U.S.C. 1409. The father: 18 years of support, promised in writing. The mother: no promise asked for](CARD.png)
+![Two passages of 8 U.S.C. 1409. The father: a promise in writing, to pay until the child is 18. The mother: no promise asked for](CARD.png)
 
 ## What the law asks
 
@@ -61,7 +61,7 @@ Four justices disagreed. Justice O'Connor wrote for them that a father can be in
 - It holds only for children born outside the United States. The section says nothing of a child born in the United States.
 - It holds only where the parents aren't married. Married parents don't make this promise, father or mother.
 - If both unmarried parents are Americans, the child can be a citizen through the mother, whatever the father signs.
-- If the father has died, no promise is needed.
+- If the father died before the child was 18, no promise is needed.
 - The 2001 ruling is about the deadline at 18. The Court wrote that it "need not discuss" the written promise.
 - The rule on time in America, which did favor mothers, has been gone for births since June 12, 2017, and that made things harder for mothers, not easier for fathers.
 

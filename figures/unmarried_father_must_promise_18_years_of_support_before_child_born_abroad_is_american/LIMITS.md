@@ -11,3 +11,4 @@
 - **The ruling of 2001 doesn't decide on the promise.** The son in that case could choose the older law, which had no such promise. The Court ruled on the steps before 18.
 - **"Maybe" and "sign for" are opinion and shorthand.** A child whose father does everything in time is a citizen from birth, like a mother's child.
 - **How many children are concerned** isn't in these papers, nor is how often a father is refused.
+- **"18 years" in this folder's name** is the promise of a father who signs at the birth. The law says "until the person reaches the age of 18 years": whoever signs later promises the years that are left.
