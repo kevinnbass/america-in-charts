@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American men aged 18 and over who had served in the military, 1960 to 2025. It is 43 percent in 1960, 46 percent in 1970, 36 percent in 1980, 30 percent in 1990, 25 percent in 2000 and 11 percent in 2025. Source: U.S. Census Bureau.
+CARD_2.png: Bar chart of the share of men who had served, by age, 1970 and 2025. 18 to 34: 34 and 3 percent. 35 to 54: 71 and 7 percent. 55 to 64: 30 and 12 percent. 65 to 74: 26 and 16 percent. 75 and over: 26 and 39 percent. Source: U.S. Census Bureau.

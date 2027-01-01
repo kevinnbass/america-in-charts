@@ -136,6 +136,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### 46 percent of American men had served in 1970. Now it's 11 percent.
+
+![Share of American men who had served in the military, 1960 to 2025: 46% in 1970, 11% in 2025](figures/46_percent_of_american_men_had_served_in_1970_11_percent_now/CARD.png)
+
+In 1970, 46 percent of American men had served in the military, in 2025 it was 11 percent; at ages 35 to 54 it went from 71 to 7. Every census from 1960 and every yearly survey since 2006, and the shares by age. What speaks against a big reading: in 1940 it was only 9 percent, the high years came from the big wars and the draft, the Census Bureau prints 44 percent for 1970 with men in uniform in its base, the survey's question changed in 2013, and no table here measures what men had in common.
+
+Folder: [figures/46_percent_of_american_men_had_served_in_1970_11_percent_now/](figures/46_percent_of_american_men_had_served_in_1970_11_percent_now/) · [LIMITS](figures/46_percent_of_american_men_had_served_in_1970_11_percent_now/LIMITS.md)
+
 #### 1 in 15 young men had no driver's license. Now it's 1 in 5.
 
 ![Share of men aged 20 to 24 without a driver's license, 1963 to 2024: 7% in 1980, 22% in 2024](figures/one_in_five_young_men_has_no_drivers_license/CARD.png)
