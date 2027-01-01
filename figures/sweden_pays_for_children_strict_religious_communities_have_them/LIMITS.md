@@ -1,0 +1,21 @@
+# What these numbers can't carry
+- **No cause.** Faith, strict rules and big families go together here. No table shows that one makes the other, and none measures honor or status. That people have children where children are honored is an opinion.
+- **"Strict" is our word** for the groups in the title. Among the four Amish churches the order from mild to strict is the author's. The Swartzentruber Amish are stricter still; they have 10.42 children, counted in another way.
+- **Faith alone doesn't do it in these numbers.** Evangelicals aged 30 and over have had 2.2 children on average and all Americans of that age 2.0, by Pew's survey of 2023 and 2024. In the smaller General Social Survey evangelical women in their forties have as many as other women, 2.30 and 2.29. How often people go to services goes with more: men aged 40 to 59 who go every week have 2.84 children and men who never go 1.65 ([its own page](../men_at_services_every_week_2_84_children_men_who_never_go_1_65/)). Iran, where religious leaders hold the key offices, has 1.70.
+- **Two kinds of number.** A birth rate of a year drops when women have children later, even if they end up with as many. Children already born count only women near or past the end of that age. The card keeps the two in separate panels.
+- **Years differ.** Sweden 2025, the United States and Iran 2023, Israel 2022 to 2024. The Amish directory was collected in early 2019 and has wives born before 1974.
+- **The General Social Survey asks a sample.** 158 evangelical women leave room for a difference of 0.3 either way. 74 and 71 Mormon women leave a fall of anything from 0.2 to 1.7 children.
+- **Some may still have a child.** Pew's adults of 30 and over, and women of 40 to 49 or 40 to 59, are counted with the children they had on the day of the survey.
+- **Eight or more counts as eight** in that survey, so very large families come out a little too small.
+- **Faith on the day of the survey.** A woman may have joined or left after her children were born. "Mormon" is her own answer. The public file names Mormons only up to 2022.
+- **Evangelical** is the survey's own grouping of churches by name and, in some cases, by race and attendance. Women whose church can't be grouped are left out.
+- **The surveys of 1972 to 1974** have no sampling details for a margin and are left out of the Mormon count. With them it is 3.77 (78 women) instead of 3.92, and 2.87 for the others.
+- **The survey's level is high.** In the Census Bureau's survey of June 2024, American women in their forties had 1.96 children (6,238 women); in the General Social Survey of 2024 it is 2.42, with five or more counted as five in both. So compare the groups with each other, and not their level with other sources.
+- **Two Pew surveys.** The 81 percent of Mormons are from 2011, the 50 percent of all Americans from January 2010, with slightly different wording.
+- **Two counts of Haredi women.** 6.04 from administrative records is drawn. By what women call themselves it is 6.75.
+- **Israel's secular women are close to Europe's top:** 1.85 against 1.77 in Bulgaria, with no margin printed for Israel. Both are below the 2.1 that keeps a population level.
+- **Romania** used force: mandatory exams, security police who looked into illegal abortions, prison, and extra income tax for married couples without a child after two years. 1983 was the lowest year for births under the ban.
+- **Iran.** Most of the policies announced in 2014 became law only in 2021. The UN's numbers are estimates.
+- **Sweden.** No table says what its birth rate would have been without leave and day care.
+- **The seven steps are from 2002.** They ask what makes an adult, not what is honored. Many people may see a child as something that comes after adulthood.
+- **Each part has its own page** with more limits; the links are in the README.

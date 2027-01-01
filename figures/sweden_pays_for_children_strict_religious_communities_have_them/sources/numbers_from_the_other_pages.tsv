@@ -1,0 +1,28 @@
+name	value	page	file	row	column
+Sweden, children per woman, 2025	1.42	swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care	tables/2_children_per_woman_every_year.tsv	2025	children_per_woman
+Iran, children per woman, 2014	1.98	three_governments_wanted_more_births_hungary_iran_romania	tables/2_iran_2000_2023.tsv	2014	children_per_woman_at_the_rates_of_the_year
+Iran, children per woman, 2016	2.05	three_governments_wanted_more_births_hungary_iran_romania	tables/2_iran_2000_2023.tsv	2016	children_per_woman_at_the_rates_of_the_year
+Iran, children per woman, 2023	1.70	three_governments_wanted_more_births_hungary_iran_romania	tables/2_iran_2000_2023.tsv	2023	children_per_woman_at_the_rates_of_the_year
+Romania, births, 1966	273678	three_governments_wanted_more_births_hungary_iran_romania	tables/3_romania_1960_1995.tsv	1966	live_births_eurostat
+Romania, births, 1967	527764	three_governments_wanted_more_births_hungary_iran_romania	tables/3_romania_1960_1995.tsv	1967	live_births_eurostat
+Romania, births, 1983	321498	three_governments_wanted_more_births_hungary_iran_romania	tables/3_romania_1960_1995.tsv	1983	live_births_eurostat
+Romania, births, 1987	383199	three_governments_wanted_more_births_hungary_iran_romania	tables/3_romania_1960_1995.tsv	1987	live_births_eurostat
+Israel, secular Jewish women, 2022 to 2024	1.85	jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75	tables/1_children_per_jewish_woman_in_israel_1979_2024.tsv	2022	secular_not_religious
+Israel, Haredi women, 2022 to 2024, by what they call themselves	6.75	jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75	tables/1_children_per_jewish_woman_in_israel_1979_2024.tsv	2022	ultra_orthodox_haredi
+Israel, Haredi women, 2022 to 2024, from records	6.04	jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75	sources/idi_2026_box_1_two_counts_of_haredi_women.tsv	2022-2024	administrative_records
+Highest country of the European Union, Bulgaria, 2022 to 2024	1.77	jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75	tables/2_european_union_2022_2024.tsv	Bulgaria	average
+Came to Israel at 35 to 41, children	1.54	they_came_to_israel_young_and_almost_caught_up_in_children	tables/children_per_woman_by_age_on_arrival.tsv	1950-1954	newcomers
+Born in Israel in the same years, children	2.61	they_came_to_israel_young_and_almost_caught_up_in_children	tables/children_per_woman_by_age_on_arrival.tsv	1950-1954	born_in_israel
+Came to Israel at 15 to 21, children	2.19	they_came_to_israel_young_and_almost_caught_up_in_children	tables/children_per_woman_by_age_on_arrival.tsv	1970-1974	newcomers
+Born in Israel in the same years as those, children	2.41	they_came_to_israel_young_and_almost_caught_up_in_children	tables/children_per_woman_by_age_on_arrival.tsv	1970-1974	born_in_israel
+Amish, New Order, children per wife	5.76	amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four	tables/1_children_by_church.tsv	New Order	children_born_per_wife
+Amish, Old Order, children per wife	6.09	amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four	tables/1_children_by_church.tsv	Old Order	children_born_per_wife
+Amish, Dan church, children per wife	7.79	amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four	tables/1_children_by_church.tsv	Dan church	children_born_per_wife
+Amish, Hostetler, children per wife	8.68	amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four	tables/1_children_by_church.tsv	Hostetler	children_born_per_wife
+Step to adulthood: finishing school, percent	90.4	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Completed their formal schooling	extremely_or_quite
+Step to adulthood: a full-time job, percent	84.4	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Employed full-time	extremely_or_quite
+Step to adulthood: able to support a family, percent	82.9	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Capable of supporting a family financially	extremely_or_quite
+Step to adulthood: financially independent, percent	81.0	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Financially independent from their parents/guardians	extremely_or_quite
+Step to adulthood: out of the parents' home, percent	57.7	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	No longer living in their parents' household	extremely_or_quite
+Step to adulthood: getting married, percent	34.3	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Get married	extremely_or_quite
+Step to adulthood: having a child, percent	30.5	seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent	tables/1_seven_steps_to_adulthood_2002.tsv	Have a child	extremely_or_quite

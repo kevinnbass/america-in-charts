@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Sweden pays for children. Strict religious communities have them.
+
+![Two panels of bars. Children per woman at the birth rates of a year: Sweden 1.42, United States 1.62, Iran 1.70, secular Jews in Israel 1.85, Haredim in Israel 6.04. Children already born to women aged 40 and over: other American women since 2000 2.19, Mormons since 2000 2.97, Mormons before 2000 3.92, four Amish churches 5.8, 6.1, 7.8 and 8.7](figures/sweden_pays_for_children_strict_religious_communities_have_them/CARD.png)
+
+Sweden gives parents 480 days of paid leave and had 1.42 children per woman in 2025, while the Haredim in Israel have more than six and the strictest of four Amish churches in Ohio has 8.7 children a family; Kevin thinks that people have children where children are honored. What speaks against a big reading: faith and big families go together here and no table says which causes which, evangelicals in America have only a few more children than everybody (2.2 and 2.0 at age 30 and over), and Mormon women had 3.92 in the surveys before 2000 and 2.97 since, a fall about as steep as everybody else's.
+
+Folder: [figures/sweden_pays_for_children_strict_religious_communities_have_them/](figures/sweden_pays_for_children_strict_religious_communities_have_them/) · [LIMITS](figures/sweden_pays_for_children_strict_religious_communities_have_them/LIMITS.md)
+
 #### Women now first marry at 28.6. In 1890 it was 22.
 
 ![Women's estimated median age at first marriage: 22 in 1890, 20.1 in 1956, 28.6 in 2026](figures/womens_age_at_first_marriage_22_in_1890_28_6_in_2026/CARD.png)
