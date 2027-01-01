@@ -564,6 +564,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Girls got their teams, and boys kept theirs
+
+![Boys' places on high school teams, 1971-72 to 2025-26: 3.7 million, then 4.8 million](figures/boys_places_on_high_school_teams_3_7_million_in_1971_4_8_million_in_2025/CARD.png)
+
+Places filled by boys on high school teams, 3.7 million in 1971-72 and 4.8 million in 2025-26, by girls 0.3 and 3.7 million, every year counted, out of the yearly survey of the state high school associations. What speaks against a big reading: a student who plays two sports counts twice, and surveys that count each boy once show fewer of them on a school team than in 2013.
+
+Folder: [figures/boys_places_on_high_school_teams_3_7_million_in_1971_4_8_million_in_2025/](figures/boys_places_on_high_school_teams_3_7_million_in_1971_4_8_million_in_2025/) · [LIMITS](figures/boys_places_on_high_school_teams_3_7_million_in_1971_4_8_million_in_2025/LIMITS.md)
+
 #### 38 percent of boys took shop class. In 2019 it was 22 percent.
 
 ![Share of male graduates with a shop class credit: 38% in 1990, 35% in 2000, 29% in 2005, 26% in 2009, 22% in 2019](figures/boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/CARD.png)

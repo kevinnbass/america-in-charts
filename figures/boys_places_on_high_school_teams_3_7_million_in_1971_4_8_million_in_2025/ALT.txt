@@ -1,0 +1,2 @@
+CARD.png: Line chart of the places filled by boys on American high school teams, 1971-72 to 2025-26. It is 3.7 million in 1971-72, 4.4 million in 1977-78, falls to 3.3 million in 1983-84 and climbs to 4.8 million in 2025-26, the highest. A boy who plays two sports counts twice. Dashes mark four school years without a count. Source: National Federation of State High School Associations.
+CARD_2.png: Line chart of places on American high school teams, boys and girls, 1971-72 to 2025-26. Girls go from 0.3 to 3.7 million, boys from 3.7 to 4.8 million. Same source.
