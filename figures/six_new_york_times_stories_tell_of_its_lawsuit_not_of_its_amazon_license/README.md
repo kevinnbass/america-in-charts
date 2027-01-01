@@ -1,0 +1,71 @@
+# Six New York Times stories tell of its lawsuit, not of its Amazon license
+
+**Six stories of The New York Times, from June 27, 2025 to December 3, 2026, name Amazon and tell the reader that the Times is suing OpenAI and Microsoft. None of the six tells the reader that the Times has licensed its articles to Amazon for A.I. At least ten other pieces of the Times do tell of that license, the first on the day it was announced, May 29, 2025.**
+
+![Six Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](CARD.png)
+
+## The six stories
+
+| Day | Headline | Tells of the lawsuit | Tells of the Amazon license |
+|---|---|---|---|
+| June 27, 2025 | [The A.I. Frenzy Is Escalating. Again.](https://www.nytimes.com/2025/06/27/technology/ai-spending-openai-amazon-meta.html) | yes | no |
+| November 3, 2025 | [OpenAI Signs $38 Billion Cloud Computing Deal With Amazon](https://www.nytimes.com/2025/11/03/technology/openai-amazon-cloud-computing.html) | yes | no |
+| December 2, 2025 | [Silicon Valley Builds Amazon and Gmail Copycats to Train A.I. Agents](https://www.nytimes.com/2025/12/02/technology/artificial-intelligence-amazon-gmail.html) | yes | no |
+| January 29, 2026 | [Amazon and Google Eat Into Nvidia's A.I. Chip Supremacy](https://www.nytimes.com/2026/01/29/technology/amazon-google-nvidia-chips-competition.html) | yes | no |
+| June 30, 2026 | [Independent Studio Buys Movie About OpenAI That Amazon Dropped](https://www.nytimes.com/2026/06/30/business/media/openai-movie-artificial-neon-amazon.html) | yes | no |
+| December 3, 2026 | [Used Bookshops Are Getting Huge Orders. Some Worry They're Fueling A.I.](https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html) | yes | no |
+
+One more story is like these six, but Amazon is only a side point in it, so it isn't on the card: [Microsoft and OpenAI Loosen Their Partnership](https://www.nytimes.com/2026/04/27/technology/microsoft-openai-partnership.html), April 27, 2026.
+
+The story of November 3, 2025 is about a deal between OpenAI and Amazon. It says: "The New York Times has sued OpenAI and Microsoft, claiming copyright infringement of news content related to A.I. systems." It adds that the two companies deny the claims.
+
+## The ten pieces that do tell of the license
+
+![The ten Times pieces that tell of the Amazon license, by day](CARD_2.png)
+
+| Day | Headline | Tells of a lawsuit | Tells of the Amazon license |
+|---|---|---|---|
+| May 29, 2025 | [The Times and Amazon Announce an A.I. Licensing Deal](https://www.nytimes.com/2025/05/29/business/media/new-york-times-amazon-ai-licensing.html) | yes | yes |
+| May 29, 2025 | [Friday Briefing: Trump Battles the Court](https://www.nytimes.com/2025/05/29/briefing/trump-tariffs-court-russia-ukraine-china-uyghurs.html) (one line) | no | yes |
+| June 4, 2025 | [Reddit Sues Anthropic, Accusing It of Illegally Using Data From Its Site](https://www.nytimes.com/2025/06/04/technology/reddit-anthropic-lawsuit-data.html) | yes | yes |
+| July 1, 2025 | [Cloudflare Introduces Default Blocking of A.I. Data Scrapers](https://www.nytimes.com/2025/07/01/technology/cloudflare-ai-data.html) | yes | yes |
+| August 6, 2025 | [New York Times Revenue Jumps 9.7% From Subscriptions and Ads](https://www.nytimes.com/2025/08/06/business/media/new-york-times-earnings.html) | yes | yes |
+| August 9, 2025 | [Alexa Got an A.I. Brain Transplant. How Smart Is It Now?](https://www.nytimes.com/2025/08/09/business/alexa-artificial-intelligence-amazon.html) | yes | yes |
+| September 5, 2025 | [Anthropic Agrees to Pay $1.5 Billion to Settle Lawsuit With Book Authors](https://www.nytimes.com/2025/09/05/technology/anthropic-settlement-copyright-ai.html) | yes | yes |
+| November 7, 2025 | [A.I. Sweeps Through Newsrooms, but Is It a Journalist or a Tool?](https://www.nytimes.com/2025/11/07/business/media/ai-news-media.html) | yes | yes |
+| December 5, 2025 | [New York Times Sues A.I. Start-Up Perplexity Over Use of Copyrighted Work](https://www.nytimes.com/2025/12/05/technology/new-york-times-perplexity-ai-lawsuit.html) | yes | yes |
+| December 8, 2026 | [The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) | yes | yes |
+
+## What it means in plain words
+
+The license is a permission that Amazon pays for. With it, Amazon may use the newspaper's articles in its A.I. Somebody who reads one of the six stories learns whom the Times is suing. That the Times has a license with Amazon, they don't learn there.
+
+## The price
+
+The Times didn't disclose it. Its story of December 8, 2026 speaks of "an undisclosed amount". The $20 million to $25 million a year is a report of The Wall Street Journal, given here as [Press Gazette](https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/) repeats it.
+
+## What the other side says
+
+- **The Times announced the deal itself**, on the day, in a news story under its own headline.
+- **It told of it again**, nine of the ten times together with a lawsuit. One of these pieces, August 9, 2025, is about Amazon's own Alexa.
+- **A lawsuit and a license are two different ties.** A newspaper can see a reason to name the one in a story and not the other.
+
+## What speaks against a big reading
+
+- **Six stories are six stories.** They aren't a share of all that the Times wrote on Amazon.
+- **Ten is a floor.** More pieces may tell of the license.
+- **Two numbers that count different things.** The Times's own search shows 366 pieces with the words "copyright infringement of news content" from May 29, 2025 to December 31, 2026. The ten on the license are a list of known pieces, not the result of one search. And the Times writes more about OpenAI and A.I. (1,855 pieces in the same search) than about Amazon and A.I. (1,393). So 366 and 10 can't be set against each other as shares.
+- **The stories don't say why** the license isn't in them, and nothing here gives a reason.
+
+More in `LIMITS.md`.
+
+## How to check
+
+- Open the articles yourself. Every address is in the tables above and in `sources/articles.tsv`. Search each one for "sued" and for "licens".
+- `python3 build/count.py --check` makes the tables again and stops on one changed digit or word.
+- `python3 build/draw.py` draws both cards (needs Pillow).
+
+## Sources
+
+1. The New York Times, the 17 pieces above.
+2. Press Gazette, "News generative AI deals revealed: Who is suing, who is signing?", December 17, 2026, entries of May 29, 2025 and December 15, 2026: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/

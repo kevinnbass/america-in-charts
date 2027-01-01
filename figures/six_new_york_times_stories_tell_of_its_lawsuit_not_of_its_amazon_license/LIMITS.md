@@ -1,0 +1,13 @@
+# Limits
+
+- **What was counted:** if a piece tells the reader of a lawsuit of the Times over A.I., and if it tells the reader of the license to Amazon. Nothing else about the stories was judged.
+- **The articles as they read on December 31, 2026 and January 1, 2027.** A newspaper can change a page later.
+- **The six are not a sample.** They are stories that name Amazon and tell of the lawsuit, and they do not show how often this happens.
+- **Ten is the least, not the most.** One of the ten is a single line in a briefing.
+- **The lawsuit is not one lawsuit.** The six stories name the suit against OpenAI and Microsoft. Some of the ten name other suits of the Times, too.
+- **"Pays" rests on the license and on reports.** The price is The Wall Street Journal's report, repeated by Press Gazette. The Times calls it undisclosed.
+- **Amazon is not the only one.** On December 15, 2026, after all six stories, the Times Company announced an A.I. license with Google as well. Google was a paying partner before that: the two companies announced a multi-year commercial agreement on February 6, 2023, and Press Gazette gives The Wall Street Journal's report of $100 million over three years (https://pressgazette.co.uk/platforms/google-news-showcase-us/). This page counts only the license with Amazon.
+- **No other newspaper is compared here.**
+- **No rule is claimed.** The page names no rule of the Times that asks for such a note in every story.
+- **The first and the last line of the post are opinion.**
+- **Headlines on the card are partly shortened.** They are whole in the tables. Curly quotation marks are printed straight.

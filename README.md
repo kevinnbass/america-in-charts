@@ -1188,6 +1188,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### University of California: $48 million of its own aid to undocumented students in 2023-24
+
+![A passage from UC's budget: in 2023-24, undocumented students received $48 million in UC-funded need-based financial aid](figures/university_of_california_48_million_dollars_aid_to_undocumented_students_2023_24/CARD.png)
+
+The University of California gave undocumented students, whom federal law bars from Pell Grants, $48 million of its own aid money in 2023-24, and about $440 million in 2023 dollars over the seven school years from 2017-18. What speaks against a big reading: it is 4.7 percent of the university's grants to undergraduates, it fell every year after 2019-20, and the budget doesn't say how much of it came from other students' tuition.
+
+Folder: [figures/university_of_california_48_million_dollars_aid_to_undocumented_students_2023_24/](figures/university_of_california_48_million_dollars_aid_to_undocumented_students_2023_24/) · [LIMITS](figures/university_of_california_48_million_dollars_aid_to_undocumented_students_2023_24/LIMITS.md)
+
 #### High school seniors below the lowest reading level: 20% in 1992, 32% in 2024
 
 ![Share of U.S. 12th graders below the lowest reading level in every test from 1992 to 2024: 20% in 1992, 32% in 2024](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/CARD.png)
@@ -1495,6 +1503,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### Six New York Times stories tell of its lawsuit, not of its Amazon license
+
+![Six Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/CARD.png)
+
+Six New York Times stories from June 27, 2025 to December 3, 2026 name Amazon and tell of the newspaper's lawsuit against OpenAI and Microsoft, and none of the six tells of its A.I. license with Amazon. What speaks against a big reading: at least ten other Times pieces do tell of the license, the first on the day it was announced, May 29, 2025, and six stories don't show how often it is left out.
+
+Folder: [figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/) · [LIMITS](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/LIMITS.md)
 
 #### Congress gave the press its own door to the COVID loans
 

@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Nothing after 2023-24.** That is the last school year in UC's 2026-27 budget, made in June 2026. "Now" and "today" can't be taken from it.
+- **UC, not all of California.** California State University and the community colleges are not in these numbers.
+- **Aid, in UC's words "need-based financial aid".** UC's Accountability Reports call the same kind of money "need-based UC grants". Dream Loans are named apart: about $2 million in 2023-24.
+- **Not a count of people.** The budget gives dollars only. The last number of students in the Accountability Reports used here is about 4,200 in 2020-21, for Cal Grants or UC grants together. It can't be divided into the $48 million of another year.
+- **Two reports, two totals.** For Cal Grants and UC's aid together the budget has $100, $114, $106 and $98 million for 2017-18 to 2020-21; the Accountability Report has $94.9, $95.8, $99.9 and $90 million. Neither explains the difference. The seven-year sum rests on the budgets alone (`tables/2_students_with_grants.tsv`).
+- **Rounded numbers.** UC prints whole millions. If each were half a million lower or higher, the seven years would come to $439 or $447 million in 2023 dollars.
+- **2023 dollars.** Each school year was converted with the consumer price index of the calendar year in which it began. The sum as printed, without that, is $386 million.
+- **Where the money came from.** UC says how it funds its aid programs as a whole. It doesn't say it for this group. So "largely from tuition and fee increases" is true of the programs, and the share within the $48 million is not in the budget.
+- **45% is a share of the increase, not of the whole tuition.** Of all undergraduate tuition and the Student Services Fee, UC says nearly 30% was set aside on average.
+- **Undocumented is UC's word.** AB 540 also covers U.S. citizens who count as nonresidents. They are not in the $48 million. They are in another number: nonresident tuition that UC didn't charge AB 540 students, $162.0 million in 2023-24. That number is not used here for that reason.
+- **The law of 2011.** AB 131 opened state aid. UC governs itself under the state constitution; it writes that undocumented students have been eligible for its grants since 2013 under the California Dream Act.
+- **No cause.** The budgets don't say why the sum fell.
+- **The report on student aid** has 2024-25 on its cover and 2023-24 at the foot of its pages. Its words on filling in for Pell Grants carry no dollar number.

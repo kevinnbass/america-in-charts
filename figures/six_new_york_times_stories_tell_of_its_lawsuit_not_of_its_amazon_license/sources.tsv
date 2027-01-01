@@ -1,0 +1,4 @@
+file	source	address	day_opened	sha256	what_it_is
+sources/articles.tsv	The New York Times, 17 pieces, May 29, 2025 to December 8, 2026	each address is in the file	December 31, 2026 and January 1, 2027	see MANIFEST.sha256	day, headline, address and what each piece tells; no text of the Times is published here
+not published here	Press Gazette, "News generative AI deals revealed: Who is suing, who is signing?", December 17, 2026	https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/	January 1, 2027	5384523e66a74cfd03daa61b2e286201253b2aa10c7496794ce9e301f41b6a45	the tracker's entries on Amazon (May 29, 2025) and Google (December 15, 2026)
+sources/short_quotations.tsv	The New York Times and Press Gazette	each address is in the file	December 31, 2026 and January 1, 2027	see MANIFEST.sha256	three short quotations
