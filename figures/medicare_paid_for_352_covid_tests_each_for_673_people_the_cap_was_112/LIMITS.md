@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Paid claims, not tests in a closet.** The count is of tests on claims that Medicare paid. The auditors did not review providers' records. The numbers don't show that a person ordered, got or used the tests, and nothing here is a charge against any of the 673 people.
+- **"At least 352" is a floor.** The text of the report says "at least 240" over the cap of 112, its chart says "over 240". The lower reading is used. The report doesn't give the highest number.
+- **The five providers.** They were paid for tests for 481 of the 673 people. The report doesn't say how many of each person's tests were theirs, what kind of providers they are or what they were paid. It doesn't name them and doesn't accuse them.
+- **112 is the most, not a right to 112 at any time.** The cap was eight in each calendar month. What somebody left unused in one month didn't carry over. Somebody could be over the monthly cap without ever reaching 112.
+- **Up to $453,804,367** is the report's upper figure for potentially improper payments in the whole program. It isn't a proven loss, and it isn't the bill of the 673 people or of the five providers.
+- **Two counts that overlap.** 38,690,842 tests were over the monthly cap, 4,377,777 over the cap for the whole program. They can't be added.
+- **Person-months, not people.** One person can be counted in several months. The report puts the number of people over the monthly cap at nearly 3.2 million.
+- **$412 million demanded isn't money returned,** and it can't be set off against the $454 million: the letter doesn't tie the two together. It is a figure of November 26, 2024.
+- **"Evidence of likely fraud"** are words of Medicare's agency of August 2023 about "suspicious entities" in general. They aren't about the five providers or the 673 people.
+- **Other tests aren't in it.** Tests mailed to homes by the government, tests in a laboratory and tests that people bought are not counted.
+- **The data** were taken out in May 2024 for the monthly payments. The auditors did not assess whether the file was complete.

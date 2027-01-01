@@ -1,0 +1,25 @@
+key	value	page	words_or_place_in_the_report
+program_start	2022-04-04	1	"The Demonstration ran from April 4, 2022, through May 11, 2023"
+program_end	2023-05-11	1	"The Demonstration ran from April 4, 2022, through May 11, 2023"
+cap_per_month	8	3	"up to eight OTC tests per enrollee, per calendar month"
+calendar_months	14	3	"during the 14-month Demonstration period"
+cap_whole_program	112	3	"each enrollee could have received up to 112 OTC tests"
+regions	12	2	"12 defined geographic areas (known as MAC jurisdictions)"
+paid_dollars	2891606712	6, 11	paid to providers for the tests
+providers	36773	6, 11	providers paid
+claims	32590601	6, 11	Medicare Part B claims
+tests	250913305	6, 11	tests on those claims
+people	11830292	6, 11	enrollees
+person_months	27569561	6, 11	enrollee-months
+person_months_within_cap	24311293	6	enrollee-months in accordance with the limit
+person_months_over_cap	3258268	6	enrollee-months over the monthly limit
+over_cap_dollars_up_to	453804367	6, 7	"up to $453,804,367 in potentially improper payments"
+over_cap_tests	38690842	6, 7	tests over the monthly limit
+over_cap_several_regions	3153410	7	enrollee-months with at least two providers from different jurisdictions
+over_cap_one_region	104858	7	enrollee-months with providers in one jurisdiction
+people_over_112	95955	6, 8	enrollees over the whole-program limit
+tests_over_112	4377777	6, 8	tests over the whole-program limit
+people_at_least_240_over	673	9	"673 enrollees received at least 240 OTC tests over the 112-quantity limit"
+at_least_over	240	9	"673 enrollees received at least 240 OTC tests over the 112-quantity limit"
+providers_behind_481	5	9	"5 providers received payments for OTC tests provided to 481 of the 673 enrollees (71 percent)"
+people_of_those_providers	481	9	"5 providers received payments for OTC tests provided to 481 of the 673 enrollees (71 percent)"

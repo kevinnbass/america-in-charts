@@ -522,6 +522,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Medicare capped free COVID tests at 112 a person and paid for at least 352 each for 673 people
+
+![Squares, one for each test: 112 tests, the most the cap allowed, beside at least 352 tests paid for each of 673 people](figures/medicare_paid_for_352_covid_tests_each_for_673_people_the_cap_was_112/CARD.png)
+
+From April 2022 to May 2023, Medicare capped free home COVID tests at eight a month, 112 a person in all, and paid claims for at least 352 each for 673 people; five providers were paid for tests for 481 of them. What speaks against a big reading: 673 people are about 6 in 100,000 of those with a paid test, 65% of the 95,955 people over 112 were over by 40 tests or fewer, 88% of person-months stayed within the cap, and the auditors counted paid claims without reviewing providers' records.
+
+Folder: [figures/medicare_paid_for_352_covid_tests_each_for_673_people_the_cap_was_112/](figures/medicare_paid_for_352_covid_tests_each_for_673_people_the_cap_was_112/) · [LIMITS](figures/medicare_paid_for_352_covid_tests_each_for_673_people_the_cap_was_112/LIMITS.md)
+
 #### A FEMA crew skipped 11 Florida homes over Trump signs
 
 ![The passage of page 9 with the note "did not visit due to Trump flag" marked in yellow, and the number 11](figures/fema_crew_skipped_11_florida_homes_over_trump_signs_in_2024/CARD.png)
