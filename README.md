@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### America stopped making families: ten links, one after the other
+
+![Ten counts of the American family on one time line, each with the year it was last at its best, 1957 to 1982](figures/america_stopped_making_families_ten_links_that_broke_one_after_another/CARD.png)
+
+Ten counts of how America makes families, from 1957 to 2026, side by side: births over deaths, homes raising a child, children without a father at home, men with a wife, never-married men, women who never gave birth, big families, the only child. Four broke and have held since about 1990, six kept breaking: what stopped is the start of families, not their size. Every line comes from a page of this repository. What speaks against a big reading: many people start later, older women without a birth are fewer than in 2012, and nothing here measures why.
+
+Folder: [figures/america_stopped_making_families_ten_links_that_broke_one_after_another/](figures/america_stopped_making_families_ten_links_that_broke_one_after_another/) · [LIMITS](figures/america_stopped_making_families_ten_links_that_broke_one_after_another/LIMITS.md)
+
 #### The only child became twice as common
 
 ![Share of mothers aged 40 to 44 with just one child, 1976 to 2024: 11% in 1976, 22% in 2024](figures/mothers_with_just_one_child_11_percent_in_1976_22_percent_in_2024/CARD.png)
