@@ -34,7 +34,7 @@ Folder: [figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_califor
 
 ![Share of children in a home with aid, 37% in 1998 and 57% in 2025, and in poverty, 19% and 13%](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/CARD.png)
 
-In 2025, 56.5% of American children lived in a home where somebody got aid from programs for low incomes (36.9% in 1998), and 13.4% were poor (18.9% in 1998); of the lunches served in the school lunch program, 72.8% were free or reduced-price in fiscal 2026 (preliminary), against 15.1% in 1969. What speaks against a big reading: one person in the home and one free lunch are enough to count, the lunch share has hardly moved since 2014 (71.6%), and with school lunch left out the share of children in homes with aid is 39.0%, down from 46.8% in 2014.
+In 2025, 56.5% of American children lived in a home where somebody got aid from programs for low incomes (36.9% in 1998), and 13.4% were poor (18.9% in 1998); of the lunches served in the school lunch program, 72.8% were free or reduced-price in fiscal 2026 (preliminary), against 15.1% in 1969. What speaks against a big reading: one person in the home is enough to count, such as one child with a free or reduced-price school lunch, the lunch share has hardly moved since 2014 (71.6%), and with school lunch left out the share of children in homes with aid is 39.0%, down from 46.8% in 2014.
 
 Folder: [figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/) · [LIMITS](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/LIMITS.md)
 

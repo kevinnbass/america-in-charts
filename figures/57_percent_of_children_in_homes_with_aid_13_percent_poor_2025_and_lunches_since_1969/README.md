@@ -135,7 +135,7 @@ No. Under the Community Eligibility Provision a school can feed every child free
 - The makers, not taxpayers, cover most of the price of the formula.
 
 ## What speaks against a big reading
-- One person in the home is enough, and one free lunch counts. The Census Bureau writes that not every person counted got the aid themselves.
+- One person in the home is enough: one child with a free or reduced-price school lunch counts. The Census Bureau writes that not every person counted got the aid themselves.
 - Since 2014 little has changed in the lunches: 71.6% then, 72.8% in 2026.
 - With school lunch left out, the share of children in homes with aid was highest in 2014 (46.8%) and has come down to 39.0%.
 - Medicaid's share of births is down, too, from 42.7% in 2016.

@@ -70,6 +70,7 @@ More in `LIMITS.md`.
 - **senate:** Senate Special Committee on Aging, hearing of April 19, 2007: https://www.govinfo.gov/content/pkg/CHRG-110shrg37150/html/CHRG-110shrg37150.htm
 - **whi:** Women's Health Initiative, JAMA, July 17, 2002: the summary, as the open index OpenAlex carries it: https://doi.org/10.1001/jama.288.3.321
 - **uspstf_h:** U.S. Preventive Services Task Force, hormone therapy, statement of 2002, as printed January 15, 2003: https://www.aafp.org/pubs/afp/issues/2003/0115/p358.html
+- **uspstf_h2022:** U.S. Preventive Services Task Force, hormone therapy, November 1, 2022: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/menopausal-hormone-therapy-preventive-medication
 - **fda_h:** Food and Drug Administration, news release, November 10, 2025: https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy
 - **gao:** General Accounting Office, GAO-04-110, December 2003: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-04-110/pdf/GAOREPORTS-GAO-04-110.pdf
 - **bodie:** U.S. Court of Appeals for the Eleventh Circuit, Bodie v. Purdue Pharma, June 6, 2007: https://media.ca11.uscourts.gov/opinions/unpub/files/200513834.pdf

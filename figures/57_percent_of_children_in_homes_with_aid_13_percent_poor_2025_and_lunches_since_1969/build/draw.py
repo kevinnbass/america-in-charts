@@ -54,5 +54,5 @@ def card2():
     c.t(X(a), Y(POOR[a]) + 130, f'{POOR[a]:.0f}%', 170, INK2, 700, 'lt'); c.t(X(z) + 30, Y(POOR[z]) + 50, f'{POOR[z]:.0f}%', 200, INK2, 700, 'rt'); c.t(X(2012), Y(POOR[2012]) + 70, 'In poverty', 96, INK2, 600, 'mt')
     c.t(X(2021) - 50, Y(aid(2021)) - 10, 'Pandemic', 78, MUTE, 600, 'rm')
     for y in (a, 2005, 2015, z): b = y in (a, z); c.t(X(y), y0 + 35, str(y), 84, INK if b else MUTE, 700 if b else 400, 'ma')
-    c.foot(3135, ['One person in the home is enough, and one free school lunch counts. Without school', 'lunch: 26% in 1998, 39% in 2025. Poverty counts cash income. Source: Census Bureau.']); c.save('CARD.png')
+    c.foot(3135, ['One person in the home is enough: one child with a free or reduced-price school lunch', 'counts. Without school lunch: 26% in 1998, 39% in 2025. Poverty counts cash income.', 'Source: Census Bureau.']); c.save('CARD.png')
 card1(); card2()
