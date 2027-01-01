@@ -24,7 +24,7 @@ class Card:
         s.i = s.i.crop((0, 0, W, y + 40)); s.h = y + 40
     def save(s, n): assert s.h <= 1.25 * W, s.h; s.i.save(f'{ROOT}/{n}', optimize=True)
 def card1():
-    c = Card(3750); c.head('United States, 1970 to 2025', ['Parent born abroad: 7% of', 'children in 1970, 26% in 2025'], ['Share of children with a parent born in another country'])
+    c = Card(3750); c.head('United States, 1970 to 2025', ['Parent or child born abroad:', '7% in 1970, 26% in 2025'], ['Share of children born in another country or with a parent who was'])
     x0, x1, y0, y1 = 300, 2700, 2940, 1150; X = lambda y: x0 + 60 + (y - 1970) * (x1 - x0 - 60) / 55; Y = lambda p: y0 - p * (y0 - y1) / 30
     for p in (0, 10, 20): c.d.rectangle([x0, Y(p) - 2, x1, Y(p) + 1], fill=LINE); c.t(x0 - 30, Y(p), f'{p}%', 78, MUTE, 400, 'rm')
     S = dict(sorted(SHARE.items())); pts = [(X(y), Y(p)) for y, p in S.items()]; c.d.polygon([(pts[0][0], y0)] + pts + [(pts[-1][0], y0)], fill=SOFT); c.d.line(pts, fill=ACC, width=24, joint='curve')
@@ -32,7 +32,7 @@ def card1():
     for y in (1970, 1990, 2000, 2025): b = y in (1970, 2025); c.t(X(y), y0 + 55, str(y), 84, INK if b else MUTE, 700 if b else 400, 'ma')
     c.t(X(1970) + 70, Y(S[1970]) + 90, f'{S[1970]:.0f}%', 230, INK, 700, 'lt'); c.t(X(2025) + 60, Y(S[2025]) - 90, f'{S[2025]:.0f}%', 230, ACCT, 700, 'rs')
     for y in (1990, 2000): c.t(X(y) - 30, Y(S[y]) - 60, f'{S[y]:.0f}%', 130, INK2, 600, 'rs')
-    c.foot(3130, ['1970, 1990, 2000: census. From 2006: yearly Census survey (not 2020).', '1970: under 15. Later: under 18, living with a parent.', 'Source: U.S. Census Bureau.']); c.save('CARD.png')
+    c.foot(3130, ['1970, 1990, 2000: census. From 2006: yearly Census survey (not 2020).', '1970: under 15. Later: under 18, living with a parent, by the parent\'s birthplace.', 'People born abroad to American parents don\'t count as born abroad.', 'Source: U.S. Census Bureau.']); c.save('CARD.png')
 GRID = """AK,,,,,,,,,,ME|,,,,,,,,,VT,NH|WA,ID,MT,ND,MN,IL,WI,MI,NY,RI,MA|OR,NV,WY,SD,IA,IN,OH,PA,NJ,CT,|CA,UT,CO,NE,MO,KY,WV,VA,MD,DE,|,AZ,NM,KS,AR,TN,NC,SC,,,|,,,OK,LA,MS,AL,GA,,,|HI,,,TX,,,,,FL,,"""
 AB = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(), ST))
 def card2():

@@ -1,12 +1,12 @@
-# In 1970, 7% of children in America had a parent born in another country. In 2025 it was 26%.
+# In 1970, 7% of children in America were born in another country or had a parent who was. In 2025 it was 26%.
 
-**That's 17.7 million children in 2025. 85% of them were American citizens at birth.**
+**17.7 million children lived with a parent born in another country in 2025. 85% of them were American citizens at birth.**
 
-![Share of children with a parent born in another country, 1970 to 2025: 7% in 1970, 13% in 1990, 19% in 2000, 26% in 2025](CARD.png)
+![Share of children with a parent born in another country (1970: or born there themselves), 1970 to 2025: 7% in 1970, 13% in 1990, 19% in 2000, 26% in 2025](CARD.png)
 
 | | 1970 | 1990 | 2000 | 2006 | 2018 | 2025 |
 |---|---|---|---|---|---|---|
-| Children with a parent born in another country, percent | 7 | 13 | 19 | 23 | 26 | 26 |
+| Children with a parent born in another country (1970: or born there themselves), percent | 7 | 13 | 19 | 23 | 26 | 26 |
 
 ## By state
 In 1990 there were 3 states where at least 1 in 5 children lived with a parent born in another country: California, Hawaii and New York. In 2000 there were 9. In 2025 there were 21.

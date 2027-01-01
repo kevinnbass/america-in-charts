@@ -44,10 +44,10 @@ def test():
     def ok(what, got, want):
         nonlocal bad; good = got == want; bad += not good; print('OK ' if good else 'BAD', what, got, '' if good else f'expected {want}')
     r = lambda s, *ys: [round(pct(s[y])) for y in ys]
-    ok('Houston 1970 and 2025, percent', r(HOU, 1970, 2025), [3, 30]); ok('Houston 1970 and 2025, people born abroad', (HOU[1970][1], HOU[2025][1]), (37501, 718529))
+    ok('Houston 1970 and 2025, percent', r(HOU, 1970, 2025), [3, 30]); ok('Houston 1970 and 2025, foreign-born people', (HOU[1970][1], HOU[2025][1]), (37501, 718529))
     ok('Houston 1940, 1950, 1960, 1980, 1990, 2000', r(HOU, 1940, 1950, 1960, 1980, 1990, 2000), [4, 3, 3, 10, 18, 26]); ok('Houston 1920, 1930', r(HOU, 1920, 1930), [9, 6])
-    g, f = HOU[2025][0] - HOU[1970][0], HOU[2025][1] - HOU[1970][1]; ok('Houston grew by; percent of it born abroad', (g, round(100 * f / g)), (1164366, 58))
-    ok('United States born abroad, 1970 and 2025, millions', (round(USA[1970][1] / 1e6, 1), round(USA[2025][1] / 1e6, 1)), (9.6, 50.4)); ok('Texas 1970 and 2025, percent', (round(pct(TEX[1970]), 1), round(pct(TEX[2025]), 1)), (2.8, 18.5))
+    g, f = HOU[2025][0] - HOU[1970][0], HOU[2025][1] - HOU[1970][1]; ok('Houston grew by; percent of it foreign-born', (g, round(100 * f / g)), (1164366, 58))
+    ok('United States foreign-born, 1970 and 2025, millions', (round(USA[1970][1] / 1e6, 1), round(USA[2025][1] / 1e6, 1)), (9.6, 50.4)); ok('Texas 1970 and 2025, percent', (round(pct(TEX[1970]), 1), round(pct(TEX[2025]), 1)), (2.8, 18.5))
     a = {n: (100 * CITY[1970, n][2] / CITY[1970, n][0], pct(ACS[2025, n])) for n in BIG}
     ok('biggest cities of 1970: all, share went up', (len(a), sum(y > x for x, y in a.values())), (50, 48)); ok('the two where it did not', sorted(n for n, (x, y) in a.items() if y <= x), ['Cleveland city, OH', 'Rochester city, NY'])
     ok('at least tripled', sum(y >= 3 * x for x, y in a.values()), 28)

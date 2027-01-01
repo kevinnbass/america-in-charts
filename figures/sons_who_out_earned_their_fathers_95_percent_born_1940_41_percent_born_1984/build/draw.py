@@ -25,7 +25,7 @@ class Card:
         s.i = s.i.crop((0, 0, W, y + 40)); s.h = y + 40
     def save(s, n): assert s.h <= 1.25 * W, s.h; s.i.save(f'{ROOT}/{n}', optimize=True)
 def card1():
-    c = Card(3750); c.head('United States, sons born 1940 to 1984', ['95% of sons out-earned', 'their fathers. Then 41%.'], ['Share with a higher income at 30 than their father had at', 'about that age, by the son\'s year of birth. After inflation.'])
+    c = Card(3750); c.head('United States, sons born 1940 to 1984', ['95% of sons matched or', 'beat their fathers. Then 41%.'], ['Share with at least as much income at 30 as their father had', 'at about that age, by the son\'s year of birth. After inflation.'])
     x0, x1, y0, y1 = 280, 2760, 3070, 1200; X = lambda y: x0 + (y - 1940) * (x1 - x0) / 44; Y = lambda p: y0 - p * (y0 - y1) / 100
     for p in (0, 25, 50, 75, 100): c.d.rectangle([x0, Y(p) - 2, x1, Y(p) + 1], fill=LINE); c.t(x0 - 30, Y(p), f'{p}%', 78, MUTE, 400, 'rm')
     pts = [(X(y), Y(SONS[y])) for y in YEARS]; c.d.polygon([(x0, y0)] + pts + [(x1, y0)], fill=SOFT)
@@ -37,7 +37,7 @@ def card1():
     c.t(X(1984) - 40, Y(12), f'{r0(SONS[1984])}%', 270, ACCT, 700, 'rs'); c.t(X(1984) - 40, Y(12) + 110, 'of sons born in 1984', 92, INK2, 600, 'rs')
     c.foot(3245, ['Every year of birth. Each man\'s own income, not his household\'s.', 'Source: Opportunity Insights, Harvard University; census, survey, tax records.']); c.save('CARD.png')
 def card2():
-    c = Card(3750); c.head('United States, sons born 1940 and 1984', ['Middle-income fathers: 96%', 'of sons passed them. Then 39%.'], ['Share of sons with a higher income at 30 than their father', 'had at about that age, by the father\'s income'])
+    c = Card(3750); c.head('United States, sons born 1940 and 1984', ['Middle-income fathers: 96%', 'of sons did as well. Then 39%.'], ['Share of sons with at least as much income at 30 as their', 'father had at about that age, by the father\'s income'])
     x0, x1, y0, y1 = 150, 2850, 2960, 1400; w = (x1 - x0) / 5; Y = lambda p: y0 - p * (y0 - y1) / 100; names = ('Lowest', 'Second', 'Middle', 'Fourth', 'Highest')
     c.d.rectangle([x0, y0, x1, y0 + 3], fill='#cfc9bb')
     c.d.rectangle([L, 1160, L + 70, 1230], fill='#a39e92'); c.t(L + 100, 1195, 'Born in 1940', 84, INK2, 600, 'lm'); c.d.rectangle([L + 800, 1160, L + 870, 1230], fill=ACCT); c.t(L + 900, 1195, 'Born in 1984', 84, INK2, 600, 'lm')

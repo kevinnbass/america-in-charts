@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Children in the United States with a parent born in another country: makes the tables from sources/ and checks every number of the post.
+"""Children in the United States with a parent born in another country (1970: or born there themselves): makes the tables from sources/ and checks every number of the post.
   python3 build/count.py           writes tables/*.tsv, then checks
   python3 build/count.py --check   writes nothing; exit 1 when a number or a table has changed
 Python 3, standard library only."""
@@ -39,8 +39,8 @@ def states():
     return o
 ALL = states(); ST = {k: v for k, v in ALL.items() if k not in ('United States', 'District of Columbia')}
 def tables():
-    T = {'1_children_with_a_parent_born_abroad_1970_to_2025.tsv': [['year', 'children_with_a_parent_born_abroad', 'children_counted', 'percent', 'margin_in_points', 'who_is_counted']]
-         + [[1970, *C70, f'{SHARE[1970]:.2f}', '', 'census, all children under 15']] + [[y, *v, f'{SHARE[y]:.2f}', '', 'census, children under 18 who live with a parent'] for y, v in CEN.items()]
+    T = {'1_children_with_a_parent_born_abroad_1970_to_2025.tsv': [['year', 'children_with_a_parent_born_abroad_in_1970_also_those_born_abroad_themselves', 'children_counted', 'percent', 'margin_in_points', 'who_is_counted']]
+         + [[1970, *C70, f'{SHARE[1970]:.2f}', '', 'census, all children under 15; those born abroad themselves are in the count']] + [[y, *v, f'{SHARE[y]:.2f}', '', 'census, children under 18 who live with a parent'] for y, v in CEN.items()]
          + [[y, v[0], v[1], f'{SHARE[y]:.2f}', f'{v[2]:.2f}', 'yearly survey, children under 18 who live with a parent'] for y, v in sorted(ACS.items())],
          '2_states_1990_2000_2025.tsv': [['state', 'percent_1990', 'percent_2000', 'percent_2025', 'margin_2025_in_points']] + [[k, v[0], v[1], f'{v[2]:.1f}', f'{v[3]:.1f}'] for k, v in sorted(ALL.items(), key=lambda x: -x[1][2])]}
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in T.items()}
@@ -49,6 +49,8 @@ def check():
     def ok(what, got, want): print('OK ' if got == want else 'BAD', what, got, '' if got == want else f'wanted {want}'); got == want or bad.append(what)
     s = lambda y: round(SHARE[y])
     ok('percent, 1970, 1990, 2000, 2025', (s(1970), s(1990), s(2000), s(2025)), (7, 13, 19, 26)); ok('1970 under 20, percent', round(100 * C70_20[0] / C70_20[1]), 7)
+    d = next(r for r in tsv('acs_b05009_united_states.tsv') if r['year'] == '2025'); own = sum(I(d, f'E{i:03}') for i in (5, 15, 23, 33)) - sum(I(d, f'E{i:03}') for i in (9, 12, 19, 27, 30, 37))  # born abroad themselves, parents not
+    ok('2025 counted as in 1970, with the children born abroad themselves, percent', round(100 * (ACS[2025][0] + own) / ACS[2025][1], 1), 26.2)
     ok('million children in 2025', round(ACS[2025][0] / 1e6, 1), 17.7); ok('of them citizens at birth, percent', round(100 * ACS[2025][3] / ACS[2025][0]), 85)
     ok('every survey from 2006 to 2025 but 2020', sorted(ACS), [y for y in range(2006, 2026) if y != 2020])
     late = [SHARE[y] for y in ACS if y >= 2018]; ok('2018 to 2025, lowest and highest', (round(min(late), 1), round(max(late), 1)), (25.7, 26.5))

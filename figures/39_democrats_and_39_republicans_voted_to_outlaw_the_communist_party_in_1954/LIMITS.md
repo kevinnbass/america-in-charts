@@ -1,0 +1,19 @@
+# What these papers can't carry
+- **Opinions.** "We were taught to laugh at the Red Scare", "punch line" and "it was right in 1954" are opinions. No paper here measures how the country talked about communism.
+- **No thread from the Act to the agents.** The papers don't show that the Act, used or unused, had anything to do with Cuba's three agents. The prosecutor of 2024 and the Congress of 1954 used nearly the same words; nothing shows that one had the other in mind.
+- **"Outlawed"** is the Act's own word: its title is "An Act to outlaw the Communist Party", and section 841 says that the party "should be outlawed". What it did was to take away the party's legal rights and to put members under an older law. Membership alone was no crime under it, by the word of its Republican manager in the Senate (August 19, 1954, page 15102); a Democrat in the House said the opposite (page 15237).
+- **The roll call prints names, not parties.** The parties come from two lists for each chamber, and the lists agree on every name. The Senate Historical Office gives Wayne Morse three parties over his years; in August 1954 he sat as an independent.
+- **17 senators didn't vote.** Nine Republicans, McCarthy among them, and seven Democrats were announced as yes. For Byrd of Virginia no position is given.
+- **The House list** was taken from the scan's text layer; the names that it garbles were read from the picture of pages 15236 and 15237. Its sums are the printed ones: 265, 2 and 164.
+- **The code documents.** They were "unidentified". Who in the White House gave the order, the history doesn't say. Copies may have been made; the archives of the CIA and the NSA have none.
+- **Los Alamos.** "At least four agents" is the count of the history of 1996. It names three and a fourth by a cover name. It doesn't say that each was there on the day the documents went back.
+- **Stalin and the bomb.** The sentence is the history's own.
+- **The cash.** The running count is dated up to April 1968 ($5.78 million). The article gives the total of more than $28 million without a date. The operation ended in 1977. The pale part of the bar on the second card stands for that gap. The money that earlier couriers brought isn't in the count.
+- **The FBI passed the cash on to the party,** and worried that it could be accused of funding it. The article says so.
+- **The serial numbers.** The FBI first wrote down every one and later the first and last number of each stack.
+- **Ana Montes.** "Cuba's agent for eight years" counts from December 1984 to February 1993. She worked for the Defense Intelligence Agency, the Pentagon's spy agency. She said that the meetings in Washington ran from about January 1986 to late 1998. Her rule was for classified papers: she did photograph reports on her own security file, which had been released to her, and passed them to the Cubans (page 28). She said that she wasn't a Communist.
+- **Kendall Myers.** He was first a contract instructor at the State Department. The first year in which the release shows him there after his recruitment is 1983. The release says of him and his wife that they "communicated with CuIS by this method", the encrypted shortwave messages.
+- **Victor Manuel Rocha** was convicted as an agent of a foreign government, not of espionage. His post in Havana is called "Deputy Principal Secretary of the State Department's U.S. Interests Section". Nothing shows that those who sent him knew for whom he worked.
+- **The law of 1993** speaks of "many United States laws" as relics. It doesn't call the Communist Control Act one by name. It lists the Act among laws that shouldn't be read as directed against Russia.
+- **The memorandum** tells the Attorney General to determine whether liability may lie, and to act "as appropriate and consistent with applicable law, including all constitutional guarantees". It names no person and no group.
+- **Nobody living is called a Communist here.**

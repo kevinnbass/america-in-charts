@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sons who had a higher income at 30 than their fathers: makes the tables from sources/ and checks every number of the post.
+"""Sons who had at least as much income at 30 as their fathers: makes the tables from sources/ and checks every number of the post.
   python3 build/count.py           writes tables/*.tsv
   python3 build/count.py --check   counts again, compares with the tables and with the numbers in the post; exit 1 on any difference"""
 import csv, os, sys

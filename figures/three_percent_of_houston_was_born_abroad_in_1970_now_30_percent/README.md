@@ -1,12 +1,12 @@
-# 3% of Houston was born abroad in 1970. Now it's 30%.
+# 3% of Houston was foreign-born in 1970. Now it's 30%.
 
-**In 1970, 37,501 of Houston's 1.23 million people were born abroad, 3%. In 2025 it was 718,529 of 2.40 million, 30%.**
+**In 1970, 37,501 of Houston's 1.23 million people were foreign-born, 3%. In 2025 it was 718,529 of 2.40 million, 30%.**
 
 **In 48 of the 50 biggest cities of 1970, the share was higher in 2025.**
 
-![Share of Houston's people born abroad, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](CARD.png)
+![Share of Houston's people who were foreign-born, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](CARD.png)
 
-| Born abroad | 1970 | 2000 | 2025 |
+| Foreign-born | 1970 | 2000 | 2025 |
 |---|---|---|---|
 | Houston | 3.0% | 26.4% | 30.0% |
 | Texas | 2.8% | 13.9% | 18.5% |
@@ -16,7 +16,7 @@ President Lyndon Johnson signed the immigration law of October 3, 1965 with thes
 
 All years, all 50 cities, Texas and the country: `tables/`.
 
-![100 people in Houston in 1970 and in 2025: 3 and then 30 born abroad](CARD_2.png)
+![100 people in Houston in 1970 and in 2025: 3 and then 30 foreign-born](CARD_2.png)
 
 ## Sources
 - U.S. Census Bureau, nativity tables 23 (cities) and 14 (states and the country), February 2, 2006: every census to 2000.

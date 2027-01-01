@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### He was jailed for 12 months over child support, and the line on whether he could pay was blank
+
+![The line on the court's form about the ability to pay, the Supreme Court's words that the judge left it as is, and the number 12 months](figures/jailed_12_months_over_child_support_and_the_line_on_whether_he_could_pay_was_blank/CARD.png)
+
+In January 2008 a South Carolina judge jailed a father for 12 months over $5,728.76 in unpaid child support, without a lawyer and with the form's line on whether he could pay left blank; in 2011 the Supreme Court ruled that this violated the Constitution, but that no poor parent automatically gets a lawyer at such a hearing. What speaks against a big reading: it is one case, the father won, the ruling names four protections for parents without a lawyer, and in the one study cited 6 of 7 fathers with child support debt were not jailed for it.
+
+Folder: [figures/jailed_12_months_over_child_support_and_the_line_on_whether_he_could_pay_was_blank/](figures/jailed_12_months_over_child_support_and_the_line_on_whether_he_could_pay_was_blank/) · [LIMITS](figures/jailed_12_months_over_child_support_and_the_line_on_whether_he_could_pay_was_blank/LIMITS.md)
+
 #### An unmarried father has no custody until a court acts, in Ohio and 5 more States
 
 ![Ohio's sentence with the words "sole residential parent and legal custodian" marked, and the number 51,000: unmarried women in Ohio with a new baby, by a survey of 2023](figures/an_unmarried_father_has_no_custody_until_a_court_acts_in_ohio_and_5_more_states/CARD.png)
@@ -407,6 +415,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### From school to the grave: four official numbers on which America's men came off worse
+
+![Four pairs of bars, boys and men against girls and women: suspended from school 6.8 and 3.0 percent, reported sexual misconduct by staff in juvenile lockups 6.1 and 2.9 percent, average prison sentence for killing a spouse 16.5 and 6 years, of 100 born how many miss 65, 19 and 12](figures/from_school_to_the_grave_suspended_6_8_and_3_0_percent_prison_16_5_and_6_years_men_and_women/CARD.png)
+
+Four official numbers from school to the grave on which America's men came off worse: 6.8 percent of boys and 3.0 percent of girls were suspended from public school (2017-18), 6.1 and 2.9 percent reported sexual misconduct by staff in juvenile lockups (2018), husbands got 16.5 years on average for killing a wife and wives 6 for killing a husband (cases of 1988, 75 largest counties), and at the death rates of 2024, 19 of 100 boys and 12 of 100 girls don't reach 65. What speaks against a big reading: the four were picked for one story and no paper gives them a common cause, more of the husbands had a record, and women fare worse in other official numbers.
+
+Folder: [figures/from_school_to_the_grave_suspended_6_8_and_3_0_percent_prison_16_5_and_6_years_men_and_women/](figures/from_school_to_the_grave_suspended_6_8_and_3_0_percent_prison_16_5_and_6_years_men_and_women/) · [LIMITS](figures/from_school_to_the_grave_suspended_6_8_and_3_0_percent_prison_16_5_and_6_years_men_and_women/LIMITS.md)
 
 #### The UN has a day for toilets and none for men or boys
 
@@ -1194,11 +1210,11 @@ In 1970, 30 percent of the working men in America had a job in manufacturing, in
 
 Folder: [figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/) · [LIMITS](figures/men_in_manufacturing_30_percent_in_1970_13_percent_in_2025/LIMITS.md)
 
-#### 95% of sons out-earned their fathers. Then 41%.
+#### 95% of sons matched or beat their fathers. Then 41%.
 
-![Share of sons with a higher income at 30 than their father, by the son's year of birth: 95% for 1940, 80% for 1950, 41% for 1984](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/CARD.png)
+![Share of sons with at least as much income at 30 as their father, by the son's year of birth: 95% for 1940, 80% for 1950, 41% for 1984](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/CARD.png)
 
-Of the sons born in 1940, 95 percent had a higher income at 30 than their fathers had at about that age, of those born in 1984 it was 41 percent, every year of birth between out of the table of Opportunity Insights. What speaks against a big reading: it's an estimate, most of the fall was over by the sons born in 1964, and a count of real families that measures the fathers later in life comes out flat, at 47 and 50 percent.
+Of the sons born in 1940, 95 percent had at least as much income at 30 as their fathers had at about that age, of those born in 1984 it was 41 percent, every year of birth between out of the table of Opportunity Insights. What speaks against a big reading: it's an estimate, most of the fall was over by the sons born in 1964, and a count of real families that measures the fathers later in life comes out flat, at 47 and 50 percent.
 
 Folder: [figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/) · [LIMITS](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/LIMITS.md)
 
@@ -1984,6 +2000,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### 39 Democrats and 39 Republicans voted to outlaw the Communist Party in 1954
+
+![The Senate roll call of August 19, 1954 on the Communist Control Act: 39 Democrats and 39 Republicans for it, each by name, none against, one independent for it](figures/39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/CARD.png)
+
+On August 19, 1954, the Senate passed the Communist Control Act 79 to 0, with 39 Democrats, 39 Republicans and one independent; the FBI then counted over $140 million (dollars of 2026) in cash from Moscow for the American Communist Party from 1958 on, and from 1984 to 2001 Cuba had three agents inside the American government at once. What speaks against a big reading: no paper joins the Act and Cuba's agents, and the penalties on members that the Act borrowed were repealed by 1993.
+
+Folder: [figures/39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/](figures/39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/) · [LIMITS](figures/39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/LIMITS.md)
+
 #### An American party wants police and army replaced by "the armed people"
 
 ![Two sentences of the program with the key words in yellow, and five bars with the votes for the party's candidates for President from 2008 to 2024](figures/program_of_an_american_party_police_and_army_replaced_by_the_armed_people_votes_6818_in_2008_148175_in_2024/CARD.png)
@@ -2128,11 +2152,11 @@ In 1975, 11 percent of the new doctorates from American universities went to stu
 
 Folder: [figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/) · [LIMITS](figures/new_doctorates_earned_on_student_visas_1_in_9_in_1975_1_in_3_in_2025/LIMITS.md)
 
-#### In 1970, 7% of children in America had a parent born in another country. In 2025 it was 26%.
+#### In 1970, 7% of children in America were born in another country or had a parent who was. In 2025 it was 26%.
 
-![Share of children with a parent born in another country, 1970 to 2025: 7% in 1970, 13% in 1990, 19% in 2000, 26% in 2025](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/CARD.png)
+![Share of children born in another country or with a parent who was, 1970 to 2025: 7% in 1970, 13% in 1990, 19% in 2000, 26% in 2025](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/CARD.png)
 
-In 1970, 7 percent of children in America had a parent born in another country, in 2025 it was 26 percent, 17.7 million children; states where it's at least one in five went from 3 in 1990 to 21. What speaks against a big reading: it was 28 percent in 1910, 85 percent of these children were citizens at birth, the share has held since 2018, and the census of 1970 counted children under 15.
+In 1970, 7 percent of children in America were born in another country or had a parent who was, in 2025 it was 26 percent; states where it's at least one in five went from 3 in 1990 to 21. What speaks against a big reading: it was 28 percent in 1910, 85 percent of these children were citizens at birth, the share has held since 2018, and the census of 1970 counted children under 15.
 
 Folder: [figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/) · [LIMITS](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/LIMITS.md)
 
@@ -2168,11 +2192,11 @@ In the year to July 1957 births beat deaths in America by 2.7 million, in the ye
 
 Folder: [figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/](figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/) · [LIMITS](figures/births_beat_deaths_by_2_7_million_in_1957_now_536_000/LIMITS.md)
 
-#### 3% of Houston was born abroad in 1970. Now it's 30%.
+#### 3% of Houston was foreign-born in 1970. Now it's 30%.
 
-![Share of Houston's people born abroad, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/CARD.png)
+![Share of Houston's people who were foreign-born, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/CARD.png)
 
-In 1970, 3 percent of the people in Houston were born abroad, in 2025 it is 30 percent, 718,529 people. Every census since 1920, the 50 biggest cities of 1970 then and now (48 of them rose), Texas and the country, President Johnson's words at the signing of the immigration law of 1965, and what speaks against a big reading: most of the rise came before 2000, and no source here measures how much of it the law brought.
+In 1970, 3 percent of the people in Houston were foreign-born, in 2025 it was 30 percent, 718,529 people. Every census since 1920, the 50 biggest cities of 1970 then and now (48 of them rose), Texas and the country, President Johnson's words at the signing of the immigration law of 1965, and what speaks against a big reading: most of the rise came before 2000, and no source here measures how much of it the law brought.
 
 Folder: [figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/) · [LIMITS](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/LIMITS.md)
 

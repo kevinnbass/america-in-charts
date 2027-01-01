@@ -1,6 +1,6 @@
 # Limits
 
-- **Who is counted.** "Born abroad" is the Census Bureau's "foreign-born": everybody who was not a U.S. citizen at birth. People born in Puerto Rico, or abroad to American parents, count as native. The tables say nothing about legal status. In 2025, 256,064 of Houston's 718,529 foreign-born people (36%) were naturalized citizens.
+- **Who is counted.** "Foreign-born" is the Census Bureau's word for everybody who was not a U.S. citizen at birth. People born in Puerto Rico, or abroad to American parents, count as native. The tables say nothing about legal status. In 2025, 256,064 of Houston's 718,529 foreign-born people (36%) were naturalized citizens.
 - **When it happened.** Houston was at 26% in 2000. Since 2015 the share has moved between 28% and 31%. The step from 30.8% (2024) to 30.0% (2025) is within the margins.
 - **The start year.** 1970 is near the low. Houston stood at 8.7% in 1920, the first census in which it is in the table of the 50 biggest cities. From every start since 1920 the share is higher in 2025.
 - **City limits.** Houston had 433.9 square miles of land in 1970 and 640.8 in 2025. All of Texas, whose borders did not move, went from 2.8% to 18.5%.

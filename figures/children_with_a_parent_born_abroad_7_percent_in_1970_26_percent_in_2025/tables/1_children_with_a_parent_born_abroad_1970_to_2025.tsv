@@ -1,5 +1,5 @@
-year	children_with_a_parent_born_abroad	children_counted	percent	margin_in_points	who_is_counted
-1970	3975606	58017845	6.85		census, all children under 15
+year	children_with_a_parent_born_abroad_in_1970_also_those_born_abroad_themselves	children_counted	percent	margin_in_points	who_is_counted
+1970	3975606	58017845	6.85		census, all children under 15; those born abroad themselves are in the count
 1990	8170151	60790009	13.44		census, children under 18 who live with a parent
 2000	12948270	67830274	19.09		census, children under 18 who live with a parent
 2006	15588283	69153299	22.54	0.11	yearly survey, children under 18 who live with a parent

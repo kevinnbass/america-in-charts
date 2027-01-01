@@ -1,0 +1,12 @@
+key	what	year	boys_or_men	girls_or_women	unit	paper
+suspended	Suspended from public school	2017-18	6.81	3.01	percent of pupils	Digest 2022, table 233.28, column 4
+suspended_number	Suspended from public school, pupils	2017-18	1771161	739758	pupils	Digest 2022, table 233.27, column 4
+lockup	Reported sexual misconduct by staff in juvenile lockups	2018	6.1	2.9	percent of young people held	BJS, December 2019, table 2, p. 4
+prison	Average prison sentence for killing a spouse	1988	16.5	6	years	BJS, September 1995, p. iii
+prison_unprovoked	The same, dead spouse had not attacked or threatened the other	1988	17	7	years	BJS, September 1995, pp. iv and 23
+record	Defendant had been arrested or convicted before	1988	70	27	percent of defendants	BJS, September 1995, table on p. 21
+reach65	Reach 65 at that year's death rates	2024	80.991304	88.437398	percent of those born	World Bank, SP.DYN.TO65.MA.ZS and SP.DYN.TO65.FE.ZS
+life	Life expectancy at birth, United States	2023	76.864	81.849	years	UNDP, Human Development Report 2025, table 4
+life_iceland	Life expectancy at birth, Iceland	2023	80.981	84.506	years	UNDP, Human Development Report 2025, table 4
+goalpost_low	Lowest end of the UN scale	2025 report	17.5	22.5	years	UNDP, Technical notes 2025, p. 8
+goalpost_high	Highest end of the UN scale	2025 report	82.5	87.5	years	UNDP, Technical notes 2025, p. 8

@@ -1,0 +1,9 @@
+chamber	party	yes	no	not_voting
+Senate	Democrats	39	0	8
+Senate	Republicans	39	0	9
+Senate	Independents	1	0	0
+House	Democrats	143	1	69
+House	Republicans	121	1	95
+House	Independents	1	0	0
+Senate	all	79	0	17
+House	all	265	2	164
