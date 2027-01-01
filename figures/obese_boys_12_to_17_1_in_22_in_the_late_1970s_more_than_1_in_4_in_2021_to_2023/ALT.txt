@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American boys aged 12 to 17 who are obese, eight federal surveys from 1976-80 to 2021-23. It is 4.5 percent in 1976-80, 12 percent in 1988-94, 20 percent in 2007-10 and 2011-14, and 26.8 percent in 2021-23. Source: National Center for Health Statistics; America's Children, 2025.
+CARD_2.png: The same line with two federal goals for children as open circles: 5 percent for 2010 (set in 2000) and 5 percent for 2030 (set by the White House in 2010). Same source.

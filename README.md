@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Family, friends or church: from 52% of couples to 27%
+
+![Share of couples who met through family, friends or church, by the years they met: 52% in the 1950s, 27% from 2015 to 2022](figures/couples_who_met_through_family_friends_or_church_52_percent_in_the_1950s_27_percent_in_2015_to_2022/CARD.png)
+
+Of the American couples who met in the 1950s, 52 percent met through family, friends or church, of those who met from 2015 to 2022 it was 27 percent, out of Stanford University's surveys of 6,193 people. What speaks against a big reading: the 1950s rest on 223 people, people meet later in life now, and couples who met online break up no more often.
+
+Folder: [figures/couples_who_met_through_family_friends_or_church_52_percent_in_the_1950s_27_percent_in_2015_to_2022/](figures/couples_who_met_through_family_friends_or_church_52_percent_in_the_1950s_27_percent_in_2015_to_2022/) · [LIMITS](figures/couples_who_met_through_family_friends_or_church_52_percent_in_the_1950s_27_percent_in_2015_to_2022/LIMITS.md)
+
 #### Homes with one person: 13% in 1960, 30% in 2026
 
 ![Share of American homes with one person, 13% in 1960 and 30% in 2026, and with five people or more, 23% and 8.5%](figures/homes_with_one_person_13_percent_in_1960_30_percent_in_2026/CARD.png)
@@ -159,6 +167,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### 1 in 22 teenage boys was obese in the late 1970s. In 2021 to 2023 it was more than 1 in 4.
+
+![Share of boys aged 12 to 17 who are obese: 4.5% in 1976-1980, 26.8% in 2021-2023](figures/obese_boys_12_to_17_1_in_22_in_the_late_1970s_more_than_1_in_4_in_2021_to_2023/CARD.png)
+
+In the late 1970s, 4.5 percent of American boys aged 12 to 17 were obese, in 2021 to 2023 it was 26.8 percent, in surveys that weighed and measured them, beside the goals that Washington had set: 5 percent by 2010, then 5 percent by 2030. What speaks against a big reading: girls rose too, from 5 to 19 percent, the boys' share stood still from 2007 to 2014, and the last survey has a new design.
+
+Folder: [figures/obese_boys_12_to_17_1_in_22_in_the_late_1970s_more_than_1_in_4_in_2021_to_2023/](figures/obese_boys_12_to_17_1_in_22_in_the_late_1970s_more_than_1_in_4_in_2021_to_2023/) · [LIMITS](figures/obese_boys_12_to_17_1_in_22_in_the_late_1970s_more_than_1_in_4_in_2021_to_2023/LIMITS.md)
+
+#### 3% of American men had no close friend in 1990. In 2024 it was 17%
+
+![Of 100 men, 3 had no close friend in 1990 and 17 in 2024](figures/american_men_with_no_close_friend_3_percent_in_1990_17_percent_in_2024/CARD.png)
+
+In 1990, 3 percent of American men told Gallup that they had no close friend; in 2024 it was 17 percent in the survey of the Survey Center on American Life. With six or more close friends it went from 55 percent to 27 in 2021. What speaks against a big reading: one was asked by phone and one online, Pew asked in other words and got 9 percent in 2023 and 20 in 2024, and women went from 2 percent to 16.
+
+Folder: [figures/american_men_with_no_close_friend_3_percent_in_1990_17_percent_in_2024/](figures/american_men_with_no_close_friend_3_percent_in_1990_17_percent_in_2024/) · [LIMITS](figures/american_men_with_no_close_friend_3_percent_in_1990_17_percent_in_2024/LIMITS.md)
+
+#### When men lost their jobs, Washington built a council for women
+
+![Two bars from the report: of the jobs lost from November 2007 to November 2008, men had about 80 percent and women 20; of the new jobs forecast for the end of 2010, men 58 percent and women 42](figures/when_men_lost_their_jobs_washington_built_a_council_for_women/CARD.png)
+
+In January 2009 two of Barack Obama's economists wrote that women had about 20 percent of the payroll jobs lost in the year to November 2008, which leaves about 80 percent for men, and two months later the White House Council on Women and Girls was founded; the report, the order and the speech, sentence by sentence. What speaks against a big reading: by the same forecast men would still get 58 percent of the new jobs, men found work sooner after the recession, and no paper here names one as the reason for the other.
+
+Folder: [figures/when_men_lost_their_jobs_washington_built_a_council_for_women/](figures/when_men_lost_their_jobs_washington_built_a_council_for_women/) · [LIMITS](figures/when_men_lost_their_jobs_washington_built_a_council_for_women/LIMITS.md)
 
 #### What America did with its boys: fourteen losses, then and now
 
@@ -345,6 +377,22 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### 95% of sons out-earned their fathers. Then 41%.
+
+![Share of sons with a higher income at 30 than their father, by the son's year of birth: 95% for 1940, 80% for 1950, 41% for 1984](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/CARD.png)
+
+Of the sons born in 1940, 95 percent had a higher income at 30 than their fathers had at about that age, of those born in 1984 it was 41 percent, every year of birth between out of the table of Opportunity Insights. What speaks against a big reading: it's an estimate, most of the fall was over by the sons born in 1964, and a count of real families that measures the fathers later in life comes out flat, at 47 and 50 percent.
+
+Folder: [figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/) · [LIMITS](figures/sons_who_out_earned_their_fathers_95_percent_born_1940_41_percent_born_1984/LIMITS.md)
+
+#### McKinsey proposed a price for each overdose or addiction tied to OxyContin: $7,000, to be paid to the insurer
+
+![Two passages from the Agreed Statement of Facts with the key words marked: "pay insurance company payors" and "$7,000 rebate per OD/OUD"](figures/mckinsey_proposed_7000_dollars_for_each_overdose_or_addiction/CARD.png)
+
+In December 2017 McKinsey put a price of $7,000 on each overdose or addiction tied to OxyContin, to be paid by Purdue to the insurance company, in a proposal that Purdue didn't take up; it stands in the facts that McKinsey agreed to in court papers of December 2024, page by page. What speaks against a big reading: nobody was ever paid that money, and McKinsey says that its work for Purdue wasn't competitively sensitive to its work for the FDA.
+
+Folder: [figures/mckinsey_proposed_7000_dollars_for_each_overdose_or_addiction/](figures/mckinsey_proposed_7000_dollars_for_each_overdose_or_addiction/) · [LIMITS](figures/mckinsey_proposed_7000_dollars_for_each_overdose_or_addiction/LIMITS.md)
 
 #### A nuclear waste plant cost five times its first estimate and was called "under budget"
 
@@ -769,6 +817,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### In 1970, 7% of children in America had a parent born in another country. In 2025 it was 26%.
+
+![Share of children with a parent born in another country, 1970 to 2025: 7% in 1970, 13% in 1990, 19% in 2000, 26% in 2025](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/CARD.png)
+
+In 1970, 7 percent of children in America had a parent born in another country, in 2025 it was 26 percent, 17.7 million children; states where it's at least one in five went from 3 in 1990 to 21. What speaks against a big reading: it was 28 percent in 1910, 85 percent of these children were citizens at birth, the share has held since 2018, and the census of 1970 counted children under 15.
+
+Folder: [figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/) · [LIMITS](figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent_in_2025/LIMITS.md)
 
 #### In 1970, 1 in 21 people in America was born in another country. In 2025 it was 1 in 7.
 

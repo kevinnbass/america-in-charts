@@ -1,0 +1,2 @@
+CARD.png: Two groups of 100 drawn men. In 1990, 3 of them are colored: men with no close friend. In 2024 it is 17. Sources: Gallup, by phone, in 1990; Survey Center on American Life in 2024. Pew, in other words: 9 percent of men in 2023, 20 percent in 2024.
+CARD_2.png: Two groups of 100 drawn men. In 1990, 55 of them are colored: men with six or more close friends. In 2021 it is 27. Sources: Gallup, by phone, in 1990; Survey Center on American Life, online, in 2021.

@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of children in the United States with a parent born in another country, 1970 to 2025. It is 7 percent in 1970, 13 percent in 1990, 19 percent in 2000, and 26 percent in 2025, flat since 2018. Source: U.S. Census Bureau.
+CARD_2.png: Two maps of the 50 states as squares. Marked are the states where at least 1 in 5 children live with a parent born in another country: 3 in 1990 (California, Hawaii, New York) and 21 in 2025. Source: U.S. Census Bureau.

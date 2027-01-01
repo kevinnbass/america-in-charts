@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Phone against screen.** Gallup called people in 1990. The Survey Center writes that people on the phone with a live interviewer may have been less willing to say that they have no friends. Part of the rise can come from that. No table here says how large that part is.
+- **The question of 2021 was not quite the same.** It added "thinking only about friends you are close to" and came after 34 questions on feelings and friends. Claude Fischer, a sociologist at Berkeley, thinks that this made people stricter about who counts as a close friend. Fischer also writes that the change up to Pew's survey of 2023, which doesn't have that problem, in people with two close friends or fewer is "probably too large to explain by method".
+- **The later counts are far apart.** Men with no close friend: 15% (2021), 9% (Pew, 2023), 17% (2024), 20% (Pew, 2024). Pew's two questions differ: how many, and whether any. Don't read a rise from 9% to 20% in one year.
+- **1990 itself is printed in three ways.** The Survey Center has 3% for men and 3% for all adults. Gallup's table of 2004 has 1% for all adults in the same poll (and 2% with no answer). A later analysis by the Survey Center's director, printed by the American Institute for Boys and Men, has men at 4% with a degree and 5% without one, which doesn't fit 3% for all men. So 1990 lies between 1% and 5%. That is why the post doesn't say "six times as many".
+- **Another page here leaves these numbers out.** The page on [young men who saw a friend on an average day](https://github.com/kevinnbass/america-in-charts/tree/main/figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10) doesn't use the 3% of 1990 and the 15% of 2021, because of phone and online and because of Pew's 9%. This page uses them and prints both objections beside them.
+- **The split of 2024 by sex** is not in the report. It was published by its co-author Sam Pressler in August 2025.
+- **Women too.** 2% in 1990, 16% in 2024. In 2024 men and women were nearly the same. Pressler and the American Institute for Boys and Men say that schooling matters more than sex.
+- **Women without a degree** went from 2% to 19%, about as steep as the men without one.
+- **No change until 2003.** Gallup had 1% in 1990, 2% in 2001 and 2% in 2003 for all adults.
+- **Family isn't counted.** A man with no close friend may have a wife, a brother or a father he talks to every day.
+- **No close friend isn't the same as lonely.** None of these questions asks how people feel.
+- **What caused it** is not measured here.

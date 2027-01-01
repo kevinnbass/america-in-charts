@@ -1,0 +1,27 @@
+id	survey	year	group	measure	percent	printed_in
+g90_all_none_gallup	Gallup, January 1990	1990	all adults	none	1	gallup_2004
+g01_all_none	Gallup, December 2001	2001	all adults	none	2	gallup_2004
+g03_all_none	Gallup, December 2003	2003	all adults	none	2	gallup_2004
+g90_all_none	Gallup, January 1990	1990	all adults	none	3	survey_center_2021
+g90_men_none	Gallup, January 1990	1990	men	none	3	pressler_2025
+g90_women_none	Gallup, January 1990	1990	women	none	2	aibm_2025
+g90_men_none_degree	Gallup, January 1990	1990	men with a college degree	none	4	aibm_chart
+g90_men_none_no_degree	Gallup, January 1990	1990	men without a college degree	none	5	aibm_chart
+s21_all_none	Survey Center on American Life, May 2021	2021	all adults	none	12	survey_center_2021
+s21_men_none	Survey Center on American Life, May 2021	2021	men	none	15	survey_center_men_2021
+s21_women_none	Survey Center on American Life, May 2021	2021	women	none	10	survey_center_men_2021
+p23_all_none	Pew Research Center, July 2023	2023	all adults	none	8	pew_2023_topline
+p23_men_none	Pew Research Center, July 2023	2023	men	none	9	aibm_2025
+p23_women_none	Pew Research Center, July 2023	2023	women	none	8	aibm_2025
+s24_all_none	Survey Center on American Life, 2024	2024	all adults	none	17	survey_center_2024
+s24_men_none	Survey Center on American Life, 2024	2024	men	none	17	pressler_2025
+s24_women_none	Survey Center on American Life, 2024	2024	women	none	16	pressler_2025
+s24_men_none_degree	Survey Center on American Life, 2024	2024	men with a college degree	none	11	aibm_chart
+s24_men_none_no_degree	Survey Center on American Life, 2024	2024	men without a college degree	none	21	aibm_chart
+p24_all_none	Pew Research Center, September 2024	2024	all adults	none	18	pew_2024_topline
+p24_men_none	Pew Research Center, September 2024	2024	men	none	20	pew_2024_topline
+p24_women_none	Pew Research Center, September 2024	2024	women	none	17	pew_2024_topline
+g90_men_six	Gallup, January 1990	1990	men	six or more	55	survey_center_men_2021
+g90_women_six	Gallup, January 1990	1990	women	six or more	41	survey_center_men_2021
+s21_men_six	Survey Center on American Life, May 2021	2021	men	six or more	27	survey_center_men_2021
+s21_women_six	Survey Center on American Life, May 2021	2021	women	six or more	24	survey_center_men_2021

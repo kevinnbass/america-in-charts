@@ -1,0 +1,13 @@
+# Limits
+
+- **Estimated, not followed man by man.** For the older years no file links sons with fathers. The authors put together the incomes of men of 30 (Current Population Survey), the incomes of fathers aged 25 to 35 (census) and, from tax records of children born 1980 to 1982, how a parent's place on the ladder goes with the child's. They assume that this last link was the same since 1940. Without that assumption, their bounds for children born in 1984 run from 14% to 88%.
+- **Another count finds no fall for sons.** Scott Winship followed real families (Panel Study of Income Dynamics) and measured fathers' earnings when the sons were 8 to 21: 47% for sons born 1952 to 1959, 43%, 49%, then 50% for 1976 to 1983. Incomes rose fast in the 1950s and 1960s, so fathers measured later are harder to beat. The same report says that the flat trend "probably obscures that a real decline occurred" (page 38). It has no sons born in the 1940s in that comparison.
+- **Most of the fall is old.** 95% to 44% between the sons born in 1940 and in 1964; between 40% and 52% since.
+- **Fathers with no income.** In the 1940 group 24.7% of the fathers stand with zero income, in the 1984 group 3.2%. The census of 1940 asked for the amount of wages and salaries only; the authors estimated other income. Every child of such a father counts as having passed him. Without these fathers, sons go from 93% to 39%. **Daughters go from 24% to 23%, not from 43% to 26%**, so the published fall for daughters says little about daughters.
+- **"Higher" includes equal.** The study counts an income that is the same or higher.
+- **Age 30.** Many men earn more later. Measured at 40, children against parents (family income) went from 86% for those born in 1940 to 54% for those born in 1974. No table here gives sons against fathers at 40.
+- **Smaller families.** Family income divided by the square root of family size: 93%, then 60%. Divided by the number of people: 93%, then 67%. Sons against fathers compares one man's income with one man's, so this correction isn't made there.
+- **Prices.** Inflation by the Census Bureau's usual series (CPI-U-RS). With the PCE index children against parents goes from 91% to 54%. With inflation 2 points lower in every year, 95% to 69%. No table here gives these for sons against fathers.
+- **Who is counted.** Men born in America. For those born before 1964 the survey doesn't say where they were born, so immigrants are in.
+- **The last year of birth is 1984**, measured in 2014. Later counts exist for children against parents; Winship's report names two that see a rise after 1984.
+- **Why it happened** is the authors' calculation for children against parents, not for sons against fathers.

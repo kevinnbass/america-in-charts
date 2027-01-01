@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **It was this high before.** A study of the old censuses gives 28% for 1910 and 6% for 1960. 2025 is no record.
+- **Most of these children were born American.** 85% of the 17.7 million were citizens at birth. The count is about where the parents were born.
+- **It has been flat since 2018.** Every survey from 2018 to 2025 is between 25.7% and 26.5%.
+- **1970 and 2025 are counted a little differently.** The census of 1970 asked where everybody's parents were born, wherever they lived. The number here is for children under 15 (6.85%); under 20 it is 6.90%. The later numbers are for children under 18 who live with a parent, and look at that parent. The survey of March 2026 asks as 1970 did. Counted that way, it gives 27% of children under 15 and 28% of children under 18, a little more than the 26% used here. That survey goes by the country of birth, so a parent born abroad to American parents is in it, too.
+- **Another reading of 1970.** The Urban Institute counted 6.1% for 1970 from a sample of the same census, children under 18, with its own rules. The higher number is used here.
+- **The states have another base.** Their shares are of all children under 18 in households, also those who live with no parent. On that base the country is 12.9% in 1990 and 24.8% in 2025.
+- **Margins in the states.** Georgia (20.4%) and North Carolina (20.5%) are above 1 in 5 by less than their margin of 0.9 points. Without them 2025 has 19 states. Hawaii's step from 1990 to 2025 is inside its margin.
+- **Gaps.** 1980 and 2001 to 2005 are not in the line; it runs straight across them. 2020 is left out because the Census Bureau called that year's survey numbers experimental.
+- **2024.** The Census Bureau raised its estimate of migration for 2022 to 2024, so part of the step from 2023 (26.0%) to 2024 (26.5%) is method.
+- **2013.** The printed total of that year's table is 109,509 children, 0.2%, above the sum of its own cells. The sum of the cells is used.
+- **Who counts as born in another country.** Everybody who was not an American citizen at birth. Many of these parents are citizens today. People born in Puerto Rico, or abroad to American parents, don't count.
+- **Cause.** No table here says why the share rose or which law did it, and none has anybody's legal status.
+- **Opinion.** "Immigration remade American childhood" is a verdict. It rests on the way from 7% to 26%.

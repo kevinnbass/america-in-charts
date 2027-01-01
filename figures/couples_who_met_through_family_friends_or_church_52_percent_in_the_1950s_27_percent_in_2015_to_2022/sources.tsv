@@ -1,0 +1,4 @@
+file_here	address	opened	sha256_of_the_official_file	what
+stories_by_survey_period_and_age.tsv, margins_95_percent.tsv, other_ways_to_count.tsv	https://stacks.stanford.edu/file/druid:ns183dp7831/HCMST_ver_3.04_Stata.zip	2026-12-31	9af55fa2b21ad2bd44581f9efaf4c72b9906b62a809583231b2ea23e0b137e49	survey of 2009, file 3.04; page https://data.stanford.edu/hcmst
+the same three files	https://stacks.stanford.edu/file/druid:hg921sg6829/HCMST%202017%20to%202022%20small%20public%20version%202.2.dta	2026-12-31	a76c1ef8e14a69951db3d71142dfb3866063c7af8d0da67942b744e2727aeb56	surveys of 2017, 2020 and 2022, file 2.2; page https://data.stanford.edu/hcmst2017
+stanford_paper_2019_tables_1_and_2.tsv	https://web.stanford.edu/~mrosenfe/Rosenfeld_et_al_Disintermediating_Friends.pdf	2026-12-31	e7e50b269424c06c2cf7f25bd8cd5736d550ef93ea60e0330e015e582473d0c4	the authors' copy of the article of 2019: tables 1 and 2, the three ways and online; break-ups on page 5
