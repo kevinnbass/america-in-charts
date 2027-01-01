@@ -1,0 +1,18 @@
+# What these papers can't carry
+- **No contaminated vial.** The papers don't say that germs were in any batch that was filled for sale.
+- **No harm.** No paper here names a patient who was hurt by these injections.
+- **No drug name.** Products and batch numbers are blacked out, in the letter and in the form.
+- **No delivery.** The form calls the three batches "all U.S. batches". That is the market they were made for. What happened to them afterwards isn't in the papers, and neither is a recall of them or the absence of one.
+- **Two bowls, not all equipment.** The finding on the bowls covers the stopper bowl and the cap bowl.
+- **"Between these batches".** The form speaks of the time between the batches. It doesn't say that the bowls had never been sterilized.
+- **Three comes from the letter.** The letter says three batches. The form describes the same two bowls with the batch numbers blacked out. That both mean the same batches follows from the match of the two passages.
+- **Two findings, perhaps the same batches.** The bowls and the swabs each concern three batches. The papers don't say if they are the same three, so they aren't added together.
+- **The staff's words are the FDA's account.** What workers said stands in the form as the inspectors wrote it down.
+- **No motive.** The papers give no reason for the skipped cleaning. One operator gave a reason for the air counts only.
+- **Not every line, not every day.** The made-up cleaning times concern one filling line. The letter calls the problems with data "systemic" and says that they went on for multiple months; it gives no share.
+- **328 is a sum made here** from six entries. In entry d the batch numbers are blacked out after the word "batches", so it can be more than two. Some of the steps were missing from a second kind of record, too, whose name is blacked out.
+- **A step that wasn't recorded isn't a mistake by itself.** Clearing a jammed vial is part of the work. The rule is that it has to be written down.
+- **The form is a first record,** made on the last day of the inspection. The unused swabs, the made-up times, the numbers of missing steps and the end of the footage check stand in the form and not in the letter.
+- **Later changes.** The company announced changes after the inspection. The observations of 2026 deal mostly with other things, such as how workers move in the clean area. They don't repeat the finding on the bowls.
+- **The 2026 letter is addressed to a sister factory,** Unit 1. It names Unit III in one paragraph.
+- **The first line of the post is an opinion.**

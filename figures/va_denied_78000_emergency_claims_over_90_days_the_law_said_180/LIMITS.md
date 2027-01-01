@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No number of wrong denials.** The count is of claims denied for missing 90 days after December 29, 2022. How many of them came within 180 days isn't published.
+- **"About" and "over".** Page 2 of the memorandum says "about 78,000", page 3 "over 78,000". It is one count.
+- **No exact last day.** The count reached the inspector general on November 26, 2025. The day on which it ends isn't given.
+- **Claims, not people.** One veteran can have several claims, from a hospital, a doctor and an ambulance company.
+- **Hospitals are the short word.** The law speaks of "an individual or entity" that seeks payment in place of the veteran. That takes in doctors and anybody who paid the bill for the veteran.
+- **One kind of emergency care.** These are claims under 38 U.S.C. 1725, for care that the VA had not authorized and that had nothing to do with military service. Authorized care and care for service-connected conditions have other deadlines.
+- **Two clocks with two starts.** The 90 days ran from the latest of three dates, the 180 days run from the last treatment. So 90 days isn't simply half of 180, and the bars of CARD_2.png compare lengths, not starting days.
+- **1,007 days** run from December 29, 2022, to October 1, 2025. From then on claims staff could use either limit. The inspector general wrote that even this "still does not appear to fully align with the law".
+- **The change had no approval from above yet** when the VA's director of policy and planning was interviewed on December 19, 2025.
+- **After July 2026.** How far the VA's review has come, how many claims were paid, and whether the rule has been changed since aren't part of these papers.
+- **No reason.** The papers don't say that anybody meant to deny valid claims. The VA spoke of drafting errors in the law and of "implementation challenges".
+- **Two governments.** The 90 days were used under two administrations, from December 2022 to October 2025. The memorandum doesn't split the count by year.
+- **"Outdated"** is the inspector general's word, on the page of the memorandum: "the outdated 90-day deadline".
+- **Quotations** keep the words of their source. Curly quotation marks and special hyphens are printed straight.

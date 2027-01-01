@@ -1,0 +1,27 @@
+key	source	page	exact_words
+not_completed	audit	1	OFA excluded 150 MDHHS child death notifications from its SSR evaluation process and did not complete SSRs for 135 death notifications meeting SSR criteria.
+what_a_review_is	audit	8	An SSR includes examining the history of a child death case, encouraging collaboration across ranks and disciplines to seek solutions to problems, and promoting a blame-free environment in which child welfare professionals can report errors or near misses without fear of reprimand or punishment.
+overall	audit	9	Sufficient, with exceptions.
+protocol	audit	10	MDHHS's SSR protocol indicates an SSR will be completed when a child dies and one or more of the following criteria are met:
+criterion_1	audit	10	The child was a member of an open foster care case at the time of the fatality, or within the six months preceding the child's date of fatality.
+criterion_2	audit	10	The Children's Protective Services was involved with either the child or any immediate family member of the child victim at the time of the incident or within the six months preceding the child's date of fatality.
+criterion_3	audit	10	MDHHS's director, the CSA director, or a Business Service Center director requests a review of a child fatality.
+not_screened	audit	10	We identified 150 child deaths with recorded dates of death in MiSACWIS between January 1, 2023 and June 30, 2024 which OFA did not include in its SSR evaluation process.
+picked	audit	11	OFA selected 35 MDHHS child death notifications for SSRs rather than reviewing all 143 MDHHS death notifications meeting SSR criteria between January 1, 2023 and June 30, 2024. This practice was not consistent with MDHHS's SSR protocol indicating an SSR will be completed when a child dies and one or more of the SSR criteria are met.
+why	audit	11	OFA informed us it sampled child deaths for SSRs because of the volume of cases and limited resources.
+no_mandate	audit	11	no State or federal mandates require SSRs.
+how_picked	audit	11	we were unable to confirm whether OFA followed a sampling selection criteria and/or evaluate the reasonableness of OFA's SSR sampling methodology.
+outside	audit	11	OFA did not conduct SSRs for 27 (18%) of the 150 MDHHS child death notifications identified in part a. as meeting SSR criteria, nor include these child deaths in its sampling process.
+errors	audit	11	We noted the SSIT for 6 (29%) of 21 selected SSRs contained inaccurate information
+distribution	audit	12	although it provided high-level recommendation information to MDHHS's CSA Out-of-Home Services Bureau (OOHSB), it had not distributed the 2022 SSR report to OOHSB management or the CSA Business Service Center directors.
+improvements	audit	12	The 2022 SSR report outlines 163 identified improvement opportunities, including needed improvements in safety planning;
+recommendation	audit	12	We recommend OFA improve its SSR process to help ensure it evaluates all applicable MDHHS child death notifications, completes an SSR when required,
+answer	audit	12	OFA agrees with the finding and took immediate steps to enhance the SSR process.
+the_office	audit	18	MDHHS's OFA, within CSA, acts as an internal monitor for certain child welfare activities within MDHHS.
+staff	audit	18	As of June 30, 2024, OFA had six full-time staff.
+sampling_plan	plan	2	The OFA is in the process of updating the SSR protocol with a formalized sampling methodology and formalized reporting procedures that outline the annual report distribution process.
+target	plan	3	Anticipated Compliance Date: June 30, 2026
+count_2023_first	report_2024	41 of attachment D	In 2023, the OFA received 353 death alerts and completed 65 in-depth case reviews
+count_2023_second	report_2025	39 of attachment D	In 2023, the OFA received 336 death alerts and completed 46 in-depth case reviews
+count_2024	report_2025	39 of attachment D	In 2024 the OFA received 339 child death alerts, reviewing 25 child death cases as of this date, with several more to be reviewed by June 2025.
+other_investigations	report_2025	215	The Office of the Family Advocate investigates child welfare-related complaints and all fatalities of children and wards who had recent contact with CPS or are under the care and supervision of the department.

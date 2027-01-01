@@ -1,0 +1,21 @@
+type_of_service	investigated	insurer_upheld	reversed_by_the_state	modified_by_the_state	insurer_reversed_itself
+Air ambulance	2	1	0	0	1
+Ambulatory patient services	1	0	0	0	1
+Cosmetic	3	3	0	0	0
+Denial of hospital days	4	2	1	0	1
+Dental care	35	13	2	1	19
+Durable medical equipment	9	3	3	0	3
+Experimental	9	5	2	0	2
+Eye care	1	0	0	0	1
+Genetic testing	2	1	1	0	0
+Inpatient rehabilitation	5	4	1	0	0
+Lab, imaging, tests	91	32	35	0	24
+Mental health and substance, inpatient	6	2	2	1	1
+Mental health and substance, outpatient	6	2	0	0	4
+Outpatient services	1	1	0	0	0
+Pharmacy services and formulary issues	212	51	64	0	97
+Physician services	50	18	17	1	14
+Physical, occupational and speech therapy	7	0	4	0	0
+Rehabilitative and habilitative care	1	0	1	0	0
+Skilled nursing	1	0	1	0	0
+TOTAL	446	138	134	3	171

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### 143 child deaths called for a review. Michigan picked 35.
+
+![The passage from page 11 of the audit: 35 child death notifications selected rather than all 143; 108 didn't get that review](figures/michigan_picked_35_of_143_child_deaths_for_its_safety_review/CARD.png)
+
+From January 2023 through June 2024, 143 child deaths reported to Michigan's health department met its own protocol for a Safe Systems Review; its Office of Family Advocate picked 35 of them, and the state's Auditor General found 27 more that had never been screened, 135 without a completed review in all. What speaks against a big reading: it is one kind of review, so the deaths may have been investigated by others, the criteria say nothing about the cause of death, the office named limited resources and no legal duty, and the numbers end in June 2024.
+
+Folder: [figures/michigan_picked_35_of_143_child_deaths_for_its_safety_review/](figures/michigan_picked_35_of_143_child_deaths_for_its_safety_review/) · [LIMITS](figures/michigan_picked_35_of_143_child_deaths_for_its_safety_review/LIMITS.md)
+
 #### In 1948, 20% of America moved. In 2023, 8% did.
 
 ![Share of people in the United States living in a different home than a year earlier, 1948 to 2023: 20.2% in 1948, 21.2% in 1951, 20.2% in 1985, 7.8% in 2023](figures/people_who_moved_within_a_year_20_percent_in_1948_8_percent_in_2023/CARD.png)
@@ -505,6 +513,30 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### The VA denied about 78,000 emergency claims over 90 days. The law said 180
+
+![About 78,000 claims denied and more than $373 million billed, with the sentence of the VA's inspector general, key words marked](figures/va_denied_78000_emergency_claims_over_90_days_the_law_said_180/CARD.png)
+
+After Congress set a 180-day limit on December 29, 2022, the VA went on using its own 90 days until October 2025 and denied about 78,000 claims from hospitals and others for veterans' emergency care, with more than $373 million billed. What speaks against a big reading: the papers give no number for how many of these claims came within 180 days, the dollars are what was billed and not what was owed, and in June 2026 the VA said that it was reviewing the claims and updating its rules.
+
+Folder: [figures/va_denied_78000_emergency_claims_over_90_days_the_law_said_180/](figures/va_denied_78000_emergency_claims_over_90_days_the_law_said_180/) · [LIMITS](figures/va_denied_78000_emergency_claims_over_90_days_the_law_said_180/LIMITS.md)
+
+#### Michigan paid 5,913 jobless claimants listed as under 16
+
+![Bars of unemployment payments that Michigan's auditors flagged as potentially improper, by group: listed as under 16 $90.9 million, listed as 80 or older $86.8 million, prisoners $35.6 million, the dead $19.8 million, long-term care residents $6.5 million, the agency's contractors and its department's employees $5.5 million](figures/michigan_jobless_pay_90_9_million_on_5913_claimants_listed_under_16/CARD.png)
+
+From January 2020 through October 2022, Michigan paid $90.9 million in unemployment benefits on 5,932 claims for 5,913 claimants listed as under 16, more than its state auditors flagged for prisoners, the dead and residents of long-term care homes together ($61.9 million). What speaks against a big reading: the ages are as listed and not verified, "potentially improper" is not proven fraud, most were listed as 14 or 15, the federal pandemic program had no age limit, and it is a small part of the $40.0 billion that the state paid in those years.
+
+Folder: [figures/michigan_jobless_pay_90_9_million_on_5913_claimants_listed_under_16/](figures/michigan_jobless_pay_90_9_million_on_5913_claimants_listed_under_16/) · [LIMITS](figures/michigan_jobless_pay_90_9_million_on_5913_claimants_listed_under_16/LIMITS.md)
+
+#### Insurers on the federal marketplace denied 98 million claims, and about one in 400 was appealed
+
+![400 squares for 400 denied claims, one of them orange: about one appeal was filed for every 400 claims that insurers denied](figures/insurers_denied_98_million_claims_and_about_one_in_400_was_appealed_in_2025/CARD.png)
+
+In 2025, insurers on the federal insurance marketplace denied 97,978,176 claims and got 241,596 appeals, about one for every 400, and when care was refused in advance they reversed 33,215 of 85,092 appeals, 39 percent, in full or in part. What speaks against a big reading: the count has denials for every reason, the appeals aren't matched to single claims, insurers reported the numbers themselves, and the cases that nobody appealed can be weaker.
+
+Folder: [figures/insurers_denied_98_million_claims_and_about_one_in_400_was_appealed_in_2025/](figures/insurers_denied_98_million_claims_and_about_one_in_400_was_appealed_in_2025/) · [LIMITS](figures/insurers_denied_98_million_claims_and_about_one_in_400_was_appealed_in_2025/LIMITS.md)
 
 #### One vehicle, one day, 35 patients, 3,000 miles on the bill
 
@@ -1421,6 +1453,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Injections for the U.S.: logged as sterilized in 3 batches, and 328 steps that no record shows
+
+![The sentence of the FDA's inspection form on the bowls, marked in yellow, and the three batches](figures/injections_3_us_batches_logged_as_sterilized_328_steps_unrecorded/CARD.png)
+
+Workers of an injection factory in India told the FDA in early 2024 that two bowls on the filling line weren't washed or sterilized between three batches for the U.S. market, though the records said so, and the FDA's form lists 328 steps on the line that were missing from the records of at least eight batches. What speaks against a big reading: the papers don't say that a vial was contaminated, that these batches were shipped or that anybody was hurt, the names of the drugs are blacked out, and the company stopped some lines, hired consultants and promised supervision.
+
+Folder: [figures/injections_3_us_batches_logged_as_sterilized_328_steps_unrecorded/](figures/injections_3_us_batches_logged_as_sterilized_328_steps_unrecorded/) · [LIMITS](figures/injections_3_us_batches_logged_as_sterilized_328_steps_unrecorded/LIMITS.md)
 
 #### 3 death reports got stuck at the maker of semaglutide
 

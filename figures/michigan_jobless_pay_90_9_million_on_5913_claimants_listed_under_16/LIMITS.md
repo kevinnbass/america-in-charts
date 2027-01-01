@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Listed ages, not proven ages.** The audit compares claims data. It describes no check of birth certificates and no interviews with claimants, and it gives no number of wrong birthdays.
+- **No count of children who got money.** A claim can be in a child's name without the child knowing.
+- **No count of fraud.** "Potentially improper" is the audit's word for the whole list. How many of these payments were right, wrong or stolen, the audit doesn't say.
+- **No number for money that came back.** The agency spoke of more than $90 million recovered in December 2023. That is about fraud in general, not about these claims, and must not be set against the $90.9 million.
+- **Claims and claimants differ.** One claimant can have more than one claim: 5,932 claims, 5,913 claimants.
+- **The average is only a division.** $90,924,104 / 5,913 = $15,377. What a single claimant got isn't in the audit.
+- **The window.** January 2020 through October 2022. The audit gives no split by year, so it doesn't say how much was paid before the instructions of October 2020.
+- **PUA for nearly all is a reading of one sentence.** The audit says that other claims "would include 13 claimants under 16". The rest of the 5,913 are then PUA. It gives no dollar split for those under 16 alone; 83.8% is for all ages in the table.
+- **Rounded amounts.** Prisoners, the dead and long-term care residents are printed in millions with one decimal. The $61.9 million is the sum of these three.
+- **The groups may overlap.** The audit adds them up to $245.1 million and doesn't say if a claimant can be in two of them.
+- **Contractors and employees were partly cleared by the agency.** It told the auditors that $2.2 million of those payments were appropriate. The auditors didn't check that review.
+- **The warning of February 2016 was about analyzing claims data in general**, not about age.
+- **"Misleading" is the auditors' comment on two sentences** of the agency's plan, the one on age and the one on future programs.
+- **No cause, no government to blame.** PUA was a federal program, paid out by the state. The audit names no politician, and neither does this page.
+- **No comparison with other states.**
