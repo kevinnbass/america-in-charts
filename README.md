@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Within a mile of school, 89% walked or biked in 1969 and 35% in 2009
+
+![Three bars: 89 percent in 1969, 35 percent in 2009, 40 percent in 2017](figures/within_a_mile_of_school_89_percent_walked_or_biked_in_1969_and_35_percent_in_2009/CARD.png)
+
+Of American children aged 5 to 14 who lived within a mile of school, 89% usually walked or biked there in 1969 and 35% in 2009, while the number of children under 13 killed on foot by traffic fell from 1,632 in 1975 to 138 in 2024. What speaks against a big reading: most of the fall in walking came before 1995, the share within a mile was 40% in 2017, no paper here measures the cause, and deaths fell partly in years in which fewer children walked.
+
+Folder: [figures/within_a_mile_of_school_89_percent_walked_or_biked_in_1969_and_35_percent_in_2009/](figures/within_a_mile_of_school_89_percent_walked_or_biked_in_1969_and_35_percent_in_2009/) · [LIMITS](figures/within_a_mile_of_school_89_percent_walked_or_biked_in_1969_and_35_percent_in_2009/LIMITS.md)
+
 #### In 2004 Americans adopted 22,911 orphans from abroad. In 2024 it was about 1,190
 
 ![Orphans from abroad adopted by Americans each year: 11,316 in 1996, 22,911 in 2004, about 1,190 in 2024](figures/americans_adopted_22911_orphans_from_abroad_in_2004_and_about_1190_in_2024/CARD.png)

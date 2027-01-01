@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **No cause.** The surveys count how children got to school. They don't say that fear, a law or an agency changed it. Distance, traffic, parents' working hours and school choice are not separated here.
+- **Same distance, not same street.** "Less than 1 mile" compares children at the same distance. It doesn't hold the kind of road, the neighborhood or the family equal.
+- **Walk or bicycle together.** The table for 1969 doesn't split them. Some of the children who walked went with a parent: the table doesn't say who walked alone.
+- **The report's words for 2009.** Its summary says "even once a week" of the 35 percent. Its table and its section on method say "usually", and the table is used here.
+- **When it fell.** Parents were asked in 1969 and 2009. Diaries of 1995, 2001 and 2009 show, within a mile, 45, 51 and 42 percent walking or biking, which the report calls no significant change. So most of the fall came before 1995.
+- **Our count and the report.** For 2009 the count here gives 12.2 and 34.1 percent, the report 13 and 35.2. The difference of about a point is not explained here.
+- **2017.** Its distance was worked out as a route, while parents estimated it in the older surveys. The 40.3 percent is therefore only roughly comparable.
+- **Short trips, 2022 and 2025.** The 34.7 and 34.8 percent count trips of one survey day by the length of the trip, 122 and 157 of them, and not children by the distance of their home. They are not the same measure as 1969, 2009 and 2017, and no error was worked out for them.
+- **2022 and 2025.** Small samples, answered mostly online, and the 2025 question asks about the past 7 days. The survey's own guide tells users to be careful with comparisons over time. Children who didn't travel to school are left out.
+- **Kidnappings.** An estimate from 46 sampled victims with a likely range of 40 to 165. "Worst" stands for the department's term "stereotypical kidnapping": moved 20 feet or held an hour, and also kept overnight, taken 50 miles, held for ransom, meant to be kept, or killed. 38 percent were taken by slight acquaintances, and more than half were 12 to 17. The year runs from October 2010 to September 2011. Later years are not in this paper.
+- **Kidnappings beside cars.** Two different counts with different ages, 0 to 17 and under 13. Children spend far more time in cars than alone with a stranger near, so this compares numbers, not the danger of an hour.
+- **Traffic deaths.** Counts of deaths, not danger per mile walked. The rate per million children under 13 fell by 92 percent for those on foot.
+- **Illinois.** One order about one day in 2011, under the rules of that time, and it may be cited as precedent only in limited cases. The court did not accept the claim that the agency had an unwritten rule against leaving any child under 13 alone. The agency's head said that age was one factor and not the only one.
+- **Maryland.** The law covers children locked or confined in a home, building, enclosure or vehicle. It says nothing about a child playing outside.
+- **The bill in Congress.** Its cases are told by the members who wrote it, in one sentence each. It gives no dates and no outcomes. The South Carolina and Georgia sentences say "arrested", not convicted.
+- **The 13 States.** The number is that of two members of Congress in June 2026. The laws differ: some change what counts as neglect, some a criminal law. They protect activities that fit the child's age and maturity, not every case.
