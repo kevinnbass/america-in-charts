@@ -6,3 +6,9 @@
 - Too few is said of births, not of today's head count: the world's population still grows, and a country can grow by immigration or because many of its people are young.
 - The count takes in territories that are no members of the UN. Of the 193 members it was 5 in 1960 and 98 in 2023.
 - The World Bank's series, used for the second count, comes in large part from the UN, too.
+- "About half" without India means: if India stood above 2.1, 49% of the world's people would live below it.
+- The second card doesn't say that these countries have fewer people each year. India and the United States grew in 2023; China didn't.
+- Most populous isn't largest: the order is by people, not by area.
+- Indonesia (2.13 births per woman) and Bangladesh (2.16) stand just above the line and aren't counted.
+- China is counted as the UN's file has it, without Hong Kong, Macao and Taiwan. They have rows of their own, all below 2.1, and are among "the other 120".
+- The UN's file has 343 million people for the United States in 2023, the World Bank's has 337 million. The first three are the same in both.
