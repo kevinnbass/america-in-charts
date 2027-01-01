@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Homes raising a child: 49% in 1960, 24% in 2026
+
+![The share of American homes where a mom or dad is raising a child fell from 49% in 1960 to 24% in 2026](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/CARD.png)
+
+In 1960 a mom or dad was raising a child in 49 percent of American homes, in 2026 in 24 percent, the lowest since the yearly count began in 1950. Every year, kids for every 100 adults under 65, and homes with any child under the roof. What speaks against a big reading: America has more children in all than in 1960, more old and single people have a home of their own, and nothing here measures a cause.
+
+Folder: [figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/) · [LIMITS](figures/homes_raising_a_child_49_percent_in_1960_24_percent_in_2026/LIMITS.md)
+
 #### Women 25 to 29 who had never given birth: 31% in 1976, 63% in 2024
 
 ![Women 25 to 29 who had never given birth rose from 31% in 1976 to 63% in 2024, passing half between the surveys of 2014 and 2016](figures/women_25_to_29_who_had_never_given_birth_31_percent_in_1976_63_percent_in_2024/CARD.png)
