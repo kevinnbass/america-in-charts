@@ -1,0 +1,47 @@
+file_here	address	opened	sha256_of_the_official_file	what
+price_index.tsv	https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-	2027-01-01	01e699dca3aec827a091d1f7a0bc30293b715a93cd355b60e2c092becc28d31c	Federal Reserve Bank of Minneapolis, yearly consumer price index of the Bureau of Labor Statistics, 1913 to 2025
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/99insec1.pdf	2027-01-01	410d406fde616911b89341ab4cc1df701e7ea5f144961beaaddd0e0ca6eea021	IRS, Individual Income Tax Returns 1999, Table A, 1995 to 1999
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/00in14ar.xls	2027-01-01	4efd757495966f491e249ff4fce6dd3417d7766760f73fa9a5d4099d674c7de9	IRS, Individual Income Tax Returns, Table 1.4, tax year 2000
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/01in14ar.xls	2027-01-01	50a4887bd894b980e8d09851e2b608b88de5de6893bf1f02a77fd9ad22d8dea4	IRS, Individual Income Tax Returns, Table 1.4, tax year 2001
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/02in14ar.xls	2027-01-01	f606812c6922bb178082f9c7ff9104e052e4be9352deb2de2fd563f7152e385d	IRS, Individual Income Tax Returns, Table 1.4, tax year 2002
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/03in14ar.xls	2027-01-01	e63eab7a6c4c5a29d737d3363f5028a0c13dbfbea97e3fbe10dca53f66ec4f18	IRS, Individual Income Tax Returns, Table 1.4, tax year 2003
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/04in14ar.xls	2027-01-01	e8f82d23941abb9483e5dd3f9cb5052ffc319fecd9994de0463cf9c5d502bb3f	IRS, Individual Income Tax Returns, Table 1.4, tax year 2004
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/05in14ar.xls	2027-01-01	d84101875da4ec826c7d9b47608f207dd2836c8655ddf5436c3cd91978028834	IRS, Individual Income Tax Returns, Table 1.4, tax year 2005
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/06in14ar.xls	2027-01-01	4fc4e5a4e40aaaf31f256a6c9c5d95f6d0dfae15d4f324c9c919bfdb3369a645	IRS, Individual Income Tax Returns, Table 1.4, tax year 2006
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/07in14ar.xls	2027-01-01	73c4a4eba7b6ef083b00f7179f6356cc8f41d681fc094584326ef69ce448c5df	IRS, Individual Income Tax Returns, Table 1.4, tax year 2007
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/08in14ar.xls	2027-01-01	f97cf147f3e80f00ba822f7036b869bb764816cf6682c35f924ec0751fa6e681	IRS, Individual Income Tax Returns, Table 1.4, tax year 2008
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/09in14ar.xls	2027-01-01	9d2e0e9e6a1b1ab734174707cc7d0a71cbc8a9f688e8cf3e80f160d6fd637de4	IRS, Individual Income Tax Returns, Table 1.4, tax year 2009
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/10in14ar.xls	2027-01-01	4422a6110ec740c252e36e8994ca235b8b2115362cabee7ba7f1fd15c9e00422	IRS, Individual Income Tax Returns, Table 1.4, tax year 2010
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/11in14ar.xls	2027-01-01	df15381012afc8ffefb39142aebc7821229ac3f2ccb2693a305642e203e164da	IRS, Individual Income Tax Returns, Table 1.4, tax year 2011
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/12in14ar.xls	2027-01-01	10f2b8ad3229967eb3b4d67ec30b7dc053d1f68f90dbe41dd8e77f4c9367936a	IRS, Individual Income Tax Returns, Table 1.4, tax year 2012
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/13in14ar.xls	2027-01-01	c59583897839bf50016881e045300783b4cba8d880c5bdab106ab700c27cac82	IRS, Individual Income Tax Returns, Table 1.4, tax year 2013
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/14in14ar.xls	2027-01-01	653fe7361f2d1debe7b19d9d6a86b6e1b8c6d431125c77d6c99c749de9fc204f	IRS, Individual Income Tax Returns, Table 1.4, tax year 2014
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/15in14ar.xls	2027-01-01	9f41bee263f5a8bb971df39a9673b55136c94954131a95bfd83b73a22801ec89	IRS, Individual Income Tax Returns, Table 1.4, tax year 2015
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/16in14ar.xls	2027-01-01	8603c52d89ceb5e8249a6293ab97c486fa04a59158144065fd0eec27c421f72b	IRS, Individual Income Tax Returns, Table 1.4, tax year 2016
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/17in14ar.xls	2027-01-01	6407ea25a842d365c9c8d62febd864c5270a23ada167d04ad48dd30550cac284	IRS, Individual Income Tax Returns, Table 1.4, tax year 2017
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/18in14ar.xls	2027-01-01	214c998204871f8ac88c937aa9dfe94abe22460eaca444d455bf8f8b3fdbd00a	IRS, Individual Income Tax Returns, Table 1.4, tax year 2018
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/19in14ar.xls	2027-01-01	b72726fbbb0cf46c11424375db2f5d4112850f00b1f245ef671a50f19ee9faa4	IRS, Individual Income Tax Returns, Table 1.4, tax year 2019
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/20in14ar.xls	2027-01-01	a9d32849a4cc3b1c57ee1e8a3c36d84e9e1aba224b05e2bd2824c47f60669dc2	IRS, Individual Income Tax Returns, Table 1.4, tax year 2020
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/21in14ar.xls	2027-01-01	b2c44704feb0ce4ad7d544e1ac12dc0943a10eefa0a8523f578a0f3fe8552682	IRS, Individual Income Tax Returns, Table 1.4, tax year 2021
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/22in14ar.xls	2027-01-01	93811f816933d4ac3250c402f7ddae5989a145b60ce47db413d0f19c71af6617	IRS, Individual Income Tax Returns, Table 1.4, tax year 2022
+tax_returns.tsv	https://www.irs.gov/pub/irs-soi/23in14ar.xls	2027-01-01	b6c1f87fbb5533417e195f6938538e5de09b6a0825a6a54346bf9363a18d96af	IRS, Individual Income Tax Returns, Table 1.4, tax year 2023
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/86	2027-01-01	632865e3337c902624a4991ba02e3d16a01d43ef7631dbc3b1312e489607500c	26 U.S.C. 86(c)(1)
+passages.tsv	https://www.law.cornell.edu/uscode/text/42/402	2027-01-01	e5bb977c3ab381c2c3bd4f6bb320b86f25e2f0ad2b629e01333be56727d3823b	42 U.S.C. 402(i)
+passages.tsv	https://www.law.cornell.edu/uscode/text/42/1981a	2027-01-01	9137f97d272b00652b24e5d21e2cb8695694b3fc51cb6f3e8d8f031c46b81a1a	42 U.S.C. 1981a(b)(3)(D)
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/121	2027-01-01	1b739e67720f59abfc42fdf5a1564deeb31dbdeb730097d897524d7867ba4583	26 U.S.C. 121(b)(1)
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/1211	2027-01-01	4d506f9dac40fd07e71776bf4a53f2803fba40ba992c40244703ff8bcb3577c3	26 U.S.C. 1211(b)(1)
+passages.tsv	https://www.law.cornell.edu/cfr/text/26/1.1211-1	2027-01-01	7f81cc4fcd29c8226f556c679a806f56f0ca1dadd0f57599b428080fa409b216	26 CFR 1.1211-1(b)(2)(ii)
+passages.tsv	https://www.law.cornell.edu/uscode/text/52/30116	2027-01-01	c0df3504207df4cf2fac1dd2eb85538e2d71cba71ad205e31b437d80c45701f0	52 U.S.C. 30116(c)
+passages.tsv	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	2027-01-01	ca06d2924c95bb5f2ff8efe4cade525ae090de8cdce6a79c9fe8c87995685a38	Federal Election Commission, contribution limits for 2025-2026
+passages.tsv	https://www.law.cornell.edu/uscode/text/26/1	2027-01-01	41366e741b8e1f3ab1f61ec7eba118506aa01a7afe9f2eb3354031f0a2a07c5c	26 U.S.C. 1(f), heading
+passages.tsv	https://www.everycrsreport.com/reports/RL32552.html	2027-01-01	81a66de266eea0e176e1cec9613bfc2efda00cd6615eb264cbbf99d41b57a8cb	Congressional Research Service, RL32552, June 12, 2020, on 1983
+passages.tsv	https://www.law.cornell.edu/cfr/text/31/1010.306	2027-01-01	78571d3531c32cb2f915f5c3aa02359f927f8fa0db04deafcb5f5b0fd755ffb5	31 CFR 1010.306(c)
+passages.tsv	https://www.law.cornell.edu/uscode/text/31/5321	2027-01-01	f692138b1bccd1bab2ff176485951e63f50b403c72eefdac4557e5efdda22b66	31 U.S.C. 5321(a)(5)(B)(i)
+passages.tsv	https://www.law.cornell.edu/cfr/text/31/1010.821	2027-01-01	8dddfc32e5df1cb1c750c57d63501564b0a87213cf684b5505ae2227dd2c0905	31 CFR 1010.821, table
+passages.tsv	https://www.law.cornell.edu/uscode/text/29/206	2027-01-01	a895d735a52d70584d8c2f9c93fbc77d17946c1016905b136bc6b455babf8048	29 U.S.C. 206(a)(1)(C)
+passages.tsv	https://www.law.cornell.edu/uscode/text/28/1871	2027-01-01	43ee483c806485f30b8f26e4da47998a499df58ce5d74bec710c86696a90450a	28 U.S.C. 1871(b)(1)
+passages.tsv	https://www.law.cornell.edu/uscode/text/28/1821	2027-01-01	598c3c4ce37af85e523a56399d918bc902a84a44896ac9ff3356690e5f008d55	28 U.S.C. 1821(b)
+passages.tsv	https://www.archives.gov/founding-docs/bill-of-rights-transcript	2027-01-01	3fceb32e106dcff4f745e614587274a7335436a9842ebcbffe95cdfbf2e00dfd	Seventh Amendment
+passages.tsv	https://www.govinfo.gov/content/pkg/STATUTE-95/pdf/STATUTE-95-Pg172.pdf	2027-01-01	c9cc52a439a45427682dd57933ceba543aae4bf18b119f05c3b4bef8bed68530	Public Law 97-34
+passages.tsv	https://www.govinfo.gov/content/pkg/USCOURTS-ca7-22-03202/pdf/USCOURTS-ca7-22-03202-0.pdf	2027-01-01	a41625a84b4835fa158b3cfa4dd83ee5f57fdbb8258d1cd2cf0dab9f4b19d56c	U.S. Court of Appeals for the Seventh Circuit, EEOC v. Wal-Mart Stores East
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2004-title31-vol1/pdf/CFR-2004-title31-vol1-sec103-27.pdf	2027-01-01	bfd09a44e7fbd0310f62fe6783dbf6483d601010488e4de5f3393f4ec3a14e2c	31 CFR 103.27, edition of July 1, 2004

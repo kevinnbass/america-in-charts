@@ -570,6 +570,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Congress tied its donation limit to inflation, but not the widow's $255
+
+![Six dollar numbers in federal law and how much of their value is left since the first year shown, in 2025 prices: donation limit 100%, tax-free home profit 50%, job discrimination award 42%, Social Security tax line 32%, stock losses 20%, the widow's payment 8%](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/CARD.png)
+
+Social Security's one-time payment after a death has been $255 at most since 1954 and has 8% of its value left in 2025 prices, while the most that one person may give a candidate for Congress went from $2,000 in 2003 to $3,500 for 2026 and kept 100%, because Congress tied it to prices after that limit had itself stood at $1,000 from 1976 to 2002. What speaks against a big reading: these are ten picked numbers and not a count of all dollar amounts in federal law, tax brackets and monthly Social Security checks are tied to prices, and the limit for big PACs is not.
+
+Folder: [figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/) · [LIMITS](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/LIMITS.md)
+
 #### Hospitals billed $93,689 for a Medicare stay in 2024 and were paid $18,728
 
 ![Average Medicare hospital stay in 2024: $93,689 on the bill, $18,728 paid](figures/hospitals_billed_93689_dollars_for_a_medicare_stay_in_2024_and_were_paid_18728/CARD.png)
