@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **What is counted.** Children who became permanent residents or citizens as orphans adopted, or about to be adopted, by American citizens, by fiscal year (October to September) and country of birth. Children adopted by relatives on another kind of visa are not in it.
+- **"Orphan" is a word of the law.** It also covers children who were abandoned, and children of a single parent who can't care for them and has given them up. So an orphan in this count can have a living parent. The Guatemala report estimates that only 10% of the children placed for adoption there had been declared abandoned.
+- **Two counts.** The State Department counts visas. For fiscal year 2004 it has 22,884 children, the yearbook 22,911.
+- **Rounding.** The yearbooks of 2023 and 2024 round every cell to the nearest 10. Countries with fewer than 10 have no line of their own; in other years a line can be missing because the number was withheld.
+- **The peak.** The tables used here start with 1996. 2004 is the highest year among them.
+- **No cause.** The yearbooks don't say why the number fell. The days of the four closures are shown beside the count and are not proof that they made the fall. Costs, longer waits, the pandemic, more adoption at home and stricter rules can all have a part in it.
+- **"Closed" has exceptions.** Russia let go the children whose adoption a court had decided before January 1, 2013. Ethiopia let some cases go on that had begun before. China excepts blood relatives. In Guatemala cases begun under the old law went on for a time.
+- **The 187 children.** The report doesn't say how many of them would have found a family abroad. Not every child in a home can be adopted: of about 5,295, courts had declared 559 adoptable.
+- **The Russian cases.** The court's finding is about the 45 applicants and 27 children before it. In three of the sixteen applications steps in Russia were still missing. One judge wrote a separate opinion, in part concurring.
+- **Stolen children in China.** The case of 2005 is the one that a court punished. The sources here don't say how many others there were.
+- **The 300 children in China.** "Roughly three-hundred" is the number in the letter. That many of them knew they had a home is what the letter says.
+- **Bucharest.** A small study: 95 of the 136 children were tested at 18 (49 of them from the foster group). Many children changed places over the years, in both groups. The gap had a P value of 0.026. It compares foster care with an institution in one city, not adoption abroad with staying.
+- **Children in America wait, too.** Children in American foster care are not in this count.

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### In 2004 Americans adopted 22,911 orphans from abroad. In 2024 it was about 1,190
+
+![Orphans from abroad adopted by Americans each year: 11,316 in 1996, 22,911 in 2004, about 1,190 in 2024](figures/americans_adopted_22911_orphans_from_abroad_in_2004_and_about_1190_in_2024/CARD.png)
+
+Americans adopted 22,911 orphans from other countries in fiscal year 2004 and about 1,190 in fiscal year 2024, while China, Russia, Guatemala and Ethiopia, which sent 72% of the children of 2004, each closed the door to most American families. What speaks against a big reading: the fall began before most of those closures (Russia was down to 759 in 2012), 2004 is the highest year since 1996 (1996 had 11,316), stolen children in Guatemala made a new law necessary, and the yearbooks give no cause and don't say how many children stayed in an institution.
+
+Folder: [figures/americans_adopted_22911_orphans_from_abroad_in_2004_and_about_1190_in_2024/](figures/americans_adopted_22911_orphans_from_abroad_in_2004_and_about_1190_in_2024/) · [LIMITS](figures/americans_adopted_22911_orphans_from_abroad_in_2004_and_about_1190_in_2024/LIMITS.md)
+
 #### The paternity test clears him. Texas can still collect the old bill.
 
 ![Texas Family Code, section 161.005: the old debt stays enforceable until satisfied, and the other man may not be made to pay for the time before](figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_california_default_orders_2025/CARD.png)
@@ -1719,6 +1727,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### The Times named Google and its lawsuits, not its Google deal: 8 pieces
+
+![Two dated passages: the company's announcement of its deal with Google, December 15, 2026, and the newspaper's sentence on whom it has sued, December 29, 2026](figures/the_times_named_google_and_its_lawsuits_not_its_google_deal_8_pieces/CARD.png)
+
+On December 15, 2026 The New York Times Company announced a deal that licenses Times articles for Google's A.I.; eight Times pieces from December 21 to 30, 2026 name Google and tell of a Times lawsuit over A.I., and none of the eight tells of that deal. What speaks against a big reading: the company's press release is public, a reporter needn't know of a contract of the company, one of the eight is an opinion piece, and the Times has told of its A.I. license with Amazon in at least ten pieces.
+
+Folder: [figures/the_times_named_google_and_its_lawsuits_not_its_google_deal_8_pieces/](figures/the_times_named_google_and_its_lawsuits_not_its_google_deal_8_pieces/) · [LIMITS](figures/the_times_named_google_and_its_lawsuits_not_its_google_deal_8_pieces/LIMITS.md)
 
 #### A billionaire's newspaper was forgiven a $10 million small business loan
 
