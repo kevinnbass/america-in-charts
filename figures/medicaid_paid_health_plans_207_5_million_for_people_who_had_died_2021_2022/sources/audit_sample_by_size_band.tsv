@@ -1,0 +1,5 @@
+band	payment_from	payment_to	payments_flagged	dollars_flagged	payments_drawn	dollars_drawn	payments_used_for_the_estimate	dollars_used	federal_dollars_used	place
+1	50.24	943.07	289141	142402336	34	17864	21	10759	7266	pp. 14 and 16, tables 1 and 2
+2	943.08	2979.32	99798	150476117	33	50880	22	31747	21383	pp. 14 and 16, tables 1 and 2
+3	2979.33	47979.40	20923	115587057	33	188804	6	31532	19224	pp. 14 and 16, tables 1 and 2
+total as printed			409862	408465511	100	257547	49	74039	47873	pp. 14 and 16, tables 1 and 2

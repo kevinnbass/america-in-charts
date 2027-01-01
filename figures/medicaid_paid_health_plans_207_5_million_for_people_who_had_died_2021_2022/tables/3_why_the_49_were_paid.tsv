@@ -1,0 +1,5 @@
+reason	payments	dollars	federal_dollars
+the Medicaid agency's sources of death data did not have the date of death	29	25068	17313
+the date was available in another source, but not in the agency's Medicaid system	14	36928	23245
+the Medicaid system had the right date, but the agency did not update eligibility	4	4936	3158
+the Medicaid system had a date of death later than Social Security's	2	7107	4158

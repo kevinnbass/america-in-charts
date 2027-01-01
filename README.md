@@ -506,6 +506,30 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### One vehicle, one day, 35 patients, 3,000 miles on the bill
+
+![The auditor's passage on one driver with the words only one vehicle, 35 beneficiaries on a single day and more than 3,000 miles on that day marked in yellow, and under it 125 mph](figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/CARD.png)
+
+A California Medi-Cal driver with one vehicle on his enrollment papers claimed trips for 35 patients on a single day, nine of them over 340 miles each, and in fiscal year 2024-25 more than 130 ride providers received nearly $31 million above the allowed rate because other vehicles were billed as ambulances. What speaks against a big reading: claimed trips are not proven or disproven trips, the driver is one picked example, a health plan had told its providers to bill the ambulance rate by mistake, and it is not shown that the state itself lost the $31 million.
+
+Folder: [figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/](figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/) · [LIMITS](figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/LIMITS.md)
+
+#### Medicaid paid health plans an estimated $207.5 million for people who had already died
+
+![The estimate, $207,501,380, and the sentence of the audit that states it](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/CARD.png)
+
+For July 2021 through June 2022, Medicaid agencies paid health plans an estimated $207,501,380 ($138,645,710 of it federal) for people who had died before the month began. What speaks against a big reading: it is an estimate from 100 payments that death records had already flagged (90 percent range $170.9 to $244.1 million), agencies had recovered 50 of the 99 wrong ones before the auditors asked, some of the rest may have been recovered since, and the audit shows no fraud.
+
+Folder: [figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/) · [LIMITS](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/LIMITS.md)
+
+#### Medicare paid over $1 billion for braces with no bill from the doctor, 2018 to 2020
+
+![A large $1 billion+ over the paragraph from page 8 of the Inspector General's audit, with "more than $1 billion" and "there was not a Medicare claim from that provider for the enrollee within 12 months" marked in yellow](figures/medicare_paid_over_1_billion_for_braces_with_no_doctor_bill_2018_2020/CARD.png)
+
+From 2018 through 2020, Medicare paid more than $1 billion, over half of the nearly $1.9 billion it spent on ready-made braces, on orders from professionals who had sent it no claim for that patient on the day of the brace or in the 12 months before. What speaks against a big reading: a missing claim doesn't prove a missing visit, opt-outs and stolen numbers weren't checked, spending on these braces fell after 2018, and the rules were tightened from 2022 on.
+
+Folder: [figures/medicare_paid_over_1_billion_for_braces_with_no_doctor_bill_2018_2020/](figures/medicare_paid_over_1_billion_for_braces_with_no_doctor_bill_2018_2020/) · [LIMITS](figures/medicare_paid_over_1_billion_for_braces_with_no_doctor_bill_2018_2020/LIMITS.md)
+
 #### The VA paid about $11.2 million for suicide hotline backup that the contractor did not provide
 
 ![Page 6 of the report: "From mid-July 2022 through June 2023, VA paid about $11.2 million for call responder backup services the contractor did not provide." Two calls were sent to that backup](figures/veterans_crisis_line_backup_11_2_million_paid_2_calls_sent/CARD.png)
@@ -883,6 +907,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Students marked as fraudulent held 2,309 class places at three California colleges while others waited
+
+![Places held by students marked as fraudulent while another student was on the waitlist, three California community colleges: 44 in 2019-20 (part of the year), 147, 225, 499, 581, 2,309 in 2024-25, 688 in 2025-26 (part of the year)](figures/fraudulent_students_held_2309_places_at_three_california_colleges/CARD.png)
+
+At three California community colleges, students marked as suspected or confirmed fraud held a class place 2,309 times in 2024-25 while another student was on that class's waitlist, up from 581 in 2023-24, by the California State Auditor's report of December 2026. What speaks against a big reading: these are class places and not people, at three unnamed colleges of 116 with 1,792 of the 2,309 at one of them, the Auditor calls it a very small percentage of students, and part of the rise can come from better detection.
+
+Folder: [figures/fraudulent_students_held_2309_places_at_three_california_colleges/](figures/fraudulent_students_held_2309_places_at_three_california_colleges/) · [LIMITS](figures/fraudulent_students_held_2309_places_at_three_california_colleges/LIMITS.md)
 
 #### UCLA gave the same rating to both, and Californians got in far less often
 
@@ -1389,6 +1421,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### 3 death reports got stuck at the maker of semaglutide
+
+![Three death reports and what the FDA wrote about each: this case has not been submitted to FDA; you invalidated the case; closed without your reporting it to FDA](figures/three_semaglutide_death_reports_got_stuck_at_novo_nordisk_2026/CARD.png)
+
+In its warning letter of March 5, 2026, the FDA described three reports of a death on semaglutide that got stuck at Novo Nordisk: one still unsent that day although a doctor had reported it, one closed without being sent, and one marked invalid and sent only after the 2025 inspection raised it, with 0 of 2 required follow-up attempts documented for the doctor's report. What speaks against a big reading: a report doesn't prove that the drug caused a death, the FDA found no higher risk of suicidal thoughts with this class of drugs in January 2026, the three are examples and no rate, and Novo had changed procedures and wrote to the FDA eight times before the letter.
+
+Folder: [figures/three_semaglutide_death_reports_got_stuck_at_novo_nordisk_2026/](figures/three_semaglutide_death_reports_got_stuck_at_novo_nordisk_2026/) · [LIMITS](figures/three_semaglutide_death_reports_got_stuck_at_novo_nordisk_2026/LIMITS.md)
 
 #### Adults under 35 now report more trouble thinking than ages 65–74
 

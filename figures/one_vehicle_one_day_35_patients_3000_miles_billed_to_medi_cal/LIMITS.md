@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **No finding of fraud against the driver.** The report speaks of suspicious billing. It doesn't say that the trips were invented, and it doesn't name him.
+- **Claims, not a log of the road.** The report has the miles that were claimed. It gives no route, no date for the day and no odometer.
+- **The 3,000 miles assume separate trips.** The report says: if the nine trips were legitimate, he traveled more than 3,000 miles that day for them. Shared rides, or other drivers and vehicles that his papers don't show, would change that.
+- **125 miles an hour is our arithmetic,** 3,000 miles divided by 24 hours. The report has no speed.
+- **One vehicle is the number on his enrollment papers with the program.** It isn't taken from a register of vehicles.
+- **Claimed and paid are two things.** More than $11 million is what he claimed in fiscal year 2024-25. That his rides were paid at the ambulance rate the report says of the one patient's rides, with more than $105,000 above the allowed rate in five months.
+- **The $31 million is the part above the allowed rate,** for more than 130 providers together. It says nothing on whether their rides took place.
+- **How much of it goes back to the health plan's mistaken instruction, the report doesn't say.** It tells of one plan that found it had given its providers wrong guidance.
+- **Who bore the loss is open.** The department writes of $31 million billed to managed care plans. The plans get a fixed amount per patient. The auditor says that undetected overpayments raise what the state pays later.
+- **An assessment, not an audit.** The report says so itself and makes no specific recommendations.
+- **How the example was found.** The driver was among the providers with suspicious billing. It isn't a random sample, and the report doesn't say how many providers or rides were examined.
+- **One fiscal year.** There is no series, so nothing here says that it grew or shrank.
+- **Cases sent to the state's Department of Justice:** two transportation providers in 2024 and no further ones for ground transportation as of July 2026 (page 17). The report doesn't say whether this driver is one of the two. In April 2026 the department opened a referral on him in its own system.
+- **Hyphens, dashes and quotation marks** in the passages are printed in their plain form. The words are the report's.
+- **The first line of the post is an opinion.**

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Nobody is called a criminal here.** "Identified as fraudulent" covers suspected and confirmed fraud, as each college marked it. The Auditor didn't consider whether any case is civil or criminal fraud under the law (page 6, note 3).
+- **Places, not people.** The count is of registrations. It doesn't say how many people stood behind them, or whether a given name was invented, stolen or real.
+- **When the mark was made isn't given.** Some students were found out only after they had enrolled. 2,309 isn't the number of times that a college knew and did nothing.
+- **Nobody is shown to have lost the class for good.** A student on the waitlist on the census day may have taken another class or the same one later. Those who never joined a waitlist aren't in the count.
+- **Not one waiting student for each place.** Several places in one class can go with the same waiting student.
+- **No number for the state.** 2,309 is for three colleges. Multiplying it up to 116 isn't possible.
+- **The sum is made here.** The report prints the three colleges beside each other and no total.
+- **First and last year are short.** 2019-20 is without summer and fall 2019, 2025-26 has summer and fall 2025 only. 688 in the last row is no fall.
+- **Not up every year at every college.** The small college went from 5 to 1 and from 11 to 8, the large one from 30 to 21. The sum of the three rose in every full year.
+- **Finding more isn't the same as having more.** Colleges changed how they looked for fraud. The medium college said that before 2023 it had marked most students as legitimate without further checks (page 28).
+- **The aid isn't tied to the places.** The $1,223,834 went to all students with a fraud mark who were paid from January 2020 to December 2025. For the medium college it includes other colleges of its district. What was paid back isn't tracked.
+- **Two money counts, never one sum.** The statewide losses come from the colleges' monthly reports, the aid at the three from the Auditor's own match. The small college had reported $26,000, and the Auditor found about $529,000 more (page 34).
+- **A fact sheet says it differently.** The Auditor's one-page fact sheet ties the $1.2 million to the monthly reports. The full report, used here, ties it to the Auditor's own match.
+- **No cause of the drop in 2025-26.** The report doesn't say what made the reported losses smaller.

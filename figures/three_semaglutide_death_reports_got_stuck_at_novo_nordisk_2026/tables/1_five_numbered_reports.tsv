@@ -1,0 +1,6 @@
+case	section	medicine	who_reported	what_was_reported	a_death	what_went_wrong	reached_the_fda
+1331385	1(a)	liraglutide	consumer	a stroke that left the person disabled	no	rejected, because the consumer said the stroke was not related to the drug	not within 15 days
+1342548	1(b)	semaglutide	consumer	a man's death	yes	marked invalid, because the detail that identifies the patient was missed; FDA inspectors found it in the source documents	only after the inspectors discussed such reports with Novo
+1334278	1(c)	semaglutide	consumer	suicidal thoughts	no	waited for medical review until FDA inspectors pointed to it	on February 5, 2025
+1171264	2	semaglutide	not a health professional	a death	yes	not promptly investigated, because the reporter's consent was not obtained	no: closed without being reported
+1079792	2	semaglutide	physician	depression and a death by suicide	yes	not promptly investigated; no attempt to follow up was documented	no: not as of March 5, 2026

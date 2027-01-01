@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Not a loss that is final.** The estimate covers payments that had not been recovered when the auditors sent their list. Five of the 49 were recovered afterwards. The audit gives no national sum for money recovered later.
+- **Not all of Medicaid.** 35 states, Puerto Rico and Washington, DC are in it. Of the other 15 states, Alaska and Vermont had no such payments; Alabama, Arkansas, Idaho, Montana, Oklahoma and Utah had them only for plans with limited benefits; Connecticut, Maine, Mississippi, Nebraska, South Dakota and Wyoming had none for a month after the death; West Virginia was left out because two data systems disagreed.
+- **Comprehensive health plans only,** and only payments of $50 or more.
+- **No number of people.** The audit counts payments. One person can stand behind several.
+- **No time since death.** The audit doesn't say how long before the paid month the people had died. It can be one day or years.
+- **No share of all payments.** The audit gives no total of Medicaid's payments to health plans to hold the estimate against.
+- **No ranking of states or plans.** The 100 payments came from 27 agencies. Neither the agencies nor the plans are named for them.
+- **Social Security's file today is not its file on the day of payment.** All 49 deaths were in the death file when the auditors matched it. The audit doesn't say on what day each death was entered.
+- **The Medicaid agencies gave the reasons.** The auditors sorted them into four groups.
+- **Projected again, it comes out $4,318 lower.** The audit prints the dollars of each band in whole dollars. Multiplied up from these, the total is $207,497,062 instead of $207,501,380, which is within what the rounding allows.
+- **The Colorado case is one case.** It comes from an audit of 2018 through 2020. November 2017 to January 2019 is 14 calendar months. The audit doesn't say how many payments were made in that time.
+- **The new check is a duty from January 1, 2027.** That a law requires it doesn't show that every state does it.

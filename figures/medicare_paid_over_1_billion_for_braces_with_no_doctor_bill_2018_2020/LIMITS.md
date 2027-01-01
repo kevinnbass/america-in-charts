@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **"Nobody saw the patient."** The test is a missing Medicare claim. A visit that wasn't billed to Medicare, or billed under another professional's number, doesn't show up in it.
+- **"Nobody treated the patient."** Another doctor may have sent Medicare claims for the same patient. The test is only about the one who ordered.
+- **"Fraud", "fake orders" or "unneeded braces" for the whole $1 billion.** The audit says "potentially unallowable". A separate investigation, Operation Brace Yourself, found bribes and unneeded braces, with an estimated loss of more than $1.2 billion. The two amounts may overlap, and the audit doesn't say by how much, so they can't be added up and one can't stand in for the other.
+- **Stolen numbers and opt-outs.** Note 30: "We did not determine whether providers had opted out of billing Medicare or had compromised NPI numbers." The same holds for patients' numbers. The NPI is the number by which Medicare knows a professional.
+- **An exact share.** "More than $1 billion" is a lower bound. 53% of ready-made and 36% of all brace payments are what $1 billion alone comes to.
+- **A yearly line of the $1 billion.** The audit gives one sum for three years.
+- **"12 months before the order."** The window is counted back from the day of service on the seller's claim, and that day is in it.
+- **The patients' share for the $1 billion.** The audit gives it for all ready-made braces ($484.6 million) and for the example ($3.3 million). It is what patients were responsible for. Other insurance may have paid it (note 11, page 30).
+- **The radiologist.** The audit uses the orders as an example and accuses nobody. The payments went to sellers. "Diagnostic radiologist" and "California" are all it says about the person.
+- **New sellers.** Their $395 million is part of the $1 billion, not on top of it.
+- **Accessories** with their own billing codes aren't in any of the amounts (note 24, page 31).
+- **Money back.** The audit doesn't say how much of the $1 billion was paid back.
+- **One government.** The new codes came in 2014 and 2015, the payments are of 2018 to 2020, approval in advance began in 2022, the agency's letter is of 2024. The audit names no president and gives no party a part in it.

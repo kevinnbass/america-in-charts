@@ -1,0 +1,14 @@
+key	report	words	place
+estimate	A-04-23-09010	We estimate that Medicaid agencies made $207,501,380 ($138,645,710 Federal share) in unallowable capitation payments to MCOs for enrollees whose date of death, as recorded by the Social Security Administration's Death Master File, occurred before the monthly service periods covered by the capitation payments during our audit period (July 1, 2021, through June 30, 2022).	highlights, page after the cover
+fixed_payment	A-04-23-09010	The State makes the payment regardless of whether the enrollee receives services during the period covered by the payment (see 42 CFR § 438.2).	p. 2
+death_file_for_states	A-04-23-09010	SSA can provide a full file of death information to States through a data exchange agreement.	p. 4
+recovered_before	A-04-23-09010	However, for 50 of those unallowable capitation payments, we found that Medicaid agencies recovered the overpayments before we provided them with the sample capitation payments for their review.	p. 6
+all_49_in_the_file	A-04-23-09010	For all 49 capitation payments, the enrollee's DOD was identified in the DMF, and we verified the enrollee's DOD using the U.S. Department of the Treasury's Do Not Pay (DNP) portal or Accurint.	p. 7
+earlier_money	A-04-23-09010	Since 2016, OIG has conducted 18 audits identifying that Medicaid agencies had improperly made roughly $289 million ($202 million Federal share) in capitation payments on behalf of deceased enrollees.	highlights, page after the cover
+law	A-04-23-09010	Public Law 119-21 was signed into law on July 4, 2025, and, beginning January 1, 2027, states will be required to check SSA's DMF on at least a quarterly basis to identify any Medicaid enrollees who are deceased.	p. 19, letter of the Centers for Medicare & Medicaid Services (scanned)
+guidance	A-04-23-09010	On April 25, 2024, CMS issued guidance to State Medicaid agencies about the available data sources they could use to better match enrollment and payment data against data on deceased enrollees.	p. 7
+agency_answer_1	A-04-23-09010	CMS concurs with this recommendation.	p. 19, letter (scanned)
+agency_answer_2	A-04-23-09010	CMS requests that the OIG close this recommendation as implemented as CMS already plans to engage with states to ensure implementation of the new requirement.	p. 19, letter (scanned)
+colorado_dropped	A-07-21-05132	For example, in January 2019, the State agency disenrolled one enrollee in our sample from Medicaid because that individual did not provide verification of Medicaid eligibility.	p. 7
+colorado_died	A-07-21-05132	The CDPHE's Center for Health and Environmental Data Vital Statistics Program and other sources verified to us that this enrollee had died in November 2017, but the State agency made capitation payments for this individual until January 2019, when the individual was disenrolled.	p. 7
+colorado_objection	A-07-21-05132	did not independently perform . . . outreach to presumed deceased members	p. 11

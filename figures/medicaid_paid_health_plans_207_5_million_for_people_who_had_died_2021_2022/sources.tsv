@@ -1,0 +1,10 @@
+file_here	address	opened	sha256_of_the_official_file	what
+audit_sample_by_size_band.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	tables 1 and 2 of the national audit, typed from pages 14 and 16
+audit_estimate.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	table 3 of the national audit, page 16
+audit_outcome_of_the_100.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	what became of the 100 payments drawn, page 6 with notes 16 and 17
+audit_reasons_for_the_49.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	why the 49 payments were made, page 6
+earlier_audits.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	appendix B of the national audit, pages 12 and 13
+passages.tsv	https://oig.hhs.gov/documents/audit/11433/A-04-23-09010.pdf	2027-01-01	4b32588c3f3ac29d8bf1016ed688135c260a7b47bfc8f5f50f554136c7f96118	sentences of the national audit, word for word, with page
+passages.tsv	https://oig.hhs.gov/documents/audit/10197/A-07-21-05132.pdf	2027-01-01	a883b62beeb3cd0944724ae315e9a92fa418e2617122265b218a3d025b13b3f7	sentences of the Colorado audit, word for word, pages 7 and 11
+recommendations_december_2026.tsv	https://oig.hhs.gov/reports/recommendations/tracker/?view-mode=report-grouped&search=A-04-23-09010&hhs-agency=all#results	2027-01-01	440fa742d7e92efcb7d72fcde8cf627f77cb22c9898ccbe75b8dc8f8b74284a2	status of the two recommendations, page last updated December 15, 2026
+(no file)	https://oig.hhs.gov/reports/all/2025/medicaid-agencies-made-millions-in-unallowable-capitation-payments-to-managed-care-organizations-on-behalf-of-deceased-enrollees/	2027-01-01	a7c120e7435d148555efc581420ccc84d5a1e206cc00fbd8345f483ea7e4cb6d	the inspector general's page of the audit: issued December 22, 2025

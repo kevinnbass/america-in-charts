@@ -1,0 +1,4 @@
+kind_of_vehicle	allowed_dollars_per_mile_2024_25	ambulance_rate_divided_by_this_rate	above_the_allowed_rate_when_billed_as_ambulance
+Car, taxi, bus or other ordinary ride	1.30	2.73	2.25
+Wheelchair van or litter van	1.50	2.37	2.05
+Nonemergency ambulance	3.55	1.00	0.00
