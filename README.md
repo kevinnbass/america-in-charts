@@ -1602,7 +1602,7 @@ Folder: [figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_o
 
 ![The FBI's manual of June 2025, page 160: a drunk-driving arrest is entered as the arrest for a robbery. Beside it: 46% of the people killed in 2025, no arrest recorded](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/CARD.png)
 
-For an estimated 46.0% of the people killed in the United States in 2025, police had recorded no arrest (40.5% open cases, 5.5% cleared without an arrest) in the best year for clearing murders in a quarter century, and the FBI's manual of June 2025 lets a drunk-driving arrest or a court summons clear a crime. What speaks against a big reading: an arrest can come later, no table says how often a summons or an arrest for another offense cleared a case, and the numbers are estimates.
+For an estimated 46.0% of the people killed in the United States in 2025, police had recorded no arrest (40.5% open cases, 5.5% cleared without an arrest), in a year that was the best for clearing murders in a quarter century by the FBI's own estimate, and the FBI's manual of June 2025 lets a drunk-driving arrest or a court summons clear a crime. What speaks against a big reading: an arrest can come later, no table says how often a summons or an arrest for another offense cleared a case, and the numbers are estimates.
 
 Folder: [figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/) · [LIMITS](figures/no_arrest_for_46_of_100_people_killed_in_2025_and_how_the_fbi_clears_a_crime/LIMITS.md)
 

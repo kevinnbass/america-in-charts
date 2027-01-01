@@ -20,7 +20,7 @@
 | Ground marjoram | pieces of insect | 1,175 in 10 grams | 3,331.1 |
 | Ground thyme | pieces of insect | 925 in 10 grams | 2,622.3 |
 
-The first eight are on the card. Hops and the three ground herbs have higher lines. For hops the handbook says "more than 2,500".
+The first eight are on the card. Hops and the three ground herbs have the highest lines. Five more spices stand above ground pepper, too: unground thyme, 325 in 10 grams (921 in one ounce), crushed oregano, 300 (850), unground marjoram, 250 (709), ground sage, 200 (567), and ground nutmeg, 100 (283). For hops the handbook says "more than 2,500".
 
 ## The lines, in a kitchen
 | Food | Amount | What is counted | The FDA's line | In that amount |

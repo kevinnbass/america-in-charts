@@ -45,7 +45,7 @@ def card1():
         if not own: c.t(x0 - 50, y + 148, {'fly eggs': 'fly eggs', 'whole aphids, thrips and mites': 'whole aphids, thrips, mites'}[what], 76, INK2, 400, 'rm')
         c.d.rectangle([x0, y + 10, x1, y + 180], fill=ACCT if own and v > 200 else ACC if own else PALE); c.t(x1 + 35, y + 97, n, 150, ACCT if own and v > 200 else INK, 700, 'lm'); y += step
     c.d.rectangle([x0 - 4, y - step * len(CHART) - 10, x0, y - step + 200], fill=INK2)
-    c.foot(y + 10, ['Averages over several samples. A line, not what is usually there: the FDA says real', 'averages are "much lower". Higher lines: ground oregano, marjoram and thyme, 2,600', 'to 3,500, and hops, 7,100 aphids. Ounces are our arithmetic.', 'Source: FDA, Food Defect Levels Handbook, revised May 1998.']); c.save('CARD.png')
+    c.foot(y + 10, ['Averages over several samples. A line, not what is usually there: the FDA says real', 'averages are "much lower". Highest lines: hops, 7,100 aphids, and ground oregano,', 'marjoram and thyme, 2,600 to 3,500. Some other spices are above pepper, too.', 'Ounces are our arithmetic.', 'Source: FDA, Food Defect Levels Handbook, revised May 1998.']); c.save('CARD.png')
 def card2():
     a, b = S['intro_premise'], S['whole_pepper_hazard']; c = Card(3750); y = c.head('One FDA handbook, two passages', ["The FDA's list says no hazard,", 'then warns of salmonella'], []) + 50
     c.t(L, y, 'The introduction, on the whole list', 92, MUTE, 600); y = c.quote(y + 150, a, 'no inherent hazard to health') + 110
