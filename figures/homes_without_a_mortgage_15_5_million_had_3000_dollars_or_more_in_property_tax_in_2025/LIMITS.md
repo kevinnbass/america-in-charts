@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Without a mortgage is not the same as paid off.** The survey asks about the home as it is now. Some owners paid off a loan, others bought with cash or inherited. The tables don't say which. A home with only a home equity loan counts as one with a mortgage.
+- **Homes, one household each.** Only homes whose owner lives in them. Rented and empty homes are not in it.
+- **It is a survey.** The margin of error at the 90 percent level is 80,691 for the 15,502,609 homes and 32,194 for the 2,672,340. The margins of the state shares were worked out here with the Census Bureau's formula for a proportion; they are not printed in the table.
+- **The tax bill, not the payment.** Property tax is what was due for the year to every taxing body, special assessments among them, even if it was unpaid or somebody outside the household paid it. Debts from earlier years are not in it.
+- **$3,000 or more is the top group of the table.** It doesn't say how far above $3,000 a bill was.
+- **One year only.** The line of $3,000 is the same number in every year's table and is not adjusted for prices. Higher prices alone push bills over it, so this page compares no years.
+- **Two groups, not one.** How many homes had both a bill of $3,000 or more and housing costs over half of the income is not in these tables. The two numbers can't be added.
+- **All housing costs.** Property tax, insurance, power, heat, water, association fees and, for mobile homes, site rent and license fees. Ordinary repairs are not in the list.
+- **More than half.** The Census Bureau rounds the share of income to a whole percent before it sorts. 500,158 households without a mortgage had no income or a net loss; their share is not calculated, and they stay in the total here. Without them it is 7.6% instead of 7.4%.
+- **Income, not savings.** The share compares costs with the income of the household. It doesn't count what somebody has saved.
+- **Owner 65 or older** is the age of the person in whose name the home is owned. It doesn't say whether that person is retired, and it is the share of all homes without a mortgage, not of those with the $3,000 bill.
+- **The median cost compares two different groups.** 56% of the homes without a mortgage have an owner of 65 or older, against 22% of those with one. The gap is not what one family saves on the day the loan ends.
+- **States.** A high share can come from high tax rates, expensive homes or both. The table doesn't separate them, and it doesn't show exemptions for older owners.
+- **School money** is national, for 2022-23, and about all property taxes, not those of homes without a mortgage.
+- **Why** a household's costs took more than half of its income is not measured here.

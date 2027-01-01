@@ -1,0 +1,11 @@
+source	what	place	as_printed
+census_definitions	mortgage status	p. 31	The category “not mortgaged” is comprised of housing units owned free and clear of debt.
+census_definitions	property taxes	p. 36	the total amount of all real estate taxes on the entire property (land and buildings) payable to all taxing jurisdictions, including special assessments, school taxes, county taxes, and so forth.
+census_definitions	property taxes	p. 36	Real estate taxes include state, local, and all other real estate taxes even if delinquent, unpaid, or paid by someone who is not a member of the household. However, taxes due from prior years are not included.
+census_definitions	housing costs	p. 40	real estate taxes; fire, hazard, and flood insurance on the property; utilities (electricity, gas, and water and sewer); and fuels (oil, coal, kerosene, wood, etc.). It also includes, where appropriate, the monthly homeowners association (HOA) fee and/or condominium fee (Question 19) and mobile home costs (Question 27) (personal property taxes, site rent, registration fees, and license fees).
+census_definitions	share of income	p. 41	The ratio was computed separately for each unit and rounded to the nearest whole percentage.
+census_definitions	not calculated	p. 41	Units occupied by households reporting no income or a net loss are included in the “not computed” category.
+supreme_court_tyler_v_hennepin_county	unpaid property tax	p. 4 of the opinion	It may also seize and sell property, including land, to recover the amount owed.
+nces_table_235_10	2022-23, thousands of dollars: all, federal, state, local, of the local: property taxes	columns 2 to 6	981,793,393 | 126,387,386 | 443,267,671 | 412,138,336 | 326,092,316
+nces_table_235_10	2022-23, percent of all: property taxes	column 6	33.2
+census_release_schedule	1-year data of the 2025 American Community Survey	first heading	October 29, 2026

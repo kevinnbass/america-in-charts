@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### No mortgage. Still taxed $3,000 or more: 15.5 million homes.
+
+![Share of homes without a mortgage that had property tax of $3,000 or more in 2025, every state: 88% in New Jersey and Connecticut, 3% in West Virginia](figures/homes_without_a_mortgage_15_5_million_had_3000_dollars_or_more_in_property_tax_in_2025/CARD.png)
+
+Of the 35,883,325 American homes without a mortgage in 2025, 15,502,609 (43.2%) had a property tax bill of $3,000 or more, from 88% in New Jersey and Connecticut to 3% in West Virginia, and separately housing costs of every kind took more than half of the income in 2,672,340 of these households. What speaks against a big reading: 84% of them had housing costs of at most 30 percent of their income, 7.4% had no property tax, the median cost was $703 a month against $2,163 with a mortgage, and the tax pays for schools.
+
+Folder: [figures/homes_without_a_mortgage_15_5_million_had_3000_dollars_or_more_in_property_tax_in_2025/](figures/homes_without_a_mortgage_15_5_million_had_3000_dollars_or_more_in_property_tax_in_2025/) · [LIMITS](figures/homes_without_a_mortgage_15_5_million_had_3000_dollars_or_more_in_property_tax_in_2025/LIMITS.md)
+
 #### Young women: live-in partners passed husbands in 2011
 
 ![Share of American women aged 18 to 24 who live with a spouse and with an unmarried partner, every year from 1967 to 2023: a spouse 46% and 8%, a partner 0% and 12%, the lines cross in 2011](figures/women_18_to_24_with_a_spouse_46_percent_in_1967_8_percent_in_2023_partners_ahead_since_2011/CARD.png)
@@ -1575,6 +1583,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### A billionaire's newspaper was forgiven a $10 million small business loan
+
+![The loan to Los Angeles Times Communications LLC in the SBA file, $10,000,000, and the passage of the law of December 27, 2020, on which newspapers could get in](figures/los_angeles_times_10_million_dollar_small_business_loan_forgiven_in_2023/CARD.png)
+
+The Los Angeles Times, owned by Patrick Soon-Shiong, whose fortune Forbes listed at $7.5 billion for April 2021, was approved for a $10,000,000 small business loan in March 2021, and $10,226,849 was forgiven in June 2023, while half of the program's 11,468,210 loans were for $20,690 or less. What speaks against a big reading: the newspaper disclosed it itself and said that it was for staff costs, and though Just the News wrote that it hadn't qualified in 2020, no paper here says that the loan depended on the December 2020 change for newspapers.
+
+Folder: [figures/los_angeles_times_10_million_dollar_small_business_loan_forgiven_in_2023/](figures/los_angeles_times_10_million_dollar_small_business_loan_forgiven_in_2023/) · [LIMITS](figures/los_angeles_times_10_million_dollar_small_business_loan_forgiven_in_2023/LIMITS.md)
 
 #### The publisher's A.I. speech, and where the Times told of it
 

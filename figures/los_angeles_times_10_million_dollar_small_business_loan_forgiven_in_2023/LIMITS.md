@@ -1,0 +1,13 @@
+# What this page can't carry
+- **No wrongdoing.** The law allowed loans to newspapers with larger owners. Nothing here says that a rule was broken.
+- **Which rule.** The file shows no application and no reason for the approval. Just the News wrote on March 24, 2021 that the newspaper hadn't qualified for the program the year before. It gives no reason. That, and a loan 80 days after the change of the law, fit together, but no paper here says that the loan needed the change.
+- **Forgiven, with interest.** The file gives one sum, $10,226,849.32. The SBA's rule says that forgiveness can cover the full principal and the interest. The $226,849.32 above the loan is exactly 828 days of interest at 1% a year, the time from March 24, 2021 to June 30, 2023. That is arithmetic; the file doesn't split the sum.
+- **The Union-Tribune.** Its forgiveness is $123,048.33 above the loan. At 1% a year that would be 521 days, fewer than lie between approval and payment. So a small part of the principal may not have been forgiven. This page says "forgiveness of $8,744,245.33", not "forgiven in full".
+- **Who paid out.** Bank of America made the loans, the SBA guaranteed them in full, and forgiveness was paid with federal money.
+- **Jobs reported: 500.** The number is the borrower's, and it isn't the size of the company.
+- **What the money was for.** The file lists $9,999,994 of the $10,000,000 as payroll. The SBA notes that lenders reported this at the start. It doesn't show what was spent.
+- **The owner's fortune.** Forbes lists $7.5 billion for April 2021. The Los Angeles Business Journal wrote $20.4 billion on August 30, 2021. Both are estimates; the lower one is used.
+- **The owner.** TheWrap, March 23, 2021: Patrick Soon-Shiong and his wife, Michele, bought both newspapers for $500 million, in 2018. In July 2023 the Union-Tribune was sold.
+- **The middle loan.** It is the median of all loans in the 13 files, first and second ones, of 2020 and 2021. One business can have two loans. The SBA describes the files as data on all disbursed loans.
+- **Newspaper loans.** Counted by the trade code 511110 that stands in the file. Newspapers under another code, and companies that own newspapers, are missing.
+- **The governments.** The law was signed under President Trump, and the senator's office called the package bipartisan. The loan was approved and forgiven under President Biden.
