@@ -1,0 +1,15 @@
+state	doctors	without_a_state_license_action	with_one_or_more	percent_without
+NY	350	257	93	73.4
+PA	224	196	28	87.5
+CA	93	33	60	35.5
+FL	67	28	39	41.8
+LA	57	32	25	56.1
+MI	49	22	27	44.9
+IN	36	24	12	66.7
+TX	36	10	26	27.8
+IL	32	10	22	31.2
+NJ	27	22	5	81.5
+PR	26	22	4	84.6
+KS	24	13	11	54.2
+NM	22	6	16	27.3
+all others	211	73	138	34.6

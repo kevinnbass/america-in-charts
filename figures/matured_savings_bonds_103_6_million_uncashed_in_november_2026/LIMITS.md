@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Bonds, not people and not dollars.** The count says nothing about how many owners there are or what one bond is worth. Dividing the dollars by the bonds mixes two reports.
+- **Two reports.** The count comes from the savings bonds report, the dollars from the monthly debt statement. They need not cover exactly the same securities.
+- **Dollars of each day.** The amounts aren't adjusted for inflation. They fell from $39.2 billion on December 31, 2023 to $36.3 billion on September 30, 2025 and $34.6 billion on November 30, 2026. The statement doesn't say why.
+- **Gaps in the count.** The report has no October 2023. It shows the same number, 79,966,036, for every month from April to August 2021, and then a step up to 82,282,599 in September 2021. The count fell once, in February 2024.
+- **The start.** The report begins in January 2019. Nothing here speaks for earlier years.
+- **Newest month.** November 2026. The Treasury expects to add December on January 15, 2027.
+- **Why bonds aren't cashed** isn't in the table: forgotten, lost, destroyed, kept on purpose, or the owner died.
+- **The end of Treasury Hunt** is told after FOX 29 Philadelphia, which names the Treasury as its source. A privacy paper of the Treasury dated April 30, 2026 still describes the tool as open to the public. The same paper says that a system "will provide" states with access to the records. Whether a state has received them isn't shown in these papers.
+- **No cause.** The line on the card marks the day. It doesn't show that the shutdown made the count rise.
+- **The rule on lost bonds** covers lost, stolen and destroyed bonds. It doesn't touch a bond that the owner still holds. Within the first six years a claim can be made without the serial number, if the owner gives other details.
+- **The states' rule** has an exception: with the Treasury's written approval, given in advance, a state may publish the information.
+- **The mailings** of fiscal 2021 went to some customers of the Treasury's website. The document gives no number.
+- **Names and addresses** are those in the Treasury's records. Many are decades old.

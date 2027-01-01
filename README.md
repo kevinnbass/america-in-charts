@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### A court ruled that a son owed $92,943 for his mother's nursing home
+
+![The sum of the judgment, $92,943, and the passage of the Pennsylvania law: a child has the responsibility to care for and maintain or financially assist an indigent person](figures/court_ruled_a_son_owed_92943_dollars_for_his_mothers_nursing_home_13_states_have_such_laws/CARD.png)
+
+On May 7, 2012, a Pennsylvania appeals court upheld a judgment of $92,943 against a son for his mother's nursing home, under a state law that is still in force, and at least 13 states had a law on January 1, 2027, that tells grown children to support a parent in need. What speaks against a big reading: it is one judgment from 2012, a child who can't afford it owes nothing in Pennsylvania, each state's law has its own limits, four of the 13 are written as a crime and not as a bill, and Iowa, Montana and North Carolina have repealed theirs.
+
+Folder: [figures/court_ruled_a_son_owed_92943_dollars_for_his_mothers_nursing_home_13_states_have_such_laws/](figures/court_ruled_a_son_owed_92943_dollars_for_his_mothers_nursing_home_13_states_have_such_laws/) · [LIMITS](figures/court_ruled_a_son_owed_92943_dollars_for_his_mothers_nursing_home_13_states_have_such_laws/LIMITS.md)
+
+#### A six-week marriage beat three children named on a 401(k)
+
+![The plan's rule as the court quoted it: the participant's spouse will be the Beneficiary, unless an election is made to waive the spouse. Beside it: about 6 weeks of marriage](figures/six_week_marriage_beat_three_children_named_on_a_401k_in_2011/CARD.png)
+
+A father named his three children on his 401(k) form, remarried and died about six weeks later; in 2011 a federal court ruled for the new wife, because under federal law such an account generally goes to the surviving spouse unless the spouse signed a consent before a notary or a plan representative. What speaks against a big reading: these are two cases (2011 and 1992) and not a count, a plan may ask for one year of marriage first, and IRAs, government plans and, generally, church plans are outside this law.
+
+Folder: [figures/six_week_marriage_beat_three_children_named_on_a_401k_in_2011/](figures/six_week_marriage_beat_three_children_named_on_a_401k_in_2011/) · [LIMITS](figures/six_week_marriage_beat_three_children_named_on_a_401k_in_2011/LIMITS.md)
+
 #### No mortgage. Still taxed $3,000 or more: 15.5 million homes.
 
 ![Share of homes without a mortgage that had property tax of $3,000 or more in 2025, every state: 88% in New Jersey and Connecticut, 3% in West Virginia](figures/homes_without_a_mortgage_15_5_million_had_3000_dollars_or_more_in_property_tax_in_2025/CARD.png)
@@ -553,6 +569,22 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### 103.6 million matured savings bonds had not been cashed in November 2026
+
+![Line of U.S. savings bonds that stopped earning interest and were not cashed, every month from January 2019 to November 2026: 67.3 million, then 103.6 million](figures/matured_savings_bonds_103_6_million_uncashed_in_november_2026/CARD.png)
+
+On November 30, 2026, 103.6 million U.S. savings bonds had stopped earning interest and had not been cashed, up from 67.3 million in January 2019; the Treasury owed $34.6 billion on matured savings securities, and its public search tool was shut down on September 30, 2025. What speaks against a big reading: these are bonds, not people, they can still be cashed, 98.3% of all matured bonds have been, and the dollars owed fell from $39.2 billion at the end of 2023 while the count rose.
+
+Folder: [figures/matured_savings_bonds_103_6_million_uncashed_in_november_2026/](figures/matured_savings_bonds_103_6_million_uncashed_in_november_2026/) · [LIMITS](figures/matured_savings_bonds_103_6_million_uncashed_in_november_2026/LIMITS.md)
+
+#### Two years late for Medicare Part B: 20% more, usually for life
+
+![Medicare's own words on the late enrollment penalty: not a one-time late fee, for most people a lifetime penalty. Two full years late is 20% more every month, $251.30 instead of $209.40 in 2027](figures/two_years_late_for_medicare_part_b_20_percent_more_usually_for_life/CARD.png)
+
+Signing up for Medicare Part B two full years late usually costs 20% more every month for as long as a person has it ($251.30 instead of $209.40 in 2027), and in 2024 about 759,000 people aged 65 and over paid the penalty, about 16,000 of them aged 95 or older. What speaks against a big reading: about 99 in 100 people in Part B paid no penalty, coverage from a current job or a Medicare Savings Program generally spares people from it, and by an estimate of Medicare's advisers about 80% of those who paid in 2016 had been notified.
+
+Folder: [figures/two_years_late_for_medicare_part_b_20_percent_more_usually_for_life/](figures/two_years_late_for_medicare_part_b_20_percent_more_usually_for_life/) · [LIMITS](figures/two_years_late_for_medicare_part_b_20_percent_more_usually_for_life/LIMITS.md)
 
 #### For 49 years: tomato plant yes, hot chicken no
 
@@ -1955,6 +1987,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Ten or more malpractice payouts: 748 of 1,254 doctors had no state license action on file
+
+![1,254 dots, one for each doctor with ten or more malpractice payouts: 748 without a state license action on file, 506 with one or more](figures/malpractice_payouts_10_or_more_748_of_1254_doctors_no_license_action/CARD.png)
+
+By the end of 2025, 1,254 U.S. doctors had ten or more malpractice payouts on file in the National Practitioner Data Bank, and for 748 of them (60%) the public file shows no state action on the license. What speaks against a big reading: a payout is no proof of a mistake, one case can bring several reports (410 of 753 with look-alikes and state funds left out), and New York and Pennsylvania hold 453 of the 748; in the rest of the country it is 43%.
+
+Folder: [figures/malpractice_payouts_10_or_more_748_of_1254_doctors_no_license_action/](figures/malpractice_payouts_10_or_more_748_of_1254_doctors_no_license_action/) · [LIMITS](figures/malpractice_payouts_10_or_more_748_of_1254_doctors_no_license_action/LIMITS.md)
 
 #### A spray can of pure oil may say 0 calories, and food labeled 100 may average 120
 

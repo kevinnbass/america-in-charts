@@ -1,0 +1,12 @@
+file_here	address	opened	sha256_of_the_official_file	what
+doctors_by_number_of_payouts.tsv	https://www.npdb.hrsa.gov/resources/publicData.jsp	2027-01-01	(no checksum: counted from a database copy)	doctors by number of payouts; counted from a copy of HRSA's full file, edition of December 31, 2025, 1,895,122 records; the file itself is given out by HRSA under its Data Use Agreement
+other_ways_of_counting.tsv	https://www.npdb.hrsa.gov/resources/publicData.jsp	2027-01-01	(no checksum: counted from a database copy)	the count in other ways; counted from a copy of HRSA's full file, edition of December 31, 2025, 1,895,122 records; the file itself is given out by HRSA under its Data Use Agreement
+doctors_by_state.tsv	https://www.npdb.hrsa.gov/resources/publicData.jsp	2027-01-01	(no checksum: counted from a database copy)	doctors by state; counted from a copy of HRSA's full file, edition of December 31, 2025, 1,895,122 records; the file itself is given out by HRSA under its Data Use Agreement
+(no file)	https://www.npdb.hrsa.gov/resources/publicData.jsp	2027-01-01	5d7f6ec7b2ee11a812b3c146471ddceba700486b37a705dae94b90a6eb1e5172	HRSA's page of the file, with the terms
+(no file)	https://www.npdb.hrsa.gov/resources/PublicUseDataFile-Format.pdf	2027-01-01	0047648ff1231f45b4499feb2cfd50f545768b1b68bf09fa612452a48e8660dc	the manual of the file: record types, report types, license fields, state funds
+(passages.tsv)	https://www.npdb.hrsa.gov/guidebook/EStateLicensureActions.jsp	2027-01-01	18f26382e578f8aaa149aa6d8e7f7a462963924928c950fae5d5b489191ee053	what state boards report
+(no file)	https://www.npdb.hrsa.gov/guidebook/EMMPR.jsp	2027-01-01	c1577dc2e70e261cef1db376a4037282dbd0608540a64344ec12220e2576f038	what payers report
+(passages.tsv)	https://www.npdb.hrsa.gov/faqs/puf4.jsp	2027-01-01	1317c8442bf13a660c39bea18fc71ffd65122b6d271940822ef4892a256ccb01	whether the public can see the file
+(passages.tsv)	https://www.law.cornell.edu/uscode/text/42/11137	2027-01-01	46d1cd0b08aa78b27fb8a1b728aa91b06fa0b81663a2c7ff0365af09862dcd93	the law on confidentiality and on settlements
+(passages.tsv)	https://www.law.cornell.edu/cfr/text/45/60.7	2027-01-01	45cfe118dc81ab0e23f78269eec25406ed8da184a63ef9138b4fe5fcaac0bf67	payers report to the Data Bank and the state board
+(passages.tsv)	https://www.law.cornell.edu/cfr/text/45/60.18	2027-01-01	5688313f2e73dc0d879ea827fa0a80fdd1c654b00e4de59f749b818f81950b79	who may ask the Data Bank

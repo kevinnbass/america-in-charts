@@ -1,0 +1,15 @@
+state	doctors_with_10_or_more	doctors_without_a_state_license_action
+NY	350	257
+PA	224	196
+CA	93	33
+FL	67	28
+LA	57	32
+MI	49	22
+IN	36	24
+TX	36	10
+IL	32	10
+NJ	27	22
+PR	26	22
+KS	24	13
+NM	22	6
+all others	211	73

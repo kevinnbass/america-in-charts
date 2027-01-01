@@ -1,0 +1,12 @@
+# What this can't carry
+- **At least 13, not exactly 13.** The count holds only states whose law is quoted here with its address. Other states may have such a law. Gray on the map says nothing about a state.
+- **The laws are not alike.** They differ in who can sue, what must be paid and who is let off. The table gives one main limit for each, not all of them. Court rulings in a state can narrow its law further.
+- **Nine are written as a duty, four as a crime.** In Kentucky, Massachusetts, Ohio and Rhode Island this law punishes a child who fails to give support. It doesn't by itself make the child owe a nursing home's bill. Rhode Island has other sections on nursing home costs, tied to assets that the parent gave away.
+- **North Dakota** limits what a creditor can collect to children who got assets in a disqualifying transfer or acted in bad faith, within five years.
+- **New Jersey** speaks of parents who apply for and are eligible for public assistance, and exempts children who are 55 or older.
+- **Delaware** puts the spouse first, then parents, then children.
+- **California's law** comes from a private publisher's copy, which says that it was checked against the state's site on December 28, 2026. The others come from the states' own sites. Some of those sites call their online text unofficial.
+- **The judgment.** $92,943.41 is the sum of 2012, not in today's dollars. Whether it was paid, the opinion doesn't say.
+- **Indigent** doesn't mean penniless in Pennsylvania. The opinion (pp. 8 and 9) says that it covers a person with some means that are not enough for their care. This mother had about $1,000 a month.
+- **The 2015 federal ruling** is about Pennsylvania's law and comes from the federal appeals court for New York, Connecticut and Vermont.
+- **Not legal advice.** Names of the family are left out on purpose.

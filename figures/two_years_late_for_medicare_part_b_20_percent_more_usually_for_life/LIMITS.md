@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Usually, not always.** Medicare writes that people "may" have to pay and that the penalty is "usually" charged for as long as they have the coverage. The exceptions stand in the README.
+- **Full years only.** Less than 12 full months late costs no penalty, but the person waits without Part B until they can sign up. 27 months late counts as two years.
+- **The standard premium.** $209.40 and $251.30 are for 2027 and for people without the surcharge for high incomes.
+- **Person-years, not heads.** The CMS table counts somebody who paid for half a year as half. The number of different people who paid at any time in 2024 is not in the table and can't be lower.
+- **How long each person has paid** is not in the table either. That about 16,000 people aged 95 and over paid in 2024 doesn't say that they began at 65; some signed up much later. It shows that the penalty is charged at that age.
+- **Dollars each** is the sum of the penalties divided by the person-years. It mixes people with 10% and people with 100% and more.
+- **By year.** The dollars are those of each year and not adjusted for inflation. CMS writes that its counts differ from earlier releases, and that from 2024 on a small group with coverage for transplant drugs only is left out. Older releases are therefore not joined to this table.
+- **Who was warned.** About 80% is an estimate of the Medicare Payment Advisory Commission for those who paid in 2016. It counts people as not notified if they signed up for neither Part A nor Part B when first eligible. It doesn't know how many of them would have signed up on time.
+- **The law on notices.** "Current law does not require" a notice is the commission's sentence of June 2019. This page says nothing about the law after that. Medicare's list of mailings names a "Get ready for Medicare" package for people who are signed up automatically because they get Social Security.
+- **Wrong advice from a federal office.** Somebody who was late because of it can ask for relief; it takes proof.
+- **"Arbitrarily set"** are the chief actuary's words of 1970 as the commission quotes them. His sentence goes on: "as a move in the direction of this factor", the higher costs expected for people who come late.

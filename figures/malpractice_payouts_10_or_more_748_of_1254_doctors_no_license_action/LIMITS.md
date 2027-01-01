@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **A payout is no proof of malpractice.** Federal law says so for settlements, and HRSA's guidebook says that some claims are settled for convenience.
+- **Nothing after December 31, 2025.** HRSA has a newer edition, through September 30, 2026. Its numbers will differ a little, and the numbers given to doctors can change from edition to edition.
+- **Nothing before September 1990.** Payouts and license actions from before aren't in the file.
+- **State license actions only.** Report types 301 and 302. Of the 748 doctors, 95 had another adverse report, for example from a hospital. 653 of the 1,254 had no adverse report of any kind.
+- **Only what has to be reported.** A penalty stayed in full, an investigation, and a fine or corrective plan outside the reporting rules aren't in the file.
+- **Reports, not cases.** Two insurers, or an insurer and a state fund, can report the same case. HRSA's manual names nine states that have or had such funds: Florida, Indiana, Kansas, Louisiana, Nebraska, New Mexico, Pennsylvania, South Carolina and Wisconsin. New York's insurer of last resort isn't marked as a state fund.
+- **"The same case" is an estimate.** Reports of one doctor count as one case when state, years of the alleged malpractice, kind of allegation, and age group and sex of the patient are all the same. Two different cases can look alike, and two reports of one case can differ.
+- **A few doctors have very many.** 18 have 50 or more. Without them it is 744 of 1,236, so they don't make the finding. No average is given, because they would bend it.
+- **The state is a rule of thumb.** It is where most of the doctor's payouts belong. The action can come from another state. States differ in their insurance, courts and funds, so the chart isn't a ranking of boards.
+- **The link between payouts and actions isn't a cause.** Doctors with many payouts may have practiced longer, in riskier fields, or in other states.
+- **No names.** The file gives none, and its terms forbid looking for them.
+- **The public file is changed for privacy.** HRSA says that it holds modified data that differ from the full records.

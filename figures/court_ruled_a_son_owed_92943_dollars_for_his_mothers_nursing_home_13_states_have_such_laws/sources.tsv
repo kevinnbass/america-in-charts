@@ -1,0 +1,24 @@
+used_in	address	opened	sha256_of_the_saved_file	what
+laws.tsv	https://california.public.law/codes/family_code_section_4400	2027-01-01	c43538731750292811f016132e0f7549fd0f3655263dc6232b1591b75c7b673f	California: Family Code 4400
+laws.tsv	https://delcode.delaware.gov/title13/c005/sc01/index.html	2027-01-01	0212877bfeae1ce0755504e75e6ff5e9a0fd19a3ea84998c3e015987596b3c56	Delaware: Title 13, section 503
+laws.tsv	https://iga.in.gov/ic/2025/Title_31.pdf	2027-01-01	07da1d367ace1ede095346a7e78ba9f507e63bd8188568b397a5a71f2f464de6	Indiana: Indiana Code 31-16-17-1
+laws.tsv	https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51003	2027-01-01	5a6efc9e42a156797b37ff5e99b5bb645c0f8d152bc5ac8f7a3b2197639d5ad0	Kentucky: KRS 530.050
+laws.tsv	https://legis.la.gov/legis/Law.aspx?d=109456	2027-01-01	e1b5d0da11d6c7e53c6b8d49fc65bc568fd9db8289601deaacfcf83364a8db7a	Louisiana: Civil Code, article 237
+laws.tsv	https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter273/Section20	2027-01-01	3b6ab27b228ff20a2df30402eb516b85a4a6f6829ceb6e5dec1f70f76a736e66	Massachusetts: General Laws, chapter 273, section 20
+laws.tsv	https://pub.njleg.state.nj.us/Statutes/STATUTES-TEXT.zip	2027-01-01	d650f8a523137d8a2bf785093ed6c53a41e75ab736d3cf187ad378ddd2c69fa3	New Jersey: Statutes 44:1-140 and 44:4-101
+laws.tsv	https://ndlegis.gov/cencode/t14c09.pdf	2027-01-01	1bac696cb45944e12d6b04533b019d9f9aa846bb63c799957f622da990a503c1	North Dakota: Century Code 14-09-10
+laws.tsv	https://codes.ohio.gov/ohio-revised-code/section-2919.21	2027-01-01	5c68de4ac68ac6eeae2abcd8b8074563af7d89d4c357b1aa6ed58fc19753df55	Ohio: Revised Code 2919.21
+laws.tsv	https://www.oregonlegislature.gov/bills_laws/ors/ors109.html	2027-01-01	2bc538e5214f897dbac4e475135bddf5698a06d53971e3dbd116fca9e3c5c9ec	Oregon: Revised Statutes 109.010, 2025 edition
+laws.tsv	https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.046.003.000..HTM	2027-01-01	a9c071a9f7a48a80fee83c6748950513c6038160df6c3818fffb9016b0ff9d75	Pennsylvania: 23 Pa.C.S. 4603
+laws.tsv	https://webserver.rilegislature.gov/Statutes/TITLE15/15-10/15-10-1.htm	2027-01-01	1b12f4b92b0faf227a221f6651852b33fa5c744a041653de76924c336069cf2f	Rhode Island: General Laws 15-10-1
+laws.tsv	https://sdlegislature.gov/api/Statutes/25-7-27.html	2027-01-01	1947be8f2cf81c232cd656f09dd0e67c37fe6ad7b56f61ea87200d64bc194dd6	South Dakota: Codified Law 25-7-27
+repeals.tsv	https://www.legis.iowa.gov/docs/publications/iactc/86.1/CH0014.pdf	2027-01-01	76c37b61fbf1793a8ef38b664048ad47c4817fc3720fed7a49f3aaf0e665de47	Iowa: 2015 Iowa Acts, chapter 14, section 3
+repeals.tsv	https://archive.legmt.gov/content/Publications/sales/2021-legislative-review.pdf	2027-01-01	18b1290d6896b9bb3a6218872881ccc3b3c171692c7833884c2f473209534f37	Montana: Laws of 2021, chapter 213 (House Bill 307)
+repeals.tsv	https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2025-70.pdf	2027-01-01	b04304cb561f1a36d3758e3541c00838cd9d06122b284984a46db2b7bdeee2df	North Carolina: Session Law 2025-70, section 16
+court_words.tsv	https://www.pacourts.us/assets/opinions/Superior/out/a36025_11.pdf	2027-01-01	b08f2c73a43357b7f3deaf43de64c67cd60acc3640e02a8ec8008aa4479ae8bd	Superior Court of Pennsylvania, opinion 2012 PA Super 96, May 7, 2012
+court_words.tsv	https://www.govinfo.gov/content/pkg/USCOURTS-ca2-14-00104/pdf/USCOURTS-ca2-14-00104-0.pdf	2027-01-01	dd684cc5db4c51ea45b790388931adc87bde80099a29ebae962a9308b8ae38af	U.S. Court of Appeals for the Second Circuit, opinion in No. 14-104, June 4, 2015
+laws.tsv, plain words	https://california.public.law/codes/family_code_section_4411	2027-01-01	f805e05754efe564702c8cb4d6bb4cf410a74baf3f97e1ca2e7f0150fafbcd23	California: Family Code 4411, the abandoned child
+README.md	https://www.law.cornell.edu/uscode/text/42/1396r	2027-01-01	37c3dfbc643f48a6461416ba9524f8dad5bc9d171ac629c9d76087ddbcf3d0ee	Federal law, 42 U.S.C. 1396r(c)(5)(A)(ii): no third party guarantee as a condition of admission
+README.md	https://www.law.cornell.edu/uscode/text/42/1396a	2027-01-01	a87ce14869f6d0983b710b62976af594306476416f696f62c2b45b28ab78ebe0	Federal law, 42 U.S.C. 1396a(a)(17)(D): a grown child's money does not count for Medicaid eligibility
+README.md	https://www.legis.iowa.gov/docs/code/2015/252.2.pdf	2027-01-01	a5241ceafbea820123a2308e4c3d1e15cde128210a2f2887f401b7e5ca1f28bd	Iowa: Code 2015, section 252.2, Parents and children liable (the repealed law)
+README.md	https://www.palegis.us/legislation/bills/2025/hb2322	2027-01-01	9cad1b4e08d4de92a876a53db5ceef23058d25eb2d6c2e399778f5b2e3cf42c3	Pennsylvania: House Bill 2322, repeal of the law, last action March 27, 2026

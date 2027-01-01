@@ -1,0 +1,13 @@
+# What this can't carry
+- **Two rulings, no count.** They show how the rule works. They don't show how many families it happens to.
+- **"Generally".** The law reaches most private workplace plans through two doors. Pensions must offer the spouse an annuity. Other account plans, the usual 401(k) among them, avoid the annuity rules if they pay the full vested balance to the surviving spouse at death (29 U.S.C. 1055(b)(1)(C)). Where a 401(k) falls under the annuity rules, the spouse's annuity must be worth at least half of the vested balance, not all of it (1055(e)(2)). Parts of employee stock ownership plans have rules of their own (1055(b)(2)).
+- **Outside this law.** IRAs (29 U.S.C. 1051(6)), government plans and church plans that made no election (1003(b)). Other federal or state rules may apply to them.
+- **One year of marriage.** A plan may ask for it (1055(b)(4) and (f)). The Louisiana plan didn't.
+- **No consent needed.** If there is no spouse, or the spouse can't be located (1055(c)(2)(B)).
+- **During life.** In plans that pay the full balance to the spouse at death, the owner can take money out without the spouse's consent (26 CFR 1.401(a)-20, answer 33(a)). The rule is about who gets it at death.
+- **Divorce.** A court order that meets the law's conditions can give a former spouse or a child a share.
+- **The Louisiana case.** Neither ruling gives the amount in the account. The appeals ruling is unpublished and isn't precedent, except in limited cases. His children also said that nothing on the form told their father what a new marriage would do; the court dismissed their claim against the employer because federal law displaces such state claims.
+- **The New York case.** It was a company profit-sharing plan, under the same section of the law. Its prenup failed because it named no beneficiary and didn't acknowledge the effect of the waiver. The Treasury's rule goes further and says that no agreement from before the marriage is enough.
+- **The names** of the family members are left out here and replaced by [...] in one passage.
+- **The code** is the 2024 edition. The Treasury's rule is as printed by Cornell Law School on January 1, 2027.
+- **The Federal Reserve's numbers** come from a survey of 4,367 families in 2025. Retirement accounts include IRAs. Social Security and pensions that pay a monthly amount aren't counted as assets. The medians are of the families that have such accounts, not of all families, and wealthy families hold much of the total.

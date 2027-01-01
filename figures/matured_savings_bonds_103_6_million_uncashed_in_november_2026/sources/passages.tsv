@@ -1,0 +1,14 @@
+id	paper	place	words
+lost_bond_ee_hh	31 CFR 353.29(c), Series EE and HH	paragraph (c)	No claim filed six years or more after the final maturity of a savings bond will be entertained unless the claimant supplies the serial number of the bond.
+lost_bond_older	31 CFR 315.29(c), Series A to H, J, K and savings notes	paragraph (c)	No claim filed six years or more after the final maturity of a savings bond will be entertained, unless the claimant supplies the serial number of the bond.
+states_names	31 U.S.C. 3105(f)(1)(A)	subsection (f)	The Secretary shall provide each State, in digital or other electronic form, with information describing any applicable savings bond which has an applicable address that is within such State, including (i) the name and applicable address of the registered owner; and (ii) the name and applicable address of any registered co-owner or beneficiary.
+states_which_bonds	31 U.S.C. 3105(f)(6)	subsection (f)	is more than 3 years past its date of final maturity
+states_publish	31 CFR 323.11(c)(3), 89 FR 102742	paragraph (c)(3)	Must not be released by a State to the public or any third party, unless explicitly approved in writing, in advance, by Treasury.
+states_no_serials	89 FR 102740, December 18, 2024	Miscellaneous Comments	The final rule does not include provisions for releasing Social Security numbers, saving bond denominations, or bond serial numbers.
+fraud	89 FR 102739, December 18, 2024	Restriction on Public Release	Since 2021, there have been over $40 million in redemptions of counterfeit savings bonds.
+any_time	89 FR 102737, December 18, 2024	Litigation Over State Escheat Claims	U.S. savings bond owners are entitled to redeem their bonds at any time after maturity without penalty
+tool_opened	Fiscal Service, FY 2021 budget justification	page 6	In December 2019, Fiscal Service implemented its Treasury Hunt® search tool
+tool_closed	FOX 29 Philadelphia, July 6, 2026	article	It was shut down on September 30, 2025, as part of the SECURE Act 2.0
+mailings	Treasury Budget in Brief FY 2023	page 73	the Bureau initiated mailings to a subset of customers within TreasuryDirect to create awareness of MUD bonds and provide guidance for redeeming them
+usa_gov	USA.gov, U.S. savings bonds, page dated November 13, 2025	last paragraph	Search for matured savings bonds and missing interest using Treasury Hunt, an online tool from TreasuryDirect.
+privacy_notice	91 FR 25777, May 11, 2026	DATES	The new routine uses will be applicable on June 10, 2026.
