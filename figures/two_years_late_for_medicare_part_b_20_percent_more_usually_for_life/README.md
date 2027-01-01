@@ -80,7 +80,7 @@ A late fee usually ends. This one is usually added to the premium for as long as
 ## What speaks against a big reading
 - About 99 in 100 people in Part B paid no penalty in 2024.
 - Most of those who paid had been warned, by the 2019 report's estimate.
-- It is an increase of a premium of which taxpayers carry about three quarters.
+- It is an increase of a premium that covers about a quarter of the cost of Part B. Taxpayers carry most of the rest.
 - People under 65 with a penalty lose it when they turn 65.
 
 More in `LIMITS.md`.

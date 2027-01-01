@@ -6,7 +6,7 @@
 - **The start.** The report begins in January 2019. Nothing here speaks for earlier years.
 - **Newest month.** November 2026. The Treasury expects to add December on January 15, 2027.
 - **Why bonds aren't cashed** isn't in the table: forgotten, lost, destroyed, kept on purpose, or the owner died.
-- **The end of Treasury Hunt** is told after FOX 29 Philadelphia, which names the Treasury as its source. A privacy paper of the Treasury dated April 30, 2026 still describes the tool as open to the public. The same paper says that a system "will provide" states with access to the records. Whether a state has received them isn't shown in these papers.
+- **The end of Treasury Hunt** stands on the Treasury's own page, opened on January 1, 2027: "As of September 30, 2025, the Treasury Hunt® tool is no longer available." That the search went to the states is told after FOX 29 Philadelphia. A privacy paper of the Treasury dated April 30, 2026 still describes the tool as open to the public. The same paper says that a system "will provide" states with access to the records. Whether a state has received them isn't shown in these papers.
 - **No cause.** The line on the card marks the day. It doesn't show that the shutdown made the count rise.
 - **The rule on lost bonds** covers lost, stolen and destroyed bonds. It doesn't touch a bond that the owner still holds. Within the first six years a claim can be made without the serial number, if the owner gives other details.
 - **The states' rule** has an exception: with the Treasury's written approval, given in advance, a state may publish the information.

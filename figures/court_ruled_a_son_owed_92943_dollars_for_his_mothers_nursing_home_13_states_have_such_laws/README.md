@@ -54,7 +54,7 @@ A parent's debt isn't handed down by itself. But where such a law is in force, a
 
 ## What speaks against a big reading
 - It is one judgment, from 2012. How often such laws are used, the laws and the opinion don't say.
-- The nursing home can lose. On August 22, 2014, the same court ruled for a daughter in a claim of $55,301.06, because the home hadn't shown that her mother was in need (No. 426 MDA 2014, not a precedent).
+- The nursing home can lose. On August 22, 2014, the same court ruled for a daughter in a claim of $55,301.06, because the home hadn't shown that her mother was in need (No. 426 MDA 2014, not a precedent; read in CourtListener's public collection of rulings, number 2720244).
 - North Dakota lets a creditor collect only from a child who got assets from the parent or acted in bad faith. New Jersey exempts children who are 55 or older. Kentucky, Massachusetts, Ohio and Rhode Island write the duty as a crime, not as a bill.
 - In Pennsylvania a child pays nothing who can't afford it, or whom the parent abandoned for ten years as a minor.
 - A bill to repeal Pennsylvania's law, House Bill 2322, was sent to a House committee on March 27, 2026, its last action on January 1, 2027: https://www.palegis.us/legislation/bills/2025/hb2322

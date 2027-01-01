@@ -11,5 +11,4 @@
 - **Davis:** the sailor had first waived his rights. The case came from a military court.
 - **The seat belt law** is Texas's as the ruling of 2001 quotes it. The Constitution sets the floor: the ruling lists States that limit arrests for small offenses, and Minnesota's top court declined to follow it for traffic arrests (State v. Askerooth, 681 N.W.2d 353, 2004).
 - **Still applied.** Courts applied the rule on silence in October 2026 (United States v. Kendrick, Eleventh Circuit, October 21, 2026), the one on silence before a warning on October 20, 2026 (Eller v. Nagy, Eastern District of Michigan), and the one on minor offenses on September 30, 2026 (Lofton v. Blake, Southern District of Georgia).
-- **The word "password"** and the first line of the post are opinion. "Magic words" and "legally magic" are the words of dissenting justices.
 - **Some of the saved rulings are scans.** Where the scan misreads a letter, the check accepts a match of at least 96 in 100 letters, and the words here follow the printed page.

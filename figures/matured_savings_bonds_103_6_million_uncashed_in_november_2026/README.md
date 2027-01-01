@@ -79,7 +79,8 @@ More in `LIMITS.md`.
 - Disclosure of Records, final rule, 89 FR 102735, December 18, 2024: https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29988.htm
 - 31 U.S.C. 3105(f): https://www.govinfo.gov/content/pkg/USCODE-2024-title31/pdf/USCODE-2024-title31-subtitleIII-chap31-subchapI-sec3105.pdf
 - 31 CFR 353.29 and 315.29: https://www.law.cornell.edu/cfr/text/31/353.29 and https://www.law.cornell.edu/cfr/text/31/315.29
-- FOX 29 Philadelphia, July 6, 2026, on the end of the tool: https://www.fox29.com/news/us-treasury-holding-billions-uncashed-matured-us-savings-bonds
+- U.S. Treasury, TreasuryDirect, "Treasury Hunt", the notice on the end of the tool: https://treasurydirect.gov/savings-bonds/treasury-hunt/
+- FOX 29 Philadelphia, July 6, 2026, on the end of the tool and the states: https://www.fox29.com/news/us-treasury-holding-billions-uncashed-matured-us-savings-bonds
 - Fiscal Service, budget justification for 2021, pages 6 and 26: https://home.treasury.gov/system/files/266/14.-Fiscal-FY-2021-CJ.pdf
 - Treasury, Budget in Brief for 2023, page 73: https://home.treasury.gov/system/files/266/Combined-FY-2023-BIB.pdf
 
