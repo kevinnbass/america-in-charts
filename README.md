@@ -1776,6 +1776,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The Times guide to Google's A.I. agent doesn't mention its Google deal
+
+![Two dated passages: the company's announcement of its deal with Google, December 15, 2026, and the newspaper's guide to Google's agent, December 23, 2026](figures/the_times_guide_to_googles_agent_doesnt_mention_its_google_deal/CARD.png)
+
+On December 23, 2026 The New York Times ran a guide that tells readers how to give Google's A.I. agent access to their Gmail and calls it "relatively safer to work with"; eight days earlier its company had announced a deal that licenses Times articles for Google's A.I. products, and the guide doesn't mention it. What speaks against a big reading: the company's press release is public, no paper here says that the deal covers this agent, the writer gives a reason of their own for "safer" and warns readers, too, and a writer needn't know of a contract of the company.
+
+Folder: [figures/the_times_guide_to_googles_agent_doesnt_mention_its_google_deal/](figures/the_times_guide_to_googles_agent_doesnt_mention_its_google_deal/) · [LIMITS](figures/the_times_guide_to_googles_agent_doesnt_mention_its_google_deal/LIMITS.md)
+
 #### Jensen Huang made 80 Times headlines in 31 days, Sam Bankman-Fried 23, Sam Altman 21
 
 ![Three bars: Jensen Huang 80 headlines, Sam Bankman-Fried 23, Sam Altman 21, in 31 days each](figures/times_headlines_in_31_days_jensen_huang_80_bankman_fried_23_altman_21/CARD.png)
