@@ -1,0 +1,8 @@
+file_here	address	opened	sha256_of_the_file_as_opened	what
+icsfy1823_t02.xlsx	https://bjs.ojp.gov/document/icsfy1823.zip	2027-01-01	816e0853d214cf23aae301ef15989329fa55c59097481a1a28a2dada0210d2dc	unchanged workbook out of the Bureau of Justice Statistics' zip; table 2: how cases ended, 2018 to 2023
+passages.tsv	https://bjs.ojp.gov/document/icsfy1823.pdf	2027-01-01	65e9533c726e70ef6f53f4ebeaeb902c6c8ea9d109f049b6035d01ddd8400616	the report itself: definitions and findings, pages 3, 4 and 8; table 2 on page 9
+later_years.tsv	https://www.everycrsreport.com/reports/IN12318.html	2027-01-01	eee5ac5b3f9a7d3390eb026342a773beed76a5848f5620386bc68fc77d1864d4	Congressional Research Service, case outcomes of fiscal 2023, February 7, 2024
+later_years.tsv	https://www.everycrsreport.com/reports/IN12501.html	2027-01-01	f284622e80460252591614173ef24c88143fa5ca7d9319c786faaced49da7b8c	Congressional Research Service, case outcomes of fiscal 2024, February 3, 2025
+later_years.tsv	https://www.everycrsreport.com/reports/IN12638.html	2027-01-01	ada8c6478d14bea79e929475a37d19e3174ad28d96a2a3204d803df1e363f25b	Congressional Research Service, case outcomes of fiscal 2025, January 12, 2026
+later_years.tsv	https://immigration-analytics.com/2026/12/10/immigration-court-removal-orders-fy2026/	2027-01-01	d9c3d690e3925e4b9a4fc215beea28bad2393b40036b537ae8d3852c5071d468	Immigration Analytics, copy of the courts' outcomes for fiscal 2025 and 2026
+trac_no_notice_filed.tsv	https://tracreports.org/reports/739/	2027-01-01	23098f6d3a3408da7378c22e059262921bb948d77e199abdb6cfa7262e0ba350	TRAC, report 739, table 1, rows 2018 to 2023

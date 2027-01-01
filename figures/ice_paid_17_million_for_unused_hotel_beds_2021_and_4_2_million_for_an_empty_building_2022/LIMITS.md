@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **An estimate by the inspectors.** $16.98 million is the number of unoccupied beds times the contracted daily rate (page 6, note 13). It is not a separate bill. The report also describes the $17 million as spent on "hotel space and services".
+- **Not the whole contract.** $86.9 million is what the contract was worth when it was awarded, not what was paid in the end. The $16.98 million covers April to June 2021 and can't be read as a share of it.
+- **Six hotels, not eight.** Two more were opened after the inspectors' work at the hotels was done. They aren't counted.
+- **Two of six percentages.** The report prints the lowest (21) and the highest (45) average. Its chart of the dollars for each hotel has no numbers, so none are given here.
+- **Averages.** A hotel that averaged 45 percent can have been fuller on some days.
+- **The family centers are counted from January,** before the first hotel opened. The report gives no average for April to June alone, and it doesn't say how many of the free places were ready for use. ICE said that some of the reduced capacity was due to Covid.
+- **No proof that bidding would have been cheaper.** The inspectors wrote that ICE couldn't show that it got a qualified contractor at the most cost-effective price (page 6). That is not a finding of a lower price elsewhere.
+- **No crime and no motive.** The inspectors passed the use of the no-bid contract to their Office of Investigations (page 2). The report doesn't say what came of it, and it accuses nobody of a crime.
+- **Donna is a building, not a count of beds.** The report says that it was empty during the hold and gives no number of places for it. It is one of the temporary buildings there, not all of them.
+- **Custody in the sector** went up and down: 1,896 in August 2022, 2,846 in September, 1,906 in December. The sector's "drastic reduction in encounters" is its own reason. The report's table counts people in custody, not encounters.
+- **Dollars of the years 2021 and 2022,** not adjusted for prices.
+- **2021 and 2022 only.** The reports say nothing about later years.

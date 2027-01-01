@@ -1,0 +1,33 @@
+key	source	where	exact_words
+range	release_assurant	The Findings	The DFS investigation revealed that the premiums charged to homeowners for force-placed insurance can be two to ten times higher than premiums for voluntary insurance -- despite the fact that force-placed insurance provides far less protection for homeowners than voluntary insurance.
+range_again	release_qbe	The Findings	premiums charged to homeowners for force-placed insurance can be two to ten times higher than premiums for voluntary insurance
+who_pays	release_assurant	The Findings	even though banks and servicers are the ones who choose which force-placed insurance policy to purchase, the high premiums are ultimately charged to homeowners
+why	release_assurant	The Findings	the higher the premiums, the more that the insurers paid to the banks
+voluntary_ratio	release_assurant	The Findings	For voluntary homeowners insurance the loss ratio has historically been around 63 percent nationally.
+mistake	release_assurant	The Findings	or if the homeowner is force-placed erroneously
+belongings_assurant	order_assurant	p. 2	In the case of ASIC's and ABIC's New York policies, homeowners are not protected for contents of their homes or for third-party liability.
+belongings_qbe	order_qbe	p. 3	In the case of QBE's New York policies, homeowners are not protected for contents of their homes or for third-party liability.
+largest	order_assurant	p. 1	ASIC, the largest force-placed insurer in New York
+two_sellers	order_assurant	p. 3	QBE, which together comprise at least 90% of the force-placed insurance market
+ratios_2006_2011	order_assurant	p. 5	From 2006 through 2011 respectively, ASIC's loss ratios for force-placed hazard insurance were 24.7%, 19.4%, 17.3%, 22.8%, 24.3%, and 24.7%.
+ratio_2012	order_assurant	p. 5	Even in 2012, a year with a severe storm, ASIC's loss ratio for force-placed hazard insurance was just 42.8%
+expected_ratio	order_assurant	p. 4	ASIC's filing reduced the expected loss ratio from 66.4% to 58.1%
+commissions	order_assurant	p. 5	Typically, the commissions are ten to twenty percent of the premium written on the servicer's mortgage loan portfolio, a percentage that is in line with standard property and casualty commissions.
+chase	order_assurant	p. 6	ASIC has a 75% quota share reinsurance agreement with Banc One Insurance Company, a captive reinsurance affiliate of JPMorgan Chase
+chase_risk	order_assurant	p. 6	the captive reinsurer receives a percentage of the premium and assumes the same percentage of the risk
+chase_money	order_assurant	p. 6	Banc One has made approximately $600 million nationally since 2006
+bank_of_america	order_balboa	p. 6	this arrangement was highly profitable for Countrywide and BOA
+no_admission_assurant	order_assurant	p. 7	ASIC and ABIC neither admit nor deny DFS's Findings and allegations
+no_admission_qbe	order_qbe	p. 9	QBE FIRST and QBE Insurance neither admit nor deny DFS's Findings and allegations
+no_admission_balboa	order_balboa	p. 7	BIC and MIC neither admit nor deny DFS's Findings and allegations
+penalty_assurant	order_assurant	p. 18	ASIC shall pay a civil penalty of FOURTEEN MILLION ($14,000,000) DOLLARS
+penalty_qbe	order_qbe	p. 21	QBE shall pay a civil penalty of FOUR MILLION ($4,000,000)
+penalty_balboa	order_balboa	p. 19	QBE Insurance, on behalf of BIC and MIC, shall pay a civil penalty of SIX MILLION ($6,000,000)
+new_ratio	order_assurant	p. 8	a permissible loss ratio of sixty-two (62) percent
+escrow	escrow_rule	(k)(2)	The servicer must advance funds to make disbursements in a timely manner as long as the borrower's payment is not more than 30 days overdue.
+statute_refund	statute	(l)(3)	Within 15 days of the receipt by a servicer of confirmation of a borrower's existing insurance coverage, the servicer shall
+statute_proof	statute	(l)(2)	shall accept any reasonable form of written confirmation from a borrower of existing insurance coverage, which shall include the existing insurance policy number along with the identity of, and contact information for, the insurance company or agent, or as otherwise required by the Bureau of Consumer Financial Protection
+comment_proof	comment	comment 37(c)(1)(iii)-2	a servicer may require a copy of the borrower's hazard insurance policy declaration page, the borrower's insurance certificate, the borrower's insurance policy, or other similar forms of written confirmation
+occ_cost	occ	answer	The premium on this insurance will usually be much more expensive than the cost of a policy you can purchase yourself.
+occ_proof	occ	answer	proof of insurance (such as a copy of the declaration page from the policy)
+ny_ban	ny_rule	227.6(c)	No insurer, insurance producer, or affiliate shall compensate a servicer or a person or entity affiliated with a servicer with respect to force-placed insurance on residential real property being serviced by the servicer.

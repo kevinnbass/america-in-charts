@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Young women: live-in partners passed husbands in 2011
+
+![Share of American women aged 18 to 24 who live with a spouse and with an unmarried partner, every year from 1967 to 2023: a spouse 46% and 8%, a partner 0% and 12%, the lines cross in 2011](figures/women_18_to_24_with_a_spouse_46_percent_in_1967_8_percent_in_2023_partners_ahead_since_2011/CARD.png)
+
+In 1967, 46% of American women aged 18 to 24 lived with a husband and the share with an unmarried partner rounded to zero; partners passed spouses in 2011, and in 2023 it was 12% with a partner and 8% with a spouse. What speaks against a big reading: most women of this age lived with neither in both years (54% and 81%), the way of counting partners changed in 1996 and 2007, the lead in 2011 was only half a point, and at 25 to 34 spouses were still far ahead in 2023 (43% to 16%).
+
+Folder: [figures/women_18_to_24_with_a_spouse_46_percent_in_1967_8_percent_in_2023_partners_ahead_since_2011/](figures/women_18_to_24_with_a_spouse_46_percent_in_1967_8_percent_in_2023_partners_ahead_since_2011/) · [LIMITS](figures/women_18_to_24_with_a_spouse_46_percent_in_1967_8_percent_in_2023_partners_ahead_since_2011/LIMITS.md)
+
 #### Divorce ends the marriage, not the green card contract
 
 ![Form I-864, page 9: Divorce does not terminate your obligations under Form I-864. The promise on page 8: an income of at least 125 percent of the Federal Poverty Guidelines, $19,950 a year for one person in most states in 2026](figures/divorce_does_not_end_form_i864_the_125_percent_green_card_contract/CARD.png)
@@ -537,6 +545,22 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### The insurance banks picked could cost up to ten times yours
+
+![Bar chart from zero: your own policy counts as 1, the bank's pick as 2 to 10 times the price](figures/bank_picked_home_insurance_could_cost_2_to_10_times_yours_new_york_2013/CARD.png)
+
+New York State found in 2013 that the home insurance a bank buys when an owner's own policy lapses "can be two to ten times higher" in price than insurance people buy themselves, and that at the largest such insurer in New York claims took under 25 cents of each premium dollar in every year from 2006 to 2011; the page also gives the federal rule today: two letters before a charge and a refund within 15 days for time insured twice. What speaks against a big reading: it is a range with no average, from 2013, out of a settlement in which the insurers neither admitted nor denied the findings, and bank-bought policies can also carry more risk.
+
+Folder: [figures/bank_picked_home_insurance_could_cost_2_to_10_times_yours_new_york_2013/](figures/bank_picked_home_insurance_could_cost_2_to_10_times_yours_new_york_2013/) · [LIMITS](figures/bank_picked_home_insurance_could_cost_2_to_10_times_yours_new_york_2013/LIMITS.md)
+
+#### Half of IRS office buildings had at least half their desks vacant in September 2023
+
+![All 516 IRS office buildings as squares: in 261 half or more of the desks were vacant, in 255 fewer than half](figures/irs_half_or_more_of_the_desks_vacant_in_261_of_516_buildings_2023/CARD.png)
+
+In September 2023, at least half the desks were listed as vacant in 261 of the 516 office buildings of the Internal Revenue Service, and across all of them 32,558 of 81,571 desks were vacant, 40 percent, up from 35 percent in 2018. What speaks against a big reading: each building counts once whether large or small, the records are not a headcount, the agency gave up 8 percent of its space in those years, and the count ends before most work from home was stopped in March 2025 and about 31,000 people left in the year to January 2026.
+
+Folder: [figures/irs_half_or_more_of_the_desks_vacant_in_261_of_516_buildings_2023/](figures/irs_half_or_more_of_the_desks_vacant_in_261_of_516_buildings_2023/) · [LIMITS](figures/irs_half_or_more_of_the_desks_vacant_in_261_of_516_buildings_2023/LIMITS.md)
 
 #### You have 240 days to ask a nonprofit hospital for free care
 
@@ -1390,6 +1414,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### First immigration cases that were terminated: 11% in 2018, 48% in 2022, 10% in 2026
+
+![Share of completed first immigration cases that were terminated, every fiscal year from 2018 to 2026: 11% in 2018, 48% in 2022, 10% in 2026](figures/immigration_court_cases_terminated_11_percent_in_2018_48_percent_in_2022_10_percent_in_2026/CARD.png)
+
+Of the first cases that U.S. immigration courts completed, 10.6% ended in a termination in fiscal year 2018, 47.9% in 2022 and about 10% in 2026; from 2021 through 2023 it was 390,546 cases, against 374,789 removal orders. What speaks against a big reading: the share has fallen since 2024, up to 182,263 of those cases were dismissed because Homeland Security hadn't filed the charges by the hearing, some people had gained legal status, and removal orders doubled from 2018 to 2023.
+
+Folder: [figures/immigration_court_cases_terminated_11_percent_in_2018_48_percent_in_2022_10_percent_in_2026/](figures/immigration_court_cases_terminated_11_percent_in_2018_48_percent_in_2022_10_percent_in_2026/) · [LIMITS](figures/immigration_court_cases_terminated_11_percent_in_2018_48_percent_in_2022_10_percent_in_2026/LIMITS.md)
+
 #### Final deportation orders: 1,426,932 people not in ICE detention, more than six years of removals
 
 ![1,426,932 people with a final deportation order outside ICE detention on September 30, 2024, beside 998,394 ICE removals in fiscal years 2019 to 2024](figures/final_deportation_orders_1426932_not_in_ice_detention_removals_998394_in_six_years/CARD.png)
@@ -1607,6 +1639,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### ICE paid $17 million for unused hotel beds in 2021, and border officials paid $4.2 million for an empty building in 2022
+
+![Two bars, each the beds that ICE paid for: the fullest hotel, in Phoenix, used 45 percent, the emptiest, in El Paso, 21 percent](figures/ice_paid_17_million_for_unused_hotel_beds_2021_and_4_2_million_for_an_empty_building_2022/CARD.png)
+
+Immigration and Customs Enforcement spent $16.98 million on unused beds at six hotels for migrant families between April and June 2021, and Customs and Border Protection paid $4.2 million to keep an empty building in Donna, Texas, for three months in 2022, by the count of Homeland Security's inspector general. What speaks against a big reading: ICE expected a surge and called its no-bid contract a valid emergency exception, the $16.98 million is an estimate for the hotels' first weeks, and the building in Donna reopened at the end of December 2022.
+
+Folder: [figures/ice_paid_17_million_for_unused_hotel_beds_2021_and_4_2_million_for_an_empty_building_2022/](figures/ice_paid_17_million_for_unused_hotel_beds_2021_and_4_2_million_for_an_empty_building_2022/) · [LIMITS](figures/ice_paid_17_million_for_unused_hotel_beds_2021_and_4_2_million_for_an_empty_building_2022/LIMITS.md)
 
 #### Only 9 of 95 border posts used the DNA test for parents
 
@@ -1867,6 +1907,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### A spray can of pure oil may say 0 calories, and food labeled 100 may average 120
+
+![Spray oil in the food label rule: 0 calories a serving allowed on the label, about 20 calories in a 3-second spray by arithmetic, with the three passages of the rule](figures/cooking_oil_spray_may_say_0_calories_and_100_may_be_120/CARD.png)
+
+The federal food label rule of 2026 sets a serving of spray oil at 0.25 gram, which lets a can of pure oil say 0 calories (since 1993), and it lets a mixed sample of 12 packages labeled 100 calories average up to 120 (since 1973). What speaks against a big reading: 20 percent is a ceiling for one batch and not the usual error, the rule says nothing about how far labels are off in practice, and the calories of a longer spray are arithmetic.
+
+Folder: [figures/cooking_oil_spray_may_say_0_calories_and_100_may_be_120/](figures/cooking_oil_spray_may_say_0_calories_and_100_may_be_120/) · [LIMITS](figures/cooking_oil_spray_may_say_0_calories_and_100_may_be_120/LIMITS.md)
 
 #### Injections for the U.S.: logged as sterilized in 3 batches, and 328 steps that no record shows
 

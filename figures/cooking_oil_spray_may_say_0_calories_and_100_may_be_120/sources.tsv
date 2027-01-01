@@ -1,0 +1,5 @@
+file	address	day_opened	sha256_of_the_original	what_it_is
+sources/passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2026-title21-vol2/xml/CFR-2026-title21-vol2-part101.xml	2027-01-01	9de360857fc095291c44489c1912f9d6e2a8bcc46690a6e09f6838bc75a718e4	Passages out of the food label rule, annual edition of April 1, 2026
+sources/federal_register_1993_p2161.jpg and p2176, p2183, p2296	https://www.govinfo.gov/link/fr/58/2229	2027-01-01	ca853dbbe74f4fe884d50389e6fbea295eead7dccad3ea9d8eeb0220c6db3813	Four pages of the Federal Register of January 6, 1993 (the address opens the whole issue)
+sources/federal_register_1973_p6960.jpg	https://www.govinfo.gov/link/fr/38/6951	2027-01-01	b5e45a497adee320a3e04579b0abf2083d60c047c8d72a8a62f600036a60bb39	One page of the Federal Register of March 14, 1973 (the address opens the whole issue)
+sources/usda_spray.tsv	https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip	2027-01-01	b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0	Three values for one cooking spray out of the food table of the Department of Agriculture

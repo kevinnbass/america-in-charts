@@ -1,0 +1,13 @@
+key	paper	place	exact_words
+serving_spray	21 CFR Part 101, April 1, 2026	101.12(b), table 2, Fats and Oils	Spray types 0.25 g About __ seconds spray (__ g)
+serving_oil	21 CFR Part 101, April 1, 2026	101.12(b), table 2, Fats and Oils	Butter, margarine, oil, shortening 1 tbsp 1 tbsp (__ g); 1 tbsp (15 mL)
+zero_calories	21 CFR Part 101, April 1, 2026	101.9(c)(1)	amounts less than 5 calories may be expressed as zero
+zero_fat	21 CFR Part 101, April 1, 2026	101.9(c)(2)	If the serving contains less than 0.5 gram, the content shall be expressed as zero.
+factors	21 CFR Part 101, April 1, 2026	101.9(c)(1)(i)(B)	Using the general factors of 4, 4, and 9 calories per gram for protein, total carbohydrate, and total fat, respectively
+sample	21 CFR Part 101, April 1, 2026	101.9(g)(2)	The sample for nutrient analysis shall consist of a composite of 12 subsamples (consumer units), taken 1 from each of 12 different randomly chosen shipping cases, to be representative of a lot.
+twenty	21 CFR Part 101, April 1, 2026	101.9(g)(5)	A food with a label declaration of calories, total sugars, added sugars (when the only source of sugars in the food is added sugars), total fat, saturated fat, trans fat, cholesterol, or sodium shall be deemed to be misbranded under section 403(a) of the act if the nutrient content of the composite is greater than 20 percent in excess of the value for that nutrient declared on the label.
+method	21 CFR Part 101, April 1, 2026	101.9(g)(5)	Provided, That no regulatory action will be based on a determination of a nutrient value that falls above this level by a factor less than the variability generally recognized for the analytical method used in that food at the level involved.
+request_1993	Federal Register, January 6, 1993	58 FR 2161	Another suggested that all food labels carry a warning of the 20 percent margin of error permitted for calories.
+refusal_1993	Federal Register, January 6, 1993	58 FR 2161	The agency rejects the suggestions that declared values be qualified by statements that they reflect tolerance levels or margins of error. Such statements on the label informing consumers of the possible variation between labeled and analytical values would cause great confusion with no real benefit.
+balance_1993	Federal Register, January 6, 1993	58 FR 2161	These variances will tend to balance out over the entire day's diet.
+twenty_1973	Federal Register, March 14, 1973	38 FR 6960	A food with a label declaration of calories, carbohydrates, or fat shall be deemed to be misbranded under section 403(a) of the act unless the nutrient content of the composite is no greater than 20 percent in excess of the value for that nutrient declared on the label.

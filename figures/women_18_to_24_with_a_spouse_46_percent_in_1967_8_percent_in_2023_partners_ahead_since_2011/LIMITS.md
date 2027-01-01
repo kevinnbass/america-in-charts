@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Who shares the home, no more.** A woman with a boyfriend or a fiance across town counts as living with neither. So does a wife whose husband lives elsewhere, for example in the armed forces. The table says nothing about dating, happiness or plans.
+- **Not the order of steps in one life.** The table compares the women of one year with the women of another. It doesn't count how many couples live together before a wedding.
+- **Partners, 1967 to 1995.** They were inferred from households of exactly two adults, a man and a woman, 18 or older, not related, with no spouse there. Roommates could be counted as a couple. Couples who lived with a parent or another adult, and couples of the same sex, weren't counted. So the zero of 1967 is a rounded, incomplete count, not proof that there were none.
+- **Partners, 1996 to 2006.** Only couples in which one of the two was the householder.
+- **Partners since 2007.** All who say so when asked, women with a female partner among them.
+- **Spouse or husband.** The table says "spouse". The Bureau's table on first marriage notes that its estimates include same-sex married couples from 2019 on. So this page says "husband" for the years before and "spouse" for 2023. In the person file of 2023, 7.6% of these women lived with a husband and 7.8% with any spouse.
+- **It is a sample.** For 2023 the standard error is about 0.5 points for each of the two shares and 0.7 for the difference, worked out here from the Bureau's replicate weights. For the early years no such file is used here. The lead of 0.5 points in 2011 is not tested.
+- **The years 2024 to 2026** are counted here from person files, not by the Bureau. They shouldn't be put on one line with the official table.
+- **In a parent's household** means that a parent is the householder and no spouse or partner lives there. Unmarried students in dormitories are counted at their parents' home.
+- **Who isn't in the survey.** People in institutions such as prisons, and soldiers who live on post without their family.
+- **Age at first marriage** is an estimate of the Bureau, worked out from age and marital status among women expected ever to marry. It is not an average of the year's brides.
+- **2021 has two rows.** The revised one is used: 7.3% and 11.6%. The first one gave 7.4% and 11.7%.
+- **Rounding.** The table prints shares to a tenth. Sums and differences can be off by a tenth or two.
+- **Why it changed** is not measured here.

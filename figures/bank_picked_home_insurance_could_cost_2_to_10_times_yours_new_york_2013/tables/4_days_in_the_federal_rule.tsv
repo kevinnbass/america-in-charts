@@ -1,0 +1,5 @@
+what	days
+first_letter_at_least_days_before_a_charge	45
+second_letter_at_least_days_after_the_first	30
+second_letter_at_least_days_before_a_charge	15
+cancel_and_refund_within_days_of_the_proof	15

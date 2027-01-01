@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **A range, no average.** The State says premiums "can be two to ten times higher". It doesn't say how often, for which houses, or how the range was worked out. The sentence stands in the two press releases. The signed orders say only that homeowners "have reported" premiums "far in excess" of their earlier ones.
+- **"Times higher" or "times as much".** Here the range is read the smaller way: 2 to 10 times the price. Read strictly, "ten times higher" would be eleven times the price.
+- **Year and place.** The investigation ran from October 2011 to spring 2013 and dealt with policies in New York State. It is not a measure of prices in other states or today.
+- **Settled is not proven.** The insurers neither admitted nor denied the findings. What is called a finding here is the State's.
+- **Who is meant.** "Bank" stands for banks, lenders and the companies that collect mortgage payments (servicers). Not every bank had an insurance arm or took payments. The orders name JPMorgan Chase, Bank of America and Countrywide, among others.
+- **JPMorgan Chase** was not a party. Its reinsurer took 75% of the risk together with 75% of the premium. The $600 million is the State's approximate figure for the whole country since 2006, in dollars of those years. The press release speaks of profits and the order of what the reinsurer "has made"; neither shows a calculation.
+- **Claims share.** It is the loss ratio of American Security's force-placed hazard insurance, out of the order with Assurant. The order counts reserves and losses not yet reported as claims. It doesn't show dollars by year. The share says nothing about what one homeowner paid.
+- **The comparison with 63%** is the State's sentence about ordinary home insurance, "historically" and "nationally". It is not for the same years or the same place.
+- **The expected 58.1%** was filed in 1994 and approved by the State's own insurance department, when claims had taken 86.1% on average in the few years before.
+- **Refunds.** The orders promise them to New Yorkers who could show one of three cases. They don't say how many were paid.
+- **The stop on payments to banks** was to take effect only when it applied to every insurer of this kind in New York.
+- **The rule in short words leaves things out.** It is about hazard insurance, not flood insurance required by federal law. A renewal of a bank-bought policy needs one letter, at least 45 days ahead. If there was a gap in the owner's insurance, the company can charge for that gap. The owner's policy has to meet what the loan contract asks for.
+- **State law** can give more protection than the federal rule.

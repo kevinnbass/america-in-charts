@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **Only finished first cases.** The share is of the first cases that were completed in a year, not of all open cases. At the end of fiscal 2022, 1,706,241 first cases were still open. With later cases added in, the share of 2022 is 49.1%.
+- **Cases, not people.** One person can have more than one case.
+- **Three publishers.** 2018 to 2023 are the Bureau's counts. 2024 and 2025 are whole percentages from the Congressional Research Service. 2026 comes from a news site that copies the courts' table of October 22, 2026; the percentage is our division. The numbers after 2023 say "terminations and dismissals" together. In 2023, the one year that both have, the Bureau and the Congressional Research Service agree at 42%.
+- **Slightly different totals.** For 2023 the Bureau has 494,542 completed first cases and the Congressional Research Service 492,981.
+- **TRAC's dismissals and the Bureau's terminations are two counts.** The Bureau doesn't say whether every case without a filed notice is among its terminations. The share with "all of those taken out" supposes that they all are. If only some are, the share without them is higher than shown.
+- **No cause.** The tables don't say why cases were terminated.
+- **Terminations of 2025.** The Congressional Research Service writes that an unknown number of them may come from guidance to end court cases and use expedited removal, a faster way without a hearing. A terminated case there doesn't mean that the person stayed.
+- **Fiscal years.** A fiscal year starts on October 1 of the year before. Fiscal 2021 and 2025 each fall under two Presidents, and the lines under the chart are split on January 20. They show who was in office, not who caused what.
+- **Administrative closures** aren't completions in the courts' counts and aren't in these numbers.
+- **"Got no answer"** is our short form for a case that ended with neither a removal order nor an official status from the court. Some of these people had gained a status somewhere else.

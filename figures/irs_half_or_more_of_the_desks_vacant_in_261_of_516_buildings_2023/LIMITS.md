@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Records, not people.** The count comes from the system in which the IRS keeps its buildings, desks and seating. The report doesn't define "vacant" in a sentence of its own, and it doesn't say how desks kept for shared use were counted.
+- **The records have had errors.** In 2018 the same inspectors found 11 of 206 sampled workspaces (5 percent) wrongly listed as occupied or vacant. In 2024 they found that 37 of 66 reviews of buildings didn't document whether the desk data had been checked. They still judged the data "sufficiently reliable for purposes of this report" (p. 10).
+- **Buildings count equally.** An office with a few desks weighs as much as a campus with thousands. Weighted by desks, the vacancy is 39.91 percent.
+- **Only two groups.** The report gives no list of the 516 buildings and no finer steps than "50 percent or less" and "more than 50 percent" occupied.
+- **What is left out.** Parking lots, daycare centers, storage of Criminal Investigation, warehouses and alternate telework sites are not among the 516.
+- **Owned and leased.** The 516 are "all buildings leased or owned by the IRS". The $600 million are all real estate costs, not the cost of the vacant desks, and the report doesn't give that cost.
+- **Possible savings are an estimate.** The inspectors put them at $10.8 million a year if 14,169 people shared desks two to one. The IRS disagreed with the figure. It is not the price of the 32,558 vacant desks.
+- **The limit of 20 percent** covers "total workstations and offices" on page 1 and "total workstations" on page 6. The 40 percent are workstations alone.
+- **14,169 leaves out campuses and computing centers.** It counts people scheduled to work from home for more than 80 hours a month who had a desk of their own. It doesn't say that they never used it.
+- **Hiring and occupied desks.** 16,405 are people hired from outside in fiscal 2023, not the net growth of staff. The fall in occupied desks by 5,780 has more than one reason: people also left, and 8,424 were in the Remote Work Project.
+- **No party.** The share was 35 percent in September 2018 and 34 percent in September 2020. It rose in each of the three years after that.
+- **It ends in September 2023.** Nothing here speaks for later years.
