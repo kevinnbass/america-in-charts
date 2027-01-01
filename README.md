@@ -1188,6 +1188,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Title IX still lets private colleges pick undergraduates by sex
+
+![Two columns of bars for 46 private colleges in fall 2023. Men had the better odds of getting in at 24, Brown first with 63 percent more often. Women had the better odds at 22, Harvey Mudd first and MIT second with 94 percent more often. Harvard was about even. Below, two sentences from Harvard's letter to Congress of November 1, 1971, on alumni giving.](figures/title_ix_still_lets_private_colleges_pick_undergraduates_by_sex/CARD.png)
+
+Title IX covers admissions at vocational, professional and graduate schools and at public colleges. Private colleges are left out when they pick undergraduates. In 1971 Harvard was among the colleges that wrote to Congress against a proposed rule on undergraduate admissions. One reason in its letter: its alumni gave to Annual Giving at a per capita rate over four times that of Radcliffe graduates. With the letter, Patsy Mink's answer, both votes, the law, and the odds of men and women at 46 private colleges in fall 2023: men had the better odds at 24, women at 22. What speaks against a big reading: odds alone prove no preference, because different people apply; across 1,048 private nonprofits with applicants of both sexes, colleges accepted 51.3% of applications from women and 47.1% from men; Harvard itself is about even; its first argument was the freedom of colleges; the Commission on Civil Rights gave bad data as its reason when it voted to suspend its study.
+
+Folder: [figures/title_ix_still_lets_private_colleges_pick_undergraduates_by_sex/](figures/title_ix_still_lets_private_colleges_pick_undergraduates_by_sex/) · [LIMITS](figures/title_ix_still_lets_private_colleges_pick_undergraduates_by_sex/LIMITS.md)
+
 #### University of California: $48 million of its own aid to undocumented students in 2023-24
 
 ![A passage from UC's budget: in 2023-24, undocumented students received $48 million in UC-funded need-based financial aid](figures/university_of_california_48_million_dollars_aid_to_undocumented_students_2023_24/CARD.png)

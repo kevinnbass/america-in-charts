@@ -1,0 +1,47 @@
+federal id	college	name on the card	men who applied	men admitted	women who applied	women admitted	all who applied	all admitted	men admitted, percent	women admitted, percent	who had the better odds	how much more often they got in, percent
+217156	Brown University	Brown	19666	1350	31650	1336	51316	2686	6.86	4.22	men	62.6
+217493	Rhode Island School of Design	RISD	1548	293	5578	691	7126	984	18.93	12.39	men	52.8
+144050	University of Chicago	U. of Chicago	17373	994	21249	855	38631	1849	5.72	4.02	men	42.2
+216287	Swarthmore College	Swarthmore	5991	490	8296	502	14287	992	8.18	6.05	men	35.2
+178697	College of the Ozarks	Ozarks	1073	185	1422	186	2495	371	17.24	13.08	men	31.8
+190150	Columbia University in the City of New York	Columbia	23972	1174	32452	1210	57613	2439	4.90	3.73	men	31.3
+130794	Yale University	Yale	22003	1127	29799	1205	51803	2332	5.12	4.04	men	26.7
+139658	Emory University	Emory	12622	1586	19307	1957	31929	3543	12.57	10.14	men	24.0
+121345	Pomona College	Pomona	4985	377	7133	440	12121	819	7.56	6.17	men	22.6
+164988	Boston University	Boston U.	32176	3906	48314	4827	80495	8733	12.14	9.99	men	21.5
+182670	Dartmouth College	Dartmouth	13262	898	14820	858	28841	1797	6.77	5.79	men	17.0
+123961	University of Southern California	USC	35879	3888	44057	4110	80808	8094	10.84	9.33	men	16.2
+161004	Bowdoin College	Bowdoin	4865	420	6101	459	10966	879	8.63	7.52	men	14.8
+221999	Vanderbilt University	Vanderbilt	20136	1360	25177	1484	45313	2844	6.75	5.89	men	14.6
+152080	University of Notre Dame	Notre Dame	13735	1793	14618	1717	28353	3510	13.05	11.75	men	11.1
+162928	Johns Hopkins University	Johns Hopkins	17355	1371	21538	1552	38926	2943	7.90	7.21	men	9.6
+191515	Hamilton College	Hamilton	4262	529	5023	586	9643	1135	12.41	11.67	men	6.4
+161086	Colby College	Colby	8479	591	9307	624	17786	1215	6.97	6.70	men	4.0
+131496	Georgetown University	Georgetown	9894	1328	15239	1971	25485	3334	13.42	12.93	men	3.8
+179867	Washington University in St Louis	WashU	15206	1847	17034	2008	32240	3855	12.15	11.79	men	3.0
+166027	Harvard University	Harvard	26301	914	30636	1051	56937	1965	3.48	3.43	men	1.3
+215062	University of Pennsylvania	Penn	27128	1602	32337	1887	59465	3489	5.91	5.84	men	1.2
+193900	New York University	NYU	45117	4256	68457	6433	113578	10693	9.43	9.40	men	0.4
+198419	Duke University	Duke	21550	1463	24815	1682	46365	3145	6.79	6.78	men	0.2
+168148	Tufts University	Tufts	13888	1416	18598	1905	34003	3444	10.20	10.24	women	0.5
+168342	Williams College	Williams	5195	519	5828	587	11465	1145	9.99	10.07	women	0.8
+186131	Princeton University	Princeton	19541	870	20103	912	39644	1782	4.45	4.54	women	1.9
+230959	Middlebury College	Middlebury	5574	569	7722	809	13297	1379	10.21	10.48	women	2.6
+243744	Stanford University	Stanford	27133	1044	26600	1055	53733	2099	3.85	3.97	women	3.1
+164465	Amherst College	Amherst	4935	493	5793	597	12727	1250	9.99	10.31	women	3.2
+198385	Davidson College	Davidson	3509	499	3838	565	7347	1064	14.22	14.72	women	3.5
+160977	Bates College	Bates	4253	542	4684	622	8937	1164	12.74	13.28	women	4.2
+227757	Rice University	Rice	15982	1233	15077	1214	31059	2447	7.71	8.05	women	4.4
+147767	Northwestern University	Northwestern	24511	1705	27258	1998	51769	3703	6.96	7.33	women	5.4
+160755	Tulane University of Louisiana	Tulane	10307	1404	17629	2673	27936	4077	13.62	15.16	women	11.3
+167358	Northeastern University	Northeastern	41706	2203	54914	3251	96631	5459	5.28	5.92	women	12.1
+484844	Minerva University	Minerva	4613	151	5144	196	9856	350	3.27	3.81	women	16.4
+112260	Claremont McKenna College	Claremont McK.	2585	266	2913	350	5799	645	10.29	12.02	women	16.8
+190415	Cornell University	Cornell	32718	2459	32917	2899	65635	5358	7.52	8.81	women	17.2
+190099	Colgate University	Colgate	9779	1064	11351	1462	21130	2526	10.88	12.88	women	18.4
+212911	Haverford College	Haverford	3066	351	3325	474	6391	825	11.45	14.26	women	24.5
+153384	Grinnell College	Grinnell	4822	533	4840	676	9988	1266	11.05	13.97	women	26.4
+211440	Carnegie Mellon University	Carnegie Mellon	19656	1808	12853	1878	33707	3843	9.20	14.61	women	58.9
+110404	California Institute of Technology	Caltech	8973	230	4134	182	13107	412	2.56	4.40	women	71.8
+166683	Massachusetts Institute of Technology	MIT	16568	601	8939	630	26904	1274	3.63	7.05	women	94.3
+115409	Harvey Mudd College	Harvey Mudd	3135	272	1657	354	4792	626	8.68	21.36	women	146.2
