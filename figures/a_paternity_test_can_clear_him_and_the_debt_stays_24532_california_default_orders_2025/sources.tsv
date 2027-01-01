@@ -1,0 +1,19 @@
+file_here	address	opened	sha256_of_the_page_or_file	what
+passages.tsv	https://www.courtlistener.com/opinion/10932442/state-ex-rel-secretary-of-dcf-v-ajc/	2027-01-01	read as text in a database copy of CourtListener	Kansas Court of Appeals, No. 128,915, July 17, 2026
+not in sources/	https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26%2Fyear2%2Fready_for_publication%2Fsb_408%2Fsb408_enrolled.pdf	2027-01-01	6b73e9b511382b3f16480b235dfb0cb997d3436b446ae83ba550b7f7b651fcef	Kansas, Senate Bill No. 408 as enrolled, sections 3 and 4
+passages.tsv	https://statutes.capitol.texas.gov/Docs/FA/htm/FA.161.htm	2027-01-01	read as text in a copy of the Legislative Council's download files	Texas Family Code, section 161.005; section 160.607 stands in FA.160.htm
+passages.tsv	https://delcode.delaware.gov/title13/c008/sc06/index.html	2027-01-01	0ed655917a8d168aec89e089b4e5008c73ab30905334300b9611b028939e945c	Delaware Code, title 13, chapter 8, subchapter VI, section 8-608
+not in sources/	https://delcode.delaware.gov/title13/c008/sc02/index.html	2027-01-01	d56ba6edd2b5d7ec3de543fce20777d72fe00968a2319698e3f4044d54af0eaa	Delaware Code, title 13, chapter 8, subchapter II, section 8-204
+passages.tsv	https://www.law.cornell.edu/uscode/text/42/666	2027-01-01	aec7d0249089d3e7a40cf349600269447e653443b2a4880fbf7bf6e9b4888ff3	42 U.S.C. 666; the same words stand in the edition of 2024 at govinfo.gov
+not in sources/	https://www.law.cornell.edu/uscode/text/42/652	2027-01-01	5ace96570b2e9314c5aa2f48ae496a93913f5a94978d631a2c59539df6189fac	42 U.S.C. 652(k), passports
+not in sources/	https://www.law.cornell.edu/uscode/text/42/664	2027-01-01	e224f84368c1b57f1fbb9c356a1977e9050eb30360e707620fed2bcc44c70980	42 U.S.C. 664, federal tax refunds
+not in sources/	https://www.law.cornell.edu/uscode/text/15/1673	2027-01-01	27f183f432d14bda6bea7e5b9b399d81aec18c64b53173bfe442085e56325325	15 U.S.C. 1673(b)(2), the limits on pay
+not in sources/	https://ndlegis.gov/cencode/t14c20.pdf	2027-01-01	67705bf3b1fe6ba0c48196c3516b9fbbf24f832433fcb966018d8859cc2a7219	North Dakota Century Code, section 14-20-42
+passages.tsv	https://codes.ohio.gov/ohio-revised-code/section-3119.962	2027-01-01	9b3ddb922cbdb17e5b3ec3aa57eb38b29b0bfb519b19b317a08d582493ba7f2a	Ohio Revised Code, section 3119.962
+not in sources/	https://codes.ohio.gov/ohio-revised-code/section-3119.964	2027-01-01	2154097bc9ba4f1f5fc42319fc8c0d9c43283d7be1889dd6025c330af7ba1f95	Ohio Revised Code, section 3119.964, old debt
+passages.tsv	https://www.law.cornell.edu/supremecourt/text/491/110	2027-01-01	306067177b4688345b72eeb0c044dfb44e3569b6a4871d1f13819b1b793c5968	U.S. Supreme Court, Michael H. v. Gerald D., June 15, 1989
+passages.tsv	https://oig.hhs.gov/documents/evaluation/2085/OEI-06-98-00050-Complete%20Report.pdf	2027-01-01	52cac9b8c6e8de17ce372bca2750e9c8b1034f6978fc8622072662e2d0df2fd1	Inspector General, Paternity Establishment: Administrative and Judicial Methods, April 2000
+california_table_3_12_ffy2025.tsv	https://dcss.ca.gov/wp-content/uploads/sites/345/2026/02/FFY2025_PerformanceDataReport.pdf	2027-01-01	97a5170977831f054ba83ad243587aa06696cfb2f7c8fe20c23d6ede6e0fbba6	California Department of Child Support Services, federal fiscal year 2025, table 3.12
+not in sources/	https://dcss.ca.gov/wp-content/uploads/sites/345/2026/09/ComparativeDataReport_June2026.pdf	2027-01-01	3e77d49ec6a01ae8c786cf0b8059e8a13d66f721d417a08e59e46e5d242cdc5b	the same office, nine months to June 2026, table 3.12
+not in sources/	https://information.auditor.ca.gov/pdfs/reports/99103.pdf	2027-01-01	70b00806001656feb876fde0d608d880d12ef96eeb650264c10d8bec76cd3427	California State Auditor, report 99103, 1999: what a default is
+passages.tsv	https://www.service-public.gouv.fr/particuliers/vosdroits/F14042	2027-01-01	35e99d4cff94d472957b23459f0ba2e366d17b4d11f1c4e6b23a4654bdde9ad7	Service-Public, French government, page checked August 6, 2026

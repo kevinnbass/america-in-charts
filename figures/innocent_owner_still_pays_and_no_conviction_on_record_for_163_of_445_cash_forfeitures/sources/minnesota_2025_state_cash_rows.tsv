@@ -1,0 +1,446 @@
+row_in_the_sheet	agency	crime	how_started	contested	conviction	conviction_type	settlement	basis	gross_received	expenses_paid	returned	net_to_be_shared
+834	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	3800	0	0	3800
+839	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1477	0	0	1477
+842	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Judicial	1	1	Plea Agreement	1	Judicial Forfeiture	55560	0	0	55560
+854	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2804	0	0	2804
+858	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1782	0	0	1782
+867	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	590	0	0	590
+871	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	21563	0	0	21563
+873	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Agreement Outside of Forfeiture Process	1600	0	0	1600
+876	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1819	0	0	1819
+877	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1900	0	0	1900
+878	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	128	0	0	128
+886	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3585	0	0	3585
+887	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2488	0	0	2488
+892	Nisswa Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1431	0	0	1431
+898	Anoka-Hennepin Drug Task Force	Controlled substance violations	Judicial	1	0	Not Applicable	0	Judicial Forfeiture	81012	0	0	81012
+902	Rochester Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2520	0	0	2520
+903	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	9720	0	0	9720
+908	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	1	0	Not Applicable	0	Administrative Forfeiture	617	0	0	617
+909	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4305	1400	0	2905
+912	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	26944	0	0	26944
+919	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	27091	0	0	27091
+921	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	810	0	0	810
+922	Maple Grove Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3587	0	0	3587
+923	Saint Cloud Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	540	0	0	540
+931	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	7616	0	4926	2690
+941	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4952	3800	0	1152
+942	Washington County Narcotics Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	7230	0	0	7230
+957	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2437	0	0	2437
+958	Lakes Area Drug Investigative Division	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	500	0	0	500
+967	Bloomington Police Department	Controlled substance violations	Administrative	1	0	Not Applicable	0	Administrative Forfeiture	5000	0	0	5000
+968	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	436	0	0	436
+975	Rochester Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7816	0	0	7816
+980	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	933	0	0	933
+982	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3800	0	0	3800
+986	Mille Lacs Tribal Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	142	0	0	142
+990	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1795	0	0	1795
+1000	Clay County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1340	0	0	1340
+1002	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4700	0	0	4700
+1003	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3365	0	0	3365
+1004	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	100	0	0	100
+1012	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	9243	0	0	9243
+1013	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2670	0	0	2670
+1015	Worthington Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	475	0	0	475
+1016	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3091	0	0	3091
+1017	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	17980	0	0	17980
+1019	Richfield Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2052	0	0	2052
+1020	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1645	0	421	1224
+1025	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3448	0	0	3448
+1034	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1910	0	0	1910
+1036	Bloomington Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1578	0	0	1578
+1040	Mille Lacs County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3947	0	0	3947
+1048	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	32109	0	0	32109
+1052	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	23367	0	0	23367
+1061	Benton County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1288	0	0	1288
+1067	Worthington Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	2099	0	0	2099
+1070	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	5250	0	0	5250
+1076	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	65	0	0	65
+1080	Cannon River Drug and Violent Offender Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	440	0	0	440
+1081	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	814	0	0	814
+1087	Carlton County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1056	0	0	1056
+1090	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	6741	0	0	6741
+1095	Richfield Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5516	0	0	5516
+1097	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	739	0	0	739
+1111	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1981	0	0	1981
+1115	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	14420	0	0	14420
+1118	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1665	733	0	932
+1119	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	210	0	0	210
+1124	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3086	0	0	3086
+1134	Prior Lake Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	100	0	0	100
+1139	Brainerd Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1163	0	0	1163
+1145	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2033	0	0	2033
+1154	Minnesota State Patrol	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1440	0	0	1440
+1156	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2628	0	0	2628
+1159	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	632	0	0	632
+1160	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	6000	0	2100	3900
+1162	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	503	0	0	503
+1163	Shakopee Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2421	0	0	2421
+1171	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	787	0	0	787
+1178	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	791	0	0	791
+1189	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	743	0	0	743
+1193	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	724	0	0	724
+1194	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	338	0	0	338
+1195	Brooklyn Park Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1170	0	351	819
+1198	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1900	0	0	1900
+1199	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Judicial	1	0	Not Applicable	0	Judicial Forfeiture	6270	0	0	6270
+1201	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	6023	0	0	6023
+1216	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	1	0	Not Applicable	1	Administrative Forfeiture	22800	0	5000	17800
+1217	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	490	0	0	490
+1223	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Judicial	1	1	Plea Agreement	1	Judicial Forfeiture	24630	0	3605	21025
+1224	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1490	0	0	1490
+1226	Alexandria Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3560	0	0	3560
+1228	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2200	0	0	2200
+1235	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	9920	0	0	9920
+1243	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4997	0	0	4997
+1244	Renville County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	480	0	0	480
+1247	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	360	0	0	360
+1248	West Central Minnesota Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	9209	0	0	9209
+1251	Centennial Lakes Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	360	0	0	360
+1255	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2041	0	0	2041
+1262	Minneapolis Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	403	0	0	403
+1271	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1032	0	0	1032
+1272	Inver Grove Heights Public Safety Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3681	0	0	3681
+1275	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	11740	8770	0	2970
+1277	Elk River Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2592	0	0	2592
+1281	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2757	0	0	2757
+1285	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3003	0	0	3003
+1288	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4800	0	0	4800
+1289	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2326	0	0	2326
+1292	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	1646	0	0	1646
+1304	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1946	0	0	1946
+1308	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	4424	0	0	4424
+1311	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	51128	0	0	51128
+1312	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Agreement Outside of Forfeiture Process	1550	0	0	1550
+1314	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	3566	0	0	3566
+1320	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1800	0	0	1800
+1331	Washington County Narcotics Task Force	Controlled substance violations	Judicial	1	1	Plea Agreement	1	Judicial Forfeiture	4330	0	0	4330
+1333	Renville County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2111	0	0	2111
+1334	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2805	0	0	2805
+1335	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2374	0	0	2374
+1338	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	16000	0	0	16000
+1354	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	3862	0	0	3862
+1359	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4055	0	0	4055
+1360	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	972	0	0	972
+1361	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2484	0	0	2484
+1377	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2350	0	0	2350
+1383	Saint Francis Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	165	0	82	83
+1384	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	508	0	0	508
+1390	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	900	0	0	900
+1391	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3420	0	0	3420
+1396	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	1	Summary Forfeiture	5842	0	0	5842
+1400	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	173	0	0	173
+1401	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1800	0	0	1800
+1402	Benton County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	172	0	0	172
+1406	East Central Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	980	0	0	980
+1413	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	12189	11800	0	389
+1417	Bemidji Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2775	0	0	2775
+1424	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	843	0	0	843
+1430	Saint Cloud Police Department	Prostitution offense violations	Not Applicable	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	150	0	0	150
+1435	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	247	0	0	247
+1438	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1920	0	0	1920
+1447	Renville County Sheriff's Office	DUI-related vehicle forfeitures	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1904	0	0	1904
+1472	Saint Paul Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1141	0	0	1141
+1480	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1245	0	0	1245
+1481	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	3136	0	0	3136
+1486	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	14721	0	0	14721
+1497	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1360	0	0	1360
+1502	Alexandria Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	170	0	0	170
+1510	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	51509	0	0	51509
+1514	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5759	0	0	5759
+1518	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1472	0	0	1472
+1520	Wright County Sheriff's Office	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	2860	0	0	2860
+1522	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	372	0	0	372
+1525	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1357	0	0	1357
+1526	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	725	0	0	725
+1529	Bloomington Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2800	0	0	2800
+1533	Sibley County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2195	0	0	2195
+1534	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2588	0	0	2588
+1538	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	1	0	Not Applicable	0	Summary Forfeiture	2873	0	0	2873
+1539	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3003	0	0	3003
+1546	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3786	0	0	3786
+1547	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	752	0	0	752
+1554	Washington County Narcotics Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2294	0	0	2294
+1561	Bloomington Police Department	Controlled substance violations	Administrative	1	0	Not Applicable	0	Administrative Forfeiture	3039	0	0	3039
+1562	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	31946	0	0	31946
+1565	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	639	0	0	639
+1570	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	243	0	220	23
+1574	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	506	0	0	506
+1581	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	4002	0	0	4002
+1582	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	18945	0	0	18945
+1584	Brown-Lyon-Redwood-Renville Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1530	0	0	1530
+1587	Minnesota State Patrol	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	948	424	0	524
+1588	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	275	0	0	275
+1591	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3520	0	0	3520
+1593	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	8750	0	0	8750
+1595	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	3684	0	1289	2395
+1599	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	897	0	0	897
+1602	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	26164	0	0	26164
+1604	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2640	0	0	2640
+1606	Washington County Narcotics Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	2700	0	0	2700
+1616	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Judicial	0	1	Plea Agreement	0	Judicial Forfeiture	134755	0	0	134755
+1630	Crow Wing County Sheriff's Office	Controlled substance violations	Judicial	0	1	Plea Agreement	0	Administrative Forfeiture	1658	0	0	1658
+1635	Rochester Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1043	0	0	1043
+1638	Aitkin County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	275	77	0	198
+1640	Mille Lacs County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	825	0	0	825
+1641	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	344	0	0	344
+1643	Saint Cloud Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2140	0	0	2140
+1646	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	299	0	0	299
+1655	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	18309	0	0	18309
+1659	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Judicial Forfeiture	14651	0	0	14651
+1668	Cannon River Drug and Violent Offender Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	10451	0	0	10451
+1669	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	793	0	0	793
+1672	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1889	0	0	1889
+1673	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	14672	0	0	14672
+1678	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	42421	6000	0	36421
+1679	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	398	0	0	398
+1694	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5730	0	0	5730
+1701	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	6600	0	0	6600
+1704	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	11374	0	0	11374
+1708	Lakes Area Drug Investigative Division	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7444	0	0	7444
+1709	Coon Rapids Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1651	0	0	1651
+1713	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1324	0	0	1324
+1716	West Central Minnesota Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	876	0	0	876
+1721	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	345	0	0	345
+1722	West Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2128	0	0	2128
+1724	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	121	0	0	121
+1727	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1510	0	528	982
+1729	Chaska Police Department	Fleeing a peace officer in a motor vehicle	Not Applicable	1	0	Not Applicable	1	Agreement Outside of Forfeiture Process	500	100	0	400
+1731	Worthington Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5709	0	0	5709
+1742	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3299	0	0	3299
+1743	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3398	0	0	3398
+1755	Richfield Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Agreement Outside of Forfeiture Process	687	0	0	687
+1758	Rochester Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7800	0	0	7800
+1762	Brooklyn Center Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	822	0	0	822
+1770	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5865	0	0	5865
+1775	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	101	0	0	101
+1779	Saint Cloud Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	110	0	0	110
+1781	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	650	4000	0	0
+1787	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1510	0	0	1510
+1788	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3806	0	0	3806
+1793	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1510	0	0	1510
+1799	Glencoe Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	658	0	0	658
+1802	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	28662	0	0	28662
+1804	North Saint Paul Police Department	Receiving stolen property	Not Applicable	0	0	Not Applicable	1	Judicial Forfeiture	2841	0	947	1894
+1805	West Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	18113	0	0	18113
+1816	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2980	0	0	2980
+1819	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4185	0	0	4185
+1841	Edina Police Department	Controlled substance violations	Judicial	0	1	Plea Agreement	0	Judicial Forfeiture	2288	0	0	2288
+1842	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	8361	0	0	8361
+1844	Renville County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4648	0	0	4648
+1857	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	705	0	0	705
+1862	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	316	0	0	316
+1863	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	19463	0	0	19463
+1864	Moorhead Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	581	0	0	581
+1872	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3816	0	0	3816
+1874	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2447	0	0	2447
+1876	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	700	0	0	700
+1878	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	8900	0	0	8900
+1881	West Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	8512	0	0	8512
+1882	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7880	0	0	7880
+1884	Cannon River Drug and Violent Offender Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	1765	0	0	1765
+1885	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2000	0	0	2000
+1893	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1786	0	0	1786
+1903	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	365	0	0	365
+1904	Lakes Area Drug Investigative Division	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	312	0	0	312
+1909	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	680	0	0	680
+1921	Mille Lacs Tribal Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	317	0	0	317
+1926	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4299	0	0	4299
+1933	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	11552	0	0	11552
+1936	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4300	0	0	4300
+1947	Zumbrota Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	247	0	24	223
+1958	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1803	0	0	1803
+1959	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2545	1654	0	891
+1967	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4382	0	0	4382
+1970	Alexandria Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	730	0	0	730
+1975	Brown-Lyon-Redwood-Renville Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3352	0	0	3352
+1979	Cannon River Drug and Violent Offender Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	468	0	0	468
+1981	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1043	0	0	1043
+1990	McLeod County Sheriff's Office	Controlled substance violations	Administrative	1	0	Not Applicable	0	Administrative Forfeiture	1531	0	0	1531
+1992	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2918	0	0	2918
+1994	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	124	0	0	124
+1996	Jordan Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1103	0	0	1103
+2007	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3775	0	0	3775
+2010	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	740	0	0	740
+2020	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	307	0	0	307
+2028	Bureau of Criminal Apprehension	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	7000	2100	0	4900
+2030	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1100	0	0	1100
+2031	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	237	0	0	237
+2038	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1858	0	0	1858
+2049	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2898	0	0	2898
+2058	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	5019	0	0	5019
+2059	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	409	0	0	409
+2068	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2068	0	0	2068
+2075	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	475	0	0	475
+2081	Buffalo Ridge Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	823	0	0	823
+2083	Becker Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	291	0	0	291
+2084	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	135	80	0	55
+2088	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	6631	0	0	6631
+2090	Moorhead Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	51763	0	18116	33647
+2092	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	182	0	0	182
+2093	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	1586	0	0	1586
+2097	Saint Cloud Police Department	Prostitution offense violations	Not Applicable	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	100	0	0	100
+2105	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1815	0	0	1815
+2108	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2041	0	0	2041
+2110	Granite Falls Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	110	0	0	110
+2112	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	13960	0	0	13960
+2113	Prior Lake Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	9766	0	0	9766
+2115	Hennepin County Violent Offenders Task Force	Controlled substance violations	Judicial	0	1	Plea Agreement	0	Judicial Forfeiture	79870	0	0	79870
+2127	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1930	0	0	1930
+2128	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2666	0	0	2666
+2134	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3460	0	0	3460
+2135	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2387	0	0	2387
+2136	Wright County Sheriff's Office	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	286	0	0	286
+2137	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2424	0	0	2424
+2152	Benton County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1800	0	0	1800
+2155	Richfield Police Department	Controlled substance violations	Judicial	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	9937	0	0	9937
+2156	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	500	0	0	500
+2159	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	58	0	0	58
+2162	Washington County Narcotics Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	3485	0	0	3485
+2163	West Metro Drug Task Force	Controlled substance violations	Administrative	1	0	Not Applicable	1	Agreement Outside of Forfeiture Process	3050	0	1500	1550
+2172	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	37750	0	0	37750
+2175	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	6484	0	0	6484
+2181	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3368	0	0	3368
+2184	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	518	0	0	518
+2190	CEE-VI Drug Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	2300	0	0	2300
+2194	Clay County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2892	0	0	2892
+2195	New Hope Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	8351	0	0	8351
+2201	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	10234	0	0	10234
+2205	Minnesota State Patrol	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1411	403	0	1008
+2207	Bloomington Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	19145	0	16260	2885
+2219	Brainerd Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1766	0	0	1766
+2221	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4709	0	0	4709
+2223	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	180	0	0	180
+2224	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3499	0	0	3499
+2229	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	9565	0	0	9565
+2230	Minnesota State Patrol	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2640	0	0	2640
+2231	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Judicial	1	1	Plea Agreement	1	Judicial Forfeiture	18912	0	0	18912
+2232	Champlin Police Department	Firearm used or possessed in furtherance of a crime	Not Applicable	0	1	Plea Agreement	1	Administrative Forfeiture	736	0	0	736
+2235	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1897	0	0	1897
+2236	East Metro Sex Trafficking Task Force	Prostitution - solicitation or promotion	Not Applicable	1	1	Plea Agreement	1	Judicial Forfeiture	115974	0	24228	91746
+2238	Minnesota State Patrol	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3500	396	0	3104
+2250	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3575	0	0	3575
+2259	Crow Wing County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1742	0	0	1742
+2266	Saint Louis County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	80	0	0	80
+2269	Saint Cloud Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1232	0	0	1232
+2270	Minnesota River Valley Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2393	0	0	2393
+2277	Lakes Area Drug Investigative Division	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1514	0	0	1514
+2281	Shakopee Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	906	0	0	906
+2286	McLeod County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	906	0	0	906
+2289	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	242	0	0	242
+2293	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	967	0	0	967
+2297	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	446	0	0	446
+2298	Beltrami County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	701	0	0	701
+2299	Crow Wing County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	848	0	0	848
+2308	Brooklyn Park Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2949	0	884	2065
+2312	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	2581	0	0	2581
+2315	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2652	1724	0	928
+2319	West Central Minnesota Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1070	0	0	1070
+2320	Beltrami County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	6300	0	0	6300
+2332	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1110	0	0	1110
+2340	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	622	0	0	622
+2344	Alexandria Police Department	Controlled substance violations	Judicial	1	1	Plea Agreement	0	Judicial Forfeiture	674	0	0	674
+2345	Rochester Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1380	0	0	1380
+2347	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1317	0	0	1317
+2353	Saint Paul Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4500	0	0	4500
+2355	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	25742	0	0	25742
+2361	Baxter Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	193	0	0	193
+2370	Crow Wing County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5515	0	0	5515
+2375	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7470	0	0	7470
+2377	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Agreement Outside of Forfeiture Process	9700	0	2000	7700
+2378	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Administrative Forfeiture	28625	0	0	28625
+2380	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	460	0	0	460
+2381	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	8247	0	0	8247
+2387	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	13860	0	0	13860
+2390	Coon Rapids Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	690	0	0	690
+2392	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	5832	0	0	5832
+2400	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	1	0	Not Applicable	0	Administrative Forfeiture	6386	0	386	6000
+2405	Brainerd Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	385	0	0	385
+2408	Washington County Narcotics Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	4623	0	0	4623
+2410	Cold Spring Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	567	0	0	567
+2411	Aitkin-Itasca-Mille Lacs Violent Crimes Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1763	0	0	1763
+2417	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4900	0	0	4900
+2421	Freeborn County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	990	0	0	990
+2424	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3174	0	0	3174
+2426	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2470	0	0	2470
+2430	Brooklyn Park Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2414	0	724	1690
+2433	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	600	0	0	600
+2447	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	5800	7	0	5793
+2448	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	20000	0	0	20000
+2449	Saint Cloud Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	1730	0	0	1730
+2455	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2045	0	0	2045
+2461	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	1	Administrative Forfeiture	17000	0	0	17000
+2477	Saint Cloud Police Department	Prostitution offense violations	Not Applicable	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	160	0	0	160
+2478	Worthington Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3490	0	0	3490
+2482	Inver Grove Heights Public Safety Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2329	0	0	2329
+2486	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3602	0	0	3602
+2492	Richfield Police Department	Firearm used or possessed in furtherance of a crime	Not Applicable	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	4846	0	0	4846
+2493	Rochester Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	418	0	0	418
+2496	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	525	0	0	525
+2499	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1126	0	0	1126
+2501	Saint Cloud Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1785	0	0	1785
+2504	South Central Drug Investigation Unit	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	280	0	0	280
+2513	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3367	0	0	3367
+2521	Cannon River Drug and Violent Offender Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	890	0	0	890
+2522	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	11899	0	0	11899
+2525	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	242	0	0	242
+2527	Woodbury Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	500	0	0	500
+2528	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1900	0	0	1900
+2544	Minnesota State Patrol	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	4838	530	1887	2421
+2545	Baxter Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	53	0	0	53
+2557	Saint Francis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	639	0	0	639
+2563	Polk County Sheriff's Office	Burglary	Not Applicable	0	1	Plea Agreement	0	Judicial Forfeiture	110	0	0	110
+2570	Richfield Police Department	Controlled substance violations	Judicial	0	0	Not Applicable	1	Agreement Outside of Forfeiture Process	1133	0	0	1133
+2571	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	465	0	0	465
+2574	Sherburne County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	715	0	0	715
+2576	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	13294	0	0	13294
+2581	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1268	0	0	1268
+2582	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1800	0	0	1800
+2583	Beltrami County Sheriff's Office	Controlled substance violations	Judicial	1	1	Plea Agreement	0	Judicial Forfeiture	2900	0	0	2900
+2584	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	600	0	0	600
+2589	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	2794	0	0	2794
+2594	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	10376	0	0	10376
+2595	Woodbury Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3545	0	0	3545
+2597	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1643	0	0	1643
+2599	Jordan Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	400	0	0	400
+2602	Wright County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2875	0	0	2875
+2606	Paul Bunyan Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3324	0	0	3324
+2613	CEE-VI Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2000	0	0	2000
+2614	Lake Superior Drug and Violent Crime Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	466	0	0	466
+2615	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	155	0	0	155
+2617	Moorhead Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1700	0	595	1105
+2618	Dakota County Drug Task Force	Controlled substance violations	Administrative	1	1	Plea Agreement	1	Agreement Outside of Forfeiture Process	49044	0	34044	15000
+2624	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	443	0	233	210
+2626	Cottage Grove Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4520	0	0	4520
+2630	Bloomington Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1520	0	0	1520
+2635	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	7000	0	0	7000
+2638	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3660	0	0	3660
+2644	Northwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1035	0	0	1035
+2645	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2105	0	0	2105
+2646	Centennial Lakes Police Department	Controlled substance violations	Administrative	1	1	Plea Agreement	0	Administrative Forfeiture	7626	0	0	7626
+2669	Central Minnesota Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4185	0	0	4185
+2675	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	4975	0	0	4975
+2682	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	960	0	0	960
+2683	Ramsey County Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1528	0	0	1528
+2687	Saint Cloud Police Department	Prostitution offense violations	Not Applicable	0	1	Plea Agreement	0	Agreement Outside of Forfeiture Process	200	0	0	200
+2690	Southwest Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	424	0	0	424
+2693	Woodbury Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2421	0	0	2421
+2694	Lakes Area Drug Investigative Division	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1166	0	0	1166
+2696	Elk River Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	760	0	0	760
+2697	Anoka-Hennepin Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	19464	20	0	19444
+2702	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2201	0	0	2201
+2707	Renville County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1003	0	0	1003
+2716	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	160	0	0	160
+2719	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	223	0	0	223
+2721	Cass County Sheriff's Office	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	404	0	0	404
+2725	Richfield Police Department	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	3516	0	0	3516
+2732	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Agreement Outside of Forfeiture Process	1242	0	621	621
+2734	Pine to Prairie Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1484	0	0	1484
+2735	West Metro Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1433	0	0	1433
+2744	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	4057	0	0	4057
+2745	Worthington Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	2040	86	0	1954
+2756	Hennepin County Violent Offenders Task Force	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	9800	0	0	9800
+2758	Bemidji Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	3772	0	0	3772
+2768	Minneapolis Police Department	Controlled substance violations	Administrative	0	1	Plea Agreement	1	Administrative Forfeiture	12689	0	0	12689
+2772	Dakota County Drug Task Force	Controlled substance violations	Administrative	0	0	Not Applicable	0	Administrative Forfeiture	1181	0	0	1181
+2774	Southeast Minnesota Violent Crime Enforcement Team	Controlled substance violations	Administrative	0	1	Plea Agreement	0	Administrative Forfeiture	1590	0	0	1590

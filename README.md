@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### The paternity test clears him. Texas can still collect the old bill.
+
+![Texas Family Code, section 161.005: the old debt stays enforceable until satisfied, and the other man may not be made to pay for the time before](figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_california_default_orders_2025/CARD.png)
+
+In Texas a paternity test can end a misled man's fatherhood, but the child support he already owed stays "enforceable until satisfied"; in California 24,532 of the 50,233 child support cases that got an order in fiscal 2025 got it by default (48.8%). What speaks against a big reading: the rules differ from State to State, Ohio and since July 2026 Kansas let more men out, a default order doesn't show that the man isn't the father, and none of the sources counts how many men pay for a child that isn't theirs.
+
+Folder: [figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_california_default_orders_2025/](figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_california_default_orders_2025/) · [LIMITS](figures/a_paternity_test_can_clear_him_and_the_debt_stays_24532_california_default_orders_2025/LIMITS.md)
+
 #### 57% of American children live in a home on aid, 13% are poor (2025)
 
 ![Share of children in a home with aid, 37% in 1998 and 57% in 2025, and in poverty, 19% and 13%](figures/57_percent_of_children_in_homes_with_aid_13_percent_poor_2025_and_lunches_since_1969/CARD.png)
@@ -1533,6 +1541,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### In America you can be innocent and still get the bill
+
+![The passage of Minnesota's law, with the words "an innocent owner" and "until the innocent owner pays" marked in yellow](figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_of_445_cash_forfeitures/CARD.png)
+
+In Minnesota a court can rule somebody the innocent owner of a car seized in a drug case, and the car can still be held until that owner pays for towing and storage; of 445 cash forfeitures finished there in 2025 and to be shared out, 163 show no conviction on the record. What speaks against a big reading: no conviction on the record isn't proof of innocence, one can come later, 152 of the 163 weren't contested, and the other rules on the page come from different places and don't show how many people paid.
+
+Folder: [figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_of_445_cash_forfeitures/](figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_of_445_cash_forfeitures/) · [LIMITS](figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_of_445_cash_forfeitures/LIMITS.md)
 
 #### No arrest for 46 of 100 people killed in 2025, and how the FBI clears a crime
 

@@ -1,0 +1,73 @@
+group	agency	cases_with_orders_established_line_17	by_default_line_48	printed_percent	by_default_presumed_income_line_49	printed_percent_of_defaults
+statewide	STATEWIDE	50233	24532	48.8	4364	17.8
+Very large	Los Angeles	11843	7708	65.1	1528	19.8
+Very large	San Bernardino	4507	2226	49.4	347	15.6
+Very large	Riverside	3314	1365	41.2	214	15.7
+Very large	Sacramento	2401	680	28.3	102	15.0
+Very large	San Diego	2868	1114	38.8	338	30.3
+Very large	Orange	2303	1018	44.2	137	13.5
+total of group: Very large	Total	27236	14111	51.8	2666	18.9
+Large	Fresno	2798	2027	72.4	435	21.5
+Large	Kern	2409	1223	50.8	294	24.0
+Large	San Joaquin	1848	600	32.5	110	18.3
+Large	Alameda	1325	718	54.2	161	22.4
+Large	Santa Clara	1074	331	30.8	55	16.6
+Large	Contra Costa	1162	438	37.7	127	29.0
+Large	Stanislaus	806	403	50.0	78	19.4
+Large	Tulare	1600	1175	73.4	0	0.0
+Large	Ventura	682	271	39.7	4	1.5
+total of group: Large	Total	13704	7186	52.4	1264	17.6
+Medium	Merced/Mariposa	851	270	31.7	16	5.9
+Medium	Solano	669	231	34.5	41	17.7
+Medium	Monterey	736	316	42.9	101	32.0
+Medium	Santa Barbara	594	129	21.7	11	8.5
+Medium	Colusa/Sutter/Yolo	402	180	44.8	2	1.1
+Medium	Sonoma	524	187	35.7	26	13.9
+Medium	Imperial	470	244	51.9	11	4.5
+Medium	San Francisco	401	76	19.0	1	1.3
+Medium	Shasta	335	134	40.0	1	0.7
+Medium	Butte	328	142	43.3	45	31.7
+Medium	Kings	363	97	26.7	0	0.0
+Medium	San Mateo	374	142	38.0	23	16.2
+Medium	Santa Cruz/San Benito	269	104	38.7	19	18.3
+Medium	Placer	224	45	20.1	7	15.6
+total of group: Medium	Total	6540	2297	35.1	304	13.2
+Small	Madera	494	123	24.9	29	23.6
+Small	Humboldt/Trinity	198	87	43.9	0	0.0
+Small	El Dorado	185	33	17.8	5	15.2
+Small	Ama/Alp/Cala/Tuol	152	65	42.8	12	18.5
+Small	San Luis Obispo	196	107	54.6	25	23.4
+Small	Marin	150	37	24.7	2	5.4
+Small	Yuba	262	82	31.3	3	3.7
+Small	Tehama	165	53	32.1	10	18.9
+Small	Mendocino	143	72	50.3	10	13.9
+Small	Napa	126	50	39.7	0	0.0
+total of group: Small	Total	2071	709	34.2	96	13.5
+Very small	Siskiyou/Modoc	109	18	16.5	0	0.0
+Very small	Sierra/Nevada	140	47	33.6	12	25.5
+Very small	Lake	180	50	27.8	8	16.0
+Very small	Del Norte	67	38	56.7	0	0.0
+Very small	Glenn	70	17	24.3	1	5.9
+Very small	Lassen	42	27	64.3	10	37.0
+Very small	Inyo/Mono	36	14	38.9	2	14.3
+Very small	Plumas	38	18	47.4	1	5.6
+total of group: Very small	Total	682	229	33.6	34	14.8
+part of a joint agency, counted above	Alpine	0	0	*	0	*
+part of a joint agency, counted above	Amador	39	13	33.3	2	15.4
+part of a joint agency, counted above	Calaveras	43	19	44.2	4	21.1
+part of a joint agency, counted above	Colusa	30	10	33.3	0	0.0
+part of a joint agency, counted above	Humboldt	179	84	46.9	0	0.0
+part of a joint agency, counted above	Inyo	30	12	40.0	2	16.7
+part of a joint agency, counted above	Mariposa	36	10	27.8	0	0.0
+part of a joint agency, counted above	Merced	815	260	31.9	16	6.2
+part of a joint agency, counted above	Modoc	11	2	18.2	0	0.0
+part of a joint agency, counted above	Mono	6	2	33.3	0	0.0
+part of a joint agency, counted above	Nevada	138	46	33.3	12	26.1
+part of a joint agency, counted above	San Benito	85	37	43.5	3	8.1
+part of a joint agency, counted above	Santa Cruz	184	67	36.4	16	23.9
+part of a joint agency, counted above	Sierra	2	1	50.0	0	0.0
+part of a joint agency, counted above	Siskiyou	98	16	16.3	0	0.0
+part of a joint agency, counted above	Sutter	173	83	48.0	2	2.4
+part of a joint agency, counted above	Trinity	19	3	15.8	0	0.0
+part of a joint agency, counted above	Tuolumne	70	33	47.1	6	18.2
+part of a joint agency, counted above	Yolo	199	87	43.7	0	0.0
