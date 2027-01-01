@@ -1,0 +1,35 @@
+key	value	where	words
+insurance_line_percent	400	26 U.S.C. 36B(c)(1)(A)	does not exceed 400 percent of an amount equal to the poverty line for a family of the size involved
+poverty_line_one	15960	HHS Poverty Guidelines for 2026, 48 States and D.C., one person; used for insurance in 2027	1 | $15,960
+poverty_line_two	21640	the same, two persons	2 | $21,640
+insurance_share_percent	10.22	IRS, Rev. Proc. 2026-26, section 3.01, income of 300 to 400 percent of the poverty line	At least 300% but not more than 400%
+standard_deduction_single	16600	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.15	Unmarried Individuals
+standard_deduction_married	33200	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.15, joint return	Married Individuals Filing Joint Returns
+bracket10_single	12800	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 3, end of the 10 percent bracket	Not over $12,800
+bracket12_single	52025	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 3, end of the 12 percent bracket	$1,280.00 plus 12% of
+bracket22_single	109125	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 3, end of the 22 percent bracket	$5,987.00 plus 22% of
+bracket10_married	25600	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 1, end of the 10 percent bracket	Not over $25,600
+bracket12_married	104050	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 1, end of the 12 percent bracket	$2,560.00 plus 12% of
+bracket22_married	218250	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.01, table 1, end of the 22 percent bracket	$11,974.00 plus 22% of
+child_credit	2300	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.05(1), for each child under 17	maximum amount of the credit allowed under § 24(a) is $2,300
+child_credit_paid_out	1800	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.05(2), the most that is paid out for each child if no tax is owed	$1,800
+child_credit_percent	15	26 U.S.C. 24(d)(1)(B)(i)	15 percent of so much of the taxpayer’s earned income
+child_credit_from	2500	26 U.S.C. 24(h)(6)	substituting “$2,500” for “$3,000”
+eitc_two_children	7552	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.06(1), two children, largest credit	$7,552
+eitc_three_children	8496	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.06(1), three or more children, largest credit	$8,496
+eitc_earnings	18880	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.06(1), pay that brings the largest credit	$18,880
+eitc_shrinks_single	24660	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.06(1), all other filing statuses	$24,660
+eitc_shrinks_married	32170	IRS, Rev. Proc. 2026-35, for tax year 2027, section 3.06(1), married filing jointly	$32,170
+eitc_shrinks_percent	21.06	26 U.S.C. 32(b)(1), two children and three or more	40 21.06
+ssi_month_one	1029	Social Security Administration, 91 FR 67380, October 26, 2026	$1,029 for an eligible individual
+ssi_month_couple	1544	the same	$1,544
+ssi_savings_one	2000	42 U.S.C. 1382(a)(3)(B)	to $2,000 on January 1, 1989
+ssi_savings_couple	3000	42 U.S.C. 1382(a)(3)(A)	to $3,000 on January 1, 1989
+widow_month	1760.53	Veterans Affairs, Current DIC rates for spouses and dependents, effective December 1, 2026	Your monthly payment rate is: $1,760.53
+widow_age	55	38 U.S.C. 103(d)(2)(B)	the remarriage after age 55 of the surviving spouse of a veteran shall not bar the furnishing of benefits under chapter 13
+benefit_tax_line_one	25000	26 U.S.C. 86(c)(1)(A)	except as otherwise provided in this paragraph, $25,000
+benefit_tax_line_couple	32000	26 U.S.C. 86(c)(1)(B)	$32,000 in the case of a joint return
+stock_loss	3000	26 U.S.C. 1211(b)(1), one person and a couple alike	$3,000 ($1,500 in the case of a married individual filing a separate return)
+state_tax_2026	40400	26 U.S.C. 164(b)(7)(A)(ii), one person and a couple alike	calendar year 2026, $40,400
+state_tax_growth_percent	101	26 U.S.C. 164(b)(7)(A)(iii)	101 percent of the dollar amount in effect under this subparagraph
+leave_weeks	12	29 U.S.C. 2612(a)(1) and (f)(1); 29 CFR 825.120(a)(3)	may be limited to a combined total of 12 weeks of leave

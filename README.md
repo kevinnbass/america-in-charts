@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Live together: $28,339 in help. Get married: $0.
+
+![Two bars, federal help with health insurance a year: living together $28,339, married $0](figures/the_price_of_a_wedding_28339_dollars_for_two_people_of_60_in_2027/CARD.png)
+
+Two people, both 60, who live together and earn $50,000 each can get $28,339 in federal help with health insurance in 2027 (middle one of 1,984 counties) and nothing once they marry; a wedding also costs a soldier's widow under 55 her check of $21,126 a year, two parents with low pay $9,567 in tax refunds and two people on SSI $6,168, and in 2023 it ended 1,807 Social Security checks of disabled adults. What speaks against a big reading: these are picked examples and not averages, younger couples lose much less on insurance, two equal salaries without children pay the same income tax either way, and a wedding saves $5,386 of income tax on one salary of $100,000.
+
+Folder: [figures/the_price_of_a_wedding_28339_dollars_for_two_people_of_60_in_2027/](figures/the_price_of_a_wedding_28339_dollars_for_two_people_of_60_in_2027/) · [LIMITS](figures/the_price_of_a_wedding_28339_dollars_for_two_people_of_60_in_2027/LIMITS.md)
+
 #### A court ruled that a son owed $92,943 for his mother's nursing home
 
 ![The sum of the judgment, $92,943, and the passage of the Pennsylvania law: a child has the responsibility to care for and maintain or financially assist an indigent person](figures/court_ruled_a_son_owed_92943_dollars_for_his_mothers_nursing_home_13_states_have_such_laws/CARD.png)
@@ -2027,6 +2035,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Federal rules let "nondairy" food contain a milk ingredient, and seven more label words
+
+![The FDA's own example of a nondairy creamer with sodium caseinate, a milk derivative, and four more label words with what the rules let them mean](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/CARD.png)
+
+A Minute Maid juice with "Pomegranate Blueberry" on the front was 99.4% apple and grape by the Supreme Court's decision of 2014, and FDA rules in the edition of 2026 let seven more label words mean something a shopper wouldn't guess, from a "nondairy" creamer with a milk derivative to ice cream whose color needn't be named. What speaks against a big reading: these are rules and not a count of products, the small print often has to explain the word, a jury sided with Coca-Cola in 2016, and "Product of USA" on meat was tightened from January 1, 2026.
+
+Folder: [figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/) · [LIMITS](figures/pomegranate_blueberry_juice_99_4_percent_apple_and_grape_and_7_more_label_words/LIMITS.md)
 
 #### Ground chicken can pass USDA's Salmonella standard with 25% of samples positive
 

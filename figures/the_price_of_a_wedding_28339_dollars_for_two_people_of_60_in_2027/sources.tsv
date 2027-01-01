@@ -1,0 +1,32 @@
+file_here	address	opened	sha256_of_the_official_file	what
+second_cheapest_silver_plan_2027.tsv	https://data.healthcare.gov/datafile/py2027/individual_market_medical.zip	2027-01-01	eca2a73b127b226deee5bd62fa251929ac6f58deddb731e28ffb217da5e1da78	HealthCare.gov, QHP Landscape PY2027 Individual Medical, workbook of December 16, 2026
+rules.tsv	https://www.irs.gov/pub/irs-drop/rp-26-35.pdf	2027-01-01	87b383c6ce6e616fd006a61f5eed46fe67099b9c23fb1e1c42ff5359474513b8	IRS, Rev. Proc. 2026-35, amounts for tax year 2027
+rules.tsv	https://www.irs.gov/pub/irs-drop/rp-26-26.pdf	2027-01-01	b3ce6c8c10450371df5c07921de4c32c8e8ceff79fa57a42e6362c09e727ed60	IRS, Rev. Proc. 2026-26, share of income for the health insurance credit in 2027
+rules.tsv	https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines	2027-01-01	aa844e60b8bc3b0dd1af114acb7ba013a6c03d64709aa8a5fb3e018a6df08eb7	HHS, poverty guidelines for 2026
+rules.tsv	https://www.govinfo.gov/content/pkg/FR-2026-10-26/pdf/2026-21796.pdf	2027-01-01	700ede41c38274b5a270fa3ef05d64ae93a60c9f5b7a0e20a04f2c444e40a20c	Social Security Administration, amounts for 2027, 91 FR 67380
+rules.tsv	https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/	2027-01-01	5bdbeea4150422ce962fa6425169eb98faf70090c7c9fd3a61277a8be8db5c98	Veterans Affairs, rates from December 1, 2026
+passages.tsv	https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/	2027-01-01	1cef1870c196e52695838bf2e6275790c7aebf062b5be3fd98ac0d7716fd777c	Veterans Affairs, who can get the payment, with the ages for a new marriage
+passages.tsv	https://www.healthcare.gov/income-and-household-information/household-size/	2027-01-01	37e0a913b4533a40d7396cb33e5b0473a6c8e94631eb40f92e3fe60c33c6a228	HealthCare.gov, who counts in a household
+rules.tsv	https://uscode.house.gov/us/usc/t26/s24/	2027-01-01	22d65c4ac52d297ca0e3a9dacdb8b1fe52b0d83d21f44b6f4f4a01fbfb44732b	U.S. Code, title 26, section 24, child tax credit
+rules.tsv	https://uscode.house.gov/us/usc/t26/s32/	2027-01-01	cfbe15abf43fb02da59ef7f80f34ab22f478298c854b7c9ffae37a2095761aba	U.S. Code, title 26, section 32, earned income tax credit
+passages.tsv	https://uscode.house.gov/us/usc/t26/s36B/	2027-01-01	ce2aec9461c6d270705c3f7662ae69d65bbc240a286c9306b0f24eee99546f68	U.S. Code, title 26, section 36B, health insurance credit
+passages.tsv	https://uscode.house.gov/us/usc/t26/s63/	2027-01-01	0ce4dfd3aaca7b61d5c78e5fb70ebe91c1daa06178d5b20470efee4703e70c62	U.S. Code, title 26, section 63, standard deduction
+rules.tsv	https://uscode.house.gov/us/usc/t26/s86/	2027-01-01	bc77096fa5189bd62f21c5788b6951312db4b271dc439b9b6ecdc0046282f8e9	U.S. Code, title 26, section 86, tax on Social Security
+rules.tsv	https://uscode.house.gov/us/usc/t26/s164/	2027-01-01	6d2b39f7f2c54ff1ab5c1b3ca8de7e45a21c3172a2bb8ad269f00e9073a633b4	U.S. Code, title 26, section 164, state and local taxes
+rules.tsv	https://uscode.house.gov/us/usc/t26/s1211/	2027-01-01	32e97245a43aff31656ecf6254e923141ae7977e16adb21f05615d6b3616168f	U.S. Code, title 26, section 1211, losses on stocks
+rules.tsv	https://uscode.house.gov/us/usc/t29/s2612/	2027-01-01	a018dd3c2e7ec46852ec47600bff2be0abf2122ec74132dea22f5bcde1c4ada1	U.S. Code, title 29, section 2612, family leave
+passages.tsv	https://uscode.house.gov/us/usc/t38/s103/	2027-01-01	bee326a6014851eb436c4c5b0f8a3768cf7a662c119e48c501810162f73e2870	U.S. Code, title 38, section 103, marriages, veterans
+passages.tsv	https://uscode.house.gov/us/usc/t42/s402/	2027-01-01	81f8a476793e1dd26adfb72c348a1c93d1338bce7d2e45f96189b7c84c8a2e67	U.S. Code, title 42, section 402, Social Security benefits
+rules.tsv	https://uscode.house.gov/us/usc/t42/s1382/	2027-01-01	7a4e09114c41e6bfc6a881c31a3c741baf1a0dbade29af3b52f93df357c7d44c	U.S. Code, title 42, section 1382, SSI, amounts and savings
+passages.tsv	https://uscode.house.gov/us/usc/t42/s1382c/	2027-01-01	ddc5ef71bf21ca1c9f3319be99043faaf4beef4c265328cc90a90209772edbe5	U.S. Code, title 42, section 1382c, SSI, husband and wife
+	https://uscode.house.gov/classification/tbl119cd_2nd.html	2027-01-01	b19ff08681eaee58cf0ec77f47eaa2dc43b0a8446ff07dcee1114535e8baf36c	House of Representatives, sections changed in 2026 through Public Law 119-164
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol2/pdf/CFR-2025-title20-vol2-sec404-351.pdf	2027-01-01	beadf0409e4595b791d1c535f47dfe53571165f521f24a0d33e22409afadb323	20 CFR 404.351
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol2/pdf/CFR-2025-title20-vol2-sec404-352.pdf	2027-01-01	f597d136395e61cf02c847b099bd841f9702fdacf96d4e81656ad681612ab87d	20 CFR 404.352
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol2/pdf/CFR-2025-title20-vol2-sec416-1806.pdf	2027-01-01	18af25e2f86bac2ad07ba6dec133e800a377e077e583bd617fea5205a03a68e2	20 CFR 416.1806
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title20-vol2/pdf/CFR-2025-title20-vol2-sec416-1826.pdf	2027-01-01	b2575f0a77603c3330a7a5392ea3f732c18e27832b6af4ba6e59fa55d0917043	20 CFR 416.1826
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol1/pdf/CFR-2025-title26-vol1-sec1-36B-2.pdf	2027-01-01	8396d4223893ef5d3a6a2ceaa5a7e0d647b7f4bbd64c7dbac1de5612a56288ba	26 CFR 1.36B-2
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-120.pdf	2027-01-01	b634a07006bf0eca3e5f177bc4a607c363bee9dc14ec493c87e0cd0bd5f55ecb	29 CFR 825.120
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol1/pdf/CFR-2025-title38-vol1-sec3-50.pdf	2027-01-01	601a996c470e526ee30c7e395ca3f796d697d9eea10b2630d796a4cddc0d31ce	38 CFR 3.50
+passages.tsv	https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-04-353R/pdf/GAOREPORTS-GAO-04-353R.pdf	2027-01-01	bc78e77ee92c4415ceeac8bd690b3b3a704ef0cadaa8ef6a5fb9bcf6ec8dd1ea	Government Accountability Office, GAO-04-353R, January 23, 2004
+checks_ended_2023.tsv	https://www.ssa.gov/policy/docs/statcomps/supplement/2024/supplement24.xlsx	2026-08-11	not kept, rows from a database copy of the workbook	Social Security Administration, Annual Statistical Supplement, 2024, tables 6.F2 and 6.F3
+checks_paid_december_2023.tsv	https://www.ssa.gov/policy/docs/statcomps/supplement/2024/supplement24.xlsx	2026-08-11	not kept, rows from a database copy of the workbook	Social Security Administration, Annual Statistical Supplement, 2024, tables 5.A1 and 5.A1.4

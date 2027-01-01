@@ -1,0 +1,14 @@
+# What this can't carry
+- **Rules, not products.** Apart from the one juice, nothing here says what a particular brand does, or how many do it.
+- **The juice is history.** The shares are those the Supreme Court printed in 2014. The Court ruled that the lawsuit could go on, not that the label misled. A jury sided with Coca-Cola in 2016.
+- **Nondairy.** The rule speaks of food labeled "nondairy" that contains a caseinate. Some nondairy creamers have none. It says nothing about "dairy-free", "vegan" or "lactose-free".
+- **Fresh.** The word is bound by the rule only where it suggests that food is raw and unprocessed. Above 1 kilogray the food may no longer be called fresh in that sense. Both the logo and one of two statements are required on a retail package. An irradiated ingredient inside another food needs no such note. Nothing here says that irradiated food is harmful.
+- **Ice cream.** 4.5 pounds is the least that a gallon may weigh, not what a usual gallon weighs. The rule gives no reason for the difference to milk. Milk is the average of whole plain milk in 2021, the last year of that table.
+- **Color.** The exception covers butter, cheese and ice cream. A dye whose safety rule demands its name must be named.
+- **Wheat flour.** The rule says how far the bran is removed by a limit on ash. Enriched, bleached and bromated flour have rules of their own.
+- **Natural flavor.** Protein hydrolysates, salt and MSG must be named. The major allergens must be named by law.
+- **Proprietary blend.** Vitamins, minerals and other nutrients with a daily value keep their own amounts, in a blend, too. The exception is for the other ingredients, such as herbs.
+- **Product of USA.** The old meaning was a policy for meat, poultry and egg products. The survey was done for the department; more than half of those asked thought that the animal was at least raised and slaughtered in the United States. 21% weren't sure.
+- **The farm bill of December 2026** has a section on country-of-origin labels for beef in stores. That is another label than the voluntary "Product of USA", and it isn't counted here.
+- **Edition.** The FDA's rules are those of April 1, 2026. Later amendments in the Federal Register to December 31, 2026: on October 13 the flour rule got new references to test methods, and its first sentence stayed the same; on December 22 the FDA revoked the standards for goat's milk ice cream and mellorine, and the one for ice cream stayed.
+- **Years.** The rule on juice names, the rule on "fresh" and the one on blends carry their first dates in the official notes: January 6, 1993 for the first two, September 23, 1997 for the third. The passages on nondairy creamer and on ice cream are in the edition of 1997, too.
