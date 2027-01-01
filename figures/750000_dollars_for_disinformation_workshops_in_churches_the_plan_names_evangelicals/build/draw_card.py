@@ -90,7 +90,7 @@ def draw():
     t(L, y+176, f"{dollars(texas, 'dollars awarded')} for the county around Fort Worth. STAR is the program, for leaders of several faiths, veterans and others. TVTP is terrorism prevention.", 56, 600, SEC, width=RR-L)
     y = crop('influencers.png', y+206)+40
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, col in (('This is a plan. No document I have shows that the workshops took place. They were to be voluntary, and a pastor there had told the group of the interest.', SEC),
+    for s, col in (('This is a plan. No document here says that the workshops took place. They were to be voluntary, and a pastor there had told the group of the interest.', SEC),
                    ('The plan says that extremists in the region are on “both ends of the political spectrum”. Evangelicals are named once in it, and no other kind of Christian is.', SEC),
                    ('Sources: the applications of 2022 (pages 11, 13, 14) and 2021 (page 9), released with parts withheld; USAspending. The marks are mine.', MUTE)):
         y += 72

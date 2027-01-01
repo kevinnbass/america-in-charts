@@ -1,7 +1,7 @@
 document	address	file	day	sha256
 Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	3e2693eeb2d016c5697e77ef5767851913b4f85990a767b77570b5302c81ba9a
 Table, what was counted	tables/numbers.tsv	numbers.tsv	2026-12-30	ab2da83cede2a2d00da72bb09825343f6cd9faa290f743aa1b95ec8fc16ce5d1
-Table, social media by survey	tables/social_media_by_survey.tsv	social_media_by_survey.tsv	2026-12-30	e48be99fb2d7a12cceb4a38dd5940dd560e408616fe36f8503a7d3815129b1f9
+Table, social media by survey	tables/social_media_by_survey.tsv	social_media_by_survey.tsv	2026-12-30	53d90d7d958b1235ccd531a00d27afa33bd540a002b6f051696d93221cef0235
 Table, basic income	tables/basic_income.tsv	basic_income.tsv	2026-12-30	d9a818de6fc456ecfcbe4d9d77d4cb0d8ff28a59ea0ec1d041f89a7f73dd2f19
 The study	https://arxiv.org/pdf/2611.36730	arxiv_2611.36730.pdf	2026-12-30	010d7d5008d2036b4a2143015f61a597af9c9c2271b01994cf0ea982c7aac618
 Good Ventures, Our Story	https://goodventures.org/our-story/	goodventures_our_story.html	2026-12-30	3137fd6f55e8f0050c0f96b0fb35901b376f67fa5663279c15d2d34cda0f0726

@@ -1,12 +1,12 @@
 # A PAC that backs Democrats funded the fight against Idaho's conservatives
 
-![A group called Defend and Protect Idaho says on its home page that it is dedicated to combating political extremism in Idaho. Its largest donation: $350,000 from Way Back PAC in Wyoming. Below, 13 bars: the group spent $482,554 against 13 Republicans, from $97,875 against Dan Foreman to $2,974 against Karey Hanks. Seven lost. Then the PAC's checks to candidates for Congress: 15 Democrats, 4 independents, no Republican. Its biggest giver: Western Futures Fund, $2,200,000. That fund got $2,750,000 in 2024 from the Sixteen Thirty Fund. At the foot: groups from other states spent money for the conservatives, too, and 45% of the group's money came from Idaho.](CARD.png)
+![A group called Defend and Protect Idaho says on its home page that it is dedicated to combating political extremism in Idaho. Its biggest donor: $350,000 from Way Back PAC in Wyoming. Below, 13 bars: the group spent $482,554 against 13 Republicans, from $97,875 against Dan Foreman to $2,974 against Karey Hanks. Seven lost. Then the PAC's checks to candidates for Congress: 15 Democrats, 5 independents, no Republican. Its biggest giver: Western Futures Fund, $2,700,000. That fund got $2,750,000 in 2024 from the Sixteen Thirty Fund. At the foot: groups from other states spent money for the conservatives, too, and 45% of the group's money came from Idaho.](CARD.png)
 
-Way Back PAC gives to Democrats who run for Congress. In 2026 it gave $350,000 to Defend and Protect Idaho, the largest donation that the group got. The group spent $482,554 against 13 candidates in the Republican primary for Idaho's legislature. Seven of them lost.
+Way Back PAC gives to Democrats who run for Congress. In May 2026 it gave $350,000 to Defend and Protect Idaho. That made it the group's biggest donor. The group spent $482,554 against 13 candidates in the Republican primary for Idaho's legislature. Seven of them lost.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-## The group and its largest donation
+## The group and its biggest donor
 
 [Its home page](https://www.defendandprotectidaho.com/) says:
 
@@ -15,6 +15,8 @@ Way Back PAC gives to Democrats who run for Congress. In 2026 it gave $350,000 t
 [Idaho Education News](https://www.idahoednews.org/ballot-beat/group-opposing-political-extremism-doubles-idaho-election-spending/), May 18, 2026, the day before the primary:
 
 > The PAC's largest donation comes from Way Back PAC, a federal hybrid PAC based in Wyoming, which chipped in $350,000 this year.
+
+By the PAC's [own report](https://docquery.fec.gov/dcdev/posted/1982527.fec) the $350,000 came in three payments: $100,000 on May 5, $150,000 on May 7 and $100,000 on May 15.
 
 A hybrid PAC has one account for gifts to candidates and one for spending without a limit. [After the primary](https://www.idahoednews.org/elections-category/pac-spending-winners-and-losers-from-the-may-primary/) the newspaper listed nine organizations "in order from most spending to least". Defend and Protect Idaho stands first, with $751,017.
 
@@ -44,7 +46,7 @@ The dollars are from the newspaper's list of May 18. The votes are from [the sta
 
 ## Who else gets checks from Way Back PAC
 
-[Its reports to the Federal Election Commission](https://www.fec.gov/data/committee/C00824342/?cycle=2026) for 2025 and 2026, in the commission's file of December 27, 2026, show gifts to 19 candidates for Congress: 15 Democrats, 4 independents, no Republican. Together that is $140,500. One of the independents, Todd Achilles, ran for the Senate in Idaho. Noah Taylor's campaign got $10,000 and gave $5,000 back in September 2026.
+[Its reports to the Federal Election Commission](https://www.fec.gov/data/committee/C00824342/?cycle=2026) for 2025 and 2026, through November 23, 2026, show gifts to 20 candidates for Congress: 15 Democrats, 5 independents, no Republican. Together that is $150,500. Two of the gifts aren't in the commission's file of December 27, 2026: Brian Bengs got $5,000 on [September 14](https://docquery.fec.gov/dcdev/posted/2020959.fec), and Don Coover got a second $5,000 on [October 30](https://docquery.fec.gov/dcdev/posted/2053042.fec). One of the independents, Todd Achilles, ran for the Senate in Idaho. Noah Taylor's campaign got $10,000 and gave $5,000 back in September 2026.
 
 | Candidate | Party | Office | Dollars |
 | --- | --- | --- | ---: |
@@ -53,7 +55,7 @@ The dollars are from the newspaper's list of May 18. The votes are from [the sta
 | Sarah Trone Garriott | Democrat | House, Iowa | $10,000 |
 | Lindsay James | Democrat | House, Iowa | $5,000 |
 | Joshua Turek | Democrat | Senate, Iowa | $5,000 |
-| Don Coover | Democrat | House, Kansas | $5,000 |
+| Don Coover | Democrat | House, Kansas | $10,000 |
 | Sharice Davids | Democrat | House, Kansas | $10,000 |
 | Adam Hamilton | Democrat | Senate, Kansas | $10,000 |
 | Noah Taylor | Democrat | Senate, Kansas | $5,000 |
@@ -66,13 +68,14 @@ The dollars are from the newspaper's list of May 18. The votes are from [the sta
 | Todd Achilles | independent | Senate, Idaho | $5,000 |
 | Bill Hill | independent | House, Alaska | $10,000 |
 | Seth Bodnar | independent | Senate, Montana | $10,000 |
+| Brian Bengs | independent | Senate, South Dakota | $5,000 |
 | Dan Osborn | independent | Senate, Nebraska | $10,000 |
 
-[The 19 as a table](tables/who_the_pac_gave_to.tsv)
+[The 20 as a table](tables/who_the_pac_gave_to.tsv)
 
 ## Who pays Way Back PAC
 
-Its largest giver in the same two years is Western Futures Fund, a nonprofit in Sheridan, Wyoming, with four gifts of $2,200,000 together. The next largest gave $1,200,000.
+Its largest giver in the same two years is Western Futures Fund, a nonprofit in Sheridan, Wyoming, with five gifts of $2,700,000 together. The next largest gave $1,200,000.
 
 | Day | Dollars | Kind | Before the primary |
 | --- | ---: | --- | --- |
@@ -80,8 +83,9 @@ Its largest giver in the same two years is Western Futures Fund, a nonprofit in 
 | 2026-01-13 | $1,000,000 | money | yes |
 | 2026-05-22 | $75,000 | in kind, for a candidate for governor of Nebraska | no |
 | 2026-07-16 | $1,000,000 | money | no |
+| 2026-10-02 | $500,000 | money | no |
 
-[The four gifts as a table](tables/western_futures_to_the_pac.tsv)
+[The five gifts as a table](tables/western_futures_to_the_pac.tsv)
 
 Two givers with well-known names stand in the same file:
 
@@ -105,12 +109,12 @@ In the public copy of the fund's tax return the donors are marked "RESTRICTED". 
 
 1. **Out-of-state money was on the other side, too.** Make Liberty Win, based in Virginia, spent $511,040. The Citizens Alliance of Idaho spent $506,757, and "nearly all" of its funding "comes from outside of Idaho". Both backed conservatives.
 2. **Nearly half of the group's money is from Idaho.** The state's website showed 45% on May 18, 2026. In June the newspaper called it "a near-even mix of in- and out-of-state donations".
-3. **No document shows that one gift paid for the next.** Each gift stands alone, with its own year and its own document. $1,000,000 of the $2,200,000 from Western Futures Fund came on July 16, 2026, two months after the primary, and $75,000 was in kind for a candidate in Nebraska.
+3. **No document shows that one gift paid for the next.** Each gift stands alone, with its own year and its own document. $1,500,000 of the $2,700,000 from Western Futures Fund came in July and October 2026, after the primary, and $75,000 was in kind for a candidate in Nebraska.
 4. **The three biggest targets won.** The group spent $324,952 against the six who won and $157,602 against the seven who lost.
 5. **Idaho Republicans fought some of the same people.** Idaho Liberty PAC is funded almost entirely by a PAC that supports Gov. Brad Little, and it backed challengers of several of them.
 6. **The group is from Idaho, and it backed Republicans.** A retired sheriff of Ada County is its chairman. The newspaper calls those it supported "typically more mainstream or moderate Republicans".
 7. **"Conservatives" is our word.** The newspaper calls the 13 "mostly incumbents focused on culture war issues". The group says "political extremism".
-8. **Way Back PAC doesn't call itself a PAC for Democrats.** [Its home page](https://waybackpac.com/) says that it works to elect leaders who "Work on issues facing their communities instead of national party priorities". "Backs Democrats" rests on its gifts to candidates for Congress, and four of the 19 are independents.
+8. **Way Back PAC doesn't call itself a PAC for Democrats.** [Its home page](https://waybackpac.com/) says that it works to elect leaders who "Work on issues facing their communities instead of national party priorities". "Backs Democrats" rests on its gifts to candidates for Congress, and five of the 20 are independents.
 9. **The federal file names no parents.** That the giver Rory John Gates is Bill Gates's son rests on the full name, the work as an analyst for Congress and Washington as the place.
 10. **The newspaper gives two counts.** Its list of May 18 has 13 names, and they add up to $482,554. Its article of June 16 gives the same sum and says 14 candidates. This page uses the list.
 

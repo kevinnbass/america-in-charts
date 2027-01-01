@@ -8,6 +8,6 @@
 
 **That Rory Gates chose what HMP or Lone Star Rising PAC spent money on.** Both have other givers, and the sums of spending are for the whole PAC.
 
-**His full total for the year.** In the file of December 20, 2026 the gifts to the large PACs run to September 30 and ActBlue's reports to the middle of October. Later gifts would come on top.
+**His full total for the year.** The count ends on October 14, 2026. Two later reports, [2058201](https://docquery.fec.gov/dcdev/posted/2058201.fec) of ActBlue and [2054773](https://docquery.fec.gov/dcdev/posted/2054773.fec) of Wheel Dog PAC, have 48 more gifts from him, $288,000, from October 15 to November 23.
 
 **Certified results.** The results are from Wikipedia's tables of December 30, 2026.

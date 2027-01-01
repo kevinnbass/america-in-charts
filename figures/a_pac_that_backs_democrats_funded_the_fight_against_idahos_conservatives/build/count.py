@@ -59,14 +59,23 @@ def papers(folder, Q, R, G, F, C):
     for line in (folder/'fec_waybackpac_all_gifts_to_candidates_2026.txt').read_text().splitlines()[1:]:
         c = [x.strip() for x in line.split(' | ')]
         got.setdefault((c[0], c[2]), []).append(int(c[8]))
+    for n in ('2020959', '2053042'):  # the two gifts that stand in the PAC's reports and not in the commission's file
+        for c in (x.split('\x1c') for x in (folder/(n+'.fec')).read_text(encoding='latin-1').split('\n') if 'D-42299-B' in x or 'D-49125-B' in x):
+            i = next(k for k in c if re.fullmatch(r'[HS]\d\w\w\d{5}', k))
+            got.setdefault((i, {'S6SD01117': 'IND', 'H6KS02276': 'DEM'}[i]), []).append(int(float(next(k for k in c if re.fullmatch(r'\d+\.\d\d', k)))))
+    late = [[k for k in x.split('\x1c') if k] for x in (folder/'2034223.fec').read_text(encoding='latin-1').split('\n') if 'R-1573182-A' in x]
+    need(len(late) == 1 and 'Western Futures Fund' in late[0] and '500000.00' in late[0] and '20261002' in late[0], 'the gift of October 2')
+    three = [x for x in (folder/'1982527.fec').read_text(encoding='latin-1').split('\n') if x.startswith('SB29') and 'Defend and Protect Idaho' in x]
+    need(sum(int(float(re.search(r'\x1c(\d+\.\d\d)\x1c', x)[1])) for x in three) == 350000 and len(three) == 3, 'the three payments')
     party = {'Democrat': 'DEM', 'independent': 'IND'}
-    need(got.keys() == {(r['number of the candidate at the FEC'], party[r['party']]) for r in G}, 'the 19, counted again')
+    need(got.keys() == {(r['number of the candidate at the FEC'], party[r['party']]) for r in G}, 'the 20, counted again')
     for r in G:
         need(sum(got[r['number of the candidate at the FEC'], party[r['party']]]) == int(r['dollars']), 'gifts to '+r['candidate'])
     w = [x.split(' | ') for x in (folder/'fec_waybackpac_western_futures_2026.txt').read_text().splitlines() if x.startswith('WESTERN FUTURES')]
-    need(sorted(int(x[2]) for x in w) == sorted(int(r['dollars']) for r in F), 'the four gifts')
+    need(sorted([int(x[2]) for x in w]+[500000]) == sorted(int(r['dollars']) for r in F), 'the five gifts')
     v = [int(x.split(' | ')[4]) for x in (folder/'fec_waybackpac_givers_2026.txt').read_text().splitlines()]
-    need([str(x) for x in sorted(v)[::-1][:2]] == [r['number'] for r in C[-2:]], 'the largest givers')
+    v.sort(reverse=True)
+    need([str(v[0]+500000), str(v[1])] == [r['number'] for r in C[-2:]], 'the largest givers')
     print(len(Q), 'quotations found;', len(R), 'candidates with votes,', len(G), 'receivers and', len(F), 'gifts counted again.')
 
 

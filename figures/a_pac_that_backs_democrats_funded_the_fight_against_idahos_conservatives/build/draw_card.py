@@ -1,4 +1,4 @@
-"""Draws CARD.png and three previews: a group in Idaho in its own words, its largest donation, the 13 Republicans it spent money against, and whom its donor pays and is paid by."""
+"""Draws CARD.png and three previews: a group in Idaho in its own words, its biggest donor, the 13 Republicans it spent money against, and whom its donor pays and is paid by."""
 import csv
 import sys
 from functools import lru_cache
@@ -72,7 +72,7 @@ def draw():
     dem, ind = [sum(r['party'] == p for r in G) for p in ('Democrat', 'independent')]
     fund = sum(int(r['dollars']) for r in F)
     late = sum(int(r['dollars']) for r in F if r['before the primary of May 19, 2026'] == 'no' and r['kind'] == 'money')
-    need((total, len(R), lost, dem, ind, len(G), fund, late) == (482554, 13, 7, 15, 4, 19, 2200000, 1000000), 'the numbers')
+    need((total, len(R), lost, dem, ind, len(G), fund, late) == (482554, 13, 7, 15, 5, 20, 2700000, 1500000), 'the numbers')
 
     t(L, 206, 'A PAC that backs Democrats funded', 208, 600, serif=True, width=RR-L)
     t(L, 416, 'the fight against Idaho’s conservatives', 208, 600, RUST, serif=True, width=RR-L)
@@ -89,7 +89,7 @@ def draw():
     d.rectangle((L+3, y+133, x1-3, y1-3), fill='#ffffff')
     im.paste(c, (L+23, y+146))
     x = x1+90
-    t(x, y+94, 'Its largest donation', 72, 780, width=RR-x)
+    t(x, y+94, 'Its biggest donor', 72, 780, width=RR-x)
     said('largest donation comes from Way Back PAC')
     z = said('$350,000')
     t(x, y+390, z, 268, 700, RUST, serif=True, width=RR-x)
@@ -120,7 +120,7 @@ def draw():
     cut = 2300
     t(L, y+98, 'The PAC’s checks to candidates for Congress:', 76, 780)
     t(L, y+186, f'{dem} Democrats, {ind} independents, no Republican', 76, 780)
-    t(L, y+262, 'All 19 in the federal file of December 27, 2026. Democrats in blue. One ran in Idaho.', 52, 500, SEC, width=cut-L-60)
+    t(L, y+262, 'All 20 in its reports to November 23, 2026. Democrats in blue. One ran in Idaho.', 52, 500, SEC, width=cut-L-60)
     cols, yy = (L, L+1095), y+290
     for i, r in enumerate(G):
         x, k = cols[i//10], yy+(i % 10)*64
@@ -153,7 +153,7 @@ def draw():
     t(L, y+82, 'Groups from other states spent money for the conservatives, too, and 45% of this group’s money came from Idaho.', 60, 700, width=RR-L)
     y += 88
     for s, col in (('Make Liberty Win of Virginia spent $511,040. The Citizens Alliance of Idaho, funded almost entirely from outside Idaho, spent $506,757.', SEC),
-                   ('No document shows that one of these gifts paid for the next. $1 million of the $2.2 million came in July, after the primary.', SEC),
+                   ('No document shows that one of these gifts paid for the next. $1.5 million of the $2.7 million came in July and October, after the primary.', SEC),
                    ('“Conservatives” is our word. Idaho Education News calls the 13 “mostly incumbents focused on culture war issues”.', SEC),
                    ('Sources: the group’s home page; Idaho Education News, May 18 and June 16, 2026; State of Idaho, canvass; Federal Election Commission, C00824342; tax return of Sixteen Thirty Fund.', MUTE)):
         y += 64

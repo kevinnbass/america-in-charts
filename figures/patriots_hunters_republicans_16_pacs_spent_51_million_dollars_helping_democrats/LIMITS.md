@@ -14,4 +14,4 @@
 
 **Who will pay what Principled Patriots PAC still owes.**
 
-The files are the FEC's bulk files of December 27 and 31, 2026. The reports for 2026 run to November 23, or two days longer. PACs can still correct their reports.
+The files are the FEC's bulk files of December 27 and 31, 2026. The gifts of the largest givers in 2025 and 2026 are counted from the PACs' own reports, because the bulk file of single gifts lacks most reports of October and November 2026. In three places reports also fill in 2024: two gifts to Evangelicals for America PAC in December, one in kind to Veterans for Responsible Leadership in October, and $108,052 that Principled Veterans Fund gave back in December. The reports for 2026 run to November 23, or two days longer. PACs can still correct their reports.

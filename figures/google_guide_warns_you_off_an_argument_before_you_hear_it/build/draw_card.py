@@ -114,7 +114,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, col in (('The petition is the guide’s example of a false claim, and we don’t say that the petition is right. “Without necessarily debating the facts” is about that one claim.', SEC),
                    ('Elsewhere the guide speaks of '+words('against us: refutation', 'a refutation grounded in specific facts')+' (page 23) and says '+words('against us: openness', 'be transparent about where your information comes from')+' (page 30).', SEC),
-                   ('In a study of 2022, five videos on manipulation tricks ran as ads on YouTube. People got better at spotting such tricks (page 13).', SEC),
+                   ('In a study of 2022, videos on manipulation tricks ran as ads on YouTube. People got better at spotting such tricks (page 13).', SEC),
                    ('Source: University of Cambridge, Jigsaw (Google) and BBC Media Action, “A Practical Guide to Prebunking Misinformation”, 2022. The address is on the page.', MUTE)):
         y += 68
         t(L, y, s, 50, 450, col, width=RR-L)

@@ -8,12 +8,12 @@ Homeland Security awarded $750,000 on September 18, 2022 for "disinformation" wo
 
 ## The money
 
-| Grant | To | Plan for | Awarded on | Awarded | Paid out |
-| --- | --- | --- | --- | ---: | ---: |
-| [EMW-2022-GR-00054](https://www.usaspending.gov/award/ASST_NON_EMW-2022-GR-00054_070) | International Center for Religion & Diplomacy | Portland, Oregon | 2022-09-18 | $750,000.00 | $542,171.44 |
-| [EMW-2021-GR-00047](https://www.usaspending.gov/award/ASST_NON_EMW-2021-GR-00047_070) | Search for Common Ground | Tarrant County, Texas | 2021-09-14 | $936,383.49 | $172,445.30 |
+| Grant | To | Plan for | Awarded on | Awarded | Now | Paid out |
+| --- | --- | --- | --- | ---: | ---: | ---: |
+| [EMW-2022-GR-00054](https://www.usaspending.gov/award/ASST_NON_EMW-2022-GR-00054_070) | International Center for Religion & Diplomacy | Portland, Oregon | 2022-09-18 | $750,000.00 | $750,000.00 | $542,171.44 |
+| [EMW-2021-GR-00047](https://www.usaspending.gov/award/ASST_NON_EMW-2021-GR-00047_070) | Search for Common Ground | Tarrant County, Texas | 2021-09-14 | $949,338.00 | $936,383.49 | $172,445.30 |
 
-[The two grants as a table](tables/two_grants.tsv), from USAspending, read on December 30, 2026.
+[The two grants as a table](tables/two_grants.tsv), from USAspending, read on December 30, 2026. The Texas grant was cut by $12,954.51 on August 8, 2024.
 
 ## The plan for Portland
 
@@ -90,7 +90,7 @@ TVTP stands for Targeted Violence and Terrorism Prevention.
 7. **Other faiths were to come later.** The plan wants to talk with "members of non-Christian communities" in Portland, too (page 15). Going beyond Portland is "beyond the scope of this proposal" (page 12).
 8. **The workshops for the 10 churches were small.** "50 participants max" (page 13). The goal of half of each congregation is for the events afterwards. A table on page 26 says 40 to 50 percent.
 9. **"Contractor" is our word for Moonshot.** The plan calls it a "subrecipient" (page 23), and wanted to "conclude a mutually acceptable contract" with it (page 42).
-10. **The Texas plan isn't about Evangelicals.** It is for "10 interfaith and other key leaders" (page 8), and for veterans, college students, teachers, law enforcement and others (page 7). $172,445.30 of its $936,383.49 is paid out.
+10. **The Texas plan isn't about Evangelicals.** It is for "10 interfaith and other key leaders" (page 8), and for veterans, college students, teachers, law enforcement and others (page 7). $172,445.30 of it is paid out.
 
 ## Check it
 

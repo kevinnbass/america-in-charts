@@ -1,21 +1,24 @@
 paper	address	file	day	sha256
-Table	tables/five_names_of_the_left.tsv	five_names_of_the_left.tsv	2026-12-30	05a02c432005ac371565b843fb395386c4e06b67ec7ad913238517b3ffe7f6fa
+Table	tables/five_names_of_the_left.tsv	five_names_of_the_left.tsv	2026-12-31	f7dcbdcf113951d594b4904b645c7fda33c26cdca6b8a50f4b71f0965de9b03a
 Table	tables/montana_hunters_22_gifts.tsv	montana_hunters_22_gifts.tsv	2026-12-30	5f279506d0fdc2a82589448d8962c213dc65deeeba2934d73aed7e9542d834c7
 Table	tables/montana_hunters_gifts_by_state.tsv	montana_hunters_gifts_by_state.tsv	2026-12-30	c64c8aeb91af1335d0cff452f8d377b80deef9dfa4da19f0044d0d7a2fe41710
 Table	tables/principled_patriots_19_races.tsv	principled_patriots_19_races.tsv	2026-12-30	dd730d855d45b97a7e008cd452fcaa871b01577bbd5de98f5a6f7ee07e4bdb3c
 Table	tables/quotations.tsv	quotations.tsv	2026-12-30	a09c34829c7f25df8600a19e421a4d2306689f4f728097d3410efbaebcb341d8
-Table	tables/the_16_pacs.tsv	the_16_pacs.tsv	2026-12-31	ff976467689dbf4ebb6024912979ab35284a72c349fb3e66c976571c1fffe85e
+Table	tables/the_16_pacs.tsv	the_16_pacs.tsv	2026-12-31	b07e0117aca0788ef80f00f5017dfab5592e3ff3da48c31a9172ddc700bd96f1
 Table	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-31	bc35e72570ab1be7c1b463d7ade1c66e6e701e4b77341ff3d02046e9c9b66d0c
+Table	tables/largest_givers_by_election.tsv	largest_givers_by_election.tsv	2026-12-31	d02a31b27d3b617c33c1969cc156b17d4297402c5aa8cbf81f80246d6e22df38
 Federal Election Commission, bulk files, the PACs counted	https://www.fec.gov/data/browse-data/?tab=bulk-data	pacs_across_their_name.tsv	2026-12-30	39d4292d5b7dc1f8091b1c1403c903d43d7159708d237d353d349be2646f41b7
-Federal Election Commission, bulk files, five names of the left	https://www.fec.gov/data/browse-data/?tab=bulk-data	left_names_right_side.tsv	2026-12-30	de126a4fa0464037cd24bdc8770991c9890077a0988cc90f924a0d0d34bb6fcf
+Federal Election Commission, bulk files, five names of the left	https://www.fec.gov/data/browse-data/?tab=bulk-data	left_names_right_side.tsv	2026-12-31	ef35fcbdfe21a42fab30aabc3df712ce6edfebeb837321eb8a0bffb88a110ef4
 Federal Election Commission, bulk files, spending line by line	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_independent_spending.tsv	2026-12-30	3edd54103cc45e3ffbc245915e3c579a8c6307d2c30c16a2b2cbd1c5549115db
 Federal Election Commission, bulk files, spending with the kind of election	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_spending_with_election_type.csv	2026-12-30	301134eb5a407545f95602b90b797450b4f12609b8a86d30afc32c91db8edcbb
 Federal Election Commission, bulk files, gifts of $1,000 and more	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_gifts_1000_and_more.tsv	2026-12-30	a89f6debdde79380becdd2987f509073349a32dd8d93c2d196b213cc13284484
 Federal Election Commission, bulk files, committees	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_committee_list_2026.csv	2026-12-30	e52137f4f7c2d8bca5e00fac88f3e7820e375c01a7faf8fa4ce2416bba94f4bd
 Federal Election Commission, bulk files, regular reports, spending line by line	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_regular_report_lines.tsv	2026-12-31	5b67aa222cb36e935f5d97616b5fd56d32d45e5a528a083d94d6f893deef45ed
 Federal Election Commission, bulk files, regular reports, each PAC’s totals	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_committee_totals_20261231.tsv	2026-12-31	b50dd8a3a6d3448e54ecdeed1cae265e47fe05ce4ce7f85e89400244f80ae61c
-Federal Election Commission, bulk files, every gift of the largest givers	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_largest_givers_all_lines.tsv	2026-12-31	514f8699900c5c7dd27bf73c2c8631f8a4a69d52665a6fb883fa28a7ea5c3155
+Federal Election Commission, bulk files and raw reports, every gift of the largest givers	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_largest_givers_all_lines.tsv	2026-12-31	674137412ee5be5cf27e8a8ed91452a24a5c0ae9ef07ed1cbde991816d935648
 Federal Election Commission, bulk files, notices of the names of the left	https://www.fec.gov/data/browse-data/?tab=bulk-data	left_names_notices.tsv	2026-12-31	472747e83842d8816079249fb4f4f43d171a16a6d29ab0baaf8864d391af6528
+Federal Election Commission, raw reports, November 26, 2024 to November 25, 2026, each with its receipts	https://www.fec.gov/files/bulk-downloads/electronic/	fec_raw_reports_2024_2026.tsv	2026-12-31	e9bfdfdb545d3742e44108833da1d41be5963154473438ce7ef6fa1d8e264002
+Federal Election Commission, bulk files, totals of the five names of the left	https://www.fec.gov/data/browse-data/?tab=bulk-data	fec_committee_totals_five_names.tsv	2026-12-31	9d555c9fd6c0e8d3df14e680a74bce209be7c72b4dfdbe1d17b76b0566e144a2
 Federal Election Commission, Montana Hunters and Anglers Leadership Fund	https://www.fec.gov/data/committee/C00493262/?cycle=2024	fec_C00493262.html	2026-12-30	7859b4ec423f778c64622f97f55fbfeb3754b97d61083ccb40951ee390c4bf8c
 Federal Election Commission, Montana Hunters and Anglers Leadership Fund, 22 gifts	https://www.fec.gov/data/committee/C00493262/?cycle=2024	fec_montana_all_gifts.csv	2026-12-30	114b518b8c72ee0f13670c764b8d9c2944736775a754d8b8bb6baa08220c4f40
 Federal Election Commission, Principled Patriots PAC	https://www.fec.gov/data/committee/C00960781/	fec_C00960781.html	2026-12-30	331a0822ce2323d13833c5d4be0b22ff8117c622a4c2336f941eda215a6fc1e5

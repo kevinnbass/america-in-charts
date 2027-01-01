@@ -2,7 +2,7 @@
 
 ![Nine rows, one for each Senate seat that Democrats took from a Republican in 2026, with the winner, the Republican who held the seat and Rory Gates's gift of $7,000 or $3,500. Below, $7,272,700 in large figures with four bars: HMP, Lone Star Rising PAC, 74 candidates and 21 other groups. A line cut out of Inside Elections has the words Bill Gates' son, Rory Gates marked. Then the names of 22 Democrats who took a House seat that a Republican had held, and a sentence cut out of Ballotpedia on Texas and 1988.](CARD.png)
 
-Democrats took nine Senate seats from Republicans in 2026. Rory Gates, Bill Gates's son, gave money to the campaign or the joint fund of every one of the nine winners. In all he gave $7,272,700 for the federal elections of 2026.
+Democrats took nine Senate seats from Republicans in 2026. Rory Gates, Bill Gates's son, gave money to the campaign or the joint fund of every one of the nine winners. By October 14, 2026 he had given $7,272,700 for the federal elections of 2026.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -34,7 +34,7 @@ The gifts are in [the federal file](https://www.fec.gov/data/receipts/individual
 
 By December the federal file has $500,000 from him to that PAC, which gave to Democrats and independents.
 
-## All his money
+## His money up to October 14, 2026
 
 | To | Dollars |
 | --- | ---: |
@@ -44,9 +44,9 @@ By December the federal file has $500,000 from him to that PAC, which gave to De
 | 21 other groups: party committees, PACs and joint funds | $2,408,700 |
 | **In all** | **$7,272,700** |
 
-Of the 74 candidates he paid directly, 61 won in November. [The table](tables/candidates.tsv) has all of them with the winner of each seat.
+Of the 74 candidates he had paid directly by then, 61 won in November. [The table](tables/candidates.tsv) has all of them with the winner of each seat.
 
-[HMP](https://www.thehousemajoritypac.com/) says that it is "Fighting for a Democratic Majority in the House." It [spent](https://www.fec.gov/data/committee/C00495028/?cycle=2026) $274,846,341 against Republicans.
+[HMP](https://www.thehousemajoritypac.com/) says that it is "Fighting for a Democratic Majority in the House." It [spent](https://www.fec.gov/data/committee/C00495028/?cycle=2026) $276,657,382 against Republicans, by its reports for September 1 to November 23, 2026 ([2061668](https://docquery.fec.gov/dcdev/posted/2061668.fec), [2062068](https://docquery.fec.gov/dcdev/posted/2062068.fec), [2059497](https://docquery.fec.gov/dcdev/posted/2059497.fec)).
 
 He gave [Lone Star Rising PAC](https://www.fec.gov/data/committee/C00918268/?cycle=2026) $1,000,000 on September 29, 2026, five weeks before the election. In the reports received from that day on, the PAC spent $18,517,344 against Ken Paxton, the Republican in the Texas Senate race. James Talarico won with 55.1%. [Ballotpedia](https://news.ballotpedia.org/2026/11/06/james-talarico-d-defeated-ken-paxton-r-and-five-other-candidates-to-win-the-general-election-for-u-s-senate-in-texas/) wrote:
 
@@ -73,6 +73,7 @@ These Democrats got a gift from him and took a House seat that a Republican had 
 - [The nine Senate seats](tables/nine_senate_seats.tsv)
 - [All 74 candidates, with who won](tables/candidates.tsv)
 - [Every committee that got money, with the sum](tables/receivers.tsv)
+- [What HMP spent against each of 59 Republicans](tables/hmp_against_republicans.tsv)
 - [Every line of Lone Star Rising PAC's reports of spending](tables/lone_star_rising_spending.tsv)
 - [The documents with their addresses and hashes](sources.tsv)
 

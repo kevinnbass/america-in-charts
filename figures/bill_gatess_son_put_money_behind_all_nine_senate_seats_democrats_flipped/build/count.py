@@ -5,6 +5,7 @@ import hashlib
 import html
 import re
 import sys
+from decimal import Decimal
 from pathlib import Path
 from PIL import Image, ImageChops
 
@@ -63,11 +64,14 @@ def check(args):
     need(spent('against', 'Paxton', 'no') == n['dollars Lone Star Rising PAC spent against Ken Paxton before that'], 'Paxton, before')
     need(spent('for', 'Talarico') == n['dollars Lone Star Rising PAC spent for James Talarico'] and spent('against', 'Crockett') == n['dollars Lone Star Rising PAC spent against Jasmine Crockett'], 'Talarico, Crockett')
 
+    hmp = draw_card.table('hmp_against_republicans')
+    need(len(hmp) == 59 and round(sum(Decimal(r['dollars']) for r in hmp)) == n['dollars HMP spent against Republicans'] == 276657382, 'HMP, added up')
+
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith('# '+TITLE+'\n') and alt.startswith('Title: '+TITLE) and len(alt) < 1300, 'headline or ALT')
     need(all(f"| {r['state']} | {r['winner']} | {r['winner percent']} | {r['Republican who held the seat']} | ${int(r[GIFT]):,} | {r['given to']} | {r['day']} |" in page for r in S9), 'the nine on the page')
     need(all(f'${v:,}' in page for k, v in n.items() if k.startswith('dollars')), 'a sum on the page')
-    need(f"Of the {n['candidates']} candidates he paid directly, {n['candidates who won']} won in November." in page and f"{n['candidates who won']} of them won in November" in alt, '61 of 74 on the page')
+    need(f"Of the {n['candidates']} candidates he had paid directly by then, {n['candidates who won']} won in November." in page and f"{n['candidates who won']} of them won in November" in alt, '61 of 74 on the page')
     text = ' '.join(q['exact words'] for q in Q)
     for w in re.findall(r'^> (.+)$', page, re.M)+re.findall(r'"([^"\n]{8,})"', re.sub(r'(?m)^>.*$', '', page)):
         need(w in text, 'quotation on the page without a row: '+w)
@@ -107,7 +111,15 @@ def check(args):
         need(money == got, 'every receiver, again')
         need([(r['cand_id'][0], r['candidate'], r['dollars']) for r in tsv(P/'candidates_he_paid_and_results.tsv')] == [(r['chamber'][0], r['candidate'], r['dollars']) for r in C], 'every candidate, again')
         need([(r['cand_name'], r['exp_amo'], r['receipt_dat']) for r in tsv(P/'fec_lone_star_rising_all_reports_of_spending.csv', ',')] == [(r['candidate'], r['dollars'], r['report received']) for r in L], 'every line of Lone Star Rising PAC')
-        need([int(r['dollars']) for r in tsv(P/'fec_hmp_spending_2026_by_side.csv', ',') if r['sup_opp'] == 'O' and r['cand_pty_aff'] == 'REPUBLICAN PARTY'] == [n['dollars HMP spent against Republicans']], 'HMP')
+        seen = {}
+        for r in ('2061668', '2062068', '2059497'):
+            for l in (P/(r+'.fec')).read_text(encoding='latin-1').split('\n'):
+                x = [v.strip() for v in l.split('\x1c')]
+                if x[0].startswith('SE') and x[17] == 'G2026' and x[26] == 'O' and x[42:43] != ['X']:
+                    k = (x[35], x[34], x[28], x[29])
+                    seen[k] = seen.get(k, 0)+Decimal(x[20])
+        two = [seen.pop(k) for k in (('FL', '27', 'Rodriguez', 'Eliott'), ('TX', '34', 'Gonzalez', 'Vicente'))]
+        need(round(sum(two)) == 257038 and seen == {(r['state'], r['district'], r['last name as reported'], r['first name as reported']): Decimal(r['dollars']) for r in hmp}, 'HMP, counted again out of its reports')
         print(len(Q), 'quotations found,', len(got), 'receivers,', len(C), 'candidates and nine seats counted again.')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)

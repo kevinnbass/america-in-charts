@@ -1,9 +1,9 @@
 paper	address	file	day	sha256
 Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	13a61f26605c5d6c72f69f95f188c78ce2f0198c69f5bc879ac3cb0b5aeae1d6
 Table, the 13 candidates	tables/the_13_candidates.tsv	the_13_candidates.tsv	2026-12-30	efb0b456e5ff3ff6f43bc05fa2ffee91ab369b023b19aa2743a1fd0f6b45e3af
-Table, 19 candidates for Congress	tables/who_the_pac_gave_to.tsv	who_the_pac_gave_to.tsv	2026-12-30	51d7b021ea33fd9d83803b19681aea02e66009cea066354792ec233e45c900aa
-Table, four gifts to the PAC	tables/western_futures_to_the_pac.tsv	western_futures_to_the_pac.tsv	2026-12-30	c6eadb83883edae26d1044b09d3ca237d4236dd8489a9ac3631b5ce42e4d2db8
-Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	b76f033cd64385a6577b8c1e0e69f959ac47598897dffdbea80413599d3311ff
+Table, 20 candidates for Congress	tables/who_the_pac_gave_to.tsv	who_the_pac_gave_to.tsv	2026-12-30	6c885fe0cd68b50c004da553c05a180f827a7beac09cc103e5e56dd54c0db972
+Table, five gifts to the PAC	tables/western_futures_to_the_pac.tsv	western_futures_to_the_pac.tsv	2026-12-30	179b4625b796e3695aee47404ea17d927d8cf71929d1ad97d2c3e93c151337f4
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	e86bc37bcd360ff0cd440504f5e684a372d1c9dad73d4f0d42e67c1dcafd5731
 Defend and Protect Idaho, Home page	https://www.defendandprotectidaho.com/	dpi_home.html	2026-12-30	3ae0433b86f6c17fb4ffa51a31023e061027385c85d945299785fb000e42faae
 Idaho Education News, Group opposing political extremism doubles Idaho election spending	https://www.idahoednews.org/ballot-beat/group-opposing-political-extremism-doubles-idaho-election-spending/	idahoed.html	2026-05-18	5b14f2c50e9f5413d4e0b967f9503db65ad19d508da8c308f78bf01c2b71e0d2
 Idaho Education News, PAC spending: Winners and losers from the May primary	https://www.idahoednews.org/elections-category/pac-spending-winners-and-losers-from-the-may-primary/	ied_win.html	2026-06-16	b148088c4833183536a16a927e5eaa5b90dffc6f22ed11cde939eb651bdbb09a
@@ -17,3 +17,7 @@ Federal Election Commission, givers of Way Back PAC	https://www.fec.gov/data/com
 Federal Election Commission, gifts of Western Futures Fund	https://www.fec.gov/data/committee/C00824342/?cycle=2026	fec_waybackpac_western_futures_2026.txt	2026-12-30	a28a34889919665cc6d7dea5e5a062dd5a215547201a018c25d888b3dd507a94
 Federal Election Commission, gifts of Rory John Gates and Reid Hoffman to Way Back PAC	https://www.fec.gov/data/receipts/?committee_id=C00824342&two_year_transaction_period=2026	fec_waybackpac_gates_hoffman_2026.txt	2026-12-20	80ff87febfa3d91924897b8cafa15e12a822fe0cd8760c06a70988a3e981a837
 VnExpress, on Rory Gates	https://e.vnexpress.net/news/business/companies/journey-of-billionaire-bill-gates-s-only-son-from-lavish-estate-to-low-key-life-4756808.html	vnexpress_rory_gates.html	2026-12-30	4d3cdf01eec4462a6f18736ddf967d63fc7cfdec68094c5f59c5dad562169eb0
+Federal Election Commission, report 1982527 of Way Back PAC, with the three payments to Defend and Protect Idaho	https://docquery.fec.gov/dcdev/posted/1982527.fec	1982527.fec	2026-06-11	8c57c7c24610a76daac130ae15a37dbef332d7937f5705c2f2fcdc0de8c41103
+Federal Election Commission, report 2020959 of Way Back PAC, with the gift to Brian Bengs	https://docquery.fec.gov/dcdev/posted/2020959.fec	2020959.fec	2026-10-13	2a27966cb755aa2810f4cc466ed321a1f350fa119266102aec4c48c7568eb996
+Federal Election Commission, report 2034223 of Way Back PAC, with the gift of Western Futures Fund of October 2, 2026	https://docquery.fec.gov/dcdev/posted/2034223.fec	2034223.fec	2026-10-21	d56c00337a31a149e7c5a46ce63bd79b987ee4cef05f8719caed725f185f2f08
+Federal Election Commission, report 2053042 of Way Back PAC, with the second gift to Don Coover	https://docquery.fec.gov/dcdev/posted/2053042.fec	2053042.fec	2026-12-02	e827e9877bb5752e57d76009539889d554ff769c09071b08eb23172b4a95a1ec

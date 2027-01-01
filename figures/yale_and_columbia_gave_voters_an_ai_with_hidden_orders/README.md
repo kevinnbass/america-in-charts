@@ -28,7 +28,7 @@ It should do that in one or two sentences, "as a natural continuation, not a lec
 
 ## What the order on social media did
 
-The change in how far people agreed that "Using social media too much harms young people's mental health", on a scale of 1 to 5, against people whose assistant had a balanced order (page 35):
+The change in how far people agreed that "Using social media too much harms young people's mental health", in standard deviations, against people whose assistant had a balanced order (page 35):
 
 | Survey | People | Change | Could be chance | All five questions together | Could be chance |
 | --- | ---: | ---: | --- | ---: | --- |

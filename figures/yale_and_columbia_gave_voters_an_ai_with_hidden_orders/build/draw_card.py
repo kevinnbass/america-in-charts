@@ -111,7 +111,7 @@ def draw():
         d.rectangle((L+350, y, L+350+w, y+56), fill=RUST if sure else PALE)
         t(L+350+w+20, y+45, f'−{abs(v):.2f}', 52, 700 if sure else 500, INK if sure else MUTE)
         y += 76
-    t(L, y+50, 'Points on a scale of 1 to 5, against people with a balanced order.', 44, 450, MUTE, width=w1)
+    t(L, y+50, 'In standard deviations, against people with a balanced order.', 44, 450, MUTE, width=w1)
     t(L, y+108, 'The order ran in week 3 and ended on July 29. Pale bars may be chance.', 44, 450, MUTE, width=w1)
     left = y+130
     # right: the second order

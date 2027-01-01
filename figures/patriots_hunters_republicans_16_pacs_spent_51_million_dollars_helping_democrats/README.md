@@ -13,22 +13,22 @@ The Montana Hunters and Anglers Leadership Fund got $712,500 of its $1,268,000 f
 | PAC | Raised, 2021 to 2026 | Spent for Democrats or against Republicans | Largest giver | Its share of all the PAC raised |
 | --- | ---: | ---: | --- | ---: |
 | [Republican Accountability PAC](https://www.fec.gov/data/committee/C00804856/) | $57,648,130 | $39,555,573 | Reid Hoffman, a Democratic megadonor | 16.5% |
-| [Evangelicals for America PAC](https://www.fec.gov/data/committee/C00887968/) | $3,866,936 | $3,646,500 | Good Neighbor Fund | 77.8% |
+| [Evangelicals for America PAC](https://www.fec.gov/data/committee/C00887968/) | $3,866,936 | $3,646,500 | Good Neighbor Fund | 94.1% |
 | [Patriot Majority PAC](https://www.fec.gov/data/committee/C00469890/) | $1,898,059 | $1,474,456 | Patriot Majority USA | 78.5% |
 | [Next Generation Veteran Fund](https://www.fec.gov/data/committee/C00864272/) | $1,727,137 | $1,433,908 | Principled Veterans Fund, on this list | 99.4% |
 | [Montana Hunters and Anglers Leadership Fund](https://www.fec.gov/data/committee/C00493262/) | $1,272,506 | $1,063,619 | a fund manager in New York | 47.2% |
-| [Rural Freedom Network](https://www.fec.gov/data/committee/C00647966/) | $1,192,025 | $875,789 | its treasurer, a lawyer in Massachusetts | 59.7% |
-| [Veterans for Responsible Leadership](https://www.fec.gov/data/committee/C00648808/) | $2,088,088 | $683,243 | St. Crispin Center for Information Studies | 20.2% |
-| [Principled Veterans Fund](https://www.fec.gov/data/committee/C00780841/) | $3,620,042 | $572,011 | With Honor Fund II | 64.9% |
+| [Rural Freedom Network](https://www.fec.gov/data/committee/C00647966/) | $1,192,025 | $875,789 | its treasurer, a lawyer in Massachusetts | 60.5% |
+| [Veterans for Responsible Leadership](https://www.fec.gov/data/committee/C00648808/) | $2,088,088 | $683,243 | St. Crispin Center for Information Studies | 25.0% |
+| [Principled Veterans Fund](https://www.fec.gov/data/committee/C00780841/) | $3,620,042 | $572,011 | With Honor Fund II | 61.9% |
 | [Arizona Republicans Who Believe in Treating Others With Respect](https://www.fec.gov/data/committee/C00752089/) | $494,753 | $474,063 | a private trust in California | 40.4% |
 | [Patriots Prevail PAC](https://www.fec.gov/data/committee/C00855809/) | $517,650 | $379,165 | the electrical workers’ union’s PAC | 18.0% |
-| [Texans for Conservative Values](https://www.fec.gov/data/committee/C00960575/) | $158,568 | $142,250 | a giver in Austin, Texas | 50.5% |
+| [Texans for Conservative Values](https://www.fec.gov/data/committee/C00960575/) | $158,568 | $142,250 | a giver in Austin, Texas | 97.9% |
 | [Rural Groundgame 3x](https://www.fec.gov/data/committee/C00758003/) | $335,395 | $78,657 | One for All Committee | 23.9% |
 | [The Veterans Foundation PAC](https://www.fec.gov/data/committee/C00795864/) | $282,096 | $70,282 | a retiree in Illinois | 0.7% |
 | [Rural USA PAC](https://www.fec.gov/data/committee/C00835066/) | $57,844 | $36,255 | a retiree in Brooklyn, New York | 86.4% |
-| [Virginia Patriot PAC](https://www.fec.gov/data/committee/C00938472/) | $268,550 | $24,149 | Democracy Builders | 89.4% |
+| [Virginia Patriot PAC](https://www.fec.gov/data/committee/C00938472/) | $268,550 | $24,149 | Democracy Builders | 92.4% |
 
-[The same table as a file](tables/the_16_pacs.tsv), with later names, numbers at the FEC, and what was spent the other way. Private givers stand here by kind and place. A gift that was returned is taken off. The address of this page and the name of the file keep the number 16: the sixteenth is Principled Patriots PAC, below, which isn’t counted.
+[The same table as a file](tables/the_16_pacs.tsv), with later names, numbers at the FEC, and what was spent the other way. Private givers stand here by kind and place. A gift that was returned is taken off. Gifts and totals run to the same day, the end of each PAC’s newest report: [both, election by election](tables/largest_givers_by_election.tsv). The address of this page and the name of the file keep the number 16: the sixteenth is Principled Patriots PAC, below, which isn’t counted.
 
 ## The Montana hunters
 
@@ -51,14 +51,14 @@ The Montana Hunters and Anglers Leadership Fund got $712,500 of its $1,268,000 f
 
 Principled Patriots PAC worked against the Republican in 19 races for Congress in the fall of 2026 and backed somebody else in each: [the 19 races](tables/principled_patriots_19_races.tsv). It isn’t one of the 15, because half of the $910,938 in its notices, $455,469, went for the other candidates. All $250,000 that it reported came from Building America, a PAC in Los Angeles. In 2024 [Building America](https://www.fec.gov/data/committee/C00890392/?cycle=2024) spent $420,000 for Kamala Harris.
 
-Rural Freedom Network got 59.7% of its money from its treasurer, a lawyer in Pittsfield, Massachusetts. In 2024 it spent $168,914 for Joe Biden and then $223,251 for Kamala Harris.
+Rural Freedom Network got 60.5% of its money from its treasurer, a lawyer in Pittsfield, Massachusetts. In 2024 it spent $168,914 for Joe Biden and then $223,251 for Kamala Harris.
 
 ## The other side, by the same words
 
 | PAC | Raised | Largest giver | Its share of all the PAC raised |
 | --- | ---: | --- | ---: |
 | [Lead Left PAC](https://www.fec.gov/data/committee/C00948208/) | $3,339,731 | Conservative Americans PAC | 95.5% |
-| [Progressive Champions PAC](https://www.fec.gov/data/committee/C00950352/) | $2,786,700 | Conservative Americans PAC | 55.6% |
+| [Progressive Champions PAC](https://www.fec.gov/data/committee/C00950352/) | $2,786,700 | Conservative Americans PAC | 94.2% |
 | [Progressive Century Project](https://www.fec.gov/data/committee/C00891275/) | $740,000 | Building Our Future Today | 100.0% |
 | [Arkansans for Democracy and Justice](https://www.fec.gov/data/committee/C00930966/) | $238,395 | America One | 82.3% |
 | [Green Oregon](https://www.fec.gov/data/committee/C00827212/) | $160,000 | Congressional Leadership Fund | 98.5% |

@@ -1,5 +1,5 @@
 what	number	rule
-dollars in all	7272700	Every gift under the name Rory Gates in the federal file of Dec. 20, 2026, for 2025 and 2026. A gift that both ActBlue and the receiver report counts once. Refunds are taken out.
+dollars in all	7272700	Every gift under the name Rory Gates in the federal file of Dec. 20, 2026, for 2025 and 2026. Its reports run to Oct. 14, 2026. A gift that both ActBlue and the receiver report counts once. Refunds are taken out.
 dollars behind the nine Senate winners	45500	The nine rows of nine_senate_seats.tsv added up.
 Senate seats that Democrats took from Republicans	9	Rows with a Republican and the words Democratic gain in Wikipedia's results by state.
 candidates	74	Candidates with a campaign committee in receivers.tsv.
@@ -12,7 +12,7 @@ dollars to HMP	3500000	Gifts of Sept. 16, 2025 and Sept. 23, 2026.
 dollars to Lone Star Rising PAC	1000000	One gift, Sept. 29, 2026.
 dollars to all other groups and parties	2408700	All in receivers.tsv except HMP, Lone Star Rising PAC and the candidates' campaigns.
 all other groups and parties	21	The same rows, counted.
-dollars HMP spent against Republicans	274846341	Its reports of spending within 24 and 48 hours, lines with impossible sums left out.
+dollars HMP spent against Republicans	276657382	The rows of hmp_against_republicans.tsv added up: Schedule E of its reports 2061668, 2062068 and 2059497, September 1 to November 23, 2026, lines marked as against a candidate in the general election. Memo lines and $257,038 against two Democrats are left out.
 dollars Lone Star Rising PAC spent against Ken Paxton from Sept. 29, 2026 on	18517344	Lines against Paxton in reports received from Sept. 29 to Oct. 30, 2026.
 dollars Lone Star Rising PAC spent against Ken Paxton before that	12644897	Lines against Paxton in reports received before Sept. 29, 2026.
 dollars Lone Star Rising PAC spent for James Talarico	8489666	All lines for Talarico in 2026.

@@ -49,7 +49,7 @@ def papers(folder, Q, G, N):
             need(sum(s.lower().count(w) for s in plan for w in words) == int(r['times']), 'counted again: '+r['words'])
     for r in G:
         j = json.loads((folder/r['saved file']).read_text(encoding='utf-8'))
-        need((j['fain'], j['date_signed'], f"{j['total_obligation']:.2f}", f"{j['total_outlay']:.2f}") == (r['grant'], r['awarded on'], r['dollars awarded'], r['dollars paid out']), 'the grant '+r['grant'])
+        need((j['fain'], j['date_signed'], f"{j['total_obligation']:.2f}", f"{j['total_outlay']:.2f}") == (r['grant'], r['awarded on'], r['dollars now'], r['dollars paid out']), 'the grant '+r['grant'])
     print(len(Q), 'quotations found on their pages; words and money counted again.')
 
 
@@ -60,7 +60,8 @@ def check(args):
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith(TITLE) and len(alt) < 1000, 'headline or ALT')
     need(all(f"| {r['words']} | {r['times']} |" in page for r in N), 'the counts on the page')
-    need(all(f"| {r['awarded on']} | ${float(r['dollars awarded']):,.2f} | ${float(r['dollars paid out']):,.2f} |" in page for r in G), 'the money on the page')
+    need(all(f"| {r['awarded on']} | ${float(r['dollars awarded']):,.2f} | ${float(r['dollars now']):,.2f} | ${float(r['dollars paid out']):,.2f} |" in page for r in G), 'the money on the page')
+    need(f"Texas, 2021, ${int(float(G[1]['dollars awarded'])):,}:" in alt and f"cut by ${float(G[1]['dollars awarded'])-float(G[1]['dollars now']):,.2f} on" in page, 'the Texas grant')
     for q in re.findall(r'^> (.+)$', page, re.M):
         need(any(q == r['exact words'] for r in Q), 'quoted on the page only: '+q[:60])
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:

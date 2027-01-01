@@ -10,12 +10,12 @@
 
 **That Democrats voted in the Republican primary.** This page is about money, not about who voted.
 
-**That Way Back PAC gives only to Democrats.** Four of the 19 candidates for Congress are independents. Its gifts in state races aren't counted here.
+**That Way Back PAC gives only to Democrats.** Five of the 20 candidates for Congress are independents. Its gifts in state races aren't counted here.
 
-**Gifts after the edition of the federal file.** The list of the 19 candidates is from the edition of December 27, 2026.
+**Gifts after November 23, 2026.** The PAC's last report ends there. The list of the 20 candidates is from the federal file of December 27, 2026, and from two reports of the PAC with gifts that the file doesn't have.
 
 **That Rory Gates or Reid Hoffman knew of the gift to the group in Idaho.** They gave to the PAC. The federal file says nothing more.
 
 **What each donation paid for.** The reports show who gave to the group and what the group spent, not which dollar went where.
 
-The $350,000 is the newspaper's figure from the state's campaign records.
+The $350,000 is the newspaper's figure from the state's campaign records, and the PAC's own report has the same sum in three payments. That nobody gave the group more is the newspaper's finding.

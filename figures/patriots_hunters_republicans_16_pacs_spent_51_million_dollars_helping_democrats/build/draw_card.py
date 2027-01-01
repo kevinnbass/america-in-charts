@@ -170,7 +170,7 @@ def draw():
     for s, col in (('Republicans who oppose Trump started the largest PAC. Veterans, hunters and rural people are in both parties.', SEC),
                    ('The count shows what the PACs did with their money. It doesn’t show that the left paid all 15. Principled Patriots isn’t one of the 15.', SEC),
                    ('Counted: $10,000 or more on federal candidates, at least 80% of it for Democrats or against Republicans. Dollars: regular reports to the FEC.', SEC),
-                   ('Sources: Federal Election Commission, bulk files of Dec. 27 and 31, 2026; Washington Free Beacon. Yellow is ours.', MUTE)):
+                   ('Sources: Federal Election Commission, bulk files of Dec. 27 and 31, 2026, and the PACs’ own reports; Washington Free Beacon. Yellow is ours.', MUTE)):
         y += 72
         t(L, y, s, 54, 450, col, width=RR-L)
     return im.crop((0, 0, W, int(y+56)))

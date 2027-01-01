@@ -58,7 +58,7 @@ def draw():
         size -= 1
     t(L, 196, lines[0], size, 600, serif=True)
     t(L, 392, lines[1], size, 600, RUST, serif=True)
-    t(L, 494, 'Rory Gates’s gifts for the federal elections of 2026, each gift counted once, refunds taken out', 62, 450, SEC, width=RR-L)
+    t(L, 494, 'Rory Gates’s gifts for the federal elections of 2026, up to October 14, each gift counted once, refunds taken out', 62, 450, SEC, width=RR-L)
     d.line((L, 536, RR, 536), fill=INK, width=4)
 
     # 1: the nine seats
@@ -86,7 +86,7 @@ def draw():
     # 2: all the money
     total, hmp, star, cand, rest = [N[k] for k in ('dollars in all', 'dollars to HMP', 'dollars to Lone Star Rising PAC', 'dollars to candidates', 'dollars to all other groups and parties')]
     need(hmp+star+cand+rest == total, 'the sum')
-    t(L, y+94, '2  All his money for 2026', 70, 780)
+    t(L, y+94, '2  His money up to Oct. 14, 2026', 70, 780)
     t(L, y+320, f'${total:,}', 200, 700, RUST, serif=True, width=1080)
     for i, s in enumerate(('Most of it went to HMP', 'and Lone Star Rising PAC.')):
         t(L, y+420+i*74, s, 60, 500, SEC)

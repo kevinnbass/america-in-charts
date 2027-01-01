@@ -4,7 +4,7 @@
 
 **That the guide is against facts.** The words on not debating the facts are about one claim. Other pages ask for explanations, accurate statistics and openness about sources.
 
-**That Google Search, YouTube or any Google product follows the guide.** We have no document on that.
+**That Google Search, YouTube or any Google product follows the guide.** No document here says so.
 
 **That Google wrote it alone.** Three organizations did, and Google's part is its team Jigsaw.
 
