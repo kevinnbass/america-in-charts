@@ -1512,6 +1512,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The Times didn't report its own publisher's A.I. speech
+
+![The publisher's sentence on Anthropic of June 1, 2026, and below it Mark Hertsgaard's sentence of June 20, 2026: The Times itself didn't report on the speech](figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/CARD.png)
+
+On June 1, 2026, the publisher of The New York Times said in a speech in Marseille that even Anthropic "has been unwilling to pay for the high-quality journalism it uses in its products", and by Mark Hertsgaard's account in The New Republic of June 20 the Times itself didn't report the speech. What speaks against a big reading: it's one speech, The New York Times Company put the text on its press page the same day, the Times does report its own earnings and lawsuits, and it printed hard charges of others against Anthropic in 2025 and 2026.
+
+Folder: [figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/](figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/) · [LIMITS](figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/LIMITS.md)
+
 #### Six New York Times stories tell of its lawsuit, not of its Amazon license
 
 ![Six Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/CARD.png)

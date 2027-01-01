@@ -1,0 +1,8 @@
+order	source_key	who	exact_words
+1	speech	A.G. Sulzberger, publisher of The New York Times	Even Anthropic, often held up for its commitment to ethical A.I. development, has been unwilling to pay for the high-quality journalism it uses in its products.
+2	hertsgaard	Mark Hertsgaard	The Times itself didn't report on the speech.
+3	hertsgaard	Mark Hertsgaard	Instead, the business side of the paper issued a press release containing the text.
+4	hertsgaard	Mark Hertsgaard, on a view of newsroom traditionalists	We (almost) never report on ourselves.
+5	speech	A.G. Sulzberger	Our profession has been too quiet
+6	nyt_essay	an author who had sued Anthropic	had stolen our books
+7	gazette_list	an Anthropic spokesperson, on the lawsuit of Reddit	We disagree with Reddit's claims and will defend ourselves vigorously.
