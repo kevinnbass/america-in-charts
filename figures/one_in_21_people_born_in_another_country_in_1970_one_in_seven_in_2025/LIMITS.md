@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **It was this high before.** The share was 14.8% in 1890 and 14.7% in 1910. From 1860 to 1920 it was between 13% and 15% in every census. 2024 equals 1890; it is no new record.
+- **Who is counted.** Everybody living in the country who was not an American citizen at birth. 54% of them were citizens in 2025. People born abroad to American parents, or in Puerto Rico, count as native.
+- **"Present level" was often the first choice.** It got more than either other answer in 15 of the 41 polls. Somebody who wants the present level can live with a rising share: when as many people come each year as before, the share can still grow.
+- **The mood changed.** "Increased" got more than "decreased" in 2020, 2021 and 2026. In 25 polls from 2001 to 2026, between 52% and 79% called immigration a good thing for the country.
+- **Gallup asked rarely at first:** once each in 1965, 1977 and 1986, then from 1993 on. The polls ask adults, and each one has a margin of several points.
+- **2024 was counted in a new way.** The Census Bureau raised its estimate of migration for 2022 to 2024, so a part of the step from 2023 (14.3%) to 2024 (14.8%) is method. The rise since 1970 doesn't hang on it: 2019 was 13.7%.
+- **2025 against 2024.** 14.75% and 14.77%. That difference is inside the margin.
+- **Census and survey.** Numbers to 2000 come from the census, from 1950 on a sample of it. Numbers from 2006 on come from a yearly survey. 2001 to 2005 are not in the table, and 2020 is left out: the Census Bureau called that year's survey numbers experimental.
+- **1970 has two samples.** The one used here gives 4.7%, the smaller one 4.8%. Both are the lowest of any census.
+- **1850 and 1860:** people held in slavery weren't asked where they were born; the table counts them as native.
+- **Cause.** No table here says why the share rose or which law did it.
+- **Opinion.** "Most Americans never asked for it" is a verdict. It rests on "increased" never getting more than 34%.

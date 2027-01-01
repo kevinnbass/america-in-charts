@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of people in the United States who were born in another country, 1850 to 2025. It is 14.8 percent in 1890, falls to 4.7 percent in 1970, the lowest, and is 14.7 percent in 2025. Source: U.S. Census Bureau.
+CARD_2.png: Two lines from 41 Gallup polls, 1965 to 2026. "Increase immigration" starts at 7 percent, peaks at 34 percent in 2020 and is 31 percent in 2026. "Decrease immigration" starts at 33 percent, peaks at 65 percent in 1993 and 1995 and is 29 percent in 2026. Source: Gallup.

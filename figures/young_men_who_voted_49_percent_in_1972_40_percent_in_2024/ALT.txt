@@ -1,0 +1,2 @@
+CARD.png: Line chart of men and women aged 18 to 24 who said they voted in presidential elections, 1972 to 2024. In 1972 it was 49 percent of men and 50 percent of women. Both lines go down to about 30 and 35 percent in 1996 and 2000 and up again. In 2024 it was 40 percent of men and 47 percent of women. Source: U.S. Census Bureau.
+CARD_2.png: Bar chart of men and women who said they voted in 2024, by age: 40 and 47 percent at 18 to 24, 50 and 55 at 25 to 44, 62 and 65 at 45 to 64, 72 and 71 at 65 and older. Source: U.S. Census Bureau.

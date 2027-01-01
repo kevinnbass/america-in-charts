@@ -152,6 +152,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Young men voted like young women. Now they're 7 points behind.
+
+![Share of men and women aged 18 to 24 who said they voted, presidential elections 1972 to 2024: men 49% and 40%, women 50% and 47%](figures/young_men_who_voted_49_percent_in_1972_40_percent_in_2024/CARD.png)
+
+In 1972, 49 percent of men aged 18 to 24 said they voted and 50 percent of women that age, in 2024 it was 40 and 47 percent: every presidential election between, out of the Census Bureau's own table. What speaks against a big reading: young men voted more in 2020 than in any presidential election since 1972, most of their fall was over by 1976, and people tell a survey that they voted when they didn't.
+
+Folder: [figures/young_men_who_voted_49_percent_in_1972_40_percent_in_2024/](figures/young_men_who_voted_49_percent_in_1972_40_percent_in_2024/) · [LIMITS](figures/young_men_who_voted_49_percent_in_1972_40_percent_in_2024/LIMITS.md)
+
+#### Men lived 2 years less than women in 1900. Now it's 5.
+
+![How many years less men live than women, every year from 1900 to 2025: 2 years in 1900, 7.8 in 1979, 5 in 2025](figures/men_lived_2_years_less_than_women_in_1900_and_5_years_less_in_2025/CARD.png)
+
+In 1900 American men lived 2 years less than women, in 2025 5 years less, every year between out of the National Center for Health Statistics. What speaks against a big reading: the gap was 7.8 years in 1979 and is smaller today, men live longer than ever, part of it is biology and men's own risks, and before 1933 the table holds only the states that registered deaths.
+
+Folder: [figures/men_lived_2_years_less_than_women_in_1900_and_5_years_less_in_2025/](figures/men_lived_2_years_less_than_women_in_1900_and_5_years_less_in_2025/) · [LIMITS](figures/men_lived_2_years_less_than_women_in_1900_and_5_years_less_in_2025/LIMITS.md)
+
 #### 34% of men went to church nearly every week. Now 22%.
 
 ![Share of men at religious services every week or nearly every week, 1972 to 2024: 34% in 1972, 22% in 2024; women 46% and 29%](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/CARD.png)
@@ -729,6 +745,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### In 1970, 1 in 21 people in America was born in another country. In 2025 it was 1 in 7.
+
+![Share of people in the United States born in another country, 1850 to 2025: 14.8% in 1890, 4.7% in 1970, 14.7% in 2025](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/CARD.png)
+
+In 1970, 4.7 percent of the people in America were born in another country, the lowest share of any census since 1850, in 2025 it was 14.7 percent. Every census and every yearly survey, with all 41 Gallup polls on whether immigration should go up, down or stay. What speaks against a big reading: the share was as high in 1890, more than half of these people are citizens, most Americans call immigration a good thing, and "decreased" was over half in 7 of the 41 polls.
+
+Folder: [figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/) · [LIMITS](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/LIMITS.md)
 
 #### In 1980, 11% of people in America spoke another language than English at home. In 2025 it was 23%.
 

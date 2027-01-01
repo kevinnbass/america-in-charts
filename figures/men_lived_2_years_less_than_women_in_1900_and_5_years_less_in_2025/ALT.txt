@@ -1,0 +1,2 @@
+CARD.png: Bar chart of how many years less men live than women in the United States, every year from 1900 to 2025, by life expectancy at birth. 2 years in 1900, 1 in 1920, a peak of 7.8 in 1975 and 1979, 4.8 from 2010 to 2015, 5.8 in 2021 and 5 in 2025. Source: National Center for Health Statistics.
+CARD_2.png: Line chart of life expectancy at birth for men and women in the United States, 1979 to 2025. Men live 7.8 years less in 1979, 4.8 in 2010, 5.8 in 2021 and 5.0 in 2025. Source: National Center for Health Statistics.
