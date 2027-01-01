@@ -1,0 +1,31 @@
+id	source	where	words
+1	gilbert	summary	Before the early 1990s, parents were advised to place infants to sleep on their front contrary to evidence from clinical research.
+2	gilbert	summary	By 1970, there was a statistically significantly increased risk of SIDS for front sleeping compared with back (pooled odds ratio (OR) 2.93; 95% confidence interval (CI) 1.15, 7.47)
+3	gilbert	summary	Sleeping on the front was recommended in books between 1943 and 1988 based on extrapolation from untested theory.
+4	gilbert	summary	might have prevented over 10 000 infant deaths in the UK and at least 50 000 in Europe, the USA, and Australasia.
+5	cpsc	Background	In 1992, the American Academy of Pediatrics, in an effort to reduce the risk of Sudden Infant Death Syndrome (SIDS), recommended that babies always be placed on their backs when put to sleep.
+6	cpsc	Background	SIDS deaths between 1992 and 2004 in the United States decreased from 5,000 per year to 2,246 per year
+7	acp	page on the history	"all women, regardless of race, should consider preventive hormone therapy"
+8	senate	testimony	there was increasing use for prevention of coronary heart disease. In fact, that was the standard recommendation at that time.
+9	senate	testimony	NIH felt that this recommendation was an example where the policy was exceeding the science basis
+10	senate	testimony	the trial was stopped early because of an excess risk of breast cancer and heart disease and stroke and blood clots.
+11	whi	summary	16608 postmenopausal women aged 50-79 years with an intact uterus at baseline were recruited
+12	uspstf_h	summary	The USPSTF recommends against the routine use of estrogen and progestin for the prevention of chronic conditions in postmenopausal women.
+13	fda_h	release	remove references to risks of cardiovascular disease, breast cancer, and probable dementia.
+14	fda_h	release	The average age of women in the study was 63 years
+15	afp	brief	peanuts, nuts and fish until three years of age
+16	afp	brief	Conclusive studies are not yet available to permit definitive recommendations.
+17	fda_peanut	page 7	there was no evidence that delaying introduction of allergenic foods, such as peanut, beyond 4-6 months of age has a significant protective effect
+18	fda_peanut	page 11	17.2% of the avoidance group and 3.2% of the consumption group were allergic to peanuts
+19	asp2009	summary	The USPSTF recommends the use of aspirin for men age 45 to 79 years when the potential benefit due to a reduction in myocardial infarctions outweighs the potential harm due to an increase in gastrointestinal hemorrhage.
+20	asp2009	rationale	there is high certainty that the net benefit is substantial.
+21	asp2022	update	the decision to initiate low-dose aspirin use in adults aged 60 to 69 years who have a 10% or greater 10-year CVD risk should be an individual one.
+22	asp2022	summary	The USPSTF recommends against initiating low-dose aspirin use for the primary prevention of CVD in adults 60 years or older.
+23	asp2022	evidence	13 randomized clinical trials (RCTs) involving 161,680 participants
+24	gao	page 8	In 1995, the American Pain Society recommended that pain should be treated as the fifth vital sign
+25	bodie	page 16	"iatrogenic 'addiction' to opioids legitimately used in the management of pain is very rare"
+26	gao	page 34	The revised label stated that data are not available to "establish the true incidence of addiction in chronic patients."
+27	npc	page 17	In general, patients in pain do not become addicted to opioids.
+28	npc	page 17	patient behaviors that may occur when pain is undertreated, including increased focus on obtaining medications ("drug seeking"), "clock watching," and even illicit drug use or deception.
+29	oxy2014	section 5.1	it can occur in patients appropriately prescribed OXYCONTIN. Addiction can occur at recommended doses and if the drug is misused or abused.
+30	fda_h2026	release	risk statements related to cardiovascular disease, breast cancer and probable dementia were removed

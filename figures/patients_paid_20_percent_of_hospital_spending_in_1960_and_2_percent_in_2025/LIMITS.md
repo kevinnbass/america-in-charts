@@ -1,0 +1,19 @@
+# What these numbers can't carry
+- **Side by side isn't a cause.** Nothing here measures why hospital spending rose. Medicine, age, wages, prices and the number of treatments all changed.
+- **An average of everybody.** The dollars per person divide by the whole population, healthy people included. A patient in a hospital bed can owe thousands of dollars.
+- **What the patient's part is.** Direct payments: coinsurance, deductibles and whatever isn't covered. Premiums for private insurance are not in it, and neither are taxes.
+- **The older reports and the newest table.** The government's report for 1982, printed in 1983, put the patients' part of hospital spending at 12.1%. The table of December 2026 has 5.3% for the same year. The government's journal explained in 1990 that the old number was a remainder: what was left after all known payers, with statistical errors and other hospital income in it. Since then the patient's part is estimated directly. The whole series here comes from the newest table. The reports of the 1960s themselves aren't compared here.
+- **Estimates.** The table is an official estimate, and old years can be revised again. The revision of 2024 changed the patient's part for drugs from 2013 on.
+- **Rounding.** The table gives people in whole millions, so dollars per person for 1960 can be off by about 0.3%. The share of 1960 is 20.47%; the card says 20%.
+- **The price index.** Consumer prices in general (29.6 for 1960, 321.9 for 2025). With an index of medical prices the rise would look different. The shares need no index.
+- **Hospital means all hospital spending:** inpatient and outpatient, every payer, all ages.
+- **The family plan.** Averages for covered workers at firms with ten or more workers; 1,937 firms, answer rate 11%. At small firms the worker's part is higher ($9,687). Many workers can choose between plans: 68% work at a firm that offers more than one type.
+- **The tax rule** has exceptions; the law begins "Except as otherwise provided in this section".
+- **Reasonable cost.** The law of 1965 paid it under rules of the health department and less the patient's deductible and share. Limits on daily routine costs came later, then limits per admission, then the set amounts.
+- **The copay study.** One large insurer, January to June 2013. The comparison is with a national average of what pharmacies were paid, not with the payment for each single prescription. A copay counted only if it was more than $2 higher, or more than 10% higher for drugs above $20. The average excess was $7.69. The authors say that it may not represent current practice.
+- **The contracts of pharmacists.** The study says "some pharmacists"; it gives no number.
+- **The law of 2018** covers private plans; a second law of the same day covers Medicare's drug plans from 2020.
+- **The cash study.** Seventy planned services, prices that hospitals posted as of September 9, 2022, the hospital's own fee only. The cash price is compared with the middle one of the hospital's prices for private insurers. On average, cash was 64% and the insurers' price 58% of the list price, so cash wasn't cheaper overall. It was more often lower at public and nonprofit hospitals and outside big cities.
+- **The estimate before a planned treatment.** It is for private plans, not for Medicare or Medicaid, and it depends on a notice from the hospital or doctor. The departments gave missing technical standards as their reason. The plan of 2026 names September 2026 for the draft. The page doesn't say what came after that plan.
+- **Prices can be looked up.** Insurers of most private plans must have a free online tool that shows a patient's own cost (45 CFR 147.211; older "grandfathered" plans are out). Hospitals must post prices (45 CFR part 180; federal hospitals, those of the Indian health programs and some State hospitals count as complying).
+- **"Customer"** is a word of opinion, not of the table.

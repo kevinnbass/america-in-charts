@@ -602,6 +602,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Patients paid 20% of hospital spending in 1960 and 2% in 2025
+
+![Patients' own share of hospital spending, 20% in 1960 and 2% in 2025, and of prescription drugs, 96% and 11%; under it hospital spending per person in dollars of 2025, $525 and $5,299](figures/patients_paid_20_percent_of_hospital_spending_in_1960_and_2_percent_in_2025/CARD.png)
+
+Americans paid 20.5% of hospital spending out of their own pocket in 1960 and 2.4% in 2025, and 96.0% and 11.2% of spending on prescription drugs from the pharmacy, while hospital spending went from about $525 to $5,299 a person in dollars of 2025. What speaks against a big reading: premiums and taxes aren't in the patient's share, most of the fall at the hospital came before 1980, and the table shows share and spending side by side, not that one caused the other.
+
+Folder: [figures/patients_paid_20_percent_of_hospital_spending_in_1960_and_2_percent_in_2025/](figures/patients_paid_20_percent_of_hospital_spending_in_1960_and_2_percent_in_2025/) · [LIMITS](figures/patients_paid_20_percent_of_hospital_spending_in_1960_and_2_percent_in_2025/LIMITS.md)
+
 #### Your bank can report you to the government. It can't tell you.
 
 ![The words of the law: no bank may notify any person involved in the transaction that the transaction has been reported. 2.8 million reports by banks and credit unions in fiscal 2025](figures/banks_filed_2_8_million_secret_reports_and_wells_fargo_refunded_none_of_25061_zelle_disputes/CARD.png)
@@ -2131,6 +2139,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Medicine was sure first and checked later: babies slept face down for 49 years
+
+![Years from the advice until it was taken back: babies on the stomach 49, hormones to protect the heart 10, no peanuts until age three 8, aspirin from 60 to 79 with grade A 7, pain pills, properly used, addiction very rare 6](figures/medicine_was_sure_first_babies_face_down_49_years_1943_to_1992/CARD.png)
+
+Five pieces of medical advice were given and later taken back: babies on the stomach after 49 years (1943 to 1992), hormones to protect the heart after 10 (1992 to 2002), no peanuts until age three after 8 (2000 to 2008), aspirin from 60 to 79 with grade A after 7 (2009 to 2016), and "very rare" addiction from properly used pain pills after 6 (1995 to 2001). What speaks against a big reading: these are five chosen examples and no rate, the baby advice is counted from a book and not from an official body, and medicine found the errors itself.
+
+Folder: [figures/medicine_was_sure_first_babies_face_down_49_years_1943_to_1992/](figures/medicine_was_sure_first_babies_face_down_49_years_1943_to_1992/) · [LIMITS](figures/medicine_was_sure_first_babies_face_down_49_years_1943_to_1992/LIMITS.md)
 
 #### The FDA's line for bugs in food: 400 insect pieces in 50 grams of cinnamon
 
