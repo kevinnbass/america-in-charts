@@ -1,0 +1,32 @@
+key	paper	page	words
+goal	TIGTA 2026-100-050	PDF 9, printed 5	The IRS aims to resolve IDT claims within 120 calendar days of receipt.
+sample	TIGTA 2026-100-050	PDF 9, printed 5	We reviewed a stratified random sample of 114 IDT cases (82 IDT 1 and 32 IDT 3 cases) closed during FY 2023 and determined that the average processing time was 655 calendar days. Only 4 of the cases in our sample were closed within the 120-day time frame. We also determined that these cases spent most of their time (on average 533 of the 655 calendar days) in the unassigned inventory.
+unassigned	TIGTA 2026-100-050	PDF 9, printed 5	These cases are worked on a first-in, first-out basis, and the case remains unassigned until an assistor becomes available to work on the case.
+fast	TIGTA 2026-100-050	PDF 9, printed 5	54 percent of the IDT 1 and 44 percent of IDT 3 cases that we reviewed were closed within 30 calendar days of assignment to an assistor.
+three	TIGTA 2026-100-050	PDF 10, printed 6	In 3 other examples, the cases remained in unassigned inventory for more than 2 years (more than 730 calendar days) before they were assigned to an IDTVA assistor and then processed within the same day.
+held	TIGTA 2026-100-050	PDF 6, printed 2	if a duplicate return was filed, the IRS generally withholds all taxpayer refunds for any tax year where the refund has not been issued until the IDTVA assistors make a final determination on the case.
+receipts	TIGTA 2026-100-050	PDF 6, printed 2	Receipts 87,734 330,169 231,272 297,563 289,627 267,193
+closures	TIGTA 2026-100-050	PDF 6, printed 2	Closures 44,710 113,928 156,425 158,028 301,332 425,061
+ending	TIGTA 2026-100-050	PDF 6, printed 2	54,690 270,931 345,778 485,313 473,608 315,740
+notidt	TIGTA 2026-100-050	PDF 11, printed 7	IDTVA management determined that close to 70 percent of IDT 3 closed cases were not actually IDT.
+calls	TIGTA 2026-100-050	PDF 16, printed 12	Some of these taxpayers made anywhere from 21 to 57 phone calls to the IRS.
+response	TIGTA 2026-100-050	PDF 23, printed 19 (scanned letter of August 21, 2026, copied by eye)	We are also prioritizing taxpayer-reported identity theft cases and cases in which a taxpayer may be waiting for a refund or for an overpayment to be applied to the next tax year. For these prioritized cases, the average closure time fell to 201 days - 379 days shorter than the overall FY 2026 average of 580 days through June 2026. As of July 25, 2026, the tax-related identity theft inventory was 256,988 cases, below the FY 2021 pandemic-level inventory of 270,931. These results show progress, but processing times remain too long, and we will continue working to reduce both the backlog and the time taxpayers wait.
+all2024	NTA 2024 chapter	PDF 4, printed 37	The 676-day average time period in FY 2024 is for IDTVA cases AM works that make up the vast majority of IDTVA cases. These cases include individual IDTVA cases worked in AM but do not include individual IDTVA cases involving a compliance issue worked in AM. The time period for all IDTVA cases averaged slightly less at 637 days to reach resolution.
+clock	NTA 2024 chapter	PDF 4, printed 37	Cycle time begins with IDTVA receipt of the identity theft claim and ends when the IDTVA employee takes action to correct the taxpayer’s account.
+years	NTA 2024 chapter	PDF 4, printed 37, figure 2.3.1 (labels of the figure, by year)	FY 2020 129 days; FY 2021 279 days; FY 2022 399 days; FY 2023 556 days; FY 2024 676 days
+assigned	NTA 2024 chapter	PDF 5, printed 38	the IRS reports the average case resolution time after assignment to an IDTVA employee is only 30-40 days.
+phones	NTA 2024 chapter	PDF 7, printed 40	the business decision to siphon IDTVA employees from casework to answer phones during the 2024 filing season.
+y2025	NTA 2025 report	PDF 197, printed 162	In 2023, it took an average of 556 days to resolve an IDT issue. In 2024, that number went up to an average of 676 days, but declined to 630 days in FY 2025.
+y2026	NTA FY2027 objectives	PDF 29, printed 12, figure 2.6 (labels of the figure)	IDTVA Cases Average Processing Time, FYs 2024-2026: 676 days; 630 days; 600 days, FY 2026 (Through April 2026)
+manual	IRS manual 25.23.2.2.3, October 1, 2026	web page	on average it is taking us 580 days to resolve identity theft cases.
+page550	IRS page on victim assistance, reviewed November 17, 2026	web page	This is generally within 120 days, but due to extenuating circumstances caused by the pandemic our identity theft inventories have increased dramatically and on average it is taking us 550 days to resolve identity theft cases.
+dontask	IRS page on victim assistance, reviewed November 17, 2026	web page	Do not submit duplicate Forms 14039, nor contact the IRS about the status of your identity theft claim, this will cause delays.
+status	IRS processing status page, reviewed December 31, 2026	web page	Form 14039 , Individual Identify Theft Affidavit January 2026
+pin	IRS page on the IP PIN, reviewed December 18, 2026	web page	An identity protection PIN (IP PIN) is a six-digit number that prevents someone else from filing a tax return using your Social Security number (SSN) or individual taxpayer identification number (ITIN).
+who	IRS page on the IP PIN, reviewed December 18, 2026	web page	Anyone who has an SSN or individual taxpayer identification number (ITIN) and is able to verify his/her identity is eligible to enroll into the IP PIN program.
+offline	IRS page on the IP PIN, reviewed December 18, 2026	web page	The online identity protection PIN system will be offline for maintenance effective Monday, Nov. 16, 2026, until mid-January 2027.
+refunds	NTA 2024 chapter	PDF 7, printed 40	The IRS estimates that 7,500 of the IDTVA cases it closed resulted in the issuance of refunds to victims totaling $45.7 million, an average of over $6,000 per refund.
+open2026	NTA FY2027 objectives	PDF 48, printed 31	over 500,000 IDTVA cases remain open.
+long	TIGTA 2026-100-050	PDF 10, printed 6	> 300 Days 16 20% 7 22%
+lost	TIGTA 2026-100-050	PDF 23, printed 19 (scanned letter of August 21, 2026, copied by eye)	while Identity Theft Victim Assistance (IDTVA) lost approximately 300 employees through attrition in 2025, about 20 percent of its workforce.
+assistants	NTA 2024 chapter	PDF 6, printed 39	the 2023 filing season, the IRS temporarily siphoned IDTVA employees from working identity theft cases over to answering phone calls.

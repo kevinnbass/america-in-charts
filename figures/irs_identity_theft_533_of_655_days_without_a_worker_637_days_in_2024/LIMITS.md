@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Two counts, two years.** 655 and 533 days are averages of 114 sampled cases closed in fiscal 2023. 637 days is the average of all cases in fiscal 2024. The one can't be subtracted from the other.
+- **Why 655 and 556 differ for the same year.** The auditors drew 82 cases that taxpayers had reported and 32 that the IRS had flagged. The yearly average of 556 days is the IRS's own count of a wider group. The reports don't reconcile the two.
+- **The sample.** Random, in two groups, at 90 percent confidence. The report gives no margin for the 655 or the 533 days.
+- **122 days** is 655 minus 533, our subtraction. It holds the time in which computers update, and it's an average with long cases in it: 54% of the cases that taxpayers reported were closed within 30 days after a worker was assigned, and 20% took more than 300.
+- **676 or 637.** The yearly line leaves out cases with a compliance issue. With them, 2024 is 637. The reports print the number for all cases only for 2024.
+- **2026 isn't a full year.** 600 days runs through April. In its letter the IRS has 580 days through June, for the overall average.
+- **550, 580 and January 2026.** In late 2026 the IRS gave three signs of the wait: 550 days on its page for victims, 580 in its manual, and affidavits from January 2026 in work on December 31, 2026. The first two are averages of closed cases, the third is the month that is being worked on. Closed cases that are old pull an average up, so a new case can take less.
+- **201 days** is the IRS's number for the cases it puts first. The letter doesn't say how many cases that is.
+- **Open cases.** The Taxpayer Advocate writes of more than 500,000 open cases in April 2026. The IRS counted 315,740 at the end of September 2025 and 256,988 in July 2026. The reports don't explain the difference, so the card and the finding don't use it.
+- **Cases, not people, and not always a theft.** Some are two parents who claim the same child.
+- **Refunds.** The IRS generally holds a refund when there are two returns. Not every case has a refund in it. The prioritized cases that closed by October 2024 had an average refund of over $6,000.
+- **No single cause.** The reports name the flood of cases after 2020, the order first in, first out, workers sent to answer phones in the filing seasons of 2023 and 2024, and lost staff. They don't give each a share.

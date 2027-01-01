@@ -1,0 +1,32 @@
+id	paper	place	passage
+irs_days	IRS, Billing and Collections	Reasonable efforts	The final regulations provide a 120-day “notification period” and a 240-day “application period,” both beginning on the date the first “post-discharge” billing statement is provided.
+irs_refund	IRS, Billing and Collections	Requirements when an individual is determined to be FAP eligible	the hospital facility is required to refund any excess payments made by the FAP-eligible individual for the care (whether to the hospital facility or any other party to whom the hospital facility has referred or sold the individual's debt for the care)
+irs_pause	IRS, Billing and Collections	Receipt of complete FAP applications	Suspends any ECAs taken against the individual to obtain payment for the care,
+irs_reason	IRS, Billing and Collections	Receipt of complete FAP applications	Notifies the individual in writing of the FAP-eligibility determination and the basis for the determination.
+rule_accept	26 CFR 1.501(r)-1	paragraph (b)(3)	the period during which a hospital facility must accept and process an application for financial assistance under its FAP
+irs_publicize	IRS, Financial Assistance Policy	Notifying and informing visitors	include a conspicuous written notice on billing statements
+irs_paper	IRS, Financial Assistance Policy	FAP must be widely publicized	Making paper copies of the FAP documents available upon request and without charge by mail and in public locations in the hospital facility, including at a minimum in the emergency room (if any) and admissions areas
+irs_doctors	IRS, Financial Assistance Policy	Provider list requirement	It must specify which providers are covered by the hospital facility's FAP and which are not.
+hhs_four	HHS, Poverty Guidelines 2026	48 contiguous States and D.C., family of 4	4 $33,000
+cc_bills	Cleveland Clinic, policy of Jan. 1, 2027	page 7, VIII.B	after up to four billing statements have been sent during a 120-day period, the patient's balance will be referred to a collection agency representing Cleveland Clinic
+cc_after	Cleveland Clinic, policy of Jan. 1, 2027	page 7, VIII.B	A patient may apply for financial assistance under this Policy even after the patient's unpaid balance has been referred to a collection agency.
+cc_240	Cleveland Clinic, policy of Jan. 1, 2027	page 7, VIII.A	submitted within 240 days of the first billing statement with respect to the unpaid balance or, if later, the date on which a collection agency working on behalf of the Cleveland Clinic returns the unpaid balance to the Clinic
+cc_credit	Cleveland Clinic, policy of Jan. 1, 2027	page 7, VIII.B	Cleveland Clinic and its collection agencies do not report to credit bureaus nor do they pursue wage garnishments or similar collection actions.
+cc_free	Cleveland Clinic, policy of Jan. 1, 2027	page 6, VII	If your Annual Family Income is up to 250% of the FPG, you will receive free care.
+cc_lower	Cleveland Clinic, policy of Jan. 1, 2027	page 6, VII	If your Annual Family Income is between 251% and 400% of the FPG, you will receive care discounted from gross charges
+cc_25	Cleveland Clinic, policy of Jan. 1, 2027	page 3, IV.A	charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income
+kp_form	Kaiser Permanente, Northern California form, Feb. 2026	page 1	Your out-of-pocket health care costs incurred for emergency or medically necessary care, dental care, and medication over a 12-month period are equal to or more than 10% of your gross household income.
+kp_policy	Kaiser Permanente, policy NATL.CB.307, in effect Jan. 1, 2025	pages 14, 5.6.2.1	A patient of any gross household income level with paid and unpaid bills for eligible services over the 12-month period prior to application greater than or equal to 10% of annual household income is eligible for full financial assistance.
+kp_free	Kaiser Permanente, Southern California addendum	page 33, VI	0% - 200% 100% Discount (Full)
+kp_lower	Kaiser Permanente, Southern California addendum	page 33, VI	201% - 400% 50% Discount (Partial)
+kp_filing_10	Kaiser Foundation Hospitals, Form 990 for 2025	Schedule H, Part V, line 13h	A PATIENT OF ANY HOUSEHOLD INCOME LEVEL WITH INCURRED OUT-OF-POCKET MEDICAL AND PHARMACY EXPENSES FOR ELIGIBLE SERVICES OVER A 12-MONTH PERIOD GREATER THAN OR EQUAL TO 10% OF THEIR ANNUAL HOUSEHOLD INCOME IS ELIGIBLE FOR FREE CARE.
+kp_filing_15	Kaiser Foundation Hospitals, Form 990 for 2025	Schedule H, Part VI, on Part I line 3c	GREATER THAN OR EQUAL TO 15% OF ANNUAL HOUSEHOLD INCOME IS ELIGIBLE TO RECEIVE FREE OR DISCOUNTED CARE THROUGH THE HIGH MEDICAL EXPENSE CRITERIA.
+nm_table	Northwestern Memorial HealthCare, policy FIN 03.0012	page 11, family of 4	4 $33,000 $45,540.00 $82,500 $132,000 $198,000
+nm_insured	Northwestern Memorial HealthCare, policy FIN 03.0012	page 14	shall be eligible for a 100% discount. The discount shall be applied to co-insurance and deductibles
+nm_cap	Northwestern Memorial HealthCare, policy FIN 03.0012	page 14	exceed, during any twelve-month period, 25% of the Applicant's Household Income.
+mgb_40	Mass General Brigham, policy for fiscal year 2026	page 6, III.B.1	For families with an income of more than 600%, the threshold is medical bills exceeding 40% of their income.
+mgb_table	Mass General Brigham, policy for fiscal year 2026	page 12, acute care hospitals	0 to 150% 100%1
+mgb_300	Mass General Brigham, policy for fiscal year 2026	page 6, III.B.1	Discounts based solely on income are generally limited to patients with family incomes less than or equal to 300% of the Federal Poverty Guidelines (FPG)
+mayo_25	Mayo Clinic Group Return, Form 990 for 2025	Schedule H, Part V, line 13h	IF A PATIENT BALANCE EXCEEDS 25% OF THE ANNUAL HOUSEHOLD INCOME, BUT THE PATIENT DOES NOT QUALIFY BASED ON FPG, CHARITY WILL BE ADJUSTED TO A MINIMUM OF THE AMOUNT GENERALLY BILLED (AGB).
+mayo_free	Mayo Clinic Group Return, Form 990 for 2025	Schedule H, Part V, line 13a: free care, then lower prices	200.000000000000 ... 400.000000000000
+mayo_pause	Mayo Clinic Group Return, Form 990 for 2025	Schedule H, Part VI, on Part III line 9b	COLLECTION ACTIVITY IS SUSPENDED UNTIL MAYO REVIEWS THE ACCOUNT FOR FINANCIAL ASSISTANCE ELIGIBILITY BASED ON SUBMISSION OF REQUESTED INFORMATION.

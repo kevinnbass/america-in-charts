@@ -1,0 +1,16 @@
+key	source_key	page	exact_words
+barred	law2020	134 Stat. 2050, page 870 of the file	an entity that is an issuer, the securities of which are listed on an exchange registered as a national securities exchange under section 6 of the Securities Exchange Act of 1934 (15 U.S.C. 78f), shall be ineligible to receive a covered loan under this paragraph.
+owner	law2020	134 Stat. 2013, page 833 of the file	With respect to a business concern made eligible by clause (iii)(II) or clause (iv)(IV) of this subparagraph, the Administrator shall not consider whether any affiliated entity, which for purposes of this subclause shall include any entity that owns or controls such business concern, is an issuer.
+size	law2020	134 Stat. 2012, page 832 of the file	that employs not more than 500 employees, or the size standard established by the Administrator for the North American Industry Classification System code applicable to the business concern, per physical location of such business concern
+promise	law2020	134 Stat. 2012, page 832 of the file	makes a good faith certification that proceeds of the loan will be used to support expenses at the component of the included business concern that produces or distributes locally focused or emergency information.
+rule	rule2021	86 FR 3698, page 752 of the file	SBA will not consider whether a news organization that is eligible under the conditions described in subsection 1.f. and 1.g.vi. is affiliated with an entity, which includes any entity that owns or controls such news organization, that is an issuer
+together	rule2021	86 FR 3698, page 752 of the file	In most cases, a borrower will be considered together with its affiliates for purposes of determining eligibility for the PPP.
+restaurants	rule2021	86 FR 3714, page 768 of the file	any single business entity that is assigned a NAICS code beginning with 72 (including hotels and restaurants) and employs not more than 500 employees per physical location is eligible to receive a First Draw PPP Loan.
+cap	rule2021	86 FR 3702, page 756 of the file	businesses that are part of a single corporate group shall in no event receive more than $20,000,000 of PPP loans in the aggregate.
+maximum	rule2021	86 FR 3699, page 753 of the file	the maximum loan amount for First Draw PPP Loans is the lesser of $10 million or an amount that you will calculate using a payroll-based formula
+internet	law2021	135 Stat. 84, page 82 of the file	by striking 'business concern made eligible by clause (iii)(II) or clause (iv)(IV) of this subparagraph' and inserting 'business concern made eligible by subclause (II) or (IV) of clause (iii) or subclause (IV) or (V) of clause (iv) of this subparagraph'
+gannett	gannett2021	Note 1	the Company received Paycheck Protection Program ("PPP") funding in support of certain of our locations that were meaningfully affected by the COVID-19 pandemic totaling $16.4 million
+forgiven	gannett2021	Note 1	during 2021, the Company received forgiveness for all of such loans
+usatoday	gannett2021	Note 1	Our current portfolio of media assets includes USA TODAY, local media organizations in 45 states in the U.S.
+exchange	gannett2021	cover page	NYSE
+ticker	gannett2021	cover page	GCI

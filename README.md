@@ -530,6 +530,30 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### You have 240 days to ask a nonprofit hospital for free care
+
+![The hospital must take your application for 240 days; no lawsuit and no credit report for 120 days; and the IRS passage on refunds](figures/hospitals_must_take_free_care_applications_for_240_days/CARD.png)
+
+A nonprofit hospital must accept an application for financial help for at least 240 days after the first bill, and Mayo Clinic's own check marked $181 million of bills in collections, 2023 to August 2025, that might have qualified for its aid; in 2026 a family of four can get free care up to $82,500 at Northwestern Medicine and Cleveland Clinic. What speaks against a big reading: the $181 million is Mayo's own estimate and no count of patients or wrong bills, its share of bad debt fell from 41.6% to 10.0%, each hospital sets its own limits, and the rule binds nonprofit hospitals only.
+
+Folder: [figures/hospitals_must_take_free_care_applications_for_240_days/](figures/hospitals_must_take_free_care_applications_for_240_days/) · [LIMITS](figures/hospitals_must_take_free_care_applications_for_240_days/LIMITS.md)
+
+#### IRS identity theft cases: 533 of 655 days with no worker assigned, 637 days on average in 2024
+
+![114 closed IRS cases: 533 days with no worker assigned and 122 days after that, against a goal of 120 days](figures/irs_identity_theft_533_of_655_days_without_a_worker_637_days_in_2024/CARD.png)
+
+In 114 identity theft cases that the IRS closed in fiscal 2023, the average case took 655 days, and for 533 of them no worker had been assigned; in fiscal 2024 the average for all such cases was 637 days, against a goal of 120. What speaks against a big reading: the average has come down since, to 580 days in fiscal 2026 through June and to 201 days for the cases the IRS now puts first, and not every case turned out to be a theft or held up a refund.
+
+Folder: [figures/irs_identity_theft_533_of_655_days_without_a_worker_637_days_in_2024/](figures/irs_identity_theft_533_of_655_days_without_a_worker_637_days_in_2024/) · [LIMITS](figures/irs_identity_theft_533_of_655_days_without_a_worker_637_days_in_2024/LIMITS.md)
+
+#### The IRS tells thieves to report their loot as income
+
+![The entry "Stolen property" of page 36, cut out of the guide and marked, and the number 22: yearly editions in a row with an entry for thieves](figures/the_irs_tells_thieves_to_report_their_loot_22_yearly_editions_2004_to_2025/CARD.png)
+
+The IRS guide to income for 2025 tax returns tells anyone who steals property to report its fair market value as income in the year of the theft, unless it goes back to its rightful owner in the same year, and 22 yearly editions in a row, for 2004 to 2025, have that entry. What speaks against a big reading: the rule is old and has a reason, since the Supreme Court ruled in 1961 that embezzled money is income, gifts and inheritances are usually not taxed as income, and the guide doesn't say how many thieves report.
+
+Folder: [figures/the_irs_tells_thieves_to_report_their_loot_22_yearly_editions_2004_to_2025/](figures/the_irs_tells_thieves_to_report_their_loot_22_yearly_editions_2004_to_2025/) · [LIMITS](figures/the_irs_tells_thieves_to_report_their_loot_22_yearly_editions_2004_to_2025/LIMITS.md)
+
 #### Removal by honor system: 168 of 383 didn't come back
 
 ![The passage of the report: at least 383 released from custody, verbally instructed to return, at least 168 did not](figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/CARD.png)
@@ -1471,6 +1495,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### Congress gave the press its own door to the COVID loans
+
+![Fourteen newspaper loans of $5 million and more: eight after December 27, 2020, six in April 2020](figures/congress_barred_listed_companies_from_covid_loans_but_not_their_news_outlets_gannett_reported_16_4_million/CARD.png)
+
+In December 2020 Congress shut companies on a stock exchange out of new Paycheck Protection loans but told the government not to consider whether a news outlet's owner was one, and Gannett, the owner of USA TODAY, reported $16.4 million in such loans for 2021, all forgiven. What speaks against a big reading: the law allowed it, the loan files don't say which rule let a borrower in, hotels and restaurants had a special rule on size, and six of the 14 biggest newspaper loans came before the exception.
+
+Folder: [figures/congress_barred_listed_companies_from_covid_loans_but_not_their_news_outlets_gannett_reported_16_4_million/](figures/congress_barred_listed_companies_from_covid_loans_but_not_their_news_outlets_gannett_reported_16_4_million/) · [LIMITS](figures/congress_barred_listed_companies_from_covid_loans_but_not_their_news_outlets_gannett_reported_16_4_million/LIMITS.md)
 
 #### Facebook told Biden's White House a true story was "still problematic"
 

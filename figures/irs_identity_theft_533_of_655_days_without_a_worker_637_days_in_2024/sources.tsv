@@ -1,0 +1,9 @@
+file_here	address	opened	sha256_of_the_official_file	what
+passages.tsv	https://www.tigta.gov/sites/default/files/100/2026100050fr.pdf	2027-01-01	a125179c2d527a07c6ba4b403684fe0a135c25b2afa16a7abc487dfb300524ea	the audit report: 114 cases, flow of cases, answer of the IRS (pages 2, 5, 6, 7, 12, 19)
+passages.tsv	https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2024/12/ARC24_MSP_03_Identity-Theft.pdf	2027-01-01	7a405ce7714f15436dc800b1dee743eb6672db9eda9f29988d1e1428cc15cc1b	National Taxpayer Advocate, 2024 report: 637 and 676 days, years 2020 to 2024 (pages 37, 38, 40)
+passages.tsv	https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2026/01/ARC_Publication-2104_2025_Web.pdf	2027-01-01	e5a167b9aea46c4935e2059a936d54dce88c5c30d12b23ec3257b75ab01f10c3	National Taxpayer Advocate, 2025 report: 630 days (page 162)
+passages.tsv	https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2026/06/JRC27_FullReport.pdf	2027-01-01	794334d669840c241d91f5cc99774d10677902b93b658d9b8c5a533dba7c3726	National Taxpayer Advocate, report of June 2026: 600 days through April (page 12)
+passages.tsv	https://www.irs.gov/irm/part25/irm_25-023-002r	2027-01-01	ae64cf667440dc359b5221f2c2848500f8af2e2231d9f16b07af5e184bba5ade	IRS manual, section 25.23.2.2.3, October 1, 2026: 580 days
+passages.tsv	https://www.irs.gov/individuals/how-irs-id-theft-victim-assistance-works	2027-01-01	0bee263455addbd12d47328ca0263561d6b188ec5d429031aaa8c6f65fb246c9	IRS page for victims, reviewed November 17, 2026: 550 days
+passages.tsv	https://www.irs.gov/help/processing-status-for-tax-forms	2027-01-01	689496833e85ab237aa9f8311ccbc3f729c88ad6817741a2652a480a0930619b	IRS page on processing times, reviewed December 31, 2026
+passages.tsv	https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin	2027-01-01	905fdaf19a85f9bf8bb2f95d8390aa926967fdabe822fe711c8725fcc156a7d6	IRS page on the identity protection PIN, reviewed December 18, 2026

@@ -1,0 +1,15 @@
+# What these papers can't carry
+- **Nonprofit hospitals only.** Section 501(r) binds hospitals with tax exemption under Section 501(c)(3). State law can add more, and it isn't shown here.
+- **The federal rule sets no income limit.** It says that there must be a policy, that it must be public and that an application must be taken. Each hospital decides who gets free care.
+- **240 days is the least.** The end comes later if the hospital's 30-day warning before a lawsuit or a credit report runs longer. Hospitals may accept applications at any time.
+- **120 days is about lawsuits, liens, garnishment, credit reports and the sale of a debt.** Handing a bill to a collector isn't one of these acts. Cleveland Clinic does it after up to four bills in 120 days. Where a hospital has itself presumed a patient eligible for a discount, a "reasonable period" stands in place of the 120 days.
+- **The pause needs a complete application.** With an incomplete one the hospital must say what is missing and give time.
+- **Doctors can bill on their own.** The policy must list which ones it covers and which not.
+- **Mayo's $181 million** adds three yearly entries of Schedule H, Part III, line 3. Mayo's words are "would potentially qualify". The return doesn't say how many patients, how much anybody had paid, or what each account owed after the adjustment. The accounts were judged by an approach that Mayo took up in 2023; under its earlier policy they counted as bad debt. The dollars aren't adjusted for prices.
+- **Kaiser's papers differ.** Its form for Northern California (February 2026), its policy in effect January 1, 2025 and one line of its tax return for 2025 say 10% of income. Another line of the same return says 15% for the same hospitals. This page follows the form. Premiums don't count, and bills from others count only after their own aid was asked for.
+- **Kaiser and Mayo in the income table** stand on a policy of 2025 and a tax return for 2025, with the poverty line of 2026.
+- **Northwestern Medicine:** Illinois residents, except in emergencies. Copays and out-of-network care aren't covered. With insurance and an income over 250% of the poverty line, the discount is only for care that the plan doesn't cover. Large savings may be counted.
+- **Cleveland Clinic:** the income limits are for patients without insurance, or whose insurance is used up or leaves out the care. Transplants, outpatient drugs, dental care and some others aren't covered. Ohio and Nevada; Florida has its own policy.
+- **Mass General Brigham:** the policy is dated January 1, 2026, with a review due January 1, 2027. Residents of Massachusetts and New Hampshire, and emergencies. Its website leaves insurance copays and deductibles out of the income discount. The discount for big medical costs isn't given at Wentworth-Douglass Hospital.
+- **Five groups were chosen for their size and for different States.** They are no sample of American hospitals.
+- **This is no legal advice.** The policy of the hospital that sent the bill decides.

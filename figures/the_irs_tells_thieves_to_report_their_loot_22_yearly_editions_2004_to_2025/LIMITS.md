@@ -1,0 +1,12 @@
+# What this can't carry
+- **Income to report is not the same as tax due.** What somebody owes depends on the whole return.
+- **Nobody is counted.** The guide has no number of thieves who report, of audits or of dollars collected.
+- **A return is not a pardon, and not a promise of a knock on the door either.** The instructions for the 2025 Form 1040 say on page 120 that tax returns are generally confidential under section 6103 of the tax code, and that the code allows disclosures, among them to the Justice Department to enforce the tax laws.
+- **The exception is narrow.** It covers property returned to its rightful owner in the year of the theft. Later repayments are treated in the guide's section "Repayments", pages 36 and 37, with limits.
+- **"22 in a row" counts editions, not laws.** They are the editions for the tax years 2004 to 2025 on the IRS's list, which starts with 1995. An entry of its own starts with the edition for 2004. Editions before 1995 are not on that list. When the tax duty itself began is a question of law, not of this count.
+- **The words changed a little.** "Fair market value" became "FMV" in the edition for 2018, and a comma moved in the edition for 2022. The exact words of 2025 are in the editions for 2022 to 2025.
+- **The Supreme Court's case was about embezzled money.** The guide, not the Court, supplies the value to report and the exception. Chief Justice Warren's opinion was joined by two justices; three more agreed that the decision of 1946 should go, which makes six.
+- **"Under presidents of both parties"** says only that the entry is older than any one government. The rule comes from the law and the courts.
+- **The sofa and the burglar** in the post are examples. The guide speaks of property that was lost or abandoned and of stolen property.
+- **Gifts.** "In most cases" they aren't income; the guide names exceptions.
+- **Curly quotation marks and apostrophes** are printed straight, and hyphens at the end of a line are taken out.
