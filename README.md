@@ -602,6 +602,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Your bank can report you to the government. It can't tell you.
+
+![The words of the law: no bank may notify any person involved in the transaction that the transaction has been reported. 2.8 million reports by banks and credit unions in fiscal 2025](figures/banks_filed_2_8_million_secret_reports_and_wells_fargo_refunded_none_of_25061_zelle_disputes/CARD.png)
+
+Banks and credit unions sent the government 2.8 million suspicious activity reports in fiscal 2025, which the law forbids them to tell the customer about; in 2020 Wells Fargo refunded none of 25,061 Zelle payments disputed over scams and bad deals and JPMorgan Chase three of 41,390. What speaks against a big reading: the papers are about different banks and years, the Zelle counts also hold disputes over goods and services, the law generally requires no refund for payments that customers sent themselves, and by 2023 the three biggest banks together paid back 12 percent.
+
+Folder: [figures/banks_filed_2_8_million_secret_reports_and_wells_fargo_refunded_none_of_25061_zelle_disputes/](figures/banks_filed_2_8_million_secret_reports_and_wells_fargo_refunded_none_of_25061_zelle_disputes/) · [LIMITS](figures/banks_filed_2_8_million_secret_reports_and_wells_fargo_refunded_none_of_25061_zelle_disputes/LIMITS.md)
+
 #### Since 2010, doctors can't send patients on traditional Medicare to a new hospital that they own
 
 ![Two sentences of one letter of the American Hospital Association, July 8, 2025: its members "welcome competition", and Congress should "preserve the ban on physician self-referrals to new POHs"](figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_grow/CARD.png)
@@ -1566,6 +1574,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### The wait for an execution went from 6 years to 23
+
+![Average years from the last death sentence to the execution, every year from 1984 to 2023: about 6 in 1984, about 23 in 2023](figures/wait_for_an_execution_6_years_in_1984_23_years_in_2023/CARD.png)
+
+American prisoners executed in 1984 had spent 74 months on average since their last death sentence, those executed in 2023 had spent 279 months, and of 8,466 people sentenced to death from 1973 to 2013, 1,359 had been executed by the end of 2013. What speaks against a big reading: the wait covers only the 21 and 24 prisoners executed in those years, a sentence that a court strikes down can be the law at work, and executions rose again to 47 in 2025 and 42 in 2026 by a nonprofit's count.
+
+Folder: [figures/wait_for_an_execution_6_years_in_1984_23_years_in_2023/](figures/wait_for_an_execution_6_years_in_1984_23_years_in_2023/) · [LIMITS](figures/wait_for_an_execution_6_years_in_1984_23_years_in_2023/LIMITS.md)
+
 #### In America you can be innocent and still get the bill
 
 ![The passage of Minnesota's law, with the words "an innocent owner" and "until the innocent owner pays" marked in yellow](figures/innocent_owner_still_pays_and_no_conviction_on_record_for_163_of_445_cash_forfeitures/CARD.png)
@@ -1743,6 +1759,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### Jensen Huang made 80 Times headlines in 31 days, Sam Bankman-Fried 23, Sam Altman 21
+
+![Three bars: Jensen Huang 80 headlines, Sam Bankman-Fried 23, Sam Altman 21, in 31 days each](figures/times_headlines_in_31_days_jensen_huang_80_bankman_fried_23_altman_21/CARD.png)
+
+In the 31 days from October 28 to November 27, 2026, The New York Times put Jensen Huang's name into 80 headlines, against 23 for Sam Bankman-Fried when FTX collapsed in 2022 and 21 for Sam Altman when OpenAI fired him and took him back in 2023. What speaks against a big reading: the three stories aren't alike, with headlines that name only the company or ChatGPT it is 135, 52 and 50, Bankman-Fried had not been convicted then, and in headlines that Techmeme listed in November 2026 the Times was 11th of the 35 newsrooms compared by the number that name Huang and 23rd by their share.
+
+Folder: [figures/times_headlines_in_31_days_jensen_huang_80_bankman_fried_23_altman_21/](figures/times_headlines_in_31_days_jensen_huang_80_bankman_fried_23_altman_21/) · [LIMITS](figures/times_headlines_in_31_days_jensen_huang_80_bankman_fried_23_altman_21/LIMITS.md)
 
 #### The Times named Google and its lawsuits, not its Google deal: 8 pieces
 

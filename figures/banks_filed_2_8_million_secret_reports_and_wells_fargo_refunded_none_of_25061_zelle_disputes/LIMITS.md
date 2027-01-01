@@ -1,0 +1,17 @@
+# What these papers can't carry
+- **Separate papers.** No paper here says that a bank refuses refunds because it reports customers, or that one bank did everything on this page.
+- **Who wrote them.** The Zelle report is by the majority staff of a Senate subcommittee. The two reports on January 2021 are interim staff reports of a House committee. The complaint is New York's side of a lawsuit. The report on closed accounts is by a regulator under an order of the President.
+- **Disputed as scams.** JPMorgan's category held "scams, merchandise dispute, services dispute, or similar situation". Wells Fargo had no separate category for scams before 2023; its older one included goods and services. A dispute isn't proof of a scam.
+- **JPMorgan's total** is the subcommittee's sum of payments refunded and not refunded.
+- **Paid back** means paid back in full. The banks gave no totals for partial refunds.
+- **Bank of America** had no separate count before the third quarter of 2020, so 2020 can't be compared for it.
+- **After 2023.** The report ends with 2023. It gives no refund rates for 2024 to 2026.
+- **When a thief sends the money,** the customer can still bear a part: up to $50 or $500 after a lost card, more if he waits over 60 days after the statement, and all of it if he gave somebody the card and the code himself. Details: 12 CFR 1005.2(m) and 1005.6.
+- **$186 and $1,090** compare two accounts over one period in dollars of the day. They are an example, no customer's loss.
+- **The appeal** is described from a secondary source of December 22, 2026.
+- **Closure letters.** The office gives no count or share of the letters without a reason. Law or contract can still require notice in some cases, and State law can add rights. The office says that it may propose more rules.
+- **2.8 million** is FinCEN's rounded number for fiscal 2025. Its statistics by calendar year are lower: 2,037,214 for 2024. The review doesn't explain the difference. One customer can be in many reports, and a report can be about somebody who isn't a customer.
+- **No lawsuit.** The law protects the bank against "any person", but not against a case brought by the government.
+- **The report duty** has two other grounds: money from crime, and dodging the rules. A large payment alone isn't enough.
+- **211** is a witness's memory. The filing itself isn't public. The papers don't say what came of it for anybody in it, or how many were in it because of a weapon.
+- **Was it ordered?** The witness said that filing was up to the bank.

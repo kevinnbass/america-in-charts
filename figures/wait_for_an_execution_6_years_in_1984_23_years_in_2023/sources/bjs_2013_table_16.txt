@@ -1,0 +1,53 @@
+# Bureau of Justice Statistics, Capital Punishment, 2013 - Statistical Tables, December 2014, page 19. Text of the table as printed.
+TABLE 16
+Prisoners sentenced to death and the outcome of the sentence, by year of sentencing, 1973–2013
+                        Number                             Number of prisoners removed from under sentence of death               Remaining under
+                        sentenced                       Other      Appeal or higher courts overturned     Sentence Other/ unknown sentence of death,
+Year of sentence        to death        Execution       death Capital statute Conviction Sentence commuted removals               12/31/2013
+   Total, 1973–2013       8,466            1,359         509        523             890          1,781         392         33          2,979
+1973                         42                2           0          14              9              8           9          0              0
+1974                        149               11           5          65             15             30          22          1              0
+1975                        298                6           5        171              24             67          21          2              2
+1976                        232               14           6        136              17             42          15          0              2
+1977                        137               19           5          40             26             34           7          0              6
+1978                        183               38           7          21             36             67           8          0              6
+1979                        150               28          16           2             28             60           6          1              9
+1980                        172               47          16           4             30             55          12          0              8
+1981                        223               58          16           0             43             82          12          1             11
+1982                        265               67          26           0             42             86          12          0             32
+1983                        252               69          28           1             31             72          15          2             34
+1984                        286               72          21           2             46             80          13          8             44
+1985                        258               53          14           1             44             89          15          4             38
+1986                        301               75          26           1             50             73          14          5             57
+1987                        288               59          29           7             45             83          10          7             48
+1988                        287               64          20           1             38             80          14          0             70
+1989                        255               48          23           0             33             73          13          1             64
+1990                        250               51          22           2             37             59          18          1             60
+1991                        267               45          15           2             38             62          11          0             94
+1992                        283               51          20           0             28             60          23          0            101
+1993                        290               67          21           3             23             49          15          0            112
+1994                        311               74          13          10             37             60          15          0            102
+1995                        310               67          20           6             22             50          14          0            131
+1996                        315               46          20           4             21             66          15          0            143
+1997                        266               35          15           3             21             42          11          0            139
+1998                        295               50          15           4             22             53           9          0            142
+1999                        279               36          16           8             23             39          10          0            147
+2000                        223               28          16           4             12             36           9          0            118
+2001                        153               16          12           3              7             26           2          0             87
+2002                        166               25           6           3              3             23           5          0            101
+2003                        151               19          10           1              8             14           1          0             98
+2004                        138               10           5           1              5             16           5          0             96
+2005                        140                1           6           0              3             14           1          0            115
+2006                        123                1           4           0              7              6           3          0            102
+2007                        126                2           3           2              7              5           2          0            105
+2008                        120                2           3           0              3             10           3          0             99
+2009                        118                1           1           1              0              7           1          0            107
+2010                        114                0           1           0              6              2           1          0            104
+2011                         85                2           1           0              0              1           0          0             81
+2012                         82                0           1           0              0              0           0          0             81
+2013                         83                0           0           0              0              0           0          0             83
+Note: In 1972, the U.S. Supreme Court invalidated capital punishment statutes in several states (Furman v. Georgia, 408 U.S. 238 (1972)), effecting a moratorium on
+executions. Executions resumed in 1977 when the Supreme Court found that revisions to several state statutes had effectively addressed the issues previously held
+unconstitutional (Gregg v. Georgia, 428 U.S. 153 (1976) and its companion cases). Some inmates executed since 1977 or currently under sentence of death were
+sentenced prior to 1977. For persons sentenced to death more than once, the numbers are based on the most recent death sentence.
+Source: Bureau of Justice Statistics, National Prisoner Statistics Program (NPS-8), 2013.

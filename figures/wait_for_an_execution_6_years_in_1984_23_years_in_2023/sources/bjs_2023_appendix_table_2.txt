@@ -1,0 +1,32 @@
+# The same report, page 17. Text of the table as printed.
+APPENDIX TABLE 2
+Counts for figure 2: Number of prisoners received and removed from under sentence of death, 1973–2023
+Year                        Received                     Removed                  Year           Received   Removed
+1973                           44                          240                    1999             287        221
+1974                          161                           55                    2000             235        173
+1975                          318                           67                    2001             164        194
+1976                          249                          317                    2002             173        191
+1977                          159                          156                    2003             157        349
+1978                          211                          150                    2004             141        197
+1979                          172                           61                    2005             143        216
+1980                          202                          101                    2006             126        146
+1981                          249                           84                    2007             129        140
+1982                          287                           79                    2008             122        137
+1983                          266                          123                    2009             118        167
+1984                          306                           90                    2010             116        143
+1985                          292                          130                    2011              84        156
+1986                          319                          109                    2012              85        125
+1987                          311                          142                    2013              85        118
+1988                          317                          165                    2014              70        116
+1989                          274                          149                    2015              54        123
+1990                          270                          152                    2016              35         99
+1991                          284                          159                    2017              38        151
+1992                          300                          173                    2018              41        117
+1993                          300                          163                    2019              36        101
+1994                          330                          153                    2020              16        115
+1995                          326                          171                    2021              16        104
+1996                          323                          155                    2022              17        107
+1997                          282                          187                    2023              15         88
+1998                          311                          175
+Note: Removals could be due to any cause, including execution, other death, or appeal.
+Source: Bureau of Justice Statistics, National Prisoner Statistics program (NPS-8), 1973–2023.
