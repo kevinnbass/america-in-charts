@@ -1,0 +1,197 @@
+year	sex	answer	percent	standard_error	students
+1976	boys	never go out with a date	14.81	0.48	7445
+1977	boys	never go out with a date	13.45	0.45	7838
+1978	boys	never go out with a date	13.35	0.42	7807
+1979	boys	never go out with a date	12.23	0.42	7338
+1980	boys	never go out with a date	12.38	0.44	7442
+1981	boys	never go out with a date	13.36	0.43	8189
+1982	boys	never go out with a date	13.74	0.43	8381
+1983	boys	never go out with a date	13.01	0.44	7497
+1984	boys	never go out with a date	13.79	0.46	7112
+1985	boys	never go out with a date	13.22	0.46	7069
+1986	boys	never go out with a date	14.17	0.49	6796
+1987	boys	never go out with a date	13.08	0.46	7299
+1988	boys	never go out with a date	13.55	0.46	7569
+1989	boys	never go out with a date	13.53	0.45	7922
+1990	boys	never go out with a date	14.44	0.47	7356
+1991	boys	never go out with a date	13.66	0.48	7235
+1992	boys	never go out with a date	15.15	0.52	6937
+1993	boys	never go out with a date	15.92	0.52	6937
+1994	boys	never go out with a date	17.22	0.54	6607
+1995	boys	never go out with a date	16.88	0.52	6732
+1996	boys	never go out with a date	18.06	0.59	6221
+1997	boys	never go out with a date	19.32	0.56	6682
+1998	boys	never go out with a date	20.23	0.57	6597
+1999	boys	never go out with a date	19.43	0.6	6078
+2000	boys	never go out with a date	20.56	0.67	5434
+2001	boys	never go out with a date	22.47	0.68	5498
+2002	boys	never go out with a date	23.51	0.69	5598
+2003	boys	never go out with a date	25.98	0.66	6301
+2004	boys	never go out with a date	27.31	0.64	6520
+2005	boys	never go out with a date	28.36	0.64	6463
+2006	boys	never go out with a date	27.57	0.65	6261
+2007	boys	never go out with a date	27.24	0.64	6428
+2008	boys	never go out with a date	27.65	0.65	6205
+2009	boys	never go out with a date	28.96	0.69	6004
+2010	boys	never go out with a date	29.83	0.68	6438
+2011	boys	never go out with a date	34.3	0.69	6453
+2012	boys	never go out with a date	34.0	0.71	6387
+2013	boys	never go out with a date	36.28	0.72	5711
+2014	boys	never go out with a date	40.74	0.79	5409
+2015	boys	never go out with a date	42.94	0.77	5710
+2016	boys	never go out with a date	44.57	0.79	5364
+2017	boys	never go out with a date	47.43	0.79	5538
+2018	boys	never go out with a date	49.6	0.8	5628
+2019	boys	never go out with a date	49.48	0.8	5714
+2020	boys	never go out with a date	50.99	1.76	1637
+2021	boys	never go out with a date	57.82	1.19	3660
+2022	boys	never go out with a date	54.8	0.95	4101
+2023	boys	never go out with a date	55.81	1.11	3302
+2024	boys	never go out with a date	54.2	1.08	3058
+1976	girls	never go out with a date	15.56	0.48	7510
+1977	girls	never go out with a date	14.91	0.45	8662
+1978	girls	never go out with a date	13.66	0.41	8824
+1979	girls	never go out with a date	13.44	0.43	7776
+1980	girls	never go out with a date	13.7	0.45	7489
+1981	girls	never go out with a date	13.32	0.43	8362
+1982	girls	never go out with a date	13.73	0.44	8214
+1983	girls	never go out with a date	12.94	0.43	7829
+1984	girls	never go out with a date	13.41	0.43	7780
+1985	girls	never go out with a date	12.34	0.42	7918
+1986	girls	never go out with a date	12.87	0.45	7560
+1987	girls	never go out with a date	12.65	0.43	8013
+1988	girls	never go out with a date	13.95	0.45	7873
+1989	girls	never go out with a date	14.42	0.46	7958
+1990	girls	never go out with a date	13.98	0.47	7028
+1991	girls	never go out with a date	14.26	0.49	7021
+1992	girls	never go out with a date	14.2	0.49	7774
+1993	girls	never go out with a date	15.86	0.49	8077
+1994	girls	never go out with a date	16.49	0.49	7787
+1995	girls	never go out with a date	17.23	0.49	7593
+1996	girls	never go out with a date	18.43	0.56	7015
+1997	girls	never go out with a date	19.29	0.54	7358
+1998	girls	never go out with a date	19.63	0.53	7414
+1999	girls	never go out with a date	20.51	0.59	6614
+2000	girls	never go out with a date	20.73	0.65	6077
+2001	girls	never go out with a date	21.84	0.65	6177
+2002	girls	never go out with a date	22.86	0.64	6174
+2003	girls	never go out with a date	24.75	0.6	7201
+2004	girls	never go out with a date	26.13	0.61	7078
+2005	girls	never go out with a date	26.86	0.6	7134
+2006	girls	never go out with a date	26.64	0.6	6979
+2007	girls	never go out with a date	27.11	0.6	7140
+2008	girls	never go out with a date	29.07	0.64	6773
+2009	girls	never go out with a date	29.64	0.65	6683
+2010	girls	never go out with a date	30.97	0.67	6747
+2011	girls	never go out with a date	34.0	0.68	6586
+2012	girls	never go out with a date	36.81	0.71	6429
+2013	girls	never go out with a date	39.81	0.72	5878
+2014	girls	never go out with a date	42.56	0.77	5916
+2015	girls	never go out with a date	46.31	0.74	6170
+2016	girls	never go out with a date	47.97	0.79	5389
+2017	girls	never go out with a date	49.11	0.76	6021
+2018	girls	never go out with a date	49.54	0.77	6288
+2019	girls	never go out with a date	52.57	0.76	6205
+2020	girls	never go out with a date	55.0	1.52	1842
+2021	girls	never go out with a date	59.13	1.12	3995
+2022	girls	never go out with a date	56.49	0.95	4043
+2023	girls	never go out with a date	57.12	1.08	3364
+2024	girls	never go out with a date	53.73	1.07	3098
+1976	boys	go out for fun three or more evenings a week	56.78	0.66	7549
+1977	boys	go out for fun three or more evenings a week	56.43	0.65	7943
+1978	boys	go out for fun three or more evenings a week	56.15	0.61	7926
+1979	boys	go out for fun three or more evenings a week	56.95	0.64	7428
+1980	boys	go out for fun three or more evenings a week	51.96	0.66	7517
+1981	boys	go out for fun three or more evenings a week	50.53	0.64	8286
+1982	boys	go out for fun three or more evenings a week	50.69	0.63	8473
+1983	boys	go out for fun three or more evenings a week	51.83	0.65	7614
+1984	boys	go out for fun three or more evenings a week	51.3	0.66	7206
+1985	boys	go out for fun three or more evenings a week	52.35	0.67	7165
+1986	boys	go out for fun three or more evenings a week	52.3	0.69	6875
+1987	boys	go out for fun three or more evenings a week	51.97	0.68	7385
+1988	boys	go out for fun three or more evenings a week	52.87	0.67	7639
+1989	boys	go out for fun three or more evenings a week	53.54	0.65	7983
+1990	boys	go out for fun three or more evenings a week	53.17	0.66	7407
+1991	boys	go out for fun three or more evenings a week	53.98	0.69	7281
+1992	boys	go out for fun three or more evenings a week	55.21	0.72	7009
+1993	boys	go out for fun three or more evenings a week	53.69	0.7	6995
+1994	boys	go out for fun three or more evenings a week	53.56	0.71	6652
+1995	boys	go out for fun three or more evenings a week	54.8	0.69	6828
+1996	boys	go out for fun three or more evenings a week	55.94	0.76	6276
+1997	boys	go out for fun three or more evenings a week	53.69	0.71	6776
+1998	boys	go out for fun three or more evenings a week	55.39	0.7	6642
+1999	boys	go out for fun three or more evenings a week	55.99	0.75	6100
+2000	boys	go out for fun three or more evenings a week	53.04	0.83	5488
+2001	boys	go out for fun three or more evenings a week	54.48	0.8	5554
+2002	boys	go out for fun three or more evenings a week	54.32	0.81	5641
+2003	boys	go out for fun three or more evenings a week	53.32	0.75	6360
+2004	boys	go out for fun three or more evenings a week	53.76	0.72	6576
+2005	boys	go out for fun three or more evenings a week	52.37	0.71	6506
+2006	boys	go out for fun three or more evenings a week	51.74	0.72	6306
+2007	boys	go out for fun three or more evenings a week	51.38	0.72	6499
+2008	boys	go out for fun three or more evenings a week	52.05	0.73	6263
+2009	boys	go out for fun three or more evenings a week	52.33	0.76	6051
+2010	boys	go out for fun three or more evenings a week	51.69	0.74	6496
+2011	boys	go out for fun three or more evenings a week	49.3	0.73	6515
+2012	boys	go out for fun three or more evenings a week	50.78	0.75	6437
+2013	boys	go out for fun three or more evenings a week	45.31	0.75	5777
+2014	boys	go out for fun three or more evenings a week	44.1	0.79	5464
+2015	boys	go out for fun three or more evenings a week	43.84	0.77	5703
+2016	boys	go out for fun three or more evenings a week	41.51	0.79	5365
+2017	boys	go out for fun three or more evenings a week	39.25	0.77	5539
+2018	boys	go out for fun three or more evenings a week	37.56	0.78	5620
+2019	boys	go out for fun three or more evenings a week	35.51	0.76	5736
+2020	boys	go out for fun three or more evenings a week	30.11	1.61	1640
+2021	boys	go out for fun three or more evenings a week	32.19	1.12	3677
+2022	boys	go out for fun three or more evenings a week	32.2	0.89	4118
+2023	boys	go out for fun three or more evenings a week	30.71	1.03	3319
+2024	boys	go out for fun three or more evenings a week	29.02	0.98	3082
+1976	girls	go out for fun three or more evenings a week	48.92	0.66	7600
+1977	girls	go out for fun three or more evenings a week	50.41	0.62	8767
+1978	girls	go out for fun three or more evenings a week	50.44	0.59	8938
+1979	girls	go out for fun three or more evenings a week	49.66	0.63	7873
+1980	girls	go out for fun three or more evenings a week	45.61	0.65	7582
+1981	girls	go out for fun three or more evenings a week	44.15	0.62	8443
+1982	girls	go out for fun three or more evenings a week	43.31	0.63	8314
+1983	girls	go out for fun three or more evenings a week	44.36	0.63	7890
+1984	girls	go out for fun three or more evenings a week	43.01	0.63	7854
+1985	girls	go out for fun three or more evenings a week	44.88	0.63	7987
+1986	girls	go out for fun three or more evenings a week	46.12	0.66	7604
+1987	girls	go out for fun three or more evenings a week	44.65	0.64	8060
+1988	girls	go out for fun three or more evenings a week	45.51	0.64	7952
+1989	girls	go out for fun three or more evenings a week	44.58	0.64	8012
+1990	girls	go out for fun three or more evenings a week	45.06	0.67	7071
+1991	girls	go out for fun three or more evenings a week	45.65	0.7	7035
+1992	girls	go out for fun three or more evenings a week	44.07	0.69	7844
+1993	girls	go out for fun three or more evenings a week	43.1	0.66	8134
+1994	girls	go out for fun three or more evenings a week	43.95	0.65	7836
+1995	girls	go out for fun three or more evenings a week	44.55	0.65	7677
+1996	girls	go out for fun three or more evenings a week	45.84	0.71	7074
+1997	girls	go out for fun three or more evenings a week	45.23	0.68	7428
+1998	girls	go out for fun three or more evenings a week	44.73	0.66	7478
+1999	girls	go out for fun three or more evenings a week	47.33	0.73	6660
+2000	girls	go out for fun three or more evenings a week	44.7	0.79	6142
+2001	girls	go out for fun three or more evenings a week	45.82	0.78	6222
+2002	girls	go out for fun three or more evenings a week	47.14	0.76	6241
+2003	girls	go out for fun three or more evenings a week	45.93	0.69	7234
+2004	girls	go out for fun three or more evenings a week	46.75	0.69	7131
+2005	girls	go out for fun three or more evenings a week	43.58	0.67	7193
+2006	girls	go out for fun three or more evenings a week	43.48	0.68	7018
+2007	girls	go out for fun three or more evenings a week	42.26	0.67	7192
+2008	girls	go out for fun three or more evenings a week	41.61	0.69	6822
+2009	girls	go out for fun three or more evenings a week	40.89	0.7	6739
+2010	girls	go out for fun three or more evenings a week	41.11	0.71	6829
+2011	girls	go out for fun three or more evenings a week	37.71	0.69	6653
+2012	girls	go out for fun three or more evenings a week	39.47	0.72	6519
+2013	girls	go out for fun three or more evenings a week	35.38	0.7	5950
+2014	girls	go out for fun three or more evenings a week	32.58	0.72	5997
+2015	girls	go out for fun three or more evenings a week	32.35	0.7	6188
+2016	girls	go out for fun three or more evenings a week	31.57	0.74	5403
+2017	girls	go out for fun three or more evenings a week	30.71	0.7	6040
+2018	girls	go out for fun three or more evenings a week	28.56	0.69	6291
+2019	girls	go out for fun three or more evenings a week	28.15	0.68	6236
+2020	girls	go out for fun three or more evenings a week	23.88	1.3	1845
+2021	girls	go out for fun three or more evenings a week	26.63	1.0	4012
+2022	girls	go out for fun three or more evenings a week	27.57	0.85	4066
+2023	girls	go out for fun three or more evenings a week	24.88	0.94	3370
+2024	girls	go out for fun three or more evenings a week	24.62	0.92	3123

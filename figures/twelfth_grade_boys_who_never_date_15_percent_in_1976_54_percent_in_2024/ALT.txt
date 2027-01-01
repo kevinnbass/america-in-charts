@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American 12th-grade boys who never go out with a date, every year from 1976 to 2024. It stays between 12 and 15 percent until 1991, is 27 percent in 2007, peaks at 58 percent in 2021 and is 54 percent in 2024. Source: Monitoring the Future, University of Michigan; V. Singh, NYU.
+CARD_2.png: Line chart of the share of American 12th-grade boys who go out for fun three or more evenings a week, every year from 1976 to 2024. It is 57 percent in 1976, stays near 50 percent or above until 2012 and falls to 29 percent in 2024. Same source.

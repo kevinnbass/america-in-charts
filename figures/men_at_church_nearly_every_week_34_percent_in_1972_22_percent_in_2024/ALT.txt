@@ -1,0 +1,2 @@
+CARD.png: Line chart of American men and women who go to religious services every week or nearly every week, 1972 to 2024. Men go from 34 percent in 1972 to 18 percent in 2022 and 22 percent in 2024. Women are higher all along and go from 46 to 29 percent. Source: General Social Survey.
+CARD_2.png: Bar chart of men under 35 who go to religious services every week or nearly every week: 23 percent in the 1970s, 21 in the 1980s, 20 in the 1990s, 19 in the 2000s, 17 in the 2010s and 14 in the 2020s. Source: General Social Survey.

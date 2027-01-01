@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Girls too.** They went from 15.6% to 53.7%. This is not a loss of boys alone.
+- **"Never" is about how often they go out with a date at the time of the survey.** It doesn't say that they have never had a date in their lives.
+- **The yearly numbers are one professor's count**, not a table printed by the University of Michigan. The page says that the article and the analysis were made with an AI program. That is why three other counts stand beside it (README). The survey's raw files need a login and were not used here.
+- **The second author's numbers were read off a picture.** They are good to about half a point. 2025 (about 53% for boys, 55% for girls) rests on that picture alone and is not in the post.
+- **The word "date" may mean something else to a teenager today.** The health department's report of 2008 says that part of the fall may be a change of words. No table here says how large that part is.
+- **The way of asking changed.** Paper until 2018, tablets in half of the schools in 2019 and in all in 2020, the students' own devices since 2021. The University of Michigan is careful with some questions on attitudes across that change. Before it, in 2018, the share of boys was 49.6%.
+- **2020 and 2021 are odd years.** The survey of 2020 stopped in March and reached 1,637 boys for this question. 2021 was the year of school at home and is the highest, 57.8%. It was 54.2% in 2024.
+- **It is a sample.** In 2024 it asked 3,058 boys: about 2 points either way. In 1976, 7,445 boys: about 1 point.
+- **Only students who were in school are asked.** Dropouts are not in it.
+- **Births:** the table used here ends in 2019. The fall in teenage births began in 1991, the year the share of boys who never date began to rise.
+- **Who or what caused it** is not measured here.

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### The only child became twice as common
+
+![Share of mothers aged 40 to 44 with just one child, 1976 to 2024: 11% in 1976, 22% in 2024](figures/mothers_with_just_one_child_11_percent_in_1976_22_percent_in_2024/CARD.png)
+
+In 1976, 11 percent of mothers aged 40 to 44 had just one child, in 2024 it was 22 percent. The Census Bureau's own table, every survey, with the censuses of 1960 and 1970 beside it. What speaks against a big reading: nearly all of the rise was over by 1990, mothers who were young in the Great Depression had an only child even more often (26 percent), and most children still have a brother or sister at home.
+
+Folder: [figures/mothers_with_just_one_child_11_percent_in_1976_22_percent_in_2024/](figures/mothers_with_just_one_child_11_percent_in_1976_22_percent_in_2024/) · [LIMITS](figures/mothers_with_just_one_child_11_percent_in_1976_22_percent_in_2024/LIMITS.md)
+
 #### America lost its big families
 
 ![Share of women aged 40 to 44 with four or more children, 1976 to 2024: 36% in 1976, 13% in 2024](figures/women_with_four_or_more_children_36_percent_in_1976_13_percent_in_2024/CARD.png)
@@ -135,6 +143,22 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### 34% of men went to church nearly every week. Now 22%.
+
+![Share of men at religious services every week or nearly every week, 1972 to 2024: 34% in 1972, 22% in 2024; women 46% and 29%](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/CARD.png)
+
+In 1972, 34 percent of American men went to religious services every week or nearly every week, in 2024 it was 22 percent, and men who never go went from 1 in 9 to 1 in 3. Our count of the General Social Survey's public file. What speaks against a big reading: women fell more, many people have answered online since 2021 (in 2018, before that, men stood at 25 percent), and young men have come back part of the way.
+
+Folder: [figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/) · [LIMITS](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/LIMITS.md)
+
+#### 1 in 7 twelfth-grade boys never went out with a date. In 2024 it was more than half.
+
+![Share of 12th-grade boys who never go out with a date, 1976 to 2024: 15% in 1976, 54% in 2024](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/CARD.png)
+
+In 1976, 15 percent of 12th-grade boys never went out with a date, in 2024 it was 54 percent. Every year of the University of Michigan's national school survey, in a count by a professor at New York University, held against three other counts. What speaks against a big reading: girls stopped as much as boys, the word "date" may mean something else to teenagers today, the survey went from paper to tablets from 2019, and fewer teenage mothers are the good side of it.
+
+Folder: [figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/) · [LIMITS](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/LIMITS.md)
 
 #### 1 in 5 boys was a Scout. Now it's 1 in 26.
 
@@ -500,6 +524,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### 38 percent of boys took shop class. In 2019 it was 22 percent.
+
+![Share of male graduates with a shop class credit: 38% in 1990, 35% in 2000, 29% in 2005, 26% in 2009, 22% in 2019](figures/boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/CARD.png)
+
+In 1990, 38 percent of the boys who graduated from high school had a full credit in construction, manufacturing or transportation classes, in 2019 it was 22 percent. Five transcript studies of the National Center for Education Statistics, the three fields joined by us so that a boy counts once. What speaks against a big reading: with engineering and drafting counted in, the fall is smaller (48 to 37 percent), boys took more computer, health and engineering classes, 2019 is the newest study, and nothing here measures why.
+
+Folder: [figures/boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/](figures/boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/) · [LIMITS](figures/boys_with_a_shop_class_credit_38_percent_in_1990_22_percent_in_2019/LIMITS.md)
+
 #### 12th-grade boys below the lowest reading level: 25% in 1992, 37% in 2024
 
 ![12th graders below the lowest reading level, 1992 to 2024: boys from 25% to 37%, girls from 16% to 27%](figures/boys_below_the_lowest_reading_level_in_12th_grade_25_percent_in_1992_37_percent_in_2024/CARD.png)
@@ -689,6 +721,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### In 1980, 11% of people in America spoke another language than English at home. In 2025 it was 23%.
+
+![Share of people aged 5 and over who speak another language at home, 1980 to 2025: 11%, then 14% in 1990, 18% in 2000, 21% in 2010 and 23% in 2025](figures/in_1980_11_percent_of_america_spoke_another_language_at_home_now_23/CARD.png)
+
+In 1980, 11 percent of people aged 5 and over in America spoke a language other than English at home, in 2025 it was 23 percent, with every state, San Jose and Los Angeles out of the Census Bureau's own tables. What speaks against a big reading: 63 percent of them speak English very well and 44 percent were American citizens at birth, 77 percent of the country speaks only English at home, the share didn't rise in the last year, and it fell in New Mexico.
+
+Folder: [figures/in_1980_11_percent_of_america_spoke_another_language_at_home_now_23/](figures/in_1980_11_percent_of_america_spoke_another_language_at_home_now_23/) · [LIMITS](figures/in_1980_11_percent_of_america_spoke_another_language_at_home_now_23/LIMITS.md)
 
 #### In 1970, 1 in 178 people in North Carolina was born abroad. In 2025 it was 1 in 10.
 
