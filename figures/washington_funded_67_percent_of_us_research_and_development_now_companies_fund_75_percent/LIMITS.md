@@ -1,4 +1,7 @@
-# Limits
+# What this page does not show
+- **A steady fall.** The first chart has every tenth year only. Between them Washington's share also rose: from 25.1% in 2000 to 30.0% in 2004 and 31.2% in 2009. And 1964, where the chart begins, is Washington's highest year. Every year is in `tables/1_who_pays_1953_2024.tsv`.
+- **Less money from Washington.** The bars are shares. After inflation Washington paid nearly twice as much in 2024 as in 1964; the companies' money grew faster.
+- **Who pays for basic research.** The bars are for all research and development together. In basic research Washington pays more than the companies.
 - **2024 is an estimate and 2023 is preliminary.** The companies' number for 2024 in the main table rests on what they expected to spend. The later survey count is on the page: 75% companies and 18% Washington in place of 75% and 19%. That line is our own sum. It leaves the smallest companies, with 1 to 9 employees, as they were in 2023.
 - **The crossing.** The gap was 2.0 points for Washington in 1979 and 1.5 points for the companies in 1980. It stayed under 6 points until 1988. The survey of companies is a sample, and the foundation's table prints no standard errors. The companies have led in every year since 1980.
 - **The company surveys changed.** Until 2007 one survey, from 2008 to 2016 a second, then a third and a fourth. Companies with 1 to 4 employees are in the numbers since 2016 only, about $5 billion in that year. In 2023 some companies stopped reporting spending that wasn't research and development, so 2023 and 2024 aren't fully comparable with the years before.
@@ -8,5 +11,5 @@
 - **Who pays, by whose word.** The numbers come from those who did the work. For 2009 agencies reported $141 billion for research and development, and those who did the work reported $127 billion from Washington.
 - **Companies' money** includes money from foreign companies for work done in the United States.
 - **States.** Work in state agencies is in the table only since 2006.
-- **What Washington paid companies.** In 2017 dollars it was $10.6 billion in 1953, $44.6 billion in 1964, $54.1 billion in 1987, the highest year, and $28.3 billion in 2024. The cut of 36% is counted from 1964.
+- **What Washington paid companies.** In 2017 dollars it was $10.6 billion in 1953, $44.6 billion in 1964, $54.1 billion in 1987, the highest year, and $28.3 billion in 2024. The 36% on the page is counted from 1964.
 - **The study** uses changes in defense research and development funding. It covers industries from 1987 to 2009 and French firms from 1980 to 2015. Its public money is only what governments paid for research and development at private firms. Its authors write that it "does not necessarily imply that defense R&D is the most efficient way for a government to stimulate private sector innovation and productivity".

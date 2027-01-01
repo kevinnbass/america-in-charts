@@ -6,6 +6,14 @@ The companies did most of the work all along: 68% in 1964, 77% in 2024. In 1964 
 
 Across all U.S. research and development, Washington paid nearly twice as much in 2024 as in 1964, after inflation. Companies paid 16 times as much.
 
+![Share of all U.S. research and development spending, every tenth year from 1964 to 2024: Washington 67, 52, 45, 36, 30, 25, 19 percent; companies 31, 45, 51, 59, 63, 67, 75 percent](CARD__v2.png)
+
+[The table behind this chart](tables/7_who_pays_every_tenth_year.tsv) · [The chart in words](ALT__v2.txt) · [What this page does not show](LIMITS.md)
+
+2024 is an estimate. With the newest company count Washington's 19% becomes 18%, and the companies stay at 75% ([below](#the-newest-numbers)).
+
+**Every year from 1953 to 2024:**
+
 ![Who paid for U.S. research and development, 1953 to 2024: Washington 67 percent in 1964, then 19; companies 31 percent, then 75](CARD.png)
 
 | Year | All research and development | Paid by companies | Paid by Washington | Done by companies | Done by universities | Done in Washington's labs and centers |
@@ -42,6 +50,8 @@ Two later releases came out after the table used here.
 Enrico Moretti, Claudia Steinwender and John Van Reenen studied 26 industries in 26 countries from 1987 to 2009, and French firms from 1980 to 2015. They used swings in defense research money to separate cause from coincidence. The study estimates that 10% more public funding for research and development at companies brought 5% to 6% more private funding in the same industry the next year. For individual French firms, the estimated increase was 1.2%. It is an estimate about industries and firms, and it doesn't explain the American lines above.
 
 ## Sources
+All were opened on December 30, 2026.
+- Table 6, who pays, and table 7, the same for basic research, the two tables behind the first chart: https://ncses.nsf.gov/pubs/nsf26313/assets/data-tables/tables/nsf26313-tab006.xlsx and https://ncses.nsf.gov/pubs/nsf26313/assets/data-tables/tables/nsf26313-tab007.xlsx
 - National Science Foundation, National Patterns of R&D Resources, 2023-24 data update, NSF 26-313, tables 1 to 8: https://ncses.nsf.gov/data-collections/national-patterns/2023-2024
 - The same report as one file: https://ncses.nsf.gov/pubs/nsf26313/assets/nsf26313.pdf
 - The foundation's summary, NSF 26-314: https://ncses.nsf.gov/pubs/nsf26314
@@ -55,10 +65,11 @@ Every address with its day and checksum: `sources.tsv`.
 ```
 python3 build/count.py --check
 python3 build/count.py --papers FOLDER
+python3 -IB build/draw_v2.py OUT.png
 sha256sum -c MANIFEST.sha256
 ```
 
-The first makes the six tables again from the saved spreadsheets. It checks the digits and percentages in the opening paragraphs and title, the words "less than 5%" and "nearly twice" there, the rows of the first table and the digits and percentages in `ALT.txt`. It doesn't read the other sections. The second compares 1,944 numbers with the printed report and looks up seven typed from the company survey and three passages of the study; FOLDER holds the PDF files under the names in `sources.tsv`. `python3 build/draw.py` draws the card (needs Pillow).
+The first makes the seven tables again from the saved spreadsheets. It checks the digits and percentages in the opening paragraphs and title, the words "less than 5%" and "nearly twice" there, the rows of the first table and the digits and percentages in `ALT.txt` and `ALT__v2.txt`. It doesn't read the other sections. The second compares 1,944 numbers with the printed report and looks up seven typed from the company survey and three passages of the study; FOLDER holds the PDF files under the names in `sources.tsv`. `build/draw_v2.py` draws the first chart again and compares it with `CARD__v2.png`, pixel for pixel. `python3 build/draw.py` draws the chart of every year, `CARD.png`. Both need Pillow.
 
 By hand: open table 6, take the row 1964, and divide the column "Federal, Total" by "All funding sources": 12,765 by 19,103.
 

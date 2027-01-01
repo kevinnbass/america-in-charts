@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Who pays for U.S. research and development and who does it, 1953 to 2024.
   python3 build/count.py                  makes tables/*.tsv from sources/
-  python3 build/count.py --check          makes them again and compares; tests the digits and percentages in README.md's title and opening paragraphs, two wordings there, the rows of its first table and the digits and percentages in ALT.txt
+  python3 build/count.py --check          makes them again and compares; tests the digits and percentages in README.md's title and opening paragraphs, two wordings there, the rows of its first table and the digits and percentages in ALT.txt and ALT__v2.txt
   python3 build/count.py --papers FOLDER  compares the years and columns used with the text of the printed report and looks up the typed numbers (needs pdftotext)
 Standard library only."""
 import os, re, subprocess, sys, zipfile
@@ -71,6 +71,8 @@ def tables():
         ['all_million_dollars', int(a), int(n['all'])], ['paid_by_companies_percent', f(x), f(n['companies_percent'])], ['paid_by_washington_percent', f(z), f(n['washington_percent'])],
         ['part_of_the_companies_work_paid_by_washington_percent', f(pc(t(2)[2024]['K'], t(2)[2024]['I'])), f(n['washington_part_of_company_work_percent'])],
         ['basic_research_million_dollars', int(t(3)[2024]['B']), int(n['basic_all'])], ['basic_research_done_by_companies_percent', f(b[0]), f(n['companies_part_of_basic_percent'])], ['basic_research_done_by_universities_percent', f(b[1]), f(n['universities_part_of_basic_percent'])]]
+    o['7_who_pays_every_tenth_year.tsv'] = [['year', 'who_pays', 'million_dollars', 'all_funders_million_dollars', 'percent']] + [
+        [y, who, int(v), int(a), f'{pc(v, a):.4f}'] for y in range(1964, 2025, 10) for a, c, w, x, z in [pays(y)] for who, v in (('Washington', w), ('Companies', c))]
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in o.items()}
 
 def check():
@@ -105,6 +107,10 @@ def check():
     a, z, e = s[1964], s[2024], s[1953]
     ok('digits and percentages in ALT.txt', re.findall(r'\d+%?', A), [r(a[4]), r(z[3]), '1953', '2024', r(e[4]), r(a[4]), '1964', r(z[4]), '2024', r(e[3]), '1953', r(a[3]), '1964', r(z[3]), '2024',
         str(lead[0] - 1), str(lead[0]), str(lead[0]), r(100 - z[3] - z[4]), '2024', '2024', '2008', '2016', '2023', '2026'])
+    A2, ten = read(f'{ROOT}/ALT__v2.txt'), range(1964, 2025, 10)
+    ok('digits and percentages in ALT__v2.txt', re.findall(r'\d+%?', A2), [v for k in (4, 3) for y in ten for v in (str(y), r(s[y][k]))] + ['2024', '1964', '2026', '6', '7'])
+    ok('more than half: Washington in 1964, companies in 2024', s[1964][4] > 50 and s[2024][3] > 50)
+    ok('Washington between the years drawn: 2000, 2004, 2009', [f'{s[y][4]:.1f}%' for y in (2000, 2004, 2009)], ['25.1%', '30.0%', '31.2%'])
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 def papers(folder):
