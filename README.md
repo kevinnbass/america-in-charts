@@ -1888,6 +1888,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### The Communist Control Act of 1954: named by Congress in 1993, never repealed
+
+![Time line of the Communist Control Act from 1954 to 2026: courts in New Jersey, New York, Washington, Minnesota and Arizona, an appeals court, Congress in 1993, the U.S. Code of 2024, the memorandum of 2026](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/CARD.png)
+
+Congress passed the Communist Control Act in 1954, one trial judge in Arizona declared two of its sections unconstitutional in 1973, and in 1993 Congress named it in a law on friendship with Russia, repealed 13 sections of an older law against Communist groups and none of this one; its four sections still stand in the U.S. Code of 2024. What speaks against a big reading: the penalties on members that the Act borrows were repealed by 1993, a federal court had grave doubts about it in 1968, the Supreme Court has never said that it is valid, and New York's ruling for it was reversed on another point.
+
+Folder: [figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/) · [LIMITS](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/LIMITS.md)
+
 #### Democrats voted 37 to 1 in 1954 to jail Communists
 
 ![The Senate roll call of August 17, 1954: 37 Democrats for prison and 1 against, 3 Republicans for and 38 against, Morse, an independent, for](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/CARD.png)
