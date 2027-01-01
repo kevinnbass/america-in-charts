@@ -41,9 +41,9 @@ def card1():
     y = c.quote(y, 'If the test rules him out, the judge ends his fatherhood.', '"' + words('texas', '(i)') + '"', 'enforceable until satisfied', 128)
     k = words('texas', '(k)').split(' the date on which')[0]
     y = c.quote(y, 'If the court then finds the real father, its order', '"' + k + '" that day.', 'may not require the other man to pay', 128) + 25
-    c.t(L, y + 300, '65%', 400, ACCT, 700, 'ls')
-    for j, l in enumerate(('of take-home pay: the most that federal', 'law lets a court order take for child', 'support more than 12 weeks late')): c.t(L + 960, y + 20 + 108 * j, l, 88, INK2)
-    c.foot(y + 400, ['For a man who was misled into signing a paternity form, or was named the father by', 'a court without a test. He has two years from finding out. The 65% is 55% if he supports', 'another spouse or child. Sources: Texas Family Code 161.005 (c) to (k); 15 U.S.C. 1673.'], 'CARD.png')
+    c.t(L, y + 300, '50%', 400, ACCT, 700, 'ls')
+    for j, l in enumerate(('of his take-home pay: the most that', 'Texas law lets an employer be told to', 'withhold for child support')): c.t(L + 960, y + 20 + 108 * j, l, 88, INK2)
+    c.foot(y + 400, ['For a man who was misled into signing a paternity form, or into not contesting it when a', 'court named him the father. He has two years from finding out.', 'Sources: Texas Family Code, sections 158.009 and 161.005 (c) to (k).'], 'CARD.png')
 def card2():
     c = Card(); c.head('California, child support program', ["Nearly half of California's new child", 'support orders came by default'], ['Share of the cases that got a support order in fiscal 2025 where the', 'order came by default, as when a parent never answers the complaint'])
     base, tall = 2830, 1900; g = (R - L) / 3; b = 560

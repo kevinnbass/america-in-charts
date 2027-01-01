@@ -10,5 +10,5 @@
 - **The Russian cases.** The court's finding is about the 45 applicants and 27 children before it. In three of the sixteen applications steps in Russia were still missing. One judge wrote a separate opinion, in part concurring.
 - **Stolen children in China.** The case of 2005 is the one that a court punished. The sources here don't say how many others there were.
 - **The 300 children in China.** "Roughly three-hundred" is the number in the letter. That many of them knew they had a home is what the letter says.
-- **Bucharest.** A small study: 95 of the 136 children were tested at 18 (49 of them from the foster group). Many children changed places over the years, in both groups. The gap had a P value of 0.026. It compares foster care with an institution in one city, not adoption abroad with staying.
+- **Bucharest.** A small study: 95 of the 136 children are in the results at 18 (49 of them from the foster group). Five children of the whole study, its comparison group from outside institutions included, could not take the test and were given a score of 40 in tables and figures. Many children changed places over the years, in both groups. The gap had a P value of 0.026. It compares foster care with an institution in one city, not adoption abroad with staying.
 - **Children in America wait, too.** Children in American foster care are not in this count.

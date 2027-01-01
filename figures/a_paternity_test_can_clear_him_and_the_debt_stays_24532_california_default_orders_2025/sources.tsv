@@ -1,7 +1,7 @@
 file_here	address	opened	sha256_of_the_page_or_file	what
 passages.tsv	https://www.courtlistener.com/opinion/10932442/state-ex-rel-secretary-of-dcf-v-ajc/	2027-01-01	read as text in a database copy of CourtListener	Kansas Court of Appeals, No. 128,915, July 17, 2026
 not in sources/	https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26%2Fyear2%2Fready_for_publication%2Fsb_408%2Fsb408_enrolled.pdf	2027-01-01	6b73e9b511382b3f16480b235dfb0cb997d3436b446ae83ba550b7f7b651fcef	Kansas, Senate Bill No. 408 as enrolled, sections 3 and 4
-passages.tsv	https://statutes.capitol.texas.gov/Docs/FA/htm/FA.161.htm	2027-01-01	read as text in a copy of the Legislative Council's download files	Texas Family Code, section 161.005; section 160.607 stands in FA.160.htm
+passages.tsv	https://statutes.capitol.texas.gov/Docs/FA/htm/FA.161.htm	2027-01-01	read as text in a copy of the Legislative Council's download files	Texas Family Code, section 161.005; section 160.607 stands in FA.160.htm, section 158.009 in FA.158.htm
 passages.tsv	https://delcode.delaware.gov/title13/c008/sc06/index.html	2027-01-01	0ed655917a8d168aec89e089b4e5008c73ab30905334300b9611b028939e945c	Delaware Code, title 13, chapter 8, subchapter VI, section 8-608
 not in sources/	https://delcode.delaware.gov/title13/c008/sc02/index.html	2027-01-01	d56ba6edd2b5d7ec3de543fce20777d72fe00968a2319698e3f4044d54af0eaa	Delaware Code, title 13, chapter 8, subchapter II, section 8-204
 passages.tsv	https://www.law.cornell.edu/uscode/text/42/666	2027-01-01	aec7d0249089d3e7a40cf349600269447e653443b2a4880fbf7bf6e9b4888ff3	42 U.S.C. 666; the same words stand in the edition of 2024 at govinfo.gov

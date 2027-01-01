@@ -28,7 +28,7 @@ def check():
     a = [r for r in CAL if r['group'] in GROUPS]; ok('all agencies add up to the State', (sum(int(r[N]) for r in a), sum(int(r[D]) for r in a)), STATE)
     ok('every printed percent', [r['agency'] for r in CAL if int(r[N]) and abs(float(r['printed_percent']) - 100 * int(r[D]) / int(r[N])) > .0501], [])
     ok('California', (*STATE, pct(*STATE)), (50233, 24532, '48.8')); ok('Los Angeles', (*LA, pct(*LA)), (11843, 7708, '65.1')); ok('all other agencies', (*REST, pct(*REST)), (38390, 16824, '43.8'))
-    ok('June 2026 report, nine months', pct(30787, 14166), '46.0'); ok('passages', len(PAS), 16)
+    ok('June 2026 report, nine months', pct(30787, 14166), '46.0'); ok('passages', len(PAS), 17)
     for n, f in TABLES.items():
         with open(f'{ROOT}/tables/{n}', encoding='utf-8') as h: ok(n, h.read() == f(), True)
     with open(f'{ROOT}/README.md', encoding='utf-8') as h: r = h.read()

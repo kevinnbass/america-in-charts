@@ -8,7 +8,7 @@
 
 | Where | What happens | The exceptions |
 |---|---|---|
-| United States, [42 U.S.C. 666(a)(5)](https://www.law.cornell.edu/uscode/text/42/666) | States must offer a paternity form at the hospital. A signer can take it back within 60 days, or until a court case about the child if that is earlier. After that it "may be challenged in court only on the basis of fraud, duress, or material mistake of fact". Payments may not be suspended meanwhile | Good cause can suspend them. The rules bind States that take part in the federal child support program |
+| United States, [42 U.S.C. 666(a)(5)](https://www.law.cornell.edu/uscode/text/42/666) | States must offer a paternity form at the hospital. A signer can take it back within 60 days, or until a case about the child, in court or at an agency, if that is earlier. After that it "may be challenged in court only on the basis of fraud, duress, or material mistake of fact". Payments may not be suspended meanwhile | Good cause can suspend them. The rules bind States that take part in the federal child support program |
 | United States, [42 U.S.C. 666(a)(9)](https://www.law.cornell.edu/uscode/text/42/666) | Each payment is a judgment from the day it is due, "not subject to retroactive modification by such State or by any other State" | A change is possible from the day the other side is told of a pending request |
 | Kansas, [No. 128,915, July 17, 2026](https://www.courtlistener.com/opinion/10932442/state-ex-rel-secretary-of-dcf-v-ajc/) | A man signed the form in 2022. A home test about three months later "revealed that he was not the baby's father". He took no step to undo the form before the child's first birthday. A district judge let him out; the State appealed and won, and the case was sent back to go on with child support | Unpublished opinion. One of three judges agreed in the result only. The court took no position on the new law below |
 | Kansas, [Senate Bill 408, in force since July 1, 2026](https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26%2Fyear2%2Fready_for_publication%2Fsb_408%2Fsb408_enrolled.pdf) | The one-year limit is gone. A test with a proven chain of custody that excludes the signer now counts as a material mistake. The law applies to earlier forms, too | He must file as soon as practicable, and the judge first weighs what is best for the child. Support already paid isn't recoverable; in exceptional circumstances a court may award damages |
@@ -24,7 +24,7 @@
 
 | What | The rule |
 |---|---|
-| Pay | 50% to 65% of disposable earnings at most. 65% if he supports no other spouse or child and the debt is more than 12 weeks old ([15 U.S.C. 1673](https://www.law.cornell.edu/uscode/text/15/1673)) |
+| Pay | 50% to 65% of disposable earnings at most. 65% if he supports no other spouse or child and the debt is more than 12 weeks old ([15 U.S.C. 1673](https://www.law.cornell.edu/uscode/text/15/1673)). That is the federal ceiling. A State can set a lower one: in Texas an employer withholds 50% at most ([Family Code 158.009](https://statutes.capitol.texas.gov/Docs/FA/htm/FA.158.htm)) |
 | Federal tax refund | Withheld for past-due support, after a notice ([42 U.S.C. 664](https://www.law.cornell.edu/uscode/text/42/664)) |
 | Driver's, professional and sporting licenses | States must have the power to suspend them and use it "in appropriate cases" ([42 U.S.C. 666(a)(16)](https://www.law.cornell.edu/uscode/text/42/666)) |
 | Passport | Refused above $2,500 of debt ([42 U.S.C. 652(k)](https://www.law.cornell.edu/uscode/text/42/652)) |

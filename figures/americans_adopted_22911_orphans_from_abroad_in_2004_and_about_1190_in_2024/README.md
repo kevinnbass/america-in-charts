@@ -53,7 +53,7 @@
 
 ![Letter of November 1, 2024: about 300 children in China had been matched with American families](CARD_2.png)
 
-- **What a family is worth to a child.** In Bucharest 136 small children from six institutions were given numbers, and the numbers were drawn from a hat: half went to foster families, half were to stay in the institution. At 18 the average IQ was 73.5 in the first group and 64.7 in the second. The study's own estimate of the gap is 9.0 points (standard error 4.0). These were foster families in Romania, not adoptions to America.
+- **What a family is worth to a child.** In Bucharest 136 small children from six institutions were given numbers, and the numbers were drawn from a hat: half were to go to foster families, half were to stay in the institution. One child of the first half went back to its own family before. At 18 the average IQ was 73.5 in the first group and 64.7 in the second. The study's own estimate of the gap is 9.0 points (standard error 4.0). These were foster families in Romania, not adoptions to America.
 
 ## What the other side says
 - **Guatemala:** the old system was a trade in children, and the law had to end it. The commission's report supports that.

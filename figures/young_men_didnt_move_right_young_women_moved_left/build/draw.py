@@ -28,7 +28,7 @@ class Card:
         for q in small: b = s.t(L, y + 8, q, 72, MUTE); y += 95
         im = s.im.crop((0, 0, W, int(b[3]) + 90)); assert im.size[1] <= 1.2 * W, im.size; im.save(out, optimize=True); print(os.path.basename(out), im.size)
 
-SMALL = ['Gallup phone polls, yearly averages. They chose liberal, moderate or conservative.', 'At least 500 people a year in each group. Source: Gallup, February 2024.']
+SMALL = ['Gallup phone polls, yearly averages. Five answers, put into three groups by Gallup.', 'At least 500 people a year in each group. Source: Gallup, February 2024.']
 def card(out):
     c = Card('AMERICANS AGED 18 TO 29, 1999 TO 2023', ["Young men didn't move right.", 'Young women moved left.']); d = c.d
     c.t(L, c.y, 'Share who call themselves liberal', 94, INK2)
