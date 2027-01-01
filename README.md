@@ -1510,6 +1510,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Judges approved all but 16 of 77,220 wiretap requests in 39 years
+
+![Wiretap requests approved by year, 1987 to 2025, rising from 673 to 4,148 in 2015 and falling to 1,735 in 2025; 77,220 requests, 16 not approved](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/CARD.png)
+
+From 1987 through 2025, federal and state judges in the United States approved all but 16 of 77,220 wiretap requests, and in fiscal 2024 federal judges denied 25 of 17,475 requests to search first and give notice later, of which 12,040 named drugs and 145 terrorism. What speaks against a big reading: a count of refusals is not a count of errors, requests that were dropped or sent back before a ruling are not in these tables, and wiretaps reported late are not in the 77,220.
+
+Folder: [figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/) · [LIMITS](figures/judges_approved_all_but_16_of_77220_wiretap_requests_1987_to_2025/LIMITS.md)
+
 #### The Supreme Court ruled that 2 hours and 45 minutes of near silence didn't use the right to remain silent
 
 ![Card: To use your right to silence, you have to speak. Beside it the words of the ruling: he did not invoke his right to remain silent](figures/supreme_court_silence_for_2_hours_45_minutes_did_not_use_the_right_to_silence/CARD.png)

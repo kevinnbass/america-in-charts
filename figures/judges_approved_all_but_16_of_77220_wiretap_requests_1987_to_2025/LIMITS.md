@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **As first reported.** Each yearly table counts the wiretaps that had ended and were reported in time. Later reports add more: for 2018 the table of 2025 lists 2,937 on time and 4,455 later ones, all approved. With them the share of approvals would be higher, and the number of requests is larger than 77,220.
+- **Incomplete reports.** The report for 2025 says that reports that failed its data checks are not in it.
+- **Four tables, one series.** 1987 to 1997, 1997 to 2007, 2004 to 2014 and 2015 to 2025. In the years that two tables share (1997, 2004 to 2007) the numbers are the same.
+- **"Not approved".** In 1988 and 1996 the table has a row "denied", with 2 and 1. The reports for 2012, 2013, 2014 and 2016 name 2, 1, 1 and 2 as denied. For 1998, 2002, 2005, 2010 and 2011 there is only the gap between requested and authorized, 7 in all.
+- **Dropped requests.** A request that a prosecutor withdrew or rewrote after a word from the judge is not in the wiretap tables or in the late-notice reports.
+- **Modified orders.** Table 7 doesn't show how often a judge approved a wiretap with changes.
+- **Federal and state.** The wiretap tables hold both. The late-notice reports are on federal warrants.
+- **The averages for 2025.** They cover installed wiretaps with a prosecutor's report and leave out reports without that number. The three averages (people, communications, incriminating ones) may rest on different sets of wiretaps.
+- **Emergencies.** The law lets an official start a wiretap in an emergency and ask the judge within 48 hours. It is not counted apart here.
+- **What was searched.** The late-notice reports don't split homes from cars, phones, accounts or trackers.
+- **Crimes.** They are those named in the request. Table 2 of 2024 has some labels twice with small differences in spelling ("fraud", "Firearms and Explosives"). Drugs and terrorism have one row each.
+- **Length of the delay.** In fiscal 2024 the most common delay was 30 days for a warrant (64 percent) and 90 days for an extension (76 percent). The reports for 2014, 2015 and 2016 give 999 days as the longest. The same round number three times may be a filler, so it is not used here.
+- **Years not in the late-notice table.** Fiscal 2009 and 2013, and the crimes of fiscal 2022. The 2007 table has no column for denials; its text says that none was denied. The 2008 report is a scan; its numbers were read by eye, and its parts add up to its totals.
+- **The intelligence court.** The report for 2015 covers only June to December and counts partly by another rule, so the table begins with 2016. Until 2022 some certifications were classified and are not in the totals.
+- **Florida.** The law sets the number of jurors. It doesn't say how many people serve life after a verdict by six. A ruling in Kian v. Florida can change it.
