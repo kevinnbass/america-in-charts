@@ -1,0 +1,6 @@
+file_here	address	opened	sha256_of_the_official_file	what
+survey_answers_2002_2012_2022.tsv	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2026-12-31	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	public file of the General Social Survey 1972-2024, release 3a; the answers used here
+census_report_2017_table_1.tsv	https://www.census.gov/content/dam/Census/library/publications/2017/demo/p20-579.pdf	2026-12-31	3e6688529ebbd50fb45d7e445343e9826935632021590923d6cf357365ae80b8	report P20-579, table 1, page 4; question and groups on page 17
+not included	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/2002%20GSS%20V4.pdf	2026-12-31	3e7d49126183bf6d1a7fd543c466fb1946d6d8c2cfbc18ca195aa399151c7b32	questionnaire of 2002, version 4, section H, question 1
+not included	https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202022%20Codebook.pdf	2026-12-31	92eb05ae5fd6ad5f6893fc53a205205d0f8ae7326ddea77652044e8522652eec	codebook of 2022, page 526, the question on standing
+not included	https://www.pewresearch.org/social-trends/2023/09/14/what-makes-for-a-fulfilling-life/	2027-01-01	f05e6a1c366282d3046d863e7f88ed97ce0a4b0c65e576861eea6070dbc60b43	survey of April 2023: 71, 26, 23, 42, 31 and 18 percent

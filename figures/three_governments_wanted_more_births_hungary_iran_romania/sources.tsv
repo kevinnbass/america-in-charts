@@ -1,0 +1,13 @@
+file	address	fetched	sha256	note
+sources/ksh_table_22_1_1_6.html	https://www.ksh.hu/stadat_files/nep/en/nep0006.html	2026-12-31	c57641240c75a045e376498d3e6f767b520b1f409fb99b55b8f7f5a99fb88ef8	as fetched
+sources/ksh_table_22_2_1_1_monthly.html	https://www.ksh.hu/stadat_files/nep/en/nep0064.html	2026-12-31	0580c1d9b67766cf4aceb62445f427352adc246aa755230328123d6289fecac6	as fetched
+sources/ksh_table_22_1_1_8_by_age.html	https://www.ksh.hu/stadat_files/nep/en/nep0008.html	2026-12-31	94c8ca64a831f15200991fabc611496828d91fb3cfc33504cfe788f20c306d6f	as fetched
+sources/ksh_table_25_1_1_5_cash_benefits.html	https://www.ksh.hu/stadat_files/szo/en/szo0005.html	2026-12-31	b2b6dc485205db6c381c1539a1d55570051e1ca1885593f1d31dfe4551a771d0	as fetched
+sources/ksh_release_november_2026.html	https://www.ksh.hu/en/first-releases/nep/enep2611.html	2026-12-31	fc2187a8ff064806d85bd1ceba3417fde943e30a3e54f16d5e7a894ebe0646b4	as fetched
+sources/eurostat_births_romania.tsv	https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_gind/A.LBIRTH.RO?format=TSV	2026-12-31	56cd101b51ad3e22f2295b62f512fb29894c86bdcd1c8a33e0b835c9ba116b16	as fetched
+sources/un_wpp2024_six_countries.tsv	https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz	2026-12-31	4a88eb19319199866172f24789adc66dd349db023311785d549c440859a76e31	six countries, 1950 to 2023, five columns; whole file sha256 286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc
+(read, not copied here)	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9755853/fullTextXML	2026-12-31	8f263269c94d3597c7f4d82e3b3fa1adaa0a0fc609b17a10617f59840edbaaea	Berde and Drabancz 2022, doi 10.3389/fsoc.2022.1009115
+(read, not copied here)	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10578100/fullTextXML	2026-12-31	aa7d6b6e921487bc124698fc569c18adc2c00712c8efc7852fee930be5688afa	Asadisarvestani and Sobotka 2023, doi 10.1080/26410397.2023.2257075
+(read, not copied here)	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13013781/fullTextXML	2026-12-31	de47eeee90eb7f0b54832c0f6bda5030e166d42da7cc1e3026788ac478ec96ff	Köksal and others 2026, doi 10.1007/s10680-026-09768-8
+(read, not copied here)	https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table09.pdf	2026-12-31	bec8091c5fe4792367a740631c6f1d1f8d0190f47d12e712b6a9e120ec548161	UN Demographic Yearbook 2025, table 9, page 382: births registered in Iran, 2023
+(read, not copied here)	https://unstats.un.org/unsd/demographic-social/products/dyb/documents/dyb2019/table09.pdf	2026-12-31	ef0a95a215f553aad453a223969a2c458f10bcc8a61093f15da55d5b8d7ba14e	UN Demographic Yearbook 2019, table 9, page 369: births registered in Iran, 2015

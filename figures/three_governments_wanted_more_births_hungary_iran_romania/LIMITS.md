@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **They don't show what a policy caused.** They show what births did before, during and after. These tables have no count of what would have happened without it.
+- **Hungary's rise may be partly timing.** Berde and Drabancz think that women had children in the 2010s that they had put off before, and that neighboring countries saw similar rises.
+- **Hungary didn't start from nothing.** Several of its benefits are older than 2010, and 2010 and 2011 were unusually low years, after the financial crisis. In 2007 it had 1.31 children per woman, the same as in 2025.
+- **Hungary's spending:** the six cash benefits in the office's table rose from 574 billion forints in 2010 to 927 billion in 2025, in the money of each year, but fell from 2.1 to 1.1 percent of the economy. Tax breaks, loans and housing help are not in that table.
+- **Fewer women:** Hungary has fewer women of the usual age, which lowers the number of births. Births divided by births per 1,000 women give about 2.38 million women aged 15 to 49 in 2010, 2.15 million in 2021 and 2.05 million in 2025. Children per woman allows for that. From 2021 to 2025 the rate fell in every age group from 15 to 44.
+- **Hungary's goal is for 2030,** which is still ahead. 2026 is preliminary and ends in November.
+- **Two counts for Hungary:** Eurostat has somewhat higher numbers for recent years (73,264 births in 2025 against 72,017). The national office is used here throughout.
+- **Iran is a UN estimate.** The rise began in 2010, before the policies announced in 2014. The paper dates the official turn to 2012, which is still after the rise began. Most of those policies didn't become law until 2021, and the fall began before that law. 2023 is only two years after it, too early to judge it. Births registered in Iran tell the same story: 1,570,219 in the Iranian year 2015 and 1,057,948 in 2023 (UN Demographic Yearbook).
+- **Romania, 16 years:** the UN estimates at least one daughter per newborn girl, at each year's birth and death rates, from 1967 to 1982 and from 1984 to 1989. That measure is called the net reproduction rate.
+- **Romania, 1983:** the lowest year under the ban. By 1987 births were back up to 383,199, 19 percent more, and still 27 percent below 1967.
+- **Romania after 1989:** the ban ended when the regime fell, and much else changed at the same time. The effects can't be separated here.
+- **Romania in two sources:** Eurostat counts 273,678 and 527,764 births for 1966 and 1967, the UN estimates 264,821 and 510,539. Both rise 1.93 times.
+- **Other countries:** three examples with ten higher years (France, Australia, Russia) stand in table 4. One starting year is a fragile yardstick, and Russia's rate was rising before its program.
+- **"People have to want it" is an opinion.** No table here measures what people want.

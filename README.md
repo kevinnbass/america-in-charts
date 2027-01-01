@@ -6,6 +6,54 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### They came to Israel young and almost caught up in children
+
+![Children per woman by age on arrival: about 1.5 against 2.6 for women who came at about 38, about 2.2 against 2.4 for women who came at about 18](figures/they_came_to_israel_young_and_almost_caught_up_in_children/CARD.png)
+
+Secular Jewish women who came to Israel from the former Soviet Union in their late thirties have had about 1.5 children, Israeli-born ones of their age about 2.6; for those who came in their late teens it is about 2.2 against 2.4. What speaks against a big reading: the younger women were also born later, Israeli-born families got smaller, too, and immigrants who aren't listed as Jewish didn't catch up.
+
+Folder: [figures/they_came_to_israel_young_and_almost_caught_up_in_children/](figures/they_came_to_israel_young_and_almost_caught_up_in_children/) · [LIMITS](figures/they_came_to_israel_young_and_almost_caught_up_in_children/LIMITS.md)
+
+#### In America, a job makes you an adult. A child doesn't.
+
+![Seven steps to adulthood and the share of Americans who called each one extremely or quite important in 2002](figures/seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent/CARD.png)
+
+In 2002, 84 percent of Americans called a full-time job extremely or quite important for becoming an adult and 30 percent said that about having a child, the last of seven steps. What speaks against a big reading: the question is old, 83 percent named being able to support a family, and a child can come after adulthood without being a test of it.
+
+Folder: [figures/seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent/](figures/seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent/) · [LIMITS](figures/seven_steps_to_adulthood_a_job_84_percent_a_child_30_percent/LIMITS.md)
+
+#### Three governments wanted more births. In all three, births rose and then fell again
+
+![Hungary, children per woman: 1.25 in 2010, 1.61 in 2021, 1.31 in 2025; the goal set for 2030 was 2.1](figures/three_governments_wanted_more_births_hungary_iran_romania/CARD.png)
+
+Hungary went from 1.25 children per woman in 2010 to 1.61 in 2021 and 1.31 in 2025; with Iran's orders and Romania's ban beside it. What speaks against a big reading: births did rise for years, Romania's for longer than a decade, and no table shows what caused a rise or a fall.
+
+Folder: [figures/three_governments_wanted_more_births_hungary_iran_romania/](figures/three_governments_wanted_more_births_hungary_iran_romania/) · [LIMITS](figures/three_governments_wanted_more_births_hungary_iran_romania/LIMITS.md)
+
+#### In Israel, more faith goes with more children
+
+![Children per Jewish woman in Israel, 2022 to 2024, in five groups from secular (1.85) to ultra-Orthodox (6.75)](figures/jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75/CARD.png)
+
+Jewish women in Israel by how religious they call themselves, from 1.85 children for secular women to 6.75 for Haredi women at the birth rates of 2022 to 2024, in the same order in all 24 periods since 1979. What speaks against a big reading: the survey has a few hundred Haredi women, and a second count puts them at 6.04.
+
+Folder: [figures/jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75/](figures/jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75/) · [LIMITS](figures/jewish_women_in_israel_secular_1_85_children_religious_3_71_ultra_orthodox_6_75/LIMITS.md)
+
+#### The stricter the Amish church, the bigger the family
+
+![Children born per wife in four Amish churches around Holmes County, Ohio: New Order 5.8, Old Order 6.1, Dan church 7.8, Hostetler 8.7](figures/amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four/CARD.png)
+
+Among the Amish around Holmes County, Ohio, the mildest church has 5.8 children a family and the strictest of four counted the same way 8.7. What speaks against a big reading: the strictest group is 71 families, farm families are bigger, and a still stricter church was counted in another way.
+
+Folder: [figures/amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four/](figures/amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four/) · [LIMITS](figures/amish_families_5_8_children_in_the_mildest_church_8_7_in_the_strictest_of_four/LIMITS.md)
+
+#### Churchgoing men have the bigger families: 2.84 children against 1.65
+
+![Children per person aged 40 to 59: men who go to services every week 2.84, men who never go 1.65; women 2.41 and 2.03](figures/men_at_services_every_week_2_84_children_men_who_never_go_1_65/CARD.png)
+
+American men aged 40 to 59 who go to religious services every week have 2.84 children on average, men who never go 1.65 (women: 2.41 and 2.03; General Social Survey, 2021 to 2024). What speaks against a big reading: churchgoing men are married more often, the survey asks who goes today, and no cause is shown.
+
+Folder: [figures/men_at_services_every_week_2_84_children_men_who_never_go_1_65/](figures/men_at_services_every_week_2_84_children_men_who_never_go_1_65/) · [LIMITS](figures/men_at_services_every_week_2_84_children_men_who_never_go_1_65/LIMITS.md)
+
 #### Sweden's birth rate is the lowest since 1960, after paid leave and cheap day care
 
 ![Children per woman in Sweden every year, 1960 to 2025: 2.17 in 1960, 1.87 in 1974, 1.42 in 2025](figures/swedens_birth_rate_is_the_lowest_since_1960_after_paid_leave_and_cheap_day_care/CARD.png)

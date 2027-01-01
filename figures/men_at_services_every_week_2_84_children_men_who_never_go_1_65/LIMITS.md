@@ -1,0 +1,17 @@
+# Limits
+- **Two things that go together.** Nothing here shows that going to services leads to children, or that children lead to services. Faith, marriage and children can each lead to the others.
+- **Attendance is today's.** The children were born earlier, often many years earlier. The question about age 12 comes before the children, but it's a memory, and it rests on 73 men and 41 women who never went as children.
+- **The two ends only.** 52% of the men and 54% of the women stand between weekly and never. Men between them have 1.97 children on average, women 2.32. All nine steps: `tables/3_every_step_of_attendance_2021_2024.tsv`.
+- **Small groups.** 205 men who go every week, in three surveys together. The 95% margin of the men's gap is 1.19 plus or minus 0.41. In single surveys it was 0.94 (2021), 1.01 (2022) and 1.66 (2024).
+- **Large families pull the average up.** With five or more children counted as four, the men are at 2.47 and 1.56, a gap of 0.90.
+- **Mothers nearly level is a finding of 2021 to 2024.** The margin is 0.26 either way, so a small gap isn't ruled out. In 2010 to 2018 the gap among mothers was 0.34, in 1990 to 1998 0.30.
+- **"Three times as wide" is a finding of 2021 to 2024, too.** In 2010 to 2018 the gap was 0.72 children among men and 0.52 among women, in 1990 to 1998 0.60 and 0.51.
+- **The 1970s.** The men's gap of 0.2 then is within chance (margin 0.38). The growth from 0.2 to 1.2 is beyond it. From 0.7 in 2010 to 2018 to 1.2 now is just within it. The path has steps: the men who go every week went from 2.98 to 2.38 and then to 2.84.
+- **The way of asking changed.** Until 2018 people were mostly asked in person, since 2021 many answer online. NORC says that changes seen in 2021, 2022 and 2024 "may be due to actual change in concept over time and/or may have resulted from methodological changes". Until 2018 the gap was 0.7. Before 2021 the interviewer noted the sex, since then people say it themselves.
+- **Men may leave children out**, those they don't live with above all, or don't know of. If men who never go do so more often, the gap is a little too wide.
+- **Not couples.** The men and the women in the survey aren't married to each other. Husbands and wives can go at different rates and have children with others.
+- **Weights.** With the survey's second weight (WTSSNRPS) the men are at 2.82 and 1.66, the women at 2.42 and 2.02.
+- **Ages 40 to 59.** Some men have another child later. At 45 to 59 it's 2.86 and 1.70.
+- **"Church" in the title** is short for services of any faith. "Bigger families" means children ever had, not people in the house.
+- **Not a birth rate.** These are children people have had so far, not births in a year.
+- **No group is worth more than another.** The numbers count children and nothing else.

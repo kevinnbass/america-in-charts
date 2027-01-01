@@ -1,0 +1,2 @@
+CARD.png: Line chart of children per woman in Hungary from 2010 to 2025. It starts at 1.25, rises to 1.61 in 2021 and falls to 1.31 in 2025. A dashed line marks the goal Hungary set for 2030, 2.1. The scale starts at 1.0. Source: Hungarian Central Statistical Office.
+CARD_2.png: Bar chart of live births in Romania for every year from 1960 to 1991. 273,678 in 1966, 527,764 in 1967 after most abortions were banned, 321,498 in 1983, the lowest year under the ban, and 275,275 in 1991, two years after the ban ended. Source: Eurostat.

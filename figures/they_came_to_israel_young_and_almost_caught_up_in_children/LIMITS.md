@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Age on arrival and year of birth move together.** Everybody here came in 1990 or 1991, so a woman who came younger was also born later. The study can't separate the two.
+- **Culture isn't measured.** The study counts children. That the surroundings made the difference is our reading.
+- **Read off a graph.** The study prints no table of these values. Two separate readings of the 26 points differ by at most 0.03.
+- **Each point joins five birth years**, and neighboring points share four of them. Late thirties means 35 to 41, late teens 15 to 21.
+- **A sample.** 1,041 newcomers over 30 birth years. The study doesn't print how many stand behind each point. For the youngest groups the margins of error of newcomers and Israeli-born overlap; the authors still see a lasting gap.
+- **The catching up stops.** Women who came at 10 to 16 are no closer than those who came at 15 to 21: about 0.18 against 0.22.
+- **Only secular women.** Among all Jewish women born in Israel the number is about 3.1, and newcomers of every kind stay well below it.
+- **Another group in the same figure doesn't catch up.** Immigrants of the same wave who aren't listed as Jewish in the register go from about 1.6 to 1.9 and back to about 1.7. Living in the same country is not the whole story.
+- **Secular is what they said on the day of the survey.** Some may have been more or less observant before.
+- **Who came.** The newcomers of 1990 and 1991 were more educated than later ones, and than Israeli-born Jews.
+- **Two different measures.** The rates of the late 1980s (1.5 and 2.79) are children per woman at the birth rates of those years. The other numbers are children women had by the end of 2020.
+- **Not the same families.** The two groups are women of one wave, not mothers and their daughters.
+- **Timing didn't catch up.** Among women born in the late 1970s, the secular newcomers had their first child more than three years earlier than the Israeli-born (page 387).

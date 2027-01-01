@@ -1,0 +1,5 @@
+file_here	address	opened	sha256_of_the_official_file	what
+people_40_to_59.tsv.gz	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2026-12-31	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	General Social Survey 1972-2024, Release 3a, July 2026 (the zip); every person aged 40 to 59 with sex, children and attendance on file, made with build/read_survey.py
+people_40_to_59.tsv.gz	GSS_stata/gss7224_r3a.dta inside that zip	2026-12-31	a7622e03d9130e25968943b6f022f44dc0087baf0aa6b5cef150871152827344	the data file, 75,699 people
+(no file)	https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202024%20Codebook%20R3a.pdf	2026-12-31	cc4e7e15de7cc95db9e4ddbdad2902683caec61321eef8c96df369feda596df2	codebook: CHILDS pages 137 and 138, ATTEND page 199, SEX page 153
+(no file)	https://gss.norc.org/get-the-data/stata.html	2026-12-31	40a07ef71740b2f0f7a4b2f24c9ef4d37abcec85128a55b169005503cde4e973	NORC's page for the data: Release 3a, July 2026 is the newest

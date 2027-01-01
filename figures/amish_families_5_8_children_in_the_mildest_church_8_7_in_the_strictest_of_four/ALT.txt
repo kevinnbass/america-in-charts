@@ -1,0 +1,2 @@
+CARD.png: Bar chart of children born per wife in four Amish churches around Holmes County, Ohio, from the mildest to the strictest. New Order 5.8, Old Order 6.1, Dan church 7.8, Hostetler 8.7. Wives born before 1974; 263, 2,247, 314 and 71 families. Source: Henry Troyer, Journal of Plain Anabaptist Communities, 2022.
+CARD_2.png: Bar chart of children born per wife. Old Order families without a farm 5.9, Old Order families with a farm 6.9, all families of the stricter Dan church 7.8. Source: Henry Troyer, Journal of Plain Anabaptist Communities, 2022.
