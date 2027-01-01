@@ -1,6 +1,6 @@
 # An immigration campaign had pastors read a script on Christian radio
 
-![Lines cut out of the plan of the National Immigration Forum Action Fund. Marked: featured an evangelical pastor reading a script, and: the right message, from trusted messengers. Then the numbers: more than $1 million for the coalition's ads, 65 target districts, 20 states, $182,380 from the Forum to four groups in the coalition. Then the test: a 21-point increase in support for immigration reform, and no effect without the religious language. Then bars: opposition among white evangelical Republicans fell from 60% to 49%, among all Republicans it rose from 51% to 57%. Last, the passage on affirm and redirect.](CARD.png)
+![Lines cut out of the plan of the National Immigration Forum Action Fund. Marked: featured an evangelical pastor reading a script, and: the right message, from trusted messengers. Then the numbers: more than $1 million for the coalition's ads, 65 target districts, 20 states, $182,380 from the Forum to four groups in the coalition. Then the test: a 21-point increase in support for immigration reform, and no effect without the religious language. Then bars: opposition among white evangelical Republicans fell from 60% to 49%, among other Republicans it rose from 51% to 57%. Last, the passage on affirm and redirect.](CARD.png)
 
 In 2013, a pro-immigration campaign ran ads on Christian radio in 65 target districts across 20 states. The ads "featured an evangelical pastor reading a script". That is how the National Immigration Forum's action fund describes them in [a plan of January 2017](https://immigrationforum.org/wp-content/uploads/2017/03/Digital-Strategy-Memo-011917-Ext.pdf). The plan reports that one ad raised support for immigration reform by 21 points among white evangelicals, and that the same kind of ad without the religious words had no effect.
 
@@ -30,12 +30,14 @@ A political scientist at the University of Pennsylvania tested one of the ads. P
 
 ## The polls
 
-Share opposed to immigration reform, page 2 of the plan:
+Share opposed to immigration reform, page 4 of [the professor's study](https://www.michelemargolis.com/uploads/2/0/2/0/20207607/margolis-eit-jop.pdf):
 
-| | February 2013 | September 2013 |
+| | February 2013 | February 2014 |
 | --- | ---: | ---: |
 | White evangelical Republicans | 60% | 49% |
-| All Republicans | 51% | 57% |
+| Other Republicans | 51% | 57% |
+
+The plan gives the same numbers on its page 2, but it ends them in September 2013 and calls the second group "Republicans in general". In the study the second group is Republicans who are not white evangelicals.
 
 [The polls as a table](tables/polls_2013.tsv)
 
@@ -82,13 +84,13 @@ Page 4 calls it "affirm and redirect":
 
 1. **The evangelical leaders decided.** The Forum's director told The Christian Post in June 2013 that the Forum handles the "logistics functions" of the coalition, but that ["each and every decision"](https://www.christianpost.com/news/national-immigration-forum-answers-questions-about-soros-chamber-of-commerce-funding-for-evangelical-immigration-table.html) is made by its members.
 2. **Hardly more people were ready to act.** Those who heard the ad "were not significantly more likely to take action with only a 4-point increase (22% to 26%)", says page 2 of the plan.
-3. **The numbers are the plan's own.** The Christian Post's [report on the professor's study](https://www.christianpost.com/news/evangelical-ads-changed-attitudes-on-immigration-study-finds.html) speaks of "modest success". For white evangelical Republicans it has 62 percent opposed in February 2013, 55 percent in September and 50 percent in February 2014. The plan has 60% and 49%.
+3. **The 21 points are the plan's own number.** The Christian Post's [report on the professor's study](https://www.christianpost.com/news/evangelical-ads-changed-attitudes-on-immigration-study-finds.html) speaks of "modest success". For white evangelical Republicans it has 62 percent opposed in February 2013, 55 percent in September and 50 percent in February 2014. The study has 60% and 49%.
 4. **The pastors had reasons of their own.** One of them said in [the coalition's press release](https://evangelicalimmigrationtable.com/press-release-the-evangelical-immigration-tables-historic-radio-ad-buy/): "I decided to record the radio ad because I feel that through the ad, I could be the voice for those who are voiceless in my congregation."
 5. **The number of states differs.** The plan says 20 states. The Christian Post says that the ads "were bought in 16 states".
 6. **The $1 million isn't for Christian radio alone.** It is the total for all of the coalition's paid media.
 7. **The gifts weren't marked for the ads.** The tax return says "organizational support".
 8. **The plan is a draft.** "DRAFT" stands across its pages. It also says of its next step: "This approach will not work for all Republicans or Trump voters."
-9. **The ad without religious words did do something, by another measure.** It had no effect on support. But after hearing it, 50% were willing to sign a petition against reform, and after the coalition's ad 30% (page 2).
+9. **The ad without religious words did do something, by another measure.** It had no effect on support. But after hearing it, nearly 50% of the white born-again Christians who were for deportation were willing to sign a petition against reform, and after the coalition's ad 30% ([the study](https://www.michelemargolis.com/uploads/2/0/2/0/20207607/margolis-eit-jop.pdf), page 9). The plan says "50% of respondents" (page 2).
 
 ## Check it
 

@@ -80,17 +80,17 @@ def draw():
     rule(y)
 
     t(L, y+94, f'2  A test of one ad: up {points} points. Without the religious words: no effect', 76, 780, width=RR-L)
-    t(L, y+176, 'Over 1,000 people, page 2. Would sign a petition against reform: 50% after the ad without them, 30% after this one.', 56, 600, SEC, width=RR-L)
+    t(L, y+176, 'White born-again Christians for deportation who would sign a petition against reform: nearly 50% after the ad without them, 30% after this one.', 56, 600, SEC, width=RR-L)
     y = crop('test.png', y+206)+40
     rule(y)
 
-    t(L, y+94, '3  Evangelical Republicans moved toward reform while Republicans as a whole moved away', 76, 780, width=RR-L)
-    t(L, y+176, 'Share opposed to immigration reform, according to the plan', 56, 600, SEC)
+    t(L, y+94, '3  Evangelical Republicans moved toward reform while other Republicans moved away', 76, 780, width=RR-L)
+    t(L, y+176, 'Share opposed to immigration reform, by the professor’s study', 56, 600, SEC)
     top, half = y+226, 1640
     for k, r in enumerate(polls):
         x, c = L+k*(half+120), (RUST, SEC)[k]
         t(x, top+50, r['who'], 60, 750, c)
-        for j, m in enumerate(('February 2013', 'September 2013')):
+        for j, m in enumerate(('February 2013', 'February 2014')):
             v, by = int(r[m+', opposed (percent)']), top+88+j*104
             t(x, by+60, m, 52, 550, SEC)
             d.rectangle((x+430, by, x+430+v*17, by+84), fill=c if j else ('#dda58f', '#b9b4a8')[k])
@@ -103,10 +103,10 @@ def draw():
     rule(y)
     for s, col in (('The Forum says that the evangelical leaders in the coalition made “each and every decision”.', SEC),
                    ('A pastor who recorded an ad wanted to be “the voice for those who are voiceless”.', SEC),
-                   (f'Hardly more people were ready to act: {act}. The numbers are the plan’s own.', SEC),
-                   ('For opposition among white evangelical Republicans, The Christian Post reports 62% in February and 55% in September.', SEC),
-                   ('Sources: the plan, a draft of Jan. 19, 2017, pages 1, 2 and 4; The Christian Post, 2013 and 2014;', MUTE),
-                   ('the coalition’s press release, 2013; the Forum’s tax return for 2013. The marks are mine.', MUTE)):
+                   (f'Hardly more people were ready to act: {act}. The 21 points are the plan’s own number.', SEC),
+                   ('For opposition among white evangelical Republicans, The Christian Post reports 62% in February 2013 and 50% in February 2014.', SEC),
+                   ('Sources: the plan, a draft of Jan. 19, 2017, pages 1, 2 and 4; Michele Margolis, The Journal of Politics, 2018;', MUTE),
+                   ('The Christian Post, 2013 and 2014; the coalition’s press release, 2013; the Forum’s tax return for 2013. The marks are mine.', MUTE)):
         y += 72
         t(L, y, s, 51, 450, col, width=RR-L)
     need(y+48 <= 1.2*W, f'too tall: {y+48}')

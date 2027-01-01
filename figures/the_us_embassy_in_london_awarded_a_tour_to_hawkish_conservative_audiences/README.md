@@ -1,6 +1,6 @@
 # A US embassy grant to work on "hawkish conservative audiences"
 
-![A passage cut out of a grant's public page, with the words hawkish conservative audiences marked. Beside it the sum, $6,618, awarded to the Meridian International Center in Washington. Below, 424 squares, one for each State Department grant that talks about its audience; one is red, the one that names conservatives. A list of the words right before audience: a country or place 74, young people 57, underserved 4, rural 2, professional 2, apolitical 1, hawkish conservative 1, liberal 0, progressive 0, left 0.](CARD.png)
+![A passage cut out of a grant's public page, with the words hawkish conservative audiences marked. Beside it the sum, $6,618, awarded to the Meridian International Center in Washington. Below, 424 squares, one for each State Department grant that talks about its audience; one is red, the one that names conservatives. A list of the words right before audience: a country or place 84, young people 57, underserved 4, rural 2, professional 2, apolitical 1, hawkish conservative 1, liberal 0, progressive 0, left 0.](CARD.png)
 
 The American embassy in London awarded $6,618 for a tour on climate technology, and its public record says who the tour was for: "hawkish conservative audiences". Of 424 State Department grants that talk about their audience, it is the only one that names a political side.
 
@@ -18,7 +18,7 @@ We searched 64,574 State Department grants from the public files for fiscal year
 
 | Right before "audience" or "audiences" | Grants |
 | --- | ---: |
-| a country or place, like "Czech" | 74 |
+| a country or place, like "Czech" | 84 |
 | "youth", "young", "younger", "student" | 57 |
 | "underserved" | 4 |
 | "rural" | 2 |

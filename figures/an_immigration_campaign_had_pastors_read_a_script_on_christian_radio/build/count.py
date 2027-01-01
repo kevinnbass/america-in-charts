@@ -64,8 +64,8 @@ def check(args):
     page, limits, alt = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md', 'ALT.txt')]
     need(page.startswith(TITLE) and len(alt) < 1000, 'headline or ALT')
     for r in V:
-        a, b = r['February 2013, opposed (percent)'], r['September 2013, opposed (percent)']
-        need(f'from {a}% to {b}%' in said[r['quotation']], 'the polls: '+r['who'])
+        a, b = r['February 2013, opposed (percent)'], r['February 2014, opposed (percent)']
+        need(f'from {a}% in wave 1 to {b}% in wave 3' in said[r['quotation']], 'the polls: '+r['who'])
         need(f"| {r['who']} | {a}% | {b}% |" in page, 'the polls on the page')
     need(all(f"| {r['what was counted']} | {r['words']} | {r['times']} |" in page for r in N), 'the counts on the page')
     need(all(f"| ${int(r['dollars']):,} |" in page for r in members) and f"| Together | ${sum(int(r['dollars']) for r in members):,} |" in page, 'the money on the page')

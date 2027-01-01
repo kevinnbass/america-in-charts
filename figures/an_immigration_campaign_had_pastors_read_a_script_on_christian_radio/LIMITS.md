@@ -12,7 +12,7 @@
 
 **That the ads caused the whole change in the polls.** The plan sets the polls beside the campaign. The test of one ad is a separate study.
 
-**The professor's study itself.** The 21 points are the plan's account of it, and The Christian Post's report on it has no such number.
+**Where the 21 points come from.** They are the plan's account of the professor's study. The Christian Post's report has no such number, and the study of 2018 speaks of a "strong 20-point change".
 
 **Every member of the coalition that got money.** One grant of $38,200 went to the "National Hispanic Leadership Conference". A member has nearly the same name, and the grant isn't counted.
 
