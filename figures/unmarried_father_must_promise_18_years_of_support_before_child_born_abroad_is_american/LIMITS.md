@@ -1,0 +1,13 @@
+# What these papers can't carry
+- **Who is meant.** Children born outside the United States and its outlying possessions, one parent an American citizen, the other a foreigner, parents not married. A child born less than 300 days after the end of a marriage can count as born in marriage under the State Department's manual.
+- **Two American parents.** If both are citizens and unmarried, the child can get citizenship through the mother, who needs one year without a break in the United States, or through the father under his rules.
+- **Births before.** The written promise applies to births since November 14, 1986, and to some children who were under 18 that day. For births before June 12, 2017 an unmarried mother needed one year without a break in America, and that still holds for those births. The five years for both parents hold for births since.
+- **The words of the Code.** Section 1409(c) still prints the one year for mothers. Since the ruling of 2017 it isn't applied to new births with one foreign parent.
+- **The deadline for the promise.** The law prints "under the age of 18 years" at the last of the father's steps, (a)(4), not at the promise, (a)(3). That the promise has to be dated before the 18th birthday stands in the manuals of both offices.
+- **"In writing" is wider than one form.** Both offices accept other papers, and an act such as marrying the mother can do. DS-5507 is the State Department's own form, not the only way. Parents who fill in the application for a consular report of birth, DS-2029, may not need it as well.
+- **The form's edition.** The saved form is of January 2024, and its approval is printed as running to January 31, 2027. A newer edition may follow.
+- **A mother has things to show, too.** Her citizenship, her years in America and that the child is hers. The law doesn't set a standard of proof for the last of these, and it asks her for no oath, promise or court ruling.
+- **Legitimation can come without any act of the father.** Where local law gives every child the same rights from birth, the last step can be met by the law alone. The promise is still asked for.
+- **The ruling of 2001 doesn't decide on the promise.** The son in that case could choose the older law, which had no such promise. The Court ruled on the steps before 18.
+- **"Maybe" and "sign for" are opinion and shorthand.** A child whose father does everything in time is a citizen from birth, like a mother's child.
+- **How many children are concerned** isn't in these papers, nor is how often a father is refused.

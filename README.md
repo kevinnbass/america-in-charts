@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### An unmarried American father must promise support in writing before his child born abroad is an American. A mother needn't.
+
+![Two passages of 8 U.S.C. 1409. The father: 18 years of support, promised in writing. The mother: no promise asked for](figures/unmarried_father_must_promise_18_years_of_support_before_child_born_abroad_is_american/CARD.png)
+
+When a child is born abroad to an unmarried American and a foreigner, 8 U.S.C. 1409 makes an American father promise in writing to support the child until 18, prove the blood tie and take one of three further steps before the 18th birthday, and asks an American mother for none of the three; both need five years in America for births since June 12, 2017. What speaks against a big reading: it holds only for births outside the United States to parents who aren't married, and in 2001 the Supreme Court upheld the father's deadline 5 to 4 because a mother is always present at the birth.
+
+Folder: [figures/unmarried_father_must_promise_18_years_of_support_before_child_born_abroad_is_american/](figures/unmarried_father_must_promise_18_years_of_support_before_child_born_abroad_is_american/) · [LIMITS](figures/unmarried_father_must_promise_18_years_of_support_before_child_born_abroad_is_american/LIMITS.md)
+
 #### He was jailed for 12 months over child support, and the line on whether he could pay was blank
 
 ![The line on the court's form about the ability to pay, the Supreme Court's words that the judge left it as is, and the number 12 months](figures/jailed_12_months_over_child_support_and_the_line_on_whether_he_could_pay_was_blank/CARD.png)

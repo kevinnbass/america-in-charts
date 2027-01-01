@@ -1,0 +1,37 @@
+key	source	where	exact_words
+f_blood	usc1409	(a)(1)	a blood relationship between the person and the father is established by clear and convincing evidence
+f_citizen	usc1409	(a)(2)	the father had the nationality of the United States at the time of the person's birth
+f_promise	usc1409	(a)(3)	the father (unless deceased) has agreed in writing to provide financial support for the person until the person reaches the age of 18 years
+f_under18	usc1409	(a)(4)	while the person is under the age of 18 years
+f_legit	usc1409	(a)(4)(A)	the person is legitimated under the law of the person's residence or domicile
+f_oath	usc1409	(a)(4)(B)	the father acknowledges paternity of the person in writing under oath
+f_court	usc1409	(a)(4)(C)	the paternity of the person is established by adjudication of a competent court
+m_birth	usc1409	(c)	outside the United States and out of wedlock shall be held to have acquired at birth the nationality status of his mother
+m_citizen	usc1409	(c)	if the mother had the nationality of the United States at the time of such person's birth
+m_year	usc1409	(c)	if the mother had previously been physically present in the United States or one of its outlying possessions for a continuous period of one year
+five	usc1401	(g)	for a period or periods totaling not less than five years, at least two of which were after attaining the age of fourteen years
+soldier_time	usc1401	(g)	any periods of honorable service in the Armed Forces of the United States
+n_raised	nguyen	p. 57	was raised in Texas by Boulais
+n_guilty	nguyen	p. 57	he pleaded guilty in a Texas state court to two counts of sexual assault on a child
+n_28	nguyen	p. 57	By this time, Nguyen was 28 years old
+n_notpromise	nguyen	p. 60	We need not discuss § 1409(a)(3), however. It was added in 1986
+n_deadline	nguyen	p. 62	requires one of three affirmative steps to be taken if the citizen parent is the father, but not if the citizen parent is the mother
+n_mother	nguyen	p. 64	the mother is always present at birth, but that the father need not be
+n_forces	nguyen	p. 65	One concern in this context has always been with young people, men for the most part, who are on duty with the Armed Forces in foreign countries
+n_tragic	nguyen	p. 71	the unfortunate, even tragic, circumstance is that Boulais did not
+n_simple	nguyen	p. 71	perhaps did not know of, these simple steps and alternatives
+n_dissent	nguyen	p. 86, dissent of four justices	The mother can transmit her citizenship at birth, but the father cannot do so in the absence of at least one other affirmative act
+s_twenty	morales	p. 4	20 days short of his 19th birthday
+s_hold	morales	p. 23	cannot withstand inspection under a Constitution that requires the Government to respect the equal dignity and stature of its male and female citizens
+s_view	morales	p. 13	unwed fathers [are] invariably less qualified and entitled than mothers
+s_five	morales	p. 28	now-five-year requirement should apply, prospectively, to children born to unwed U. S.-citizen mothers
+u_dated	uscis	Section C.1	Must be dated before the child’s 18th birthday
+u_deers	uscis	Section C.1	Military Defense Enrollment Eligibility Reporting System (DEERS) enrollment
+u_never	uscis	note 28	USCIS does not consider whether the father actually provided financial support
+u_mother5	uscis	Section C.2	physically present in the United States or one of its outlying possessions for at least 5 years before the child’s birth (at least 2 years of which were after age 14)
+fam_refuse	fam	301.7-10(C) d.(1)	A father who refuses to provide such a commitment before the child turns 18 prevents his child from acquiring U.S. citizenship
+fam_enforce	fam	301.7-10(C) d.(6)	The Department has no authority to obtain support payments from fathers or otherwise to enforce the support agreement
+fam_both	fam	301.7-10(C) e.(2)	Fathers of persons not already legitimated, acknowledged, or subject to court decrees of paternity may execute an acknowledgement and the statement of support in the same instrument
+fam_blood	fam	301.7-10(C) b.	No blood test or any other specific type of evidence is required by the INA 309(a)
+form_promise	form	Part II, application p. 2	I am the biological father through whom the child is claiming U.S. citizenship. I agree to provide financial support for the child until they reach the age of eighteen years.
+form_sign	form	Part II, application p. 2	must be signed before a Consular Officer, Passport Specialist, Notary Public, or Designated Consular/Acceptance Agent
