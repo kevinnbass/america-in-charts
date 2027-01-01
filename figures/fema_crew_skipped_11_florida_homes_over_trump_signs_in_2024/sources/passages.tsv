@@ -1,0 +1,30 @@
+key	source	page	date	exact_words
+menu_access	oig	5		8 surveys indicated “Not Able to Access Property.”
+menu_private	oig	5		2 surveys indicated “Private Property.”
+menu_no_answer	oig	5		1 survey indicated “No Answer/Left Flyer.”
+all_named	oig	6		in the notes field all 11 surveys included the name of then-Presidential candidate Donald Trump to explain the reason for skipping the homes.
+one_crew	oig	6		The same DSA crew completed all 11 identified surveys.
+crew_violated	oig	highlights		We found that a DSA crew skipped 11 homes during the response to Hurricane Milton due to the presence of political signage supporting then-Presidential candidate Donald Trump, violating FEMA policy and the Hatch Act.
+signs	oig	3		No trespassing sign posted; • No soliciting sign posted; • Private property sign posted; • Climbing on or over debris; and • Purple paint displayed, which signifies no trespassing.
+no_other_reason	oig	3		FEMA DSA policy does not provide for any other circumstances in which it is permissible for DSA crews to skip homes.
+feel_unsafe	oig	3		DSA crews confronted by hostile individuals may remove themselves if they feel threatened, if the person continues to be hostile, or if they feel unsafe.
+totals	oig	4		Crews recorded in Survey123 they made no contact at 555,374 of the 744,288 locations.
+with_notes	oig	5		For the 555,374 locations with no contact, DSA crewmembers provided optional notes with additional information in 24,136 surveys (4 percent) and did not provide notes for 531,238 surveys (96 percent).
+keyword_search	oig	5		We queried notes for 53,247 surveys, which included the 24,136 surveys for locations with no contact that included notes, to identify whether instances of political bias existed.
+first_note	oig	9	2024-10-19	The first instance of a note indicating a DSA crew skipped a home due to political signage occurred on October 19, 2024.
+flag_note	oig	9	2024-10-22	A subsequent note on October 22 stated, “did not visit due to Trump flag.” Nine additional notes concerning political signage followed.
+complaint	oig	9	2024-10-28	On October 28, 2024, 9 days after the initial entry, FEMA’s Office of Professional Responsibility became aware of the policy violations when it received a complaint from the Transportation Security Administration on behalf of its personnel deployed to Hurricane Milton’s DSA crews.
+daily_reports	oig	9		We reviewed the daily summary reports for the days the crew skipped 11 homes for unallowable reasons and confirmed they did not contain information on skipping homes due to political signage.
+went_back	oig	6		a different DSA crew recanvassed the neighborhoods previously canvassed by the crew who skipped the homes.
+another_crew	oig	6, note 5		our auditors identified another potential instance when a crewmember from a separate DSA crew may have skipped a home with a political sign after Hurricane Milton.
+not_systemic_tested	oig	12		The loss of access prevented us from assessing whether political bias in canvassing was a systemic issue during the scope period of this audit.
+message	house	7		This employee wrote to about 11 staff members under her supervision that they should “avoid homes advertising Trump.”
+learned	house	14	2024-11-07	I learned of this on November 7, that there was an alleged claim that an employee had done this.
+fired	house	14	2024-11-09	They showed me the evidence on November 9, which is when I directed the termination of the employee.
+twenty	house	17	2024-11-19	I can tell you that for this particular incident at the direction of our employee, 20 homes were skipped.
+revisited	house	46	2024-11-19	All 20 homes have been revisited by our Disaster Survivor Assistance teams. I do not know how many have actually applied for assistance
+three_more	privacy	5, note 3	2025-03	In March 2025, FEMA terminated another three individuals within the crew lead’s supervisory chain.
+leaders_answer	privacy	14		but said it was shorthand for avoiding hostile homes
+other_disasters	privacy	16		in different disasters, states, and timeframes, canvassers’ records show that canvassers skipped homes and left no disaster assistance flyers, citing First Amendment-protected activity as the reason for not making contact.
+no_order_from_top	privacy	19		the DHS Privacy Office was unable to find evidence of a broader directive from FEMA leadership to bypass homes based on political affiliation
+since_ida	privacy	21		FEMA impermissibly collected prohibited information at least dating back to the Hurricane Ida disaster in September 2021.

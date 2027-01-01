@@ -522,6 +522,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### A FEMA crew skipped 11 Florida homes over Trump signs
+
+![The passage of page 9 with the note "did not visit due to Trump flag" marked in yellow, and the number 11](figures/fema_crew_skipped_11_florida_homes_over_trump_signs_in_2024/CARD.png)
+
+After Hurricane Milton in Florida in 2024, one FEMA crew skipped 11 homes, and its notes on all 11 named Donald Trump to explain it; 8 of the 11 were filed as "Not Able to Access Property", by the Homeland Security inspector general's report of August 2026. What speaks against a big reading: it is 11 homes among 744,288 door records, FEMA's head testified in 2024 that 20 homes were skipped and all 20 revisited, no payment is shown to have been denied, and no order from FEMA's leadership was found.
+
+Folder: [figures/fema_crew_skipped_11_florida_homes_over_trump_signs_in_2024/](figures/fema_crew_skipped_11_florida_homes_over_trump_signs_in_2024/) · [LIMITS](figures/fema_crew_skipped_11_florida_homes_over_trump_signs_in_2024/LIMITS.md)
+
 #### One VA health system took 1,124 veterans off its doctors' lists too early and filed them under "missing/unknown"
 
 ![Two passages of the inspector general's report: an 89-year-old veteran was removed from the list, and no order for home care was placed](figures/one_va_system_filed_1124_veterans_under_missing_unknown/CARD.png)
@@ -988,6 +996,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### NYU drama: parents who borrowed took a median $120,468, students $21,500
+
+![Two bars for NYU drama graduates of July 2022 to June 2024: parents who borrowed took a median $120,468, students who borrowed $21,500](figures/new_york_university_drama_median_parent_loans_120468_student_loans_21500/CARD.png)
+
+Parents who borrowed for a New York University drama graduate of July 2022 to June 2024 took a median of $120,468 in federal loans (233 graduates), and students who borrowed took a median of $21,500 (340 graduates). What speaks against a big reading: only borrowers are counted, the two groups are not the same families, the parents' median was higher for the graduates of 2019 to 2021 ($125,301), and one of the 39 schools with a published number stands above New York University.
+
+Folder: [figures/new_york_university_drama_median_parent_loans_120468_student_loans_21500/](figures/new_york_university_drama_median_parent_loans_120468_student_loans_21500/) · [LIMITS](figures/new_york_university_drama_median_parent_loans_120468_student_loans_21500/LIMITS.md)
+
 #### Students marked as fraudulent held 2,309 class places at three California colleges while others waited
 
 ![Places held by students marked as fraudulent while another student was on the waitlist, three California community colleges: 44 in 2019-20 (part of the year), 147, 225, 499, 581, 2,309 in 2024-25, 688 in 2025-26 (part of the year)](figures/fraudulent_students_held_2309_places_at_three_california_colleges/CARD.png)
@@ -1273,6 +1289,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Washington released 34 children to two addresses that did not exist
+
+![The inspector general's sentence, with the key words marked: these addresses did not exist, released 34 UACs, nonexistent addresses](figures/washington_released_34_children_to_two_addresses_that_did_not_exist/CARD.png)
+
+In fiscal 2023 the health department's refugee office released 34 children to two addresses that did not exist, and from January to August 2023, 358 people at eight border crossings named one and the same four-bedroom house as their destination. What speaks against a big reading: the auditors picked the addresses they visited, the numbers come from different offices and years with no common list, a wrong address says nothing about where a child lived, and naming a house is no proof of living there.
+
+Folder: [figures/washington_released_34_children_to_two_addresses_that_did_not_exist/](figures/washington_released_34_children_to_two_addresses_that_did_not_exist/) · [LIMITS](figures/washington_released_34_children_to_two_addresses_that_did_not_exist/LIMITS.md)
 
 #### Asylum: 1,360,220 cases waiting in September 2026, two in three of those filed from 2014 to 2024 still waiting in January 2025
 

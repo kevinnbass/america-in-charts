@@ -1,0 +1,40 @@
+id	report	printed_page	page_of_the_file	passage
+two_addresses	ICE	5	9	However, these addresses did not exist. In FY 2023, HHS ORR released 34 UACs to these nonexistent addresses. Of the 34 UACs released to these two addresses, only two were in immigration proceedings, one of whom subsequently failed to appear in court.
+two_addresses_who_went	TESTIMONY	3	4	In one example, the OIG audit team and ICE officers drove by two addresses that did not exist, but 34 children had been released to these alleged sponsors’ addresses.
+sites_chosen	ICE	15	19	During our site visits, we observed 22 judgmentally selected addresses where UACs were released to sponsors in Illinois, Maryland, New York, and Texas.
+no_hhs_records	ICE	2	6	This audit’s focus was limited to DHS and ICE. We did not have or obtain access to HHS’ records.
+bad_addresses	ICE	5	9	However, the addresses ICE had for 31,322 of the 448,820 UACs were either blank, undeliverable,19 or missing apartment numbers.
+court_girl	ICE	7	11	In one instance in November 2023, an OPLA attorney learned while at court that a 17-year-old female UAC was living with a man she met at a laundromat who was not her sponsor; OPLA shared this information with ERO. An ERO officer said they would not have known about this case if OPLA had not notified ERO.
+ice_reasons	ICE	9	13	Several factors hindered ICE’s ability to monitor the location and status of UACs. Most notably, ICE did not always receive accurate and timely information about these indicators from Federal partners. Additionally, resource limitations negatively impacted officers’ time and ability to verify the location or immigration case status of UACs.
+house	APP	15	20	In one particularly striking example, we identified 358 noncitizens who reported the same 4- bedroom, single-family home (Address 2 in Table 3) as their intended U.S. residence within an 8- month period. Of the 358 noncitizens, we identified 266 noncitizens with different last names who were potentially unrelated to one another.
+no_crossing_saw	APP	15	20	As a result, no single POE realized the number of noncitizens reporting this suspicious address.
+own_crossing_only	APP	16	21	Specifically, individual POEs only have access to the biographic and biometric information of noncitizens who make appointments at their location.
+may_change	APP	16	21	According to CBP OFO officials, noncitizens can change their residence address when they arrive at the POE.
+same_on_notice	APP	16	21	Our analysis of disposition data from the USEC system shows that 83 percent of the suspicious addresses we identified in CBP One™, shown in Table 3, were the same addresses used in the
+same_on_notice_next_page	APP	17	22	noncitizen’s Form I-862, Notice to Appear, 29 which CBP completes as part of appointment processing at the POE.
+people_in_app	APP	2	7	CBP processed 264,554 noncitizens who registered with CBP One™ between January 12, 2023, and August 18, 2023, and secured an appointment at one of the eligible POEs prior to September 28, 2023.
+unverified	APP	28	0	In addition, as of March 24, 2024, all advance information collected through CBP One™, including addresses and phone numbers, are now available to intelligence and CBP Officers for risk assessment and trend analysis, as appropriate, with the caveat that these data are self-reported and unverified.
+no_street	PATROL	7	0	Examples of undeliverable addresses in e3 include “Corona Ave, Corona, NY 11368” and “APT 3 Worcester, MA 01604.”
+maryland	PATROL	8	13	We also attempted to locate two addresses in Maryland that did not exist on online maps and confirmed each location was non-existent. USBP agents recorded one of these non-existent addresses 50 different times during a 6-month period.
+patrol_records	PATROL	5	10	Based on our review of 981,671 migrant records documented by USBP from March 2021 through August 2022, 19 more than 177,000 migrant records were either missing, invalid, or not legitimate residential locations.
+why_shared	PATROL	8	13	USBP and ICE personnel at multiple locations affirmed migrants often share commonly used addresses and may reuse addresses based on extended family all going to the same location or based on information from potential smugglers.
+longstanding	PATROL	23	0	Obtaining valid addresses from migrants has been a longstanding issue across different Administrations since the passing of the Immigration and Nationality Act in 1952.
+sample	HHS	9	13	We identified a population of 16,790 children in ORR care who were released to sponsors in March and April 2021. We selected a random sample of 343 children
+sample_final	HHS	9	13	One child was ineligible for our review, leaving a final sample size of 342 children.
+vacant	HHS	16	20	In three of these cases, address checks conducted by case managers yielded results such as vacant houses or nonresidential addresses, but no home studies were conducted before children were released to these sponsors.
+home_study	HHS	15	19	Home studies, which include in-person or virtual home visits and interviews with a potential sponsor and household members, represent an important opportunity to address safety issues and concerns before a child is released from care.
+not_required	HHS	16	20	In four cases for which a mandatory home study was not required and a discretionary home study was not performed, we found concerning information documented in children’s case files regarding sponsors’ living arrangements.
+call_due	HHS	18	22	ORR guidance instructs staff to conduct followup calls within 30 to 37 days following a child’s release.
+call_latest	HHS	19	23	The latest call that occurred for a child in our sample took place 324 days after this child was released.
+call_late_share	HHS	19	23	Twenty two percent of followup calls were conducted 38 days or more after children’s release
+call_all	HHS	19	23	Although ORR provided a list of dates showing that followup calls were made to all children in our sample at some point, many followup calls took place months after children left ORR care.
+call_reasons	HHS	19	23	ORR attributed delays to the volume of children requiring followup calls in FY 2021 and the number of case managers or other staff available to make such calls.
+standardized	HHS	43	47	By March 2023, the ORR Data team had standardized over one million addresses in the UC Portal, replacing unstandardized addresses.
+app_ended	RELEASE	page	0	ended the CBP One app
+app_replaced	RELEASE	page	0	with the CBP Home app
+located	LOCATED	page	0	have located more than 163,000 unaccompanied children
+over_administrations	TESTIMONY	4	5	These challenges are systemic and have persisted over multiple administrations.
+ice_can_wait	ICE	2	6	ICE officials explained ICE can wait to file the NTA with the immigration court, or may not file the NTA, if a UAC submits applications for relief with U.S. Citizenship and Immigration Services.
+crossings_since_2024	APP	23	28	The ingestion of this data makes it immediately available for authorized CBP users including CBP’s Office of Intelligence, field analytical elements, front-line officers, and agents.
+review_in_place	LATER	12	15	In the report, we recommended that ICE develop and implement a formal process to review ICE system data and identify inaccurate and incomplete addresses for unaccompanied alien children and share this information externally with the Department of Health and Human Services. The recommendation has been implemented as of May 2026.
+calls_watched	CALLS	page	0	Closed Implemented Closed on 01/15/2026 ACF should develop an effective monitoring mechanism to identify children who do not receive timely followup calls after their release to sponsors.

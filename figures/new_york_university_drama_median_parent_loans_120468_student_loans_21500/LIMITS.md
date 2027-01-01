@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Borrowers only.** Graduates whose parents took no federal loan aren't in the parents' median. Graduates who took none themselves aren't in the students' median.
+- **Two groups, not one.** The 233 and the 340 can hold many of the same graduates or few. The overlap isn't published. Don't add the medians and don't call the difference a family's split.
+- **Per graduate, not per parent.** If two parents borrowed for one student, both loans are in that graduate's sum.
+- **Graduates only.** Students who left NYU without a degree aren't in the drama numbers.
+- **The field.** "Drama" is the department's field Drama/Theatre Arts and Stagecraft, bachelor's degrees, all such programs at NYU together. It holds more than acting, and it can't be split into NYU's single schools or studios.
+- **All undergraduate loans at NYU.** A graduate who began in another field at NYU brings the loans of those years along. Loans for other colleges aren't in these columns.
+- **Paid out, not owed.** The sums are loans paid out. Interest isn't in them, and neither is what was paid back. Private loans and Perkins loans are missing.
+- **Two years together.** Each number is for two award years, July to June. Neighbouring pairs share a year, so the nine points aren't nine separate groups. The line went up and down: it fell in 2015-17, 2017-19, 2020-22 and 2021-23.
+- **No adjustment for prices.** The loan sums are in the dollars of their time.
+- **The monthly payment is an estimate.** It spreads the median over ten years at 9.07%, the rate on the day the department counted. Real loans carry the rates of their own years, and there are other payment plans.
+- **Who is compared.** Only 39 of 899 schools have a published parents' median for this field; the department holds back the rest for privacy. The middle of 39 school medians isn't a national median. Campuses under one federal school number count once.
+- **Earnings.** They belong to earlier graduates with federal aid, in any kind of work, and the department adds small changes to them for privacy. The nationwide group is its own number for the whole field. Nothing here shows that the degree caused the difference, or what the 233 families can pay.
+- **Pell Grants.** The split shows who had a grant, not what a family earned. 101 and 132 are small groups.
+- **The cap.** The limit of $65,000 holds generally for school terms from July 1, 2026, with an exception for students already enrolled. It didn't apply to the graduates counted here.
+- **Why parents borrowed** isn't measured here.

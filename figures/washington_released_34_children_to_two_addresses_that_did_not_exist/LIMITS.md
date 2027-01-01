@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Not missing, not harmed.** The report says that two addresses did not exist and that 34 children were released to them. It doesn't say where the children lived, whether the address was a mistake in writing, or whether anything happened to them.
+- **Two addresses, picked.** The auditors chose the addresses that they visited, 22 in Illinois, Maryland, New York and Texas. It is no random sample and can't be projected to others.
+- **What the auditors had.** Homeland Security's inspector general had ICE's data and no access to the health department's own records.
+- **"Fiscal 2023"** runs from October 1, 2022 to September 30, 2023.
+- **31,322 addresses** are of three kinds together: blank, undeliverable, or without an apartment number. The report doesn't split them. Of these, an address without an apartment number may still lead to the right building. The 448,820 are children transferred to the refugee office, not all of them released to sponsors.
+- **The house** is what people entered in the app as their intended home. They could change it at the crossing. The 83 percent are for the seven addresses together, not for this house alone. The report counts 266 people with different last names and calls them potentially unrelated; last names don't prove that people are strangers.
+- **"Each crossing could see only its own appointments"** describes the time of the evaluation. CBP says that the app's information has been open to its officers since March 2024.
+- **The Maryland address** comes from records of adults and families that the Border Patrol released, March 2021 to August 2022. Children without a parent are not in them, and nothing connects this address with the two addresses of the 34 children. One person can have several records. Officials name extended families who go to the same place as one reason why an address comes up again.
+- **The three files** are from a random sample of 342 children released in March and April 2021, a time with a steep rise in arrivals. Somebody did check these addresses, and the home study wasn't required. Three files are a finding, not a rate.
+- **The call on day 324** is the latest one in the sample. The calls were due 30 to 37 days after a release. The refugee office supplied a date for a call to every child in the sample.
+- **The girl in November 2023** is one case. The report doesn't say what happened afterward.
+- **Court.** Only two of the 34 had a case in immigration court when the auditors wrote. ICE can wait with the notice, for example when a child has applied to stay.
+- **Years and governments.** Fiscal 2019 to 2023 covers two administrations. The app, the two samples of 2021 and fiscal 2023 fall under one of them. Homeland Security's inspector general told Congress in 2025 that the problems had lasted over several administrations.
+- **Later claims.** Homeland Security said on December 31, 2026 that it had located more than 163,000 children together with the health department. The release gives no list and no method, so it can't be set against the numbers here. Address of the release: `sources.tsv`.
+- **"Honor system"** is a verdict, not a word from the reports. Address and background checks of sponsors were required.
