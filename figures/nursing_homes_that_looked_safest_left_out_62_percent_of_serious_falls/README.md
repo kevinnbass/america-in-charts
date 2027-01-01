@@ -39,7 +39,7 @@ The count is by the Office of Inspector General of the U.S. Department of Health
 One nonprofit home in New York with five stars had 13 of these falls and reported three. Its fall rate on the website was 1.3 percent, against 3.4 percent nationally.
 
 ## What it means
-Families can look up a fall rate for each nursing home. In those years the rate was made from the homes' own reports alone. A home that left a fall out looked safer than it was. The inspector general writes that the numbers suggest just that: the low rates "are driven by a failure to report falls rather than an actual low incidence of falls".
+Families can look up a fall rate for most nursing homes. In those years the rate was made from the homes' own reports alone. A home that left a fall out looked safer than it was. The inspector general writes that the numbers suggest just that: the low rates "are driven by a failure to report falls rather than an actual low incidence of falls".
 
 The stars barely showed it: homes with five stars had left out 45% and homes with one star 43%.
 

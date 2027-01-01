@@ -1,5 +1,5 @@
 # What these numbers can't carry
-- **One day.** 1,426,932 is a snapshot of September 30, 2024. The report does not print the same count for earlier years, so it shows no rise or fall. Nothing here speaks of the time after that day.
+- **One day.** 1,426,932 is a snapshot of September 30, 2024. The report does not print the same count for earlier years, so it shows no rise or fall. The cards and the post speak of that day only. One later number, an estimate of 1.6 million for February 26, 2026, stands on the page.
 - **Not a count of fugitives.** ICE uses that word for a narrower group. At the end of fiscal 2017, 2018 and 2019 it counted 540,836, 565,892 and 595,430 (`tables/4_ice_fugitives_another_narrower_count.tsv`). Those numbers don't belong on one line with 1,426,932.
 - **Not proof of presence.** A person can leave without the departure being confirmed.
 - **Other custody.** ICE's detention numbers leave out people held by the U.S. Marshals Service and children in the care of the health department. Not in ICE detention is not the same as free.

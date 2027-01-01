@@ -13,6 +13,10 @@
 
 ICE also counted 6,257,773 people outside detention who had no final order. They are not in the number above.
 
+## A newer number
+
+The Congressional Research Service gives a later one, for February 26, 2026: of the 7.3 million people on ICE's list of cases outside detention, "an estimated 1.6 million with final orders of removal" ([ICE and the Non-Detained Docket, April 24, 2026](https://www.everycrsreport.com/files/2026-04-24_IF13208_e7d1c11064e06915a6082d36ce2a73e905669a96.pdf)). It is an estimate, and ICE's own report for 2024 is an exact count, so the two aren't drawn on one chart. The same paper says that the list leaves out people "with a confirmed departure or death".
+
 ## ICE removals
 | Fiscal year | Removals |
 |---|---|
