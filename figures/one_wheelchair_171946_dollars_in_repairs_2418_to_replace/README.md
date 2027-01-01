@@ -12,7 +12,12 @@
 | 2021 | $88,580 | 36.6 |
 | **All** | **$171,946** | **71.1** |
 
-What the charges were for:
+## What the money went for
+Nine kinds of repair each cost Medicare more than the $2,418, even the tires ($2,842).
+
+![Bar chart titled Medicare paid $171,946 to repair one wheelchair. Replacing it: $2,418. Ten dark bars show what was paid for each kind of repair: drive-wheel motor and gearbox $57,117 (56 billed), expandable controller $50,482 (49 billed), combination tilt-and-recline system $20,085 (3 billed), battery $9,542 (39 billed), nonexpandable controller $8,438 (14 billed), drive-wheel motor $7,568 (10 billed), other $6,333 (117 billed), power leg elevation system $5,420 (6 billed), shock absorber $4,119 (21 billed), tire $2,842 (34 billed). A small red bar at the end: replacing the chair, auditors say, $2,418. Nine kinds each cost more than that, even the tires. Paid to one company, May 2018 through December 2021. The auditors didn't judge whether the repairs were needed. They took $2,418 from Medicare's price list of October 2021, which prices tilt-and-recline seats separately. Source: HHS inspector general, audit A-09-22-03003, July 2023; Medicare price list.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the table behind it](tables/2_repairs_by_kind.tsv) · [the auditors' table as printed](sources/audit_2023_table_2.tsv) · [what this page does not show](LIMITS.md)
 
 | Kind of repair | Charges | Medicare paid |
 |---|---|---|
@@ -63,7 +68,7 @@ The auditors call the $30.1 million "potentially unallowable". The patients' sha
 ## What speaks against a big reading
 - **It's the auditors' example, one chair out of 77,774.** They don't say how they chose it. Over all 16,962 chairs above the limit, the average amount above it was about $1,772.
 - **Nobody judged these repairs.** The auditors worked from billing data. They didn't review the company's papers or decide whether the repairs were needed. They name no company and allege no fraud in this case.
-- **$2,418 is an estimate** from Medicare's price list of October 2021. The audit doesn't say whether it covers powered seating.
+- **$2,418 is an estimate** from Medicare's price list of October 2021. The audit doesn't say whether it covers powered seating. That list has separate prices for tilt-and-recline seats, and by our own sum $2,418 fits a basic power chair (`LIMITS.md`, `tables/5_what_fits_the_price_list.tsv`).
 - **The 60 percent line is advice, not a ban,** and the replacement rule doesn't cover chairs bought outright.
 - **Repairs cost something in any case.** Replacing the chair wouldn't have saved the whole $171,946.
 
@@ -74,8 +79,10 @@ More in `LIMITS.md`.
 - The audit's page with the state of its recommendations: https://oig.hhs.gov/reports/all/2023/medicare-paid-30-million-for-accumulated-repair-costs-that-exceeded-the-federally-recommended-cost-limit-for-wheelchairs-during-their-5-year-reasonable-useful-lifetime/
 - HHS Office of Inspector General, A Review of Claims for Capped Rental Durable Medical Equipment, OEI-07-08-00550, August 6, 2010, pages 23 and 24: https://oig.hhs.gov/documents/evaluation/2548/OEI-07-08-00550-Complete%20Report.pdf
 - HHS Office of Inspector General, audit A-09-20-03016, May 31, 2022, page 33 (Medicare's answer): https://oig.hhs.gov/documents/audit/9605/A-09-20-03016-Complete%20Report.pdf
+- Medicare's price list for medical equipment, October 2021, with its guide DMEBACK (zip file, opened January 1, 2027): https://www.cms.gov/files/zip/dme21-d.zip
+- Medicare's policy article on wheelchairs, A52498, version of December 20, 2026 (opened January 1, 2027): https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52498
 
 Passages word for word: `sources/passages.tsv`. Addresses, days and checksums: `sources.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts everything again and stops on any changed number. `python3 build/count.py` writes the tables. `python3 build/draw.py` draws the cards (needs Pillow).
+`python3 build/count.py --check` counts everything again and stops on any changed number. `python3 build/count.py` writes the tables. `python3 build/draw.py` draws CARD.png and CARD_2.png, and `python3 -IB build/card_v2/draw.py OUT.png` draws the card by kind of repair, CARD__v2.png (both need Pillow).

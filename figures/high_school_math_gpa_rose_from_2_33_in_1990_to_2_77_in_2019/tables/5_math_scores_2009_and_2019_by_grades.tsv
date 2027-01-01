@@ -1,0 +1,11 @@
+graduates	class_of	average_math_score	differs_significantly_from_2019
+All graduates	2009	156	yes
+All graduates	2019	151	
+Top quarter by math grades	2009	182	no
+Top quarter by math grades	2019	180	
+Second quarter by math grades	2009	161	yes
+Second quarter by math grades	2019	157	
+Third quarter by math grades	2009	146	yes
+Third quarter by math grades	2019	141	
+Bottom quarter by math grades	2009	133	yes
+Bottom quarter by math grades	2019	127	

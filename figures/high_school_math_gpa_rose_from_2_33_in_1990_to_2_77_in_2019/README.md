@@ -1,4 +1,14 @@
-# High school math GPA rose from 2.33 to 2.77
+# High school math GPA rose from 2.33 to 2.77, and from 2009 to 2019 the math scores fell
+
+**From 2009 to 2019, the average math grade of American high school graduates went up, from 2.65 to 2.77. Their average score on the national math test went down, from 156 to 151.**
+
+![Ten bars with the average score of American high school graduates on the national 12th grade math test, scale 0 to 300, class of 2009 and class of 2019. All graduates: 156, then 151. By math grades, the top quarter: 182, then 180. Second quarter: 161, then 157. Third quarter: 146, then 141. Bottom quarter: 133, then 127. Their average math grade rose from 2.65 to 2.77 on a scale of 4. The top quarter's change is not statistically significant. Against 2005, no quarter differs significantly. The numbers don't say why. Source: National Center for Education Statistics.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [its table](tables/5_math_scores_2009_and_2019_by_grades.tsv) · [what this page does not show](LIMITS.md)
+
+The top quarter's change, 182 to 180, is not statistically significant; the other drops are. Against 2005, no quarter differs significantly. The scores are for the graduates who took the test. In the same ten years graduates also took more math: 3.9 credits, then 4.2. Algebra II went from 80% to 85% of graduates, calculus from 18% to 16%.
+
+## Math grades since 1990
 
 **High school graduates’ average math GPA rose from 2.33 in 1990 to 2.77 in 2019.** An A counts 4, a B 3, a C 2, a D 1, an F 0.
 
@@ -47,4 +57,4 @@ More in `LIMITS.md`.
 The study of 2019 covers about 47,000 graduates of about 1,400 public and private schools. Every address, day and checksum: `sources.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts everything again and stops on any changed number. The tables of the report of 2022 are inside one file of its website. `sources/report_2022_pieces.txt` holds them word for word, and `python3 build/count.py --official FILE` compares them with that file (address in `sources.tsv`). `python3 build/draw.py` draws the cards (needs Pillow).
+`python3 build/count.py --check` counts everything again and stops on any changed number. The tables of the report of 2022 are inside one file of its website. `sources/report_2022_pieces.txt` holds them word for word, and `python3 build/count.py --official FILE` compares them with that file (address in `sources.tsv`). `python3 build/draw.py` draws CARD.png and CARD_2.png, and `python3 -IB build/card_v2/draw.py OUT.png` draws the first card on this page, CARD__v2.png, from the tables (both need Pillow).

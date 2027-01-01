@@ -32,7 +32,9 @@ def tables():
             [y, *((M[y][0], M[y][1], yes(M[y][2]) if y != 2019 else '') if y in M else ('', '', '')), o.get(y, '')] for y in sorted({*M, *o})],
          '2_math_test_scores_of_the_graduates.tsv': [['class_of', 'all_graduates', *(k.lower().replace(' ', '_') + '_quarter_by_math_gpa' for k in q)]] + [[y, s[y][0] if y in s else '', *(q[k][y][0] for k in q)] for y in (2005, 2009, 2019)],
          '3_math_courses.tsv': [['class_of', 'average_math_credits', 'percent_with_credit_in_algebra_2', 'percent_with_credit_in_calculus']] + [[y, c[y][0], t['Algebra II'][y][0], t['Calculus'][y][0]] for y in c],
-         '4_gpa_in_six_subjects.tsv': [['subject', *M, 'change_1990_to_2019']] + [[k, *(f'{D(x[0]):.2f}' for x in v.values()), f'{D(v[2019][0]) - D(v[1990][0]):+.2f}'] for k, v in m.items()]}
+         '4_gpa_in_six_subjects.tsv': [['subject', *M, 'change_1990_to_2019']] + [[k, *(f'{D(x[0]):.2f}' for x in v.values()), f'{D(v[2019][0]) - D(v[1990][0]):+.2f}'] for k, v in m.items()],
+         '5_math_scores_2009_and_2019_by_grades.tsv': [['graduates', 'class_of', 'average_math_score', 'differs_significantly_from_2019']] + [['All graduates', y, s[y][0], yes(s[y][1]) if y != 2019 else ''] for y in (2009, 2019)] + [
+            [f'{n} quarter by math grades', y, q[k][y][0], yes(q[k][y][2]) if y != 2019 else ''] for k, n in (('Top', 'Top'), ('Middle top', 'Second'), ('Middle bottom', 'Third'), ('Bottom', 'Bottom')) for y in (2009, 2019)]}
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in T.items()}
 def check():
     bad = []

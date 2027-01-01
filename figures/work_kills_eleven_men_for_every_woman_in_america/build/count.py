@@ -10,6 +10,7 @@ T = os.path.join(ROOT, 'tables')
 read = lambda p: open(p, encoding='utf-8', errors='replace').read()
 N = lambda s: int(s.replace(',', ''))
 T1, T2, T3 = '1_killed_at_work_1992_2024.tsv', '2_people_at_work_1992_2024.tsv', '3_hours_and_jobs_2024.tsv'
+T4 = '4_every_fourth_year_2024_to_2004.tsv'      # the second card, cut out of T1
 
 def make(folder):
     raw = lambda n: read(os.path.join(folder, n))
@@ -64,7 +65,8 @@ def make(folder):
     v = page('vpppa_2024.html'); s = v[v.index('There were 5,070 fatal'):v.index('TECHNICAL NOTES')]
     assert re.findall(r'(?i)\b(?:wo)?men\b|\bmales?\b|\bfemales?\b', s) == ['Women'] and 'Women accounted for 8.1 percent (413) of all worker fatalities but 15.3 percent (72) of fatalities due to homicides in 2024' in s
     assert 'Total Records 58,220' in page('nara_vietnam.html')
-    return {n: '\n'.join('\t'.join(map(str, x)) for x in t) + '\n' for n, t in ((T1, rows), (T2, e), (T3, r))}
+    f4 = [['year', 'killed', 'men', 'women']] + [[y, *out[y][1:4]] for y in range(2024, 2003, -4)]
+    return {n: '\n'.join('\t'.join(map(str, x)) for x in t) + '\n' for n, t in ((T1, rows), (T2, e), (T3, r), (T4, f4))}
 
 def tab(n): return list(csv.DictReader(io.StringIO(read(os.path.join(T, n))), delimiter='\t'))
 
@@ -88,6 +90,15 @@ def check():
     R = read(os.path.join(ROOT, 'README.md')); A = read(os.path.join(ROOT, 'ALT.txt'))
     for n in ('5,774', '443', '4,657', '413', '92%', '93%', '55%', '96%', '166,000'): ok('README says ' + n, n in R)
     for n in ('5,774', '443', '4,657', '413'): ok('ALT says ' + n, n in A)
+    # the second card: every fourth year
+    F = tab(T4); V = read(os.path.join(ROOT, 'ALT__v2.txt')); L = read(os.path.join(ROOT, 'LIMITS.md')); q = {y: M[y] / W[y] for y in a}
+    ok('every fourth year, 2024 back to 2004', [int(r['year']) for r in F], list(range(2024, 2003, -4)))
+    for r in F:
+        y = int(r['year']); ok(f'{y} as in the long table, and adds up', [int(r[k]) for k in ('killed', 'men', 'women')] == [K[y], M[y], W[y]] and K[y] == M[y] + W[y])
+        ok(f'README has the row of {y}', f'| {y} | {M[y]:,} | {W[y]} | {q[y]:.1f} |' in R); ok(f'ALT__v2 has {y}', f'{y}, {M[y]:,} and {W[y]}.' in V)
+    ok('years under 11, 2004 to 2024', [y for y in range(2004, 2025) if q[y] < 11], [2021, 2023]); ok('men for each woman, 2021 and 2023', [round(q[y], 1) for y in (2021, 2023)], [10.6, 10.8]); ok('2024, two decimals', round(q[2024], 2), 11.28)
+    z = [y for y in range(2004, 2025) if y % 4]; lo, hi = min(z, key=q.get), max(z, key=q.get); ok('lowest and highest year left out, 2004 to 2024', [lo, round(q[lo], 1), hi, round(q[hi], 1)], [2021, 10.6, 2013, 13.4])
+    ok('LIMITS says so', 'from 10.6 (2021) to 13.4 (2013)' in L and '4,657 divided by 413 is 11.28' in L)
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 if __name__ == '__main__':

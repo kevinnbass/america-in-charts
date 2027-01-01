@@ -1,0 +1,54 @@
+code	modifier	modifier_2	description	what	monthly_rents_by_state	line_of_the_file
+E1006	RR		Pwr seat combo w/o shear	power seat	643.31; 644.77; 709.55	1043
+E1006	RR	KE	Pwr seat combo w/o shear	power seat	666.79; 668.98; 691.73; 754.66	1044
+E1006	RR	KU	Pwr seat combo w/o shear	power seat	647.69; 777.27	1045
+E1007	RR		Pwr seat combo w/shear	power seat	816.80; 836.88; 924.57	1046
+E1007	RR	KE	Pwr seat combo w/shear	power seat	848.59; 878.71; 900.46; 994.68	1047
+E1007	RR	KU	Pwr seat combo w/shear	power seat	877.03; 1052.43	1048
+E1008	RR		Pwr seat combo pwr shear	power seat	832.19; 847.16; 934.86	1049
+E1008	RR	KE	Pwr seat combo pwr shear	power seat	863.98; 886.43; 910.75; 1002.42	1050
+E1008	RR	KU	Pwr seat combo pwr shear	power seat	877.09; 1052.51	1051
+K0010	RR		Stnd wt frame power whlchr	power wheelchair	421.50; 421.85; 425.43; 438.22; 441.84; 444.24; 465.47; 476.54; 477.82; 494.12; 495.88; 497.02; 934.77	1982
+K0011	RR		Stnd wt pwr whlchr w control	power wheelchair	524.04; 545.02; 552.49; 555.17; 555.94; 564.40; 572.21; 578.00; 578.56; 581.61; 582.08; 586.08; 587.38; 589.65; 590.89; 593.74; 595.70; 596.29; 596.30; 596.31; 596.32	1983
+K0011	RR	KF	Stnd wt pwr whlchr w control	power wheelchair	581.84; 605.14; 613.40; 616.39; 617.23; 626.62; 635.32; 641.71; 642.35; 645.72; 646.30; 650.70; 652.15; 654.69; 656.01; 659.21; 661.38; 662.02; 662.03; 662.04; 662.05; 662.06; 662.07	1984
+K0012	RR		Ltwt portbl power whlchr	power wheelchair	321.50; 334.33; 338.94; 340.56; 341.06; 346.22; 351.01; 354.56; 354.90; 356.76; 357.08; 359.51; 360.31; 361.71; 362.48; 364.21; 365.45; 366.73; 366.87; 369.19; 369.77; 370.35; 370.93; 371.55; 378.23; 384.39; 434.15; 443.56	1985
+K0813	RR		Pwc gp 1 std port seat/back	power wheelchair	277.94; 280.51; 283.32; 283.96; 285.22; 286.07; 286.77; 290.69; 323.44; 323.49; 341.60	2280
+K0814	RR		Pwc gp 1 std port cap chair	power wheelchair	308.53; 310.78; 310.90; 311.85; 317.99; 318.45; 320.92; 327.42; 379.14; 379.20; 402.37	2281
+K0815	RR		Pwc gp 1 std seat/back	power wheelchair	341.85; 343.50; 344.05; 347.32; 352.49; 356.51; 357.62; 371.74; 426.53; 426.60; 452.98	2282
+K0816	RR		Pwc gp 1 std cap chair	power wheelchair	322.87; 323.18; 330.23; 330.97; 331.47; 333.85; 336.10; 338.46; 403.60; 403.63; 428.95	2283
+K0820	RR		Pwc gp 2 std port seat/back	power wheelchair	287.01; 291.73; 292.18; 293.89; 295.39; 298.43; 298.94; 308.82; 339.73; 358.27; 377.64	2284
+K0821	RR		Pwc gp 2 std port cap chair	power wheelchair	320.85; 320.93; 329.22; 329.72; 330.01; 331.60; 334.05; 336.21; 399.40; 424.27	2285
+K0822	RR		Pwc gp 2 std seat/back	power wheelchair	360.50; 364.08; 365.33; 367.50; 370.60; 374.85; 375.73; 382.23; 462.57; 462.65; 492.66	2286
+K0823	RR		Pwc gp 2 std cap chair	power wheelchair	347.80; 347.87; 356.16; 357.19; 357.89; 358.54; 361.10; 363.15; 453.32; 453.39; 483.60	2287
+K0824	RR		Pwc gp 2 hd seat/back	power wheelchair	468.79; 475.65; 492.22; 502.09; 502.44; 509.19; 510.72; 519.58; 596.43; 596.53; 632.87	2288
+K0825	RR		Pwc gp 2 hd cap chair	power wheelchair	447.82; 448.49; 449.74; 460.19; 462.89; 466.48; 472.09; 472.83; 548.68; 560.06; 593.40	2289
+K0826	RR		Pwc gp 2 vhd seat/back	power wheelchair	714.43; 736.23; 748.72; 778.40; 782.37; 784.22; 807.00; 809.63; 864.79; 931.36; 978.53	2290
+K0827	RR		Pwc gp vhd cap chair	power wheelchair	624.90; 642.56; 655.64; 658.91; 672.32; 681.67; 695.13; 700.88; 744.53; 791.91; 832.02	2291
+K0828	RR		Pwc gp 2 xtra hd seat/back	power wheelchair	895.32; 896.98; 899.90; 925.78; 934.53; 949.83; 951.82; 962.19; 1006.91; 1026.25; 1078.21	2292
+K0829	RR		Pwc gp 2 xtra hd cap chair	power wheelchair	843.41; 849.89; 877.69; 881.19; 892.59; 902.32; 908.97; 910.77; 950.71; 950.83; 998.43	2293
+K0835	RR		Pwc gp2 std sing pow opt s/b	power wheelchair	421.64; 484.64; 515.18	2294
+K0836	RR		Pwc gp2 std sing pow opt cap	power wheelchair	437.31; 502.62; 534.28	2295
+K0837	RR		Pwc gp 2 hd sing pow opt s/b	power wheelchair	527.21; 594.40; 630.85	2296
+K0838	RR		Pwc gp 2 hd sing pow opt cap	power wheelchair	468.79; 529.85; 562.46	2297
+K0839	RR		Pwc gp2 vhd sing pow opt s/b	power wheelchair	694.17; 777.30; 824.47	2298
+K0840	RR		Pwc gp2 xhd sing pow opt s/b	power wheelchair	1060.98; 1183.79; 1255.29	2299
+K0841	RR		Pwc gp2 std mult pow opt s/b	power wheelchair	465.61; 527.06; 559.55	2300
+K0842	RR		Pwc gp2 std mult pow opt cap	power wheelchair	465.18; 526.77; 559.26	2301
+K0843	RR		Pwc gp2 hd mult pow opt s/b	power wheelchair	554.96; 630.81; 669.94	2302
+K0848	RR		Pwc gp 3 std seat/back	power wheelchair	795.30; 874.83	2303
+K0849	RR		Pwc gp 3 std cap chair	power wheelchair	764.62; 841.11	2304
+K0850	RR		Pwc gp 3 hd seat/back	power wheelchair	922.49; 1014.77	2305
+K0851	RR		Pwc gp 3 hd cap chair	power wheelchair	886.99; 975.71	2306
+K0852	RR		Pwc gp 3 vhd seat/back	power wheelchair	1065.89; 1172.50	2307
+K0853	RR		Pwc gp 3 vhd cap chair	power wheelchair	1094.95; 1204.44	2308
+K0854	RR		Pwc gp 3 xhd seat/back	power wheelchair	1450.56; 1595.62	2309
+K0855	RR		Pwc gp 3 xhd cap chair	power wheelchair	1370.27; 1507.31	2310
+K0856	RR		Pwc gp3 std sing pow opt s/b	power wheelchair	853.64; 939.03	2311
+K0857	RR		Pwc gp3 std sing pow opt cap	power wheelchair	870.76; 957.84	2312
+K0858	RR		Pwc gp3 hd sing pow opt s/b	power wheelchair	1059.13; 1165.08	2313
+K0859	RR		Pwc gp3 hd sing pow opt cap	power wheelchair	1010.09; 1111.09	2314
+K0860	RR		Pwc gp3 vhd sing pow opt s/b	power wheelchair	1513.11; 1664.45	2315
+K0861	RR		Pwc gp3 std mult pow opt s/b	power wheelchair	855.01; 940.52	2316
+K0862	RR		Pwc gp3 hd mult pow opt s/b	power wheelchair	1059.13; 1165.08	2317
+K0863	RR		Pwc gp3 vhd mult pow opt s/b	power wheelchair	1513.11; 1664.45	2318
+K0864	RR		Pwc gp3 xhd mult pow opt s/b	power wheelchair	1800.60; 1980.68	2319

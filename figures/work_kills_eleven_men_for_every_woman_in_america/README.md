@@ -16,6 +16,23 @@ In no year since 1992 were women 9% of the dead. The highest share was 8.6%, in 
 
 From 1992 through 2024 work killed more than 166,000 men.
 
+## Every fourth year, 2024 back to 2004
+
+![People killed on the job, men and women: 4,657 and 413 in 2024, 4,377 and 387 in 2020, 4,803 and 387 in 2016, 4,277 and 351 in 2012, 4,827 and 387 in 2008, 5,349 and 415 in 2004](CARD__v2.png)
+
+| | Men | Women | Men for each woman |
+|---|---:|---:|---:|
+| 2024 | 4,657 | 413 | 11.3 |
+| 2020 | 4,377 | 387 | 11.3 |
+| 2016 | 4,803 | 387 | 12.4 |
+| 2012 | 4,277 | 351 | 12.2 |
+| 2008 | 4,827 | 387 | 12.5 |
+| 2004 | 5,349 | 415 | 12.9 |
+
+The years are counted back from 2024 in steps of four. In two of the years between, the number is under 11: 10.6 in 2021 and 10.8 in 2023.
+
+[The table](tables/4_every_fourth_year_2024_to_2004.tsv) · [this card in words](ALT__v2.txt) · [What this page does not show](LIMITS.md)
+
 ## Hours and jobs
 - Men worked 55% of the hours in 2024, among people aged 16 to 64.
 - Hour for hour men died more than nine times as often from 1998 to 2022 (National Institute for Occupational Safety and Health).
@@ -37,7 +54,7 @@ From 1992 through 2024 work killed more than 166,000 men.
 - The bureau's summary for 2024: https://vpppa.org/news/national-census-of-fatal-occupational-injuries-in-2024/
 - Vietnam: National Archives: https://www.archives.gov/research/military/vietnam-war/casualty-statistics
 
-All addresses with days and checksums: `sources.tsv`.
+The saved copies are from Dec. 30, 2026. All addresses with days and checksums: [sources.tsv](sources.tsv).
 
 ## How to check
 ```
@@ -45,7 +62,7 @@ python3 build/count.py --check
 python3 build/count.py --check --papers FOLDER
 sha256sum -c MANIFEST.sha256
 ```
-The first line tests the numbers of this page. The second makes the tables again from the saved sources. `python3 build/draw.py` draws the card (needs Pillow).
+The first line tests the numbers of this page. The second makes the tables again from the saved sources. `python3 build/draw.py` draws the first card, `python3 -IB build/draw_v2.py OUT.png` the second (both need Pillow).
 
 ## What speaks against a big reading
 - Work got safer. In 2024 it killed 1,117 fewer men than in 1992.
@@ -53,4 +70,4 @@ The first line tests the numbers of this page. The second makes the tables again
 - Women are a larger share of the people murdered at work: 72 of 470 in 2024, 15%.
 - The count includes murders, suicides and overdoses at work, not only accidents.
 
-More: [LIMITS.md](LIMITS.md).
+What this page does not show: [LIMITS.md](LIMITS.md).

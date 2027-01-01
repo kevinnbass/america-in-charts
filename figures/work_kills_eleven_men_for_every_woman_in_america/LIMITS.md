@@ -13,3 +13,5 @@
 - **The summary.** The text of the bureau's release for 2024, as reprinted by a safety association, has one sentence on the sex of the dead: "Women accounted for 8.1 percent (413) of all worker fatalities but 15.3 percent (72) of fatalities due to homicides in 2024." The words men and male aren't in that text. The bureau does publish the number of men, in its tables.
 - **Vietnam.** 58,220 is the number of American military dead in the National Archives' file, 8 of them women.
 - The newest year in these sources is 2024.
+- **The card with every fourth year.** It shows six years of the 33. In the years it leaves out the number of men for each woman goes from 10.6 (2021) to 13.4 (2013), 2004 to 2024. Eleven is the number for 2024: 4,657 divided by 413 is 11.28.
+- **Where its six years come from.** 2024: the AFL-CIO's report, page 64. 2020: Women In Academia Report. 2004, 2008, 2012 and 2016: the saved copy of the bureau's table, whose address was not recorded. In all six years men and women add up to the yearly total that the AFL-CIO prints on pages 35 and 36.

@@ -652,7 +652,7 @@ Folder: [figures/millions_of_men_in_their_prime_have_no_job_and_arent_looking/](
 
 ![People killed at work each year, 1992 to 2024: men from 5,774 to 4,657, women from 443 to 413](figures/work_kills_eleven_men_for_every_woman_in_america/CARD.png)
 
-In 2024 work killed 4,657 men and 413 women in the United States, eleven men for every woman. Men were 93% of the dead in 1992, the first year of the count, and 92% in 2024. Every year from the Census of Fatal Occupational Injuries. Against it: men work 55 of every 100 hours and hold 96% of the jobs in construction and mining, and in 2024 work killed 1,117 fewer men than in 1992.
+In 2024 work killed 4,657 men and 413 women in the United States, eleven men for every woman. Men were 93% of the dead in 1992, the first year of the count, and 92% in 2024. Every year from the Census of Fatal Occupational Injuries; a second card has every fourth year from 2024 back to 2004. Against it: men work 55 of every 100 hours and hold 96% of the jobs in construction and mining, and in 2024 work killed 1,117 fewer men than in 1992.
 
 Folder: [figures/work_kills_eleven_men_for_every_woman_in_america/](figures/work_kills_eleven_men_for_every_woman_in_america/) · [LIMITS](figures/work_kills_eleven_men_for_every_woman_in_america/LIMITS.md)
 
@@ -1596,11 +1596,11 @@ At age 13, 53% of American students said they had missed no day of school in the
 
 Folder: [figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/](figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/) · [LIMITS](figures/no_school_missed_in_a_month_at_13_53_percent_in_2004_42_percent_in_2025/LIMITS.md)
 
-#### High school math GPA rose from 2.33 to 2.77
+#### High school math GPA rose from 2.33 to 2.77, and from 2009 to 2019 the math scores fell
 
 ![Average math GPA of US high school graduates: 2.33 in 1990, 2.59 in 2000, 2.65 in 2009, 2.77 in 2019](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/CARD.png)
 
-High school graduates’ average math GPA rose from 2.33 in 1990 to 2.77 in 2019. What speaks against a big reading: the graduates of 2019 also took more math (4.2 credits against 3.2) and more of them had Algebra II (85% against 56%), and the study doesn't measure how strictly teachers grade.
+High school graduates’ average math GPA rose from 2.33 in 1990 to 2.77 in 2019. From 2009 to 2019 it rose from 2.65 to 2.77, while the average score on the national math test fell from 156 to 151. What speaks against a big reading: the graduates of 2019 also took more math (4.2 credits against 3.2) and more of them had Algebra II (85% against 56%), and the study doesn't measure how strictly teachers grade.
 
 Folder: [figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/) · [LIMITS](figures/high_school_math_gpa_rose_from_2_33_in_1990_to_2_77_in_2019/LIMITS.md)
 

@@ -12,3 +12,8 @@
 - **The drop in scores depends on the start.** From 2009 to 2019 the lower three quarters by math GPA fell. Against 2005, no quarter differs significantly.
 - **2019 is the latest study.** It was before the pandemic and says nothing about grades today.
 - **No party is to blame or to praise by these numbers.** The GPA was higher in each of the four classes than in the one before.
+- **Not every quarter's drop is certain.** On the card with ten bars, the top quarter went from 182 to 180. That change is not statistically significant. The drops of the other three quarters and of all graduates are.
+- **The drop is 5 points on a scale of 300.** The bars start at zero, so each pair looks nearly alike.
+- **The quarters are made by math grades, class by class.** The top quarter of 2019 is the quarter with the highest math GPA in 2019, not the graduates who were on top in 2009.
+- **National numbers only.** They are for the whole country and say nothing about a single State, city or school.
+- **Grades and scores stand side by side, no more.** Nothing on this page shows that one moved the other, or what any school told parents.
