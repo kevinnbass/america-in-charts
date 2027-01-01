@@ -1,0 +1,13 @@
+measure	table	patients	doctors_hospitals_cases	doctors_hospitals_patients	rival_hospitals_cases	rival_hospitals_patients
+died in hospital	5.3	severely ill, major heart group	201	2076	935	7810
+died in hospital	5.3	severely ill, PTCA group	27	1125	231	4356
+died in hospital	5.3	severely ill, other heart patients	157	1912	2244	20848
+died in hospital	5.3	moderately ill, major heart group	16	3326	63	8934
+died in hospital	5.3	moderately ill, PTCA group	19	8046	70	22525
+died in hospital	5.3	moderately ill, other heart patients	39	6690	543	53593
+readmitted within 30 days	5.7	severely ill, major heart group	305	2076	860	7812
+readmitted within 30 days	5.7	severely ill, PTCA group	169	1125	477	4356
+readmitted within 30 days	5.7	severely ill, other heart patients	317	1912	2270	20849
+readmitted within 30 days	5.7	moderately ill, major heart group	278	3326	536	8934
+readmitted within 30 days	5.7	moderately ill, PTCA group	403	8046	1080	22525
+readmitted within 30 days	5.7	moderately ill, other heart patients	594	6690	3902	53596

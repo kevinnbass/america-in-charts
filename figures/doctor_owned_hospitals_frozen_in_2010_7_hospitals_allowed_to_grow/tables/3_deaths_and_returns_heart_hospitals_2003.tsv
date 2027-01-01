@@ -1,0 +1,13 @@
+measure	patients	doctors_hospitals_percent	rival_hospitals_percent
+died in hospital	severely ill, major heart group	9.68	11.97
+died in hospital	severely ill, PTCA group	2.40	5.30
+died in hospital	severely ill, other heart patients	8.21	10.76
+died in hospital	moderately ill, major heart group	0.48	0.71
+died in hospital	moderately ill, PTCA group	0.24	0.31
+died in hospital	moderately ill, other heart patients	0.58	1.01
+readmitted within 30 days	severely ill, major heart group	14.69	11.01
+readmitted within 30 days	severely ill, PTCA group	15.02	10.95
+readmitted within 30 days	severely ill, other heart patients	16.58	10.89
+readmitted within 30 days	moderately ill, major heart group	8.36	6.00
+readmitted within 30 days	moderately ill, PTCA group	5.01	4.79
+readmitted within 30 days	moderately ill, other heart patients	8.88	7.28

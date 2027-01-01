@@ -586,6 +586,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Since 2010, doctors can't send patients on traditional Medicare to a new hospital that they own
+
+![Two sentences of one letter of the American Hospital Association, July 8, 2025: its members "welcome competition", and Congress should "preserve the ban on physician self-referrals to new POHs"](figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_grow/CARD.png)
+
+Since a law of 2010, doctors can't send patients on traditional Medicare to a new hospital that they own, seven older ones were allowed to grow, and in 2025 the American Hospital Association asked Congress to "preserve the ban"; from 2010 to 2025 hospital prices rose 41% and those of doctors and clinics 13%. What speaks against a big reading: hospital prices rose 45% in the ten years before the law, Congress's advisers found easier cases and no lower costs at hospitals that doctors own, and a doctor may still own a hospital that does without Medicare.
+
+Folder: [figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_grow/](figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_grow/) · [LIMITS](figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_grow/LIMITS.md)
+
 #### Congress tied its donation limit to inflation, but not the widow's $255
 
 ![Six dollar numbers in federal law and how much of their value is left since the first year shown, in 2025 prices: donation limit 100%, tax-free home profit 50%, job discrimination award 42%, Social Security tax line 32%, stock losses 20%, the widow's payment 8%](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/CARD.png)

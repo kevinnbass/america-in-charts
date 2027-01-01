@@ -1,0 +1,13 @@
+# What these papers can't carry
+- **The ban is about sending patients, not about owning.** It covers hospital services that Medicare would pay, when the doctor who sends the patient, or a close relative, owns part of the hospital. A hospital without Medicare isn't covered. Neither are patients in a coordinated care plan of Medicare Advantage: 42 U.S.C. 1395nn(b)(3)(E) and 42 CFR 411.355(c)(5). A doctor may send them to their own hospital. Hospitals in Puerto Rico are exempt.
+- **No cause for prices.** The price index covers all hospitals and has many causes. Hospital prices rose 45% from 2000 to 2010 and 41% from 2010 to 2025. Nothing here measures what prices would be without the law.
+- **The index isn't a bill.** It measures prices for hospital care, with 2017 as 100, rounded to one decimal. The percentages are counted from the rounded numbers.
+- **Who wanted the law in 2010.** The letter is of 2025. It shows what the lobby asks for now, not who shaped the law of 2010.
+- **The requests.** They are the nine on Medicare's page. The page doesn't say how many hospitals didn't ask. An approval lets a hospital add beds and rooms; it doesn't show that they were built. One hospital was approved twice, for 551 each time.
+- **How many such hospitals there are** isn't counted here.
+- **The study of 2005.** It uses Medicare patients of 2003, and the heart hospitals were few. Patients are compared inside groups of like severity, which doesn't make them equal in income, insurance or age. "Major heart group" is the study's own group. The table marks the differences in deaths inside the hospital as significant. Counted to 30 days, it puts no such mark on the three groups of the severely ill.
+- **Returns to hospital.** The study says that these rates aren't adjusted for the mix of cases and that small numbers may explain part of the difference.
+- **The advisers.** Their report covers 48 heart, bone and surgery hospitals of 2002. They wrote that they might reconsider their view later.
+- **Employed doctors.** The rule allows a requirement to send patients under conditions. It doesn't say how many hospitals have one.
+- **Shares.** The rule on listed companies fits the idea that one patient doesn't move a large stock.
+- **The bills.** The status files carry their own dates, in `tables/4_bills.tsv`. Later steps aren't in them.
