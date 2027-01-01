@@ -12,7 +12,7 @@
 
 **That the Republicans knew of the poll, or were asked.** The form doesn't say.
 
-**What this one poll cost.** The $4,075,165 a year is an estimate for all the research in the filing.
+**What this one poll cost.** The $4,075,165 is an estimate for all the research in the filing.
 
 **Whether the shot is good or bad.** This page says nothing on that. The two sentences on side effects are the government's.
 

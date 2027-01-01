@@ -4,7 +4,7 @@
 
 A pro-immigration group in Washington planned to reach conservative Christians through their Bible studies, their churches and their doubts about Trump, and to get them to call Congress. The plan says how: "Persuading the religious self can then change (or at least mute) the stance of the partisan self."
 
-The campaign started in 2017 with a budget of about $615,000. Today it is called Women of Welcome.
+The campaign started in 2017, and by November it had a budget of about $615,000. Today it is called Women of Welcome.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 

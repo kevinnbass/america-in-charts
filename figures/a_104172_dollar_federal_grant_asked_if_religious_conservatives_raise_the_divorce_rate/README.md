@@ -70,6 +70,8 @@ The divorce study has two numbers, because it moved from Cornell to the Universi
 
 The card takes awards with the same title together, so it has 16 lines, and leaves out words such as "Collaborative Research" before a title. [All records with either word, as a file](tables/records_with_the_two_words.tsv)
 
+The study on international funding moved with its researcher from Rice University (award 0099097) to the University of Colorado (0318725). Rice's record shows $154,921 in all and $115,026 by year, and the difference is Colorado's $39,895. So the card counts $154,921 once.
+
 ## What was counted
 
 | What | Count | Rule |

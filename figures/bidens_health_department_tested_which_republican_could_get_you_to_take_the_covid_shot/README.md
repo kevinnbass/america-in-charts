@@ -50,7 +50,7 @@ The budget office got the [filing](https://www.reginfo.gov/public/do/PRAViewICR?
 
 > It will also inform changes in messaging strategies necessary to effectively reach the entire U.S. population or specific subgroups.
 
-It puts the cost of all the research in it, polls, ad tests and focus groups, at $4,075,165 a year. That is an estimate, and not the price of this poll.
+It puts the cost of all the research in it, polls, ad tests and focus groups, at $4,075,165 in all. That is an estimate, and not the price of this poll. The budget office prints the sum as a cost for one year, but [the department's own statement](https://www.reginfo.gov/public/do/DownloadDocument?objectID=113029801) gets to it by adding 92 weekly polls over two years, eight rounds of focus groups and eight waves of ad tests.
 
 [Every quotation, with who wrote it, day, page, address and exact words](tables/quotations.tsv).
 

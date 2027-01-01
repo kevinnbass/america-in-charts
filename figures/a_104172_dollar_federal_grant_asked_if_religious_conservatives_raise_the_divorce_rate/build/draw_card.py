@@ -7,6 +7,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 W, H, L, RR = 3600, 5200, 100, 3500
+MOVED = {'0318725'}  # the rest of award 0099097, moved from Rice to Colorado with its researcher; its $39,895 are part of the $154,921
 PAPER, INK, SEC, MUTE, RULE, RUST = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#b23a14'
 
 
@@ -34,7 +35,7 @@ def studies():
         if r['word'] == 'liberals':
             s = out.setdefault(r['title'], [r['day'][:4], 0, 0])
             s[1] += 1
-            s[2] += int(r['dollars in the record'])
+            s[2] += 0 if r['award'] in MOVED else int(r['dollars in the record'])
     kind = r'^(Doctoral Dissertation Research|Dissertation Research|Collaborative Research|RAPID|EAGER|REU Site)( in Political Science)?(:| on) *'
     return [(v[0], re.sub(kind, '', k).rstrip('.'), v[1], v[2]) for k, v in out.items()]
 
@@ -108,7 +109,7 @@ def draw():
         t(L, y, year, 44, 500, MUTE)
         z = t(L+140, y, title, 44, 550, INK, width=2560)
         if many > 1:
-            t(L+140+z+24, y, f'{many} awards', 42, 450, MUTE)
+            t(L+140+z+24, y, 'moved once, 2 records' if title.startswith('International Funding') else f'{many} awards', 42, 450, MUTE)
         t(RR, y, f'${usd1:,}', 44, 600, INK, 'r')
         if i < len(S)-1:
             d.line((L, y+16, RR, y+16), fill=RULE, width=2)

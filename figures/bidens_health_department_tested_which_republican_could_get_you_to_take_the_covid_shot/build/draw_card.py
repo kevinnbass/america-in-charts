@@ -80,7 +80,7 @@ def draw():
     for k, s in enumerate(('of the five', 'quotes', 'a Democrat')):
         t(X[0]+z+44, a+190+k*96, s, 84, 700)
     t(X[2], c+176, '$'+cost[0], 170, 700, serif=True, width=w)
-    for k, s in enumerate(('a year, by the government’s estimate, for', 'its COVID polls, ad tests and focus groups')):
+    for k, s in enumerate(('in all, by the government’s estimate, for', 'its COVID polls, ad tests and focus groups')):
         t(X[2], c+244+k*60, s, 50, 550, SEC, width=w)
     y = max(b, a+420, c+330)+46
 
@@ -100,7 +100,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, c in (('These Republicans had spoken up for the shot in public, and the form quotes them. Every campaign tests its messages.', INK),
                  ('Earlier in 2021 the same poll had asked if a word from President Biden or Vice President Harris would get people vaccinated.', INK),
-                 ('Everybody without the shot was to get the five arguments, whatever their party. I have no results, and nothing shows an ad with these lines.', SEC),
+                 ('Everybody without the shot was to get the five arguments, whatever their party. The filing has no results, and no document here is an ad with these lines.', SEC),
                  ('The red marks are ours. The page breaks inside the first argument, and it’s joined here. The form is a Word file, cut from our print of it.', SEC),
                  ('Sources: White House budget office, file 0990-0476, reginfo.gov, filing approved July 20, 2021. Every document with its address on the page.', MUTE)):
         y += 68
