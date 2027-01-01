@@ -726,6 +726,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### An AI read 2.6 million cancer papers and flagged one in ten
+
+![Eight bars, the share of cancer papers flagged by country of the first author: China 36%, Iran 20%, Saudi Arabia 16%, Egypt 15%, Pakistan 13%, Malaysia 13%, all countries 10%, United States 2%](figures/an_ai_read_2_6_million_cancer_papers_and_flagged_one_in_ten/CARD.png)
+
+A study in The BMJ of January 2026 let an AI read the titles and summaries of 2,647,471 cancer papers from 1999 to 2024. It flagged 261,245, or 9.87 percent, as written like papers that had been pulled as the work of paper mills: 36 percent of the papers from China, 2 percent of those from the United States. A flag isn't proof; the authors reckon that about three in ten could be false alarms.
+
+Folder: [figures/an_ai_read_2_6_million_cancer_papers_and_flagged_one_in_ten/](figures/an_ai_read_2_6_million_cancer_papers_and_flagged_one_in_ten/) · [LIMITS](figures/an_ai_read_2_6_million_cancer_papers_and_flagged_one_in_ten/LIMITS.md)
+
 #### 233 journals published data that matches a random number generator
 
 ![One bar for each journal, flagged papers: Nature Communications 196; PLOS One 73; Scientific Reports 39; Sensors 37; PeerJ 30; Communications Biology 21; Nature 20; Frontiers in Psychology 19; Frontiers in Medicine 14; Frontiers in Public Health 10. In orange, 223 other journals with 1 to 8 papers each, together 380.](figures/233_journals_published_data_that_matches_a_random_number_generator/CARD.png)

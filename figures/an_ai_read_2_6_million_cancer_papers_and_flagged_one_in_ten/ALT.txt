@@ -1,0 +1,5 @@
+AI flagged 10% of cancer papers as suspect, and 36% of China's.
+2,647,471 cancer papers from 1999 to 2024. The AI read the titles and summaries.
+Share of cancer papers flagged, by country of the first author: China 36%; Iran 20%; Saudi Arabia 16%; Egypt 15%; Pakistan 13%; Malaysia 13%; All countries 10%; United States 2%.
+Flagged: written like papers pulled as paper-mill work. A flag isn't proof.
+Source: The BMJ, January 2026. Shown are the countries whose share the study prints.

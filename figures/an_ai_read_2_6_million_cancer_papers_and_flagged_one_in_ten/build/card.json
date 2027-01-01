@@ -1,0 +1,12 @@
+{"title": "AI flagged 10% of cancer papers as suspect, and *36% of China's*",
+ "sub": "2,647,471 cancer papers from 1999 to 2024. The AI read the titles and summaries.",
+ "bars": {"head": "Share of cancer papers flagged, by country of the first author", "rows": [
+  {"name": "China", "value": 35.75, "label": "36%", "red": true},
+  {"name": "Iran", "value": 20.04, "label": "20%"},
+  {"name": "Saudi Arabia", "value": 15.59, "label": "16%"},
+  {"name": "Egypt", "value": 15.25, "label": "15%"},
+  {"name": "Pakistan", "value": 13.42, "label": "13%"},
+  {"name": "Malaysia", "value": 13.15, "label": "13%"},
+  {"name": "All countries", "value": 9.87, "label": "10%"},
+  {"name": "United States", "value": 2.0, "label": "2%"}]},
+ "foot": ["Flagged: written like papers pulled as paper-mill work. A flag isn't proof.", "Source: The BMJ, January 2026. Shown are the countries whose share the study prints."]}

@@ -1,0 +1,4 @@
+file_here	address	day_read	sha256_of_the_original
+sources/bmj_2026_passages.txt	https://doi.org/10.1136/bmj-2025-087581	2026-12-31	the next line has the sum of the copy that was read
+the same paper, open copy that was read	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12853418/fullTextXML	2026-12-31	9856c44e6a4d51c1cf98918b1506a3475b92e46b10ca4bee1f83a7e69e79d275
+README.md, the repeat of October 2026 (summary only)	https://doi.org/10.21203/rs.3.rs-11097507/v1	2026-12-31	1821aacdd81392c92d8a47920d02517d32e7c78b95144b5e4f7892bbcafc24f9
