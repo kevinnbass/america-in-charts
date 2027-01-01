@@ -2024,6 +2024,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Communism couldn't leave ordinary life alone: a cow, twenty minutes, an insult, a border
+
+![Table of six things people did and what each could bring: own cow in Cuba up to 3 years in prison, 21 minutes late in the Soviet Union up to 6 months of correctional labor, living off a car or home up to 5 years of banishment, no children 6 percent of income, insulting the president in Cuba up to 3 years in prison, leaving East Germany up to 8 years in prison](figures/communist_laws_own_cow_3_years_over_20_minutes_late_6_months_leaving_8_years/CARD.png)
+
+In countries ruled by communist parties, slaughtering your own cow without permission can bring up to three years in prison (Cuba, penal code of 2022), coming more than twenty minutes late could bring up to six months of correctional labor (Soviet Union, 1940 and 1941), and leaving without permission could bring up to eight years in serious cases (East Germany, 1979). What speaks against a big reading: these are the most that a law allowed and not what people usually got, a fine was often possible, the Soviet worker served the sentence at his own workplace, and the laws were picked because they touch ordinary life.
+
+Folder: [figures/communist_laws_own_cow_3_years_over_20_minutes_late_6_months_leaving_8_years/](figures/communist_laws_own_cow_3_years_over_20_minutes_late_6_months_leaving_8_years/) · [LIMITS](figures/communist_laws_own_cow_3_years_over_20_minutes_late_6_months_leaving_8_years/LIMITS.md)
+
 #### 39 Democrats and 39 Republicans voted to outlaw the Communist Party in 1954
 
 ![The Senate roll call of August 19, 1954 on the Communist Control Act: 39 Democrats and 39 Republicans for it, each by name, none against, one independent for it](figures/39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/CARD.png)

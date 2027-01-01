@@ -1,0 +1,10 @@
+what_you_did	where_and_when	what_it_could_bring	what_else	until_when	passages
+Slaughtered your own cow without permission	Cuba, penal code of 2022	1 to 3 years in prison	a fine instead of prison, or both	in force; slaughter with permission made easier from October 2026	cow
+Came more than 20 minutes late without a good reason	Soviet Union, 1940 and 1941	up to 6 months of labor at your own job, up to 25% of your pay withheld	no prison camp; served at the workplace	from July 1951 court only for repeated or long absence; ended April 1956	late, absent
+Quit your job without permission	Soviet Union, 1940	2 to 4 months in prison	permission was due in cases of illness or study	ended April 1956	quit
+Lived off your car, your home or a piece of land instead of a job	Soviet Russia, 1961	2 to 5 years of banishment	only after a warning that changed nothing	the paper does not say	car
+Had no children	Soviet Union, 1944	a tax of 6% of your income	one child 1%, two children 0.5%; ages 20 to 50 for men, 20 to 45 for women, with exemptions	Russia stopped collecting it January 1, 1992	children
+Insulted the president, in words, in writing or by a gesture	Cuba, penal code of 2022	1 to 3 years in prison	it has to be about the president's office; for lower officials a fine is possible	in force	insult, insult_president
+Looked for a reborn living Buddha without approval	China, since 2007	an official penalty	criminal prosecution only if it amounts to a crime	listed as valid on the City of Beijing's site	reborn, reborn_search
+Left without permission	East Germany, 1979	up to 2 years in prison, in serious cases 1 to 8 years	in ordinary cases probation or a fine was possible	repealed in 1990	leave_basic, leave_serious
+Knew of a serious case of leaving and told nobody	East Germany, 1979	up to 5 years in prison	probation, a fine or a reprimand possible; close relatives could be spared	dropped in June 1990	leave_silent
