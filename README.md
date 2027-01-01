@@ -1710,6 +1710,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### California voted twice on ending the death penalty. It said no twice.
+
+![Share of the vote. 2012, Proposition 34: no, keep the death penalty, 52 percent; yes, end it, 48 percent. 2016, Proposition 62: no 53.1 percent, yes 46.8 percent](figures/california_voted_no_twice_on_ending_the_death_penalty_in_2012_and_2016/CARD.png)
+
+California voters refused to repeal the death penalty in November 2012, with 52 percent against, and again in November 2016, with 53.1 percent against; ten years after the second vote the governor asked to commute all death sentences, and on December 31, 2026, the state's Supreme Court did not give the recommendation he needed for people twice convicted of a felony. What speaks against a big reading: both votes were close, neither asked about the governor's power to commute, and in December 2026 three of the five justices who voted were on his side, where he needed four.
+
+Folder: [figures/california_voted_no_twice_on_ending_the_death_penalty_in_2012_and_2016/](figures/california_voted_no_twice_on_ending_the_death_penalty_in_2012_and_2016/) · [LIMITS](figures/california_voted_no_twice_on_ending_the_death_penalty_in_2012_and_2016/LIMITS.md)
+
 #### Boys in juvenile lockups reported sexual misconduct by staff twice as often as girls
 
 ![Boys 6.1 percent, 1 in 16; girls 2.9 percent, 1 in 34, with their margins. In the most serious incidents 91 percent involved only female staff, 6 percent only male staff, 3 percent both](figures/boys_in_juvenile_lockups_1_in_16_reported_sexual_misconduct_by_staff_girls_1_in_34_in_2018/CARD.png)
