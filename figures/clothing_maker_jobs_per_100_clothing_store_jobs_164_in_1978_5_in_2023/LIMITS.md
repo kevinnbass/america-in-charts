@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Nothing after March 2023.** The Census Bureau's release of September 25, 2025 ends there. "Now" and "today" can't be taken from it.
+- **Nothing before 1978.** The table starts there. It doesn't say what was the highest number of all time.
+- **All payroll jobs, not sewing and selling.** Office workers and executives count on both sides. "Seamstresses against salespeople" would be wrong.
+- **Jobs, not people.** One person can have two jobs. Nobody can see here whether somebody went from a factory to a store.
+- **Not in it:** owners and partners of unincorporated businesses, unpaid workers, employees abroad, and Puerto Rico, which has tables of its own.
+- **Workplaces, not companies.** The industry belongs to the place. The head office or the warehouse of a clothing brand can have another code.
+- **One pay period in March.** It is no yearly average and doesn't count hours. Part-time jobs weigh as much as full-time jobs.
+- **Two federal counts differ.** The Labor Department's yearly averages for private employers give about 10 per 100 for 2023, the Census Bureau's March count gives 5.4. They are two separate counts, and the Labor Department used the industry codes of 2022 for that year, in which clothing stores have the code 4581. The two belong in separate lines, never in one.
+- **Old years in new codes.** The Census Bureau gives every year the industry codes of 2017. Single jumps can come from sorting and not from the shops: the makers have 99,939 more jobs in 1982 than in 1981, and the table gives no reason.
+- **Small differences mean nothing.** The Census Bureau changes the numbers of single workplaces a little to protect employers, and later releases can revise them. The page that describes this carries the note of June 18, 2026 that it is no longer current.
+- **No cause.** The tables don't say what part trade, machines, prices, wages or fashion had.
+- **No clothes counted.** Fewer jobs can go with fewer, as many or more garments.

@@ -1,0 +1,21 @@
+insurer	decided	approved	denied	denied_share	appealed	reversed	upheld	reversed_share	not_appealed
+UnitedHealth Group	41486	36124	5362	12.9%	1025	1022	3	99.7%	4337
+Humana	26450	22880	3570	13.5%	672	619	53	92.1%	2898
+CVS Health	16108	13938	2170	13.5%	382	375	7	98.2%	1788
+Elevance Health	7261	6475	786	10.8%	93	93	0	100.0%	693
+Centene	2750	2459	291	10.6%	35	33	2	94.3%	256
+BCBS of Michigan	2577	2336	241	9.4%	75	68	7	90.7%	166
+Cigna	2705	2466	239	8.8%	50	48	2	96.0%	189
+Kaiser	1510	1298	212	14.0%	39	17	22	43.6%	173
+Highmark Health	1922	1754	168	8.7%	18	12	6	66.7%	150
+Molina Healthcare	591	453	138	23.4%	13	8	5	61.5%	125
+Devoted Health	892	793	99	11.1%	30	6	24	20.0%	69
+Health Care Service Corporation	745	695	50	6.7%	2	2	0	100.0%	48
+GuideWell	583	553	30	5.1%	7	6	1	85.7%	23
+Aware Integrated	648	620	28	4.3%	1	1	0	100.0%	27
+Corewell Health	685	658	27	3.9%	0	0	0		27
+Healthfirst	748	723	25	3.3%	3	3	0	100.0%	22
+UPMC Health System	1227	1210	17	1.4%	0	0	0		17
+SCAN Group	257	253	4	1.6%	0	0	0		4
+MHH Healthcare	242	241	1	0.4%	0	0	0		1
+Total	109387	95929	13458	12.3%	2445	2313	132	94.6%	11013

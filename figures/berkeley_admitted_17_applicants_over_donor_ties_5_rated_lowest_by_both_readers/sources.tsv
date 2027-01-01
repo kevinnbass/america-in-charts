@@ -1,0 +1,7 @@
+file_here	address	opened	sha256_of_the_official_file	what
+passages.tsv, page_23_passage.png, page_24_passage.png, page_26_figure_5.png	https://www.auditor.ca.gov/pdfs/reports/2019-113.pdf	2027-01-01	da5e093cd6569bfcfd93a2883a4e1e4e4bbbbb17dc5231dae557b9962f14739f	California State Auditor, Report 2019-113, September 22, 2020; the report grants permission to reproduce it
+passages.tsv	https://information.auditor.ca.gov/reports/2019-113/longdesc.html	2027-01-01	ce37a1c84735f3814a020f454dde1640c3fc5273c382db47afa0441db96ef5c3	The auditor's description of Figure 5 in words
+passages.tsv, follow_up.tsv	https://information.auditor.ca.gov/reports/responses/2019-113/1	2027-01-01	e850fc0baed1b04bf91be4bad4443c524e400e337dd2016372f0cd0020158b2f	Recommendation 1, answers of the university and status, newest September 2023
+passages.tsv, follow_up.tsv	https://information.auditor.ca.gov/reports/responses/2019-113/4	2027-01-01	ef4d6abdaa6d718d557a931927d8f318fd18e8a1d0b861eec40478e0c4e7afc9	Recommendation 4, answers of the university and status, newest September 2021
+follow_up.tsv	https://information.auditor.ca.gov/reports/responses/2019-113/10	2027-01-01	5c20e34e88b1b562815ba8058f7950c43c83613b37c9c4e4fc1253a391a0b38b	Recommendation 10, answers of the university and status, newest September 2023
+yellow_marks.tsv			made here	Where the yellow lies on the two cut-out passages

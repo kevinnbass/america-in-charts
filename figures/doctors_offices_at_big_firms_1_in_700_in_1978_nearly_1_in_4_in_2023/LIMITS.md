@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Size of the firm, not of the office.** A firm's size is the average of its employees in the pay periods with March 12 of the year before and of the year itself, over all its addresses and in all its lines of business. An office with three employees counts as "1,000 or more" if its firm is that large.
+- **No kind of owner.** The table has sizes only. It doesn't say whether a firm is a hospital system, an insurer, an investor's company, a charity, a university or a group of doctors.
+- **No purchases and no cause.** It doesn't count practices that were bought. It doesn't say why the share rose.
+- **Offices, not doctors or patients.** Each address counts once, with one doctor or with fifty. How many doctors work for big firms, and how many patients they see, is not in these tables.
+- **Nothing about care.** Prices, waiting times, quality and who decides on a treatment are not measured. "Operational control" is the bureau's wording for what belongs to a firm, not a finding about medicine.
+- **Who is missing.** Practices without paid employees are not counted, and neither are most government offices. Owners and partners of unincorporated practices are not in the jobs. Dentists have an industry code of their own and are not in it. Doctors who work in an office that is counted as part of a hospital are not in it either.
+- **Jobs are all jobs on the payroll,** full-time and part-time: doctors, nurses, front desk, billing. The bureau's method page describes a small random noise that is put on the job counts of each office to protect confidentiality, so small job counts are rough. The page carries a notice that it is no longer current.
+- **The number of firms can't be added across sizes.** Offices and jobs of the ten size groups add up exactly to the whole industry. The firms don't: in 2023 the groups add up to 442 more firms than the whole industry has, out of 128,948. So some firms stand in more than one size group. The 198 is the count inside one group, the firms with 10,000 or more employees.
+- **46 years in one code.** The bureau carries today's industry codes back to 1978. An office that was sorted under another code in the older years may have been placed by the bureau's own matching.
+- **Single jumps.** From 2014 to 2015 the share went from 10.36 to 12.70 percent, the largest step up to then. The bureau added new sources for matching addresses in the years 2015 to 2023, mainly for grocery stores, warehouses and online shops. The table doesn't say whether that touched doctors' offices.
+- **The newest years can be revised.** The bureau says that there is less information for the last years of any release.
+- **The start year doesn't make the finding.** From 2000 it is 4.67 to 24.07 percent, from 2010 it is 6.79 to 24.07, from 2019 it is 17.28 to 24.07.
+- **The total moves, too.** There were 205,841 offices in 2020, 192,241 in 2022 and 198,477 in 2023.
+- **It ends with March 2023.** Nothing here speaks for later years.

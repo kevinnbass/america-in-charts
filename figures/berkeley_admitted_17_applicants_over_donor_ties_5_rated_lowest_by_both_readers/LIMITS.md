@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Ties, not payments.** The auditor wrote "connections to donors or potential donors". For the 17 as a group the report gives no gifts, amounts or promises. It calls the admissions inappropriate, not criminal.
+- **Identified cases.** The auditor worked from application data, admissions records and emails. It wasn't a random draw, and the report gives no number of all the applicants whom the fundraising office referred. So no rate can be worked out.
+- **Perhaps not all.** The auditor wrote that the cases are unlikely to be the total. A list that the development office seems to have sent in 2017 wasn't among the emails (page 27).
+- **Three years together.** The report gives no number for each year. Nothing here shows a rise or a fall.
+- **Reader ratings.** Readers judge the whole application, and staff decide. The second reader could see the first rating, so two equal ratings aren't two independent votes (page 46). Transfer applications have one reader (page 7).
+- **One of the 17 had a top rating.** The admissions director of that time read one application first, rated it Strongly Recommend and admitted the applicant; the second reader had given Do Not Recommend (page 23). That case isn't one of the five.
+- **Chances.** The auditor judged how likely an admission was by the rates of 2017-18 to 2019-20, also for cases of 2016-17 (page 23, note 5).
+- **Data.** The auditor rated the data as "of undetermined reliability", because parts are reported by applicants themselves, and held that the evidence in total supports the findings (page 71).
+- **Two counts of 13.** Thirteen of the 42 had the lowest possible ratings (page 25). Another 13 are Berkeley's athletes (page 14). They aren't the same people.
+- **Waitlist.** Some of the 14 waitlist cases had ties to donors as well. The report doesn't say how many, so the 17 isn't every donor case.
+- **Figure 5.** Three examples without a year. The report doesn't say whether the donor's child is one of the 17.
+- **Admitted, not enrolled.** The count is of admissions. It doesn't say who came.
+- **Other campuses.** The audit took in regular admissions at Berkeley, Los Angeles and San Diego, and athletes at those three and Santa Barbara. Five undergraduate campuses weren't part of it.
+- **After 2019.** The follow-ups show rules and the auditor's status, not whether admissions changed. The newest answers of the university are of September 2021 and September 2023.

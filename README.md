@@ -490,6 +490,30 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Doctors' offices that belong to big firms: about 1 in 700 in 1978, nearly 1 in 4 in 2023
+
+![Share of U.S. doctors' offices with paid staff that belong to a firm with 1,000 or more employees, every year from 1978 to 2023: 0.1 percent in 1978, 24 percent in 2023](figures/doctors_offices_at_big_firms_1_in_700_in_1978_nearly_1_in_4_in_2023/CARD.png)
+
+About one in 700 U.S. doctors' offices with paid staff belonged to a firm with 1,000 or more employees in 1978 (207 of 142,943), and nearly one in four did in 2023 (47,779 of 198,477, or 24 percent). What speaks against a big reading: three in four offices still belong to smaller firms, the size is that of the whole firm and not of the office, and the table doesn't show who the owners are, how offices came to them or anything about prices and care.
+
+Folder: [figures/doctors_offices_at_big_firms_1_in_700_in_1978_nearly_1_in_4_in_2023/](figures/doctors_offices_at_big_firms_1_in_700_in_1978_nearly_1_in_4_in_2023/) · [LIMITS](figures/doctors_offices_at_big_firms_1_in_700_in_1978_nearly_1_in_4_in_2023/LIMITS.md)
+
+#### Clothing makers: from 164 jobs per 100 clothing store jobs in 1978 to 5 in 2023
+
+![Jobs at clothing makers for every 100 jobs in clothing stores, every year from 1978 to 2023: 164 in 1978, 96 in 1990, 48 in 2000, 10 in 2010, 5 in 2023](figures/clothing_maker_jobs_per_100_clothing_store_jobs_164_in_1978_5_in_2023/CARD.png)
+
+Clothing makers in the United States had 164 jobs for every 100 jobs in clothing stores in 1978 and 5 in 2023: their own jobs fell from 1,239,102 to 65,604, while the stores' jobs rose from 753,831 to 1,206,311. What speaks against a big reading: the Labor Department's separate count gives about 10 for 2023, shoe, department and online stores aren't in the 100, and the table counts jobs, not clothes, and shows no cause.
+
+Folder: [figures/clothing_maker_jobs_per_100_clothing_store_jobs_164_in_1978_5_in_2023/](figures/clothing_maker_jobs_per_100_clothing_store_jobs_164_in_1978_5_in_2023/) · [LIMITS](figures/clothing_maker_jobs_per_100_clothing_store_jobs_164_in_1978_5_in_2023/LIMITS.md)
+
+#### UnitedHealth reversed 1,022 of 1,025 appealed nursing home denials
+
+![1,025 dots, one for each appealed denial: 1,022 reversed, 3 upheld](figures/unitedhealth_reversed_1022_of_1025_appealed_nursing_home_denials_june_2024/CARD.png)
+
+In June 2024, UnitedHealth's Medicare Advantage plans denied 5,362 requests for skilled nursing care, usually a short nursing home stay after a hospital; 1,025 of those denials were appealed, and UnitedHealth reversed 1,022 and upheld 3. What speaks against a big reading: it is one month, 4,337 denials were not appealed and can be different cases, papers that arrive late can explain a reversal, and the inspector general writes that the data can't show how many denials were wrong.
+
+Folder: [figures/unitedhealth_reversed_1022_of_1025_appealed_nursing_home_denials_june_2024/](figures/unitedhealth_reversed_1022_of_1025_appealed_nursing_home_denials_june_2024/) · [LIMITS](figures/unitedhealth_reversed_1022_of_1025_appealed_nursing_home_denials_june_2024/LIMITS.md)
+
 #### One wheelchair: $171,946 in repairs, $2,418 to replace
 
 ![Medicare's payments for repairs of one wheelchair: $12,191 in 2018, $21,576 in 2019, $49,599 in 2020, $88,580 in 2021, next to $2,418 for a new one](figures/one_wheelchair_171946_dollars_in_repairs_2418_to_replace/CARD.png)
@@ -779,6 +803,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Berkeley let in 17 low-rated applicants sent by its fundraising office
+
+![The auditor's sentences on the 17 applicants and on the five with the lowest rating from both readers, key words in yellow](figures/berkeley_admitted_17_applicants_over_donor_ties_5_rated_lowest_by_both_readers/CARD.png)
+
+California's state auditor attributed 17 admissions at UC Berkeley in the school years 2016-17 through 2018-19 to ties to donors or potential donors, and five of the 17 had the lowest possible rating from both readers. What speaks against a big reading: a tie to a donor isn't proof of a payment, the 17 are identified cases and not a share of all admissions, readers only advise, and Berkeley has since banned talks between its fundraisers and admissions about applicants.
+
+Folder: [figures/berkeley_admitted_17_applicants_over_donor_ties_5_rated_lowest_by_both_readers/](figures/berkeley_admitted_17_applicants_over_donor_ties_5_rated_lowest_by_both_readers/) · [LIMITS](figures/berkeley_admitted_17_applicants_over_donor_ties_5_rated_lowest_by_both_readers/LIMITS.md)
 
 #### Public schools using security cameras: 19% in 1999–2000, 93% in 2021–22
 

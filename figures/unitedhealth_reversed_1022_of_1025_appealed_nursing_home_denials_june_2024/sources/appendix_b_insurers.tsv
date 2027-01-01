@@ -1,0 +1,21 @@
+insurer	approved	denied	denial_rate_printed	reversed	upheld	overturn_rate_printed
+Aware Integrated	620	28	4.3%	1	0	-
+BCBS of Michigan	2336	241	9.4%	68	7	90.7%
+Centene	2459	291	10.6%	33	2	-
+Cigna	2466	239	8.8%	48	2	96.0%
+Corewell Health	658	27	3.9%	0	0	-
+CVS Health	13938	2170	13.5%	375	7	98.2%
+Devoted Health	793	99	11.1%	6	24	-
+Elevance Health	6475	786	10.8%	93	0	100%
+GuideWell	553	30	5.1%	6	1	-
+Health Care Service Corporation	695	50	6.7%	2	0	-
+Healthfirst	723	25	3.3%	3	0	-
+Highmark Health	1754	168	8.7%	12	6	-
+Humana	22880	3570	13.5%	619	53	92.1%
+Kaiser	1298	212	14.0%	17	22	-
+MHH Healthcare	241	1	0.4%	0	0	-
+Molina Healthcare	453	138	23.4%	8	5	-
+SCAN Group	253	4	1.6%	0	0	-
+UnitedHealth Group	36124	5362	12.9%	1022	3	99.7%
+UPMC Health System	1210	17	1.4%	0	0	-
+Total	95929	13458	12.3%	2313	132	94.6%

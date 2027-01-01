@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not how many denials were wrong.** The inspector general writes that the data alone can't determine "whether or how many of these denials were inappropriate" (p. 4). No medical records were reviewed (p. 14).
+- **Late papers can explain a reversal.** The agency that runs Medicare notes that "the initial denial may still have been warranted if it stemmed from incomplete documentation that was subsequently provided during the appeal" (pp. 21-22). The report names missing papers and errors in the first review as possible reasons (p. 10) and gives no number for either.
+- **99.7% belongs to the appealed denials only.** The 4,337 denials without an appeal can be different cases. The report gives no number for how many of them would have been reversed.
+- **No appeal doesn't mean no care.** The patient may have asked for a lower level of care, such as nursing at home, paid out of pocket or gone without care (p. 3).
+- **Requests, not people.** One patient can stand behind more than one request.
+- **One month.** The first decision fell in June 2024. Some requests had arrived in May, and appeals could follow later. It is no trend and says nothing of today's rates.
+- **Skilled nursing only.** At UnitedHealth the same month, 57.2% of the appealed denials for long-term care hospitals were reversed, and 36.7% of those for rehabilitation hospitals. These are other kinds of care with other patients.
+- **Skilled nursing isn't life in a nursing home.** It is a short stay with daily nursing or therapy, typically after a hospital. Long-term custodial care isn't counted, and neither is original Medicare.
+- **Decisions of contractors count for the insurer.** UnitedHealth's numbers include first decisions that contractors made for it. Insurers decided on all appeals themselves (p. 6).
+- **The days are for the whole group.** Six days is the median for the appealed denials of all 19 insurers, from the first request to the decision on the appeal. It includes the time before the appeal was filed. UnitedHealth's own median isn't given.
+- **naviHealth and UnitedHealth overlap.** 63% of the requests that naviHealth reviewed were for UnitedHealth. Its denials can't be added to those of the insurers, and how they split between its four clients isn't given.
+- **19 insurers, not all.** They had 29.3 million enrollees, about 86% of Medicare Advantage in June 2024.
+- **No reason, no motive and no broken rule** is established for any insurer by these counts.
