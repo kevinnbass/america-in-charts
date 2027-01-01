@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Students, not graduates.** The tables count who is enrolled in the fall, full time and part time, undergraduate and graduate. They don't count degrees.
+- **Numbers, not chances.** Nothing here sets the men against the number of young Black men in the country.
+- **No cause.** None of the tables says why.
+- **The first year.** The table starts with 1976. Counted from 1986 (74,276 men) the number of 2022 is slightly higher; counted from 2010 (101,605) it is a quarter lower.
+- **1976 itself.** 84,492 men and 105,813 women stand in the same way in the office's reports of July 1996 and September 2004 and in its Digests of 2013, 2019, 2022 and 2023. The original publication of the 1970s is not compared here. The office writes that before 1990 some students' race was not reported, in its table on all colleges.
+- **Later editions change recent years a little.** For 2021 the Digest 2022 printed 75,375 men, the Digest 2023 prints 75,007. All such changes: `tables/4_same_year_in_older_editions.tsv`. The number for 2022 was called provisional.
+- **Unknown race.** In its table on all colleges the office writes that it spreads students of unknown race over the groups. The table on the Black colleges doesn't say so, but its 76,518 men for 2022 is higher than the 73,138 in the raw file, and spreading the unknown comes within 200 of it. In the raw files the men of 2022 would be further below 1976, not closer.
+- **Two or more races.** Students can give this since about 2010. In fall 2023 it is 2,822 men and 5,781 women at these colleges.
+- **Students from abroad** are counted apart from every race group, in the raw files and in the tables: 3,532 men at these colleges in fall 2023.
+- **Which colleges.** Colleges that take part in federal student aid. The raw files have 100 with students in 2022 and 101 in 2023. Morehouse is a college for men, Spelman a college for women.
+- **Howard University.** 6,163 and 2,418 are the students counted as Black alone in the revised raw file for fall 2022, without those of unknown race. Howard has more women for each man than these colleges together.
+- **High school on time.** The rate for 2012-13 is an estimate out of enrollment and diplomas, not a count of each pupil. It covers public schools. The office's newer rate is printed by race but not by sex in its national table.
+- **The two surveys of young people** (out of school, in college) leave out people in prison and in the armed forces, and a GED counts like a diploma. They are samples. The office warns that the numbers out of school up to 1991 may not be comparable with later ones. For Black men in college the standard error is 1.8 points in 1976 and 2.9 in 2022. The difference between 5.1% and 6.2% out of school in 2022 is within the errors.

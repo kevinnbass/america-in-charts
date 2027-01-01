@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Reports, not rulings.** The survey counts what young people answered on a computer. No incident in it was investigated for the survey.
+- **Who was asked.** Young people held after a juvenile court's ruling, in state places and in private or local ones that hold them for a state. Counted were places that keep them for at least 90 days, with at least 10 such young people. Short-term detention before a ruling is outside. "Lockup" is our word for the Bureau's "juvenile correctional facility"; some of them are treatment centers.
+- **Ages.** Some of the boys and girls are 18 or older. In 2018 the rate of staff sexual misconduct was 6.1% at 18 or older, 5.7% at 17 and 6.8% at 16, boys and girls together.
+- **Who answered.** 54.6% of the young people who were drawn. The Bureau weights the answers to make up for the rest, which can't remove every difference.
+- **Small group of girls.** About one in ten of the young people were female, so their margin is wider: 1.8% to 4.0%, against 5.3% to 6.9% for boys. The Bureau marks the difference between boys and girls as significant at the 95 percent level.
+- **1 in 16 and 1 in 34** are our division of 100 by 6.1 and by 2.9, cut to the whole number (16.4 and 34.5).
+- **Margins** are ours, worked out as the Bureau explains it: 1.96 standard errors to each side. For small shares the true margin is not quite even on both sides.
+- **The three rounds differ.** The 2018 round took in more private and local places than 2012. The Bureau tested this and found little effect on the overall rates.
+- **Who the staff were** is told for the most serious incident of each young person, boys and girls together. Those who did not give the sex of the staff are left out. The 2018 tables do not split it by the sex of the young person. In 2012 they did: 89% of all who reported staff sexual misconduct were males who named only female staff.
+- **No rate for women or men on the staff.** The reports give shares of incidents. They don't say how many staff members were involved.
+- **Confirmed cases** come from officials, for more kinds of places than the survey, short-term detention among them. About 190 is an estimate rounded to the nearest 10. Young people of both sexes are in it.
+- **Outcomes of confirmed cases** are those on record when officials filled in the form. A case still in court then would not show a conviction. Legal action of any kind was on record in 52.5% of them, and no action at all in less than 2%.
+- **Why** boys reported more is not measured.
+- **The last line of the finding in words** ("a country that doesn't expect it") is an opinion. The Bureau's paper doesn't say why there was no fourth round by the end of 2025.

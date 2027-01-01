@@ -1420,6 +1420,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Black colleges had fewer Black men in 2022 than in 1976
+
+![Black men and Black women enrolled at historically Black colleges, 1976 to 2022: men 84,492 in 1976, 101,605 in 2010 and 76,518 in 2022; women 105,813 and 142,809](figures/black_men_at_black_colleges_84492_in_1976_76518_in_2022/CARD.png)
+
+America's historically Black colleges had 84,492 Black men in fall 1976 and 76,518 in fall 2022, while the number of Black women there went from 105,813 to 142,809; at all American colleges men fell from 45% of Black students in 1976 to 36% in 2024. What speaks against a big reading: the men at the Black colleges were above the number of 1976 from 1992 to 2015 and have risen since 2020, at all colleges Black men almost doubled in number, and the tables give no cause.
+
+Folder: [figures/black_men_at_black_colleges_84492_in_1976_76518_in_2022/](figures/black_men_at_black_colleges_84492_in_1976_76518_in_2022/) · [LIMITS](figures/black_men_at_black_colleges_84492_in_1976_76518_in_2022/LIMITS.md)
+
 #### Schools spent $104,000 more per 25 students. Classroom pay got $6,900.
 
 ![Where the extra yearly spending went, per 25 students: classroom pay $6,900, their benefits $29,850, rest of instruction $15,550, student and staff support $21,100, offices $14,300, buildings $9,175, buses, meals and other $7,100](figures/schools_spent_104000_dollars_more_per_25_students_classroom_pay_got_6900/CARD.png)
@@ -1637,6 +1645,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### Boys in juvenile lockups reported sexual misconduct by staff twice as often as girls
+
+![Boys 6.1 percent, 1 in 16; girls 2.9 percent, 1 in 34, with their margins. In the most serious incidents 91 percent involved only female staff, 6 percent only male staff, 3 percent both](figures/boys_in_juvenile_lockups_1_in_16_reported_sexual_misconduct_by_staff_girls_1_in_34_in_2018/CARD.png)
+
+In 2018, 1 in 16 boys in America's juvenile lockups (6.1%) reported sexual misconduct by staff, against 1 in 34 girls (2.9%), and the Justice Department had run no newer survey of young people in custody by the end of 2025. What speaks against a big reading: these are answers in a survey and not findings of a court, 54.6% of the young people answered, two-thirds of the boys reported no force, the rate for boys fell from 10.8% in 2008-09, and girls were victimized by other young people far more often than boys.
+
+Folder: [figures/boys_in_juvenile_lockups_1_in_16_reported_sexual_misconduct_by_staff_girls_1_in_34_in_2018/](figures/boys_in_juvenile_lockups_1_in_16_reported_sexual_misconduct_by_staff_girls_1_in_34_in_2018/) · [LIMITS](figures/boys_in_juvenile_lockups_1_in_16_reported_sexual_misconduct_by_staff_girls_1_in_34_in_2018/LIMITS.md)
 
 #### Killing a husband cost 6 years in prison. Killing a wife cost 16.5.
 
@@ -1943,6 +1959,30 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Cuba had three agents inside the American government for 16 years
+
+![Three bars on one calendar. Rocha was a Cuban agent from 1973 to 2023 and in the government from 1981 to 2002. Myers was a Cuban agent from 1979 to 2009 and in the government from 1983 at the latest to 2007. Montes was both from 1984 to 2001. For 16 years all three were inside at once.](figures/cuba_had_three_agents_inside_the_american_government_for_16_years/CARD.png)
+
+From December 1984 to September 2001, three secret agents of Cuba worked inside the American government at the same time: Ana Montes, who became the Pentagon's top Cuba analyst, Kendall Myers, a senior intelligence analyst at the State Department, and Victor Manuel Rocha, an ambassador; all three pleaded guilty, in 2002, 2009 and 2024. What speaks against a big reading: these are three people and no count of all agents, all of them were caught, the last left the government in 2007, and the papers don't show that Cuba made any one decision in Washington.
+
+Folder: [figures/cuba_had_three_agents_inside_the_american_government_for_16_years/](figures/cuba_had_three_agents_inside_the_american_government_for_16_years/) · [LIMITS](figures/cuba_had_three_agents_inside_the_american_government_for_16_years/LIMITS.md)
+
+#### Democrats voted 151 to 1 for a crime that J. Edgar Hoover opposed
+
+![House Democrats 151 to 1 for the crime, Republicans 56 to 99, and Hoover's words of 1947: "I have my grave doubts as to its wisdom."](figures/democrats_151_to_1_on_a_crime_j_edgar_hoover_opposed_1954/CARD.png)
+
+On August 17, 1954, House Democrats voted 151 to 1 and Senate Democrats 37 to 1 to make it a crime to knowingly belong to the Communist Party, a crime that J. Edgar Hoover, the head of the FBI, was against, by the word of the House's Republican leader. What speaks against a big reading: the crime was taken out two days later, the House vote was an order to its negotiators, Hoover's own quoted words are from 1947, and most Republicans who voted no feared for an older law against Communists and voted for outlawing the party itself.
+
+Folder: [figures/democrats_151_to_1_on_a_crime_j_edgar_hoover_opposed_1954/](figures/democrats_151_to_1_on_a_crime_j_edgar_hoover_opposed_1954/) · [LIMITS](figures/democrats_151_to_1_on_a_crime_j_edgar_hoover_opposed_1954/LIMITS.md)
+
+#### Washington bought Soviet code documents in 1944 and gave them back to Moscow
+
+![The sentence of the official history with the words "insisted that the papers be given back to the Russians" and "White House order to return them to the Soviet Embassy" marked in yellow, and below it a large 0: surviving copies in the archives of the CIA and the NSA](figures/white_house_returned_soviet_code_documents_to_moscow_in_january_1945/CARD.png)
+
+In late 1944 American intelligence officers bought Soviet code documents from Finnish codebreakers, and a White House order sent them back to the Soviet Embassy in January 1945; the official history of 1996 counts no surviving copy in the archives of the CIA and the NSA, and the Secretary of State's memo of December 27, 1944 meant the offer for the head of the KGB's foreign spying, 11 days after his men in New York had cabled him about a source at Los Alamos. What speaks against a big reading: the Soviet Union was an ally at war, the history calls the documents "unidentified" and says that the spy chief might have copied them, and American codebreakers later broke into the spy cables without any Soviet codebook.
+
+Folder: [figures/white_house_returned_soviet_code_documents_to_moscow_in_january_1945/](figures/white_house_returned_soviet_code_documents_to_moscow_in_january_1945/) · [LIMITS](figures/white_house_returned_soviet_code_documents_to_moscow_in_january_1945/LIMITS.md)
 
 #### Moscow paid America's Communist Party over $28 million in cash
 
