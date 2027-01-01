@@ -25,7 +25,7 @@ class Card:
         s.i = s.i.crop((0, 0, W, y + 40)); s.h = y + 40
     def save(s, n): assert s.h <= 1.25 * W, s.h; s.i.save(f'{ROOT}/{n}', optimize=True)
 LABEL = {'donor': ('Donation limit for a candidate', '$2,000 in 2003, $3,500 for 2026'), 'home': ('Tax-free profit on your home', '$250,000 since 1997'), 'award': ('Job discrimination award', '$300,000 since 1991'),
-         'line': ('Social Security tax line', '$25,000 since 1984'), 'loss': ('Stock losses you can deduct', '$3,000 since 1978'), 'death': ("The widow's payment", '$255 since 1954')}
+         'line': ('Social Security tax line', '$25,000 since 1984'), 'loss': ('Net stock loss you can deduct', '$3,000 since 1978'), 'death': ("The widow's payment", '$255 since 1954')}
 def card1():
     c = Card(3750); y = c.head('United States, dollar numbers in federal law', ['Congress tied its donation', 'limit to inflation, but not', "the widow's $255"], ['Value kept since the first year shown, in 2025 prices']) + 40
     full = 2110
@@ -34,7 +34,7 @@ def card1():
         q = c.t(L, y, a, 92, INK, 700 if hot else 600); c.t(R, y + 6, b, 84, INK2, 400, 'ra'); y += 128
         x = L + full * p / 100; c.d.rectangle([L, y, L + full, y + 130], fill='#efebe1'); c.d.rectangle([L, y, x, y + 130], fill=col)
         c.t(R, y + 65, f'{p:.0f}%', 190 if hot else 150, col if hot else ACCT, 700, 'rm'); y += 240
-    c.foot(y - 40, ['Six numbers, picked; single people, biggest companies. Donation limit: one person,', 'each election, not big PACs; it stood at $1,000 from 1976 to 2002. Prices: consumer', 'price index, yearly, to 2025. Our arithmetic.', 'Sources: U.S. Code, Federal Election Commission, Minneapolis Fed.']); c.save('CARD.png')
+    c.foot(y - 40, ['Six numbers, picked; single people, biggest companies. Donation limit: one person,', 'each election (PACs have other rules), $1,000 from 1976 to 2002. Prices: consumer', 'price index, yearly, to 2025. Our arithmetic.', 'Sources: U.S. Code, Federal Election Commission, Minneapolis Fed.']); c.save('CARD.png')
 def card2():
     K = 'returns_with_taxable_benefits'; Y0 = [int(r['year']) for r in TAX]; m = {y: tax(y, K) / 1e6 for y in Y0}; a, z = Y0[0], Y0[-1]; c = Card(3750)
     c.head('United States, income tax returns', ['Taxed Social Security:', '6.6 million returns in 1995,', '25.7 million in 2023'], ['Returns on which part of the Social Security is taxable income,', 'every year. The income line has been the same since 1984'])

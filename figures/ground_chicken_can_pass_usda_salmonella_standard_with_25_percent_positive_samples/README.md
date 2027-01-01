@@ -54,7 +54,7 @@ On August 7, 2024 FSIS proposed to treat chicken carcasses, chicken parts, and g
 On April 25, 2025 FSIS withdrew the plan after 7,089 comments: "While FSIS continues to support the goal of reducing Salmonella illnesses associated with poultry products, the Agency believes that the comments have raised several important issues that warrant further consideration."
 
 ## What the other side says
-- **Cooking kills it.** True: USDA's advice is 165 degrees Fahrenheit in the thickest part, measured with a thermometer. In a survey of 2017 that USDA cites, 62% of the grocery shoppers asked had a food thermometer, and of those 11.7% used it for patties of ground chicken or turkey.
+- **Cooking kills it.** True: USDA's advice is 165 degrees Fahrenheit in the thickest part, measured with a thermometer. In a survey of September 2013, published in 2017, that USDA cites, 62% of the grocery shoppers asked had a food thermometer, and of those 11.7% used it for patties of ground chicken or turkey.
 - **The standards work.** FSIS writes that they have been "effective in reducing Salmonella contamination in poultry", and that positive chicken samples fell by more than half from 2017 to 2021. It also writes that illnesses have not visibly fallen with them.
 - **The standard judges plants, not packages.** True, and that is the point of this page.
 - **The inspector isn't alone.** True: workers sort first, a second inspector works off the line, and the inspector in charge can slow the line.

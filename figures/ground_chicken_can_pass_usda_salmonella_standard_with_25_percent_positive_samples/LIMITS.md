@@ -11,5 +11,5 @@
 - **Waivers.** Plants with a waiver may run at up to 175. They had 33% of all young chickens in 2024.
 - **Not law yet.** On February 19, 2026 FSIS proposed 175 for every plant under the new system. The Federal Register's monthly lists of changed rules show no final rule on it through December 31, 2026.
 - **Illnesses.** 125,115 is FSIS's model for Salmonella illnesses from all chicken. FSIS calls it the best available estimate and names its uncertainty.
-- **The survey.** 1,504 adult grocery shoppers, asked on the web, published in 2017. The 11.7% is of those who own a thermometer and cooked such patties. Many of the others judged by color or firmness.
+- **The survey.** 1,504 adult grocery shoppers, asked on the web in September 2013, published in 2017. The 11.7% is of those who own a thermometer and cooked such patties. Many of the others judged by color or firmness.
 - **Why illnesses didn't fall with the positive samples** isn't settled in the paper. It names several possible reasons.

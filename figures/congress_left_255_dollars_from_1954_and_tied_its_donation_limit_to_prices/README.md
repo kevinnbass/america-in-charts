@@ -73,12 +73,12 @@ Who has more than $10,000 in accounts abroad must report it. That line is a rule
 - **The tax on benefits pays for Social Security and Medicare.** That is right, too. It goes into their trust funds.
 - **In 2025 people 65 and over got an extra deduction.** It is $6,000 for each person, for 2025 to 2028, and shrinks above $75,000 of income. Some of them owe nothing because of it. The $25,000 line is the same.
 - **The home rule of 1997 was a gift.** Before it there was a one-time exclusion for people from age 55. Most of the value of the gift was there in 1997; half of it is left.
-- **Stock losses above $3,000 are not lost.** They cancel gains first, and the rest waits for later years.
+- **Stock losses above $3,000 are not lost.** Losses cancel gains first, without any limit. The $3,000 is for what is left over and comes off other income, and the rest waits for later years.
 
 ## What speaks against a big reading
 - These are ten numbers, picked. They are not a count of all dollar amounts in federal law, and many others are tied to prices.
 - The donation limit was a frozen number itself, $1,000 from 1976 to 2002, until Congress doubled it and tied it to prices. Counted from 1976 it kept 62%, not 100%.
-- Donations by one person are tied to prices. The $5,000 limit for a PAC with more than 50 donors that gives to at least five candidates is not, and it has been the same since 1976.
+- Donations by one person are tied to prices. The $5,000 limit for a PAC that has been registered for six months, has more than 50 donors and has given to at least five candidates is not, and it has been the same since 1976. Any other PAC has the limit of one person.
 - The rise from 6.6 to 25.7 million returns is also due to more retirees and higher incomes. The table does not split it.
 - "Taxable" does not always mean that tax was owed.
 - Jurors did get raises: $20 in 1968, $30 in 1978, $40 in 1990, $50 in 2018. They are still below 1968. A judge can add up to $10 a day after ten days on one case.
