@@ -1614,11 +1614,11 @@ Corrected on January 1, 2027. On June 1, 2026 the publisher of The New York Time
 
 Folder: [figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/](figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/) · [LIMITS](figures/the_times_did_not_report_its_publishers_ai_speech_of_june_1_2026/LIMITS.md)
 
-#### Six New York Times stories tell of its lawsuit, not of its Amazon license
+#### Ten New York Times stories tell of its lawsuit, not of its Amazon license
 
-![Six Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/CARD.png)
+![Ten Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/CARD.png)
 
-Six New York Times stories from June 27, 2025 to December 3, 2026 name Amazon and tell of the newspaper's lawsuit against OpenAI and Microsoft, and none of the six tells of its A.I. license with Amazon. What speaks against a big reading: at least ten other Times pieces do tell of the license, the first on the day it was announced, May 29, 2025, and six stories don't show how often it is left out.
+Ten New York Times stories from June 27, 2025 to December 3, 2026 have Amazon in the headline or the web address and tell of the newspaper's lawsuit against OpenAI and Microsoft, and none of the ten tells of its A.I. license with Amazon. What speaks against a big reading: at least ten other Times pieces do tell of the license, the first on the day it was announced, May 29, 2025, and ten stories don't show how often it is left out.
 
 Folder: [figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/) · [LIMITS](figures/six_new_york_times_stories_tell_of_its_lawsuit_not_of_its_amazon_license/LIMITS.md)
 

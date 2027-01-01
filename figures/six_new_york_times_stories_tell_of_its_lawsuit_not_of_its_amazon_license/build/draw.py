@@ -3,7 +3,7 @@
 import os, sys
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from count import ROOT, SIX, TEN, day
+from count import ROOT, NAMED, TEN, day
 from PIL import Image, ImageDraw, ImageFont
 PAPER, INK, INK2, MUTE, LINE, ACC, ACCT, SOFT = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#c96442', '#9a3e20', '#f1dcd2'
 W, L, R = 3000, 135, 2865
@@ -39,19 +39,19 @@ class Card:
     def save(s, n): assert s.h <= 1.25 * W, s.h; s.i.save(f'{ROOT}/{n}', optimize=True); print(n, s.i.size)
 C1, C2 = 2130, 2650
 def card1():
-    c = Card(); y = c.head('The New York Times, June 2025 to December 2026', ['Six New York Times stories mention', "its lawsuit, not Amazon's money"], ['Each story names Amazon, which pays the Times', 'for a license to use its articles in A.I.']) + 45
-    for x, a in ((C1, ('Tells you of', 'its lawsuit')), (C2, ('Tells you of', 'the license'))):
+    c = Card(); y = c.head('The New York Times, June 2025 to December 2026', ['Ten New York Times stories mention', "its lawsuit, not Amazon's money"], ['Each story names Amazon, which pays the Times', 'for a license to use its articles in A.I.']) + 20
+    for x, a in ((C1 + 60, ('Tells you of', 'its lawsuit')), (C2, ('Tells you of', 'the license'))):
         c.t(x, y, a[0], 74, INK2, 500, 'ma'); c.t(x, y + 88, a[1], 84, INK, 700, 'ma')
-    y += 225
-    for a in SIX:
-        hot = a['date'] == '2025-11-03'; ls = c.wrap(a['headline_on_the_card'], 82, 600, 1600); H = 285 + 92 * (len(ls) - 1)
+    y += 215
+    for a in NAMED:
+        hot = a['date'] == '2025-11-03'; ls = c.wrap(a['headline_on_the_card'], 68, 600, 1300); H = 218
         if hot: c.d.rectangle([L - 45, y, R + 45, y + H], fill=SOFT)
         c.d.rectangle([L, y, R, y + 3], fill=LINE)
-        c.t(L, y + 42, day(a['date']), 76, ACCT if hot else MUTE, 700 if hot else 600)
-        for j, l in enumerate(ls): assert j < 2, l; c.t(L, y + 138 + j * 92, l, 82, INK, 600)
-        for x, v in ((C1, a['tells_of_the_lawsuit']), (C2, a['tells_of_the_amazon_license'])): c.t(x, y + H / 2, v.upper(), 150, INK if v == 'yes' else ACCT, 700, 'mm')
+        c.t(L, y + H / 2, day(a['date'], True).replace('January', 'Jan.').replace('October', 'Oct.'), 66, ACCT if hot else MUTE, 700 if hot else 600, 'lm')
+        for j, l in enumerate(ls): assert j < 2, l; c.t(650, y + H / 2 + (j - (len(ls) - 1) / 2) * 84, l, 68, INK, 600, 'lm')
+        for x, v in ((C1 + 60, a['tells_of_the_lawsuit']), (C2, a['tells_of_the_amazon_license'])): c.t(x, y + H / 2, v.upper(), 118, INK if v == 'yes' else ACCT, 700, 'mm')
         y += H
-    c.foot(y + 15, ['At least ten other Times pieces do tell of the Amazon license, from the day it was', 'announced, May 29, 2025. Headlines partly shortened. Counted by reading each story.', 'Source: The New York Times.']); c.save('CARD.png')
+    c.foot(y + 10, ['At least ten other Times pieces do tell of the Amazon license, from the day it was', 'announced, May 29, 2025. Headlines partly shortened. Counted by reading each story.', 'Source: The New York Times.']); c.save('CARD.png')
 def card2():
     c = Card(); y = c.head('The New York Times, May 2025 to December 2026', ['These ten Times pieces do tell', 'you about the Amazon deal'], ['Nine of the ten tell you of its A.I. lawsuits in the same piece']) + 60
     for a in TEN:

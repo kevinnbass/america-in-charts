@@ -58,7 +58,7 @@ Fiscal years run from October to September. Donald Trump was president until Jan
 
 ## What the other side says
 - **Some countries do not take their people back.** ICE wrote in its fiscal 2019 report that "a small number of countries fail to honor such requests or take a longer time to do so", and that most countries cooperate.
-- **The law bars some returns.** Nobody may be sent to a country where their life or freedom would be threatened for reasons such as religion or political opinion.
+- **The law bars some returns.** Nobody may be sent to a country where their life or freedom would be threatened for reasons such as religion or political opinion. The law has exceptions, among them for people convicted of a particularly serious crime.
 - **Detention has limits, too.** ICE explains that under a Supreme Court ruling of 2001 it may, with narrow exceptions, not hold a person beyond about six months when removal is not likely in the foreseeable future.
 - **Removals rose.** The 271,484 removals of fiscal 2024 were the most of the six years.
 

@@ -1,10 +1,12 @@
-# Six New York Times stories tell of its lawsuit, not of its Amazon license
+# Ten New York Times stories tell of its lawsuit, not of its Amazon license
 
-**Six stories of The New York Times, from June 27, 2025 to December 3, 2026, name Amazon and tell the reader that the Times is suing OpenAI and Microsoft. None of the six tells the reader that the Times has licensed its articles to Amazon for A.I. At least ten other pieces of the Times do tell of that license, the first on the day it was announced, May 29, 2025.**
+**Ten stories of The New York Times, from June 27, 2025 to December 3, 2026, have Amazon in the headline or in the web address and tell the reader that the Times is suing OpenAI and Microsoft. None of the ten tells the reader that the Times has licensed its articles to Amazon for A.I. At least ten other pieces of the Times do tell of that license, the first on the day it was announced, May 29, 2025.**
 
-![Six Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](CARD.png)
+![Ten Times stories by day, with two columns: each tells of the lawsuit, none tells of the Amazon license](CARD.png)
 
-## The six stories
+## The ten stories
+
+Six have Amazon in the headline, four only in the web address (June 27, 2025, July 30, October 29 and December 3, 2026). The first version of this page, on January 1, 2027, had six stories; the folder keeps its name so that its address goes on working, and the first table is kept as `tables/1_six_stories_with_the_lawsuit_and_not_the_license.tsv`. The four added ones are those of April 20, June 19, July 30 and October 29, 2026.
 
 | Day | Headline | Tells of the lawsuit | Tells of the Amazon license |
 |---|---|---|---|
@@ -12,10 +14,14 @@
 | November 3, 2025 | [OpenAI Signs $38 Billion Cloud Computing Deal With Amazon](https://www.nytimes.com/2025/11/03/technology/openai-amazon-cloud-computing.html) | yes | no |
 | December 2, 2025 | [Silicon Valley Builds Amazon and Gmail Copycats to Train A.I. Agents](https://www.nytimes.com/2025/12/02/technology/artificial-intelligence-amazon-gmail.html) | yes | no |
 | January 29, 2026 | [Amazon and Google Eat Into Nvidia's A.I. Chip Supremacy](https://www.nytimes.com/2026/01/29/technology/amazon-google-nvidia-chips-competition.html) | yes | no |
+| April 20, 2026 | [Amazon Plans to Invest Up to $25 Billion in Anthropic](https://www.nytimes.com/2026/04/20/technology/amazon-anthropic-investment.html) | yes | no |
+| June 19, 2026 | [Amazon's Movie Arm Abandons Film About OpenAI](https://www.nytimes.com/2026/06/19/business/media/amazon-openai-artificial-movie-sam-altman.html) | yes | no |
 | June 30, 2026 | [Independent Studio Buys Movie About OpenAI That Amazon Dropped](https://www.nytimes.com/2026/06/30/business/media/openai-movie-artificial-neon-amazon.html) | yes | no |
+| July 30, 2026 | [Big Tech's A.I. Spending Keeps Rising. So Do the Jitters.](https://www.nytimes.com/2026/07/30/technology/amazon-google-ai-data-center-spending.html) | yes | no |
+| October 29, 2026 | [Big Tech's Data Center Blitz Is Burning Through Cash and Scaring Wall St.](https://www.nytimes.com/2026/10/29/technology/amazon-earnings-tech-spending.html) | yes | no |
 | December 3, 2026 | [Used Bookshops Are Getting Huge Orders. Some Worry They're Fueling A.I.](https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html) | yes | no |
 
-One more story is like these six, but Amazon is only a side point in it, so it isn't on the card: [Microsoft and OpenAI Loosen Their Partnership](https://www.nytimes.com/2026/04/27/technology/microsoft-openai-partnership.html), April 27, 2026.
+One more story is like these ten, but Amazon is only a side point in it, so it isn't on the card: [Microsoft and OpenAI Loosen Their Partnership](https://www.nytimes.com/2026/04/27/technology/microsoft-openai-partnership.html), April 27, 2026.
 
 The story of November 3, 2025 is about a deal between OpenAI and Amazon. It says: "The New York Times has sued OpenAI and Microsoft, claiming copyright infringement of news content related to A.I. systems." It adds that the two companies deny the claims.
 
@@ -38,11 +44,11 @@ The story of November 3, 2025 is about a deal between OpenAI and Amazon. It says
 
 ## A newsletter that asks readers to subscribe
 
-On August 10, 2026 the newsletter The World of the Times explained to its readers why they have to pay: [Journalism and Paywalls](https://www.nytimes.com/2026/08/10/world/journalism-us-colombia-quake.html). On A.I. companies it says: "They're taking our journalism to train their models without paying for it". Then: "That's why we're currently suing OpenAI and Microsoft." And at the end of that part: "So if you value our journalism, please subscribe to The New York Times." It doesn't tell the reader of the license with Amazon, announced on May 29, 2025. It doesn't name Amazon, so it isn't one of the six. It speaks of "A.I. companies" and doesn't say that none of them pays.
+On August 10, 2026 the newsletter The World of the Times explained to its readers why they have to pay: [Journalism and Paywalls](https://www.nytimes.com/2026/08/10/world/journalism-us-colombia-quake.html). On A.I. companies it says: "They're taking our journalism to train their models without paying for it". Then: "That's why we're currently suing OpenAI and Microsoft." And at the end of that part: "So if you value our journalism, please subscribe to The New York Times." It doesn't tell the reader of the license with Amazon, announced on May 29, 2025. It doesn't name Amazon, so it isn't one of the ten. It speaks of "A.I. companies" and doesn't say that none of them pays.
 
 ## A story that names a lawyer's tie to Amazon
 
-On April 14, 2026 the Times ran [3 Years After a Landmark Law, Some Pregnant Workers Still Don't Get Basic Accommodations](https://www.nytimes.com/2026/04/14/well/live/pregnant-workers-amazon-speedway.html), a story that is hard on Amazon. It quotes a lawyer and tells the reader that the lawyer's firm "has worked with Amazon". It doesn't tell the reader of the Times's own license with Amazon. It isn't a story on A.I. and tells of no lawsuit of the Times, so it isn't one of the six.
+On April 14, 2026 the Times ran [3 Years After a Landmark Law, Some Pregnant Workers Still Don't Get Basic Accommodations](https://www.nytimes.com/2026/04/14/well/live/pregnant-workers-amazon-speedway.html), a story that is hard on Amazon. It quotes a lawyer and tells the reader that the lawyer's firm "has worked with Amazon". It doesn't tell the reader of the Times's own license with Amazon. It isn't a story on A.I. and tells of no lawsuit of the Times, so it isn't one of the ten.
 
 ## The time between December 5, 2025 and December 8, 2026
 
@@ -50,7 +56,7 @@ The ninth of the ten pieces is of December 5, 2025, the tenth of December 8, 202
 
 ## What it means in plain words
 
-The license is a permission that Amazon pays for. With it, Amazon may use the newspaper's articles in its A.I. Somebody who reads one of the six stories learns whom the Times is suing. That the Times has a license with Amazon, they don't learn there.
+The license is a permission that Amazon pays for. With it, Amazon may use the newspaper's articles in its A.I. Somebody who reads one of the ten stories without it learns whom the Times is suing. That the Times has a license with Amazon, they don't learn there.
 
 ## The price
 
@@ -64,9 +70,9 @@ The Times didn't disclose it. Its story of December 8, 2026 speaks of "an undisc
 
 ## What speaks against a big reading
 
-- **Six stories are six stories.** They aren't a share of all that the Times wrote on Amazon.
-- **Ten is a floor.** More pieces may tell of the license.
-- **Two numbers that count different things.** The Times's own search shows 366 pieces with the words "copyright infringement of news content" from May 29, 2025 to December 31, 2026. The ten on the license are a list of known pieces, not the result of one search. And the Times writes more about OpenAI and A.I. (1,855 pieces in the same search) than about Amazon and A.I. (1,393). So 366 and 10 can't be set against each other as shares.
+- **Ten stories are ten stories.** They aren't a share of all that the Times wrote on Amazon.
+- **Ten is a floor for both lists.** More pieces may tell of the license, and more stories on Amazon may leave it out.
+- **Two numbers that count different things.** The Times's own search shows 366 pieces with the words "copyright infringement of news content" from May 29, 2025 to December 31, 2026. The ten pieces on the license are a list of known pieces, not the result of one search. And the Times writes more about OpenAI and A.I. (1,855 pieces in the same search) than about Amazon and A.I. (1,393). So 366 and 10 can't be set against each other as shares.
 - **The stories don't say why** the license isn't in them, and nothing here gives a reason.
 
 More in `LIMITS.md`.
@@ -79,5 +85,5 @@ More in `LIMITS.md`.
 
 ## Sources
 
-1. The New York Times, the 17 pieces above, the story of April 14, 2026 and the newsletter of August 10, 2026.
+1. The New York Times, the 21 pieces above, the story of April 14, 2026 and the newsletter of August 10, 2026.
 2. Press Gazette, "News generative AI deals revealed: Who is suing, who is signing?", December 17, 2026, entries of May 29, 2025 and December 15, 2026: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/

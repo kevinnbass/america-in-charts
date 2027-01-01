@@ -30,7 +30,7 @@ The IRS gave up 12,157 desks in five years and 8 percent of its floor space. The
 |---|---|---|
 | What the IRS expected to spend on real estate in fiscal 2024 | about $600 million | 1 |
 | Highest vacancy the Treasury Department allowed the IRS from September 2023 | 20% | 1, 6 |
-| Employees who worked from home more than 80 hours a month and had a desk to themselves, campuses and computing centers left out | 14,169 of 23,253 | 2, 4 |
+| Employees scheduled to work from home more than 80 hours a month who had a desk to themselves, campuses and computing centers left out | 14,169 of 23,253 | 2, 4 |
 | People in the Remote Work Project, who no longer needed a desk | 8,424 | 2 |
 | Planned further cut in space through fiscal 2026 | 421,000 square feet, less than 2% | 6 |
 | People the IRS hired from outside in fiscal 2023, by its own answer | 16,405 | 15 |
