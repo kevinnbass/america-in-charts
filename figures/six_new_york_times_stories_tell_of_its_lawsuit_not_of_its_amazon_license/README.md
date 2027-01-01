@@ -36,6 +36,14 @@ The story of November 3, 2025 is about a deal between OpenAI and Amazon. It says
 | December 5, 2025 | [New York Times Sues A.I. Start-Up Perplexity Over Use of Copyrighted Work](https://www.nytimes.com/2025/12/05/technology/new-york-times-perplexity-ai-lawsuit.html) | yes | yes |
 | December 8, 2026 | [The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) | yes | yes |
 
+## A story that names a lawyer's tie to Amazon
+
+On April 14, 2026 the Times ran [3 Years After a Landmark Law, Some Pregnant Workers Still Don't Get Basic Accommodations](https://www.nytimes.com/2026/04/14/well/live/pregnant-workers-amazon-speedway.html), a story that is hard on Amazon. It quotes a lawyer and tells the reader that the lawyer's firm "has worked with Amazon". It doesn't tell the reader of the Times's own license with Amazon. It isn't a story on A.I. and tells of no lawsuit of the Times, so it isn't one of the six.
+
+## The time between December 5, 2025 and December 8, 2026
+
+The ninth of the ten pieces is of December 5, 2025, the tenth of December 8, 2026. For the time between them several searches of the Times for the deal brought up 26 articles. Each was read whole, and none mentions the deal. An article that none of these searches brings up can still exist.
+
 ## What it means in plain words
 
 The license is a permission that Amazon pays for. With it, Amazon may use the newspaper's articles in its A.I. Somebody who reads one of the six stories learns whom the Times is suing. That the Times has a license with Amazon, they don't learn there.
@@ -67,5 +75,5 @@ More in `LIMITS.md`.
 
 ## Sources
 
-1. The New York Times, the 17 pieces above.
+1. The New York Times, the 17 pieces above and the story of April 14, 2026.
 2. Press Gazette, "News generative AI deals revealed: Who is suing, who is signing?", December 17, 2026, entries of May 29, 2025 and December 15, 2026: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/

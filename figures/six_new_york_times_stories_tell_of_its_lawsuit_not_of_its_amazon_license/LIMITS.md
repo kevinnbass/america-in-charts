@@ -7,6 +7,8 @@
 - **The lawsuit is not one lawsuit.** The six stories name the suit against OpenAI and Microsoft. Some of the ten name other suits of the Times, too.
 - **"Pays" rests on the license and on reports.** The price is The Wall Street Journal's report, repeated by Press Gazette. The Times calls it undisclosed.
 - **Amazon is not the only one.** On December 15, 2026, after all six stories, the Times Company announced an A.I. license with Google as well. Google was a paying partner before that: the two companies announced a multi-year commercial agreement on February 6, 2023, and Press Gazette gives The Wall Street Journal's report of $100 million over three years (https://pressgazette.co.uk/platforms/google-news-showcase-us/). This page counts only the license with Amazon.
+- **The story of April 14, 2026 is one story**, and it is hard on Amazon. It shows that the Times names a tie to Amazon when it is a source's, and nothing about why its own isn't named.
+- **"None of 26 articles" is the result of searches**, not of reading the whole newspaper of that year.
 - **No other newspaper is compared here.**
 - **No rule is claimed.** The page names no rule of the Times that asks for such a note in every story.
 - **The first and the last line of the post are opinion.**
