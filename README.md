@@ -120,6 +120,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Half of young men saw a friend on an average day. Now it's 3 in 10
+
+![Share of men aged 15 to 24 who spent time with a friend on an average day, 2003 to 2025: 49 percent at the start, 29 percent at the end](figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/CARD.png)
+
+In 2003 to 2005, 49 percent of American men aged 15 to 24 spent time with a friend on an average day, in 2023 to 2025 it was 29 percent, out of 25,223 diaries of the American Time Use Survey. Every year, women beside men, hours at home alone, games. What speaks against a big reading: young women fell just as far, 2025 alone was better, friends online don't count, the diaries come from a public copy of the Bureau's files, and nothing here measures a cause.
+
+Folder: [figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/](figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/) · [LIMITS](figures/half_of_young_men_saw_a_friend_on_an_average_day_now_3_in_10/LIMITS.md)
+
 #### Almost 1 in 3 men around 40 has never married
 
 ![Share of men aged 35 to 44 who have never been married, 1890 to 2025: 17% in 1900, 7.9% in 1970, 31.5% in 2025](figures/almost_one_in_three_men_around_40_has_never_married/CARD.png)

@@ -1,0 +1,8 @@
+file_here	address	opened	sha256_of_the_file	what
+diaries_15_to_24.tsv	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/diaries/0c2dc37f1abf4858.bin	2026-12-31	0c2dc37f1abf48589a083e14b61225d4921ced3ad1e95635818273fd4847744e	all 258,954 diaries 2003 to 2025, packed
+diaries_15_to_24.tsv	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/data.js	2026-12-31	c428cb0f5d558f06a2b739ba4b2afca0a76ed2f6736acd875a690289845592b4	names and order of the columns in the packed file
+(where the copy comes from)	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/data/PROVENANCE.json	2026-12-31	27173f1b80995a7ed9c2f391fbfb43af8f10b5e4ddc373673ae6d928203780d1	the Bureau files the copy was made from, with checksums
+(the Bureau's own page of the original files)	https://www.bls.gov/tus/data/datafiles-0325.htm			the Bureau of Labor Statistics page of the original files
+time_alone_both_sexes_published.tsv	https://findfourthspace.com/research/friendship-recession/downloads/friendship-recession-federal-clean-data.zip	2026-12-31	d6ef4d81e0e8933385786657aac00b1a0db8745c7c87ec13f687257a48772183	published count of the Bureau variables for time alone and time with friends
+(second check only)	https://raw.githubusercontent.com/amyafan/video_games/main/analysis/3_redo_again.ipynb	2026-12-31	b2fc01864e92b552d5597c13756e46d574f7b5cdaa986d4bc5ef1f1a400b722b	time alone under 35 by sex, notebook behind a New York Times article
+(close friends 1990, 2021, 2023)	https://aibm.org/research/male-loneliness-and-isolation-what-the-data-shows/	2026-12-31	c60292d4217915de22cbedd2e5a23838e951bb8672c4e21e4ae1fadcb8de0806	why the close-friend number is not used
