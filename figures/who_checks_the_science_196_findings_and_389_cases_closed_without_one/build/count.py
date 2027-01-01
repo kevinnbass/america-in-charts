@@ -1,4 +1,4 @@
-"""count.py --check [--papers FOLDER] : adds the years up, holds every number of the page and of the card against the tables, draws the card again and checks the manifest.
+"""count.py --check [--papers FOLDER] : adds the years up, holds every number of the page and of the card against the tables, draws both cards again and checks the manifest.
 With --papers it also looks for every quotation in the saved papers (names and sums in sources.tsv; needs pdftotext). Stops at the first thing that changed."""
 import argparse, csv, hashlib, html, json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -41,6 +41,16 @@ def text(p):
     return html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?is)<(script|style)\b.*?</\1>', ' ', t)))
 
 
+def notices(papers, src, eight):
+    """the eight notices and the reports behind the second card, in the saved papers"""
+    for r in eight:
+        t = re.sub(r'\s+', ' ', text(papers/src[r['paper']]['file']))
+        need(r['words_in_the_paper'] in t, r['id']+': not in the notice')
+        need(('debar' in t.lower()) == (r['years_of_ban'] != '0'), r['id']+': a ban')
+        need(re.search(r'day, \w+ \d+, '+r['year']+r'\)', t), r['id']+': its year')
+    need(re.search(r'(?<!\d)2\s+6\s+5\s+5\s+10(?!\d)', text(papers/src['ORI24']['file'])), 'the report for 2024: 2 bans, 5 supervision plans')
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument('--check', action='store_true')
@@ -69,6 +79,26 @@ def main():
         need(t in limits, 'not in LIMITS.md: '+t)
     need((y[2022]['all_closed'], y[2024]['all_closed'], y[2025]['all_closed']) == ('77', '119', '177'), 'the totals of 2022, 2024 and 2025')
 
+    # the 133 cases of 2024 and 2025: the second card
+    ends = ('closed without a federal finding', 'federal finding, supervised, no ban', 'federal finding, banned')
+    five = {(int(r['year']), r['ending']): int(r['cases']) for r in rows(T/'5_how_the_133_cases_ended.tsv')}
+    eight = rows(T/'6_the_eight_notices.tsv')
+    need(set(five) == {(k, e) for k in last for e in ends} and len(eight) == 8 == len({r['id'] for r in eight}), 'the rows of tables 5 and 6')
+    for k in last:
+        need(five[k, ends[0]] == int(y[k][CLOSED]) and five[k, ends[1]]+five[k, ends[2]] == int(y[k][FOUND]), f'{k}: table 5 and table 1 differ')
+        for e in ends[1:]:
+            need(five[k, e] == sum(r['year'] == str(k) and r['ending'] == e for r in eight), f'{k}: table 5 and the notices differ: {e}')
+    for r in eight:
+        ban, sup = int(r['years_of_ban']), int(r['years_of_supervision'])
+        need((r['ending'] == ends[2]) == (ban > 0) and ban+sup > 0, r['id']+': ban or supervision')
+        need([int(n) for n in re.findall(r'\((\d+)\)', r['words_in_the_paper'])] == [n for n in (ban, sup) if n], r['id']+': the years in its words')
+    need(sorted(int(r['years_of_ban']) for r in eight if r['years_of_ban'] != '0') == [2, 3, 3, 8] and 'They run two, three, three and eight years' in limits, 'how long the bans run')
+    need(sum(r['year'] == '2024' and r['years_of_supervision'] != '0' for r in eight) == 5 and 'prints 5 supervision plans, the card has 4' in limits, 'the supervision plans')
+    for e, label in zip(ends, ('An institution found misconduct, closed without a federal finding', "Federal finding, the person's research supervised, no ban", 'Federal finding, the person banned from federal money')):
+        need(f'| {label} | {five[2024, e]} | {five[2025, e]} | {five[2024, e]+five[2025, e]} |' in page, 'not on the page: '+e)
+    a, b = (sum(five[k, e] for e in ends) for k in last)
+    need(a+b == 133 and f'| **{a}** | **{b}** | **{a+b}** |' in page, 'the 133')
+
     # the other numbers
     o = {r['id']: r for r in rows(T/'2_the_other_numbers.tsv')}
     need({k: r['number'] for k, r in o.items()} == WANT, str([k for k in set(WANT) | set(o) if k not in o or o[k]['number'] != WANT.get(k)]))
@@ -87,7 +117,7 @@ def main():
         need(t in page, 'not on the page: '+t)
     for t in ('70% of 261,245', '68% of the flagged', '3.9% are flagged', "it's 2%", '177 of 348', '9 of 20', 'The letter of the 30 senators', '352 answered in 2016, and 45 of them'):
         need(t in limits, 'not in LIMITS.md: '+t)
-    quoted = [(r.get('id', r.get('day')), r['paper'], r['words_in_the_paper']) for r in [*o.values(), *words, *press]]
+    quoted = [(r.get('id', r.get('day')), r['paper'], r['words_in_the_paper']) for r in [*o.values(), *words, *press, *eight]]
     for k, _, q in quoted:
         need(len(q.replace('[...]', ' ').split()) <= 25, k+': a quotation of more than 25 words')
     src = {r['id']: r for r in rows(ROOT/'sources.tsv')}
@@ -107,6 +137,13 @@ def main():
         with Image.open(tmp+'/CARD.png') as p, Image.open(ROOT/'CARD.png') as q:
             need(p.size == q.size and ImageChops.difference(p.convert('RGB'), q.convert('RGB')).getbbox() is None, 'the card is not the one that card.json draws')
         need(flat(Path(tmp+'/ALT.txt').read_text(encoding='utf-8')) == flat((ROOT/'ALT.txt').read_text(encoding='utf-8')), 'ALT.txt')
+        subprocess.run([sys.executable, '-I', '-B', str(ROOT/'build/card_v2/draw.py'), tmp+'/CARD__v2.png'], check=True, capture_output=True)
+        with Image.open(tmp+'/CARD__v2.png') as p, Image.open(ROOT/'CARD__v2.png') as q:
+            need(p.size == q.size and ImageChops.difference(p.convert('RGB'), q.convert('RGB')).getbbox() is None, 'the second card is not the one that build/card_v2 draws')
+    v2 = json.loads((ROOT/'build/card_v2/card.json').read_text(encoding='utf-8'))
+    need([(b['ending'], b['shown']) for b in v2['rows']] == [(e, str(five[2024, e]+five[2025, e])) for e in ends] and '133 cases' in v2['top'], 'the bars of the second card')
+    alt = flat((ROOT/'ALT__v2.txt').read_text(encoding='utf-8'))
+    need(all(flat(w) in alt for w in [v2['top'], v2['below'], v2['foot'], *(b['label']+b['shown'] for b in v2['rows'])]), 'ALT__v2.txt')
 
     # the papers
     if papers:
@@ -122,6 +159,7 @@ def main():
         for k, v in {2022: '36 10 22 9', 2023: '47 10 13 11', 2024: '39 31 6 43', 2025: '50 43 82 2'}.items():
             raw = text(papers/src[f'ORI{k-2000}']['file'])
             need(re.search(r'(?<!\d)'+r'\s+'.join(v.split())+r'(?!\d)', raw), f'{k}: the row of the report')
+        notices(papers, src, eight)
         for k in ('WR1', 'WR2', 'WR3', 'WR4', 'WR5', 'WR6'):
             raw = (papers/src[k]['file']).read_text(encoding='utf-8', errors='replace')
             need('Thousands_of_AI_authors_on_the_future_of_AI.pdf' in raw and not re.search(r'(?<!\d)5\s?(%|percent)|human extinction', text(papers/src[k]['file'])), k+': link or odds')
@@ -137,7 +175,7 @@ def main():
     need(set(m) == here, f'the manifest and the folder differ: {sorted(set(m) ^ here)}')
     for p, h in m.items():
         need(hashlib.sha256((ROOT/p).read_bytes()).hexdigest() == h, 'changed: '+p)
-    print(f'{f} federal findings and {c} cases closed without one in 20 years; {len(o)} other numbers, {len(words)} quotations without a number, {len(press)} press releases')
+    print(f'{f} federal findings and {c} cases closed without one in 20 years; {len(o)} other numbers, {a+b} cases in 2024 and 2025 with {five[2024, ends[2]]+five[2025, ends[2]]} bans, {len(words)} quotations without a number, {len(press)} press releases')
     print('count: PASS')
 
 

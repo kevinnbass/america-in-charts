@@ -2,9 +2,32 @@
 
 **From 2006 to 2025 the federal Office of Research Integrity made 196 findings of research misconduct. It closed 389 more cases without a finding of its own, after an institution such as a university had already found misconduct.** The office covers research paid for by the NIH and other federal health agencies. The institutions may have punished people themselves.
 
+**In 2024 and 2025 alone it closed 133 cases in which misconduct had been found. Four people were banned from federal money:** [the card on those two years](#misconduct-found-in-133-cases-four-people-banned-from-federal-money).
+
 ![Two bars, Washington's misconduct cases in health research from 2006 to 2025: 389 cases in which misconduct was found and no federal finding followed, 196 federal findings. Above them a sentence from The BMJ, "Research paper mills fabricate and submit manuscripts for their customers." Below: an AI flagged about one in ten cancer papers as written like mill work](CARD.png)
 
 [The card in words](ALT.txt) · [What speaks against it](LIMITS.md)
+
+## Misconduct found in 133 cases, four people banned from federal money
+
+![Three bars, how 133 cases closed in 2024 and 2025 ended, in which misconduct in federal health research was found: 125 closed without a federal finding, 4 with a federal finding and supervision but no ban, 4 with a federal finding and a ban from federal money](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the table behind it](tables/5_how_the_133_cases_ended.tsv) · [the eight notices, with their words](tables/6_the_eight_notices.tsv)
+
+| How the case ended | 2024 | 2025 | Both years |
+|---|---:|---:|---:|
+| An institution found misconduct, closed without a federal finding | 43 | 82 | 125 |
+| Federal finding, the person's research supervised, no ban | 4 | 0 | 4 |
+| Federal finding, the person banned from federal money | 2 | 2 | 4 |
+| **All cases in which misconduct was found** | **49** | **84** | **133** |
+
+In the 125, the institution may have punished the person itself.
+
+- **The cases:** the office's reports for [2024](https://ori.hhs.gov/sites/default/files/2025-12/CY%202024%20ORI%20Annual%20Report_final.pdf), page 3, and [2025](https://ori.hhs.gov/sites/default/files/2026-08/2025%20ORI%20Annual%20Report_final.pdf), page 4, both opened on December 31, 2026.
+- **The four bans:** [eight years](https://www.govinfo.gov/content/pkg/FR-2024-08-15/html/2024-18289.htm), [three years](https://www.govinfo.gov/content/pkg/FR-2024-10-15/html/2024-23689.htm) followed by three of supervision, [two years](https://www.govinfo.gov/content/pkg/FR-2025-03-19/html/2025-04489.htm) and [three years](https://www.govinfo.gov/content/pkg/FR-2025-08-12/html/2025-15283.htm).
+- **The four under supervision without a ban:** [five years](https://www.govinfo.gov/content/pkg/FR-2024-04-10/html/2024-07575.htm), [three](https://www.govinfo.gov/content/pkg/FR-2024-05-30/html/2024-11829.htm), [four](https://www.govinfo.gov/content/pkg/FR-2024-06-04/html/2024-12167.htm) and [four](https://www.govinfo.gov/content/pkg/FR-2024-09-17/html/2024-21016.htm).
+
+These eight are the office's notices in the Federal Register. The six of 2024 were opened on January 1, 2027, the two of 2025 on December 31, 2026. [What this card does not show](LIMITS.md#the-133-cases-and-the-four-bans).
 
 ## Year by year
 
@@ -61,7 +84,7 @@ The paper's own words for each number: [table 2](tables/2_the_other_numbers.tsv)
 
 ## What speaks against a big reading
 
-- **Closed without a federal finding doesn't mean unpunished.** The institution may have fired the person.
+- **In a case closed without a federal finding, the institution may have punished the person itself.** It may have fired the person.
 - **It's health research only,** and these are cases, not people and not papers.
 - **A flag isn't proof.** The AI compares wording. How many cancer papers come from mills "remains unknown", the authors write.
 - **A tie doesn't make a scientist wrong,** and on sugar the panel was stricter than Washington.
@@ -75,6 +98,6 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-The first adds every year up, holds all numbers of this page and of the card against the tables and draws the card again (it needs Pillow, `build/requirements.txt`). It stops at the first number that changed, and success ends with `count: PASS`. With `--papers FOLDER` it also looks for every quotation in the papers, saved under the names in [sources.tsv](sources.tsv) (it needs `pdftotext`).
+The first adds every year up, holds all numbers of this page and of the cards against the tables and draws both cards again (it needs Pillow, `build/requirements.txt`). It stops at the first number that changed, and success ends with `count: PASS`. With `--papers FOLDER` it also looks for every quotation in the papers, saved under the names in [sources.tsv](sources.tsv) (it needs `pdftotext`).
 
-By hand: open [the report for 2025](https://ori.hhs.gov/sites/default/files/2026-08/2025%20ORI%20Annual%20Report_final.pdf), page 4. It has 82 under "Decline to Pursue" and 2 under "Findings of Research Misconduct", and note 3 gives the reasons.
+By hand: open [the report for 2025](https://ori.hhs.gov/sites/default/files/2026-08/2025%20ORI%20Annual%20Report_final.pdf), page 4. It has 82 under "Decline to Pursue" and 2 under "Findings of Research Misconduct", and note 3 gives the reasons. The second card alone: `python3 -IB build/card_v2/draw.py OUT.png`.

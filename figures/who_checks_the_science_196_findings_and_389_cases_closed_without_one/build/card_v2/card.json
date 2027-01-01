@@ -1,0 +1,23 @@
+{
+ "top": "Misconduct found in 133 cases.\nFour people banned\nfrom federal money.",
+ "below": "Federal health research: how these 133 cases, closed in 2024 and 2025, ended",
+ "rows": [
+  {
+   "label": "A university or other institution found misconduct, and the case was closed without a federal finding",
+   "shown": "125",
+   "ending": "closed without a federal finding"
+  },
+  {
+   "label": "Federal finding, the person’s research put under supervision, no ban",
+   "shown": "4",
+   "ending": "federal finding, supervised, no ban"
+  },
+  {
+   "label": "Federal finding, the person banned from federal money",
+   "shown": "4",
+   "ending": "federal finding, banned",
+   "point": true
+  }
+ ],
+ "foot": "In the 125, the institution may have punished the person itself.\nSource: Office of Research Integrity, annual reports for 2024 (pages 3 and 4) and 2025 (page 4); its eight notices in the Federal Register."
+}

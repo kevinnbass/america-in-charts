@@ -15,6 +15,16 @@
 - **Both parties.** The office closed cases this way in every year from 2006 to 2025.
 - **The four bans:** half of all findings printed since 1994 did end in a ban, 177 of 348 ([our count](https://github.com/kevinnbass/america-in-charts/tree/main/figures/133_cases_of_research_misconduct_and_four_people_banned_from_federal_money)).
 
+## The 133 cases and the four bans
+
+- **The 125 may have had consequences at home.** In such a case an institution "may implement administrative actions against the respondent", both reports say on page 4, note 3. They don't say in how many cases that happened.
+- **Supervision isn't nothing.** The four may not take part in research paid for by the health agencies "until such a supervision plan is approved by ORI".
+- **The report for 2024 prints 5 supervision plans, the card has 4.** The fifth is for a person who is banned for three years first. The card counts that person once, under the ban.
+- **The bans end.** They run two, three, three and eight years. The two of 2024 are voluntary agreements with the office; the report counts them under "Debarment".
+- **The office doesn't ban alone.** In the two notices of 2025 it acts together with the health department's "Suspension and Debarment Official".
+- **133 is one office's count,** and it counts cases. A ban by another agency wouldn't stand in these papers.
+- **Closed in 2024 and 2025, not begun then.** "Some of the cases closed in CY 2024 had been opened in previous years", and the report for 2025 says the same of its year.
+
 ## The cancer papers
 
 - **A flag isn't proof.** "Flagging is a statistical screen, not an attribution of misconduct." A flagged paper can be real work that reads alike, real work that a mill copied, or a mistake of the program.
