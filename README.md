@@ -934,7 +934,7 @@ Folder: [figures/children_with_a_parent_born_abroad_7_percent_in_1970_26_percent
 
 ![Share of people in the United States born in another country, 1850 to 2025: 14.8% in 1890, 4.7% in 1970, 14.7% in 2025](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/CARD.png)
 
-In 1970, 4.7 percent of the people in America were born in another country, the lowest share of any census since 1850, in 2025 it was 14.7 percent. Every census and every yearly survey, with all 41 Gallup polls on whether immigration should go up, down or stay. What speaks against a big reading: the share was as high in 1890, more than half of these people are citizens, most Americans call immigration a good thing, and "decreased" was over half in 7 of the 41 polls.
+In 1970, 4.7 percent of the people in America were born in another country, the lowest share of any census since 1850, in 2025 it was 14.7 percent. Every census and every yearly survey, with all 41 Gallup polls on whether immigration should go up, down or stay. A second card sets the country of 2025 beside the states of 1970: the highest, New York, had 11.6 percent. What speaks against a big reading: the share was as high in 1890, more than half of these people are citizens, most Americans call immigration a good thing, and "decreased" was over half in 7 of the 41 polls.
 
 Folder: [figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/) · [LIMITS](figures/one_in_21_people_born_in_another_country_in_1970_one_in_seven_in_2025/LIMITS.md)
 

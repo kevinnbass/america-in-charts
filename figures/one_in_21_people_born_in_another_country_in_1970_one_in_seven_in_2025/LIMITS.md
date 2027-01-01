@@ -9,5 +9,10 @@
 - **Census and survey.** Numbers to 2000 come from the census, from 1950 on a sample of it. Numbers from 2006 on come from a yearly survey. 2001 to 2005 are not in the table, and 2020 is left out: the Census Bureau called that year's survey numbers experimental.
 - **1970 has two samples.** The one used here gives 4.7%, the smaller one 4.8%. Both are the lowest of any census.
 - **1850 and 1860:** people held in slavery weren't asked where they were born; the table counts them as native.
-- **Cause.** No table here says why the share rose or which law did it.
+- **Cause.** No table here says why the share rose or which law did it. The sentence quoted from the working paper is its authors' view, and its numbers end in 2000.
+- **The size of the climb, not its pace.** From 1850 to 1860 the share rose 3.5 points in ten years. The most in ten years since 1970 was 3.1 points, from 1990 to 2000.
+- **Before 1850** the census didn't ask where people were born. Nothing here speaks of those years.
+- **The start year.** The climb to 2025 is bigger than the old one when it is counted from 1950, 1960, 1970, 1980 or 1990. Counted from 2000 it is 3.7 points and smaller.
+- **The states are those of 1970 only.** In other censuses single states stood far above the country of today: New York had 26.2% in 1890 and 30.2% in 1910.
+- **The wider count.** With natives who were born abroad or in Puerto Rico and the other territories, the country is at 16.5% in 2025 and New York at 15.1% in 1970. 851,094 natives in New York gave no state of birth, so its number could be higher. The card uses the Census Bureau's own count of the foreign-born, without these people.
 - **Opinion.** "Most Americans never asked for it" is a verdict. It rests on "increased" never getting more than 34%.

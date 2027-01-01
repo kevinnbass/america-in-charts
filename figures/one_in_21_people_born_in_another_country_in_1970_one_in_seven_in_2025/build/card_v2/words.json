@@ -1,0 +1,62 @@
+{
+ "top": "America is now more foreign-born than any state was in 1970",
+ "below": "Share of people born abroad: the whole country in 2025, and the ten highest states in 1970",
+ "foot": "The other 40 states and Washington, D.C., were lower. Foreign-born, as the bureau counts it: people born in Puerto Rico, or abroad to American parents, are not in it. Source: U.S. Census Bureau, census of 1970 (Working Paper No. 81, Table 14) and American Community Survey, 2025.",
+ "bars": [
+  {
+   "label": "All of America, 2025",
+   "place": "United States",
+   "year": "2025"
+  },
+  {
+   "label": "New York, 1970",
+   "place": "New York",
+   "year": "1970"
+  },
+  {
+   "label": "Hawaii, 1970",
+   "place": "Hawaii",
+   "year": "1970"
+  },
+  {
+   "label": "New Jersey, 1970",
+   "place": "New Jersey",
+   "year": "1970"
+  },
+  {
+   "label": "California, 1970",
+   "place": "California",
+   "year": "1970"
+  },
+  {
+   "label": "Massachusetts, 1970",
+   "place": "Massachusetts",
+   "year": "1970"
+  },
+  {
+   "label": "Connecticut, 1970",
+   "place": "Connecticut",
+   "year": "1970"
+  },
+  {
+   "label": "Florida, 1970",
+   "place": "Florida",
+   "year": "1970"
+  },
+  {
+   "label": "Rhode Island, 1970",
+   "place": "Rhode Island",
+   "year": "1970"
+  },
+  {
+   "label": "Illinois, 1970",
+   "place": "Illinois",
+   "year": "1970"
+  },
+  {
+   "label": "New Hampshire, 1970",
+   "place": "New Hampshire",
+   "year": "1970"
+  }
+ ]
+}
