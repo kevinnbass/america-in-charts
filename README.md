@@ -2112,11 +2112,11 @@ From September 1958 on, an FBI informant inside the Communist Party of the Unite
 
 Folder: [figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/](figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/) · [LIMITS](figures/moscow_paid_the_american_communist_party_over_28_million_dollars_in_cash/LIMITS.md)
 
-#### The Communist Control Act of 1954: named by Congress in 1993, never repealed
+#### The Communist Control Act of 1954: 79 to 0 in the Senate, named by Congress in 1993, never repealed
 
 ![Time line of the Communist Control Act from 1954 to 2026: courts in New Jersey, New York, Washington, Minnesota and Arizona, an appeals court, Congress in 1993, the U.S. Code of 2024, the memorandum of 2026](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/CARD.png)
 
-Congress passed the Communist Control Act in 1954, one trial judge in Arizona declared two of its sections unconstitutional in 1973, and in 1993 Congress named it in a law on friendship with Russia, repealed 13 sections of an older law against Communist groups and none of this one; sections 841 to 844 still stand in the U.S. Code of 2024. What speaks against a big reading: the penalties on members that the Act borrows were repealed by 1993, a federal court had grave doubts about it in 1968, the Supreme Court has never said that it is valid, and New York's ruling for it was reversed on another point.
+The Senate passed the Communist Control Act 79 to 0 in August 1954, with 17 not voting; one trial judge in Arizona declared two of its sections unconstitutional in 1973, and in 1993 Congress named it in a law on friendship with Russia, repealed 13 sections of an older law against Communist groups and none of this one; sections 841 to 844 still stand in the U.S. Code of 2024. What speaks against a big reading: the penalties on members that the Act borrows were repealed by 1993, a federal court had grave doubts about it in 1968, the Supreme Court has never said that it is valid, and New York's ruling for it was reversed on another point.
 
 Folder: [figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/) · [LIMITS](figures/communist_control_act_1954_named_by_congress_in_1993_never_repealed/LIMITS.md)
 

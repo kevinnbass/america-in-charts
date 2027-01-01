@@ -11,3 +11,9 @@
 - **"Most of what was left" of the 1950 law** means the Subversive Activities Control Act, title I of the Internal Security Act of 1950. Section 803(1) repealed 13 of its sections. Earlier laws had repealed others, and a few on secrets and the security of bases remain.
 - **Court opinions marked "text of CourtListener"** in `sources.tsv` are taken from that text and not from page scans. The laws of 1954 and 1993 and the U.S. Supreme Court's opinions of 1961 and 1970 are taken from the printed pages.
 - **Quotations** are short and keep the words of their source.
+- **79 to 0 is the count of those who voted.** 17 of the 96 senators didn't vote. For 16 of them the Congressional Record says that they would have voted yes. Of the 17th, Byrd of Virginia, it says that he was "necessarily absent".
+- **The vote of August 19, 1954 was on the conference report,** the last version of the bill, which the House accepted the same day.
+- **The Congressional Record prints names and no parties.** The parties come from two lists, the Senate Historical Office's and congress-legislators. The first gives Wayne Morse three parties over his years; the second has him as an independent in August 1954.
+- **A yes was not always a warm one.** Senator Lehman of New York voted yes and said on the same page: "I am not confident that it will accomplish anything."
+- **The thin line beside the 0** on the card of the vote marks the place and has no value.
+- **"Still on the books"** rests on the 2024 edition of the U.S. Code. It doesn't say that a court would enforce the Act.

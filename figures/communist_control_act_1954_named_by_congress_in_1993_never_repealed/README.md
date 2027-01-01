@@ -1,8 +1,24 @@
-# The Communist Control Act of 1954: named by Congress in 1993, never repealed
+# The Communist Control Act of 1954: 79 to 0 in the Senate, named by Congress in 1993, never repealed
 
-**Congress passed the Communist Control Act on August 24, 1954, and its sections 2 to 5 (50 U.S.C. 841 to 844) are still printed as law in the 2024 edition of the U.S. Code. The U.S. Supreme Court never struck the Act down. One federal trial judge, in Arizona in 1973, declared two of its sections unconstitutional. In 1993 Congress named the Act in a law on friendship with Russia, repealed most of what was left of an older law against Communist organizations, and didn't repeal this one.**
+**The Senate passed the Communist Control Act, a law "to outlaw the Communist Party", 79 to 0 on August 19, 1954. It became law on August 24, and its sections 2 to 5 (50 U.S.C. 841 to 844) are still printed as law in the 2024 edition of the U.S. Code. The U.S. Supreme Court never struck the Act down. One federal trial judge, in Arizona in 1973, declared two of its sections unconstitutional. In 1993 Congress named the Act in a law on friendship with Russia, repealed most of what was left of an older law against Communist organizations, and didn't repeal this one.**
 
 ![Time line of the Communist Control Act from 1954 to 2026: courts in New Jersey, New York, Washington, Minnesota and Arizona, an appeals court, Congress in 1993, the U.S. Code of 2024, the memorandum of 2026](CARD.png)
+
+## The Senate's vote: 79 to 0
+
+![The Senate's final vote on the Communist Control Act, August 19, 1954: 39 Democrats, 39 Republicans and one independent voting yes, 0 voting no, 17 not voting](CARD__v2.png)
+
+| The Senate, August 19, 1954 | Senators |
+|---|---|
+| Democrats voting yes | 39 |
+| Republicans voting yes | 39 |
+| Independent voting yes | 1 |
+| Voting no | 0 |
+| Not voting | 17 |
+
+That is the whole Senate of 96. Of the 17 who didn't vote, 16 were announced as yes. The independent is Wayne Morse of Oregon. The House passed the same text that day, 265 to 2, with 164 not voting. Both votes stand in the [Congressional Record of August 19, 1954](https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-1.pdf), pages 15121 and 15236.
+
+[The count as a table](tables/senate_vote_of_august_19_1954.tsv) · [the 96 names, one by one](sources/senate_roll_call_page_15121.tsv) · [the card in words](ALT__v2.txt) · [what this page does not show](LIMITS.md) · [the House vote by party and name](../39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/)
 
 ## What happened to it, with every paper
 
@@ -56,6 +72,7 @@ The borrowed parts went in three steps: registration of members in 1968 (Public 
 
 ## What speaks against a big reading
 
+- Being a member was no crime under the final text. Senator Kefauver asked on the day of the vote, and Senator Butler answered: "No; it is not." (Congressional Record, page 15102).
 - Not repealed is not the same as enforceable. Nothing here says that a charge under section 843 would stand, or that the Act would pass the Supreme Court.
 - The penalties on members that the Act borrows were repealed by 1993.
 - Congress in 1993 named the Act and didn't repeal it. It didn't affirm it either.
@@ -69,7 +86,7 @@ Every source with its address, day and checksum: `sources.tsv`. The pieces of th
 
 ## How to check
 
-- `python3 build/count.py --check` makes the table again, compares it with this page, counts the sections repealed in 1993, and stops on a change.
+- `python3 build/count.py --check` makes the table again, compares it with this page, counts the sections repealed in 1993 and the Senate's vote name by name, and stops on a change.
 - `python3 build/count.py --check blawis=FILE` also looks up the quotation in a text that you saved yourself. The keys are in `sources.tsv`.
-- `python3 build/draw.py` draws the cards (needs Pillow).
-- By hand: open the law of 1993 at pages 2319, 2320 and 2329, and the U.S. Code of 2024 at sections 841 to 844.
+- `python3 build/draw.py` draws the time line and the card on 1993, and `python3 -IB build/draw_v2.py OUT.png` the card of the Senate's vote (both need Pillow).
+- By hand: count the names under "YEAS" and "NOT VOTING" on page 15121 of the Congressional Record. Open the law of 1993 at pages 2319, 2320 and 2329, and the U.S. Code of 2024 at sections 841 to 844.
