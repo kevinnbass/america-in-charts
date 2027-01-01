@@ -1,0 +1,12 @@
+year	test_form	boys_percent	boys_standard_error	girls_percent	girls_standard_error	all_percent
+1992	no extra help allowed	24.8	1.0	16.1	0.7	20.3
+1994	no extra help allowed	31.5	1.1	19.6	1.0	25.5
+1998	no extra help allowed	29.8	1.2	16.7	1.0	23.0
+1998	extra help allowed	30.5	0.9	17.2	0.8	23.7
+2002	extra help allowed	33.3	0.9	19.6	1.0	26.3
+2005	extra help allowed	33.5	0.9	21.9	0.9	27.5
+2009	extra help allowed	31.4	0.8	20.2	0.6	25.8
+2013	extra help allowed	29.9	0.7	20.8	0.7	25.4
+2015	extra help allowed	32.4	0.6	23.7	0.8	28.0
+2019	extra help allowed	35.4	0.7	24.3	0.5	29.9
+2024	extra help allowed	36.5	0.7	27.0	0.7	31.8

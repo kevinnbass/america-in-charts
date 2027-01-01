@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Homes with one person: 13% in 1960, 30% in 2026
+
+![Share of American homes with one person, 13% in 1960 and 30% in 2026, and with five people or more, 23% and 8.5%](figures/homes_with_one_person_13_percent_in_1960_30_percent_in_2026/CARD.png)
+
+In 1960, 13 percent of American homes had one person in them and 23 percent had five or more; in 2026 it's 30 and 8.5 percent, every year between out of the Census Bureau's own table. What speaks against a big reading: most of the rise came before 1990, 14 of the 31 million people added since 1967 are 65 or older, and no number here says how many of them like it.
+
+Folder: [figures/homes_with_one_person_13_percent_in_1960_30_percent_in_2026/](figures/homes_with_one_person_13_percent_in_1960_30_percent_in_2026/) · [LIMITS](figures/homes_with_one_person_13_percent_in_1960_30_percent_in_2026/LIMITS.md)
+
 #### America stopped making families: ten links, one after the other
 
 ![Ten counts of the American family on one time line, each with the year it was last at its best, 1957 to 1982](figures/america_stopped_making_families_ten_links_that_broke_one_after_another/CARD.png)
@@ -151,6 +159,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### What America did with its boys: fourteen losses, then and now
+
+![Fourteen losses of boys and men in percent, then and now, from no father at home, 11 and 25, to never married around 40, 8 and 31, with the girls' and women's numbers beside them](figures/what_america_did_with_its_boys_fourteen_losses_then_and_now/CARD.png)
+
+Fourteen counts in the order of a boy's life, then against now, with the girls beside them where there is a number: no father at home, men who teach, the Scouts, reading, a first job, shop class, the reading test, dates, friends, a license, degrees, living with parents, no job, never married. None is back where it was, eight are off their worst year. What speaks against a big reading: girls lost about as much on seven of them, more men finish college than in 1970, men with full-time work still earn more, and nothing here measures a cause.
+
+Folder: [figures/what_america_did_with_its_boys_fourteen_losses_then_and_now/](figures/what_america_did_with_its_boys_fourteen_losses_then_and_now/) · [LIMITS](figures/what_america_did_with_its_boys_fourteen_losses_then_and_now/LIMITS.md)
 
 #### Young men voted like young women. Now they're 7 points behind.
 

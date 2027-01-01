@@ -1,0 +1,15 @@
+age	sex	alone_thousands	all_people_thousands	asked_who_live_alone
+under 15	men	0.0	29946.6	0
+under 15	women	0.0	28683.2	0
+15 to 17	men	0.0	6815.9	0
+15 to 17	women	5.8	6636.9	1
+18 to 24	men	689.3	15584.1	221
+18 to 24	women	709.6	15038.5	196
+25 to 34	men	3297.9	22982.2	971
+25 to 34	women	2438.3	23041.4	736
+35 to 64	men	7974.0	60314.9	2825
+35 to 64	women	7132.8	64303.7	2497
+65 to 74	men	3582.7	17409.2	1418
+65 to 74	women	5119.8	19614.5	2010
+75 and over	men	3162.9	12442.1	1183
+75 and over	women	6389.5	15741.8	2445

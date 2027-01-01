@@ -1,0 +1,87 @@
+"Table with row headers in Column A, and column headers in rows 7 through 9",,,,,,,,,,,,,,,,
+"Table AD-3. Living Arrangements of Adults 35 to 64 Years Old, 1967 to 2023",,,,,,,,,,,,,,,,
+"(Numbers in thousands, except for percentages)",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+"More information on confidentiality protection, methodology, sampling and nonsampling error, and definitions is available in the Technical Documentation found at <https://www.census.gov/programs-surveys/cps/techdocs/cpsmar23.pdf>. Information about methods to calculate measures of statistical uncertainty (standard errors and margins of error) for 2023 Current Population Survey Annual Social and Economic Supplement (CPS ASEC) estimates is included in the Source and Accuracy Statement, found in Attachment H of the Technical Documentation.",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,"Total number ",,"Percent",,,,,,,,,,,,,
+,"35 to 64 years old",,"Total",,"Living alone",,"Living with spouse1",,"Child of householder2",,"Living with partner3",,"Living with other relatives",,"Living with nonrelatives",
+"Year","Men","Women","Men","Women","Men ","Women","Men","Women","Men","Women","Men","Women","Men","Women","Men","Women"
+2023,"61,920","62,878",100.0,100.0,13.0,11.5,61.8,62.3,6.4,3.0,7.0,6.3,8.5,15.5,3.3,1.5
+2022,"61,985","63,470",100.0,100.0,13.0,11.9,61.3,61.6,6.1,2.9,7.3,6.4,8.9,15.8,3.3,1.4
+"2021r","62,128","63,607",100.0,100.0,13.1,11.9,61.9,61.7,6.0,2.7,7.3,6.3,8.4,15.7,3.3,1.6
+2021,"60,246","63,175",100.0,100.0,13.5,11.9,63.4,61.7,5.0,2.7,7.5,6.3,7.8,15.7,2.9,1.6
+2020,"59,816","63,268",100.0,100.0,13.1,11.9,65.2,62.8,4.6,3.0,7.1,5.9,7.3,15.0,2.7,1.5
+2019,"60,018","63,419",100.0,100.0,13.3,11.8,64.8,62.4,4.8,2.7,7.0,5.9,7.1,15.6,3.0,1.6
+2018,"60,288","63,572",100.0,100.0,13.0,11.8,64.4,61.9,4.8,2.7,7.4,6.3,7.2,15.6,3.1,1.7
+2017,"60,011","63,322",100.0,100.0,13.3,11.8,64.8,62.4,4.7,2.6,6.7,5.8,7.8,15.8,2.7,1.5
+2016,"60,295","63,368",100.0,100.0,13.6,12.2,64.7,62.4,4.8,2.4,6.8,5.9,7.5,15.7,2.6,1.4
+2015,"60,009","63,099",100.0,100.0,13.6,12.3,64.8,62.1,4.6,2.5,7.0,6.0,7.2,15.5,2.8,1.5
+"2014s","59,637","62,671",100.0,100.0,13.6,12.3,64.7,62.3,4.5,2.5,6.8,5.6,7.4,15.8,2.9,1.5
+2013,"59,170","62,599",100.0,100.0,13.8,12.0,64.9,62.3,3.9,2.4,7.1,5.9,7.0,15.8,3.2,1.5
+2012,"59,269","62,510",100.0,100.0,14.2,12.0,65.2,62.5,4.1,2.3,6.8,5.7,6.8,16.1,2.9,1.4
+2011,"59,365","62,502",100.0,100.0,14.1,12.2,66.3,62.9,3.7,2.3,6.4,5.3,6.8,15.7,2.8,1.6
+2010,"58,825","61,364",100.0,100.0,13.2,11.5,66.0,63.7,4.0,2.3,6.5,5.4,7.1,15.4,3.1,1.6
+2009,"58,751","61,190",100.0,100.0,12.8,12.1,66.8,64.6,4.4,1.9,5.6,4.6,7.2,15.4,3.2,1.4
+2008,"58,470","60,847",100.0,100.0,13.3,12.5,66.6,64.2,4.6,2.0,5.7,4.8,6.6,15.2,3.2,1.3
+2007,"57,915","60,431",100.0,100.0,12.9,12.1,67.7,64.8,4.4,2.0,5.5,4.6,6.6,15.2,2.9,1.4
+2006,"57,157","59,663",100.0,100.0,12.4,12.2,67.1,63.9,4.7,2.1,4.2,3.7,7.4,15.9,4.2,2.2
+2005,"56,010","58,745",100.0,100.0,12.4,12.3,67.8,64.5,4.6,2.2,4.1,3.6,7.2,15.5,4.0,1.9
+2004,"55,134","57,833",100.0,100.0,12.3,11.6,68.8,65.2,4.2,2.0,4.2,3.5,6.8,15.5,3.8,2.2
+2003,"54,439","57,168",100.0,100.0,12.6,11.7,69.3,65.0,4.2,2.1,4.2,3.6,6.3,15.4,3.5,2.2
+2002,"53,468","56,159",100.0,100.0,12.2,11.7,69.4,65.5,4.2,2.2,3.7,3.1,6.5,15.1,4.1,2.4
+2001,"52,624","55,295",100.0,100.0,11.9,11.7,69.7,65.9,4.1,2.2,3.7,3.2,6.4,14.6,4.2,2.4
+2000,"51,128","53,650",100.0,100.0,11.7,11.1,70.0,66.0,4.6,2.4,3.5,3.1,6.1,14.9,4.1,2.5
+1999,"50,243","52,593",100.0,100.0,11.7,11.3,69.8,66.0,4.7,2.3,3.1,2.6,6.4,15.4,4.3,2.4
+1998,"49,311","51,429",100.0,100.0,11.6,11.2,69.8,66.0,4.8,2.3,2.9,2.5,6.5,15.7,4.4,2.4
+1997,"48,171","50,271",100.0,100.0,11.1,10.8,70.4,66.0,4.9,2.3,2.8,2.4,6.4,16.2,4.4,2.3
+1996,"46,685","49,054",100.0,100.0,11.0,10.4,71.6,67.1,4.9,2.3,2.6,2.0,5.8,15.9,4.0,2.2
+1995,"45,871","47,912",100.0,100.0,11.0,10.4,72.3,67.9,4.9,2.1,3.1,2.4,5.6,16.0,3.1,1.3
+1994,"44,930","46,856",100.0,100.0,10.3,10.5,72.2,67.6,4.8,2.1,3.7,2.5,5.5,15.8,3.6,1.5
+1993,"43,793","45,814",100.0,100.0,10.3,10.5,73.1,68.2,4.2,2.2,3.5,2.2,5.7,15.5,3.2,1.4
+1992,"42,655","45,097",100.0,100.0,10.9,10.6,74.0,68.3,3.6,1.9,2.9,2.1,5.6,15.6,2.9,1.5
+1991,"41,621","44,075",100.0,100.0,10.5,10.6,74.3,68.4,3.7,1.9,3.0,2.0,5.4,15.5,3.2,1.5
+1990,"40,626","43,105",100.0,100.0,10.0,10.8,75.5,68.9,3.6,1.9,2.8,2.0,5.2,15.1,2.8,1.3
+1989,"39,686","42,208",100.0,100.0,10.3,10.5,76.4,69.3,3.0,1.9,2.4,1.6,5.0,15.3,2.9,1.4
+1988,"38,836","41,359",100.0,100.0,10.0,10.0,77.2,69.9,2.8,1.9,2.3,1.6,5.1,15.3,2.6,1.3
+1987,"37,957","40,575",100.0,100.0,9.3,10.0,78.2,70.5,2.9,1.8,2.0,1.4,5.2,15.1,2.5,1.2
+1986,"37,274","39,956",100.0,100.0,9.4,10.1,78.0,70.3,3.2,1.9,2.1,1.3,4.9,15.2,2.3,1.2
+1985,"36,558","39,291",100.0,100.0,9.1,10.3,78.6,70.6,3.2,1.8,1.8,1.2,4.8,15.1,2.4,1.1
+1984,"35,827","38,599",100.0,100.0,8.8,10.1,79.4,71.1,3.0,1.8,2.0,1.1,4.4,15.0,2.4,0.9
+1983,"35,049","37,891",100.0,100.0,8.6,9.4,80.9,71.9,2.7,1.8,1.6,1.0,4.2,14.8,1.9,1.0
+1982,"34,363","37,228",100.0,100.0,8.6,9.6,80.7,71.9,2.6,1.4,1.8,0.9,4.4,15.2,1.9,0.9
+1981,"33,776","36,608",100.0,100.0,8.4,9.8,80.8,72.3,2.7,1.6,1.5,0.9,4.7,14.6,1.9,0.8
+1980,"33,386","36,214",100.0,100.0,7.8,9.6,82.0,72.9,2.5,1.6,1.5,0.9,4.3,14.1,2.0,0.8
+1979,"32,720","35,348",100.0,100.0,7.6,9.6,82.3,73.3,2.7,1.5,1.4,0.7,4.2,13.9,1.8,0.9
+1978,"32,488","34,942",100.0,100.0,7.4,9.5,82.2,73.7,2.9,1.6,1.3,0.7,4.5,13.8,1.7,0.8
+1977,"31,922","34,564",100.0,100.0,6.8,9.3,83.4,74.1,2.9,1.7,1.1,0.6,4.2,13.5,1.6,0.8
+1976,"31,723","34,315",100.0,100.0,6.8,9.1,83.8,74.9,2.6,1.7,0.9,0.7,4.5,12.9,1.4,0.8
+1975,"31,540","34,140",100.0,100.0,6.2,9.2,83.3,74.7,3.0,1.8,0.8,0.4,4.8,13.0,1.8,0.9
+1974,"31,365","33,995",100.0,100.0,6.2,8.9,84.0,75.2,2.8,1.8,0.7,0.4,4.6,12.7,1.8,1.0
+1973,"31,133","33,868",100.0,100.0,5.9,8.8,85.3,75.7,2.4,1.7,0.6,0.5,4.7,12.7,1.0,0.7
+1972,"31,071","33,743",100.0,100.0,6.0,8.6,85.3,76.0,2.8,1.7,0.7,0.4,4.2,12.7,1.1,0.6
+1971,"30,855","33,443",100.0,100.0,5.9,8.6,85.9,76.1,2.4,1.8,0.6,0.4,4.3,12.5,1.0,0.6
+1970,"30,891","33,460",100.0,100.0,5.4,8.5,85.9,76.2,2.7,2.1,0.6,0.4,4.4,12.0,1.0,0.7
+1969,"30,576","33,084",100.0,100.0,5.4,8.4,85.9,76.6,2.9,2.0,0.5,0.4,4.3,12.1,0.9,0.6
+1968,"30,550","32,944",100.0,100.0,5.2,8.2,85.9,76.6,2.8,2.0,0.6,0.4,4.5,12.2,1.1,0.7
+1967,"30,396","32,726",100.0,100.0,4.8,7.9,85.8,76.7,2.9,2.0,0.5,0.4,4.9,12.2,1.1,0.7
+,,,,,,,,,,,,,,,,
+"Source: U.S. Census Bureau, Current Population Survey, Annual Social and Economic Supplement, 1967 to 2023.",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+"Notes",,,,,,,,,,,,,,,,
+"1 Includes only adults who are married, spouse present in the household. This living arrangement supersedes the others shown in the table. For example people living with their parents and a spouse are counted as living with a spouse, not as a child of the householder.",,,,,,,,,,,,,,,,
+"2 Children of the householder are not living with a spouse or unmarried partner, and are residing in the household of a parent. In CPS unmarried college students living in dormitories are counted as living in the parental home.",,,,,,,,,,,,,,,,
+"3 From 1967 to 1995 estimates of unmarried couples use an indirect measure, POSSLQ (partners of the opposite sex sharing living quarters), because respondents could not report unmarried partners. POSSLQ includes only households that have just two adults, one man and one woman, who are unrelated to each other, have no spouse present and are at least 18 years old. Children may or may not be present in the household. From 1996 to 2006 'unmarried partner' was an answer category on the relationship to householder question, so estimates are restricted to adults where one of the partners is the householder. Since 2007, when a direct question asking about the presence of unmarried partners was added to the survey, all cohabiting partners are included regardless of whether they are the householder. ",,,,,,,,,,,,,,,,
+"r Revised based on population from the most recent decennial census.",,,,,,,,,,,,,,,,
+"s The 2014 CPS ASEC included redesigned questions for income and health insurance coverage. All of the approximately 98,000 addresses were selected to receive the improved set of health insurance coverage items. The improved income questions were implemented using a split panel design.  Approximately 68,000 addresses were selected to receive a set of income questions similar to those used in the 2013 CPS ASEC. The remaining 30,000 addresses were selected to receive the redesigned income questions. The source of data for this table is the CPS ASEC sample of 98,000 addresses. ",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+"Details may not sum to total due to rounding. ",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+"FOR FURTHER INFORMATION contact:",,,,,,,,,,,,,,,,
+"Fertility and Family Statistics Branch",,,,,,,,,,,,,,,,
+"301-763-2416",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+"Internet Release Date: November 2024",,,,,,,,,,,,,,,,

@@ -1,0 +1,22 @@
+# Limits
+
+- **Chosen rows.** These fourteen were picked because they are losses. No office publishes such a list. On our page with 33 measures men are behind on 20, ahead on 12 and level on 1. Boys lead in math at 9, at 13 and in 12th grade. The middle man working full time all year made $72,380 in 2025, the middle woman $60,760.
+- **Girls too.** In seven rows girls lost about as much or more: no father at home, reading for fun, the lowest reading level, never dating, seeing a friend, living with parents, never marrying. Reading for fun and friends fell more for girls. In religious services (not on the card) women fell more, too: 46% to 29%, men 34% to 22%.
+- **The line for "about as much"** is ours: a difference of up to 4 points. Never married is 3.8 points, the driver's license 6.6. With a line of 7 points the license would change sides.
+- **No father at home** has no number by sex for 1960. It is sorted by 2026 alone: 24.4% of boys, 25.0% of girls. The 11% and 25% are of all children.
+- **Three rows have no number for girls:** men among teachers, the Scouts, and no job and not looking. On labor force alone, men went down and women up from 1980 to 2025.
+- **A share of degrees** falls when the other side grows. Men earned 451,097 bachelor's degrees in 1970 and 816,827 in 2024. Women went from 341,219 to 1,142,498. Law and medicine are the same story: more men than in 1970, and women the majority in 2024.
+- **Women still go without a license more often:** 24.1% against 21.9% in 2024. Men rose by more. With two other population counts the men's share is 19.4% or 18.9%.
+- **First years differ** from 1955 to 2003, because the tables begin in different years or the page took a year near the top. 1972 is the highest of the 21 Scout years, 1970 close to the lowest year for never married, 1979 a good year for teenage jobs (55.5% in 1950, 43.8% in 1963). The last years run from 2019 to 2026. So the rows can't be added up, and they don't follow one group of boys through life: each is that age then and that age now.
+- **Off the worst year** means by at least one point: no father (28.1% in 1996), reading for fun (9.9% in 2023), jobs (24.6% in 2011), never dating (57.8% in 2021), friends (26.4% in 2020 to 2022), license (24.6% in 2014), living with parents (22.0% in 2020), no job and not looking (12.1% in 2020). For some the gain is within the margin of the survey.
+- **Surveys changed.** The reading booklet was revised in 2004, the reading test went to computers in 2019, the Michigan survey to tablets from 2019, the job survey was rebuilt in 1994, the count of fathers changed in 2007. Each page says what that can do to its numbers.
+- **Who sits the reading test.** Fewer boys drop out now, so more weak readers are there to be tested. Half of the boys' rise came between 1992 and 1994.
+- **No job and not looking:** 44% of these men say they are ill or disabled, 17% take care of home or family, 12% are in school, 11% are retired.
+- **Never married doesn't mean alone.** In 2024, 23.2% of these men around 40 lived with a partner.
+- **Shop class** ends with the class of 2019. With engineering counted in, boys go from 48% to 37%.
+- **The Scouts** count themselves, some names of the early 1970s were made up (less than 1%), and the girls of 2025 are in the number.
+- **The dating numbers** are one professor's count, made with an AI program, and tested on that page against three others.
+- **Whole numbers.** 31 for never married is 7,158,430 of 22,728,143 men, 31.496%; the table prints 31.5. 9 for men who lived with their parents in 1970 is 1,129,000 of 11,929,000, 9.46%; the table prints 9.5. 44 for women who saw a friend is the whole number printed on that page; its table shows 44.5.
+- **Work deaths, church and military service** are in table 3 and not on the card. Work killed 5,774 men in 1992 and 4,657 in 2024. The high shares of men who had served belong to the wars and the draft.
+- **Health offices.** Federal law orders eight for women and none for men. One law allows an office for American Indian men, it says "may". An office in the law isn't an office with staff, and the women's offices had a reason.
+- **Cause.** Nothing here shows that schools, Washington or anybody else caused these losses. "America quit on its boys" is an opinion on counted facts.
