@@ -12,7 +12,7 @@ ALSO = [('International Day to End Obstetric Fistula', 'an injury of childbirth,
         ('International Day for the Elimination of Sexual Violence in Conflict', 'its victims are women and men; the name says neither'),
         ('World Breastfeeding Week, 1-7 August [WHO]', 'a week, not a day; the name does not say women'),
         ('International Equal Pay Day', "about women's pay; the name does not say women"),
-        ('International Day for the Elimination of Child, Early and Forced Marriage', 'mostly girls, boys too; the name says neither')]
+        ('International Day for the Elimination of Child, Early and Forced Marriage', 'mostly girls, boys too; the name says neither'), ('International Mother Language Day', 'about languages; nobody is honored as a mother'), ('International Mother Earth Day', 'about the planet; nobody is honored as a mother')]
 NEAR = [('Global Day of Parents', 'for fathers and mothers together'), ('International Day of Families', 'for everybody in the family'),
         ("World Children's Day", 'for boys and girls together'), ('International Youth Day', 'for young men and young women together'),
         ('International Day of Human Fraternity', 'the word comes from brotherhood; the day is for all people'),

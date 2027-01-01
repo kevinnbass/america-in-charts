@@ -1,0 +1,15 @@
+number	sign_or_not	in_plain_words	exact_words_of_50_USC_844
+1	sign	Listed, and knowing it, as a member in any of its books or papers	Has been listed to his knowledge as a member in any book or any of the lists, records, correspondence, or any other document of the organization;
+2	sign	Gave it money: dues, loans or in any other way	Has made financial contribution to the organization in dues, assessments, loans, or in any other form;
+3	sign	Put himself under its discipline	Has made himself subject to the discipline of the organization in any form whatsoever;
+4	sign	Carried out its orders, plans or directives	Has executed orders, plans, or directives of any kind of the organization;
+5	sign	Worked for it as agent, courier, messenger, organizer or in any other role	Has acted as an agent, courier, messenger, correspondent, organizer, or in any other capacity in behalf of the organization;
+6	sign	Met with its officers or members about one of its plans	Has conferred with officers or other members of the organization in behalf of any plan or enterprise of the organization;
+7	sign	Accepted, and knowing it, as an officer, a member or somebody to call on for services	Has been accepted to his knowledge as an officer or member of the organization or as one to be called upon for services by other officers or members of the organization;
+8	sign	Passed on its orders, directives or plans, by signal, flags or any other way	Has written, spoken or in any other way communicated by signal, semaphore, sign, or in any other form of communication orders, directives, or plans of the organization;
+9	sign	Prepared documents, leaflets, books or other publications for its aims	Has prepared documents, pamphlets, leaflets, books, or any other type of publication in behalf of the objectives and purposes of the organization;
+10	sign	Sent or handed out its material or propaganda	Has mailed, shipped, circulated, distributed, delivered, or in any other way sent or delivered to others material or propaganda of any kind in behalf of the organization;
+11	sign	Gave advice or information to its members, or to anyone else, for its aims	Has advised, counseled or in any other way imparted information, suggestions, recommendations to officers or members of the organization or to anyone else in behalf of the objectives of the organization;
+12	sign	Showed in any way that he was willing to carry out its plans, to any degree	Has indicated by word, action, conduct, writing or in any other way a willingness to carry out in any manner and to any degree the plans, designs, objectives, or purposes of the organization;
+13	sign	Took part in its activities or aims in any other way	Has in any other way participated in the activities, planning, actions, objectives, or purposes of the organization;
+14	not a sign	No sign: the list does not limit what else a jury may consider	The enumeration of the above subjects of evidence on membership or participation in the Communist Party or any other organization as above defined, shall not limit the inquiry into and consideration of any other subject of evidence on membership and participation as herein stated.

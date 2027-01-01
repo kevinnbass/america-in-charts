@@ -58,7 +58,7 @@ The UN's Office on Drugs and Crime estimates that about 458,000 people were vict
 - A day on a calendar changes little by itself.
 
 ## What speaks against a big reading
-- The count goes by names. With another rule it changes: one men's group counts fifteen days for women and girls. Five names that could be added, and eight that come near men and boys, stand in `tables/4_names_that_could_be_argued.tsv`.
+- The count goes by names. With another rule it changes: one men's group counts fifteen days for women and girls. Five names that could be added, two more that only carry the word mother (a day for languages and one for the planet), and eight that come near men and boys, stand in `tables/4_names_that_could_be_argued.tsv`.
 - The Global Day of Parents (June 1) honors fathers and mothers together. World Children's Day (November 20) is for boys and girls together.
 - The Brookings list is of 2023 and is no official count. Florida had a council for Black men and boys by law, and Washington, D.C. had an office for fathers, men and boys. More in `LIMITS.md`.
 

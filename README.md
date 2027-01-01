@@ -1960,6 +1960,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### The 14 points: the checklist for juries in the Communist Control Act of 1954
+
+![The 14 points of 50 U.S.C. 844, numbered, in the words of the law; numbers 2 (dues), 8 (signal, semaphore, sign) and 12 (a willingness to carry out in any manner) marked in yellow](figures/communist_control_act_1954_checklist_of_14_points_for_juries/CARD.png)
+
+The Communist Control Act of 1954 tells a jury what it "shall consider" when it decides if somebody is in the Communist Party, 14 numbered points with 13 signs, from paying dues to passing on orders by "signal, semaphore, sign", and the 2024 U.S. Code still prints them as law. What speaks against a big reading: the list is evidence and no crime, the penalties on members that the Act borrowed were repealed by 1993, and the Supreme Court in 1961 approved 12 similar signs without ruling on the law's own list.
+
+Folder: [figures/communist_control_act_1954_checklist_of_14_points_for_juries/](figures/communist_control_act_1954_checklist_of_14_points_for_juries/) · [LIMITS](figures/communist_control_act_1954_checklist_of_14_points_for_juries/LIMITS.md)
+
 #### Cuba had three agents inside the American government for 16 years
 
 ![Three bars on one calendar. Rocha was a Cuban agent from 1973 to 2023 and in the government from 1981 to 2002. Myers was a Cuban agent from 1979 to 2009 and in the government from 1983 at the latest to 2007. Montes was both from 1984 to 2001. For 16 years all three were inside at once.](figures/cuba_had_three_agents_inside_the_american_government_for_16_years/CARD.png)
