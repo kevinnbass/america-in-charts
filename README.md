@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Divorce ends the marriage, not the green card contract
+
+![Form I-864, page 9: Divorce does not terminate your obligations under Form I-864. The promise on page 8: an income of at least 125 percent of the Federal Poverty Guidelines, $19,950 a year for one person in most states in 2026](figures/divorce_does_not_end_form_i864_the_125_percent_green_card_contract/CARD.png)
+
+Form I-864, the contract that a sponsor signs for the green card of a husband or wife, says on page 9 that divorce does not end it; the promise is an income of at least 125 percent of the poverty line, $19,950 a year for one person in most states in 2026, and in 2009 only two states told Congress's auditors that they had pursued sponsors for repayment. What speaks against a big reading: nothing is owed while the immigrant earns enough, citizenship or 40 quarters of work ends the promise, the survey is of 2009, and the Health Department said in December 2025 that it had sent sponsors letters demanding repayment.
+
+Folder: [figures/divorce_does_not_end_form_i864_the_125_percent_green_card_contract/](figures/divorce_does_not_end_form_i864_the_125_percent_green_card_contract/) · [LIMITS](figures/divorce_does_not_end_form_i864_the_125_percent_green_card_contract/LIMITS.md)
+
 #### Homes headed by a married couple: 76% in 1940, 47% in 2026
 
 ![Share of American homes headed by a married couple, 1940 to 2026: 76% in 1940, below 50% for the first time in 2008, 47% in 2026](figures/married_couple_homes_76_percent_in_1940_47_percent_in_2026/CARD.png)
@@ -1381,6 +1389,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### Final deportation orders: 1,426,932 people not in ICE detention, more than six years of removals
+
+![1,426,932 people with a final deportation order outside ICE detention on September 30, 2024, beside 998,394 ICE removals in fiscal years 2019 to 2024](figures/final_deportation_orders_1426932_not_in_ice_detention_removals_998394_in_six_years/CARD.png)
+
+On September 30, 2024, 1,426,932 people had a final deportation order and were not in ICE detention, about 99 of 100 of all such cases, while ICE made 998,394 removals in the six fiscal years 2019 to 2024 together. What speaks against a big reading: it is a count of one day that doesn't show who was still in the country or who could legally be removed, and the removals are events that include returns.
+
+Folder: [figures/final_deportation_orders_1426932_not_in_ice_detention_removals_998394_in_six_years/](figures/final_deportation_orders_1426932_not_in_ice_detention_removals_998394_in_six_years/) · [LIMITS](figures/final_deportation_orders_1426932_not_in_ice_detention_removals_998394_in_six_years/LIMITS.md)
 
 #### 91% of federal defendants pleaded guilty in 2024, 0.3% were acquitted
 

@@ -1,0 +1,15 @@
+# What this page can't carry
+- **The contract starts with the green card.** The obligation begins when the immigrant becomes a permanent resident on the basis of that form. Before that it can be withdrawn.
+- **Not every green card through marriage needs the form.** An immigrant who already has 40 quarters of work, a widow or widower and a battered spouse with their own petition don't file it, by the immigration office's page.
+- **$19,950 is for 2026, for one person, in the 48 contiguous states and D.C.** The guideline changes every year. It is the income that the immigrant is kept at, not the sum that a sponsor pays. Alaska and Hawaii are higher.
+- **Active duty:** 100 percent of the guideline for a husband, wife or unmarried child under 21.
+- **Household of one** is the Ninth Circuit's rule for one sponsored immigrant after a separation. The form says "his or her household size".
+- **The ruling had a dissent.** One judge of the three would have let the sponsor off, because the ex-wife lived in a household above the poverty level. The dissent wasn't about divorce.
+- **40 quarters, the exact rule.** For quarters after 1996 a quarter doesn't count if the immigrant received a federal means-tested benefit in it. "About ten years" comes from the form's instructions.
+- **A divorce can make the promise last longer:** that follows from the clause on a spouse's quarters. It isn't a sentence of the office. It matters only where the 40 quarters weren't complete at the divorce.
+- **Repayment has exceptions.** Emergency Medicaid, school lunches and other programs aren't covered. Some benefits for children and pregnant women are left out, too.
+- **"Shall" and "may".** The law says that the agency "shall request reimbursement". The form says that the agency "may ask". GAO wrote in 2009 that the regulations suggested it was optional.
+- **Two states.** That is what state officials answered in GAO's survey for cash welfare, Medicaid and food stamps. The House committee's page doesn't name the two states or say how many answered. The passages of the report are given as that page quotes them. The report was addressed to the Republican who was the ranking member of the responsible subcommittee, and that member's comment stands on the same page.
+- **The letters of December 2025.** The deputy secretary's post gives no number of letters and no sum. Money that came back isn't in it.
+- **No count of lawsuits.** The papers here don't say how many immigrants or agencies have sued a sponsor.
+- **The first and the last lines of the post are opinion and picture,** not a count.

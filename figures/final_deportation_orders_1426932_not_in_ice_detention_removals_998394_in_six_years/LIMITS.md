@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **One day.** 1,426,932 is a snapshot of September 30, 2024. The report does not print the same count for earlier years, so it shows no rise or fall. Nothing here speaks of the time after that day.
+- **Not a count of fugitives.** ICE uses that word for a narrower group. At the end of fiscal 2017, 2018 and 2019 it counted 540,836, 565,892 and 595,430 (`tables/4_ice_fugitives_another_narrower_count.tsv`). Those numbers don't belong on one line with 1,426,932.
+- **Not proof of presence.** A person can leave without the departure being confirmed.
+- **Other custody.** ICE's detention numbers leave out people held by the U.S. Marshals Service and children in the care of the health department. Not in ICE detention is not the same as free.
+- **No reasons.** The report does not divide the 1,426,932 by reason, age of the order or possibility of removal.
+- **Removals are events.** One person can be removed twice. ICE's removals include returns, and people turned over at the border under fast procedures. A removal doesn't always take one name off the 1,426,932.
+- **Why six years.** Fiscal 2019 to 2024 are the years that the report itself prints. Older years come from older reports (`tables/2_ice_removals_every_year.tsv`).
+- **Presidents.** Fiscal 2021 began on October 1, 2020, and holds months of two presidents. The chart says when removals happened, not why there were more or fewer. In fiscal 2020 and 2021 the pandemic fell.
+- **Border stops, not people.** A person stopped twice is counted twice. Homeland Security rounds to tens. Fiscal 2020 and 2023 are printed in two parts each and are added here.
+- **The stop is older than the order.** The year on the second card is the year of the stop. Stops of 2022 and 2023 had little time to end in an order, so the last bars can't be set against the first ones.
+- **In the person's absence.** The workbook gives 463,060 of 662,670 orders, 69.9%. The text of the same report says 76 percent. The difference is not explained there.
+- **Voluntary departures** that were not carried out (16,630) are not in the 662,670.
