@@ -11,11 +11,13 @@ def nyu(answer, sex='boys', col='percent'): return {int(r['year']): float(r[col]
 def second(sex='boys'): return {int(r['year']): float(r['percent_never_date_read_off_the_picture']) for r in tsv('second_chart_read_off_1995_2025.tsv') if r['sex'] == sex}
 def births(): return {int(r['year']): float(r['births_per_1000']) for r in tsv('teen_births_per_1000_girls_15_to_19.tsv')}
 YEARS = range(1976, 2025)
+FOURTH = range(1976, 2025, 4)      # the bars of CARD__v2.png
 def tables():
     b, g, eb, n = nyu(NEVER), nyu(NEVER, 'girls'), nyu(NEVER, col='standard_error'), nyu(NEVER, col='students'); o, p = nyu(OUT), nyu(OUT, 'girls'); s, t = second(), second('girls')
     T = {'1_seniors_who_never_date_1976_2024.tsv': [['year', 'boys_percent', 'girls_percent', 'boys_margin_95_percent', 'boys_asked']] + [[y, f'{b[y]:.1f}', f'{g[y]:.1f}', f'{1.96 * eb[y]:.1f}', f'{n[y]:.0f}'] for y in YEARS],
          '2_seniors_out_three_or_more_evenings_a_week_1976_2024.tsv': [['year', 'boys_percent', 'girls_percent']] + [[y, f'{o[y]:.1f}', f'{p[y]:.1f}'] for y in YEARS],
-         '3_two_authors_side_by_side_1995_2025.tsv': [['year', 'boys_nyu', 'boys_second_chart', 'girls_nyu', 'girls_second_chart']] + [[y, f'{b[y]:.1f}' if y in b else '', f'{s[y]:.1f}', f'{g[y]:.1f}' if y in g else '', f'{t[y]:.1f}'] for y in s]}
+         '3_two_authors_side_by_side_1995_2025.tsv': [['year', 'boys_nyu', 'boys_second_chart', 'girls_nyu', 'girls_second_chart']] + [[y, f'{b[y]:.1f}' if y in b else '', f'{s[y]:.1f}', f'{g[y]:.1f}' if y in g else '', f'{t[y]:.1f}'] for y in s],
+         '4_boys_who_never_date_every_fourth_year.tsv': [['year', 'boys_percent', 'on_the_card', 'boys_margin_95_percent', 'boys_asked']] + [[y, f'{b[y]:.2f}', f'{b[y]:.0f}%', f'{1.96 * eb[y]:.1f}', f'{n[y]:.0f}'] for y in FOURTH]}
     return {k: '\n'.join('\t'.join(map(str, x)) for x in v) + '\n' for k, v in T.items()}
 def check():
     bad = []
@@ -35,6 +37,13 @@ def check():
     a = {int(r['year']): float(r['percent']) for r in tsv('nyu_yearly_never_date_all_seniors.tsv')}; h = {int(r['year']): 100 - float(r['percent_of_seniors_who_date']) for r in tsv('health_department_report_2008.tsv')}
     ok('health department report, all seniors who never date, 1990 and 2006, same whole number', [(h[y], round(a[y])) for y in h], [(14.0, 14), (27.0, 27)])
     q = births(); ok('births for every 1,000 girls of 15 to 19, 1991 and 2019', (round(q[1991]), round(q[2019])), (62, 17))
+    # the card with every fourth year, and the sentences about it
+    text = {k: ' '.join(open(f'{ROOT}/{k}', encoding='utf-8').read().split()) for k in ('README.md', 'LIMITS.md', 'ALT__v2.txt')}
+    ok('bars of the card', [(y, round(b[y])) for y in FOURTH], [(1976, 15), (1980, 12), (1984, 14), (1988, 14), (1992, 15), (1996, 18), (2000, 21), (2004, 27), (2008, 28), (2012, 34), (2016, 45), (2020, 51), (2024, 54)])
+    for y in FOURTH: ok(f'ALT__v2 has the bar of {y}', f'{y}: {b[y]:.0f}%' in text['ALT__v2.txt'], True)
+    ok('years on the card and years counted', (len(FOURTH), len(b)), (13, 49)); z = max(b, key=b.get); ok('the highest year is not among the bars', (z, z in FOURTH), (2021, False))
+    k = {y: n_ for y, n_ in nyu(NEVER, col='students').items()}; e2 = nyu(NEVER, col='standard_error'); ok('boys asked and margin, 2020', (round(k[2020]), round(1.96 * e2[2020], 1)), (1637, 3.4))
+    ok('README and LIMITS say so', all(s in text['README.md'] for s in ('1 in 7', '14.8%', '54.2%', '57.8% in 2021')) and all(s in text['LIMITS.md'] for s in ('13 of the 49 years', '57.8%', '1,637 boys')), True)
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' in sys.argv: sys.exit(check())

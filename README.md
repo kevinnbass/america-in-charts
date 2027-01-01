@@ -544,11 +544,11 @@ In 1972, 34 percent of American men went to religious services every week or nea
 
 Folder: [figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/) · [LIMITS](figures/men_at_church_nearly_every_week_34_percent_in_1972_22_percent_in_2024/LIMITS.md)
 
-#### 1 in 7 twelfth-grade boys never went out with a date. In 2024 it was more than half.
+#### In 1976, 1 in 7 twelfth-grade boys said they never go out on a date. In 2024 it was more than half.
 
 ![Share of 12th-grade boys who never go out with a date, 1976 to 2024: 15% in 1976, 54% in 2024](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/CARD.png)
 
-In 1976, 15 percent of 12th-grade boys never went out with a date, in 2024 it was 54 percent. Every year of the University of Michigan's national school survey, in a count by a professor at New York University, held against three other counts. What speaks against a big reading: girls stopped as much as boys, the word "date" may mean something else to teenagers today, the survey went from paper to tablets from 2019, and fewer teenage mothers are the good side of it.
+In 1976, 15 percent of 12th-grade boys said they never go out with a date, in 2024 it was 54 percent. Every year of the University of Michigan's national school survey, in a count by a professor at New York University, held against three other counts; another card has every fourth year as bars. What speaks against a big reading: girls stopped as much as boys, the word "date" may mean something else to teenagers today, the survey went from paper to tablets from 2019, and fewer teenage mothers are the good side of it.
 
 Folder: [figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/) · [LIMITS](figures/twelfth_grade_boys_who_never_date_15_percent_in_1976_54_percent_in_2024/LIMITS.md)
 
