@@ -2,7 +2,7 @@
 - **The health scores are worked out here.** The UN prints them only for its example, Ecuador. For the other countries they come from the UN's scales and the UN's life expectancies. The same steps give the UN's own index values for both sexes in the 184 countries with every number.
 - **"Ahead" can be by a hair.** In 8 of the 193 countries the two scores differ by less than 0.0005, the United States among them (0.9131 for women, 0.9133 for men). The line lies at a gap of five years: below it men score higher, above it women do. Hong Kong is the exception: both sexes live longer than the top of their scale, and both score 1.000.
 - **The 193 are the ranked entries of the UN's table.** Hong Kong and the State of Palestine are among them.
-- **The report is of 2025, the ages of 2023.** A report for 2026 has come out since. The rule has the same words and the same four numbers in the reports 2021/2022, 2023/2024 and 2025.
+- **The report is of 2025, the ages of 2023.** A report for 2026 has come out since. Its life expectancies are counted beside the others on the page; the health scores are of the report of 2025. The rule has the same words and the same four numbers in the reports 2021/2022, 2023/2024 and 2025.
 - **One part of one index.** In the whole Gender Development Index the United States stands at 1.009, women slightly ahead. The UN's other index, on gender inequality, works differently.
 - **Life expectancy is a model.** It is the age a newborn would reach on average at that year's death rates. War is in the numbers of some countries for 2023.
 - **The gap has causes that this table doesn't name.** Different gaps in different countries show that it isn't one fixed number. They don't show how much of it is biology.
@@ -12,3 +12,9 @@
 - **The graduation table ends with 2021-22.** It was prepared in January 2024. It gives no national rate for foster children for that year.
 - **The 37 States.** 88% and 82% are an estimate by Brookings for 2017-18, not a number of the government. They covered over three quarters of the students of that year.
 - **No motive.** None of the papers says why men or boys were left out, apart from the UN's sentence on biology.
+- **The card with seven bars counts countries, not people.** A small country counts as much as a large one.
+- **"Outlive" is about averages.** The UN's own words for the number: "Number of years a newborn infant could expect to live if prevailing patterns of age-specific mortality rates at the time of birth stay the same throughout the infant's life." It doesn't say that each woman lives longer than each man.
+- **The seven bars name no cause.** They show how large the gap is in each country, not where it comes from.
+- **The 193 on the card aren't a list of the UN's member states.** Hong Kong and the State of Palestine are ranked in the table. North Korea and Monaco stand in it without a rank and aren't in the bars. Women live longer there, too: 75.7 and 71.5 years, 88.5 and 84.4.
+- **The longest gaps move.** In the report of 2026 only Russia is above 10 years.
+- **The bars use the UN's three decimals.** With the one decimal of table 1, nine countries near a border would change bars: Lebanon's 3.990 is printed there as 4.0.

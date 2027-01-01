@@ -1,5 +1,25 @@
 # Men die younger in all 193 countries. The UN's equality formula puts men ahead on health in 97 of them.
 
+**Women outlive men in all 193 countries ranked in the United Nations' table. In 2023 the gap ran from 0.4 years in Togo to 13.3 in Ukraine. In the United States it was 5.0.**
+
+![Bar chart titled Men outlive women in 0 of 193 countries. Life expectancy at birth in 2023: who lives longer, and by how many years. Men live longer: 0 countries. Women live up to 2 years longer: 5 countries (Togo, Nigeria, Niger, Qatar, Bahrain). 2 to 4 years: 46. 4 to 6 years: 88, the United States among them. 6 to 8 years: 38. 8 to 10 years: 13. More than 10 years: 3 (Russia, Ukraine, Palestine). All 193 countries ranked in the UN's table, Hong Kong and the State of Palestine among them. The 2026 report has women ahead in all 193, too. Source: UN Development Programme, Human Development Report 2025, table 4.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [all 193 countries, smallest gap first](tables/3_who_lives_longer_193_countries_2023.tsv) · [what this page does not show](LIMITS.md)
+
+| Life expectancy at birth | Countries, 2023 (report of 2025) | Countries, 2025 (report of 2026) |
+|---|---|---|
+| Men live longer | 0 | 0 |
+| Women live less than 2 years longer | 5 | 5 |
+| Women, 2 to 4 years | 46 | 47 |
+| Women, 4 to 6 years | 88 | 84 |
+| Women, 6 to 8 years | 38 | 44 |
+| Women, 8 to 10 years | 13 | 12 |
+| Women, more than 10 years | 3 | 1 |
+| **All** | **193** | **193** |
+
+The same counts as a file: [tables/4_countries_by_gap.tsv](tables/4_countries_by_gap.tsv). Source: UN Development Programme, Human Development Reports [2025](https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_GDI_Table.xlsx) and [2026](https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_GDI_Table.xlsx), table 4, both opened January 1, 2027.
+
+## What the UN's equality formula makes of it
 **American men died 5.0 years younger than American women in 2023. Put through the United Nations' formula for equality between the sexes, the health score is 0.913 for women and 0.913 for men. Two American yardsticks had a blind spot of their own: until 2013 the F.B.I.'s national count of rape left out every man and boy, and the list of groups for which the national school law orders graduation rates doesn't have boys or girls on it.**
 
 ![American women live 81.8 years and American men 76.9; the UN formula gives both a health score of 0.913. The reason, marked: the average five-year biological advantage that women have over men](CARD.png)
@@ -65,7 +85,7 @@ Each of the three numbers is used to say who is doing badly. In the first, a man
 
 ## Sources
 - **The UN's rule:** https://hdr.undp.org/sites/default/files/2025_HDR/hdr2025_technical_notes.pdf (technical note 3, p. 8)
-- **The UN's numbers:** https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_GDI_Table.xlsx
+- **The UN's numbers:** https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_GDI_Table.xlsx and, for the report of 2026, https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_GDI_Table.xlsx
 - **The rape count:** https://bjs.ojp.gov/content/pub/pdf/ntcm_2014.pdf (p. 2) and https://www.everycrsreport.com/reports/R45410.html
 - **The school law:** https://www.law.cornell.edu/uscode/text/20/6311
 - **The graduation table:** https://nces.ed.gov/programs/digest/d23/tables/dt23_219.46.asp
@@ -74,4 +94,4 @@ Each of the three numbers is used to say who is doing badly. In the first, a man
 Every address, day and checksum: `sources.tsv`. The passages word for word: `sources/passages.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand, for the United States: women (81.849 - 22.5) / 65, men (76.864 - 17.5) / 65.
+`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws CARD.png and CARD_2.png, and `python3 -IB build/card_v2/draw.py OUT.png` draws the first card on this page, CARD__v2.png, from the tables (both need Pillow). By hand, for the United States: women (81.849 - 22.5) / 65, men (76.864 - 17.5) / 65.
