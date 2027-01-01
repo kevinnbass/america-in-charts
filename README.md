@@ -618,6 +618,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### 3% of Houston was born abroad in 1970. Now it's 30%.
+
+![Share of Houston's people born abroad, 1920 to 2025: 9% in 1920, 3% in 1970, 30% in 2025, with President Johnson's words of 1965](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/CARD.png)
+
+In 1970, 3 percent of the people in Houston were born abroad, in 2025 it is 30 percent, 718,529 people. Every census since 1920, the 50 biggest cities of 1970 then and now (48 of them rose), Texas and the country, President Johnson's words at the signing of the immigration law of 1965, and what speaks against a big reading: most of the rise came before 2000, and no source here measures how much of it the law brought.
+
+Folder: [figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/) · [LIMITS](figures/three_percent_of_houston_was_born_abroad_in_1970_now_30_percent/LIMITS.md)
+
 #### 135 of 217 new laws have no recorded vote in either chamber
 
 ![217 squares, one a law of 2025 and 2026: 135 red ones had no recorded vote in either chamber, 38 had one in one chamber, 44 in both. Below, the Congressional Record of December 16, 2026: The question was taken; and (two-thirds being in the affirmative) the rules were suspended and the bill was passed.](figures/135_of_217_new_laws_have_no_recorded_vote_in_either_chamber/CARD.png)
