@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### America lost its big families
+
+![Share of women aged 40 to 44 with four or more children, 1976 to 2024: 36% in 1976, 13% in 2024](figures/women_with_four_or_more_children_36_percent_in_1976_13_percent_in_2024/CARD.png)
+
+In 1976, 36 percent of American women aged 40 to 44 had had four or more children, in 2024 it was 13 percent. Every survey between, the women of the Great Depression beside them (20 percent), and what Americans call the ideal family since 1967. What speaks against a big reading: the fall was over by 1990 and the share has been flat since, 1976 is near a peak, people's ideal shrank before the families did, and nothing here measures a cause.
+
+Folder: [figures/women_with_four_or_more_children_36_percent_in_1976_13_percent_in_2024/](figures/women_with_four_or_more_children_36_percent_in_1976_13_percent_in_2024/) · [LIMITS](figures/women_with_four_or_more_children_36_percent_in_1976_13_percent_in_2024/LIMITS.md)
+
 #### Abortion: 73 million a year. All deaths from every cause: 61 million
 
 ![Abortion at 73 million a year beside the ten largest causes of death and all deaths, 61 million](figures/abortion_73_million_a_year_all_deaths_61_million/CARD.png)
@@ -127,6 +135,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### 1 in 15 young men had no driver's license. Now it's 1 in 5.
+
+![Share of men aged 20 to 24 without a driver's license, 1963 to 2024: 7% in 1980, 22% in 2024](figures/one_in_five_young_men_has_no_drivers_license/CARD.png)
+
+In 1980, 1 in 15 American men aged 20 to 24 had no driver's license, in 2024 it was 1 in 5. Every year from 1963, women beside men, and the government's travel survey as a second source. What speaks against a big reading: more young women than young men have no license today, the worst year was 2014, the license files and the travel survey agree at both ends and not in between, the share of 2024 is 19 to 22 percent by the population count used, and nothing here measures a cause.
+
+Folder: [figures/one_in_five_young_men_has_no_drivers_license/](figures/one_in_five_young_men_has_no_drivers_license/) · [LIMITS](figures/one_in_five_young_men_has_no_drivers_license/LIMITS.md)
 
 #### Half of teenage boys had a job. Now it's 3 in 10.
 
@@ -657,6 +673,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### In 1970, 1 in 178 people in North Carolina was born abroad. In 2025 it was 1 in 10.
+
+![Share of North Carolina's people born abroad, 1850 to 2025: under 1% in every census to 1970, then 5% in 2000 and 10% in 2025](figures/one_in_178_people_in_north_carolina_was_born_abroad_in_1970_now_one_in_ten/CARD.png)
+
+From 1850 to 1970 no census found even 1 in 100 people in North Carolina born abroad, the only state where that is true. In 2025 it was 1 in 10, 1.1 million people. Every census and yearly survey, and the share of all 50 states. What speaks against a big reading: the state started from the bottom, twelve states rose by more points, it is still under the national 14.7 percent, 44 percent of the 1.1 million are citizens now, and no table here says why the share rose.
+
+Folder: [figures/one_in_178_people_in_north_carolina_was_born_abroad_in_1970_now_one_in_ten/](figures/one_in_178_people_in_north_carolina_was_born_abroad_in_1970_now_one_in_ten/) · [LIMITS](figures/one_in_178_people_in_north_carolina_was_born_abroad_in_1970_now_one_in_ten/LIMITS.md)
 
 #### Births beat deaths by 2.7 million in 1957. Now it's 536,000.
 

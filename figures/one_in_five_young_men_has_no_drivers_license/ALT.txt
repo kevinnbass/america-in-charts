@@ -1,0 +1,2 @@
+CARD.png: Line chart of the share of American men aged 20 to 24 without a driver's license, 1963 to 2024. It stays between 4 and 9 percent until 1983, is 7 percent in 1980, climbs to 25 percent in 2014 and is 22 percent in 2024. Source: Federal Highway Administration and U.S. Census Bureau.
+CARD_2.png: Bar chart of the share of men aged 20 to 24 who are not drivers in eight national travel surveys: 7 percent in 1983, 10 in 1990, 10 in 1995, 12 in 2001, 14 in 2009, 18 in 2017, 18 in 2022 and 21 in 2025. Source: National Household Travel Survey.
