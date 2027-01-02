@@ -1,0 +1,16 @@
+# Limits
+- **Margins** are 90 percent margins. Census files: the Bureau's replicate weights. General Social Survey: its strata and sampling units.
+- **First marriages and divorce** rest on what 7,021 men living in 2025 told the Census Bureau. Men who had died aren't in it. Separated men aren't counted as divorced. The answers are about the first marriage only.
+- **"The lowest since 1969"** is the publisher's sentence. It counts women who divorced in the past 12 months for every 1,000 married women. The years before 2008 come from another source than the years after.
+- **Who wanted the divorce** is what one partner said in the survey. It isn't who filed the papers.
+- **Life after 65** comes from the paper's abstract. The comparison is with all unmarried men: never married, divorced and widowed. The abstract calls selection "a large contributor", and the gap was smaller after limits in daily life were counted. Among unmarried men, the never-married had the fewest years.
+- **Pay and who marries** comes from the paper's abstract.
+- **Pay in 2025** is earnings from jobs and self-employment before tax. Men with no pay count as zero. Of husbands aged 45 to 54, 83% worked full time all year, of never-married men 58%.
+- **Very happy** is one answer of three, next to "pretty happy" and "not too happy". In 2024 the margins were 5.6 points for husbands and 4.7 for never-married men. Since 2021 many people answer online, which can change the answers, so years before and after aren't held against each other.
+- **No sex in a year**: margins 1.1 points for husbands and 4.3 for never-married men. Divorced men: 17%. People also say what they'd like to be true.
+- **Every man who ever married**: 1,649 rows of the survey, two of them without a marital status. Without the two the middle is $236,050 instead of $235,780.
+- **Net worth** is the man's own share of what he or the couple owns, less debts. A second survey, by the Federal Reserve, gives $533,000 for half of a couple's net worth, $106,000 for divorced and $18,000 for never-married men, but it has only 28 never-married men of that age. These numbers don't say how rich the same man would be unmarried.
+- **The law** differs by state. North Carolina's judge can leave the equal split if it isn't fair. What a spouse is given or inherits also stays separate. A house bought during the marriage is presumed to be shared.
+- **Children**: a child whose parents share the time is put in one home only. The 75% covers children of divorced parents alone; for all children with one parent at home it's [81%](../when_parents_live_apart_4_of_5_children_live_with_their_mother).
+- **Shared custody**: 34% is for divorces of 2010 to 2014, 13% for those before 1985. It is what a court or judge gave, by the parents' own account. The paper doesn't show how the children's time was then spent.
+- **His job** is a link, not a proof of cause. The percentages are a model's estimate for an otherwise typical couple. In couples married before 1975 his job made little difference (1.0% and 1.1%). The couple's income wasn't linked to divorce in either group.

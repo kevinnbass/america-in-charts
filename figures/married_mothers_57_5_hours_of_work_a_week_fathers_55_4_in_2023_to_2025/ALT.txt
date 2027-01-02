@@ -1,0 +1,2 @@
+CARD.png: Two stacked bars titled "Count all the work, and the chore gap nearly closes". Hours of work a week of married parents with children under 18 at home, averages from 2023 to 2025. Mothers: paid job 24.0, housework 18.6, children 14.9, together 57.5 hours. Fathers: paid job 35.7, housework 11.1, children 8.6, together 55.4 hours.
+CARD_2.png: Bar chart titled "Dads spend three times as long on child care as in 1965". Hours a week of married parents: fathers 2.6 in 1965 and 8.6 from 2023 to 2025, mothers 10.6 in 1965 and 14.9 from 2023 to 2025.

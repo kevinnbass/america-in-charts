@@ -1,0 +1,15 @@
+# Limits
+- **What counts.** Paid job: work and everything that goes with it, and looking for a job (group 05 of the survey). Housework: cooking, cleaning, laundry, repairs, lawn and garden, pets, the car, bills and household paperwork (group 02). Child care: care, play, school and health of children at home and the trips for it (0301 to 0303 and 180381). These are the groups that Pew used in 2013. Groceries and the way to work are left out of the 57.5 and 55.4 and are in the table apart.
+- **The same definition on older years** gives fathers 1.3 hours more than mothers from 2003 to 2011. Pew printed 1.4.
+- **One diary is one day of one person.** The weekly hours are averages of all days times seven. Partners weren't asked together.
+- **Main activity only.** Cooking with a child beside you counts as cooking. The hours with a child under 13 in one's care during other things are a count of their own, here for 2024.
+- **Margins** come from the spread of the diaries and their weights, not from the Bureau's replicate weights, and may be a little too small.
+- **2025** has fewer diaries, because the survey stopped from October 1 to November 12, 2025, during the government shutdown.
+- **The public copies.** The 2024 file gives the numbers that the Bureau printed for 2024: 5.48 hours of leisure a day for men and 4.67 for women, television 2.82 and 2.39. The two copies give the same number of married parents for 2024, 686 fathers and 683 mothers.
+- **1965.** The diaries of 1965 came from a few hundred parents. Pew took child care from Bianchi, Robinson and Milkie (2006), parents aged 18 to 64. The 35.7 hours of housework are for married mothers aged 25 to 64, 312 of them. The surveys of 1965 and of 2003 and later differ in size and in some details.
+- **Both full time.** The 4.4 hours are for parents who live with a partner, both working 35 hours or more, groceries counted. This page's own count for married parents with a full-time job and a working partner gives 4.7, give or take 2.7.
+- **The 2.1 times** in the report of the Gender Equity Policy Institute is for all mothers and fathers in 2022, single ones too. Its household work is cleaning, laundry, cooking and groceries.
+- **Planning.** The 71% and 45% are what 3,000 parents said about themselves. Each was asked alone, so the two add up to more than 100. Parents tend to overstate their part, fathers more than mothers, the release says. Single parents are among them.
+- **Fair share.** 255 husbands and 211 wives, asked in 2022. The margin is about 6 points for husbands and 11 for wives. With 90 more people from an added sample it is 52% of wives and 29% of husbands again.
+- **Divorce.** The study also has hints that couples in which the husband does some of the housework may last longer than couples in which he does none. It didn't establish it. In marriages begun before 1975 a larger share done by the wife went with fewer divorces.
+- **No cause.** Nothing here says why parents share the work as they do.

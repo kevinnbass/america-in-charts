@@ -1,0 +1,12 @@
+saved_as	address	opened	sha256	what
+diaries.bin	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/diaries/0c2dc37f1abf4858.bin	2027-01-02	0c2dc37f1abf48589a083e14b61225d4921ced3ad1e95635818273fd4847744e	all 258,954 diaries of the American Time Use Survey 2003 to 2025, public copy
+data.js	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/data.js	2027-01-02	c428cb0f5d558f06a2b739ba4b2afca0a76ed2f6736acd875a690289845592b4	names of columns and activities of that copy
+PROVENANCE.json	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/data/PROVENANCE.json	2027-01-02	27173f1b80995a7ed9c2f391fbfb43af8f10b5e4ddc373673ae6d928203780d1	which Bureau files the copy was made from
+atussum_2024.dat	https://huggingface.co/datasets/Yiyang-Ian-Li/LongDA/resolve/main/ATUS/data/atussum_2024.dat	2027-01-02	c18d70eb91ed95d4f6afebfc3c2d4c7b18302eac1ff0e5aab0436bd5979fa26a	American Time Use Survey 2024, activity summary file, public copy
+2022_stata.zip	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2022_stata.zip	2027-01-02	ba0bc3255ce59d5351b8e5382c81d9d29ad6275d61cf24f6f027b69ef2e97fd0	General Social Survey 2022, question SHAREHHW
+pew2013.pdf	https://www.pewresearch.org/wp-content/uploads/sites/3/2013/03/FINAL_modern_parenthood_03-2013.pdf	2027-01-02	28827c8e4a45291b022e25064e5b5f563621dc00bc749add0984eee2cc0d409a	pages 34, 36, 39 and 42, definitions in appendix 3
+aibm.html	https://aibm.org/research/data-spotlight-gender-gaps-in-unpaid-and-paid-work/	2027-01-02	b5560975c905b0df153b8c5dff6255978b73e46bf223ebeb704a293eff19f87c	both parents full time, 4.4 hours
+gepi.pdf	https://thegepi.org/GEPI-Free-Time-Gender-Gap-Report.pdf	2027-01-02	97e61dcba91f9462350f66096cf359420c28c93aba979c8a76b411623041dc9e	2.1 times on page 3, what counts on page 10
+bianchi2012.pdf	https://melissamilkie.com/wp-content/uploads/2016/01/2012-housework-who-did-does-or-will-do-it-and-how-much-does-it-matter.pdf	2027-01-02	5304f747eb12c8d9b516bce37a01b02ceccfafcb5dde55e6befa7fc306056e10	table 1, housework of married mothers in 1965
+bath.html	https://www.bath.ac.uk/announcements/mothers-bear-the-brunt-of-the-mental-load-managing-7-in-10-household-tasks/	2027-01-02	3e05b84678bb52873ffec63c8902b2b4c90d08dcbbec2ff6e47e36a7d9a3e859	planning, 71% and 45%
+killewald2016.pdf	https://www.asanet.org/wp-content/uploads/attach/journals/aug16asrfeature.pdf	2027-01-02	04905cdbecb084196e4a9fb570b7006c093e9efed72c81b71abfae3221ce528c	page 708, share of housework and divorce

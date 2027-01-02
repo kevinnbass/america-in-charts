@@ -1,0 +1,70 @@
+what	who	survey	estimate	margin_90	answers
+very happy	married	2024	34.0	5.6	296
+not too happy	married	2024	12.9	3.8	296
+sex at least once a week	married	2024	43.9	7.3	179
+no sex in the last year	married	2024	3.0	3.0	179
+very happy	never married	2024	14.2	4.7	301
+not too happy	never married	2024	31.4	5.8	301
+sex at least once a week	never married	2024	42.4	8.1	180
+no sex in the last year	never married	2024	22.5	5.9	180
+very happy	divorced	2024	21.0	13.3	68
+not too happy	divorced	2024	22.6	9.6	68
+sex at least once a week	divorced	2024	58.0	16.7	31
+no sex in the last year	divorced	2024	20.6	11.8	31
+very happy	married	2022+2024	34.5	3.9	660
+not too happy	married	2022+2024	14.3	3.4	660
+sex at least once a week	married	2022+2024	50.0	7.1	322
+no sex in the last year	married	2022+2024	2.2	1.7	322
+very happy	never married	2022+2024	14.0	3.3	598
+not too happy	never married	2022+2024	28.8	4.2	598
+sex at least once a week	never married	2022+2024	42.7	6.1	329
+no sex in the last year	never married	2022+2024	23.0	5.1	329
+very happy	divorced	2022+2024	13.0	6.8	156
+not too happy	divorced	2022+2024	23.3	6.9	156
+sex at least once a week	divorced	2022+2024	63.0	12.2	65
+no sex in the last year	divorced	2022+2024	18.6	9.1	65
+very happy	married	2021+2022+2024	31.8	3.0	1042
+not too happy	married	2021+2022+2024	14.1	2.5	1042
+sex at least once a week	married	2021+2022+2024	53.1	4.9	547
+no sex in the last year	married	2021+2022+2024	1.8	1.1	547
+very happy	never married	2021+2022+2024	12.7	2.5	866
+not too happy	never married	2021+2022+2024	33.6	3.5	866
+sex at least once a week	never married	2021+2022+2024	39.8	5.1	475
+no sex in the last year	never married	2021+2022+2024	23.5	4.3	475
+very happy	divorced	2021+2022+2024	12.6	4.9	243
+not too happy	divorced	2021+2022+2024	28.4	6.4	243
+sex at least once a week	divorced	2021+2022+2024	54.8	9.6	115
+no sex in the last year	divorced	2021+2022+2024	17.3	6.6	115
+first marriage ended in divorce	men first married 1970 to 1974	2025	42.3	3.3	739
+first marriage ended in divorce	men first married 1975 to 1979	2025	45.9	3.5	752
+first marriage ended in divorce	men first married 1980 to 1984	2025	47.1	3.2	794
+first marriage ended in divorce	men first married 1985 to 1989	2025	48.6	3.7	714
+first marriage ended in divorce	men first married 1990 to 1994	2025	48.1	3.6	662
+first marriage ended in divorce	men first married 1995 to 1999	2025	40.3	3.4	688
+first marriage ended in divorce	men first married 2000 to 2004	2025	37.0	3.7	671
+first marriage ended in divorce	men first married 2005 to 2009	2025	24.0	3.1	651
+first marriage ended in divorce	men first married 2010 to 2014	2025	17.7	2.9	649
+first marriage ended in divorce	men first married 2015 to 2019	2025	9.3	1.9	701
+middle net worth, his own share, dollars	men 55 to 64, husband	2025	312305	71711	1215
+middle net worth, his own share, dollars	men 55 to 64, never married	2025	40100	31737	287
+middle net worth, his own share, dollars	men 55 to 64, divorced	2025	57840	34011	328
+divorced less never married, dollars	men 55 to 64	2025	17740	46885	
+middle pay in 2025, men without pay included, dollars	men 25 to 34, husband	2026	68000	3661	2936
+middle pay in 2025, men without pay included, dollars	men 25 to 34, never married	2026	45000	1363	4568
+middle pay in 2025, men without pay included, dollars	men 25 to 34, divorced	2026	47000	4305	185
+middle pay in 2025, men without pay included, dollars	men 35 to 44, husband	2026	85000	1369	5793
+middle pay in 2025, men without pay included, dollars	men 35 to 44, never married	2026	47000	4753	2301
+middle pay in 2025, men without pay included, dollars	men 35 to 44, divorced	2026	58000	4645	550
+middle pay in 2025, men without pay included, dollars	men 45 to 54, husband	2026	80000	3267	5547
+middle pay in 2025, men without pay included, dollars	men 45 to 54, never married	2026	39800	4501	1173
+middle pay in 2025, men without pay included, dollars	men 45 to 54, divorced	2026	54000	3008	866
+middle pay in 2025, men without pay included, dollars	men 55 to 64, husband	2026	61000	3411	4968
+middle pay in 2025, men without pay included, dollars	men 55 to 64, never married	2026	25000	3584	1000
+middle pay in 2025, men without pay included, dollars	men 55 to 64, divorced	2026	45000	6848	1069
+children with one parent at home who live with the mother	parent is divorced	2026	75.4	2.2	2387
+children with one parent at home who live with the mother	parent is separated	2026	84.0	3.5	815
+children with one parent at home who live with the mother	parent is never married	2026	84.3	1.6	3627
+children with one parent at home who live with the mother	parent is widowed	2026	84.9	4.8	299
+second count: middle net worth, Survey of Consumer Finances, dollars	men 55 to 64, husband, half of the couple	2025	533150		531
+second count: middle net worth, Survey of Consumer Finances, dollars	men 55 to 64, never married	2025	18400		28
+second count: middle net worth, Survey of Consumer Finances, dollars	men 55 to 64, divorced	2025	105820		45

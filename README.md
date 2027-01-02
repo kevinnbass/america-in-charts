@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### All the work of married parents: mothers 57.5 hours a week, fathers 55.4 (2023 to 2025)
+
+![Hours of work a week of married parents, 2023 to 2025: mothers 24.0 paid, 18.6 housework, 14.9 children, 57.5 in all; fathers 35.7, 11.1, 8.6 and 55.4](figures/married_mothers_57_5_hours_of_work_a_week_fathers_55_4_in_2023_to_2025/CARD.png)
+
+From 2023 to 2025 America's married mothers worked 57.5 hours a week and married fathers 55.4, with the paid job, the housework and the care of children added up, while in housework and child care alone it was 33.5 hours against 19.7; every year since 2003, the sink, the lawn, free time, who calls it fair, and child care since 1965. What speaks against a big reading: fathers had 4.5 hours more free time a week, mothers did over four hours more when both parents worked full time, and being on call and planning aren't in the diary's hours.
+
+Folder: [figures/married_mothers_57_5_hours_of_work_a_week_fathers_55_4_in_2023_to_2025/](figures/married_mothers_57_5_hours_of_work_a_week_fathers_55_4_in_2023_to_2025/) · [LIMITS](figures/married_mothers_57_5_hours_of_work_a_week_fathers_55_4_in_2023_to_2025/LIMITS.md)
+
+#### Is marriage good for a man? Question by question: 34% of husbands very happy, 14% of men who never married
+
+![Table: husbands and never-married men. Very happy 34% and 14%. Pay $80,000 and $40,000. Net worth near 60 $312,000 and $40,000. Years left at 65, 18.6 and 16.4. A year without sex 2% and 23%](figures/marriage_question_by_question_husbands_very_happy_34_percent_never_married_men_14_in_2024/CARD.png)
+
+In 2024, 34% of American husbands aged 25 to 54 said they were very happy against 14% of men who never married, at 55 to 64 the husband in the middle had $312,000 to his own name against $40,000, and of the men who first married from 2000 to 2004, 37% had seen that marriage end in divorce by 2025. What speaks against a big reading: men who marry differ from men who don't, which explains much of the gap in years of life and most of the gap in pay, and 75% of the children who live with one divorced parent live with their mother.
+
+Folder: [figures/marriage_question_by_question_husbands_very_happy_34_percent_never_married_men_14_in_2024/](figures/marriage_question_by_question_husbands_very_happy_34_percent_never_married_men_14_in_2024/) · [LIMITS](figures/marriage_question_by_question_husbands_very_happy_34_percent_never_married_men_14_in_2024/LIMITS.md)
+
 #### Amish men averaged 18,425 steps a day, American adults 5,117
 
 ![Steps a day by pedometer: Amish men 18,425, Amish women 14,196, American adults 5,117](figures/amish_men_18425_steps_a_day_american_adults_5117/CARD.png)
@@ -2736,6 +2752,14 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### "Demagogy" in January, a national inquiry in June
+
+![Two sentences of The New York Times under each other: Opinion, January 6, 2025, Dishonest Demagogy; and June 14, 2025, The prime minister has reversed his position on the need for a national investigation into the abuse scandal, after criticism by Elon Musk](figures/musk_asked_for_a_national_inquiry_january_2025_britain_agreed_june_2025/CARD.png)
+
+On January 3, 2025, Elon Musk wrote "National inquiry now!" about Britain's grooming gangs, on January 6 a New York Times columnist called his campaign "Dishonest Demagogy", and on June 14, 2025, the newspaper reported that the prime minister "has reversed his position on the need for a national investigation into the abuse scandal, after criticism by Elon Musk"; the government's audit of the same month tells of 265 allegations about the police in one town, after which no officer lost their job. What speaks against a big reading: the column calls the crimes real and takes no side on an inquiry, the government says that it followed Louise Casey's audit, others had asked for an inquiry too, and the watchdog upheld 43 of the 164 allegations that it decided on.
+
+Folder: [figures/musk_asked_for_a_national_inquiry_january_2025_britain_agreed_june_2025/](figures/musk_asked_for_a_national_inquiry_january_2025_britain_agreed_june_2025/) · [LIMITS](figures/musk_asked_for_a_national_inquiry_january_2025_britain_agreed_june_2025/LIMITS.md)
 
 #### Four finalists at The New York Times, and no white man among them, the government's complaint says
 
