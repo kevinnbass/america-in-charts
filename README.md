@@ -754,6 +754,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Not one Republican voted to raise the tax on Social Security in 1993
+
+![Yes votes on the budget law of August 1993: House 217 Democrats and 0 Republicans, Senate 50 Democrats and 0 Republicans](figures/no_republican_voted_for_the_1993_law_that_taxed_more_of_social_security/CARD.png)
+
+In August 1993 Congress made up to 85 percent of a Social Security check taxable for people above an income line, up from 50 percent. 217 Democrats in the House and 50 in the Senate voted yes, no Republican did, and Vice President Al Gore broke the tie. What speaks against a big reading: the vote was on the whole budget law, 47 Democrats voted no, and the first 50 percent came with the amendments of 1983.
+
+Folder: [figures/no_republican_voted_for_the_1993_law_that_taxed_more_of_social_security/](figures/no_republican_voted_for_the_1993_law_that_taxed_more_of_social_security/) · [LIMITS](figures/no_republican_voted_for_the_1993_law_that_taxed_more_of_social_security/LIMITS.md)
+
 #### Four shops made 58% of Lotto Texas sales in April 2023
 
 ![Lotto Texas sales by month in 2023: 13 to 27 million dollars in every month but April, when it was $55.0 million, $32.0 million of it from four shops](figures/four_shops_58_percent_of_lotto_texas_sales_in_april_2023/CARD.png)
