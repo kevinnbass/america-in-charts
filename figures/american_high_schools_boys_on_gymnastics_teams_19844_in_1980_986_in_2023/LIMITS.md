@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **No cause.** The survey counts teams and places. It doesn't say why schools dropped boys' gymnastics. People argue about cost, insurance, private clubs and the law on equal sport of 1972; nothing here settles it.
+- **"Traded" is a verdict on two totals.** It doesn't mean that a school swapped one team for the other or that gymnasts became gamers. Most of the fall, from 19,844 to 3,887, came between 1980 and 1990.
+- **Places, not persons.** A student in two sports counts twice.
+- **Why it starts in 1979.** The Federation's note to its survey of 1978-79 says that older counts took in some Canadian schools and some American junior high schools, and that no true comparison with them can be made.
+- **1980 is the highest year of the series.** In 1978-79 it was 19,706, in 1980-81 it was 13,293.
+- **States report for themselves.** Some counts are estimates, some repeat an older number, and some list boys without a number of schools. New York, which had 5,980 boys in 1979-80, listed 24 in 2022-23 and no number of schools. A State that leaves teams out makes the national count too low, so the true number for 2023 may be somewhat higher than 986.
+- **Illinois is not in the count after 2022-23.** From 986 the count fell to 104. Most of that step is Illinois leaving the list, not boys leaving the sport. Some schools there did drop their teams.
+- **Louisiana went from 24 boys in 2024-25 to 210 in 2025-26.** The survey doesn't explain the jump.
+- **Two counts of Illinois in 2023.** The association says that 40 teams entered its championship. The national survey lists 45 schools and 800 boys.
+- **Video game teams fell in the last year,** from 25,651 boys to 23,276. Girls play on them, too: 3,921 in 2022-23.
+- **The same rule ended debate.** The Illinois board ended both championships on the same day, so the rule wasn't made for boys alone. Girls' gymnastics kept its championship there; 65 schools had a girls' team in 2022-23, about 8 percent.
+- **Old surveys are scans.** The numbers for 1978-79 to 2007-08 were read from the page pictures. From 1993-94 on, boys and girls add up to the printed total in every year. For 1979-80 the 36 States add up to the national count.

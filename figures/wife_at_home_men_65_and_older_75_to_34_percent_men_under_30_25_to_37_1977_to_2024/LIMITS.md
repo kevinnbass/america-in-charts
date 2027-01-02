@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Small groups.** 356 young and 267 older men answered in 1994 and 1996, 314 and 504 in 2022 and 2024. The standard errors are 1.7, 2.1, 3.7 and 3.1 points, counted from the survey's strata and clusters.
+- **37 and 34 are a tie.** The difference is 2.9 points with a standard error of 5.1. The numbers don't say that young men agree more often than old men.
+- **Single surveys jump.** Men under 30: 30% in 1996, 42% in 2008, 12% in 2016, 26% in 2018, 25% in 2021, 35% in 2022, 39% in 2024. That is why surveys are put together.
+- **Other groupings.** With 2021 added, 2021 to 2024 gives 33% of the young men, 34% of the older men and 22% of the young women. 1993 to 1996 gives 25% of the young men and 74% of the older men. The gap between young and old men closes either way.
+- **No steady rise.** The young men stood at 51% in 1977, 25% in 1994 and 1996, 37% in 2010 and 2012, 22% in 2014 and 2016, and 37% in 2022 and 2024. The next survey can move them again.
+- **Not the same people.** Every survey asks new people. Most of the older men of the 1990s are not among the older men of 2022 and 2024.
+- **The way of asking changed.** Until 2018 most interviews were in person. In 2021 most people answered online, and since 2022 online, in person or by phone. In 2022 and 2024 together, 33% of the young men online and 37% in person agreed; of the older men it was 29% and 40%.
+- **The introduction changed a little.** The questionnaires of 2022 and 2024 name "neither agree nor disagree" in the introduction to this statement. It is not among the printed answers, which are the same four as in 1977.
+- **Who is counted.** Adults in households who gave one of the four answers. "Don't know" and no answer are left out.
+- **Weights.** The survey's weight WTSSPS, in every year. With the weight WTSSNRPS the numbers of 2022 and 2024 are 36.5% and 34.5%. Counted without weights they are 33% and 35%.
+- **What agreeing means.** The statement is about what is better "for everyone involved". It doesn't ask what somebody wants at home, and it doesn't ask about a law.
+- **Why** the answers changed is not measured here.

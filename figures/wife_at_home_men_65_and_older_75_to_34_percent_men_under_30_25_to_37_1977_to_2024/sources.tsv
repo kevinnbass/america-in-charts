@@ -1,0 +1,7 @@
+file_here	address	opened	sha256_of_the_official_file	what
+gss_answers_1977_2024.tsv	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2027-01-02	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	NORC, General Social Survey 1972-2024, release 3a, July 2026: year, sex, age, FEFAM, WTSSPS, VSTRAT, VPSU; all men, and women under 30 or 65 and older
+words.tsv	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/GSS2024_Ballot1_English.pdf	2027-01-02	487ddb55ee9b2c0bcfcca64cbf09c7795e128393f357097a96cb2f859c02ff67	GSS 2024, questionnaire, ballot 1, item FEFAM
+words.tsv	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/1977%20GSS%20Quex.pdf	2027-01-02	8c5600b51d505f04f3d611f3470ace0f40e9414ff52d6b6049b92568f513aab6	GSS 1977, questionnaire, statement D before question 28
+none	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/GSS2022_Ballot1_English.pdf	2027-01-02	af66185061860170108ca2a0fcba6c8c8e71cc270f6783ae587ed8815443755d	GSS 2022, questionnaire, ballot 1, item FEFAM: the same words and answers
+none	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/1994%20GSS%20version1.pdf	2027-01-02	44a7512687816dafae4cebc4b3469821b0a8ace13658e451116fdfa3e7715671	GSS 1994, questionnaire, version 1, question 12 D: the same words and answers
+none	https://ofboysandmen.substack.com/p/what-gender-war	2027-01-02	062751585d56b62181d6a0c59ec622d5d663b470c7560787030cad6dfd6a151d	Richard Reeves, What gender war?, May 22, 2026

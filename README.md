@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Australia's baby bonus: 500 births on June 30, 2004, and 1,005 on July 1
+
+![Births a day in Australia from June 3 to July 28, 2004: 500 on June 30, 1,005 on July 1](figures/australia_500_births_on_june_30_2004_and_1005_on_july_1_for_the_baby_bonus/CARD.png)
+
+In 2004 Australia promised 3,000 Australian dollars for every baby born from July 1 on: there were 500 births on June 30 and 1,005 on July 1, the most on any day from 1975 to 2004, and more than 1,000 births were moved. What speaks against a big reading: this shows when babies were born and not how many, a study from 2025 credits the bonus with 6.5 percent more births later on, and births per woman peaked in 2008 and were 1.50 in 2025.
+
+Folder: [figures/australia_500_births_on_june_30_2004_and_1005_on_july_1_for_the_baby_bonus/](figures/australia_500_births_on_june_30_2004_and_1005_on_july_1_for_the_baby_bonus/) · [LIMITS](figures/australia_500_births_on_june_30_2004_and_1005_on_july_1_for_the_baby_bonus/LIMITS.md)
+
 #### America went from 19 million more people than bedrooms to 36 million more bedrooms than people
 
 ![People living in homes and the bedrooms in those homes, 1980 to 2025: 221 and 202 million in 1980, 274 and 274 million in 2000, 333 and 370 million in 2025](figures/america_1980_19_million_more_people_than_bedrooms_2025_36_million_more_bedrooms/CARD.png)
@@ -735,6 +743,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Boys on gymnastics teams at American high schools: 19,844 in 1980, 986 in 2023
+
+![Boys on high school gymnastics teams from 1979 to 2026, 19,844 in 1980 and 986 in 2023, and boys on video game teams, 20,001 in 2023](figures/american_high_schools_boys_on_gymnastics_teams_19844_in_1980_986_in_2023/CARD.png)
+
+American high schools had 19,844 boys on gymnastics teams in 1979-80 and 986 in 2022-23, when they had 20,001 boys on video game teams, and that June Illinois, home of 800 of the 986, ended its state championship in boys' gymnastics. What speaks against a big reading: the count doesn't say why, private clubs are not in it, girls' gymnastics fell by three quarters as well, most of the fall came in the 1980s, and after 2023 the count leaves Illinois out though teams there kept competing.
+
+Folder: [figures/american_high_schools_boys_on_gymnastics_teams_19844_in_1980_986_in_2023/](figures/american_high_schools_boys_on_gymnastics_teams_19844_in_1980_986_in_2023/) · [LIMITS](figures/american_high_schools_boys_on_gymnastics_teams_19844_in_1980_986_in_2023/LIMITS.md)
+
+#### On wives at home, young men answered like old men by 2024
+
+![Two lines, 1977 to 2024: men 65 and older fall from 91% to 34%, men under 30 go from 51% down to 25% and up to 37%, and the lines meet](figures/wife_at_home_men_65_and_older_75_to_34_percent_men_under_30_25_to_37_1977_to_2024/CARD.png)
+
+In 1994 and 1996, 75% of American men 65 and older and 25% of men under 30 agreed that it's much better if the man works outside the home and the woman takes care of the home and family; in 2022 and 2024 it was 34% and 37%, a tie, while women under 30 stood at 23%. What speaks against a big reading: most young men disagree, only 314 of them answered in 2022 and 2024, and their line jumps, from 37% in 2010 and 2012 to 22% in 2014 and 2016 and back to 37%.
+
+Folder: [figures/wife_at_home_men_65_and_older_75_to_34_percent_men_under_30_25_to_37_1977_to_2024/](figures/wife_at_home_men_65_and_older_75_to_34_percent_men_under_30_25_to_37_1977_to_2024/) · [LIMITS](figures/wife_at_home_men_65_and_older_75_to_34_percent_men_under_30_25_to_37_1977_to_2024/LIMITS.md)
+
+#### Married at 30 to 50: women cashiers 76% in 1980 and 41% in 2024, women lawyers 56% and 65%
+
+![Share of American women aged 30 to 50 who were married: cashiers 76 percent in 1980 and 41 percent in 2024, lawyers 56 percent and 65 percent](figures/married_women_30_to_50_cashiers_76_percent_in_1980_41_percent_in_2024_lawyers_56_and_65/CARD.png)
+
+In 1980, 76 of 100 American women aged 30 to 50 who worked as cashiers were married, and 56 of 100 women lawyers; in 2024 it was 41 of the cashiers and 65 of the lawyers, and women who stopped at high school went from 79 to 50 while women with a college degree went from 74 to 67. What speaks against a big reading: women lawyers were few in 1980, each year counts other women, counting live-in partners the gap of 2024 is 20 points instead of 24, and the census files show no cause.
+
+Folder: [figures/married_women_30_to_50_cashiers_76_percent_in_1980_41_percent_in_2024_lawyers_56_and_65/](figures/married_women_30_to_50_cashiers_76_percent_in_1980_41_percent_in_2024_lawyers_56_and_65/) · [LIMITS](figures/married_women_30_to_50_cashiers_76_percent_in_1980_41_percent_in_2024_lawyers_56_and_65/LIMITS.md)
 
 #### 15,520 women held for a venereal disease by 1921, and 28 of 43 places permanent
 

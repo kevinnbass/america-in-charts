@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **No cause.** The files count who is married. They don't say why, who wanted to marry, or who turned whom down.
+- **Snapshots, not lives.** The cashiers of 2024 are other women than the cashiers of 1980. Nobody was followed.
+- **The job at the time of the count.** A woman who used to be a cashier and has another job or none isn't among the cashiers. A mother at home isn't in either job.
+- **Few women lawyers in 1980.** 1,627 in the 5 percent sample, standing for about 33,000. The separate 1 percent sample has 349, and 54 of 100 of them were married.
+- **Cashiers of every kind** are in the count, not only those in grocery stores.
+- **Judges are with the lawyers,** because the files of 2010, 2019 and 2024 don't separate them.
+- **Married** means now married. Separated women are not counted as married in any year. In 2024, marriages between two women are among them.
+- **Divorced** means divorced and not married again at the time of the count. Women who had divorced and remarried are among the married.
+- **Live-in partners are not married here.** The survey of 2024 records only partners of the person who heads the home, so a few couples are missed.
+- **High school only** was twelve years of school finished in 1980. Since 1990 it is a diploma, and a GED is included in 1990 and in 2024. **College degree** was four years of college or more in 1980 and is a bachelor's degree or more since 1990.
+- **Two kinds of survey.** 1980, 1990 and 2000 are census samples, counted in spring. 2010, 2019 and 2024 are the American Community Survey, asked all year round.
+- **Six years, not every year.** The lines between the dots are drawn straight. The lawyers passed the cashiers somewhere between 1990 and 2000.
+- **The lawyers' number stood still after 2010.** 66, 65 and 65 are the same within chance.
+- **Born elsewhere.** Among women born in the United States alone the gap of 2024 is wider: 34 of 100 cashiers, 65 of 100 lawyers.
+- **Column places for 1980** come from the code book of the Puerto Rico edition of the same sample. The marital codes fit the five codes of the 1990 dictionary.
+- **It ends with 2024,** the newest person file on the Bureau's server on January 2, 2027.

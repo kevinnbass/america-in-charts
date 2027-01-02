@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Moved, not extra.** The bonus was announced on May 11, 2004. Babies born around July 1 had been conceived long before.
+- **Most bars are read off a chart.** The study prints the births of June 30, July 1 and July 2, and the totals of two weeks. The other days come from the picture of its figure 1, panel A. On the three printed days the reading was off by 4 births at most. On the two weekly totals it was 6 and 10 too low.
+- **"The most on any day" means 1975 to 2004.** The study's daily record ends with 2004 for this sentence.
+- **Wednesday and Thursday.** Both are weekdays, so the gap isn't a weekend effect. The low bars are weekends and the public holiday on Monday, June 14.
+- **"More than 1,000" is an estimate.** It is 737 to 1,170, depending on how many days around July 1 are compared. The paper's own summary says "over 1000".
+- **How far a birth was moved isn't counted one by one.** About a quarter of the change lies more than a week away from July 1. The authors say that this could also be parents who tried and missed the date.
+- **The obstetrician is one case** from a television report that the study cites. It isn't a measure of all hospitals.
+- **Australian dollars.** In 2004 one was worth about 75 U.S. cents, so 3,000 was about 2,250 U.S. dollars.
+- **Births per woman** is the number of children a woman would have at the birth rates of one year. It isn't the size of finished families. The World Bank gives 1.98 for 2008, Informed Decisions gives 2.02. Both have 2008 as the high point.
+- **2025 comes from another source** than the years before. Both print 1.481 for 2024. Faster registration in two states lifted the count for 2025 a little.
+- **More babies, fewer per woman.** 299,903 births were registered in 2025 and 245,143 in 2004. The country has more people.
+- **The studies of the later effect disagree.** For the e61 study the numbers come from the institute's release, for Sinclair and others from the abstract.
+- **No cause.** Nothing here shows why births per woman rose until 2008 or fell later. Peter Costello's view of it is his view.
