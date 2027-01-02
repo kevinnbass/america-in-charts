@@ -1,0 +1,14 @@
+what	number	source	address
+listings_downloads_known	450620	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+listings_downloads_partly_known	75000	The study, Georgetown Law Journal, 1995, kept by MIT ("approximately")	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+listings_downloads_unknown	391790	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+posts_groups_without_pornography	827	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+posts_groups_with_pornography	4206	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+newsgroups	32	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+newsgroups_with_pornography	17	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+percent_printed	83.5	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+pictures_named_by_grassley	900000	Congressional Record, Senate, June 26, 1995	https://www.govinfo.gov/content/pkg/CREC-1995-06-26/pdf/CREC-1995-06-26-senate.pdf
+usenet_percent_of_internet_traffic	11.5	The study, Georgetown Law Journal, 1995, kept by MIT	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+percent_of_usenet_messages_in_those_groups	3	The study, Georgetown Law Journal, 1995, kept by MIT ("approximately")	https://groups.csail.mit.edu/mac/classes/6.805/articles/pornscare/rimm-study/mrtext.html
+users_at_trial_1996	40000000	Supreme Court, Reno v. ACLU, June 26, 1997, opinion of the Court ("about")	https://www.law.cornell.edu/supct/html/96-511.ZO.html
+users_2025	6000000000	International Telecommunication Union, November 17, 2025 (estimate)	https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx

@@ -1,0 +1,45 @@
+order	source_key	who	about	exact_words
+1	ecr	State Department	missiles on the list, page 39287	Category IV—Launch Vehicles, Guided Missiles, Ballistic Missiles, Rockets, Torpedoes, Bombs and Mines
+2	ecr	State Department	tanks on the list, page 39288	Category VII—Tanks and Military Vehicles
+3	ecr	State Department	encryption on the list, page 39290	Cryptographic (including key management) systems, equipment, assemblies, modules, integrated circuits, components or software with the capability of maintaining secrecy or confidentiality of information or information systems, except cryptographic equipment and software as follows:
+4	law	law	prison until 2010	substituted “20 years” for “ten years”
+5	law	law	prison since 1985	“ten” for “two”
+6	bern_ask	Bernstein	what he asked for	I would like to publish these items in a widely read international electronic conference known as ``sci.crypt'' for discussion by the worldwide academic community.
+7	bern_ask	Bernstein	size of the code	contain just 15 lines each of C code
+8	bern_answer	State Department	the answer	As such, it is designated as a defense article under U.S. Munitions List Category XIII(b)(1). Licenses issued by this office are required prior to export.
+9	bern_call	State Department official	the public library	it could be considered a violation of the Arms Export Control Act. It would I think depend a lot on their motives for doing it.
+10	bern_court	Judge	code is speech	source code is speech
+11	bern_status	Bernstein	how the case went on	the government added a big exception to the regulations, and the case was sent back to the District Court.
+12	karn	court	the book, March 2, 1994	determined that the book is not subject to the jurisdiction of the Department of State pursuant to the ITAR
+13	karn	State Department in the ruling	the disk	is designated as a defense article
+14	karn	court	the same code	a diskette containing the source code printed in Part Five of Applied Cryptography
+15	karn	court	who won	the Court shall grant the defendant’s Motion for Summary Judgment with respect to the plaintiffs First and Fifth Amendment claims.
+16	shirt	Adam Back	the shirt	illegal to export 3 lines of perl code from the US.
+17	tattoo	Adam Back	the tattoo	has a tattoo of the rsa .sig on his fore arm.
+18	prz	Zimmermann	the investigation	For three years I was the target of a criminal investigation by the US Customs Service
+19	prz	Zimmermann	the bill	I did it because I wanted cryptography to be made available to the American public before it became illegal to use it.
+20	dropped	prosecutors	the end	will not be prosecuted in connection with the posting to USENET in June 1991 of the encryption program Pretty Good Privacy. The investigation is closed.
+21	dropped	prosecutors	no reason	No further comment will be made by the U.S. Attorney's Office on the reasons for declination.
+22	s266	Senate bill 266	section 2201 in the sponsor's summary	obtain the plain text contents of voice, data and other communications when appropriately authorized by law.
+23	clipper	White House	the keys	the two keys will be deposited separately in two "key-escrow" data bases that will be established by the Attorney General.
+24	blaze	Matt Blaze	around the government's access	The traffic will not be subject to LEAF-based wiretap access, however.
+25	blaze	Matt Blaze	how long it took	or 2,490,368 ms, which is about 42 minutes.
+26	freeh	Louis Freeh	the fear	Uncrackable encryption will allow drug lords, spies, terrorists and even violent gangs to communicate about their crimes and their conspiracies with impunity.
+27	berkeley	University of California, Berkeley	the break	only three and a half hours to crack the most secure level of encryption that the federal government allows U.S. companies to export.
+28	berkeley	University of California, Berkeley	the message	This is why you should use a longer key.
+29	appeal	State Department official in the ruling	the fear	encryption can be used to conceal communications of terrorists, drug smugglers, or others intent on taking hostile action against U.S. facilities, personnel, or security interests.
+30	order96	President Clinton	off the weapons list, still licensed	could harm national security and foreign policy interests even where comparable products are or appear to be available from sources outside the United States
+31	rule2000	Commerce Department	the change	allow the export and reexport of any encryption commodity or software to individuals, commercial firms, and other non-government end-users in all destinations.
+32	rule2000	Commerce Department	who stayed out	Cuba, Iran, Iraq, Libya, North Korea, Sudan or Syria
+33	green	Matthew Green	how many sites	36.7% (!!!!) of the 14 million sites serving browser-trusted certs.
+34	green	Matthew Green	which sites	They include U.S. government sites like www.nsa.gov (Oy vey), http://www.whitehouse.gov and http://www.irs.gov .
+35	ieee	Beurdouche and others	the time	to factor these keys within hours.
+36	ieee	Beurdouche and others	where the weak encryption came from	Due to US export regulations before 2000, SSL version 3 and TLS version 1 include several ciphersuites that use substrength keys and are marked as eligible for EXPORT.
+37	umich	University of Michigan	the fall afterwards	HTTPS servers with browser-trusted certificates 6.5% down from 36.7%
+38	logjam	Adrian and others	a second weakness of the same kind, May 2015	8.4% of the Top 1 Million domains were initially vulnerable.
+39	cisa24	CISA	the advice	Use only end-to-end encrypted communications.
+40	cisa24	CISA	for whom	in senior government or senior political positions
+41	cisa25	CISA	the advice again	Only use end-to-end encrypted communications.
+42	ai_rule	Commerce Department	numbers on a control list, page 4553	BIS is imposing new controls on the model weights of the most advanced AI models.
+43	ai_rule	Commerce Department	open models, page 4554	for now, the economic and social benefits of allowing the model weights of open-weight models to be published without a license currently outweigh the risks posed by those models.
+44	ai_end	Commerce Department	the end	BIS plans to publish a regulation formalizing the rescission

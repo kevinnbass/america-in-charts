@@ -754,6 +754,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Margarine had to be pink in New Hampshire, and Washington taxed it from 1886 to 1950
+
+![New Hampshire's law, with the words "unless it is of a pink color" marked, and the $100 fine](figures/margarine_had_to_be_pink_and_was_taxed_from_1886_to_1950/CARD.png)
+
+Congress taxed margarine and its grocers from August 2, 1886 to June 30, 1950, New Hampshire made it a crime to sell margarine as a butter substitute unless it was pink, and by the Department of Agriculture's numbers margarine passed butter in 1958, with 8.9 pounds a person against 8.4. What speaks against a big reading: early margarine was often sold falsely as butter, wartime rationing and cheap soybean oil helped it rise, too, and one old tax doesn't show what a license for AI would do.
+
+Folder: [figures/margarine_had_to_be_pink_and_was_taxed_from_1886_to_1950/](figures/margarine_had_to_be_pink_and_was_taxed_from_1886_to_1950/) · [LIMITS](figures/margarine_had_to_be_pink_and_was_taxed_from_1886_to_1950/LIMITS.md)
+
 #### Three zeros went missing, and it may have cost $166 million
 
 ![A hospital's income of $755,497,000 above the same income as a federal contractor counted it, $755,497, with three empty boxes where the zeros are missing](figures/a_hospitals_755497000_dollars_became_755497_and_may_have_cost_166_million/CARD.png)
@@ -2690,6 +2698,30 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### In 1996 a bad word online could mean two years in prison: the law that the Supreme Court struck down in 1997
+
+![The vote, the law's sentence with its prison term marked, and the Supreme Court's sentence](figures/two_years_in_prison_for_indecent_words_online_the_1996_law_the_court_struck_down_in_1997/CARD.png)
+
+In June 1995 the Senate voted 84 to 16 for a ban on "indecent" messages to minors online and then heard that 83.5 percent of 900,000 internet pictures were pornographic, a share that the study had counted from 5,033 posts in one week; the law of February 1996 carried up to two years in prison, and the Supreme Court struck down two of its bans in June 1997. What speaks against a big reading: the Senate voted twelve days before it heard the number, the two bans were blocked or held back almost from the start, and in 2025 the Court upheld a narrower Texas law on age checks for pornography sites.
+
+Folder: [figures/two_years_in_prison_for_indecent_words_online_the_1996_law_the_court_struck_down_in_1997/](figures/two_years_in_prison_for_indecent_words_online_the_1996_law_the_court_struck_down_in_1997/) · [LIMITS](figures/two_years_in_prison_for_indecent_words_online_the_1996_law_the_court_struck_down_in_1997/LIMITS.md)
+
+#### Washington wanted gene science on a leash. Then bacteria made human insulin
+
+![Section 3 of the Senate bill S. 1217 of April 1, 1977, with the ban on recombinant DNA outside a licensed lab marked, and under it the FDA's words on the approval of human insulin made by bacteria on October 28, 1982](figures/congress_1977_bill_to_license_gene_science_then_insulin_from_bacteria_1982/CARD.png)
+
+In April 1977 a Senate bill would have banned spliced genes outside a licensed lab, with up to $5,000 for each day of a violation; it never reached the floor, a company announced human insulin made by bacteria in September 1978, and the FDA approved it on October 28, 1982, when one patient's yearly insulin still took the glands of about 31 animals. What speaks against a big reading: the safe record was made under strict rules for labs with federal money, the bill allowed exceptions and might not have stopped insulin, and one fear that was too large says nothing about the next one.
+
+Folder: [figures/congress_1977_bill_to_license_gene_science_then_insulin_from_bacteria_1982/](figures/congress_1977_bill_to_license_gene_science_then_insulin_from_bacteria_1982/) · [LIMITS](figures/congress_1977_bill_to_license_gene_science_then_insulin_from_bacteria_1982/LIMITS.md)
+
+#### Washington put encryption on its weapons list in 1993. In 2024 it told senior officials to use it
+
+![The State Department's list of July 22, 1993: the headings for missiles and for tanks, and the passage on encryption software, with its key words marked; under it, 10 years in prison](figures/washington_put_encryption_on_its_1993_weapons_list_and_recommended_it_in_2024/CARD.png)
+
+On July 22, 1993, the State Department printed encryption software on its weapons list with missiles and tanks, with up to 10 years in prison for a willful breach; in March 2015 36.7 percent of 14 million secure websites still took the weakened encryption of the 1990s, and in December 2024 the government's cybersecurity agency told senior officials to "Use only end-to-end encrypted communications." What speaks against a big reading: the control was on exports, strong encryption was legal at home, and this is one technology, which doesn't show how rules for another one turn out.
+
+Folder: [figures/washington_put_encryption_on_its_1993_weapons_list_and_recommended_it_in_2024/](figures/washington_put_encryption_on_its_1993_weapons_list_and_recommended_it_in_2024/) · [LIMITS](figures/washington_put_encryption_on_its_1993_weapons_list_and_recommended_it_in_2024/LIMITS.md)
 
 #### Kodak got fallout maps in 1951. 15 of the 25 places with the highest estimated doses are in Montana
 
