@@ -1,0 +1,10 @@
+crime	group	against	probation_likelihood_percent	probation_significant	prison_length_percent	prison_significant	page
+drug trafficking	women	men	50.8	yes	-12.2	yes	28
+drug trafficking	Black men	white men	-35.2	yes	1.2	yes	28
+drug trafficking	Hispanic men	white men	-33.8	yes	-1.2	yes	28
+firearms	women	men	46.1	yes	-13.1	yes	29
+firearms	Black men	white men	-40.4	yes	2.0	yes	29
+firearms	Hispanic men	white men	-29.8	yes	1.4	no	29
+fraud	women	men	28.0	yes	-5.4	yes	30
+fraud	Black men	white men	-6.1	no	9.2	yes	30
+fraud	Hispanic men	white men	-16.1	yes	12.8	yes	30

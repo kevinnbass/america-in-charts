@@ -1870,6 +1870,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### In federal court the sentencing gap between men and women was over twice the gap between Black and white men
+
+![Two bars from zero. Women's sentences against men's: 29.2 percent shorter. Black men's sentences against white men's: 13.4 percent longer](figures/federal_sentences_women_29_2_percent_shorter_black_men_13_4_percent_longer_2017_2021/CARD.png)
+
+For the same kind of crime and record, women got sentences 29.2% shorter than men in federal courts from 2017 to 2021, and Black men got sentences 13.4% longer than white men, by the United States Sentencing Commission's report of November 2023. What speaks against a big reading: the report names no cause, among people sent to prison the gaps are 11.3% and 4.7%, Hispanic women got 27.8% longer sentences than white women, in prison terms for fraud the gaps by race are wider than the gap by sex, and it covers federal court only.
+
+Folder: [figures/federal_sentences_women_29_2_percent_shorter_black_men_13_4_percent_longer_2017_2021/](figures/federal_sentences_women_29_2_percent_shorter_black_men_13_4_percent_longer_2017_2021/) · [LIMITS](figures/federal_sentences_women_29_2_percent_shorter_black_men_13_4_percent_longer_2017_2021/LIMITS.md)
+
 #### America emptied its mental hospitals, then repealed the law to replace them
 
 ![Patients in state and county mental hospitals, 1950 to 2023: 559,000 in 1955, fewer than 40,000 in 2023, with marks at 1963, when John F. Kennedy signed the law for local mental health centers, and at 1981, when Congress repealed it](figures/patients_in_state_mental_hospitals_559000_in_1955_under_40000_in_2023/CARD.png)

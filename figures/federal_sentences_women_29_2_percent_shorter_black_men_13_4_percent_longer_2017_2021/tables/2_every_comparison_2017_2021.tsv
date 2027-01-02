@@ -1,0 +1,22 @@
+analysis	group	against	estimate_percent	on_the_same_base_percent	significant	page
+all sentences, length	women	men	-29.2	41.2	yes	12
+all sentences, length	Black men	white men	13.4	13.4	yes	12
+all sentences, length	Hispanic men	white men	11.2	11.2	yes	12
+all sentences, length	men of other races	white men	3.7	3.7	no	12
+all sentences, length	Black women	white women	-6.0	6.4	no	12
+all sentences, length	Hispanic women	white women	27.8	27.8	yes	12
+all sentences, length	women of other races	white women	-10.0	11.1	yes	12
+probation only, likelihood	women	men	39.6	39.6	yes	14
+probation only, likelihood	Black men	white men	-23.4	30.5	yes	14
+probation only, likelihood	Hispanic men	white men	-26.6	36.2	yes	14
+probation only, likelihood	men of other races	white men	-8.1	8.8	no	14
+probation only, likelihood	Black women	white women	-11.2	12.6	yes	14
+probation only, likelihood	Hispanic women	white women	-29.7	42.2	yes	14
+probation only, likelihood	women of other races	white women	5.4	5.4	no	14
+prison terms only, length	women	men	-11.3	12.7	yes	16
+prison terms only, length	Black men	white men	4.7	4.7	yes	16
+prison terms only, length	Hispanic men	white men	1.9	1.9	yes	16
+prison terms only, length	men of other races	white men	-2.0	2.0	yes	16
+prison terms only, length	Black women	white women	-1.0	1.0	no	16
+prison terms only, length	Hispanic women	white women	-5.9	6.3	yes	16
+prison terms only, length	women of other races	white women	-1.9	1.9	no	16
