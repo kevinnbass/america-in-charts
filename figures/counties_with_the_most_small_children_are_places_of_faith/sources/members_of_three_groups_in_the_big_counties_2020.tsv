@@ -1,0 +1,290 @@
+fips	county	state	all_groups	orthodox_judaism	latter_day_saints	catholic_church
+01003	Baldwin County	Alabama	124351	0	1521	31475
+01073	Jefferson County	Alabama	539405	375	3885	40695
+01089	Madison County	Alabama	247964	0	5530	34323
+01097	Mobile County	Alabama	302706	0	1521	44257
+02020	Anchorage Municipality	Alaska	109633	0	12725	16758
+04013	Maricopa County	Arizona	2088166	2250	266448	1019572
+04019	Pima County	Arizona	405288	400	29656	197228
+04021	Pinal County	Arizona	170557	0	34748	92063
+04025	Yavapai County	Arizona	98175	0	10824	42968
+05007	Benton County	Arkansas	138790	0	8485	30143
+05119	Pulaski County	Arkansas	248441	60	3180	27935
+05143	Washington County	Arkansas	145707	0	4240	35308
+06001	Alameda County	California	690595	1475	26502	322607
+06013	Contra Costa County	California	484692	120	25240	312835
+06019	Fresno County	California	432774	60	19822	223571
+06029	Kern County	California	414265	60	21571	236456
+06037	Los Angeles County	California	5111616	44400	124938	3148829
+06041	Marin County	California	97211	120	1749	61416
+06047	Merced County	California	126904	0	2915	95362
+06053	Monterey County	California	262050	0	6413	203884
+06059	Orange County	California	1577780	1350	73196	952343
+06061	Placer County	California	156398	0	22716	52910
+06065	Riverside County	California	1068673	0	56159	652046
+06067	Sacramento County	California	622035	500	39753	280790
+06071	San Bernardino County	California	925517	0	52373	500136
+06073	San Diego County	California	1366334	2400	68148	754089
+06075	San Francisco County	California	307067	1500	2915	164130
+06077	San Joaquin County	California	296830	60	11660	167694
+06079	San Luis Obispo County	California	109047	0	5247	57298
+06081	San Mateo County	California	257122	0	13882	161466
+06083	Santa Barbara County	California	207844	60	8162	146869
+06085	Santa Clara County	California	881436	1500	26502	503382
+06087	Santa Cruz County	California	106948	0	4081	69975
+06095	Solano County	California	146470	0	10494	72568
+06097	Sonoma County	California	178047	0	6996	114837
+06099	Stanislaus County	California	214099	0	12243	116027
+06107	Tulare County	California	252857	0	8162	172153
+06111	Ventura County	California	430814	540	19822	249661
+08001	Adams County	Colorado	139606	0	11293	79174
+08005	Arapahoe County	Colorado	227037	185	16132	87657
+08013	Boulder County	Colorado	120402	250	2479	52807
+08031	Denver County	Colorado	306191	1500	2974	177475
+08035	Douglas County	Colorado	132998	0	18284	48407
+08041	El Paso County	Colorado	315765	0	22308	120871
+08059	Jefferson County	Colorado	181477	0	11830	68410
+08069	Larimer County	Colorado	125050	0	14376	35525
+08123	Weld County	Colorado	91767	0	9419	46364
+10003	New Castle County	Delaware	269464	60	3379	145959
+10005	Sussex County	Delaware	82730	0	483	34520
+11001	District of Columbia	District of Columbia	389241	1200	3144	81735
+12001	Alachua County	Florida	129427	0	3552	27395
+12009	Brevard County	Florida	255575	0	5920	109888
+12011	Broward County	Florida	863095	5500	10272	367974
+12021	Collier County	Florida	231590	0	4144	134637
+12031	Duval County	Florida	660096	725	7704	134564
+12033	Escambia County	Florida	171940	0	3552	26727
+12057	Hillsborough County	Florida	877459	550	8988	387099
+12069	Lake County	Florida	156403	0	3552	61166
+12071	Lee County	Florida	316947	0	4736	142872
+12073	Leon County	Florida	142813	0	4144	19995
+12081	Manatee County	Florida	126886	0	2960	51469
+12083	Marion County	Florida	144220	0	2172	38372
+12086	Miami-Dade County	Florida	1387650	10250	12198	807567
+12095	Orange County	Florida	702596	120	12197	224505
+12097	Osceola County	Florida	184408	0	4144	90477
+12099	Palm Beach County	Florida	588508	7000	8346	285977
+12101	Pasco County	Florida	165487	120	2368	74844
+12103	Pinellas County	Florida	473403	0	4144	232181
+12105	Polk County	Florida	301631	0	5328	68788
+12109	St. Johns County	Florida	99582	640	4144	35490
+12111	St. Lucie County	Florida	118808	0	1284	66254
+12115	Sarasota County	Florida	236412	120	2960	117487
+12117	Seminole County	Florida	250991	0	4736	94532
+12127	Volusia County	Florida	219427	0	3552	71849
+13051	Chatham County	Georgia	122966	1390	2068	18680
+13057	Cherokee County	Georgia	119204	0	3384	18595
+13063	Clayton County	Georgia	136102	0	1034	18097
+13067	Cobb County	Georgia	423046	120	6721	123083
+13089	DeKalb County	Georgia	389284	5000	2820	70738
+13117	Forsyth County	Georgia	105614	0	3384	34559
+13121	Fulton County	Georgia	716915	750	6110	174520
+13135	Gwinnett County	Georgia	474200	0	9109	107918
+13151	Henry County	Georgia	89403	0	564	6310
+15003	Honolulu County	Hawaii	391319	0	41888	182571
+16001	Ada County	Idaho	235225	0	71340	67703
+16027	Canyon County	Idaho	99546	0	36975	27372
+17031	Cook County	Illinois	2862646	16250	12012	1522714
+17043	DuPage County	Illinois	593048	0	4032	337802
+17089	Kane County	Illinois	291560	0	3528	173427
+17097	Lake County	Illinois	365012	0	3528	221958
+17111	McHenry County	Illinois	118868	0	1386	80090
+17119	Madison County	Illinois	127014	0	1512	40798
+17163	St. Clair County	Illinois	119474	0	2520	34426
+17197	Will County	Illinois	300627	0	3024	172528
+17201	Winnebago County	Illinois	162722	0	1386	68043
+18003	Allen County	Indiana	210141	0	1090	52110
+18057	Hamilton County	Indiana	139045	0	3521	47778
+18089	Lake County	Indiana	252187	0	503	111975
+18097	Marion County	Indiana	495488	750	3521	137248
+18141	St. Joseph County	Indiana	108571	440	1383	46674
+19153	Polk County	Iowa	190684	200	4017	66540
+20091	Johnson County	Kansas	284334	0	8277	100730
+20173	Sedgwick County	Kansas	240992	0	8218	72361
+21067	Fayette County	Kentucky	156237	0	4320	23544
+21111	Jefferson County	Kentucky	399861	450	3780	111047
+22033	East Baton Rouge Parish	Louisiana	289278	0	3558	86092
+22051	Jefferson Parish	Louisiana	312463	615	2372	196845
+22055	Lafayette Parish	Louisiana	171359	0	593	100379
+22071	Orleans Parish	Louisiana	214133	225	494	107648
+22103	St. Tammany Parish	Louisiana	214462	0	1779	145007
+23005	Cumberland County	Maine	99895	170	1615	48598
+24003	Anne Arundel County	Maryland	199170	120	4352	88087
+24005	Baltimore County	Maryland	296149	7000	1270	95094
+24021	Frederick County	Maryland	99655	0	3808	35850
+24025	Harford County	Maryland	91277	0	1632	38135
+24027	Howard County	Maryland	143226	0	3264	55987
+24031	Montgomery County	Maryland	567370	5600	12390	293819
+24033	Prince George's County	Maryland	484028	60	3808	88597
+24510	Baltimore city	Maryland	300657	20000	2720	37809
+25005	Bristol County	Massachusetts	243759	450	0	190588
+25009	Essex County	Massachusetts	397483	500	2856	299218
+25013	Hampden County	Massachusetts	219575	1000	1308	150078
+25017	Middlesex County	Massachusetts	882531	4400	10309	642062
+25021	Norfolk County	Massachusetts	387818	4400	2380	296880
+25023	Plymouth County	Massachusetts	228700	60	2856	182080
+25025	Suffolk County	Massachusetts	469633	1480	2856	329380
+25027	Worcester County	Massachusetts	386296	250	2856	278698
+26049	Genesee County	Michigan	164510	0	1120	37649
+26065	Ingham County	Michigan	112833	0	2585	34995
+26077	Kalamazoo County	Michigan	102106	0	1422	31535
+26081	Kent County	Michigan	282420	0	2585	99605
+26099	Macomb County	Michigan	326519	0	2068	194399
+26125	Oakland County	Michigan	615246	12350	6730	315500
+26139	Ottawa County	Michigan	130977	0	1206	28663
+26161	Washtenaw County	Michigan	118242	120	3102	35959
+26163	Wayne County	Michigan	845987	0	4136	245106
+27003	Anoka County	Minnesota	153906	0	1461	73693
+27037	Dakota County	Minnesota	231157	0	2922	103731
+27053	Hennepin County	Minnesota	655653	1600	6853	231029
+27123	Ramsey County	Minnesota	234560	60	2922	103955
+27163	Washington County	Minnesota	118202	0	1461	55208
+29047	Clay County	Missouri	100005	0	7098	19600
+29077	Greene County	Missouri	143157	0	4536	18355
+29095	Jackson County	Missouri	367173	0	9861	67286
+29183	St. Charles County	Missouri	201195	0	4536	109233
+29189	St. Louis County	Missouri	509443	60	6552	256837
+29510	St. Louis city	Missouri	240618	2350	1176	49769
+31055	Douglas County	Nebraska	300232	430	7336	145003
+31109	Lancaster County	Nebraska	142453	0	3675	42723
+32003	Clark County	Nevada	980648	1700	132329	592672
+32031	Washoe County	Nevada	188281	0	19608	118242
+33011	Hillsborough County	New Hampshire	117162	0	2616	68915
+33015	Rockingham County	New Hampshire	90312	0	1308	59863
+34001	Atlantic County	New Jersey	147942	430	549	83430
+34003	Bergen County	New Jersey	556988	18500	2745	378457
+34005	Burlington County	New Jersey	175304	0	1509	102536
+34007	Camden County	New Jersey	332168	1170	2012	199742
+34013	Essex County	New Jersey	465773	4000	4941	245360
+34015	Gloucester County	New Jersey	179513	60	549	120566
+34017	Hudson County	New Jersey	358021	2250	3849	215561
+34021	Mercer County	New Jersey	185168	1650	1509	107635
+34023	Middlesex County	New Jersey	429722	6000	2012	256793
+34025	Monmouth County	New Jersey	369153	10000	1509	272380
+34027	Morris County	New Jersey	292753	500	3294	179644
+34029	Ocean County	New Jersey	260620	50000	1509	156683
+34031	Passaic County	New Jersey	313781	8000	1509	183098
+34035	Somerset County	New Jersey	173276	120	1006	98232
+34039	Union County	New Jersey	325084	4000	2012	201126
+35001	Bernalillo County	New Mexico	372116	0	14024	208059
+36001	Albany County	New York	145940	370	1332	85449
+36005	Bronx County	New York	570409	12000	3684	337097
+36027	Dutchess County	New York	143289	430	512	99005
+36029	Erie County	New York	648398	1000	3070	443432
+36047	Kings County	New York	1280387	280000	5526	566269
+36055	Monroe County	New York	380869	2600	4912	209584
+36059	Nassau County	New York	899299	40000	4298	633264
+36061	New York County	New York	886745	64000	8670	360463
+36067	Onondaga County	New York	251968	370	1689	158773
+36071	Orange County	New York	177460	21000	3070	99928
+36081	Queens County	New York	1310213	80000	5526	753394
+36085	Richmond County	New York	299548	6000	1126	235324
+36087	Rockland County	New York	218139	60000	1126	108484
+36103	Suffolk County	New York	1024619	4800	3070	837694
+36119	Westchester County	New York	602881	10800	3684	412652
+37021	Buncombe County	North Carolina	141396	0	1470	19486
+37051	Cumberland County	North Carolina	206923	0	5350	21285
+37063	Durham County	North Carolina	145883	25	1960	22144
+37067	Forsyth County	North Carolina	271240	0	3210	44916
+37081	Guilford County	North Carolina	280827	0	4280	45086
+37101	Johnston County	North Carolina	84146	0	1248	21067
+37119	Mecklenburg County	North Carolina	686949	120	8117	173181
+37179	Union County	North Carolina	125288	0	2140	39161
+37183	Wake County	North Carolina	584758	400	15633	151646
+39017	Butler County	Ohio	165929	0	3591	42878
+39035	Cuyahoga County	Ohio	769680	12000	4617	339163
+39049	Franklin County	Ohio	634352	2500	11120	151945
+39061	Hamilton County	Ohio	534373	2000	3078	172809
+39093	Lorain County	Ohio	141751	0	1198	66624
+39095	Lucas County	Ohio	177743	1000	428	69623
+39113	Montgomery County	Ohio	325556	60	4104	69811
+39151	Stark County	Ohio	176128	0	1413	48181
+39153	Summit County	Ohio	260063	120	1884	104629
+39165	Warren County	Ohio	130511	0	1539	47277
+40027	Cleveland County	Oklahoma	149939	0	4095	20966
+40109	Oklahoma County	Oklahoma	590731	0	8876	103587
+40143	Tulsa County	Oklahoma	428450	0	6435	52881
+41005	Clackamas County	Oregon	158872	0	16620	50566
+41039	Lane County	Oregon	91263	250	10752	21294
+41047	Marion County	Oregon	158732	0	11776	78615
+41051	Multnomah County	Oregon	286263	615	9418	132460
+41067	Washington County	Oregon	206385	60	28254	70041
+42003	Allegheny County	Pennsylvania	760293	3700	4653	458516
+42011	Berks County	Pennsylvania	195715	60	1896	83923
+42017	Bucks County	Pennsylvania	329315	735	948	223169
+42029	Chester County	Pennsylvania	277881	60	1422	164798
+42041	Cumberland County	Pennsylvania	108173	0	1120	33953
+42043	Dauphin County	Pennsylvania	127766	670	1422	41911
+42045	Delaware County	Pennsylvania	288225	0	948	188826
+42049	Erie County	Pennsylvania	104751	0	1120	50012
+42071	Lancaster County	Pennsylvania	260869	370	3102	49653
+42077	Lehigh County	Pennsylvania	150621	800	1422	60792
+42079	Luzerne County	Pennsylvania	166064	960	1120	119589
+42091	Montgomery County	Pennsylvania	464693	4440	2604	260017
+42095	Northampton County	Pennsylvania	138625	50	1422	68548
+42101	Philadelphia County	Pennsylvania	692046	9250	4136	253876
+42129	Westmoreland County	Pennsylvania	182380	0	431	95021
+42133	York County	Pennsylvania	155823	0	3102	36868
+44007	Providence County	Rhode Island	343083	1350	2129	269425
+45015	Berkeley County	South Carolina	82725	240	1334	24850
+45019	Charleston County	South Carolina	206480	370	3080	49788
+45045	Greenville County	South Carolina	312038	0	3080	59961
+45051	Horry County	South Carolina	157946	100	2256	49113
+45063	Lexington County	South Carolina	155423	0	3696	25067
+45079	Richland County	South Carolina	235575	120	4310	25888
+45083	Spartanburg County	South Carolina	169047	0	2256	14064
+45091	York County	South Carolina	126107	0	3080	23985
+47037	Davidson County	Tennessee	441696	725	4554	62003
+47065	Hamilton County	Tennessee	216308	0	2530	11423
+47093	Knox County	Tennessee	271353	0	4048	20061
+47149	Rutherford County	Tennessee	130293	0	3542	8740
+47157	Shelby County	Tennessee	638177	3575	7097	55292
+47187	Williamson County	Tennessee	136153	0	2024	23227
+48027	Bell County	Texas	173731	0	4940	46674
+48029	Bexar County	Texas	1064987	1170	26750	553664
+48039	Brazoria County	Texas	212646	0	5885	71746
+48061	Cameron County	Texas	229673	0	4940	154782
+48085	Collin County	Texas	502689	240	26215	140562
+48113	Dallas County	Texas	1541280	3400	18725	431645
+48121	Denton County	Texas	368975	0	20330	92887
+48141	El Paso County	Texas	540035	0	9880	415237
+48157	Fort Bend County	Texas	350889	0	11770	130353
+48167	Galveston County	Texas	157167	0	2964	56513
+48201	Harris County	Texas	2777971	3050	48609	918386
+48209	Hays County	Texas	94174	0	4446	41087
+48215	Hidalgo County	Texas	535060	0	10374	405525
+48245	Jefferson County	Texas	179404	0	3952	67727
+48303	Lubbock County	Texas	159089	0	4446	39327
+48309	McLennan County	Texas	149401	0	2470	51599
+48339	Montgomery County	Texas	309229	0	13910	93545
+48355	Nueces County	Texas	225360	0	2964	142109
+48423	Smith County	Texas	143718	0	2964	22428
+48439	Tarrant County	Texas	1280384	0	28890	359705
+48453	Travis County	Texas	565962	250	9630	251708
+48479	Webb County	Texas	183450	0	2470	159889
+48491	Williamson County	Texas	248069	0	13910	103686
+49011	Davis County	Utah	276152	0	255625	8411
+49035	Salt Lake County	Utah	798587	0	609125	107364
+49049	Utah County	Utah	587133	0	546424	33000
+49057	Weber County	Utah	168895	0	128426	21000
+51041	Chesterfield County	Virginia	179824	0	4428	51773
+51059	Fairfax County	Virginia	552038	0	18678	195503
+51087	Henrico County	Virginia	180531	0	1968	48096
+51107	Loudoun County	Virginia	120879	0	6929	52943
+51153	Prince William County	Virginia	197841	0	7462	73227
+51550	Chesapeake city	Virginia	111725	0	1148	22913
+51810	Virginia Beach city	Virginia	174667	0	2952	53058
+53011	Clark County	Washington	196791	0	21584	32124
+53033	King County	Washington	886830	2600	46576	284791
+53035	Kitsap County	Washington	121620	0	10500	32476
+53053	Pierce County	Washington	410518	0	26696	78910
+53061	Snohomish County	Washington	355139	60	31240	79297
+53063	Spokane County	Washington	228728	0	29925	32862
+53067	Thurston County	Washington	107741	0	7350	24117
+53077	Yakima County	Washington	119432	0	9450	60094
+55009	Brown County	Wisconsin	146739	0	1696	87835
+55025	Dane County	Wisconsin	205661	0	3704	82737
+55079	Milwaukee County	Wisconsin	493096	1230	2778	193305
+55133	Waukesha County	Wisconsin	245298	0	2315	127861
+00000	United States, every county		161009516			

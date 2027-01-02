@@ -1,0 +1,11 @@
+# Limits
+- **Two things that lie in the same place.** Nothing here shows whose children these are or that faith is the reason. The census doesn't ask about religion.
+- **The community named isn't always the largest.** In Rockland and Ocean there are more Catholics (32% and 25% of the people) than Orthodox Jews (18% and 8%). We name the Orthodox because their families are known to be large, and because other counties with as many Catholics have fewer small children.
+- **Ocean County has fewer members of any group (41%) than the country (49%).** Rockland has 64%, Webb 69%, Hidalgo 61% and Utah County 89%. The counts of Orthodox Jews are round estimates and may be low.
+- **There are places of faith with few babies, and the other way round.** Manhattan has 3.8% small children and 52% members. Sixth and seventh on the list are Bell County, Texas, and Cumberland County, North Carolina, each with a large army base.
+- **Young people.** Four of the five counties are younger than most. A young county has more small children even when families aren't larger. Ocean County is the exception: half of the people there are over 40.
+- **The border counties are also Hispanic and poorer than the country.** In Webb and Hidalgo, religion can't be told apart from that here.
+- **Member isn't the same as praying.** The religion census counts people on the rolls and their children, not who goes to services.
+- **Two dates.** Members are of 2020, children of 2025.
+- **A share, not a birth rate.** It's children under five among all people.
+- **Only counties with 250,000 people and more.** Some small counties have higher shares.

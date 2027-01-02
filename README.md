@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Counties with more old people than children: 1,093 in 2020, 1,710 in 2025
+
+![Map of every American county: 1,093 counties had more people aged 65 and older than children in 2020, 1,710 of 3,144 in 2025; the new ones lie in every part of the country](figures/more_people_over_65_than_children_1093_counties_in_2020_1710_in_2025/CARD.png)
+
+Between April 2020 and July 2025, the American counties with more people aged 65 and older than children went from 1,093 to 1,710 of 3,144, and the states from 5 to 17. What speaks against a big reading: 30% of Americans live in these counties, the country as a whole still has more children (72.0 and 64.6 million), and the main change is the large generations that turned 65.
+
+Folder: [figures/more_people_over_65_than_children_1093_counties_in_2020_1710_in_2025/](figures/more_people_over_65_than_children_1093_counties_in_2020_1710_in_2025/) · [LIMITS](figures/more_people_over_65_than_children_1093_counties_in_2020_1710_in_2025/LIMITS.md)
+
+#### The five big counties with the most small children are places of faith
+
+![Share of children under five in 2025: Rockland N.Y. 9.6 percent, Utah County 7.9, Webb Texas 7.8, Ocean N.J. 7.6, Hidalgo Texas 7.5; the whole country 5.4, San Francisco 3.9, Boulder County in Colorado 3.7](figures/counties_with_the_most_small_children_are_places_of_faith/CARD.png)
+
+Of the 294 American counties with at least 250,000 people, the five with the largest share of children under five in 2025 are Rockland (New York), Utah County, Webb (Texas), Ocean (New Jersey) and Hidalgo (Texas), home to large communities of Orthodox Jews, Mormons and Catholics. What speaks against a big reading: it shows two things in the same place and no cause, four of the five counties are also young, there are more Catholics than Orthodox Jews in Rockland and Ocean, and over all big counties the link is loose (0.34).
+
+Folder: [figures/counties_with_the_most_small_children_are_places_of_faith/](figures/counties_with_the_most_small_children_are_places_of_faith/) · [LIMITS](figures/counties_with_the_most_small_children_are_places_of_faith/LIMITS.md)
+
 #### Medicaid billed the dead. In 2019 it got back half a cent per dollar.
 
 ![The words "They call it the 'vulture bill.'" cut out of a federal report of 1988, over two bars to scale: $133 billion paid by Medicaid for long-term care in fiscal 2019, $0.7 billion collected from the estates of the dead](figures/medicaid_billed_the_dead_and_got_733_million_back_of_133_billion/CARD.png)
