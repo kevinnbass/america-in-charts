@@ -1,0 +1,23 @@
+{
+ "title": "Grok 5 beats every general-purpose rival in cybersecurity, *59% to 35%*",
+ "sub": "Score on SemiAnalysis's cybersecurity test",
+ "bars": {
+  "rows": [
+   {
+    "name": "Grok 5",
+    "value": 59.3,
+    "label": "59%",
+    "red": true
+   },
+   {
+    "name": "Muse Wonder Full",
+    "note": "the next best",
+    "value": 35.2,
+    "label": "35%"
+   }
+  ]
+ },
+ "foot": [
+  "Among general-purpose models on SemiAnalysis's board. One specialist, OpenAI's GPT-6.2 Cyber, scores higher: 64.8%. SemiAnalysis says that safety filters block some models on such tasks, which lowers their scores. Source: SemiAnalysis on X, GDPx Cybersecurity, December 31, 2026."
+ ]
+}

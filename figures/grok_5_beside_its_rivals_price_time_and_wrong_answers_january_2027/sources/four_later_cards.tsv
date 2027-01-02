@@ -1,0 +1,22 @@
+what	value	words_on_the_page	address
+cyber_grok5	59.3	It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any general-purpose model on our leaderboard. The next best, Muse Wonder Full, scores 35.2%.	https://x.com/SemiAnalysis_/status/2138743160742289667
+cyber_muse_wonder_full	35.2	It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any general-purpose model on our leaderboard. The next best, Muse Wonder Full, scores 35.2%.	https://x.com/SemiAnalysis_/status/2138743160742289667
+cyber_gpt62_cyber_specialist	64.8	Only GPT-6.2 Cyber, OpenAI's specialist cyber model, scores higher: 64.8%	https://x.com/SemiAnalysis_/status/2138743160742289667
+lab_grok47	1590	Harvey LAB 2.0 (Elo): 2186, 1590, 2219, 2031, 1996, 1719; columns: Grok 5 Beta max, Grok 4.7 xhigh, Claude Opus 5.6 max, Claude Opus 5.5 max, GPT-6.3 Astra max, Gemini 4 Neon xhigh	https://spacexsi.com/news/grok-5
+lab_grok5	2186	Harvey LAB 2.0 (Elo): 2186, 1590, 2219, 2031, 1996, 1719; columns: Grok 5 Beta max, Grok 4.7 xhigh, Claude Opus 5.6 max, Claude Opus 5.5 max, GPT-6.3 Astra max, Gemini 4 Neon xhigh	https://spacexsi.com/news/grok-5
+lab_opus56	2219	Harvey LAB 2.0 (Elo): 2186, 1590, 2219, 2031, 1996, 1719; columns: Grok 5 Beta max, Grok 4.7 xhigh, Claude Opus 5.6 max, Claude Opus 5.5 max, GPT-6.3 Astra max, Gemini 4 Neon xhigh	https://spacexsi.com/news/grok-5
+lab_gpt63_astra	1996	Harvey LAB 2.0 (Elo): 2186, 1590, 2219, 2031, 1996, 1719; columns: Grok 5 Beta max, Grok 4.7 xhigh, Claude Opus 5.6 max, Claude Opus 5.5 max, GPT-6.3 Astra max, Gemini 4 Neon xhigh	https://spacexsi.com/news/grok-5
+lab_not_public		We only recently announced LAB 2.0 and haven’t shared the tasks publicly yet, so it couldn’t have been benchmaxxed	https://x.com/asadovsky/status/2138764776553730174
+index_grok47_xhigh	34.3925547933829	Grok 4.7 (Xhigh) scores 34 on the Artificial Analysis Intelligence Index	https://artificialanalysis.ai/models/grok-4-7
+training		a major advancement in perplexity achieved through more training compute combined with data and algorithmic innovations	https://spacexsi.com/news/grok-5
+swe_hours_grok5	8.6	1 Grok 5 71.9 % ± 8.2 8.6h	https://frontierswe.com
+swe_hours_fable52	16.4	2 Claude Fable 5.2 69.9 % ± 8.6 16.4h	https://frontierswe.com
+swe_score_grok5	71.9	1 Grok 5 71.9 % ± 8.2 8.6h	https://frontierswe.com
+swe_score_fable52	69.9	2 Claude Fable 5.2 69.9 % ± 8.6 16.4h	https://frontierswe.com
+swe_range_grok5	8.2	1 Grok 5 71.9 % ± 8.2 8.6h	https://frontierswe.com
+swe_range_fable52	8.6	2 Claude Fable 5.2 69.9 % ± 8.6 16.4h	https://frontierswe.com
+swe_rules		Scores across all 34 tasks. Each model runs 5 trials per task with a 20-hour budget. Cost and time are per-trial averages.	https://frontierswe.com
+cyber_filters		Safety classifiers block some models on cybersecurity, biology and alignment tasks, which lowers their scores.	https://x.com/SemiAnalysis_/status/2138743162076033420
+cyber_without_three	27.8	Without those three domains, Grok 5 ranks fourth at 27.8%, behind GPT-Ada (39.0%), Claude Opus 5.6 (37.1%) and GPT-6.3 Astra (34.9%).	https://x.com/SemiAnalysis_/status/2138743162076033420
+swe_cost_grok5	241.85	1 Grok 5 71.9 % ± 8.2 $241.85 8.6h	https://frontierswe.com
+swe_cost_fable52	168.78	2 Claude Fable 5.2 69.9 % ± 8.6 $168.78 16.4h	https://frontierswe.com

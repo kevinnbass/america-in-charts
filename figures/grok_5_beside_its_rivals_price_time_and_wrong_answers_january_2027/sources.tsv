@@ -3,3 +3,9 @@ sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/g
 -	https://artificialanalysis.ai/evaluations/omniscience	2027-01-02	3a660b842d409d912253da2674b876df195ad0194b1f4f56f4288fc774efe730	what the share of wrong answers means, and the two models with 4 percent
 sources/spacexsi_launch_page.tsv	https://spacexsi.com/news/grok-5	2027-01-02	407087ed5bb63c81325ce0467489e3b9331480c0d71c89c4725f998f09a98253	the rocket test and the sizes
 sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/claude-opus-5-6	2027-01-02	9d47b213c75281ed551f39d083a95d5ca44c6697eace2483f020b058ac0d0729	the row of Claude Opus 5.6 (high)
+sources/four_later_cards.tsv	https://x.com/SemiAnalysis_/status/2138743160742289667	2027-01-02	07ccf776fc62710461ed8173cf2a21bd592f4d0c2b60fbdf0b02ab029ad0cd3b	the cybersecurity test: the post, by api.fxtwitter.com
+sources/four_later_cards.tsv	https://x.com/asadovsky/status/2138764776553730174	2027-01-02	d2e83a686759a4b7a71bf34332cc0b024e4f2e8a07c5afaec0c479f6f2d15bde	the legal tasks weren't public: the post, by api.fxtwitter.com
+sources/four_later_cards.tsv	https://spacexsi.com/news/grok-5	2027-01-02	407087ed5bb63c81325ce0467489e3b9331480c0d71c89c4725f998f09a98253	the scores on LAB 2.0, the more computing power
+sources/four_later_cards.tsv	https://artificialanalysis.ai/models/grok-4-7	2027-01-02	547b3fb11cabde5c43f3486a7717f901ff095b202c921b6046825469fe6bf27b	the score of Grok 4.7
+sources/four_later_cards.tsv	https://frontierswe.com	2027-01-02	d7a67ea22683d046d5c85d83dbaf2f8f81d3b64c4f8b07011e27b8c5566e8549	the leaderboard: scores, hours, rules
+sources/four_later_cards.tsv	https://x.com/SemiAnalysis_/status/2138743162076033420	2027-01-02	a1e9227786e8ce8981fc7251943c9b6fa5c9c7e83a3883f16e0d970e9b889002	the filters that lower some models' scores: the post, by api.fxtwitter.com

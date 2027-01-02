@@ -1,0 +1,41 @@
+{
+ "title": "Grok got *smaller*, and its score *went from 34 to 60*",
+ "sub": "Grok 4.7 and Grok 5: size, and score on the Artificial Analysis index",
+ "panels": [
+  {
+   "head": "Size, trillions of parameters",
+   "rows": [
+    {
+     "name": "Grok 4.7",
+     "value": 2.1,
+     "label": "2.1"
+    },
+    {
+     "name": "Grok 5",
+     "value": 1.8,
+     "label": "1.8",
+     "red": true
+    }
+   ]
+  },
+  {
+   "head": "Score",
+   "rows": [
+    {
+     "name": "Grok 4.7",
+     "value": 34,
+     "label": "34"
+    },
+    {
+     "name": "Grok 5",
+     "value": 60,
+     "label": "60",
+     "red": true
+    }
+   ]
+  }
+ ],
+ "foot": [
+  "Overall Grok 5 is fourth on this index, behind Claude Opus 5.6 (65), Claude Fable 5.2 (62) and GPT-6.3 Astra (61). It also took more computing power to train. Sizes: spacexsi.com, December 31, 2026. Scores: artificialanalysis.ai, read January 2, 2027."
+ ]
+}
