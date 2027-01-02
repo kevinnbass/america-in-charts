@@ -23,6 +23,15 @@ def years():
             for k, c in (('win', 'online_casino_gaming_win'), ('gross', 'total_gross_gaming'), ('paid', 'tax_payment_5')): a[k] += D(r[c] or 0)
     return out
 
+def since_the_report():
+    """What online casinos paid the state from February 2024, the month after the report, to the last month of the file."""
+    out = {}
+    with open(f'{ROOT}/sources/online_casino_monthly.csv', encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            m = r['month_ending'][:7]
+            if m >= '2024-02': out[m] = out.get(m, D(0)) + D(r['tax_payment_5'] or 0)
+    return [['month', 'paid_to_the_state_dollars']] + [[m, str(v)] for m, v in sorted(out.items())] + [[f'all {len(out)} months', str(sum(out.values()))]]
+
 def tenth(x): return str(x.quantize(D('0.1'), ROUND_HALF_UP))
 def count():
     N = report(); Y = years()
@@ -35,7 +44,7 @@ def count():
     groups = ('recreational', 'atrisk', 'problem'); money = {g: N[f'n_{g}'] * N[f'spend_{g}'] for g in groups}; total = sum(money.values())
     test = [['group', 'adults', 'average_reported_spending_dollars', 'product_million_dollars', 'percent']] + [[w, str(N[f'n_{g}']), str(N[f'spend_{g}']), str((money[g] / 10**6).quantize(D('1'), ROUND_HALF_UP)), tenth(money[g] / total * 100)] for g, w in zip(groups, ('Other gamblers', 'At risk', 'With a problem'))]
     test.append(['At risk or with a problem', str(N['n_atrisk'] + N['n_problem']), '', str(((money['atrisk'] + money['problem']) / 10**6).quantize(D('1'), ROUND_HALF_UP)), tenth((money['atrisk'] + money['problem']) / total * 100)])
-    return {'1_who_brings_the_money.tsv': share, '2_by_kind_of_gambling.tsv': kinds, '3_ages.tsv': who, '4_online_casinos_by_year.tsv': state, '5_second_way_to_the_share.tsv': test}
+    return {'1_who_brings_the_money.tsv': share, '2_by_kind_of_gambling.tsv': kinds, '3_ages.tsv': who, '4_online_casinos_by_year.tsv': state, '5_second_way_to_the_share.tsv': test, '6_state_take_since_the_report.tsv': since_the_report()}
 
 if __name__ == '__main__':
     bad = 0

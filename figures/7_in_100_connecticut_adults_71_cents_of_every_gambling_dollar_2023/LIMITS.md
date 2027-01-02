@@ -6,7 +6,8 @@
 - **The definition.** People at risk "report some signs of problem gambling symptomatology and/or are gambling at very high levels similar to problem gamblers" (page 45). Somebody can be counted as at risk for the amount and the frequency alone. So the group would bring a large share of the money in any survey of this kind.
 - **Large answers.** Average reported spending was $28,724 a year for people at risk, with a standard deviation of $152,380, and $33,184 for people with a problem, with one of $124,216 (page 74). The middle values were $4,398 and $9,534. The report gives no margin of error for the 70.6 percent.
 - **Connecticut residents only.** About half of the money at the two casinos on land comes from visitors (50.5 percent from residents, page 14). "Every gambling dollar" means every dollar that Connecticut's adults said they spend on gambling.
-- **7 and 71 are rounded** from 6.7 and 70.6.
+- **"71% of the total"** on the card `CARD__v2.png` is the same share. The total is what adults living in Connecticut said they spend on gambling, not all that is gambled in the state.
+- **7 and 71 are rounded** from 6.7 and 70.6. So are the 2 and the 5 of the 7, from 1.8 and 4.9 percent of adults.
 - **Men and ages.** "Most were men" and "the biggest group was 18 to 34" describe the 415 people with a problem in both surveys together, unweighted. In the main survey alone, men are still the majority, but the ages 18 to 34 and 50 to 64 come out about level, at a third each (our estimate from Tables 15 and 38). Neither sentence is about the people at risk. The people who bring most of the money overall are more often 35 to 49 (Table 38).
 - **By kind of gambling,** the report's table covers only people with a problem. It doesn't give the share of those at risk for each kind.
 - **"Much too high"** is the judgment of the researchers, not of the state.
@@ -17,4 +18,5 @@
 - **The bill.** The committee's report speaks of "some individuals" and gives no number. The protections covered all online gambling accounts, not only those of casinos. The papers don't say why the House took them out. The amendment also took out and added other things.
 - **The man in the newspaper** is one person, not a measure of anything. His story is from before 2014, and the article doesn't say that the casino was in Connecticut.
 - **The end of the post is a judgment:** "It takes its cut anyway."
+- **So is the first line of the short post:** "State governments have America's worst gambling habit." This page is about one state and doesn't rank states or anybody else. That Connecticut takes a cut is a fact; "habit" and "worst" are opinion.
 - **Quotations** are word for word; curly quotation marks are printed straight. The yellow on the card is added.

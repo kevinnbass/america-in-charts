@@ -4,6 +4,19 @@
 
 ![Two bars: 6.7 percent of the adults, 70.6 percent of the gambling money; below, the researchers' words on that share: "much too high"](CARD.png)
 
+## Connecticut asked adults how much they gamble. 7 in 100 spend 71% of the total
+
+![Two bars: 6.7% of the adults, 70.6% of the gambling money. 2 of the 7 in 100 have a gambling problem, 5 are at risk. Below, the researchers' words on the 70.6%: "much too high"](CARD__v2.png)
+
+- **Who was asked:** adults living in Connecticut, in a survey for the state. It asked about one kind of gambling after another, for example: "In the past 12 months, how much money do you estimate you have spent on keno in a typical month?" (page 160).
+- **The total** is what they said they spend, all answers together. It is not all the money gambled in the state: visitors are not in it.
+- **The 7:** 1.8 percent of adults have a gambling problem and 4.9 percent are at risk of one, together 6.7 percent. Rounded, that is 2 and 5 of the 7.
+- **The 71%:** 21.5 percent of the money comes from those with a problem and 49.1 percent from those at risk, together 70.6 percent.
+- **The warning:** the report advises the state to reduce the industry's reliance on these people, "as the 70.6% of revenue from this 6.7% of the population is much too high" (page 20, January 31, 2024).
+- **The state's cut since then:** online casinos paid it in each of the 34 months from February 2024 to November 2026, $300,926,294 together. That comes from all players.
+
+[The card in words](ALT__v2.txt) · [the table behind the bars](tables/1_who_brings_the_money.tsv) · [the state's cut, month by month](tables/6_state_take_since_the_report.tsv) · [what this page does not show](LIMITS.md) · [the report](https://portal.ct.gov/-/media/DMHAS/Publications/2023-CT-FINAL-REPORT-Jan312024.pdf) and [the state's monthly file](https://data.ct.gov/resource/imqd-at3c), both opened on January 2, 2027.
+
 ## Who brings the money
 
 | Adults in Connecticut, 2023 | Percent of adults | Percent of the gambling money |
@@ -98,7 +111,7 @@ More in `LIMITS.md`.
 - `sources/report_numbers.tsv`: each number taken out of the report, with its printed page.
 - `sources/online_casino_monthly.csv`: the state's monthly file as it stood on January 2, 2027.
 - `sources/quotations.tsv`: each quotation with its page and address. `sources.tsv`: all the sources.
-- `python3 build/count.py --check` counts again and stops if a table differs. `python3 build/draw.py` draws both cards (needs Pillow).
+- `python3 build/count.py --check` counts again and stops if a table differs. `python3 build/draw.py` draws `CARD.png` and `CARD_2.png`, and `python3 -IB build/card_v2/draw.py OUT.png` draws `CARD__v2.png` (both need Pillow).
 
 ## Sources
 
