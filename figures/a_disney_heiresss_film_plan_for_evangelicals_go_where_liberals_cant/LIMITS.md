@@ -8,7 +8,7 @@
 
 **That it worked.** The report names a woman who didn't buy a gun and a student who didn't apply for a permit. It counts emails, clicks and screenings. It doesn't show that a vote in Congress changed.
 
-**Which member of Congress got how many stars.** The report gives the rule and the groups, no names.
+**Which member of Congress got how many stars, State by State.** The report gives the rule, and names and stars for one example, Florida (page 10).
 
 **That The Walt Disney Company had a part in it.** The report shows none. Abigail Disney is an heir of the family.
 

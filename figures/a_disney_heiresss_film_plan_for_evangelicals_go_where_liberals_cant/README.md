@@ -42,6 +42,10 @@ The campaign looked for Republican districts with at least five large churches. 
 | 5 | Prayer Caucus member |
 | 6 | Mass shooting (2014-present) |
 
+Page 10 shows how that looked for one State, as an "example of targeting analysis": a map of Florida with large churches, megachurches and mass shootings, and beside it the districts' members of Congress with their stars. Ron DeSantis has the most on that page, three yellow stars and the green one for the Judiciary Committee.
+
+![The campaign's own map of Florida, page 10 of the report: pins for churches, guns for mass shootings, and a list of members of Congress with yellow stars. Ron DeSantis, in a box that we drew, has three yellow stars and a green one. Under the map the report's caption with the words "targeting analysis" marked.](CARD_2.png)
+
 ## The whole report, counted
 
 How often the words stand on its 72 pages. [The rule for each](tables/words_in_the_report.tsv): whole words, singular and plural, capitals or not.
@@ -68,7 +72,7 @@ Page 9 names conservative evangelicals as the primary audience. Progressive grou
 | Everytown for Gun Safety Support Fund | 2021 | 125,000 | To support faith communities outreach |
 | Everytown for Gun Safety Support Fund | 2022 | 125,000 | To support faith communities outreach |
 
-Everytown's two grants make $250,000.
+Everytown's two grants make $250,000. In the years of those grants, 2021 and 2022, Abigail Disney chaired the institute's board: both of its [tax returns](https://www.irs.gov/charities-non-profits/form-990-series-downloads), 202242169349300024 and 202321659349200717, list "Dr Abigail Disney" as "Chairperson", without pay. No return says that Disney gave this money or asked for it.
 
 ## What speaks against a big reading
 
