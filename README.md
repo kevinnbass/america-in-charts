@@ -3057,6 +3057,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### America filed the most patent applications abroad in 2025: 220,183. China was third with 135,541
+
+![Patent applications filed at foreign patent offices in 2025, top 10: United States 220,183, Japan 178,719, China 135,541, South Korea 109,905, Germany 65,859, Switzerland 31,444, United Kingdom 27,427, France 27,204, Canada 19,774, Netherlands 17,521](figures/america_filed_the_most_patent_applications_abroad_in_2025_220183_china_third_135541/CARD.png)
+
+Applicants based in the United States filed at least 220,183 patent applications at foreign offices in 2025, those of Japan 178,719 and those of China 135,541, and America has led this list since 2013, says the World Intellectual Property Organization. What speaks against a big reading: America's number fell for the third year in a row while China's rose, with applications at home counted China is far ahead (1,910,431 against 489,766), and these are applications, not granted patents.
+
+Folder: [figures/america_filed_the_most_patent_applications_abroad_in_2025_220183_china_third_135541/](figures/america_filed_the_most_patent_applications_abroad_in_2025_220183_china_third_135541/) · [LIMITS](figures/america_filed_the_most_patent_applications_abroad_in_2025_220183_china_third_135541/LIMITS.md)
+
 #### South Korea's births: six children for each woman in 1960, 0.72 in 2023, and $330 for the poor to stop at one
 
 ![Line chart of children for each woman in South Korea, 5.99 in 1960, below 2.1 from 1983, 0.80 in 2025, with the years 1961, 1967, 1983 and 1996 marked](figures/south_korea_births_6_children_a_woman_in_1960_to_0_72_in_2023_sterilization_paid_330_dollars/CARD.png)
