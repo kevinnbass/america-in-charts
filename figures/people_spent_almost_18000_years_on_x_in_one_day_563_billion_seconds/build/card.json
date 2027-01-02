@@ -1,0 +1,4 @@
+{"title":"People spend almost *18,000 years* on X in one day",
+ "sub":"Active seconds of all users together, in one day",
+ "bars":{"head":"Billions of seconds a day","rows":[{"name":"2025","value":363,"label":"363 billion"},{"name":"2026","value":563,"label":"563 billion","red":true}]},
+ "foot":["563 billion seconds are 17,840 years. Elon Musk gave the 563 billion, a record, and \"up 55% from 2025\"; the 363 billion is worked out from that.","Source: Elon Musk on X, January 1, 2027."]}

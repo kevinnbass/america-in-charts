@@ -1,0 +1,4 @@
+file	address	opened	sha256	what
+sources/files_of_the_game.tsv	https://infernal-breach.apps.grok.bot/	2027-01-02	a32ca5767835be333bab77633baeef5c8ac5518c3e66a0067e60a07e273bd711	the page; its scripts and style sheet were loaded with it
+sources/sizes.tsv	https://store.steampowered.com/app/1938090/Call_of_Duty/	2027-01-02	b50d06c360e85d9c5e9b18b74032cc3bf0ce880fcc9cc247b6600a3e4b0366fd	Steam's own data for the game, app 1938090
+README.md	https://x.com/DeryaTR_/status/2139376668238360666	2027-01-02	0f3158991fcbf89b86110b9112b6d27e7184d0bfec9b2151a4defdb36b220fa3	the user's post, by api.fxtwitter.com

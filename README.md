@@ -3804,6 +3804,22 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### A Grok 5 shooter takes under 1 MB. Call of Duty asks for 115 GB
+
+![Two games drawn to one scale: a big square for the 115 GB that Call of Duty asks for, and a dot for the 0.87 MB of the game that Grok 5 built](figures/a_grok_5_shooter_under_1_mb_beside_call_of_duty_115_gb/CARD.png)
+
+A shooter that Grok 5 built for a user is 870,336 bytes in all and would fit on a floppy disk; Call of Duty asks for 115 GB of free space, about 132,000 times as much. What speaks against a big reading: the two games aren't alike, one is a big modern production and the other a small game for the browser, and only the size is compared.
+
+Folder: [figures/a_grok_5_shooter_under_1_mb_beside_call_of_duty_115_gb/](figures/a_grok_5_shooter_under_1_mb_beside_call_of_duty_115_gb/) · [LIMITS](figures/a_grok_5_shooter_under_1_mb_beside_call_of_duty_115_gb/LIMITS.md)
+
+#### People spend almost 18,000 years on X in one day
+
+![Seconds of active use on X in a day: 363 billion in 2025, 563 billion in 2026](figures/people_spent_almost_18000_years_on_x_in_one_day_563_billion_seconds/CARD.png)
+
+X finished 2026 with a record of 563 billion seconds of active use in a day, Elon Musk wrote on January 1, 2027, 55% more than in 2025; that is almost 18,000 years of people's time. What speaks against a big reading: the number is the company's own, it is a record, and the post doesn't say how an active second is counted.
+
+Folder: [figures/people_spent_almost_18000_years_on_x_in_one_day_563_billion_seconds/](figures/people_spent_almost_18000_years_on_x_in_one_day_563_billion_seconds/) · [LIMITS](figures/people_spent_almost_18000_years_on_x_in_one_day_563_billion_seconds/LIMITS.md)
+
 #### It wasn't swine flu. The vaccine makers got their shield anyway.
 
 ![Time line of August 1 to 12, 1976, every day drawn: news of the deaths on August 1, the CDC's no on August 5, the vote in both houses on August 10, the signature on August 12](figures/swine_flu_1976_cdc_said_no_august_5_vaccine_makers_shielded_august_12/CARD.png)
