@@ -2096,6 +2096,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### Unnamed officials and The New York Times: four cases, 2002 to 2017
+
+![A crop of the Times story of February 14, 2017 and beside it the FBI's comment, with the words that the statement is misleading and inaccurate marked](figures/unnamed_officials_and_the_new_york_times_2002_2004_2011_2017/CARD.png)
+
+Four cases from 2002 to 2017 show what The New York Times did with what officials told it or asked of it: a story with unnamed officials on Iraq's tubes that the Vice President quoted the same morning, a story on spying held past the election of 2004, the CIA left out of the stories on Raymond Davis in 2011, and a story of 2017 that the FBI's own comment called "misleading and inaccurate as written". What speaks against a big reading: the Times stands by its story of 2017, a Senate report calls an associate of Trump's campaign chairman a Russian intelligence officer, the newspaper also printed the Pentagon Papers and in the end the spying story, and four cases are no rate.
+
+Folder: [figures/unnamed_officials_and_the_new_york_times_2002_2004_2011_2017/](figures/unnamed_officials_and_the_new_york_times_2002_2004_2011_2017/) · [LIMITS](figures/unnamed_officials_and_the_new_york_times_2002_2004_2011_2017/LIMITS.md)
+
 #### The New York Times, 1924: “No Peril to Public Seen in Ethyl Gas.” 170 million Americans had too much lead as children
 
 ![Title: The Times: “No Peril to Public.” A generation got too much lead. Twelve bars, the estimated share of Americans alive in 2015 who had too much lead in their blood as small children, by years of birth: 1940 to 1945 50.9%, 1946 to 1950 62.8%, 1951 to 1955 89.6%, 1956 to 1960 93.7%, 1961 to 1965 97.1%, 1966 to 1970 100.0%, 1971 to 1975 100.0%, 1976 to 1980 99.0%, 1981 to 1985 72.5%, 1986 to 1990 37.0%, 1991 to 1995 23.8%, 1996 to 2000 13.1%. The six groups born 1951 to 1980 are in red.](figures/new_york_times_1924_no_peril_in_leaded_gasoline_170_million_got_too_much_lead_as_children/CARD.png)
