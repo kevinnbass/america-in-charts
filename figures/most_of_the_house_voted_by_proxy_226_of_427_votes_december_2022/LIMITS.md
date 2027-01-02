@@ -1,0 +1,21 @@
+# Limits
+
+- **One vote on one day.** The count is of roll call 549, the final passage of H.R. 2617, the Consolidated Appropriations Act, 2023. On the vote before it, on the rule for the debate, the Record has Chip Roy counting 218 votes by proxy.
+- **"Wasn't there" means recorded by proxy.** The House's papers show who was recorded by a colleague. They don't say where each of these members was, or why. No number of people in the room is given here. The dissent takes 205 as cast in person. That is 431 members less 226, with the four who did not vote inside. The Clerk has 427 votes, and 427 less 226 is 201.
+- **The table and the rules of the count.** The list is "Members Recorded Pursuant to House Resolution 8, 117th Congress", Congressional Record, December 23, 2022, page H10529, the one printed after roll call 549. One entry is one absent member; the name in brackets is the member who cast the vote. A line that begins with a bracket belongs to the line above it. One entry lacks its last bracket: "Torres (NY) (Blunt Rochester".
+- **Two names are spelled otherwise than in the Clerk's list** and were matched by hand: "Good" is Good of Virginia, and "Maloney, Sean P." is Maloney, Sean, of New York. All the other names match letter for letter.
+- **Party** is the party in the Clerk's roll call of that day.
+- **One of the 59 stands on the list twice, in two roles.** Dan Bishop of North Carolina is recorded by Byron Donalds and is named as the proxy of Jody Hice. On the vote before, he was not among the absent. The Record doesn't explain it. It is not used in the post or on the cards.
+- **The six with ten proxies were all Democrats.** The Republicans with the most had nine.
+- **"$1.7 trillion" is the round sum that both sides used.** Rosa DeLauro, who led the bill, spoke of "$1.7 trillion in discretionary resources" (page H10526), Chip Roy of "this $1.7 trillion legislation" (page H10529), and the dissent of a "$1.7 trillion-dollar government funding bill" (page 44). The Senate committee's paper has $772.5 billion for non-defense, $858 billion for defense, $44.9 billion for Ukraine and NATO allies and $40.6 billion for disasters and other matters. Together that is $1,716 billion. It is what the law made available, not what was paid out by a certain day.
+- **"Spent" in the post** means that the House voted for the bill. The Senate passed it, and the President signed it.
+- **Roy made no formal objection.** He reserved the right to object, asked his questions and withdrew. The dissent points out that no member objected that a quorum was lacking.
+- **The exchange came after the vote**, and the chair spoke for the House's rule: under House Resolution 965, section 3(b), a member recorded by proxy counted toward the quorum.
+- **The letters:** the page gives what the rule asked for. It doesn't say that a letter was false: the public health emergency was formally in force.
+- **The president's words** on the pandemic are given as a member of the House told them, not as a quotation.
+- **The ruling** is by the full Fifth Circuit, 9 to 8. An earlier panel of the same court had decided the other way in August 2025. It affirms an order that bars the enforcement of the Pregnant Workers Fairness Act against the State of Texas. It decides nothing for private employers, and the court says that it "extends no further" (page 41).
+- **What the court left open:** whether members must be bodily in the chamber, whether attendance by video would do, and whether votes by proxy are allowed where a quorum is there without them (pages 18 and 36).
+- **"If the government were right"** refers to the view that the government put to the court, as the court tells it on pages 39 and 40. The actual rule had a limit of ten. The dissent calls the example "a red herring" (page 56).
+- **The Supreme Court:** its docket listed no petition under the case's name on January 2, 2027. A petition can take days to appear there.
+- **Titles and last line of the post are a judgment.** "A Congress of one" is ours, not the court's.
+- **Quotations** are word for word; curly quotation marks are printed straight. The yellow on the card is added.

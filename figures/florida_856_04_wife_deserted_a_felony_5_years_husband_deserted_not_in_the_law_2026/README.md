@@ -2,7 +2,7 @@
 
 **Florida's desertion law, as printed for 2026, opens with "Any man who shall in this state desert his wife" and makes it a felony, with up to 5 years in prison. A mother who deserts her children is in the same law. A wife who deserts her husband isn't. The law is from 1897 and was last changed in 1975. Kentucky's law makes a husband liable for "necessaries furnished to her after marriage", and a federal judge wrote in 2019 that Kentucky has no similar law for a wife.**
 
-![Florida Statutes 856.04: Any man who shall in this state desert his wife shall be guilty of a felony of the third degree. He deserts her: 5 years in prison at most. She deserts him: nothing, this law has no line for it](CARD.png)
+![Florida Statutes 856.04: Any man who shall in this state desert his wife shall be guilty of a felony of the third degree. He deserts her: 5 years in prison, the normal limit. She deserts him: nothing, this law has no line for it](CARD.png)
 
 ## Who is in Florida's law
 
@@ -62,7 +62,7 @@ These are two laws in two states. They say what the law says and not how often a
 
 ## Sources
 
-1. Florida Senate, 2026 Florida Statutes: https://www.flsenate.gov/Laws/Statutes/2026/856.04 and, in the same place, 775.082, 775.083, 61.052, 61.09 and 827.06
+1. Florida Senate, 2026 Florida Statutes: https://www.flsenate.gov/Laws/Statutes/2026/856.04 and, in the same place, 775.082, 775.083, 775.084, 61.052, 61.09 and 827.06
 2. Office of the State Attorney, 15th Judicial Circuit, Palm Beach County, Charge Book 2026, August 25, 2026: https://sa15.org/wp-content/uploads/ChargeBook-2026-3.pdf
 3. Florida Supreme Court, 367 So. 2d 1020, February 8, 1979: https://www.courtlistener.com/opinion/7567659/cooper-v-state/
 4. Florida First District Court of Appeal, 480 So. 2d 1366, December 30, 1985: https://www.courtlistener.com/opinion/1646031/shands-teaching-hosp-clinics-v-smith/

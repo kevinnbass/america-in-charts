@@ -2,6 +2,7 @@ file_here	address	day	sha256_of_the_saved_file	what
 sources/passages.tsv	https://www.flsenate.gov/Laws/Statutes/2026/856.04	2027-01-02	5dc5d709c5befef71b84b3fc12d02457d31a607c7b1cbab06548b6b767eb62bb	Florida Statutes 2026, 856.04 Desertion; withholding support; proviso
 sources/passages.tsv	https://www.flsenate.gov/Laws/Statutes/2026/775.082	2027-01-02	99a33f0ced6aedee2868d54012dfdb4cb7abefe6a5ac5f2610f2eeaff5c4c78c	Florida Statutes 2026, 775.082 Penalties
 sources/passages.tsv	https://www.flsenate.gov/Laws/Statutes/2026/775.083	2027-01-02	73d01b9bf2b55028cb3a7e9cb12f29cec91c91a9c70791946aa3fb39b98beebf	Florida Statutes 2026, 775.083 Fines
+LIMITS.md	https://www.flsenate.gov/Laws/Statutes/2026/775.084	2027-01-02	83b4d1676b250383c35f471f47c5419bcf961a37e77970ba74c1187e62138208	Florida Statutes 2026, 775.084 habitual offenders
 sources/passages.tsv	https://www.flsenate.gov/Laws/Statutes/2026/61.052	2027-01-02	e5654bc4da9a36ef4dbabc86edea7b0fe1eefd51be62a667c11fd8d5c1bcb247	Florida Statutes 2026, 61.052 Dissolution of marriage
 README.md	https://www.flsenate.gov/Laws/Statutes/2026/61.09	2027-01-02	c8e327bb474e16028c7e482deb1cc9a31f2bcd2c38142057f705bb441512aa9b	Florida Statutes 2026, 61.09 Alimony and child support unconnected with dissolution
 sources/passages.tsv	https://www.flsenate.gov/Laws/Statutes/2026/827.06	2027-01-02	4d1659e4a33fc82bcc273dc8ba0e0d5408886093107d2045bde25365af95670e	Florida Statutes 2026, 827.06 Nonsupport of dependents

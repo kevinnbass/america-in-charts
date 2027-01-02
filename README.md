@@ -1146,6 +1146,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Most of the House voted by proxy on $1.7 trillion: 226 of 427 votes, December 23, 2022
+
+![427 squares, one for each vote: 226 cast by somebody else, 201 cast in person; below, the court's sentence: "Proxy presence" does not count](figures/most_of_the_house_voted_by_proxy_226_of_427_votes_december_2022/CARD.png)
+
+On December 23, 2022, the House passed a $1.7 trillion spending bill with 226 of 427 votes cast by a colleague for a member who wasn't there (135 Democrats, 91 Republicans), 59 members cast those votes and six of them cast ten each, and on November 20, 2026, a federal appeals court held that members present only by proxy can't be counted for a quorum. What speaks against a big reading: the vote was 9 to 8 with a strong dissent, the rule was made for Covid and used by both parties, each vote had to follow the absent member's instruction, and the ruling stops one part of the law for one employer, the State of Texas.
+
+Folder: [figures/most_of_the_house_voted_by_proxy_226_of_427_votes_december_2022/](figures/most_of_the_house_voted_by_proxy_226_of_427_votes_december_2022/) · [LIMITS](figures/most_of_the_house_voted_by_proxy_226_of_427_votes_december_2022/LIMITS.md)
+
 #### A pregnant Amazon worker asked for a chair in April 2025. In June she was fired
 
 ![The manager's words, cut from the complaint: No, because you don't have an accommodation. If I give you a chair, I have to give everybody else a chair. Below them four dates of 2025: April, she asks for a chair; June 16, out in a wheelchair, to a hospital; June 17, warned that she could be fired; June 22, fired](figures/a_pregnant_amazon_worker_asked_for_a_chair_in_april_2025_fired_june_22_2025/CARD.png)

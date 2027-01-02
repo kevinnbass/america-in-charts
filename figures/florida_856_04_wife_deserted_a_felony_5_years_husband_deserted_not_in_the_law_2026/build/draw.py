@@ -42,7 +42,7 @@ def card1():
     y = c.marked(y, f'"{a} ... {b}"', ['Any man', 'desert his wife', 'felony'], 176) + 70
     m = (L + R) // 2; h = 640
     c.d.rectangle([L, y, m - 25, y + h], fill=MARK); c.d.rectangle([m + 25, y, R, y + h], outline=LINE, width=6)
-    for x, who, big, small, col in ((L + 60, 'HE DESERTS HER', f'{YEARS} years', 'in prison at most', ACCT), (m + 85, 'SHE DESERTS HIM', 'Nothing', 'this law has no line for it', INK2)):
+    for x, who, big, small, col in ((L + 60, 'HE DESERTS HER', f'{YEARS} years', 'in prison, the normal limit', ACCT), (m + 85, 'SHE DESERTS HIM', 'Nothing', 'this law has no line for it', INK2)):
         c.t(x, y + 50, who, 92, col, 700); c.t(x - 6, y + 165, big, 270, col, 700); c.t(x, y + 505, small, 90, INK2)
     y += h + 75
     c.foot(y, ['A mother who deserts her children is in the law, too. A husband is safe if there were', 'grounds for divorce and he supported his children. This is the law, not a count of cases.', 'Source: Florida Senate, 2026 Florida Statutes, 856.04 and 775.082.'], 'CARD.png')
