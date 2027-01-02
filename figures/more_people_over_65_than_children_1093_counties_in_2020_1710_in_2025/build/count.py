@@ -23,8 +23,10 @@ def check(ok):
     ok('the 17', s(B), ['Connecticut', 'Delaware', 'Florida', 'Hawaii', 'Maine', 'Massachusetts', 'Michigan', 'Montana', 'New Hampshire', 'New Mexico', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'Vermont', 'West Virginia', 'Wisconsin'])
     ok('now Queens, Honolulu and the county around Cleveland, and not in 2020', [(C[B][f][0], older(A, f), older(B, f)) for f in ('36081', '15003', '39035')], [('Queens County', False, True), ('Honolulu County', False, True), ('Cuyahoga County', False, True)])
     ok('aged 65 and older, more', usa(B, 3) - usa(A, 3), 8988997); ok('under 18, fewer', usa(A, 2) - usa(B, 2), 1800879); ok('children still more in the country', (usa(B, 2), usa(B, 3)), (72021348, 64617088))
+    ok('as many of one as of the other', [(C[d][f][0], C[d][f][1], d) for d in (A, B) for f in C[d] if C[d][f][2] == C[d][f][3]], TIES)
     ok('back the other way since 2020', sum(older(A, f) and not older(B, f) for f in C[B]), BACK)
     ok('share of all Americans who live in the 1,710 counties, percent', round(100 * sum(P[f] for f in C[B] if older(B, f)) / sum(P.values())), SHARE)
 P = {r['fips']: int(r['people']) for r in rows('counties_2020_and_2025.tsv.gz') if r['date'] == B}
 BACK, SHARE = 7, 30
+TIES = [('Valley County', 'Montana', '2020-04-01'), ('Divide County', 'North Dakota', '2020-04-01'), ('Cimarron County', 'Oklahoma', '2020-04-01'), ('Baylor County', 'Texas', '2020-04-01'), ('Sutton County', 'Texas', '2025-07-01')]
 if __name__ == '__main__': main(tables, check)

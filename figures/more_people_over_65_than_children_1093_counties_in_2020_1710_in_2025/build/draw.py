@@ -39,6 +39,6 @@ for f, rings in shapes('cb_2024_us_state_20m.zip').items():
     t = at(f)
     for r in rings: g.line([tuple(v * z for v in t(p)) for p in r], fill='#faf9f5', width=8)
 big = big.resize((W, c.H), Image.Resampling.LANCZOS); hi = top - 60; c.i.paste(big.crop((0, int(hi), W, int(top + 1780))), (0, int(hi)))
-y = top + 1690; x = 1225
-for col, txt in ((RUST, 'since 2020 or before'), (ACC, 'new by 2025'), ('#e4dfd2', 'more children')): c.d.rectangle([x, y, x + 70, y + 70], fill=col); c.t(x + 85, y + 35, txt, 60, INK2, 600, 'lm'); x += 85 + c.w(txt, 60, 600) + 45
+y = top + 1690; x = 1005
+for col, txt in ((RUST, 'since 2020 or before'), (ACC, 'new by 2025'), ('#e4dfd2', 'more children, or as many')): c.d.rectangle([x, y, x + 70, y + 70], fill=col); c.t(x + 85, y + 35, txt, 56, INK2, 600, 'lm'); x += 85 + c.w(txt, 56, 600) + 36
 c.save(y + 150, ['April 1, 2020 and July 1, 2025. The country as a whole still has more children: 72.0 million, and 64.6 million people aged 65 and older.', 'Source: U.S. Census Bureau, county estimates by age, 2026, our count.'])
