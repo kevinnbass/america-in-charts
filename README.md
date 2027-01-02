@@ -1162,6 +1162,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Crash with good credit: $3,517. Never crash, with poor credit: $3,942. Car insurance in 2026
+
+![Three bars from zero, typical yearly price of full car insurance: clean record and good credit $2,362, just crashed and good credit $3,517, never crashed and poor credit $3,942](figures/crash_with_good_credit_3517_never_crashed_with_poor_credit_3942_car_insurance_2026/CARD.png)
+
+In NerdWallet's December 2026 analysis, full car insurance for a 35-year-old typically costs $3,517 a year after a crash of the driver's own fault with good credit, and $3,942 with a clean record and poor credit; California, Hawaii and Massachusetts don't allow prices based on credit. What speaks against a big reading: these are middle sample prices for one car and not anybody's bill, the crash is a small one, and two Texas reports of 2004 and 2005 found that people with worse credit file more claims.
+
+Folder: [figures/crash_with_good_credit_3517_never_crashed_with_poor_credit_3942_car_insurance_2026/](figures/crash_with_good_credit_3517_never_crashed_with_poor_credit_3942_car_insurance_2026/) · [LIMITS](figures/crash_with_good_credit_3517_never_crashed_with_poor_credit_3942_car_insurance_2026/LIMITS.md)
+
 #### 23 big Minnesota hospitals had $1.08 billion left from discounted drugs in 2024. The 16 clinics for the poor had $8.1 million
 
 ![Three bars for 23 big hospitals: $1.15 billion paid for the drugs, $126 million paid to run the program, $1.08 billion left after that; below, the words "no legal obligation to pass these discounts on to patients"](figures/minnesota_23_big_hospitals_had_1_08_billion_left_from_drug_discounts_16_clinics_8_million_2024/CARD.png)
@@ -2204,6 +2212,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### In Los Angeles a fifth grade class is set at 26 or 31.5 children, by the race of the neighbors
+
+![Two bars from zero: a fifth grade class is set at 26 children on average where more than 70 percent of the area's students are non-white, and at 31.5 where the share is lower; below, the district's own table with the two rows marked](figures/los_angeles_class_of_26_or_31_5_by_the_neighbors_race_2024_2025/CARD.png)
+
+In Los Angeles a fifth grade class was set at 26 children on average in 2024-2025 if more than 70 percent of the students who live in the school's area are Hispanic, Black, Asian or other non-white, and at 31.5 if not; the rule goes back to a court order of 1981, and about 90 percent of the schools now count as non-white. What speaks against a big reading: the averages are the district's staffing standard and not a count of single classes, up to third grade both kinds of schools are the same, and a federal judge still has to decide whether the rule may stand.
+
+Folder: [figures/los_angeles_class_of_26_or_31_5_by_the_neighbors_race_2024_2025/](figures/los_angeles_class_of_26_or_31_5_by_the_neighbors_race_2024_2025/) · [LIMITS](figures/los_angeles_class_of_26_or_31_5_by_the_neighbors_race_2024_2025/LIMITS.md)
 
 #### A city that had to sue its own schools: 53,000 children on a screen, 15,800 in class, San Francisco, February 2021
 

@@ -1,0 +1,6 @@
+profile	credit	full_coverage	minimum_coverage	source_key
+Clean driving record	good	2362	651	nerd
+One speeding ticket	good	3032	846	nerd
+One at-fault crash	good	3517	955	nerd
+One drunk driving offense	good	4436	1238	nerd
+Clean driving record	poor	3942	1034	nerd

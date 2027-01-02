@@ -1,0 +1,1002 @@
+cds_code	school	kind	students	white	hispanic	black	asian
+19647330100289	N.E.W. Academy of Science and Arts	charter	417	3	410	2	0
+19647330100669	Stella Middle Charter Academy	charter	474	4	378	82	0
+19647330100677	High Tech LA	charter	362	215	114	2	10
+19647330100743	Accelerated Charter Elementary	charter	526	5	516	5	0
+19647330100750	Wallis Annenberg High	charter	484	2	474	8	0
+19647330100800	Central City Value	charter	477	1	453	3	5
+19647330100867	KIPP Los Angeles College Preparatory	charter	529	5	518	1	1
+19647330101196	ICEF View Park Preparatory High	charter	313	0	25	281	0
+19647330101329	William J. Johnston Community Day	district	57	3	41	10	0
+19647330101444	KIPP Academy of Opportunity	charter	466	1	269	185	0
+19647330101618	Richard Riordan Primary Center	district	136	10	113	1	3
+19647330101659	CATCH Prep Charter High, Inc.	charter	125	0	55	67	0
+19647330101675	Oscar De La Hoya Animo Charter High	charter	515	11	495	2	0
+19647330101683	Renaissance Arts Academy	charter	475	117	241	46	44
+19647330102137	Aggeler Community Day	district	23	0	19	3	0
+19647330102335	Ocean Charter	charter	563	272	164	10	22
+19647330102426	PUC Milagro Charter	charter	267	4	258	4	1
+19647330102434	Animo South Los Angeles Charter	charter	585	2	471	103	3
+19647330102442	PUC Lakeview Charter Academy	charter	334	8	308	9	1
+19647330102483	N.E.W. Academy Canoga Park	charter	399	5	370	6	7
+19647330102491	Dr. Theodore T. Alexander Jr. Science Center	charter	616	19	503	62	3
+19647330102541	New Designs Charter	charter	784	15	624	66	1
+19647330102764	Richard A. Alonzo Community Day	district	55	0	53	1	0
+19647330102913	Middle College High	district	361	4	265	83	1
+19647330102921	Dr. Richard A. Vladovic Harbor Teacher Preparation Academy	district	452	11	237	55	37
+19647330106351	Ivy Academia	charter	398	46	248	44	9
+19647330106427	Synergy Charter Academy	charter	318	0	315	3	0
+19647330106831	Animo Venice Charter High	charter	335	11	298	21	1
+19647330106849	Animo Pat Brown	charter	617	4	609	3	0
+19647330106864	Alliance Gertz-Ressler Richard Merkin 6-12 Complex	charter	1031	0	1014	13	1
+19647330106872	Bert Corona Charter	charter	345	5	335	1	0
+19647330106914	Bellingham Elementary	district	390	28	340	7	7
+19647330106922	Maple Primary Center	district	127	0	113	5	0
+19647330106930	Stanford Primary Center	district	112	0	109	1	0
+19647330106948	Charles White Elementary	district	233	0	222	7	3
+19647330106955	Harmony Elementary	district	409	8	382	16	1
+19647330106971	Vista Middle	district	1080	27	982	11	12
+19647330106989	Southeast Middle	district	1215	25	1167	15	0
+19647330106997	Orthopaedic Hospital	district	653	14	596	9	5
+19647330107003	Northridge Academy High	district	832	98	623	25	21
+19647330107011	International Studies Learning Center at Legacy High School Complex	district	867	6	855	1	0
+19647330107755	Port of Los Angeles High	charter	916	86	740	26	12
+19647330108878	CHAMPS - Charter HS of Arts-Multimedia & Performing	charter	424	120	226	38	3
+19647330108886	Gabriella Charter	charter	396	10	355	6	9
+19647330108894	Alliance Judy Ivie Burton Technology Academy High	charter	616	2	604	9	0
+19647330108910	ISANA Nascent Academy	charter	488	1	354	119	0
+19647330108928	Larchmont Charter	charter	1767	607	455	71	399
+19647330108936	Alliance Collins Family College-Ready High	charter	633	3	626	1	1
+19647330109181	Olympic Primary Center	district	96	2	88	1	0
+19647330109199	Lake Street Primary	district	104	1	80	7	5
+19647330109207	Martha Escutia Primary Center	district	179	7	168	0	0
+19647330109223	Garza (Carmen Lomas) Primary Center	district	86	1	84	1	0
+19647330109231	Danny J. Bakewell, Sr., Primary Center	district	170	11	120	14	0
+19647330109249	Hooper Avenue Primary Center	district	142	1	132	6	0
+19647330109256	Mariposa-Nabi Primary Center	district	85	1	74	2	3
+19647330109264	Lexington Avenue Primary Center	district	113	5	89	8	2
+19647330109272	Middleton Primary Center	district	178	0	174	0	1
+19647330109280	Amanecer Primary Center	district	97	0	89	1	0
+19647330109298	Hollywood Elementary	district	175	16	138	6	3
+19647330109306	Washington Primary Center	district	138	0	110	25	0
+19647330109314	Harvard Elementary	district	249	1	214	1	7
+19647330109322	Pacific Boulevard	district	301	3	293	2	0
+19647330109330	Ricardo Lizarraga Elementary	district	368	3	352	6	0
+19647330109348	Aurora Elementary	district	304	3	269	18	0
+19647330109355	John W. Mack Elementary	district	283	1	226	42	4
+19647330109363	Maywood Elementary	district	426	11	413	0	0
+19647330109371	Rosa Parks Learning Center	district	500	17	445	11	9
+19647330109389	Panorama City Elementary	district	443	8	412	10	6
+19647330109397	Maurice Sendak Elementary	district	421	37	346	7	4
+19647330109405	Kingsley Elementary	district	288	22	240	5	10
+19647330109413	Madison Elementary	district	482	2	472	1	4
+19647330109421	Hope Street Elementary	district	338	2	329	0	0
+19647330109439	Cesar Chavez Elementary	district	169	3	157	2	0
+19647330109447	Santee Education Complex	district	1582	18	1484	65	3
+19647330109454	South East High	district	1990	31	1924	28	1
+19647330109462	Maywood Academy High	district	1012	19	985	2	2
+19647330109512	Cal Burke High	district	127	6	118	2	0
+19647330109884	James Jordan Middle	charter	456	6	418	11	5
+19647330109934	Our Community Charter	charter	434	191	154	23	15
+19647330110304	Los Angeles Academy of Arts and Enterprise	charter	201	0	177	3	1
+19647330110668	Frida Kahlo High	district	92	2	82	7	0
+19647330111211	New Heights Charter	charter	394	3	296	90	4
+19647330111484	New Village Girls Academy	charter	86	3	73	8	1
+19647330111492	Alliance Patti And Peter Neuwirth Leadership Academy	charter	603	1	588	7	1
+19647330111500	Alliance Dr. Olga Mohan High	charter	456	4	438	6	1
+19647330111518	Alliance Jack H. Skirball Middle	charter	390	0	286	91	0
+19647330111575	Animo Ralph Bunche Charter High	charter	533	3	519	7	0
+19647330111583	Animo Jackie Robinson High	charter	607	4	551	44	1
+19647330111625	Animo Watts College Preparatory Academy	charter	546	3	471	55	1
+19647330111641	Alliance Ouchi-O'Donovan 6-12 Complex	charter	998	2	890	95	0
+19647330111658	Alliance Marc & Eva Stern Math and Science	charter	558	14	532	2	5
+19647330111955	George De La Torre Jr. Elementary	district	598	14	571	9	0
+19647330111971	Frank del Olmo Elementary	district	456	8	404	4	27
+19647330111989	Charles H. Kim Elementary	district	483	17	242	20	165
+19647330111997	Huntington Park Elementary	district	261	1	257	2	1
+19647330112003	Wilshire Park Elementary	district	329	9	224	25	47
+19647330112011	William Jefferson Clinton Middle	district	622	4	580	35	0
+19647330112029	School of Business and Tourism at Contreras Learning Complex	district	392	7	372	8	0
+19647330112037	East Valley Senior High	district	558	50	464	19	10
+19647330112045	Arleta High	district	1038	14	990	6	5
+19647330112052	Panorama High	district	1316	39	1200	15	9
+19647330112060	Hesby Oaks Leadership Charter	charter	494	318	74	6	26
+19647330112201	PUC Excel Charter Academy	charter	257	3	243	4	2
+19647330112235	California Creative Learning Academy	charter	330	114	126	16	15
+19647330112508	Stella High Charter Academy	charter	555	1	448	97	0
+19647330112870	Contreras Learning Center-Los Angeles School of Global Studies	district	317	17	288	8	0
+19647330114199	John H. Liechty Middle	district	748	6	710	19	7
+19647330114850	West Adams Preparatory High	district	942	19	872	43	2
+19647330114884	Aspire Junior Collegiate Academy	charter	327	0	312	0	0
+19647330114959	Monsenor Oscar Romero Charter Middle	charter	298	5	279	7	4
+19647330114967	Global Education Academy	charter	358	3	343	11	0
+19647330115048	Fenton Primary Center	charter	489	14	450	21	2
+19647330115113	Ivy Bound Academy of Math, Science, and Technology Charter Middle	charter	85	49	29	0	1
+19647330115139	Center for Advanced Learning	charter	237	0	224	12	0
+19647330115253	Discovery Charter Preparatory #2	charter	208	0	204	1	0
+19647330115287	ICEF Vista Middle Academy	charter	194	0	183	9	0
+19647330116509	Alliance Morgan McKinzie High	charter	450	2	444	1	0
+19647330116954	Jack London Community Day	district	23	2	20	1	0
+19647330117028	Dr. James Edward Jones Primary Center	district	96	4	81	10	0
+19647330117036	Enadia Way Technology Charter	charter	213	36	129	5	13
+19647330117044	Roy Romer Middle	district	707	37	637	11	9
+19647330117051	Edward R. Roybal Learning Center	district	1130	15	1016	33	19
+19647330117069	Helen Bernstein High	district	703	36	600	26	8
+19647330117598	Alliance Piera Barbaglia Shaheen Health Services Academy	charter	433	0	359	66	0
+19647330117606	Alliance Leichtman-Levine Family Foundation Environmental Science High	charter	296	9	265	3	1
+19647330117614	New Los Angeles Charter	charter	317	5	276	29	1
+19647330117622	Magnolia Science Academy 4	charter	132	7	113	8	4
+19647330117648	Magnolia Science Academy 6	charter	128	2	114	7	4
+19647330117655	Magnolia Science Academy 7	charter	272	38	188	14	15
+19647330117721	Contreras Learning Center-Academic Leadership Community	district	392	9	365	4	3
+19647330117747	Los Angeles High School of the Arts	district	431	10	369	13	23
+19647330117762	School for the Visual Arts and Humanities	district	512	7	458	10	21
+19647330117846	Para Los Niños Middle	charter	305	7	287	8	1
+19647330117895	Synergy Kinetic Academy	charter	481	0	477	3	1
+19647330117903	KIPP Raices Academy	charter	619	5	602	1	6
+19647330117911	New Millennium Secondary	charter	116	2	62	41	2
+19647330117937	ICEF Vista Elementary Academy	charter	270	1	253	14	0
+19647330117952	ICEF Innovation Los Angeles Charter	charter	237	0	150	87	0
+19647330117978	Goethe International Charter	charter	479	165	144	82	20
+19647330118588	Alain Leroy Locke College Preparatory Academy	charter	1159	29	878	243	2
+19647330119685	New Open World Academy K-12	district	911	24	799	32	31
+19647330119693	UCLA Community K-12	district	887	21	751	19	53
+19647330119701	Sal Castro Middle	district	276	6	249	13	2
+19647330119727	Ramon C. Cortines School of Visual and Performing Arts	district	1102	167	769	68	43
+19647330119735	Young Oak Kim Academy	district	715	14	678	8	7
+19647330119966	Felicitas and Gonzalo Mendez High	district	694	12	670	8	0
+19647330119982	Equitas Academy Charter	charter	427	3	416	3	3
+19647330120014	KIPP Endeavor College Preparatory Charter	charter	518	1	496	15	2
+19647330120022	Valor Academy Middle	charter	510	10	472	5	2
+19647330120030	Alliance College-Ready Middle Academy 4	charter	486	2	461	16	0
+19647330120071	New Designs Charter School-Watts	charter	194	8	61	108	0
+19647330120097	Academia Moderna	charter	408	0	406	0	0
+19647330120360	Daniel Pearl Journalism & Communications Magnet	district	183	50	109	8	7
+19647330120477	Aspire Titan Academy	charter	333	1	317	1	2
+19647330120527	Watts Learning Center Charter Middle	charter	400	2	332	65	0
+19647330120808	Dorothy V. Johnson Community Day	district	27	2	16	9	0
+19647330121079	Ararat Charter	charter	333	303	29	1	0
+19647330121095	Ambassador-Global Leadership	district	472	14	391	14	28
+19647330121103	Ambassador School-Global Education	district	332	9	253	8	18
+19647330121137	Ingenium Charter	charter	296	10	262	5	11
+19647330121285	Alliance Cindy and Bill Simon Technology Academy High	charter	474	2	404	60	0
+19647330121293	Alliance Tennenbaum Family Technology High	charter	174	0	162	1	1
+19647330121699	KIPP Empower Academy	charter	588	4	344	230	0
+19647330121707	KIPP Comienza Community Prep	charter	1075	3	1049	12	4
+19647330121848	Crown Preparatory Academy	charter	446	0	408	35	0
+19647330122101	Carson-Gore Academy of Environmental Studies	district	344	3	319	9	3
+19647330122119	Estrella Elementary	district	453	3	407	35	1
+19647330122127	Quincy Jones Elementary	district	244	3	229	6	0
+19647330122135	Dolores Huerta Elementary	district	321	4	298	16	0
+19647330122143	Dr. Owen Lloyd Knox Elementary	district	669	2	553	94	0
+19647330122150	Wisdom Elementary	district	648	10	599	31	0
+19647330122168	Jaime Escalante Elementary	district	453	1	450	0	0
+19647330122176	Judith F. Baca Arts Academy	district	495	7	454	22	0
+19647330122184	Alta California Elementary	district	588	13	539	1	16
+19647330122192	Julie Korenstein Elementary	district	311	13	272	7	6
+19647330122200	Vista del Valle Dual Language Academy	district	416	5	402	3	1
+19647330122218	Andres and Maria Cardenas Elementary	district	423	15	374	7	5
+19647330122226	Stanley Mosk Elementary	district	490	59	347	18	24
+19647330122234	Carlos Santana Arts Academy	district	371	14	323	22	2
+19647330122242	TEACH Academy of Technologies	charter	471	4	270	195	0
+19647330122333	Math, Science, & Technology Magnet Academy at Roosevelt High	district	534	20	510	0	0
+19647330122341	Esteban Torres East LA Performing Arts Magnet	district	243	0	231	9	1
+19647330122358	Humanitas Academy of Art and Technology at Esteban E. Torres High No. 4	district	398	7	388	1	1
+19647330122366	Social Justice Leadership Academy Magnet at Esteban E. Torres High No 5	district	121	2	118	1	0
+19647330122374	East Los Angeles Renaissance Academy at Esteban E. Torres High No. 2	district	355	4	344	5	1
+19647330122382	Engineering and Technology Academy at Esteban E. Torres High No. 3	district	263	3	259	0	1
+19647330122390	Orchard Academies 2B	district	352	10	339	0	0
+19647330122408	Orchard Academies 2C	district	395	8	382	1	2
+19647330122416	Barack Obama Global Preparation Academy	district	293	6	214	62	1
+19647330122481	Animo Jefferson Charter Middle	charter	427	8	412	6	0
+19647330122556	Citizens of the World Charter School Hollywood	charter	446	150	177	28	30
+19647330122564	Camino Nuevo Elementary #3	charter	743	2	730	3	2
+19647330122606	PUC Lakeview Charter High	charter	444	5	433	3	0
+19647330122614	Aspire Gateway Academy Charter	charter	344	1	326	0	0
+19647330122622	Aspire Firestone Academy Charter	charter	330	1	316	2	0
+19647330122655	ISANA Octavia Academy	charter	363	2	333	3	2
+19647330122721	Aspire Pacific Academy	charter	562	4	508	4	0
+19647330122739	Vista Charter Middle	charter	364	1	341	4	1
+19647330122747	Magnolia Science Academy Bell	charter	385	19	360	1	4
+19647330122754	Valley Charter Elementary	charter	295	79	145	8	27
+19647330122838	Valley Charter Middle	charter	264	25	225	5	3
+19647330122861	Camino Nuevo Charter Academy #2	charter	711	4	686	8	2
+19647330123133	Alliance Susan and Eric Smidt Technology High	charter	239	1	228	4	3
+19647330123141	Alliance Ted K. Tajima High	charter	484	0	470	3	0
+19647330123158	Arts In Action Community Charter	charter	404	1	402	0	0
+19647330123166	ISANA Palmati Academy	charter	360	11	335	3	3
+19647330123984	ISANA Cardinal Academy	charter	294	4	278	2	3
+19647330123992	Animo Ellen Ochoa Charter Middle	charter	280	2	278	0	0
+19647330124008	Animo James B. Taylor Charter Middle	charter	464	14	378	72	0
+19647330124016	Animo Legacy Charter Middle	charter	887	10	582	275	1
+19647330124198	Extera Public	charter	236	8	226	2	0
+19647330124222	Rise Kohyang Middle	charter	280	4	223	14	37
+19647330124362	Valley Academy of Arts and Sciences	district	757	170	470	21	28
+19647330124370	Cesar E. Chavez Learning Academies-Arts/Theatre/Entertain Mag	district	300	15	266	12	2
+19647330124388	Cesar E. Chavez Learning Academies-Social Justice Humanitas Academy	district	417	5	409	2	0
+19647330124396	Cesar E. Chavez Learning Academies-Academy of Scientific Exploration (ASE)	district	420	1	407	4	1
+19647330124404	Cesar E. Chavez Learning Academies-Technology Preparatory Academy	district	321	5	311	3	1
+19647330124412	Sotomayor Arts and Sciences Magnet	district	517	14	475	7	9
+19647330124453	Dr. Julian Nava Learning Academy	district	572	2	541	26	0
+19647330124479	Dr. Maya Angelou Community High	district	971	12	886	66	0
+19647330124487	Public Service Community at Diego Rivera Learning Complex	district	457	2	442	10	0
+19647330124495	Communication and Technology at Diego Rivera Learning Complex	district	505	6	468	29	0
+19647330124503	Diego Rivera Learning Complex Green Design STEAM Academy	district	493	5	472	15	0
+19647330124511	Performing Arts Community at Diego Rivera Learning Complex	district	494	6	455	32	0
+19647330124529	Rancho Dominguez Preparatory	district	701	20	464	147	8
+19647330124560	Synergy Quantum Academy	charter	564	1	551	11	1
+19647330124784	Aspire Slauson Academy Charter	charter	303	0	262	23	0
+19647330124792	Aspire Juanita Tate Academy Charter	charter	323	2	281	14	0
+19647330124800	Aspire Inskeep Academy Charter	charter	308	2	281	24	0
+19647330124818	Los Angeles Leadership Primary Academy	charter	265	2	253	0	5
+19647330124826	Camino Nuevo Charter Academy #4	charter	475	2	447	8	2
+19647330124891	Alliance Renee and Meyer Luskin Academy High	charter	525	1	424	94	0
+19647330124933	PUC Early College Academy for Leaders and Scholars (ECALS)	charter	195	4	190	1	0
+19647330124941	Alliance Margaret M. Bloomfield Technology Academy High	charter	565	2	560	2	0
+19647330125096	Academy for Enriched Sciences	district	291	92	87	9	44
+19647330125609	KIPP Philosophers Academy	charter	398	9	207	174	0
+19647330125625	KIPP Scholar Academy	charter	434	2	246	173	0
+19647330125641	KIPP Sol Academy	charter	465	2	458	1	1
+19647330125864	Ednovate - USC Hybrid High College Prep	charter	521	3	481	29	2
+19647330125971	San Fernando Institute of Applied Media	district	384	7	365	6	0
+19647330125989	STEM Academy at Bernstein High	district	599	24	524	11	16
+19647330126136	Math and Science College Preparatory	charter	557	1	513	37	2
+19647330126169	Equitas Academy #2	charter	437	2	428	3	3
+19647330126177	Citizens of the World Charter School Silver Lake	charter	718	129	396	60	36
+19647330126193	Citizens of the World Charter School Mar Vista	charter	497	87	260	80	16
+19647330126375	Sally Ride Elementary: A SMArT Academy	district	367	3	338	19	0
+19647330126383	Playa Vista Elementary	district	488	148	84	72	64
+19647330126391	Lucille Roybal-Allard Elementary	district	477	6	461	4	0
+19647330126409	Willow Elementary	district	420	1	410	1	0
+19647330126417	Marguerite Poindexter LaMotte Elementary	district	449	1	397	45	1
+19647330126425	Gerald A. Lawson Academy of the Arts, Mathematics and Science	district	480	5	402	56	0
+19647330126433	Dr. Lawrence H. Moore Math, Science, Technology Academy	district	454	4	432	14	0
+19647330126441	Michelle Obama Elementary	district	570	11	501	12	7
+19647330126458	Walnut Park Middle A School of Social Justice and Service Learning	district	371	6	365	0	0
+19647330126466	Walnut Park Middle B Science, Technology, Engineering and Mathematics Academy	district	365	8	354	0	0
+19647330126482	Augustus Hawkins High	district	1122	30	898	182	2
+19647330126516	Linda Esperanza Marquez High A Huntington Park Institute of Applied Medicine	district	729	9	716	0	1
+19647330126524	Linda Esperanza Marquez High B LIBRA Academy	district	615	17	594	0	0
+19647330126532	Linda Esperanza Marquez High C School of Social Justice	district	541	11	514	13	0
+19647330126540	Science, Technology, Engineering, Arts and Mathematics at Legacy High School Complex	district	524	11	510	0	0
+19647330126557	Visual and Performing Arts at Legacy High School Complex	district	411	6	401	2	0
+19647330126573	Mervyn M. Dymally High	district	654	6	516	124	0
+19647330126581	Harry Bridges Span	district	1171	12	1122	20	1
+19647330126599	Sylmar Leadership Academy	district	850	18	792	17	1
+19647330126607	Porter Ranch Community	district	1312	311	203	53	438
+19647330126615	Academies of Education and Empowerment at Carson High	district	474	17	291	53	19
+19647330126623	Academy of Medical Arts at Carson High	district	438	10	184	31	30
+19647330126797	Aspire Centennial College Preparatory Academy	charter	527	3	508	8	0
+19647330127670	KIPP Iluminar Academy	charter	593	2	583	1	2
+19647330127787	Humanities and Arts (HARTS) Academy of Los Angeles	district	296	19	190	59	7
+19647330127795	Contreras Learning Center-School of Social Justice	district	326	7	308	7	0
+19647330127803	Early College Academy-LA Trade Tech College	district	272	5	248	12	0
+19647330127886	City Language Immersion Charter	charter	380	16	302	49	3
+19647330127894	Valor Academy High	charter	492	2	464	4	1
+19647330127910	Camino Nuevo High #2	charter	512	2	503	0	1
+19647330127936	PREPA TEC - Los Angeles	charter	319	1	316	1	0
+19647330127985	Ingenium Charter Middle	charter	179	4	161	8	1
+19647330128009	Alliance Virgil Roberts Leadership Academy	charter	399	1	288	104	0
+19647330128033	Alliance College-Ready Middle Academy 8	charter	396	0	393	0	0
+19647330128041	Alliance Kory Hunter Middle	charter	470	6	449	12	0
+19647330128058	Alliance College-Ready Middle Academy 12	charter	496	3	474	7	0
+19647330128132	Extera Public School No. 2	charter	121	2	119	0	0
+19647330128371	New Horizons Charter Academy	charter	141	34	78	12	4
+19647330128512	KIPP Academy of Innovation	charter	476	1	467	2	1
+19647330128710	Dr. Sammy Lee Medical and Health Science Magnet Elementary	district	551	19	309	29	115
+19647330129270	Animo Mae Jemison Charter Middle	charter	441	2	349	87	0
+19647330129460	KIPP Vida Preparatory Academy	charter	562	0	383	163	0
+19647330129536	Boyle Heights Hilda Solis High	district	256	3	248	3	1
+19647330129585	Nava College Preparatory Academy	district	598	6	572	18	0
+19647330129593	PUC Inspire Charter Academy	charter	210	1	205	2	0
+19647330129619	PUC Community Charter Elementary	charter	298	1	290	1	0
+19647330129627	TEACH Tech Charter High	charter	363	4	244	113	0
+19647330129650	Equitas Academy #3 Charter	charter	435	2	418	4	5
+19647330129858	Everest Value	charter	380	3	358	15	0
+19647330129866	Village Charter Academy	charter	307	8	263	17	7
+19647330130997	Sylmar Biotech Health and Engineering Magnet	district	205	6	188	3	2
+19647330131466	Fenton STEM Academy: Elementary Center for Science Technology Engineering and Mathematics	charter	288	48	219	10	2
+19647330131722	Fenton Charter Leadership Academy	charter	313	35	263	7	3
+19647330131771	KIPP Ignite Academy	charter	448	2	252	180	0
+19647330131797	KIPP Promesa Prep	charter	495	4	480	7	1
+19647330131821	Collegiate Charter High School of Los Angeles	charter	141	1	135	3	0
+19647330131904	Libertas College Preparatory Charter	charter	301	2	233	62	0
+19647330132027	University Preparatory Value High	charter	493	2	474	2	11
+19647330132084	Alliance Marine - Innovation and Technology 6-12 Complex	charter	1100	22	1033	9	8
+19647330132126	Bert Corona Charter High	charter	220	4	211	4	0
+19647330132282	Ednovate - East College Prep	charter	314	3	298	5	1
+19647330132928	Anahuacalmecac International University Preparatory of North America	charter	252	0	63	2	0
+19647330133272	PUC Triumph Charter Academy and PUC Triumph Charter High	charter	794	17	763	2	2
+19647330133280	PUC Nueva Esperanza Charter Academy	charter	351	6	340	1	2
+19647330133298	PUC CALS Middle School and Early College High	charter	265	8	248	4	1
+19647330133603	Girls Academic Leadership Academy, Dr. Michelle King School for Sci, Tech, Eng and Math	district	720	221	206	93	76
+19647330133686	Equitas Academy 4	charter	456	1	450	1	0
+19647330133694	Valor Academy Elementary	charter	387	8	350	7	5
+19647330133702	New Los Angeles Charter Elementary	charter	160	11	98	45	0
+19647330133710	Girls Athletic Leadership School Los Angeles	charter	161	10	134	10	0
+19647330133736	Science Academy STEM Magnet	district	536	194	41	7	234
+19647330133744	Fourth Street Primary Center	district	206	1	200	0	0
+19647330133868	Rise Kohyang High	charter	470	6	339	19	92
+19647330134023	Animo Florence-Firestone Charter Middle	charter	437	3	428	5	0
+19647330134205	Arts in Action Community Middle	charter	258	0	255	1	0
+19647330135509	Gabriella Charter 2	charter	383	6	359	11	0
+19647330135517	KIPP Corazon Academy	charter	1070	5	1041	6	9
+19647330135616	Crete Academy	charter	284	0	90	183	0
+19647330135632	WISH Academy High	charter	283	37	86	117	12
+19647330135681	Horace Mann UCLA Community	district	440	5	226	194	0
+19647330135707	Katherine Johnson STEM Academy	district	133	9	35	68	1
+19647330135715	Ednovate - Esperanza College Prep	charter	517	4	509	0	0
+19647330135723	Ednovate - Brio College Prep	charter	500	6	461	19	2
+19647330135855	Maywood Center for Enriched Studies	district	1093	66	1012	4	2
+19647330135921	WISH Community	charter	860	289	243	133	51
+19647330135954	ISANA Himalia Academy	charter	655	1	645	3	0
+19647330135996	Boys Academic Leadership Academy	district	69	0	15	52	0
+19647330136986	STEM Preparatory Elementary	charter	303	5	242	49	0
+19647330136994	Rise Kohyang Elementary	charter	278	2	214	17	32
+19647330137083	University Pathways Medical Magnet Academy	district	110	0	87	21	0
+19647330137091	University Pathways Public Service Academy	district	121	3	100	18	0
+19647330137463	California Creative Learning Academy MS	charter	98	29	56	5	0
+19647330137471	High Tech LA Middle	charter	250	215	22	4	3
+19647330137513	Learning by Design Charter	charter	114	0	48	63	1
+19647330137521	Vox Collegiate of Los Angeles	charter	224	1	186	36	0
+19647330137562	Matrix for Success Academy	charter	259	4	239	11	1
+19647330137604	Stella Elementary Charter Academy	charter	258	1	195	50	1
+19647330137612	Valley International Preparatory High	charter	259	128	87	11	8
+19647330138305	TEACH Preparatory Mildred S. Cunningham & Edith H. Morris Elementary	charter	271	4	145	119	0
+19647330138883	Equitas Academy 6	charter	211	2	200	3	2
+19647330139089	Vista Horizon Global Academy	charter	154	0	144	4	4
+19647330139097	Scholarship Prep - South Bay	charter	421	10	313	81	3
+19647330139121	Equitas Academy 5	charter	184	1	168	3	5
+19647330139832	Citizens of the World Charter School West Valley	charter	409	145	144	40	22
+19647330140004	El Rio Community	charter	316	131	126	3	12
+19647330140046	Valley Oaks Center for Enriched Studies	district	372	12	343	5	4
+19647330140111	Invictus Leadership Academy	charter	161	0	87	72	0
+19647330140129	Ednovate - South LA College Prep	charter	394	4	325	57	0
+19647330140749	Citizens of the World Charter School East Valley	charter	441	220	122	23	11
+19647330141523	Virtual Academy of Business & Entrepreneurship	district	641	52	435	111	8
+19647330141531	Virtual Academy of International Studies/Humanities (World Languages and Cultures)	district	665	59	497	66	10
+19647330141549	Computer Science Virtual Academy	district	765	71	525	94	20
+19647330141556	Virtual Academy STEAM	district	816	67	590	110	17
+19647330141564	Leadership & Public Service Virtual Academy	district	573	48	419	77	7
+19647330141572	Virtual Academy of the Arts & Entertainment	district	878	46	647	120	11
+19647330141630	Iovine and Young Center	district	74	2	17	48	1
+19647330164780	Ednovate - Encore Arts and Media College Prep	charter	48	0	47	1	0
+19647331930064	William Tell Aggeler Opportunity High	district	61	2	54	2	1
+19647331930296	Harris Newmark Continuation	district	130	5	120	3	0
+19647331930387	Central High	district	242	5	214	16	3
+19647331930403	Whitney Young Continuation	district	25	0	11	12	1
+19647331930429	View Park Continuation	district	20	0	9	11	0
+19647331930486	Moneta Continuation	district	46	2	30	11	1
+19647331930551	San Antonio Continuation	district	82	2	78	2	0
+19647331930577	Pueblo de Los Angeles Continuation	district	80	1	76	3	0
+19647331930619	Harold McAlister High (Opportunity)	district	34	1	31	1	0
+19647331930650	Phineas Banning Senior High	district	2422	47	2277	40	9
+19647331930692	Thomas Riley High	district	23	0	22	1	0
+19647331930734	Angel's Gate (Continuation)	district	80	5	65	7	0
+19647331930783	Phoenix Continuation	district	61	6	47	5	2
+19647331930791	Mt. Lukens Continuation	district	38	3	34	1	0
+19647331930866	Bell Senior High	district	2088	105	1954	7	5
+19647331930924	Belmont Senior High	district	614	14	537	15	19
+19647331930940	John R. Wooden High	district	91	1	85	3	0
+19647331930973	Simon Rodia Continuation	district	89	1	83	5	0
+19647331931047	Birmingham Community Charter High	charter	3162	148	2726	122	35
+19647331931054	Westside Global Awareness Magnet	district	241	11	135	77	1
+19647331931070	Mid-City's Prescott School of Enriched Sciences	district	220	12	136	39	13
+19647331931336	Cheviot Hills Continuation	district	25	1	17	6	0
+19647331931377	Amelia Earhart Continuation	district	69	2	60	2	0
+19647331931385	Albert Einstein Continuation	district	50	1	45	1	1
+19647331931393	Highland Park Continuation	district	55	1	48	1	2
+19647331931435	Robert H. Lewis Continuation	district	74	4	69	1	0
+19647331931450	Jack London Continuation	district	62	2	55	3	0
+19647331931468	Metropolitan Continuation	district	62	1	60	1	0
+19647331931476	Canoga Park Senior High	district	1389	88	1202	36	23
+19647331931484	Mission Continuation	district	127	4	119	2	0
+19647331931500	Owensmouth Continuation	district	79	2	73	0	2
+19647331931518	George S. Patton Continuation	district	37	1	23	10	0
+19647331931526	Carson Senior High	district	1407	47	809	238	41
+19647331931534	Will Rogers Continuation	district	136	6	120	8	0
+19647331931559	Stoney Point Continuation	district	105	12	84	3	1
+19647331931633	Diane S. Leichman Career Preparatory and Transition Center	district	142	41	70	11	11
+19647331931682	Zane Grey Continuation	district	77	8	63	5	1
+19647331931690	Independence Continuation	district	103	10	89	3	0
+19647331931708	Chatsworth Charter High	charter	1743	265	1049	85	202
+19647331931716	Lake Balboa College Preparatory Magnet K-12	district	590	280	221	11	29
+19647331931856	Whitman Continuation	district	45	1	33	8	0
+19647331931864	Grover Cleveland Charter High	charter	2719	454	1734	83	233
+19647331931930	Dan M. Issacs Avalon High	district	48	2	43	1	0
+19647331931955	Ellington (Duke) High (Continuation)	district	43	1	24	17	0
+19647331931971	John Hope Continuation	district	87	3	79	5	0
+19647331931989	Monterey Continuation	district	32	0	32	0	0
+19647331931997	Odyssey Continuation	district	100	0	98	1	0
+19647331932128	Crenshaw Science, Technology, Engineering, Math and Medicine Magnet	district	503	9	174	295	0
+19647331932250	Henry David Thoreau Continuation	district	44	11	25	3	2
+19647331932318	Eagle Tree Continuation	district	18	0	13	4	0
+19647331932334	Jane Addams Continuation	district	90	8	76	0	0
+19647331932342	Evergreen Continuation	district	67	1	63	0	0
+19647331932383	Susan Miller Dorsey Senior High	district	853	17	451	361	0
+19647331932540	Eagle Rock High	district	2031	386	1077	20	121
+19647331932623	El Camino Real Charter High	charter	3046	1006	1028	146	308
+19647331932821	Boyle Heights Continuation	district	34	1	32	1	0
+19647331932847	Los Angeles Center for Enriched Studies	district	1357	364	473	218	192
+19647331932888	Downtown Business High	district	819	31	470	19	232
+19647331932896	Arroyo Seco Museum Science	district	413	33	360	3	4
+19647331932920	Fairfax Senior High	district	1495	165	873	197	179
+19647331932987	John H. Francis Polytechnic	district	2124	86	1918	22	41
+19647331933001	King/Drew Medical Magnet High	district	1381	13	657	654	4
+19647331933043	Benjamin Franklin Senior High	district	1284	53	1162	15	18
+19647331933118	John C. Fremont Senior High	district	1889	33	1691	134	1
+19647331933233	Sherman Oaks Center for Enriched Studies	district	1712	637	613	61	186
+19647331933241	Gardena Senior High	district	1343	22	879	335	28
+19647331933381	James A. Garfield Senior High	district	2237	29	2182	11	4
+19647331933746	Granada Hills Charter	charter	5927	1355	2588	243	1001
+19647331933795	Ulysses S. Grant Senior High	district	1774	659	942	60	25
+19647331933852	Alexander Hamilton Senior High	district	2055	258	1128	509	45
+19647331934033	Hollywood Senior High	district	1025	133	673	143	26
+19647331934157	Huntington Park Senior High	district	1479	17	1435	11	3
+19647331934371	Thomas Jefferson Senior High	district	564	15	505	32	2
+19647331934454	Jordan High	district	797	21	628	142	1
+19647331935121	Abraham Lincoln Senior High	district	913	12	700	17	168
+19647331935352	Los Angeles Senior High	district	978	27	827	83	23
+19647331935519	Manual Arts Senior High	district	1001	11	835	131	3
+19647331935568	John Marshall Senior High	district	1842	345	1122	35	146
+19647331935717	Joaquin Miller Career and Transition Center	district	164	32	112	7	3
+19647331935865	James Monroe High	district	1905	66	1717	40	14
+19647331936160	Nathaniel Narbonne Senior High	district	1549	47	1067	283	38
+19647331936350	North Hollywood Senior High	district	2444	502	1480	60	257
+19647331937085	Ramona Opportunity High	district	13	1	12	0	0
+19647331937226	Reseda Charter High	charter	1339	171	1002	44	59
+19647331937424	Theodore Roosevelt Senior High	district	1678	41	1617	13	1
+19647331937622	San Fernando Senior High	district	1608	31	1540	17	5
+19647331937838	San Pedro Senior High	district	2398	342	1643	198	43
+19647331938307	South Gate Senior High	district	1681	30	1627	11	2
+19647331938554	Sylmar Charter High	charter	1463	29	1392	19	6
+19647331938612	Taft Charter High	charter	2221	881	867	132	175
+19647331938885	University High School Charter	charter	1385	162	789	296	65
+19647331938968	Van Nuys Senior High	district	1969	228	1383	58	177
+19647331939040	Venice Senior High	district	2293	448	1218	267	136
+19647331939107	Verdugo Hills Senior High	district	1195	347	765	15	18
+19647331939305	George Washington Preparatory High	district	738	10	441	254	1
+19647331939479	WESM Health/Sports Medicine	district	589	7	95	444	9
+19647331939784	Joseph Pomeroy Widney Career Preparatory and Transition Center	district	264	8	201	35	8
+19647331939859	Woodrow Wilson Senior High	district	1260	33	1177	15	28
+19647331939941	John F. Kennedy High	district	2152	258	1674	28	68
+19647331995448	Francisco Bravo Medical Magnet High	district	1497	39	1250	26	109
+19647331995794	Youth Opportunities Unlimited	district	51	1	30	20	0
+19647331995836	Palisades Charter High	charter	2920	1480	691	253	174
+19647331996073	Tri-C Community Day	district	231	3	206	18	1
+19647331996115	City of Angels	district	1058	96	781	110	14
+19647331996610	Los Angeles Leadership Academy	charter	322	4	304	1	5
+19647331996651	CDS Secondary	district	17	0	15	2	0
+19647336015705	Albion Street Elementary	district	121	0	104	3	12
+19647336015713	Aldama Elementary	district	329	33	281	0	3
+19647336015721	Alexandria Avenue Elementary	district	502	7	457	3	12
+19647336015739	Allesandro Elementary	district	267	14	221	7	3
+19647336015747	Alta Loma Elementary	district	381	12	309	42	2
+19647336015754	Ambler Avenue Elementary	district	445	2	107	322	3
+19647336015762	Amestoy Elementary	district	623	6	448	118	20
+19647336015770	Anatola Avenue Elementary	district	269	17	220	6	4
+19647336015796	Andasol Avenue Elementary	district	411	48	249	19	22
+19647336015804	Angeles Mesa Elementary	district	297	8	186	82	0
+19647336015812	Ann Street Elementary	district	79	2	58	14	1
+19647336015820	Annalee Avenue Elementary	district	194	0	25	152	2
+19647336015838	Annandale Elementary	district	90	2	81	1	2
+19647336015846	Apperson Street Elementary	district	355	151	145	4	4
+19647336015853	Aragon Avenue Elementary	district	205	9	187	2	1
+19647336015861	Arlington Heights Elementary	district	308	7	262	27	2
+19647336015879	Arminta Street Elementary	district	317	12	283	2	7
+19647336015887	Ascot Avenue Elementary	district	610	4	580	16	1
+19647336015895	Atwater Avenue Elementary	district	332	55	203	7	6
+19647336015903	Avalon Gardens Elementary	district	171	1	92	72	0
+19647336015929	Baldwin Hills Elementary	district	417	13	59	314	0
+19647336015945	Bandini Street Elementary	district	232	6	193	11	5
+19647336015952	Barton Hill Elementary	district	329	4	266	52	0
+19647336015960	Bassett Street Elementary	district	609	21	535	16	9
+19647336015978	Beachy Avenue Elementary	district	398	18	361	1	2
+19647336015986	Beckford Charter for Enriched Studies	charter	588	180	216	4	71
+19647336015994	Beethoven Street Elementary	district	315	80	185	17	11
+19647336016018	Belvedere Elementary	district	526	1	515	0	0
+19647336016026	Bertrand Avenue Elementary	district	326	23	263	2	14
+19647336016034	Blythe Street Elementary	district	323	17	270	5	19
+19647336016042	Bonita Street Elementary	district	399	5	232	47	9
+19647336016059	Braddock Drive Elementary	district	541	40	193	28	155
+19647336016067	Brainard Elementary	district	160	19	117	15	0
+19647336016075	Breed Street Elementary	district	258	2	250	3	2
+19647336016083	Brentwood Science	district	224	14	121	71	7
+19647336016091	Bridge Street Elementary	district	180	3	170	1	2
+19647336016109	Broad Avenue Elementary	district	441	4	395	11	1
+19647336016117	Broadacres Avenue Elementary Visual & Performing Arts Magnet	district	275	2	44	197	1
+19647336016125	Broadway Elementary	district	546	70	131	20	139
+19647336016133	Brockton Avenue Elementary	district	189	19	143	10	3
+19647336016141	Brooklyn Avenue	district	510	0	505	1	1
+19647336016158	Bryson Avenue Elementary	district	706	10	686	2	0
+19647336016166	Buchanan Street Elementary	district	278	26	217	3	3
+19647336016174	Budlong Avenue Elementary	district	624	6	506	99	2
+19647336016182	Burbank Boulevard Elementary	district	319	57	179	11	7
+19647336016208	Burton Street Elementary	district	274	9	233	4	4
+19647336016216	Bushnell Way Elementary	district	157	3	143	4	1
+19647336016224	Cabrillo Avenue Elementary	district	303	5	252	27	0
+19647336016232	Cahuenga Elementary	district	355	10	219	5	94
+19647336016240	Calabash Charter Academy	charter	409	218	68	19	21
+19647336016257	Calahan Street Elementary	district	474	53	283	28	39
+19647336016265	Calvert Charter for Enriched Studies	charter	324	48	177	36	12
+19647336016273	Camellia Avenue Elementary	district	433	7	407	4	2
+19647336016281	Canfield Avenue Elementary	district	285	130	61	13	10
+19647336016299	Canoga Park Elementary	district	462	19	405	7	9
+19647336016307	Cantara Street Elementary	district	357	19	281	3	9
+19647336016315	Canterbury Avenue Elementary	district	578	8	516	2	16
+19647336016323	Canyon Charter Elementary	charter	391	175	37	4	15
+19647336016331	Capistrano Avenue Elementary	district	415	51	282	15	23
+19647336016349	Caroldale Learning Community	district	620	11	296	56	23
+19647336016356	Carpenter Community Charter	charter	863	406	117	17	47
+19647336016364	Carson Street Elementary	district	623	7	366	54	19
+19647336016372	Carthay Elementary Of Environmental Studies Magnet	district	327	75	147	74	12
+19647336016380	Castelar Street Elementary	district	626	99	179	16	294
+19647336016398	Castle Heights Elementary	district	501	154	199	41	37
+19647336016406	Catskill Avenue Elementary	district	419	5	339	26	3
+19647336016414	Century Park Elementary	district	256	0	122	112	1
+19647336016422	Chandler Elementary	district	450	125	174	25	16
+19647336016430	Chapman Elementary	district	406	5	205	71	71
+19647336016448	Charnock Road Elementary	district	281	20	188	22	17
+19647336016455	Chase Street Elementary	district	436	15	367	1	13
+19647336016463	Chatsworth Park ES Urban Planning/Community Development Magnet	district	422	75	198	20	54
+19647336016471	Cheremoya Avenue Elementary	district	161	40	94	9	5
+19647336016489	Cienega Elementary	district	370	5	308	40	0
+19647336016497	Cimarron Avenue Elementary	district	261	2	63	156	1
+19647336016505	City Terrace Elementary	district	313	4	275	1	14
+19647336016513	Clifford Street Elementary Math & Technology Magnet	district	128	26	70	3	5
+19647336016521	Clover Avenue Elementary	district	468	95	99	26	151
+19647336016539	Coeur D'Alene Avenue Elementary	district	295	123	54	9	14
+19647336016547	Cohasset Street Elementary	district	451	26	397	4	9
+19647336016554	Coldwater Canyon Elementary	district	570	31	478	8	4
+19647336016562	Colfax Charter Elementary	charter	774	350	185	25	34
+19647336016570	Coliseum Street Elementary	district	218	4	97	107	1
+19647336016604	Commonwealth Avenue Elementary	district	504	26	370	14	27
+19647336016612	Compton Avenue Elementary	district	265	6	202	42	0
+19647336016620	Corona Avenue Elementary	district	542	8	533	0	0
+19647336016638	Betty Plasencia Elementary	district	411	16	360	14	8
+19647336016646	Cowan Avenue Elementary	district	377	6	70	229	3
+19647336016653	Crescent Heights Boulevard Elementary	district	204	5	113	63	4
+19647336016661	Crestwood Street STEAM Magnet	district	289	37	178	33	3
+19647336016679	Christopher Dena Elementary	district	313	3	297	9	2
+19647336016687	Dahlia Heights Elementary	district	410	155	111	2	18
+19647336016695	Danube Avenue Elementary	district	259	21	190	6	3
+19647336016703	Darby Avenue Elementary	district	412	80	191	13	49
+19647336016711	Dayton Heights Elementary	district	214	0	193	8	5
+19647336016729	Dearborn Elementary Charter Academy	charter	527	91	308	22	18
+19647336016737	Del Amo Elementary	district	285	5	166	35	8
+19647336016745	Delevan Drive Elementary	district	483	98	204	5	28
+19647336016752	Denker Avenue Elementary	district	670	13	417	46	94
+19647336016778	Dixie Canyon Community Charter	charter	635	293	127	16	26
+19647336016786	Dolores Street Elementary	district	370	5	241	37	12
+19647336016794	Dominguez Elementary	district	450	3	375	23	2
+19647336016802	Dorris Place Elementary	district	230	11	181	5	18
+19647336016810	Tom Bradley Global Awareness Magnet	district	140	0	52	74	0
+19647336016828	Dyer Street Elementary	district	539	5	512	8	0
+19647336016836	Eagle Rock Elementary	district	755	188	316	13	54
+19647336016844	Eastman Avenue Elementary	district	545	1	539	2	0
+19647336016851	El Dorado Avenue Elementary	district	364	8	343	3	2
+19647336016869	El Oro Way Charter For Enriched Studies	charter	434	218	83	6	24
+19647336016877	El Sereno Elementary	district	222	6	208	4	0
+19647336016885	Elizabeth Learning Center	district	1257	18	1223	4	2
+19647336016893	Elysian Heights ES Arts Magnet	district	401	139	156	9	10
+19647336016901	Emelita Street Elementary	district	275	66	144	10	3
+19647336016935	Encino Charter Elementary	charter	529	197	115	24	32
+19647336016943	Erwin Elementary	district	580	182	342	7	7
+19647336016950	Eshelman Avenue Elementary	district	449	36	315	54	18
+19647336016968	Euclid Avenue Elementary	district	578	6	567	0	0
+19647336016976	Evergreen Avenue Elementary	district	492	15	470	1	0
+19647336016984	Fair Avenue Elementary	district	516	11	472	13	5
+19647336016992	Fairburn Avenue Elementary	district	466	189	59	7	103
+19647336017008	Farmdale Elementary	district	324	14	293	2	5
+19647336017016	Fenton Avenue Charter	charter	746	14	687	28	1
+19647336017024	Fernangeles Elementary	district	459	9	432	7	8
+19647336017032	Fifteenth Street Elementary	district	353	11	317	12	1
+19647336017040	Fifty-Fourth Street Elementary	district	209	1	56	107	0
+19647336017057	Fifty-Ninth Street Elementary	district	202	2	140	44	0
+19647336017065	Fifty-Second Street Elementary	district	606	22	489	75	0
+19647336017073	Figueroa Street Elementary	district	400	6	335	46	0
+19647336017081	Hillery T. Broadous Elementary	district	343	5	328	2	1
+19647336017099	First Street Elementary	district	349	6	340	1	0
+19647336017115	Fletcher Drive Elementary	district	156	3	137	8	2
+19647336017123	Florence Avenue Elementary	district	489	8	470	5	0
+19647336017131	Ford Boulevard Elementary	district	722	8	694	7	1
+19647336017149	Forty-Ninth Street Elementary	district	491	5	435	39	0
+19647336017156	Forty-Second Street Elementary	district	215	5	66	131	0
+19647336017164	Fourth Street Elementary	district	303	0	302	0	0
+19647336017172	Franklin Avenue Elementary	district	387	166	73	1	29
+19647336017180	Fries Avenue Elementary	district	325	3	294	7	1
+19647336017198	Fullbright Avenue Elementary	district	321	13	283	6	12
+19647336017206	Garden Grove Elementary	district	306	25	244	7	14
+19647336017214	Gardena Elementary	district	398	2	357	23	5
+19647336017222	Gardner Street Elementary	district	361	136	124	35	11
+19647336017230	Garvanza Elementary School Technology and Leadership Magnet	district	239	7	210	2	10
+19647336017248	Gates Street Elementary	district	450	9	366	7	62
+19647336017255	Gault Street Elementary	district	298	29	239	7	6
+19647336017263	Germain Academy For Academic Achievement	district	564	97	299	34	39
+19647336017271	Glassell Park ES Science, Technology, Engineering, Arts and Math Magnet	district	234	3	214	2	4
+19647336017289	Gledhill Street Elementary	district	373	32	282	5	18
+19647336017297	Glen Alta Elementary	district	112	1	100	6	3
+19647336017305	Glenfeliz Boulevard Elementary	district	189	31	127	1	4
+19647336017313	Glenwood Elementary	district	189	16	158	0	4
+19647336017321	Graham Elementary	district	522	5	496	16	0
+19647336017339	Granada Elementary	district	370	53	224	15	13
+19647336017347	Grand View Boulevard Elementary	district	510	52	365	33	10
+19647336017354	Grant Elementary	district	365	58	228	34	25
+19647336017362	Grape Street Elementary	district	333	2	259	66	0
+19647336017388	Gridley Street Elementary	district	454	11	417	12	0
+19647336017396	Griffin Avenue Elementary	district	287	1	250	2	27
+19647336017404	Gulf Avenue Elementary	district	634	2	606	7	0
+19647336017412	Haddon Avenue Elementary	district	590	5	569	3	1
+19647336017420	Halldale Elementary	district	425	10	298	28	17
+19647336017438	Hamlin Charter Academy	charter	314	54	144	35	27
+19647336017446	William R. Anton Elementary	district	453	1	446	0	3
+19647336017453	Hancock Park Elementary	district	589	187	105	53	181
+19647336017461	Harbor City Elementary	district	420	7	349	23	2
+19647336017479	Harding Street Elementary	district	357	10	322	5	3
+19647336017487	Harrison Street Elementary	district	229	3	218	3	1
+19647336017495	Hart Street Elementary	district	699	14	622	17	17
+19647336017503	Haskell Elementary Science Technology Engineering Arts And Mathematics (STEAM) Magnet	district	560	66	398	14	18
+19647336017511	Hawaiian Avenue Elementary	district	455	2	427	18	0
+19647336017529	Haynes Charter For Enriched Studies	charter	381	222	64	10	32
+19647336017537	Hazeltine Avenue Elementary	district	621	35	543	9	8
+19647336017545	Heliotrope Avenue Elementary	district	462	8	448	3	0
+19647336017552	Herrick Avenue Elementary	district	379	12	346	5	0
+19647336017586	Hillcrest Drive Elementary	district	486	6	242	197	0
+19647336017594	Hillside Elementary	district	92	1	82	1	5
+19647336017602	Hobart Boulevard Elementary	district	420	5	371	15	9
+19647336017610	Holmes Avenue Elementary	district	125	1	83	34	2
+19647336017628	Hooper Avenue Elementary	district	608	10	568	21	0
+19647336017636	Hoover Street Elementary	district	551	9	508	18	7
+19647336017644	Hubbard Street Elementary	district	535	16	497	2	1
+19647336017651	Humphreys Avenue Elementary	district	364	5	356	3	0
+19647336017669	Huntington Drive Elementary	district	282	4	260	10	6
+19647336017677	YES Academy	district	462	2	287	134	3
+19647336017685	Ivanhoe Elementary	district	426	186	57	7	35
+19647336017693	Justice Street Academy Charter	charter	430	147	164	28	34
+19647336017701	Kenter Canyon Elementary Charter	charter	453	225	41	5	34
+19647336017719	Kentwood Elementary	district	352	125	80	52	8
+19647336017727	Kester Avenue Elementary	district	886	251	299	44	90
+19647336017735	Kittridge Street Elementary	district	768	267	442	8	12
+19647336017743	Knollwood Preparatory Academy	charter	381	137	171	12	6
+19647336017750	La Salle Avenue Elementary	district	330	0	179	131	0
+19647336017768	Lanai Road Elementary	district	566	429	47	18	40
+19647336017776	Langdon Avenue Elementary	district	532	7	473	35	2
+19647336017784	Lankershim Elementary	district	326	37	220	32	10
+19647336017792	Lassen Elementary	district	412	22	353	11	8
+19647336017800	Latona Avenue Elementary	district	149	3	127	7	4
+19647336017818	Laurel Elementary	district	262	92	111	18	12
+19647336017826	Leapwood Avenue Elementary	district	222	5	38	148	1
+19647336017834	Leland Street Elementary	district	418	26	315	25	2
+19647336017842	Lemay Street Elementary	district	334	20	286	6	5
+19647336017859	Liberty Boulevard Elementary	district	410	6	402	0	0
+19647336017867	Liggett Street Elementary	district	550	12	468	17	6
+19647336017875	Lillian Street Elementary	district	302	4	290	7	0
+19647336017883	Limerick Avenue Elementary	district	656	18	535	17	20
+19647336017891	Lockhurst Drive Charter Elementary	charter	438	182	87	14	56
+19647336017909	Lockwood Avenue Elementary	district	285	13	237	8	6
+19647336017917	Logan Academy of Global Ecology	district	362	5	325	15	14
+19647336017925	Loma Vista Elementary	district	498	5	489	0	0
+19647336017933	Lomita Math/Science/Technology Magnet	district	853	70	500	107	59
+19647336017941	Lorena Street Elementary	district	383	4	375	1	2
+19647336017958	Loreto Street Elementary	district	250	1	236	5	4
+19647336017966	Lorne Street Elementary	district	372	37	246	6	9
+19647336017974	Los Feliz Science/Tech/Engineer/Math/Medicine Magnet	district	428	138	208	6	30
+19647336017982	Loyola Village Fine And Performing Arts Magnet	district	161	1	39	109	1
+19647336017990	Magnolia Avenue Elementary	district	545	7	503	11	2
+19647336018006	Main Street Elementary	district	623	4	580	29	0
+19647336018014	Malabar Street Elementary	district	418	5	410	2	0
+19647336018022	Manchester Avenue Elementary	district	509	5	384	83	0
+19647336018030	Manhattan Place Elementary	district	218	2	93	104	1
+19647336018048	Mar Vista Elementary	district	590	254	97	13	58
+19647336018055	Marianna Avenue Elementary	district	281	2	268	1	0
+19647336018063	Marquez Charter	charter	314	139	42	5	15
+19647336018071	Marvin Elementary	district	503	14	427	43	1
+19647336018089	Mayall Street Elementary	district	471	95	244	16	17
+19647336018097	Mayberry Street Elementary	district	128	4	103	4	6
+19647336018105	McKinley Avenue Elementary	district	474	1	397	75	0
+19647336018113	Melrose Avenue Elementary	district	419	93	116	19	118
+19647336018121	Melvin Avenue Elementary	district	379	14	299	10	30
+19647336018139	Menlo Avenue Elementary	district	531	3	464	48	0
+19647336018147	Meyler Street Elementary	district	603	9	454	55	4
+19647336018154	Micheltorena Street Elementary	district	388	118	173	4	12
+19647336018162	Middleton Street Elementary	district	601	6	592	2	0
+19647336018170	Miles Avenue Elementary	district	788	8	764	2	0
+19647336018188	Miramonte Elementary	district	631	6	608	17	0
+19647336018196	John B. Monlux Elementary	district	660	439	165	6	16
+19647336018204	Montague Charter Academy	charter	852	14	816	9	4
+19647336018212	Monte Vista Street Elementary	district	181	3	176	2	0
+19647336018220	Morningside Elementary	district	408	1	398	0	0
+19647336018238	Mountain View Elementary	district	567	411	34	2	3
+19647336018246	Mt. Washington Elementary	district	430	175	93	3	34
+19647336018253	Multnomah Street Elementary	district	322	12	272	3	19
+19647336018261	Murchison Street Elementary	district	312	5	294	9	1
+19647336018279	Napa Street Elementary	district	402	19	353	4	7
+19647336018287	Nestle Avenue Charter	charter	421	171	107	20	16
+19647336018295	Nevada Avenue Elementary	district	379	24	306	9	16
+19647336018303	Nevin Avenue Elementary	district	478	4	454	13	0
+19647336018311	Newcastle Elementary	district	299	26	242	8	3
+19647336018337	Ninety-Fifth Street Elementary	district	745	7	547	158	0
+19647336018345	Ninety-Ninth Street Elementary	district	487	6	362	100	0
+19647336018352	Ninety-Second Street Elementary	district	568	4	503	48	0
+19647336018360	Charles W. Barrett Elementary	district	473	3	366	90	0
+19647336018378	Ninety-Sixth Street Elementary	district	527	3	406	93	1
+19647336018386	Ninety-Third Street Elementary	district	772	6	626	103	0
+19647336018394	Noble Avenue Elementary	district	656	23	583	9	9
+19647336018402	Nora Sterry Elementary	district	188	23	127	18	10
+19647336018410	Normandie Avenue Elementary	district	509	2	429	68	0
+19647336018428	Normont Elementary	district	270	14	176	60	6
+19647336018436	Norwood Street Elementary	district	347	12	299	22	8
+19647336018444	O'Melveny Elementary	district	345	7	334	0	2
+19647336018469	One Hundred Eighteenth Street Elementary	district	465	7	363	84	0
+19647336018477	One Hundred Eighty-Sixth Street Elementary	district	579	17	417	83	9
+19647336018485	Lovelia P. Flournoy Elementary	district	382	3	275	92	1
+19647336018493	One Hundred Fifty-Sixth Street Elementary	district	353	26	146	98	28
+19647336018501	One Hundred Fifty-Third Street Elementary	district	363	4	251	67	12
+19647336018519	One Hundred Ninth Street Elementary	district	332	2	267	57	1
+19647336018527	Florence Griffith Joyner Elementary	district	399	5	274	93	0
+19647336018535	One Hundred Seventh Street Elementary	district	804	8	597	174	0
+19647336018543	One Hundred Sixteenth Street Elementary	district	401	3	325	64	0
+19647336018550	One Hundred Thirty-Fifth Street Elementary	district	554	9	433	83	12
+19647336018568	One Hundred Twelfth Street Elementary	district	319	2	223	85	0
+19647336018576	One Hundred Twenty-Second Street Elementary	district	574	3	472	74	0
+19647336018592	Osceola Street Elementary	district	352	7	319	9	1
+19647336018618	Overland Avenue Elementary	district	485	228	81	12	67
+19647336018626	Oxnard Street Elementary	district	298	24	249	16	1
+19647336018634	Palisades Charter Elementary	charter	408	197	63	14	20
+19647336018642	Pacoima Charter Elementary	charter	831	5	794	30	1
+19647336018659	Palms Elementary	district	229	19	135	27	23
+19647336018667	Park Avenue Elementary	district	274	1	267	0	0
+19647336018675	Park Western Place Elementary	district	528	45	314	27	50
+19647336018683	Parmelee Avenue Elementary	district	670	2	639	15	0
+19647336018691	Parthenia Academy of Arts and Technology	district	421	19	345	18	9
+19647336018709	Paseo del Rey Fundamental	district	139	20	64	39	2
+19647336018717	Pinewood Avenue Elementary	district	215	44	148	10	0
+19647336018725	Plainview Academic Charter Academy	charter	248	43	183	2	3
+19647336018741	Playa del Rey Elementary	district	272	68	105	31	16
+19647336018758	Plummer Elementary	district	600	6	512	18	14
+19647336018766	Point Fermin Elementary	district	304	53	183	21	9
+19647336018774	Pomelo Community Charter	charter	612	248	146	22	61
+19647336018790	President Avenue Elementary	district	362	15	258	43	8
+19647336018808	Purche Avenue Elementary	district	373	2	138	175	2
+19647336018816	Queen Anne Place Elementary	district	337	20	276	18	1
+19647336018824	Ramona Elementary	district	277	8	236	7	10
+19647336018832	Ranchito Avenue Elementary	district	421	21	358	3	5
+19647336018840	Raymond Avenue Elementary	district	457	1	329	114	0
+19647336018857	Reseda Elementary	district	378	26	298	11	30
+19647336018873	Richland Avenue Elementary	district	280	181	27	25	9
+19647336018881	Morris K. Hamasaki Elementary	district	316	4	300	5	3
+19647336018907	Rio Vista Elementary	district	348	124	102	15	33
+19647336018915	Ritter Elementary	district	307	3	249	36	0
+19647336018923	Riverside Drive Charter	charter	392	147	124	20	14
+19647336018931	Robert Hill Lane Elementary	district	248	2	233	1	4
+19647336018949	Rockdale Visual & Performing Arts Magnet	district	325	71	176	3	13
+19647336018956	Roscoe Elementary	district	481	17	435	10	2
+19647336018964	Roscomare Road Elementary	district	438	300	34	6	29
+19647336018972	Rosemont Avenue Elementary	district	157	0	115	6	3
+19647336018980	Rosewood Avenue Elementary School Urban Planning and Urban Design Magnet	district	218	35	109	34	6
+19647336018998	Rowan Avenue Elementary	district	598	0	576	3	0
+19647336019004	Russell Elementary	district	739	5	674	53	1
+19647336019012	San Fernando Elementary	district	421	6	409	1	3
+19647336019020	San Gabriel Avenue Elementary	district	432	12	417	0	0
+19647336019038	San Jose Street Elementary	district	638	39	507	15	35
+19647336019046	San Pascual Elementary Science Technology Engineering Arts And Mathematics (STEAM) Magnet	district	249	17	199	7	7
+19647336019053	San Pedro Street Elementary	district	403	3	388	10	0
+19647336019061	Martin Luther King Jr. Elementary	district	278	3	223	43	0
+19647336019079	Santa Monica Boulevard Community Charter	charter	697	4	679	7	5
+19647336019087	Saticoy Elementary	district	523	357	119	2	15
+19647336019095	Second Street Elementary	district	226	5	211	8	0
+19647336019111	Serrania Avenue Charter For Enriched Studies	charter	525	199	144	45	21
+19647336019129	Seventh Street Elementary Arts Integration Magnet	district	306	24	248	12	2
+19647336019137	Seventy-Fifth Street Elementary	district	752	16	650	73	1
+19647336019145	Seventy-Fourth Street Elementary	district	377	2	149	185	0
+19647336019152	Sharp Avenue Elementary	district	417	2	402	0	1
+19647336019160	Shenandoah Street Elementary	district	331	6	289	16	3
+19647336019178	Sheridan Street Elementary	district	555	11	524	8	1
+19647336019186	Sherman Oaks Elementary Charter	charter	511	201	135	38	30
+19647336019194	Shirley Avenue Elementary	district	410	38	323	5	12
+19647336019202	Short Avenue Elementary	district	414	122	140	12	8
+19647336019210	Sierra Park Elementary	district	240	6	220	3	6
+19647336019228	Sierra Vista Elementary	district	164	3	144	6	3
+19647336019236	Sixth Avenue Elementary	district	313	6	246	45	2
+19647336019244	Gil Garcetti Learning Academy	district	519	2	450	56	0
+19647336019251	Sixty-First Street Elementary	district	541	7	460	52	2
+19647336019269	Sixty-Sixth Street Elementary	district	649	7	580	54	0
+19647336019277	Solano Avenue Elementary	district	198	33	86	7	47
+19647336019285	Soto Street Elementary	district	186	6	176	0	0
+19647336019293	South Park Elementary	district	825	6	702	89	2
+19647336019301	South Shores/CSUDH Visual and Performing Arts	district	407	88	218	18	3
+19647336019319	Stagg Street Elementary	district	413	42	318	10	17
+19647336019327	Stanford Avenue Elementary	district	329	4	319	0	0
+19647336019335	State Street Elementary	district	396	6	382	1	0
+19647336019343	Stonehurst Avenue Elementary School Science, Technology, Engineering, Arts and Math Magnet	district	289	37	219	5	9
+19647336019350	Stoner Avenue Elementary	district	258	10	213	28	1
+19647336019368	Strathern Street Elementary	district	446	48	360	3	11
+19647336019376	Sunland Elementary	district	282	67	170	10	4
+19647336019384	Sunny Brae Avenue Elementary	district	448	26	383	5	11
+19647336019392	Superior Street Elementary	charter	470	84	250	14	43
+19647336019400	Sylmar Elementary	district	393	10	373	1	1
+19647336019418	Sylvan Park Elementary	district	643	24	578	13	6
+19647336019426	Taper Avenue Elementary	district	672	125	379	36	35
+19647336019434	Tarzana Elementary	district	246	38	138	19	16
+19647336019442	Telfair Avenue Elementary	district	534	4	514	2	0
+19647336019459	Tenth Street Elementary	district	339	7	314	14	0
+19647336019467	Third Street Elementary	district	717	197	75	19	319
+19647336019475	Thirty-Second Street USC Performing Arts	district	842	45	691	55	24
+19647336019483	Lenicia B. Weemes Elementary	district	394	3	290	82	5
+19647336019491	Birdielee V. Bright Elementary	district	374	3	300	61	0
+19647336019509	Toland Way Elementary	district	218	16	158	1	5
+19647336019517	Toluca Lake Elementary	district	503	98	278	35	20
+19647336019525	Topanga Elementary Charter	charter	232	143	36	1	3
+19647336019533	Topeka Charter School For Advanced Studies	charter	610	175	223	20	70
+19647336019541	Towne Avenue Elementary	district	288	5	209	46	0
+19647336019558	Trinity Street Elementary	district	185	2	171	7	0
+19647336019566	Tulsa Street Elementary	district	406	57	277	14	14
+19647336019574	Tweedy Elementary	district	471	9	457	3	1
+19647336019582	Twentieth Street Elementary	district	499	5	458	24	1
+19647336019590	Twenty-Eighth Street Elementary	district	459	0	439	14	0
+19647336019608	Twenty-Fourth Street Elementary	district	441	6	368	46	1
+19647336019616	Two Hundred Thirty-Second Place Elementary	district	413	7	237	18	8
+19647336019624	Union Avenue Elementary	district	809	6	775	8	3
+19647336019632	Utah Street Elementary	district	360	2	338	8	4
+19647336019640	Valerio Street Elementary	district	645	31	567	21	12
+19647336019657	Valley View Elementary	district	151	72	22	8	2
+19647336019665	Van Deene Avenue Elementary	district	320	13	242	13	4
+19647336019673	Van Gogh Charter	charter	456	178	182	11	15
+19647336019681	Van Ness Avenue Elementary	district	189	15	144	6	5
+19647336019699	Van Nuys Elementary	district	459	13	418	5	5
+19647336019707	Vanalden Avenue Elementary	district	369	61	275	9	14
+19647336019715	Vaughn Next Century Learning Center	charter	2629	15	2582	14	11
+19647336019723	Vena Avenue Elementary	district	464	10	416	0	12
+19647336019731	Vermont Avenue Elementary	district	342	5	294	29	3
+19647336019749	Vernon City Elementary	district	134	1	128	2	1
+19647336019756	Victoria Avenue Elementary	district	272	5	256	1	0
+19647336019764	Victory Boulevard Elementary	district	466	47	345	10	20
+19647336019772	Vine Street Elementary	district	237	6	212	0	0
+19647336019780	Vinedale College Preparatory Academy	district	207	16	163	8	1
+19647336019798	Vintage Math/Science/Technology Magnet	district	725	116	469	13	55
+19647336019806	Virginia Road Elementary	district	217	0	146	64	0
+19647336019814	Wadsworth Avenue Elementary	district	506	6	464	25	0
+19647336019822	Walgrove Avenue Elementary	district	271	78	86	20	10
+19647336019830	Warner Avenue Elementary	district	545	373	30	14	49
+19647336019848	Weigand Avenue Elementary	district	290	0	263	25	0
+19647336019855	Welby Way Charter Elementary School And Gifted-High Ability Magnet	charter	755	233	131	9	203
+19647336019863	West Athens Elementary	district	545	5	364	143	1
+19647336019871	West Hollywood Elementary	district	313	197	51	12	31
+19647336019889	West Vernon Avenue Elementary	district	470	2	432	29	0
+19647336019905	Western Avenue Technology Magnet	district	563	4	434	85	3
+19647336019913	Westminster Avenue Elementary	district	367	82	194	49	5
+19647336019921	Westport Heights Elementary	district	166	11	60	55	7
+19647336019939	Westwood Charter Elementary	charter	670	310	86	16	110
+19647336019947	White Point Elementary	district	314	82	132	23	13
+19647336019954	Wilbur Charter For Enriched Academics	charter	564	309	91	18	24
+19647336019962	Wilmington Park Elementary	district	472	4	453	11	0
+19647336019970	Wilshire Crest Elementary	district	154	13	80	41	0
+19647336019988	Wilton Place Elementary	district	297	2	260	10	20
+19647336019996	Windsor Hills Math Science	district	332	3	36	238	1
+19647336020002	Winnetka Avenue Elementary	district	306	23	238	12	15
+19647336020010	Wonderland Avenue Elementary	district	435	232	35	9	75
+19647336020028	Woodcrest Elementary	district	611	1	391	183	1
+19647336020036	Woodlake Elementary Community Charter	charter	561	301	126	20	36
+19647336020044	Woodland Hills Elementary Charter For Enriched Studies	charter	621	231	122	44	67
+19647336020051	Woodlawn Avenue Elementary	district	523	7	510	0	1
+19647336020069	Yorkdale Elementary	district	205	12	180	1	0
+19647336057855	John Adams Middle	district	676	2	635	27	2
+19647336057871	Hubert Howe Bancroft Middle	district	457	53	320	51	7
+19647336057889	Belvedere Middle	district	734	10	717	2	1
+19647336057897	Luther Burbank Middle School Science, Technology, Engineering, Arts and Math Magnet	district	824	27	752	8	4
+19647336057905	Richard E. Byrd Middle	district	933	41	823	10	19
+19647336057913	Andrew Carnegie Middle	district	843	10	502	167	9
+19647336057921	George Washington Carver Middle	district	635	4	571	49	0
+19647336057939	Chester W. Nimitz Middle	district	1057	20	1032	4	0
+19647336057947	Canoga Park Middle	district	579	29	487	14	22
+19647336057954	Richard Henry Dana Middle	district	1355	140	1029	99	15
+19647336057962	Charles Drew Middle	district	607	6	483	109	0
+19647336057988	Emerson Community Charter	charter	454	138	183	54	23
+19647336057996	Alexander Fleming Middle	district	1110	72	787	136	24
+19647336058002	Robert Fulton College Preparatory	district	1229	47	1078	33	22
+19647336058028	Samuel Gompers Middle	district	406	5	257	131	0
+19647336058036	Griffith Middle	district	1070	24	1033	6	0
+19647336058044	Bret Harte Preparatory Middle	district	456	4	307	131	1
+19647336058051	Hollenbeck Middle	district	927	17	890	9	1
+19647336058069	Oliver Wendell Holmes Middle	district	870	107	594	37	40
+19647336058077	Washington Irving Middle School Math, Music and Engineering Magnet	district	909	211	570	23	22
+19647336058085	Thomas Starr King Middle School Film and Media Magnet	district	1547	273	934	41	144
+19647336058093	Ernest Lawrence Middle	district	1076	139	617	46	171
+19647336058101	Charles Maclay Middle	district	238	5	223	5	0
+19647336058127	Marina del Rey Middle	district	300	4	168	115	3
+19647336058135	Mark Twain Middle	district	974	176	506	97	68
+19647336058143	Mary McLeod Bethune Middle	district	843	10	723	101	0
+19647336058150	Louis Armstrong Middle	charter	1174	488	478	83	30
+19647336058168	Mt. Gleason Middle	district	753	301	396	8	13
+19647336058176	John Muir Middle	district	624	7	509	102	1
+19647336058184	William Mulholland Middle	district	1098	80	939	24	18
+19647336058192	Florence Nightingale Middle	district	773	16	577	19	139
+19647336058200	Northridge Middle	district	670	42	543	21	29
+19647336058218	Pacoima Middle	district	823	18	776	7	4
+19647336058226	Palms Middle	district	1081	147	496	270	77
+19647336058242	George K. Porter Middle	district	1009	93	775	20	56
+19647336058267	Paul Revere Charter Middle	charter	1715	915	361	150	101
+19647336058275	Robert Frost Middle	district	1505	498	749	49	94
+19647336058283	San Fernando Middle	district	442	8	427	0	1
+19647336058291	Francisco Sepulveda Middle	district	1052	21	946	37	11
+19647336058309	South Gate Middle	district	1192	29	1154	2	4
+19647336058317	Robert Louis Stevenson College and Career Preparatory	district	792	8	774	9	0
+19647336058325	John A. Sutter Middle	district	763	35	619	26	59
+19647336058333	Van Nuys Middle	district	726	51	620	22	9
+19647336058341	Virgil Middle	district	975	20	778	24	75
+19647336058358	Daniel Webster Middle	district	438	33	307	72	5
+19647336058366	Stephen M. White Middle	district	1423	44	897	208	24
+19647336058374	Wilmington Middle Science, Technology, Engineering, Arts, Mathematics (STEAM) Magnet	district	1121	12	1049	29	4
+19647336058382	Orville Wright Engineering and Design Magnet	district	456	15	133	276	7
+19647336060461	Charles Leroy Lowman Special Education and Career Transition Center	district	170	13	144	4	4
+19647336060495	Benjamin Banneker Career and Transition Center	district	196	3	154	36	2
+19647336060503	Ernest P. Willenberg Special Education Center	district	166	8	100	38	4
+19647336060511	James J. McBride Special Education Center	district	124	17	63	36	4
+19647336060529	Marlton	district	135	4	95	33	0
+19647336060545	Alfonso B. Perez Special Education Center	district	243	4	228	1	5
+19647336060578	Sven Lokrantz Special Education Center	district	63	16	33	3	6
+19647336060586	Sophia T. Salvin Special Education Center	district	92	1	75	11	2
+19647336061394	Audubon Middle	district	446	12	162	251	1
+19647336061402	Berendo Middle	district	552	12	499	21	8
+19647336061410	John Burroughs Middle	district	1302	98	771	116	220
+19647336061436	Rudecinda Sepulveda Dodson Middle	district	1337	142	756	198	82
+19647336061444	Thomas A. Edison Middle	district	837	5	787	39	2
+19647336061451	Foshay Learning Center	district	1530	10	1296	194	5
+19647336061469	Henry T. Gage Middle	district	1139	20	1110	3	0
+19647336061477	George Ellery Hale Charter Academy	charter	1693	645	560	88	221
+19647336061485	Patrick Henry Middle	district	1053	124	765	43	38
+19647336061501	Joseph Le Conte Middle	district	627	25	541	30	11
+19647336061519	James Madison Middle	district	1148	362	694	21	24
+19647336061527	Edwin Markham Middle	district	618	7	471	130	0
+19647336061535	Johnnie Cochran, Jr., Middle	district	441	10	342	79	0
+19647336061543	Alfred B. Nobel Charter Middle	charter	1784	400	847	86	239
+19647336061550	Olive Vista Middle	district	897	15	856	11	3
+19647336061568	Woodland Hills Academy	district	607	93	397	53	26
+19647336061576	Robert E. Peary Middle	district	1082	14	686	291	29
+19647336061584	Gaspar De Portola Charter Middle	charter	1461	623	479	54	163
+19647336061600	Sun Valley Magnet	district	1272	70	1154	15	17
+19647336062699	Walter Reed Middle	district	1580	548	652	68	166
+19647336066278	Loren Miller Elementary	district	601	5	499	83	2
+19647336066286	Saturn Street Elementary	district	277	12	214	34	1
+19647336066294	Glenn Hammond Curtiss Middle	district	341	5	125	194	0
+19647336068431	El Sereno Middle	district	857	14	787	12	31
+19647336069157	Berenece Carlson Home Hospital	district	381	52	244	30	13
+19647336071435	Castlebay Lane Charter	charter	666	266	121	20	119
+19647336071443	Robert F. Kennedy Elementary	district	170	3	164	1	0
+19647336089700	Fishburn Avenue Elementary	district	430	1	416	3	1
+19647336094726	Community Magnet Charter Elementary	charter	425	148	61	44	108
+19647336097927	Open Charter Magnet	charter	390	112	72	99	27
+19647336100069	Balboa Gifted/High Ability Magnet Elementary	district	650	196	151	15	143
+19647336104814	Ninth Street Elementary	district	302	8	230	27	1
+19647336104822	Sunrise Elementary	district	385	2	374	3	0
+19647336107064	Pio Pico Middle	district	253	2	227	16	0
+19647336107403	Montara Avenue Elementary	district	554	3	537	4	2
+19647336107411	Teresa Hughes Elementary	district	515	5	504	4	0
+19647336108641	San Miguel Elementary	district	677	3	662	3	0
+19647336110266	Leo Politi Elementary	district	504	2	477	12	4
+19647336110274	Nueva Vista Elementary	district	636	12	619	0	0
+19647336110951	Sara Coughlin Elementary	district	409	2	395	5	0
+19647336110969	Esperanza Elementary	district	577	7	539	21	6
+19647336110977	Walnut Park Elementary	district	555	3	543	0	0
+19647336111512	Los Angeles Elementary	district	406	6	374	10	7
+19647336112411	San Antonio Elementary	district	424	10	410	0	0
+19647336112536	Accelerated	charter	729	7	718	4	0
+19647336113419	Gratts Learning Academy for Young Scholars (GLAYS)	district	408	15	326	56	3
+19647336114722	Independence Elementary	district	418	2	410	0	0
+19647336114912	Watts Learning Center	charter	368	1	224	141	0
+19647336115794	Los Angeles Academy Middle	district	829	7	742	66	0
+19647336116750	PUC Community Charter Middle and PUC Community Charter Early College High	charter	776	10	749	8	4
+19647336116842	Primary Academy for Success	district	192	3	180	1	1
+19647336117048	ICEF View Park Preparatory Elementary	charter	411	2	36	363	0
+19647336117667	Camino Nuevo Charter Academy	charter	603	1	602	0	0
+19647336118186	Ellen Ochoa Learning Center	district	1052	7	1041	0	0
+19647336119044	Multicultural Learning Center	charter	496	18	429	14	2
+19647336119093	Lafayette Park Primary Center	district	78	0	72	3	2
+19647336119531	CHIME Institute's Schwarzenegger Community	charter	724	471	151	24	17
+19647336119903	Downtown Value	charter	395	1	386	4	0
+19647336120471	Puente Charter	charter	300	2	296	2	0
+19647336120489	Para Los Niños Charter	charter	301	0	284	11	0
+19647336120679	Columbus Avenue Elementary	district	382	20	342	5	6
+19647336120794	CDS Elementary	district	3	0	1	1	0
+19647336120810	MacArthur Park Elementary School for the Visual and Performing Arts	district	338	7	311	10	5
+19647336121081	ICEF View Park Preparatory Middle	charter	256	1	22	232	0

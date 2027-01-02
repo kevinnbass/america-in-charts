@@ -1,0 +1,8 @@
+key	what	number	source_key	place
+white_1968	White students, percent, 1968	53.6	order	page 5 of the file, note 6
+white_1980	White students, percent, October 1980	23.7	order	page 5 of the file, note 6
+order_ratio	Students a teacher, at most, in predominantly Hispanic, Black, or Asian and Other schools, order of 1981	27	order	page 7 of the file, point 4
+schools_all	Schools from kindergarten to grade 12	783	first	page 8, point 26
+schools_left	Of them without the PHBAO designation	82	first	page 8, point 26
+next_year_phbao	Average for many grades, PHBAO schools, 2025-2026, as the first complaint gives it	25	first	page 9, point 28
+next_year_other	Average for many grades, other schools, 2025-2026, as the first complaint gives it	34.5	first	page 9, point 28
