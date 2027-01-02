@@ -1,5 +1,7 @@
 # The New York Times was sure of itself, and wrong: eight cases, 1898 to 2021
 
+The gravest cases (Hitler, Stalin, July 2, 1942, the atomic bomb, Castro and Cambodia) have a page of their own: [The New York Times put 700,000 murdered Jews on page 6](../new_york_times_700000_murdered_jews_on_page_6_july_2_1942).
+
 **From canals built by Martians (1911) to "virtually no danger" from the fallout of atomic bombs (1957): eight things that the New York Times printed, and who settled that they were wrong.**
 
 ![Eight cases with the year, what the New York Times printed and what was true](CARD.png)

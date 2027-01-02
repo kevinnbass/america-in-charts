@@ -1,0 +1,23 @@
+order	case	role	day	kind	exact_words	source_key
+1	Hitler	times	1922-11-21	news, what its sources said	several reliable, well-informed sources confirmed the idea that Hitler's anti-Semitism was not so genuine or violent as it sounded	scan1922
+2	Hitler	times	1923-11-10	news, page 1, the reporter's own words	definitely eliminates Hitler	blunt
+3	Hitler	times	1924-12-21	news, headline	Hitler Tamed by Prison	donnelly
+4	Hitler	times	1933-01-31	news	The composition of the Cabinet leaves Herr Hitler no scope for gratification of any dictatorial ambition.	mitchell
+5	Hitler	came		count	Six million Jewish people died in the Holocaust.	sixmillion
+6	Stalin	times	1937-01-25	news, the reporter's own words	Stalin himself had confidence in Radek until the evidence and Radek's own confession made doubt impossible	bittelman
+7	Stalin	came		count	681,692 people, or 86.7 percent of the number for this 23-year-period were shot in 1937-1938	ahr
+8	The Holocaust	times	1942-07-02	news, page 6	Children in orphanages, old persons in almshouses, the sick in hospitals and women were slain in the streets.	blech
+9	The Holocaust	place	1942-07-02	page 1 and page 6	reported the governor of New York giving up tennis and donating his playing shoes to the scrap rubber drive, while a story about the killing of 700,000 Jews appeared on page 6	wieser
+10	The Holocaust	place		count	I only found six front-page stories that were about the extermination and that clearly identified Jews as the primary victims.	leff
+11	Atomic bombs	times	1945-09-12	news, page 1, headline	BLAST, AND NOT RADIATION, TOOK TOLL	goodman
+12	Atomic bombs	times	1945-09-12	news, page 1, the reporter's own words	Japanese propaganda that radiations [sic] were responsible for deaths even after the day of the explosion	goodman
+13	Atomic bombs	came	1946-06-30	official estimate	Radiation sickness, 15 to 20 percent.	ussbs
+14	Castro	times	1959-07	news, page 1, the reporter's own words	This is not a Communist revolution in any sense of the word	time1959
+15	Castro	came	1961-12	official report	he proclaimed himself to be a Marxist-Leninist	crs
+16	Castro	came		official report	imprison or execute thousands of opponents	crs
+17	Cambodia	times	1975-04-13	news, headline	Indochina Without Americans: For Most, A Better Life.	jacoby
+18	Cambodia	came	1975 to 1979	count	approximately 1.7 million people lost their lives (21% of the country's population)	yale
+19	Cambodia	put right		the reporter on his later article in the Times	that I was wrong, and that we had been guilty of wishful thinking	schanberg
+23	Hitler	told the truth, too	1922-11-21	news, the same article	The keynote of his propaganda in speaking and writing is violent anti-Semitism	sunday
+20	Atomic bombs	context	1945-03	the same reporter and the War Department	He was also on the payroll of the War Department.	goodman
+22	The Holocaust	put right	2001-11-14	former executive editor, in the Times	the century's bitterest journalistic failure	frankel

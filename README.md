@@ -2056,6 +2056,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The New York Times put 700,000 murdered Jews on page 6
+
+![The passage from page 6 and the story on page 1 of July 2, 1942; below, the headline "Hitler Tamed by Prison" of 1924, a sentence on a Moscow trial of 1937 and a headline on Cambodia of 1975, each beside the number of the dead](figures/new_york_times_700000_murdered_jews_on_page_6_july_2_1942/CARD.png)
+
+On July 2, 1942, The New York Times put the murder of 700,000 Jews on page 6, while page 1 had the governor of New York's tennis shoes; the page sets five more cases from 1922 to 1975 (Hitler, Stalin, the atomic bomb, Castro, Cambodia) beside what came and who counted it. What speaks against a big reading: the cases are chosen and not counted, the Times's facts of July 2, 1942 were right, in several cases it passed on its sources or printed the truth as well, and its words are quoted from other papers except for two scans.
+
+Folder: [figures/new_york_times_700000_murdered_jews_on_page_6_july_2_1942/](figures/new_york_times_700000_murdered_jews_on_page_6_july_2_1942/) · [LIMITS](figures/new_york_times_700000_murdered_jews_on_page_6_july_2_1942/LIMITS.md)
+
 #### The New York Times wrote the same confession four times: 2000, 2004, 2020, 2023
 
 ![Time line from 2000 to 2023 with four sentences out of the newspaper's notes and whom it had believed each time](figures/the_new_york_times_wrote_the_same_confession_four_times_2000_to_2023/CARD.png)
