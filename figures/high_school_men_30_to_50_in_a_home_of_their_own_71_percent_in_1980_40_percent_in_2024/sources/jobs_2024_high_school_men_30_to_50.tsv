@@ -1,0 +1,7 @@
+group	occupation_codes	persons_in_file	weighted
+construction_extraction	6200-6950	12521	1522744
+repair	7000-7640	7577	849435
+production	7700-8990	10185	1146344
+transport_moving	9000-9760	14270	1756040
+rest	all others	36436	4363145
+working	civilian with a job	80989	9637708

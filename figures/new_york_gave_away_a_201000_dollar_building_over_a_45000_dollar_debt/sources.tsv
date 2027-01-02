@@ -1,0 +1,7 @@
+file	address	opened	sha256	what
+sources/passages.tsv	https://www.govinfo.gov/content/pkg/USCOURTS-ca2-20-01809/pdf/USCOURTS-ca2-20-01809-0.pdf	2027-01-02	8a69494475509e64c682ddc997ea468b0e24e420e717f6602d4d5e0f2ca7bd82	Second Circuit, June 23, 2021, 58 pages
+sources/tax_roll_one_building.tsv	https://data.cityofnewyork.us/d/yjxr-fw8i	2027-01-02	0f6184f63b627aa6e7ac45911c34364d034f3210d857dc7d9b6e7841c01e6055	final rolls 2010/11 to 2018/19, one parcel
+sources/tax_roll_one_building.tsv	https://data.cityofnewyork.us/d/8y4t-faws	2027-01-02	9b2898a3b9101638cbea28a374f169befd4773ec679bfc25899704d8cffe94a5	rolls 2023 to 2027, one parcel
+README.md	https://files.openclassactions.com/pdf/tpt-round-10-settlement.pdf	2027-01-02	9775cea8f02f1b76a346906131f422efaa2deda0070e238ebbb7e2a2a4b222a0	notice to the owners
+README.md	https://data.cityofnewyork.us/d/bnx9-e6tj	2027-01-02		deed register, master file: deed of September 6, 2018, document 2018091701276001; deed of August 18, 1981, document FT_3000000927900; judgment of December 14, 2017, document 2018020501150001
+README.md	https://data.cityofnewyork.us/d/636b-3b5g	2027-01-02		deed register, parties to the same documents

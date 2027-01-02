@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### A home of their own: high school men 71 in 1980, 40 in 2024, of every 100
+
+![Two lines from 1980 to 2024, men aged 30 to 50 in a home that they, their wife or their partner owned: four years of college 75 to 64, high school 71 to 40 of every 100](figures/high_school_men_30_to_50_in_a_home_of_their_own_71_percent_in_1980_40_percent_in_2024/CARD.png)
+
+In 1980, 71 of 100 U.S. men aged 30 to 50 who stopped at high school lived in a home that they, their wife or their partner owned, and in 2024 it was 40, while men with at least four years of college went from about 75 to 64. What speaks against a big reading: 58 of 100 of these high school men still lived in a home that somebody in it owned in 2024, they are a smaller slice of all men than in 1980, 2019 was lower than 2024, and the files count homes and don't say why it changed.
+
+Folder: [figures/high_school_men_30_to_50_in_a_home_of_their_own_71_percent_in_1980_40_percent_in_2024/](figures/high_school_men_30_to_50_in_a_home_of_their_own_71_percent_in_1980_40_percent_in_2024/) · [LIMITS](figures/high_school_men_30_to_50_in_a_home_of_their_own_71_percent_in_1980_40_percent_in_2024/LIMITS.md)
+
 #### New York's nursing home report had about 6,500 of about 10,000 dead. The same day, Governor Cuomo met with a publisher about his book
 
 ![Two bars: about 10,000 dead residents in the draft, about 6,500 in the report published on July 6, 2020, about 3,500 left out. Below: $5.2 million guaranteed for the book](figures/new_york_report_had_6500_of_10000_nursing_home_dead_the_day_cuomo_met_a_publisher_2020/CARD.png)
@@ -2453,6 +2461,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Registered as disabled: 3% at cheap four-year colleges, 20% at the costliest (fall 2023)
+
+![Eight bars, share of undergraduates registered as disabled at the middle college of each price group: 3.2% under $8,000 a year, 20.3% at $65,000 and more](figures/registered_as_disabled_3_percent_at_cheap_colleges_20_percent_at_costly_ones_fall_2023/CARD.png)
+
+At the middle four-year college charging under $8,000 a year, 3.2% of undergraduates were registered as disabled in fall 2023, and at the middle one charging $65,000 and more, 20.3%; in Oregon's public schools, 2009 to 2019, special education had 24.8% of the poorest and 6.8% of the richest children, the 504 plan 1.5% near the bottom and 2.9% near the top. What speaks against a big reading: the school study covers one State and can't separate need from bias, registered doesn't mean extra time, colleges at 3% or less are counted as 3, and counted by students the three costliest groups of colleges are level at about 15% to 16%.
+
+Folder: [figures/registered_as_disabled_3_percent_at_cheap_colleges_20_percent_at_costly_ones_fall_2023/](figures/registered_as_disabled_3_percent_at_cheap_colleges_20_percent_at_costly_ones_fall_2023/) · [LIMITS](figures/registered_as_disabled_3_percent_at_cheap_colleges_20_percent_at_costly_ones_fall_2023/LIMITS.md)
+
 #### The rules of the SAT, and of the PSAT for eighth graders, waive a jury trial
 
 ![Section 11 of the SAT Testing Rules, revised September 29, 2026, with the words "waives any right to a jury trial" marked, and the cap of $100 or the test fee from section 12](figures/sat_and_psat_rules_waive_a_jury_428684_eighth_graders_2026/CARD.png)
@@ -3416,6 +3432,46 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### New Jersey fixed the error in June 2024. 887 of 1,005 ballots came later
+
+![Ballots by election: 118 until June 2024, 887 after the fix, 366 of them in November 2024](figures/new_jersey_887_of_1005_ballots_came_after_it_fixed_the_citizenship_error/CARD.png)
+
+About 6,600 people told New Jersey's Motor Vehicle Commission that they weren't U.S. citizens, and the state registered them to vote; 887 of the 1,005 ballots from that group came after the system was fixed in June 2024, before the public was told in July 2026. What speaks against a big reading: these are ballots of people flagged and not of proven noncitizens, 533 came from people whose registrations are active now, the company denies fault, and the governor says there is no evidence that any result changed.
+
+Folder: [figures/new_jersey_887_of_1005_ballots_came_after_it_fixed_the_citizenship_error/](figures/new_jersey_887_of_1005_ballots_came_after_it_fixed_the_citizenship_error/) · [LIMITS](figures/new_jersey_887_of_1005_ballots_came_after_it_fixed_the_citizenship_error/LIMITS.md)
+
+#### New York City took a $201,000 building over a $45,000 debt and gave it away
+
+![A footnote of the appeals court on the payments, and two bars: the debt of $45,132.73 and the building's value of $201,000](figures/new_york_gave_away_a_201000_dollar_building_over_a_45000_dollar_debt/CARD.png)
+
+New York City took a man's building in Brooklyn over a debt of $45,132.73, by its own count, when its own tax roll valued the building at $201,000, gave it to a partner free of charge, and accepted his payments after the foreclosure. What speaks against a big reading: the city says that it refunded the payments and denies that it did anything wrong, the court hasn't decided who is right, and a settlement of $60 million for the owners of 64 buildings still needs a judge's approval.
+
+Folder: [figures/new_york_gave_away_a_201000_dollar_building_over_a_45000_dollar_debt/](figures/new_york_gave_away_a_201000_dollar_building_over_a_45000_dollar_debt/) · [LIMITS](figures/new_york_gave_away_a_201000_dollar_building_over_a_45000_dollar_debt/LIMITS.md)
+
+#### In 252 of 278 IRS seizures over split cash, the money was legal
+
+![278 squares, one for each case: 252 in strong color for legal money, 26 in grey for a crime behind the money](figures/irs_seizures_over_split_cash_252_of_278_legal_money_17_1_million_kept_2012_to_2014/CARD.png)
+
+In 252 of 278 cases from fiscal 2012 through 2014 in which the IRS seized money over split cash, the inspector general found no evidence of an illegal source, and $17.1 million was forfeited in 231 of them. What speaks against a big reading: splitting cash to avoid a bank report is itself a crime, the IRS disputed the $17.1 million finding, 23 more cases couldn't be judged, and part of the money went back on petitions between 2016 and 2018.
+
+Folder: [figures/irs_seizures_over_split_cash_252_of_278_legal_money_17_1_million_kept_2012_to_2014/](figures/irs_seizures_over_split_cash_252_of_278_legal_money_17_1_million_kept_2012_to_2014/) · [LIMITS](figures/irs_seizures_over_split_cash_252_of_278_legal_money_17_1_million_kept_2012_to_2014/LIMITS.md)
+
+#### Washington banned the $13.50 asthma inhaler and left the $39.50 ones
+
+![Two bars, average pharmacy price of one albuterol inhaler in the first half of 2004: generic $13.50, banned at the end of 2008; ozone-safe brands $39.50](figures/asthma_inhaler_13_50_banned_in_2008_ozone_safe_brands_39_50/CARD.png)
+
+In 2004 a generic albuterol inhaler for asthma cost $13.50 on average and the ozone-safe brands $39.50; the generic was banned at the end of 2008 to protect the ozone layer, and the FDA had written in 2005 that about 1.25 million users without insurance would pay about $95 more a year each and that the extra money would go primarily to branded manufacturers. What speaks against a big reading: the $95 is a forecast, the FDA expected only 1 to 2 percent fewer inhalers sold and wrote that it didn't believe patients would be forced to stop, the ozone hole was real, and a study of privately insured patients found no effect on hospital stays.
+
+Folder: [figures/asthma_inhaler_13_50_banned_in_2008_ozone_safe_brands_39_50/](figures/asthma_inhaler_13_50_banned_in_2008_ozone_safe_brands_39_50/) · [LIMITS](figures/asthma_inhaler_13_50_banned_in_2008_ozone_safe_brands_39_50/LIMITS.md)
+
+#### Biden's White House and the word "malaise": in 0 of his doctor's 16 letters
+
+![Words cut out of Anthony Fauci's diary of July 23, 2022, on the word malaise, and the count: 0 of 16 public letters have it](figures/bidens_white_house_and_the_word_malaise_0_of_16_doctors_letters_july_2022/CARD.png)
+
+By Anthony Fauci's diary of July 23, 2022, Joe Biden's doctor told him that the White House's COVID coordinator was "really trying to manipulate" what he said about the President's health and didn't like Biden's own word for how he felt, "malaise"; it is in 0 of the doctor's 16 public letters on that illness. What speaks against a big reading: it's the doctor's side at second hand, the letters of July 21 and 22 say "fatigue", and a temperature of 99.4 degrees and the aches are in his letters.
+
+Folder: [figures/bidens_white_house_and_the_word_malaise_0_of_16_doctors_letters_july_2022/](figures/bidens_white_house_and_the_word_malaise_0_of_16_doctors_letters_july_2022/) · [LIMITS](figures/bidens_white_house_and_the_word_malaise_0_of_16_doctors_letters_july_2022/LIMITS.md)
 
 #### India's Emergency: 8.25 million people sterilized in one year, and the World Bank president's notes
 

@@ -1,0 +1,12 @@
+file	address	opened	sha256	what
+sources/ballots_as_listed_by_the_state.tsv	https://www.nj.gov/MVCsystemerror2023/documents/index.shtml	2027-01-02	112f257db4c2a6cd300c5ba6ca93936665e7210763a42e348b96183fff6008ba	the page with the 41 files of December 4, 2026; sha256 over the sums of the files 38a580e4139c19c9ff0eb0fd49cee450e41100dd95fbc1e1d3792a488f3de158
+README.md	https://www.nj.gov/governor/news/2026/20260721a.shtml	2027-01-02	7845e129d110f04dbc8dfb39d5c942a9569c309375ecf9b7fc7159e2670f1e2f	statement of the governor, July 21, 2026
+README.md	https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/riemer-testimony.pdf	2027-01-02	5a2d2a91c826f9402861f27ea5cb3589cb04a810110b803899ebc4f78dd9f474	written statement, September 15, 2026
+README.md	https://www.nj.gov/MVCsystemerror2023/q&a/index.shtml	2027-01-02	5ee3642f5b1a91e2985bc18d4c5b36a83671d268b9c99fd30cc68d06fac4b6b9	questions and answers
+LIMITS.md	https://www.nj.gov/state/elections/assets/pdf/guidelines/2026/guide-mvc-voter-registration-error.pdf	2027-01-02	4ab4bc685313a4abdb76417ed92bed6dff03b9afe1a0599e6882ab6126418e6a	guide for the counties, August 19, 2026
+LIMITS.md	https://www.nj.gov/governor/news/2026/20261007a.shtml	2027-01-02	a2a69b282ef483f1aeed7458e84896d0b03b30c1dd2f3ac646cc72cefae8e15e	update of October 7, 2026
+README.md	https://www.newsbreak.com/new-jersey-101-5-520855/5055524111992-one-vote-can-decide-an-nj-election-so-where-s-the-state-s-full-accounting	2027-01-02	3aba28cd938474e0f21c0f05deafa007b4dd9adafd4127912a3304f1d08e9a62	New Jersey 101.5, December 8, 2026
+README.md	https://jerseyvindicator.org/2026/07/26/the-vindicator-explains-how-6600-noncitizens-were-registered-to-vote-in-new-jersey/	2027-01-02	5a65f18c7fdbcf28da95b9d92faaa410c3fe76d2ed2a3fcbb8ca4abb26c2b854	Jersey Vindicator, July 26, 2026
+README.md	https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partIV-sec1227.htm	2027-01-02	8c16a211d709069d46e2cc1008b1db4f7d513ad4095a3417658bc92d44f00a11	U.S. Code, 2024 edition
+build/crops/law_page_12.png	https://pub.njleg.gov/Bills/2024/AL25/204_.PDF	2027-01-02	1b83b2e7eebc223751f93a7c29583b2ae2315a80b629534954d50d133e231ea5	P.L. 2025, chapter 204, print with the changes; page 12 lines 9 to 16
+README.md	https://pub.njleg.state.nj.us/Bills/2024/S2000/1636_S2.PDF	2027-01-02	d6aefcb808bd60e18da3429c0840c9afdc0df4ac32705c9ea56d46ae9705c640	statement of the Senate Budget and Appropriations Committee, February 3, 2025

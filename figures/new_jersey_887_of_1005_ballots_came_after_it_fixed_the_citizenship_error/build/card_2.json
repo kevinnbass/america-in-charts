@@ -1,0 +1,47 @@
+{
+ "title": "New Jersey wrote the safeguard into a bill. *Then it struck it.*",
+ "sub": "Registering voters along with an ordinary license. What stands in [brackets] isn't law",
+ "passage": [
+  {
+   "label": "Senate Bill 1636, the print that shows the changes, page 12",
+   "crop": "crops/law_page_12.png",
+   "yellow": [
+    [
+     1810,
+     19,
+     2289,
+     137
+    ],
+    [
+     1321,
+     301,
+     3130,
+     420
+    ],
+    [
+     263,
+     440,
+     3130,
+     558
+    ],
+    [
+     263,
+     585,
+     935,
+     704
+    ],
+    [
+     2082,
+     1012,
+     2158,
+     1132
+    ]
+   ],
+   "says": "registration under this subsection. ==[However,== any person who, at the time of the transaction with the Motor Vehicle Commission, provides a document that ==conclusively demonstrates that the person is not a United States citizen shall not be offered the opportunity to register to vote.== The Secretary of State and the Chief Administrator shall jointly determine which documents acceptable for transactions pursuant to subsection a. of this section conclusively demonstrate that a person is not a United States citizen. ==]=="
+  }
+ ],
+ "foot": [
+  "A Senate committee struck it on February 3, 2025. For REAL IDs the law has a ban of its own. The yellow is ours.",
+  "State of New Jersey, P.L. 2025, chapter 204, approved January 12, 2026, print with the changes, page 12."
+ ]
+}

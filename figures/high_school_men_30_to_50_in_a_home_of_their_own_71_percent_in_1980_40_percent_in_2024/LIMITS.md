@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No cause.** The files count who lived where. They don't say why it changed.
+- **Nobody's deed is in them.** "Own" means that somebody in the home owns it, with or without a mortgage, and that he, his wife or his live-in partner is the person the home is listed under. The 1980 census asked for the person "in whose name the home was owned or rented". A man who owns a home together with a brother or a parent, and isn't the one it is listed under, counts as living in their home.
+- **1980 has two readings.** "Partner or roommate" was one code. Without them it is 70.8 for high school men, with all of them 71.2; college men 74.8 and 75.3; high school women 74.4 and 74.8; college women 74.4 and 75.1. So the 1980 lines for partners and for somebody else's home can't be set against later years one by one.
+- **Without partners in any year** the high school men went from 70.8 to 37.2 and the college men from 74.8 to 62.5.
+- **Not the same slice of men.** High school men were 31.7 of 100 men aged 30 to 50 in 1980 and 25.9 in 2024.
+- **No steady fall, and 2024 isn't the lowest.** 2019 was 38.0, 2024 40.0. The count has six years between 1980 and 2024.
+- **Census and survey.** 1980, 1990 and 2000 come from the census, 2010 and later from the American Community Survey. Part of the step from 2000 to 2010 can come from that change. How big that part is, the files don't say.
+- **Schooling was asked differently.** 1980 asked for the highest grade and whether it was finished, and had no question on a diploma. Later years have the diploma, and count an equivalent certificate (GED) with it. With other readings, high school men are at 70.8 to 71.2 in 1980 and at 39.4 to 42.0 in 2024 (`tables/5_other_readings_of_high_school.tsv`).
+- **Everybody is in the 100,** also people in prisons, hospitals and other group housing: 1.2 of 100 high school men in 1980 and 4.9 in 2024.
+- **"Rents" has a few who pay no rent.** They live in a home that nobody in it owns.
+- **"Grown sons" are** sons, stepsons and adopted sons of the person the home is listed under. If a parent lives in the son's home, he counts as owning or renting.
+- **Ranges show chance only.** They are up to 0.5 points for these men. Wrong answers and people who were missed aren't in them.
+- **Jobs** are for 2024 and for men with a job. A man of any schooling can hold them.
+- **It ends with 2024.** The Census Bureau's schedule gives no day yet for the 2025 file of individual people.

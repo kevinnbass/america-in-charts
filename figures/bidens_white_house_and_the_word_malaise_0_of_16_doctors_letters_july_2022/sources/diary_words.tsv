@@ -1,0 +1,57 @@
+part	order	kind	word	x	width
+A	0	office	the doctor	0	0
+A	1	scan	told	0	256
+A	2	scan	me	256	197
+A	3	scan	that	453	264
+A	4	office	the coordinator	0	0
+A	5	scan	is	717	106
+A	6	scan	really	823	373
+A	7	scan	trying	1196	398
+A	8	scan	to	1594	131
+A	9	scan	manipulate	1725	731
+A	10	scan	what	2456	323
+A	11	office	the doctor	0	0
+A	12	scan	says	2779	273
+A	13	scan	regarding	3052	640
+A	14	scan	the	3692	206
+A	15	scan	health	3898	407
+A	16	scan	of	4305	131
+A	17	scan	the	4436	207
+A	18	scan	president	4643	606
+B	0	office	the coordinator	0	0
+B	1	scan	did	5249	215
+B	2	scan	not	5464	215
+B	3	scan	like	5679	240
+B	4	scan	the	5919	206
+B	5	scan	use	6125	215
+B	6	scan	of	6340	132
+B	7	scan	the	6472	206
+B	8	scan	word	6678	340
+B	9	scan	“malaise”	7018	639
+B	10	scan	which	7657	389
+B	11	scan	was	8046	247
+B	12	scan	the	8293	206
+B	13	scan	exact	8499	340
+B	14	scan	word	8839	339
+B	15	scan	the	9178	206
+B	16	scan	president	9384	606
+B	17	scan	used	9990	298
+B	18	scan	to	10288	131
+B	19	scan	describe	10419	540
+B	20	scan	how	10959	273
+B	21	scan	he	11232	156
+B	22	scan	felt.	11388	252
+B	23	office	the coordinator	0	0
+B	24	scan	was	11640	248
+B	25	scan	afraid	11888	398
+B	26	scan	that	12286	265
+B	27	scan	that	12551	264
+B	28	scan	word	12815	339
+B	29	scan	would	13154	398
+B	30	scan	bring	13552	356
+B	31	scan	up	13908	174
+B	32	scan	recall	14082	364
+B	33	scan	of	14446	132
+B	34	scan	president	14578	606
+B	35	scan	Jimmy	15184	448
+B	36	scan	Carter	15632	440

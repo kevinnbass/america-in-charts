@@ -1,0 +1,4 @@
+variable	words_of_the_official_dictionary
+DISAB	Please indicate the percentage of all undergraduates enrolled in Fall 2023 who are formally registered as students with disabilities with the institution's office of disability services (or the equivalent office)
+DISAB, note	If fewer than 3% of the institution's undergraduate students are registered with the disability services (or equivalent) office, the actual percent is not indicated. However, if more than 3% of the institution's undergraduate students are registered with the disability services (or equivalent) office, the appropriate percentage is given.
+DISABPCT	Percent of undergraduates, who are formally registered as students with disabilities, when percentage is more than 3 percent

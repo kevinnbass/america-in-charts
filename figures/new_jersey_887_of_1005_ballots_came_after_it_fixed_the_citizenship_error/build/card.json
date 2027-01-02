@@ -1,0 +1,15 @@
+{
+ "title": "New Jersey fixed the error. *887* of 1,005 ballots came later.",
+ "sub": "Ballots of people who had told the state that they weren't U.S. citizens",
+ "bars": {"head": "By election. Red: after the fix of June 2024", "rows": [
+  {"name": "November 2023", "value": 52, "label": "52"},
+  {"name": "Primary, June 2024", "value": 51, "label": "51"},
+  {"name": "Smaller ones until then", "value": 15, "label": "15"},
+  {"name": "November 2024", "value": 366, "label": "366", "red": true},
+  {"name": "Primary, June 2025", "value": 95, "label": "95", "red": true},
+  {"name": "November 2025", "value": 281, "label": "281", "red": true},
+  {"name": "Primary, June 2026", "value": 73, "label": "73", "red": true},
+  {"name": "Smaller ones since", "value": 72, "label": "72", "red": true}]},
+ "foot": ["Some of these voters have since been cleared as eligible. The governor says there's no evidence that any result changed.",
+  "State of New Jersey, \"MVC System Error 2023\", 41 files of December 4, 2026; the sums are our count."]
+}

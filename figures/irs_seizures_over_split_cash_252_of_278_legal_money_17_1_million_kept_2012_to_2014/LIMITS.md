@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Legal money, not lawful conduct.** "Legal" is about where the money came from. Splitting cash to avoid the bank's report is itself a crime, and the report calls it "alleged structuring" throughout.
+- **How the report knows.** Its words are "we did not find evidence that the structured funds came from an illegal source or involved any other illegal activity". It read warrants, interviews, complaints and judgments; it did not investigate the owners anew.
+- **A sample.** 306 investigations were drawn at random from 431 closed ones with civil seizures in fiscal 2012 through 2014 in which structuring was the main ground. Five were dropped, and in 23 the source couldn't be judged because papers were sealed, grand jury material or insufficient. That leaves 278. The 91% is a share of those 278, not of all seizures by the IRS. Cases still open when the sample was drawn were not in it.
+- **21 of the 252** had a tax violation that the IRS established. The $17.1 million is from the other 231.
+- **$17.1 million** is the sum of dollars of several years, not adjusted for prices. It is what was forfeited, not all that was seized. Owners also got money back in settlements: in the 301 cases checked, $28.3 million was forfeited and $26.1 million returned.
+- **Later returns.** From 2016 to 2018 the IRS returned $9.9 million and the Justice Department $1.9 million on petitions. Those cover forfeitures since October 2009. The hearing's record doesn't say how much of it belongs to the 231 cases.
+- **$9.9 million:** the written testimony prints "$9,916.800.12"; the spoken one says "almost $10 million".
+- **Who took it.** The IRS and its task forces seized the money, as a rule on a warrant signed by a judge. Settlements were made by federal prosecutors, and part of the money was shared with state and local agencies.
+- **The farm** is one case and stands for itself. The teller's words are the farmer's account of what his wife was told. What the agents said is the couple's account in their petition. That the petition was granted in June 2016 is the statement of the lawyers who filed it, printed in the record of the hearing of 2018.
+- **The law of 2019** binds the IRS. Its words don't name other agencies.
+- **Years.** The cases are of fiscal 2012 through 2014, the petitions end in June 2018, the law is of July 2019.

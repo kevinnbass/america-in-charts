@@ -1,0 +1,13 @@
+id	value	page	passage
+sped_poorest_percentile	24.8	3	the rate of classification is nearly four times higher for students from families in the lowest income percentile than in the top income percentile (24.8% vs. 6.8%)
+sped_richest_percentile	6.8	3	the rate of classification is nearly four times higher for students from families in the lowest income percentile than in the top income percentile (24.8% vs. 6.8%)
+plan504_percentile_95	2.9	4	students in the 95th percentile of the income distribution are twice as likely to have a 504 plan as students in the 5th percentile (2.9% vs. 1.5%)
+plan504_percentile_5	1.5	4	students in the 95th percentile of the income distribution are twice as likely to have a 504 plan as students in the 5th percentile (2.9% vs. 1.5%)
+plan504_grades_9_12_percentile_95	4.5	6	students in the 95th percentile being more than twice as likely as those in the 5th percentile to have a 504 plan (4.5% vs. 2.0%)
+plan504_grades_9_12_percentile_5	2.0	6	students in the 95th percentile being more than twice as likely as those in the 5th percentile to have a 504 plan (4.5% vs. 2.0%)
+words_504		4	only provide students with accommodations, such as extended time on tests, as opposed to specialized instruction
+words_special_education		1	This includes aides to facilitate their participation in general education, instruction in special education classrooms, or services like speech therapy
+words_cannot_say		11	This study cannot adjudicate the optimal rate of special education and 504 plan receipt, nor can it address the degree to which the differences in classification represent differences in students' need for support or biases embedded in the identification process.
+words_end		11	these findings clearly indicate that students from high- and low-income families receive very different supports even within the same school, and suggest that either low-income students, high-income students, or both are not being classified on disability-related needs alone.
+words_need		8	it seems unlikely that students across the income distribution have the same disability prevalence and thus disability-related needs for support at school
+words_first_percentile		13	it includes both very low-income families and families who claim large investment losses which bring their taxable income quite low

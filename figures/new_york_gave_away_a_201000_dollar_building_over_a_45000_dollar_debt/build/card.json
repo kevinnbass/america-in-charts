@@ -1,0 +1,30 @@
+{
+ "title": "He owed New York *$45,000*. It took his building.",
+ "sub": "McConnell Dorce of Brooklyn, in the city's own books",
+ "bars": {
+  "head": "The debt and the building, by the city's own count",
+  "rows": [
+   {
+    "name": "What was owed",
+    "value": 45132.73,
+    "label": "$45,132.73",
+    "red": true
+   },
+   {
+    "name": "Its value, 2017/18",
+    "value": 201000,
+    "label": "$201,000"
+   }
+  ]
+ },
+ "passage": [
+  {
+   "label": "The federal appeals court, June 23, 2021, footnote 10",
+   "text": "The City concedes that ==it accepted payments made by Dorce after it had already foreclosed on the property==, but contends that those payments were eventually refunded to Dorce."
+  }
+ ],
+ "foot": [
+  "The city denies that it did anything wrong, and the court hasn't decided who is right. The yellow is ours.",
+  "U.S. Court of Appeals for the Second Circuit, No. 20-1809, pages 15 and 16; New York City Department of Finance, final tax roll for 2017/18."
+ ]
+}
