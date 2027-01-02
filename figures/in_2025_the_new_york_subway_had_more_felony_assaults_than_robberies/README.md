@@ -1,5 +1,20 @@
 # In 2025 the New York subway had more felony assaults than robberies
 
+**In 2026 felony assaults already topped every full year since 2019. The MTA's table lists 613 in the subway from January to November. In all of 2025 it lists 539.**
+
+![Felony assaults in the New York City subway by year in the MTA's table: 365 in 2019, 347 in 2020, 463 in 2021, 538 in 2022, 557 in 2023, 545 in 2024, 539 in 2025, and 613 in January to November 2026](CARD__v2.png)
+
+[The card in words](ALT__v2.txt) · [The table behind it](tables/5_mta_count.tsv) · [What this page does not show](LIMITS.md) · [How to check](#how-to-check)
+
+- **December is missing.** The other bars are full years. From January to November alone the highest count before 2026 is 520, in 2023.
+- **The police file shows a smaller rise.** It has 499 from January to September 2026 and 449 in the same months of 2025 ([table](tables/6_police_file_january_to_september.tsv)). For all of 2025 it has 593, fewer than the 613, too.
+- **Not all who were attacked are riders.** In the police file 116 of the 499 cases of 2026 are coded as assaults on police or peace officers.
+- **It is rare.** The MTA counted 1,199 million paid subway rides from January to November 2026. That makes one felony assault in its table for about 2 million rides.
+
+Sources of this card, opened December 30, 2026: [MTA Major Felonies](https://data.ny.gov/Transportation/MTA-Major-Felonies/yeek-jhmu), NYPD Complaint Data [Historic](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Historic/qgea-i56i) and [Current](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Current-Year-To-Date-/5uac-w243), and for the rides [MTA Monthly Ridership](https://data.ny.gov/Transportation/MTA-Monthly-Ridership-Traffic-Data-Beginning-January/xfre-bxip).
+
+## 2025: more felony assaults than robberies
+
 In 2025 the NYPD counted 593 felony assaults and 401 robberies on its transit beat (transit jurisdiction). In the year ending June 30, 1999 the city had counted 398 felony assaults and 1,757 robberies in its transit system. On the NYPD's transit beat it was 194 and 944 in 2006.
 
 There were more felony assaults than robberies in the subway in 2025 by all three counts:
@@ -36,6 +51,8 @@ Every year: `tables/1_robberies_and_felony_assaults.tsv`. The three counts: `tab
 - **2026 so far.** The MTA's subway table lists 613 felony assaults in January to November 2026, more than the 539 it lists for all of 2025. The police file has 499 from January to September, against 449 in the same months of 2025.
 
 ## Sources
+All opened December 30, 2026.
+
 - 2006 to 2025: New York City Police Department, NYPD Complaint Data Historic, transit jurisdiction, and for 2025 subway premises, too: https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Historic/qgea-i56i
 - 1999 and 2000: City of New York, Mayor's Management Report, Fiscal 2000, volume II, page 6 of the file: https://www.nyc.gov/assets/operations/downloads/pdf/mmr/0900_vol2.pdf
 - 2001: the same report, Fiscal 2001, volume II, page 6 of the file: https://www.nyc.gov/assets/operations/downloads/pdf/mmr/0901_vol2.pdf
@@ -50,12 +67,15 @@ All addresses with days and checksums: `sources.tsv`.
 ## How to check
 ```
 python3 build/count.py --check
+python3 -IB build/card_v2/draw.py OUT.png
 sha256sum -c MANIFEST.sha256
 ```
 
-The first command makes the eight tables again from the saved files and compares them. It tests the numbers on this page from the title down to the picture, the three counts of 2025 among them, the numbers in the table under the picture, and the numbers in ALT.txt. It doesn't read the other sentences. `python3 build/count.py --papers FOLDER` counts robberies and felony assaults of 2006 to 2025 again from the single complaints and reads the two reports again. `python3 build/draw.py` draws the card (needs Pillow).
+The first command makes the eight tables again from the saved files and compares them. It tests the numbers on this page from the title down to the second picture, the three counts of 2025 among them, the numbers in the table under that picture, and the numbers in ALT.txt and ALT__v2.txt. It doesn't read the other sentences. `python3 build/count.py --papers FOLDER` counts robberies and felony assaults of 2006 to 2025 again from the single complaints and reads the two reports again. The second command draws the first card, CARD__v2.png, from the tables and compares it pixel for pixel. `python3 build/draw.py` draws the other one, CARD.png. Both need Pillow.
 
-By hand: open the police file, filter jurisdiction code 1 and offense code 106, and count each complaint number once by year of the report date.
+By hand, the 613: open the MTA's table, filter agency NYCT and felony type Felony Assault, and add up the felony count of January to November 2026.
+
+By hand, the 593: open the police file, filter jurisdiction code 1 and offense code 106, and count each complaint number once by year of the report date.
 
 ## What speaks against a big reading
 - **Who was attacked.** In 2025 161 of the 593 felony assaults were coded as assaults on police or peace officers and 37 as assaults on other public employees. Without the officer code it's 432 felony assaults to 401 robberies. Take out the other code, too, and that leaves 395 felony assaults against 401 robberies.

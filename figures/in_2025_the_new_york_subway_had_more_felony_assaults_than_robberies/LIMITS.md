@@ -1,4 +1,9 @@
-# Limits
+# What this page does not show
+- **How 2026 ends.** The first card has January to November 2026 beside seven full years. It shows the MTA's table as downloaded on December 30, 2026.
+- **The years before 2019.** The MTA's table begins in January 2019. The card compares 2026 with 2019 to 2025 only.
+- **How many riders were attacked.** Neither count is of riders alone. In the police file 161 of the 593 felony assaults of 2025 and 116 of the 499 of January to September 2026 are coded as assaults on police or peace officers, 37 and 39 as assaults on other public employees. The MTA's table doesn't say who was attacked. It has 539 for 2025 and the police file without the officer code 432. So if the MTA's cases are all in the police file, at least 107 of them are assaults on officers.
+- **Arrests or crimes.** The MTA's overview speaks of "the count of arrests made in each month". The same overview defines the count as "The number of felony criminal incidents reported in a given period (e.g., monthly)."
+- **Subway and NYCT.** The first card adds up the rows of the agency NYCT, New York City Transit. By the overview it operates the subway, and buses, too. Its numbers are "compiled and submitted by NYPD's Transit Bureau monthly".
 - **What a felony assault is.** By the MTA's overview: serious injury on purpose, injury with a deadly weapon or dangerous instrument, or injury to certain health workers and government employees, many transit workers among them, to keep them from doing their job. A few rarer forms count, too. Attempts count as the crime. An attempted murder counts as a felony assault.
 - **One complaint, one crime.** A complaint with several offenses stands under the most serious one. A robbery with injuries is a robbery.
 - **Recorded crimes only.** What nobody reported isn't in any of these files.

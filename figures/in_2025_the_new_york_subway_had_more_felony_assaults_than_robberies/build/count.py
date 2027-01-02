@@ -2,7 +2,7 @@
 """Felony assaults and robberies in the New York subway and on the NYPD's transit beat: makes the tables from the saved files.
   python3 build/count.py                  writes tables/*.tsv
   python3 build/count.py --check          makes the tables again, compares them with the saved ones, tests the main numbers,
-                                          and compares the first lines, the two tables of README.md and ALT.txt with them
+                                          and compares the first lines, the two tables of README.md, ALT.txt and ALT__v2.txt with them
   python3 build/count.py --papers FOLDER  counts 2006 to 2025 again from the single complaints, each number once, and reads the two reports again
                                           (addresses: sources.tsv; the reports need pdftotext)
 Reads only this folder, and FOLDER when named."""
@@ -124,7 +124,7 @@ def check():
     ok('million paid rides for one felony assault, 2019 and 2025', [round(sum(r[y].values()) / s[y][1] / 1e6, 1) for y in (2019, 2025)], [4.5, 2.2])
     ok('MTA, felony assaults January to November 2026', mta_sum(2026, 'Felony Assault', 11), 613)
     ok('year sums and month sums of the police file agree', all(months(y, 12) == s[y] for y in Y))
-    A, R_ = read(f'{ROOT}/ALT.txt'), read(f'{ROOT}/README.md'); top = R_.split('\n| Year')[0]
+    A, R_ = read(f'{ROOT}/ALT.txt'), read(f'{ROOT}/README.md'); title, rest = R_.split('\n', 1); new, old = rest.split('\n## 2025: more felony assaults than robberies\n'); top = (title + old).split('\n| Year')[0]
     f = lambda n: f'{n:,}'; nums = lambda t: re.findall(r'\d+(?:,\d{3})*(?:\.\d+)?', t); w = three(); cells = lambda l: [c.strip() for c in l.strip('| ').split('|')]
     ok('first lines of README, number by number', nums(re.sub(r'!\[.*?\)', '', top)), ['2025', '2025', '593', '401', '30', '1999', *map(f, (s[1999][1], s[1999][0], *s[2006][::-1])), '2006',
         '2025', *(f(n) for q in w for n in q[1:]), *map(f, places()), '2006', '2025', '2023', *map(f, (s[2023][1], s[2023][0]))])
@@ -134,6 +134,16 @@ def check():
         q = f'{sum(r[y].values()) / s[y][1] / 1e6:.1f} million' if y > 2018 else ''; ok(f'README row {y}', (cells(l.rstrip()[:-1] + ' ')[1:] + ['', ''])[:4] if l else [], [f(s[y][0]), f(s[y][1]), o, q])
     ok('ALT, number by number', nums(A), ['2025', '1999', '2025', *map(f, (s[1999][0],)), '1999', f(s[2025][0]), '2025', f(s[1999][1]), '1999', f(s[2009][1]), '2009', f(s[2025][1]), '2025', '2023', f(s[2023][1]), f(s[2023][0]), '2002', '2005',
         f(v[2025]['public'] + v[2025]['others']), f(s[2025][0]), '2025', *(f(n) for q in w[1:] for n in q[1:]), '1999', '2001'])
+    full = [(y, mta_sum(y, 'Felony Assault')) for y in range(2019, 2026)]; n26 = mta_sum(2026, 'Felony Assault'); bars = [str(x) for q in full for x in q]; part = {y: mta_sum(y, 'Felony Assault', 11) for y in range(2019, 2026)}; hi = max(part, key=part.get)
+    ok('2026 above every full year of the MTA table and above the police file of 2025', n26 > max(n for _, n in full) and n26 > s[2025][1])
+    ok('the MTA table has every month from January 2019 to November 2026', sorted(m for m, k in mta() if k == 'Felony Assault'), [f'{y}-{m:02}' for y in range(2019, 2027) for m in range(1, 13)][:-1])
+    off = sum(int(q['n']) for q in rows('nypd_transit_2026_january_to_september.csv') if q['ky_cd'] == '106' and 'POLICE' in q['pd_desc']); rd = sum(n for m, n in r[2026].items() if m < 12)
+    N26, O26, P26, P25 = map(str, (n26, off, months(2026)[1], months(2025)[1])); flip = [str(x) for y, n in full for x in (n, y)]
+    ok('first card in the README, its picture line', nums(re.search(r'!\[(.*?)\]', new).group(1)), [*flip, N26, '2026'])
+    ok('first card in the README, number by number', nums(re.sub(r'\]\(.*?\)', ']', re.sub(r'!\[.*?\)', '', new))), ['2026', '2019', N26, '2025', f(full[-1][1]), '2026', str(part[hi]), str(hi), P26, '2026', P25, '2025', '2025', str(s[2025][1]), N26,
+        O26, P26, '2026', f(round(rd / 1e6)), '2026', str(round(rd / n26 / 1e6)), '30', '2026'])
+    ok('ALT__v2, number by number', nums(read(f'{ROOT}/ALT__v2.txt')), ['2026', '2019', *bars, '2026', N26, str(s[2025][1]), '2025', P26, '2026', P25, '2025', '30', '2026'])
+    ok('LIMITS, officers and other public employees in 2025, and the least number of officers in the MTA count', [v[2025]['police'], v[2025]['public'], full[-1][1] - v[2025]['public'] - v[2025]['others']], [161, 37, 107])
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 def papers(folder):
