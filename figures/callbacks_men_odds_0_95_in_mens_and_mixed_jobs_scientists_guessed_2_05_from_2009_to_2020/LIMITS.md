@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Odds, not chances.** 0.75 doesn't mean "25 percent fewer callbacks". How many fewer depends on how many callbacks there are: `tables/3_what_the_odds_mean_in_calls.tsv`.
+- **Read off a figure.** The real 0.95 and 0.79 for 2009-2020, all values for shorter spans before 2009 and those of CARD_2 are measured on the study's Figures 5A and 7, to about 0.01. The same measure gives the printed numbers wherever there are any. The raw data of the study weren't used.
+- **Two ways of pooling.** For women's jobs from 2009 to 2020, Figure 7 gives 0.79 and Figure 5A 0.78. They come from two different models.
+- **The guesses are averages on a log scale.** Each person guessed percentages for women and for men. The study turned them into log odds and averaged those. A few extreme guesses can pull such an average. Men's jobs and mixed jobs were guessed together, never apart.
+- **Who guessed.** 312 scientists, mostly from psychology, economics and management, found through social media, mailing lists, mails and seminars, so not a random draw. 247 called themselves at least somewhat liberal, 27 at least somewhat conservative. The 499 American adults matched the country by age, sex and ethnicity, but leaned liberal. The guesses were made when the tests were over and their pooled result was blacked out.
+- **The time trend is fragile.** One test of 1978 holds 93 percent of the applications before 1980. Without it the trend isn't statistically certain. The authors keep it in and say that the exact year in which women's gap closed can't be fixed. There are few tests before 2000, and in women's jobs there is none for 1987-1997.
+- **Women's jobs before 1987.** There the few tests gave 0.97, about even. "Stable over the years" is the study's wording for the whole span.
+- **All jobs, 0.91.** The range is 0.86 to 0.97. With a country's inequality, the design of the tests and the share of women among the authors added, the difference is no longer certain (p = .883).
+- **Large spread.** The tests differ a lot among each other. Some employers and places favor men, others women.
+- **Callbacks only.** Most applicants were made up, so nobody was hired. The tests are about entry-level jobs and say nothing on pay, promotion or top jobs.
+- **Richer countries.** North America, Western Europe and the richer Pacific are overrepresented. Where roles are stricter, the authors expect more bias against women.
+- **Jobs of muscle.** In jobs that need strength, men's odds were 1.17, but the range runs from 0.92 to 1.49 and such jobs are 5 percent of the sample.
+- **Other studies.** In jobs held almost only by men, the second pooled study of 2023 and the Australian test do find a clear edge for men. "About even" is the average over men's and mixed jobs in this study.
+- **No cause.** The tests count the calls and give no reason for them.
+- **The sentence of 2013.** It stands among the "Extensions of Remarks" of the Congressional Record, so it was handed in for print and may not have been spoken. When it was written, single tests that had found an edge for men existed, and the pooled study came ten years later. Its second half, on pay, isn't tested here.

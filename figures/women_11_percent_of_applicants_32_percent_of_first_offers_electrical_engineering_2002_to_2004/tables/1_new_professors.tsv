@@ -1,0 +1,8 @@
+field	women_percent_of_phds_1999_2003	of_applicants	of_interviews	of_first_offers	first_offers_minus_applicants	first_offers_to_women_counted	all_first_offers_counted	percent_counted
+Electrical engineering	12	11	19	32	21	23	73	31.5
+Civil engineering	18	16	30	32	16	24	72	33.3
+Mathematics	25	20	28	32	12	29	94	30.9
+Chemistry	32	18	25	29	11	37	119	31.1
+Biology	45	26	28	34	8	35	104	33.7
+Physics	14	12	19	20	8	21	121	17.4
+All six		17.5	25.2			169	583	29.0

@@ -1,0 +1,11 @@
+file	address	opened	sha256_of_the_original_file	what
+figure_5_of_the_2023_study.png	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	Figure 5, p. 12, the picture as it stands in the PDF; CC BY 4.0
+figure_7_of_the_2023_study.png	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	Figure 7, p. 16, the picture as it stands in the PDF; CC BY 4.0
+figure_5a_interval_ends_in_pixels.tsv	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	ends of the 95 percent ranges in Figure 5A, in rows of the picture
+figure_7_bar_ends_in_pixels.tsv	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	ends of the bars in Figure 7, in rows of the picture
+numbers_printed_in_the_2023_study.tsv	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	numbers in the text of the study, with pages
+words.tsv	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	sentences of the study, with pages
+words.tsv	https://www.govinfo.gov/content/pkg/CREC-2013-04-09/html/CREC-2013-04-09-pt1-PgE393-2.htm	2027-01-02	2cca5742eebaa518218602332f1f62b0ebcca84820565fe2998f61dfb056dda3	two sentences of the Congressional Record, April 9, 2013, p. E393
+other_studies.tsv	https://pmc.ncbi.nlm.nih.gov/articles/PMC11326032/	2027-01-02	067133b4fbfd589f81c9d9b4179eb301a35f7df249f61671be28ad9aa1eadad8	Science Advances, May 5, 2023; checksum of the full text in XML from Europe PMC, PMC11326032
+other_studies.tsv	https://sociologicalscience.com/article/176268.pdf	2027-01-02	bc7e3c6e36f799d5c2dcf30100316e83741108882b2305d14252fcfb20d6ff0a	Sociological Science, January 9, 2025, pooled study of 37 American tests
+other_studies.tsv	https://doi.org/10.1111/irel.12318	2027-01-02	ef69afd8e2adb96c56aad1a35d3e7e94450bba8cf924a51f27353caa0b74169e	Industrial Relations, June 29, 2022, abstract only; checksum of the Crossref record

@@ -1,0 +1,15 @@
+what	kind	value	low	high	page
+all jobs, 1976-2020	odds of a man for 1 of a woman	0.91	0.86	0.97	8
+women's jobs, 1976-2020	odds of a man for 1 of a woman	0.75	0.68	0.83	8
+men's and mixed jobs, 1976-2020	odds of a man for 1 of a woman	0.97	0.91	1.03	8
+men's and mixed jobs, 2009-2020, 312 scientists guessed	log odds	0.72			15
+men's and mixed jobs, 2009-2020, 499 American adults guessed	log odds	1.11			15
+women's jobs, 2009-2020, 312 scientists guessed	log odds	-0.69			15
+women's jobs, 2009-2020, 499 American adults guessed	log odds	-1.1			15
+men's and mixed jobs, 1976-2020, 312 scientists guessed	log odds	1.15			15
+men's and mixed jobs, 1976-2020, 499 American adults guessed	log odds	1.79			15
+women's jobs, 1976-2020, 312 scientists guessed	log odds	-1.01			15
+women's jobs, 1976-2020, 499 American adults guessed	log odds	-1.52			15
+hiring tests	count	85			8
+applications	count	361645			1
+countries and territories	count	26			17

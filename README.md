@@ -978,6 +978,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Who gets the callback: scientists guessed twice the odds for men, the hiring tests said about even
+
+![A man's odds of a callback for every 1.00 of a woman's, in men's jobs and mixed jobs, 2009 to 2020: 499 American adults guessed 3.03, 312 scientists guessed 2.05, the real hiring tests gave 0.95](figures/callbacks_men_odds_0_95_in_mens_and_mixed_jobs_scientists_guessed_2_05_from_2009_to_2020/CARD.png)
+
+In hiring tests from 2009 to 2020, in men's jobs and mixed jobs, a man's odds of a callback were about 0.95 for every 1.00 of a woman's, while 312 scientists had guessed 2.05; in jobs usually held by women, a man's odds were 0.75 over all years from 1976 to 2020 (85 pooled tests, 361,645 applications, 2023). What speaks against a big reading: callbacks aren't pay or promotion, women's jobs pay less on average, the closing of women's gap leans on one large test of 1978, and a second pooled study still finds women 3 callbacks in 100 behind in jobs held only by men.
+
+Folder: [figures/callbacks_men_odds_0_95_in_mens_and_mixed_jobs_scientists_guessed_2_05_from_2009_to_2020/](figures/callbacks_men_odds_0_95_in_mens_and_mixed_jobs_scientists_guessed_2_05_from_2009_to_2020/) · [LIMITS](figures/callbacks_men_odds_0_95_in_mens_and_mixed_jobs_scientists_guessed_2_05_from_2009_to_2020/LIMITS.md)
+
+#### Women were 11 percent of the applicants and got 32 percent of the first offers in electrical engineering, 2002 to 2004
+
+![Six fields, women's share of the applicants and of the first offers for jobs as new professors. Electrical engineering 11 and 32 percent, civil engineering 16 and 32, mathematics 20 and 32, chemistry 18 and 29, biology 26 and 34, physics 12 and 20](figures/women_11_percent_of_applicants_32_percent_of_first_offers_electrical_engineering_2002_to_2004/CARD.png)
+
+In 2002 Congress ordered a study of how universities treat women in science, and it found that women got a bigger share of the first job offers than of the applications in all six fields, in electrical engineering 32 percent against 11 (hiring of 2002 to 2004, report of 2010). What speaks against a big reading: these are shares and not a test with equal candidates, only the strongest women may have applied, and the data are more than 20 years old.
+
+Folder: [figures/women_11_percent_of_applicants_32_percent_of_first_offers_electrical_engineering_2002_to_2004/](figures/women_11_percent_of_applicants_32_percent_of_first_offers_electrical_engineering_2002_to_2004/) · [LIMITS](figures/women_11_percent_of_applicants_32_percent_of_first_offers_electrical_engineering_2002_to_2004/LIMITS.md)
+
 #### A home: two years of a young man's income in 1970, six in 2025
 
 ![What the typical home was worth, in years of the middle income of men aged 25 to 34, 1950 to 2025: 2.1 in 1970, 6.4 in 2025](figures/a_home_2_years_of_a_young_mans_income_in_1970_6_4_years_in_2025/CARD.png)

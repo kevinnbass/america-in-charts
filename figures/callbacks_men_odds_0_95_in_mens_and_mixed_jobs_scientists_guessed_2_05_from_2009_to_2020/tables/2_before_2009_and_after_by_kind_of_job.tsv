@@ -1,0 +1,9 @@
+jobs	years	mans_odds_for_1_of_a_womans	low_95	high_95
+all	before 2009	0.90	0.80	1.01
+women's	before 2009	0.68	0.55	0.84
+men's	before 2009	1.11	0.93	1.33
+mixed	before 2009	0.99	0.85	1.16
+all	2009-2020	0.91	0.86	0.96
+women's	2009-2020	0.78	0.70	0.86
+men's	2009-2020	1.02	0.94	1.10
+mixed	2009-2020	0.92	0.85	1.00
