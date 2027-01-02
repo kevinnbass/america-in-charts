@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Titles, not contents.** A bill counts when the words stand in its main title. "Congress had only 17 bills on men's health" can't be taken from it: 56 more name the prostate, and others help men without saying so.
+- **The main title.** Since 2003 the files also carry a bill's other titles. With any of them counted, men's shoes stay at 47 and men's health at 17, while prostate goes from 56 to 84 and women's health from 111 to 155.
+- **One of the 17 is the "Men and Families Health Care Act of 2009".** It doesn't have the exact words "men's health", but asks for the same office. Without it there are 16.
+- **Men's shoes** are titles with footwear, shoes or boots and the word men. Three titles on shoes "for persons other than men" or "other than men or women" are left out of the men's count. Five titles on "non-women's" shoes or "other than men or women" are left out of the women's.
+- **Women's health is a wide word.** Among the 111 are bills for and against abortion, bills on insurance after breast cancer and a bill to name a clinic.
+- **Resolutions are not in the 47 and 17.** With them men's health would stand at 45. No resolution has men's shoes in the title. Concurrent resolutions and Senate resolutions are counted to June 2026, House resolutions to December 31, 2026.
+- **Until 2002 the titles come from the printed bills.** 30 bills of all years have no title in the data.
+- **The 119th Congress** is counted to December 31, 2026, the last day in the files opened on January 2, 2027.
+- **"None became law"** means the bill itself. A law of 2010 (25 U.S.C. 1621v) says the health secretary "may establish" an Office of Indian Men's Health inside the Indian Health Service. It isn't the office the 17 bills ask for. The same section says an Office of Indian Women's Health "shall" be established.
+- **The shoe cuts in the laws** of 2006 and 2010 match bills by their headings. The laws don't say which bill an entry came from.
+- **The week of 1994** was named for that year only. Later ones rest on resolutions and proclamations.
+- **No motive is shown.** The papers don't say why one kind of bill was written more often than the other.

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **A division, not a family.** 10,847 and seven are national births divided by the number of people of 100 or older. They say nothing about how many children or grandchildren any of them has.
+- **Two causes in one number.** Both longer lives and fewer births move it. With the 153 people of 1963 and the births of 2025 it would be 4,387. With the 99,763 people of 2025 and the births of 1963 it would be 17.
+- **Okinawa.** The births and deaths of 1963 to 1972 leave out Okinawa, which was under American administration until 1972. The ministry says so below its table.
+- **Births and deaths are those of Japanese people in Japan.** Children of foreigners in Japan aren't among them. The monthly preliminary figures count foreigners too and are higher, so they can't be put beside this table.
+- **People of 100 or older come from the resident registers.** Until 2008 their age is that on September 30, since then that on September 15. Japanese living abroad are left out.
+- **The correction of September 25, 2026** touches figures by prefecture per 100,000 people, not the national count.
+- **2025 on both sides.** The newest count of people of 100 or older is 107,677, for September 2026. It isn't used for the division, because the births of that year aren't complete. With the births of 2025 it would be 6.2.
+- **1966** has far fewer births than the years around it. The table doesn't say why.
+- **The word "record" is not used.** The table goes back to 1899 but has no figures for 1944 to 1946.
+- **Diapers:** the numbers are printed on the makers' association's two charts. 7,939 million of the 10,087 million pieces for adults in 2025 are absorbent pads. Japan and exports are added together, so a part of the fall for babies since 2017 can be lost exports. Babies use several diapers a day, so pieces aren't persons. The charts begin with 2011.
+- **Oji** gave its aim of putting money into growing and profitable businesses as the reason. Its notice doesn't mention births. Its children's diapers in Malaysia and Indonesia went on.
+- **Died alone at home:** these are deaths that police handled, at all ages, and suicides and sudden illness can be among them. Deaths that a doctor certified without the police aren't in it. The days are those from death until the body was found. The count by year begins with 2024, so there is no long trend.
+- **For every four aged 65 or older:** people aged 20 to 64 aren't all at work, and many older people in Japan are. 2027 and 2057 are projections, and immigration, births and length of life can turn out differently.
+- **The silver cup:** the ministry's paper calls it a silver cup. By a newspaper report of August 2015 the ministry planned to change it from solid silver to silver plate.

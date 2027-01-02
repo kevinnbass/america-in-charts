@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **Words, not people.** The count says what a giver wrote, not who was helped. A gift "for education" can go to boys only, and a gift "for women" can help a whole family.
+- **No cause and no motive.** The returns don't say why a giver names one sex.
+- **A whole gift counts, even if the purpose has several parts.** The Gates Foundation writes purposes such as "Empower women and girls; family planning"; the full amount is counted.
+- **Some words are names.** "Boy Scouts", "Boys Ranch", "Young Men's Christian Association", "Women, Infants, and Children" count as they stand. Without Scouts and YMCA or YWCA gifts it is 13.4 to 1 in 2024.
+- **Other words change little.** With female, male, mother, father, ladies, sons and daughters added it is 9.5 to 1.
+- **The same dollar can appear twice,** once when a foundation gives it to a charity and again when that charity passes it on.
+- **Not every giver is a charity in the strict sense.** Form 990 is also filed by some other nonprofits, such as trade groups, and by universities and hospitals, whose scholarships and aid are in the sums.
+- **Small gifts are missing.** Charities list gifts to organizations only above $5,000. Gifts of private persons are not in these returns at all.
+- **Gifts abroad are in it.** Some of the givers work mostly in other countries.
+- **2024 can still move a little.** The returns are those sent in by November 2026. For each giver and year only the newest return counts. 2025 is far from complete.
+- **The ratio moves.** It was 6.7 in 2019, 14.8 in 2023 and 9.8 in 2024.
+- **Program names come from the grant files for fiscal 2008 to 2026.** There was no separate file for fiscal 2023, and those for 2025 and 2026 are partial. A program without a payment in these files is missing. 15.525, the water system of the Rocky Boy's reservation, is left out.
+- **A name isn't a budget.** The three government counts are counts of names, not of money. Grants without a sex in the title mostly serve both.
+- **The juvenile office:** a row is a notice on Grants.gov, not a grant; early notices and second calls for the same project are among them. Notices posted under its own agency code. One more, "Evaluations of Girls' Delinquency Programs" for fiscal 2011, was posted under the code of the office above it and is not counted.
+- **NIH titles are written by the scientists,** and the list counts parts of larger projects as projects. 25 titles of 2025 with words of both sides are in neither number. In fiscal 2024 it was 708 and 160. By key words, 69 of the 119 are about gay men or HIV.
+- **Custody** means detained in or committed to a facility for juveniles on one day in October 2023. Some of them were 18 to 20 years old.

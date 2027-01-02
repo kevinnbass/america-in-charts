@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Small numbers.** 2,375 young men told a Saturday in 2003 to 2007, 885 in 2021 to 2025, and 509 in 2023 to 2025. The margins are worked out from the weights of the diaries and not from the Bureau's replicate weights, so the true ones are somewhat wider.
+- **Single years jump.** In 2021 to 2025 the yearly share in an empty room was 31%, 25%, 37%, 26% and 32%, each from 137 to 195 men. One year alone proves nothing (`tables/3_every_year.tsv`).
+- **With a friend, the newest years are no lower.** It was 9% in 2021 and 2022 and 12% in 2023 to 2025. That difference can be chance.
+- **Nobody in the room** isn't nobody in the home. Family can be next door. Among men who live with others it went from 15% to 27%, among men who live alone from 21% to 51%.
+- **Friends, neighbors and acquaintances** are one group in the copy used. Friends alone would be fewer.
+- **In person only.** A friend on a headset or a phone isn't company here. The survey records one main activity at a time.
+- **Women too.** The rise for men (15 points) is larger than for women (8 points). The fall in time with a friend is about the same.
+- **Fewer young men with a wife or partner at home** are part of the picture. But among those without one the share doubled, too.
+- **What isn't asked.** The survey doesn't ask who was there during sleep, washing and dressing, and before 2010 not during work. At nine on a Saturday that is small: about 3% of young men were washing or dressing or had no place or company recorded in both groups of years.
+- **Did not leave home** counts sleep, washing and dressing as being at home, because no place is recorded for them. If only evenings with a recorded home are counted, it is 28% and 46%.
+- **2020** is left out. Collection stopped from March 18 to May 9 of that year. In 2025 it stopped from October 1 to November 12.
+- **Fewer people answer the survey than in 2003.** The Bureau's weights correct for age, sex and other traits, not for how sociable somebody is.
+- **A public copy.** The Bureau's own files were not read directly. The copy gives the checksums of the files that it was made from, and says that it gives the Bureau's published sleeping numbers again.
+- **Millions of men** are the Bureau's weights divided by the number of Saturdays in the years. They cover people who don't live in institutions.
+- **Why it happened:** the survey doesn't ask.

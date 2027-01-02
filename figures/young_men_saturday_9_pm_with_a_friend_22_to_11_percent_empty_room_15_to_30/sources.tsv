@@ -1,0 +1,6 @@
+file_here	address	opened	sha256_of_the_file	what
+saturday_15_to_34.tsv	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/diaries/0c2dc37f1abf4858.bin	2027-01-02	0c2dc37f1abf48589a083e14b61225d4921ced3ad1e95635818273fd4847744e	all 258,954 diaries 2003 to 2025, packed
+saturday_15_to_34.tsv	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/data.js	2027-01-02	c428cb0f5d558f06a2b739ba4b2afca0a76ed2f6736acd875a690289845592b4	names and order of the columns in the packed file
+(where the copy comes from)	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/data/PROVENANCE.json	2027-01-02	27173f1b80995a7ed9c2f391fbfb43af8f10b5e4ddc373673ae6d928203780d1	the Bureau files the copy was made from, with checksums
+(the Bureau's own page of the original files)	https://www.bls.gov/tus/data/datafiles-0325.htm			the Bureau of Labor Statistics page of the original files; not read directly
+the_question_westat_2015.tsv	https://www.reginfo.gov/public/do/DownloadDocument?objectID=60888101	2027-01-02	7bdcbf4779524c528322cf2cfe2715ffca3dc6261c2b340af341c9389e798ab4	Westat for the Bureau of Labor Statistics, American Time Use Survey Web Data Collection, Final Report, July 2015, page 4-4

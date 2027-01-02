@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **No cause for this one school.** The files count students, rooms, jobs and births. They don't say why a family chose another school or left.
+- **Births are not the reason the school emptied.** The freshmen of fall 2026 were born around 2012, when Chicago still had 40,985 births. The steeper fall came later, and the children of 2023 reach high school in about 2037.
+- **Fewer births has two parts.** Fewer women of that age living in the city, and fewer children each. The table doesn't separate them.
+- **Births in 2007 were high,** in Chicago as in the country. From 2010 to 2023 the fall is 37.0 percent, from 2011 to 2021 30.4 percent. A press report gives "more than 43%" for 2011 to 2021; the state's tables don't show that.
+- **"Room for" is a formula,** not a count of chairs: classrooms x 30 x 80 percent. Small rooms count as half. After special, small and other rooms are taken out, the district has 912 for 2024-25, 1,008 for 2025-26 and 1,056 for 2026-27. The building is the same; the district changed how rooms are reported.
+- **One day a year.** Students are those of the 20th day of school. The district's web profile for 2024-25 has 30 students, the count of that fall has 28.
+- **The 483 schools** are the sheet "Data" of the district's list. Schools that share a building are on a sheet of their own, and specialty, early childhood and options schools are left out.
+- **The staff list is a day's list of jobs.** It gives yearly pay for the jobs filled on that day, not money spent. It may leave out people paid from the district's center who work in the building, such as engineers and cleaners. The roster still calls the school by its old name, Douglass Middle Academy.
+- **$101,848 is a division,** pay and benefits by students. Chalkbeat and ProPublica gave $93,000 a student as the cost of running the school in June 2025, counted in another way.
+- **The closing ban** covers schools run by the district, not charter schools. State law had banned closings before it, until January 2025. In 2013 the city closed about 50 schools at once.
+- **It ends with fall 2026** for the school and with 2023 for births.

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Japan: 10,847 newborns for each person of 100 in 1963, seven in 2025
+
+![10,847 dots for the babies born in Japan in 1963 for each person of 100 or older, and seven dots for 2025](figures/japan_10847_newborns_per_person_of_100_in_1963_seven_in_2025/CARD.png)
+
+Japan had 10,847 newborns for each person of 100 or older in 1963 (1,659,521 births, 153 people) and seven in 2025 (671,270 births, 99,763 people), and in those 62 years births and deaths traded places. What speaks against a big reading: longer life moves the first number far more than the fall in births of 60%, deaths grow because large generations have grown old, and the tables name no cause.
+
+Folder: [figures/japan_10847_newborns_per_person_of_100_in_1963_seven_in_2025/](figures/japan_10847_newborns_per_person_of_100_in_1963_seven_in_2025/) · [LIMITS](figures/japan_10847_newborns_per_person_of_100_in_1963_seven_in_2025/LIMITS.md)
+
 #### The same custody case: 56% of judges said yes to the mother, 42% to the father
 
 ![Two fields of 100 dots: 56% of the judges said yes when the mother asked, 42% said yes when the father asked](figures/same_custody_case_56_percent_yes_to_the_mother_42_percent_to_the_father_355_judges/CARD.png)
@@ -535,6 +543,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Saturday, 9 p.m.: young men with a friend went from 22% to 11%, in an empty room from 15% to 30%
+
+![Of 100 men aged 15 to 34 at 9 p.m. on a Saturday: 22 with a friend and 15 awake at home with nobody in the room in 2003 to 2007, 11 and 30 in 2021 to 2025](figures/young_men_saturday_9_pm_with_a_friend_22_to_11_percent_empty_room_15_to_30/CARD.png)
+
+At 9 p.m. on a Saturday in 2003 to 2007, 22% of American men aged 15 to 34 were with a friend and 15% were awake at home with nobody in the room; in 2021 to 2025 it was 11% and 30%. What speaks against a big reading: young women went the same way (18% to 10% with a friend, 12% to 20% in an empty room), alone in the room isn't lonely and a man can be online with friends or have family next door, the newest numbers rest on 885 men, and the survey doesn't say why it happened.
+
+Folder: [figures/young_men_saturday_9_pm_with_a_friend_22_to_11_percent_empty_room_15_to_30/](figures/young_men_saturday_9_pm_with_a_friend_22_to_11_percent_empty_room_15_to_30/) · [LIMITS](figures/young_men_saturday_9_pm_with_a_friend_22_to_11_percent_empty_room_15_to_30/LIMITS.md)
+
+#### Bills in Congress since 1993: men's shoes 47, men's health 17
+
+![One mark for each bill: 47 shoes for the bills on men's shoes, 17 hearts for the bills with men's health in the title](figures/congress_bills_mens_shoes_47_mens_health_17_since_1993/CARD.png)
+
+From January 1993 to December 31, 2026, members of Congress introduced 47 bills on men's shoes, all for a temporary cut in an import tax, and 17 with men's health in the title, all for an Office of Men's Health, and none of the 17 became law. What speaks against a big reading: these are titles only, 56 more bills name the prostate, the shoe bills all came from 2005 to 2012 as routine requests for small tax cuts, and 28 resolutions on men's health, nearly all for a Men's Health Week, are counted apart.
+
+Folder: [figures/congress_bills_mens_shoes_47_mens_health_17_since_1993/](figures/congress_bills_mens_shoes_47_mens_health_17_since_1993/) · [LIMITS](figures/congress_bills_mens_shoes_47_mens_health_17_since_1993/LIMITS.md)
+
+#### Charity money in 2024: about $10 marked for women or girls for each $1 marked for men or boys
+
+![Two bars: $1.3 billion in gifts marked for women or girls, $133 million in gifts marked for men or boys, tax year 2024](figures/charity_money_2024_10_dollars_for_women_1_for_men/CARD.png)
+
+In tax year 2024, American charities and foundations listed $1,314 million in paid gifts whose stated purpose names women or girls and $133 million in gifts whose purpose names men or boys, 9.8 to 1, gifts for other countries included, and federal grant programs, the notices for juvenile justice grants and the research projects on the NIH's public list lean the same way by name. What speaks against a big reading: about $997 of every $1,000 names neither sex, without the Gates Foundation it is 6.3 to 1, one program names fatherhood, and these are words on a form and not people served.
+
+Folder: [figures/charity_money_2024_10_dollars_for_women_1_for_men/](figures/charity_money_2024_10_dollars_for_women_1_for_men/) · [LIMITS](figures/charity_money_2024_10_dollars_for_women_1_for_men/LIMITS.md)
 
 #### The breast cancer stamp raised $101 million, the prostate cancer stamp nothing
 
@@ -1715,6 +1747,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### A Chicago high school with 47 classrooms and 29 students, fall 2026
+
+![47 boxes for the classrooms of Douglass Academy, each with 24 dots for seats. 29 dots are dark, one for each student](figures/29_students_47_classrooms_a_chicago_high_school_in_2026/CARD.png)
+
+In the fall of 2026 Douglass Academy, a public high school in Chicago, had 29 students in a building with 47 classrooms and room for 1,128, down from 561 students in 2007, while births to mothers living in the city fell from 46,254 in 2007 to 26,950 in 2023. What speaks against a big reading: it is the emptiest school of 483, families moving away and choosing other schools emptied it rather than the newer fall in births, and the room is the district's formula, not a count of chairs.
+
+Folder: [figures/29_students_47_classrooms_a_chicago_high_school_in_2026/](figures/29_students_47_classrooms_a_chicago_high_school_in_2026/) · [LIMITS](figures/29_students_47_classrooms_a_chicago_high_school_in_2026/LIMITS.md)
 
 #### Since 2004, 86 federal grant notices had girls in the title and 16 had boys
 
