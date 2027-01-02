@@ -2895,6 +2895,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### In American courts, being a man can be part of the crime
+
+![Title: He got at least 23 years. She got eight months. Two men of 19 and a girl of 16 shot into homes and cars in one night around Reidsville, North Carolina, in January 1998, and all three pleaded guilty. Bars on one scale of years show the sentences of 1998. The other man, who had a record: 27 to 40 years. The man who brought the rifle: 23 to 36 years. The girl, the same sentence at first: 23 to 36 years, suspended. The girl if her age had been counted, by the federal judge's sum: 18 to 30 years. What the girl got: eight months, and probation. Below, two passages of the federal ruling of July 5, 2000: "No explanation was given as to why the males received minimum active sentences of 23 to 27 years and the female only received eight months of time already served." And: "This record is sufficient to allow a finding that gender discrimination accounts for most, if not all, of the more than twenty-year gap" ... The foot says that these are sentences and not time served, that both men's were cut later, and that there was no direct evidence.](figures/he_got_at_least_23_years_she_got_eight_months_for_the_same_night_of_shootings/CARD.png)
+
+In January 1998 two men of 19 and a girl of 16 shot into homes and cars around Reidsville, North Carolina, with one rifle, and pleaded guilty. A state judge gave the men at least 27 and at least 23 years and suspended the girl's identical 23 years to probation and the eight months she had sat, without a reason. On July 5, 2000 a federal judge ruled that the rights of the man with the 23 years had been violated and that sex could account for most, if not all, of the gap. What speaks against a big reading: the girl was younger, which the federal judge counted as worth about five years; the man brought the rifle and told police that he fired the first shots; there was no direct evidence; the years are sentences, and he was out after about two; two cases are no rate.
+
+Folder: [figures/he_got_at_least_23_years_she_got_eight_months_for_the_same_night_of_shootings/](figures/he_got_at_least_23_years_she_got_eight_months_for_the_same_night_of_shootings/) · [LIMITS](figures/he_got_at_least_23_years_she_got_eight_months_for_the_same_night_of_shootings/LIMITS.md)
+
 #### Hoover was ordered to drop the FBI's list in 1943. In 1954 it had 26,174 names
 
 ![The Attorney General's order of 1943, the sentence on the new name, and the number 26,174](figures/hoover_was_ordered_to_drop_the_fbi_list_in_1943_it_had_26174_names_in_1954/CARD.png)

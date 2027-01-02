@@ -1,0 +1,10 @@
+paper	address	file	day	sha256
+Table, the_sentences	tables/the_sentences.tsv	the_sentences.tsv	2027-01-02	ccdecad43b4e6db1210f735a7faa0354db68e89edd529c2849872b77bcc5bc08
+Table, what_the_courts_wrote	tables/what_the_courts_wrote.tsv	what_the_courts_wrote.tsv	2027-01-02	151f434e0575b0d8a601ef9f51c67b2bee36d68a8f5f2b87a6170e16229a88c6
+Table, what_became_of_them	tables/what_became_of_them.tsv	what_became_of_them.tsv	2027-01-02	232e808dc4e2e5501e77486ef8bb3c10b140c288338067bcd8457f80afccc510
+federal ruling, 103 F. Supp. 2d 858	https://www.courtlistener.com/opinion/2469830/williams-v-currie/	williams_v_currie_2000.txt	2000-07-05	836262c4deddebf64d87818241ea6be135de555dd19b1e7dbdab1e88d5970fe9
+appeals ruling, 501 F.2d 985	https://www.courtlistener.com/opinion/321110/united-states-v-monroe-clinton-maples/	us_v_maples_1974.txt	1974-08-07	ec5050c92f0cda0f602ed32fced1dcf080844965a921d366f9bf589cae04a90d
+Walley v. State, Mississippi	court database, read January 2, 2027	walley_v_state_2009.txt	2009	160bbe2b29a694e6b3da6cc8f9b15b9a4078897fbfc998407dc9be378a3e4e36
+Hampton v. State, Mississippi	court database, read January 2, 2027	hampton_v_state_2013.txt	2013	3d103feb89bb1daccc333dc181b096d9b4d0b8d92f64645ec5eb868fab0c986d
+North Carolina prison register, the man who brought the rifle	no address, so that nobody is named	nc_register_petitioner_NO_NAME.txt	2027-01-02	48545fc9b72b2924cc9eb3f7ad26209a1625d6d277b48bb720e6713e5347b62b
+North Carolina prison register, the other man	no address, so that nobody is named	nc_register_other_man_NO_NAME.txt	2027-01-02	62e44fe8e9146a1620314703982ca739d717619f33ed29724e1e7f598401a501
