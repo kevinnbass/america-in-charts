@@ -1,0 +1,6 @@
+chamber	day	party	yes	no	address
+House	2024-03-22	Republican	101	112	https://clerk.house.gov/evs/2024/roll102.xml
+House	2024-03-22	Democratic	185	22	https://clerk.house.gov/evs/2024/roll102.xml
+Senate	2024-03-23	Republican	25	22	https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00114.xml
+Senate	2024-03-23	Democratic	47	1	https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00114.xml
+Senate	2024-03-23	Independent	2	1	https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00114.xml

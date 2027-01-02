@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Swedish women who won office divorced twice as often as women who lost
+
+![Four bars: divorced within four years, women who lost 6 of 100, women who won 13, men who lost 7, men who won 7](figures/swedish_women_who_won_office_divorced_13_of_100_women_who_lost_6_men_7_either_way_1991_to_2010/CARD.png)
+
+Of 100 married Swedish women who ran for mayor or Parliament and won, 13 were divorced within four years of the election, against 6 of 100 who lost; for men it was about 7 of 100 either way (elections from 1991 to 2010). What speaks against a big reading: it is one study of one country, in the very closest elections the women's gap is smaller and no longer certain, the shares are read off a chart, and the data don't show who left whom.
+
+Folder: [figures/swedish_women_who_won_office_divorced_13_of_100_women_who_lost_6_men_7_either_way_1991_to_2010/](figures/swedish_women_who_won_office_divorced_13_of_100_women_who_lost_6_men_7_either_way_1991_to_2010/) · [LIMITS](figures/swedish_women_who_won_office_divorced_13_of_100_women_who_lost_6_men_7_either_way_1991_to_2010/LIMITS.md)
+
 #### Sisters who moved to Israel: ten years younger, nine points more likely to have three children
 
 ![Sisters who came from the Soviet Union as girls, what changes by 35 for the one who was ten years younger: chance of three or more children up 9 points, chance of a husband born in Israel up 33 points, first child 1.7 years later; children per woman when they left: Soviet Union about 2, Israel about 3](figures/sisters_who_came_to_israel_younger_more_often_had_three_children/CARD.png)
@@ -600,6 +608,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### In Florida, deserting your wife is a felony. Deserting your husband isn't.
+
+![Florida Statutes 856.04: Any man who shall in this state desert his wife shall be guilty of a felony of the third degree. He deserts her: 5 years in prison at most. She deserts him: nothing, this law has no line for it](figures/florida_856_04_wife_deserted_a_felony_5_years_husband_deserted_not_in_the_law_2026/CARD.png)
+
+Florida's desertion law, passed in 1897, last changed in 1975 and printed for 2026, makes it a felony with up to 5 years in prison for "Any man" to desert his wife and has no line for a wife who deserts her husband, and the charge book that Palm Beach County's prosecutors updated on August 25, 2026 has one form for a man, with his wife in it, and one for a woman, with only her children. What speaks against a big reading: this is a law and no count of cases, a husband is safe if there were grounds for divorce and he supported his children, and another Florida law punishes husband and wife alike for withholding support that they owe.
+
+Folder: [figures/florida_856_04_wife_deserted_a_felony_5_years_husband_deserted_not_in_the_law_2026/](figures/florida_856_04_wife_deserted_a_felony_5_years_husband_deserted_not_in_the_law_2026/) · [LIMITS](figures/florida_856_04_wife_deserted_a_felony_5_years_husband_deserted_not_in_the_law_2026/LIMITS.md)
+
+#### Australia tested hiding names to help women get senior jobs, and it helped the men
+
+![Change in the chance of making the shortlist against the same résumé with no name: woman's name plus 2.9 percent, man's name minus 3.2 percent](figures/blind_hiring_test_australia_womans_name_plus_2_9_mans_name_minus_3_2_percent_2017/CARD.png)
+
+In an Australian government hiring test of 2016 (2,108 officials, 14 agencies, published in 2017), a woman's name made a résumé 2.9% more likely to be shortlisted than the same résumé with no name and a man's name 3.2% less likely, and the report advised caution with blind hiring. What speaks against a big reading: the gap is small, the candidates were made up, the officials knew that it was a study, only the shortlist was tested, and in a Swedish trial hiding names did help women.
+
+Folder: [figures/blind_hiring_test_australia_womans_name_plus_2_9_mans_name_minus_3_2_percent_2017/](figures/blind_hiring_test_australia_womans_name_plus_2_9_mans_name_minus_3_2_percent_2017/) · [LIMITS](figures/blind_hiring_test_australia_womans_name_plus_2_9_mans_name_minus_3_2_percent_2017/LIMITS.md)
+
 #### Same résumés, names swapped: 22 AI models picked the woman, 57 to 43
 
 ![Share of times each of 22 AI models picked the woman or the man: from 62 percent for DeepSeek V3 to 53 percent for OpenAI o3-mini, with a line at 50 percent](figures/ai_hiring_test_22_models_picked_the_woman_57_to_43_in_2025/CARD.png)
@@ -1001,6 +1025,47 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### A wife who owns half doesn't own enough: $12.9 billion in contracts for companies at least 51% owned by women
+
+![The rule word for word, at least 51 percent marked, and the sum of 12.9 billion dollars](figures/federal_contracts_for_women_12_9_billion_a_half_and_half_couple_is_out_2011_2026/CARD.png)
+
+From fiscal 2011 to 2026 Washington reserved $12.9 billion in contracts, in 2026 dollars, for small companies at least 51 percent owned by women, and a company that a husband and wife own half and half doesn't qualify.
+What speaks against a big reading: it is about 0.14 percent of federal contract dollars in 2026, such a couple can still bid as any other small business, and the same 51 percent line holds for veterans' companies.
+
+Folder: [figures/federal_contracts_for_women_12_9_billion_a_half_and_half_couple_is_out_2011_2026/](figures/federal_contracts_for_women_12_9_billion_a_half_and_half_couple_is_out_2011_2026/) · [LIMITS](figures/federal_contracts_for_women_12_9_billion_a_half_and_half_couple_is_out_2011_2026/LIMITS.md)
+
+#### American men with a degree who drive a truck or make deliveries: 152,000 in 2007, 307,000 in 2024
+
+![Men with a bachelor's degree or more who drive a truck or make deliveries for a living, 2007 to 2024: 152,000 in 2007, 307,000 in 2024, next to 118,000 dentists](figures/men_with_a_degree_driving_a_truck_or_van_152000_in_2007_307000_in_2024/CARD.png)
+
+About 152,000 American men with a bachelor's degree or more drove a truck or made deliveries for a living in 2007 and about 307,000 in 2024, and the typical one working full time all year made $55,839, the same as a driver without a degree. What speaks against a big reading: that is about 1 in 100 working men with a degree, 36% of these drivers in 2024 were immigrants (without them it is 112,000 to 197,000), and men with a degree at work grew by 43% in those years.
+
+Folder: [figures/men_with_a_degree_driving_a_truck_or_van_152000_in_2007_307000_in_2024/](figures/men_with_a_degree_driving_a_truck_or_van_152000_in_2007_307000_in_2024/) · [LIMITS](figures/men_with_a_degree_driving_a_truck_or_van_152000_in_2007_307000_in_2024/LIMITS.md)
+
+#### Linemen around 30: $100,547. Engineering degree: $97,761. Plumbers: $52,793
+
+![Typical yearly pay of men aged 28 to 32 working full time, 2020 to 2024: lineman without a bachelor's $100,547, bachelor's in engineering $97,761, bachelor's in any subject $78,204, electrician $58,657, plumber $52,793](figures/lineman_100547_engineering_degree_97761_plumber_52793_men_around_30_from_2020_to_2024/CARD.png)
+
+From 2020 to 2024 the median American lineman aged 28 to 32 without a bachelor's degree made $100,547 a year working full time, as much as a man of his age with a bachelor's in engineering ($97,761) and $22,343 more than the typical man with a bachelor's in any subject ($78,204), while the median plumber made $52,793. What speaks against a big reading: 822 linemen were asked and in 2024 alone their median was $91,372, one in three works 50 hours a week or more, engineering graduates are far ahead from the middle thirties on, and the survey names no cause.
+
+Folder: [figures/lineman_100547_engineering_degree_97761_plumber_52793_men_around_30_from_2020_to_2024/](figures/lineman_100547_engineering_degree_97761_plumber_52793_men_around_30_from_2020_to_2024/) · [LIMITS](figures/lineman_100547_engineering_degree_97761_plumber_52793_men_around_30_from_2020_to_2024/LIMITS.md)
+
+#### Clothing chains called back 30 of 100 women and 21 of 100 men
+
+![Callbacks per 100 applications. At 92 other big companies 25 for women and 25 for men, at five clothing chains 30 for women and 21 for men](figures/clothing_chains_called_back_30_of_100_women_and_21_of_100_men_2019_2021/CARD.png)
+
+In a test with more than 83,000 made-up applications to 108 of the largest U.S. companies from October 2019 to April 2021, men and women were called back equally often overall, but five clothing chains called back 30 of 100 women and 21 of 100 men, and clothing was the only one of 19 industries graded as favoring a sex. What speaks against a big reading: these are callbacks for entry-level jobs and not hires, single companies leaned both ways (one called back 11 of 100 men and 2 of 100 women), and most of the five chains aren't certain one by one.
+
+Folder: [figures/clothing_chains_called_back_30_of_100_women_and_21_of_100_men_2019_2021/](figures/clothing_chains_called_back_30_of_100_women_and_21_of_100_men_2019_2021/) · [LIMITS](figures/clothing_chains_called_back_30_of_100_women_and_21_of_100_men_2019_2021/LIMITS.md)
+
+#### Federal appeals courts for 20 states asked men for extra proof of job discrimination, until June 5, 2025
+
+![Map of tiles, one for each state: 20 states and Washington, D.C. where federal appeals courts had backed the rule by June 4, 2025, and 30 states where they had not](figures/appeals_courts_for_20_states_asked_men_for_extra_proof_until_2025/CARD.png)
+
+From 1981 until the Supreme Court threw the rule out, 9 to 0, on June 5, 2025, federal appeals courts that came to cover 20 states and Washington, D.C. held or suggested that workers from a "majority" group, such as men, had to show extra signs that their boss was "that unusual employer who discriminates against the majority". What speaks against a big reading: the case that ended the rule was a straight woman's and the one that began it was about race, direct proof needed no such signs, some men passed the test, and the rulings don't say how many lost under it.
+
+Folder: [figures/appeals_courts_for_20_states_asked_men_for_extra_proof_until_2025/](figures/appeals_courts_for_20_states_asked_men_for_extra_proof_until_2025/) · [LIMITS](figures/appeals_courts_for_20_states_asked_men_for_extra_proof_until_2025/LIMITS.md)
 
 #### More men of 75 and older have a job than boys of 16 and 17
 
@@ -1891,6 +1956,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Women's applications had better odds at 931 of 1,188 American colleges in fall 2024
+
+![Each dot is a college: 931 on the women's side, 255 on the men's side](figures/womens_applications_had_better_odds_at_931_of_1188_colleges_in_2024/CARD.png)
+
+In fall 2024 a woman's application had better odds than a man's at 931 of 1,188 American colleges (78.4 percent), and at the University of Massachusetts Amherst the share admitted went from 58 percent of the men and 59 percent of the women in 2015 to 52 and 67 percent in 2024. What speaks against a big reading: these are applications, not people, girls have better high school grades and the file has none by sex, at the middle college women were ahead by 2.6 points, the most selective colleges show none, and at Amherst 2015 was the narrowest year (in 2001 women were ahead by 10 points).
+
+Folder: [figures/womens_applications_had_better_odds_at_931_of_1188_colleges_in_2024/](figures/womens_applications_had_better_odds_at_931_of_1188_colleges_in_2024/) · [LIMITS](figures/womens_applications_had_better_odds_at_931_of_1188_colleges_in_2024/LIMITS.md)
 
 #### England canceled its final exams, and girls shot ahead. The exams came back, and boys caught up.
 

@@ -1,0 +1,5 @@
+file	address	opened	sha256_of_the_file	what
+krw2022.pdf	https://blueprintcdn.com/wp-content/uploads/2023/05/Systemic-Discrimination-Among-Large-U.S.-Employers_June-2022.pdf	2027-01-02	3a8213e91db1fc0348ad85d923b61212657c69fa748244f705e0e0f4e7dcd146	The 2022 study: the experiment, the average for men and women, race, and the one company reliably labeled; passages in sources/passages.tsv
+report_cards.pdf	https://ekrose.github.io/files/report_cards.pdf	2027-01-02	9797c2cdea580b2dc81a43626f4286d58d9edd7ab9aa94aad2159e71b9248d99	The 2024 study as printed: dates, grades of companies and industries; passages in sources/passages.tsv
+online_appendix.pdf	https://www.aeaweb.org/content/file?id=21146	2027-01-02	5e8eaaedf51de3f1f5434fb5b6479af1701061c32fb274640cf25dfddbb5a8ad	Online appendix of the 2024 study: table F3 (19 industries) and table F6 (97 companies), taken out into sources/table_f3_19_industries.tsv and sources/table_f6_97_companies.tsv
+29_cfr_1604_2.html	https://www.law.cornell.edu/cfr/text/29/1604.2	2027-01-02	94aca01412bd5eb5ba25fb19d378eefe03d773ab5d6691dacd02505b133d2f28	Federal rule on sex as a job requirement; passage in sources/passages.tsv

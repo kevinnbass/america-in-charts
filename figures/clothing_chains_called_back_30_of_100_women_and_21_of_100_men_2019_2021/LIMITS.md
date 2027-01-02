@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Callbacks, not jobs.** The applicants didn't exist. The test ends when a company tries to reach them. It says nothing on interviews, offers, pay or promotion.
+- **Entry-level jobs at very large companies,** from October 2019 to April 2021, with a break from March to August 2020. Nothing here speaks for other jobs, small firms or later years.
+- **97 of 108 companies.** The 2024 study leaves out eleven that called back fewer than 3 in 100 or had fewer than 40 jobs in the test. The equal result for men and women holds for all 108 as well: in the 2022 study the difference is 0.02 points in 100, give or take about 0.6.
+- **Averages of companies, from two decimals.** Every company counts the same, large or small. The printed shares are rounded, so an average can be off by up to half a point.
+- **Five chains.** That is every company in the clothing group of the 2024 study. Foot Locker sells shoes and sportswear. Victoria's Secret and Ann Taylor sell to women. In the 2022 study the group had four companies, and men trailed there by 6.1 points in the authors' estimate. The codes for the industries changed between the two studies.
+- **Single companies are uncertain.** Of the five chains, only Ascena and VFC were graded as strongly favoring women in both models of the 2024 study. Gap, Foot Locker and Victoria's Secret got such a grade only in the model with industries, which lets the chains lend each other weight.
+- **The grades depend on the model.** Without industries, four companies strongly favor men and four favor women. With them, three and six.
+- **The 2022 study could reliably label one company,** with false alarms held to 5%. One of its three other ways of counting, with shuffled labels, gives eight companies; the direction isn't printed there.
+- **Points and ratios differ.** Clothing has the widest gap in points, 9.0 against 4.8 for the next. By ratio, the raw average of manufacturing is larger because of one company.
+- **Race and sex together.** A woman's name helped white applicants a little and hurt Black applicants a little, about 0.7 points each way, both at the edge of certainty.
+- **No cause and no intent.** The studies don't say why clothing stores called women more. They note that the companies likely to favor a sex fit "gendered stereotypes regarding work norms".
+- **No legal finding.** The authors say so themselves.
+- **Ownership.** Ascena sold Ann Taylor and Loft in December 2020, while the test was still running. The numbers say nothing on a later owner.

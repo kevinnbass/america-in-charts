@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **No cause.** The files say what schooling a man has and what he does. They don't say why he drives, whether he wanted to, or what he did before.
+- **A survey, not a register.** The drivers with a degree rest on 1,387 men in the sample of 2007 and 2,620 in that of 2024. Margin of error (90 percent): 7,800 and 13,000. "Twice as many" is 2.02 times.
+- **Trucks and vans together.** The Census Bureau keeps truck drivers, delivery drivers and driver/sales workers in one job. The job has no number of its own for the big rigs. Taxi, shuttle and bus drivers, and men on forklifts, have jobs of their own.
+- **Where the degree was earned isn't in the files.** They say where a person was born. "Born American" includes people born in Puerto Rico and people born abroad to American parents.
+- **Degree means a bachelor's or more.** Men with a two-year degree are counted as without.
+- **Same pay is the middle man's pay.** The median is the same in 2022, 2023 and 2024. People round when they answer and the Bureau applies one price factor, which makes equal medians easier. For drivers with a degree the margin is about $4,400 in 2024. The average is a little higher with a degree: $66,307 against $63,803.
+- **The pay comparison isn't a test of the degree.** The two groups of drivers can differ in age, place and hours.
+- **Mechanical engineers.** In 2024 the drivers were ahead by 22,000, 2.1 standard errors. In 2021 to 2024 taken together the lead is 1.6 standard errors. So this comparison isn't made on the cards.
+- **The job codes.** Code 9130 is "Driver/sales workers and truck drivers": trucks, vans, and deliveries by car, pizza among them. It has the same number and name in 2007 and in 2024. The one code for secretaries was split into four in 2018; all four are added here.
+- **The newest year.** The newest person file is 2024. The Bureau's printed table for 2025 has 3,460,344 men in the job, fewer than the 3,576,287 of 2024, and says nothing of degrees.
+- **The printed table fits.** The person file gives 3,584,839 men in the job in 2024, the table 3,576,287 with a margin of 38,293.

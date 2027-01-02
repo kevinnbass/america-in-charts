@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Reserved contracts only.** The sum counts contracts marked as set aside for women-owned small businesses or given to one without bidding. Companies marked as owned by women won far more in all: $39.7 billion in fiscal 2026, 4.3 percent of contract dollars, most of it without this program. That mark isn't the same as the program's own test.
+- **Promises, not payments.** The dollars are obligations: what the government bound itself to pay, minus what it took back.
+- **Still moving.** Agencies can report late and correct old entries. Fiscal 2026 ended on September 30, 2026 and can still change.
+- **Dollars of 2026.** Each fiscal year is multiplied by the consumer price index of 2026 over that of the same calendar year. The index of 2026 is an estimate of the Federal Reserve Bank of Minneapolis. Without inflation the sum is $10.96 billion.
+- **Half and half is not always a marriage.** The Census Bureau counts companies with employees that women and men own 50 and 50. They can be couples, brothers and sisters, or friends. Many aren't in the industries the program covers, and some aren't small.
+- **More than ownership.** To get in, a company must also be small, be certified, be run by a woman and work in a listed industry. One more percent alone doesn't open the door.
+- **Two levels.** In some industries the contracts are kept for women who are also "economically disadvantaged" (EDWOSB). Both levels need 51 percent and both are in the sum.
+- **Joint ventures.** A company outside the program can work on such a contract as the partner or subcontractor of one inside, within limits.
+- **State marriage laws.** The rule ignores state laws under which spouses own property together. That can cut both ways: it also protects a woman whose husband would otherwise count as owner of half of her company.
+- **The same line elsewhere.** Veterans' companies need 51 percent as well. A couple of a veteran and a spouse who isn't one, half and half, is out there, too.
+- **Pending bills.** S. 4390 and H.R. 8511, both of April 27, 2026, would end the preferences for women's companies. The official status files show them sent to committees.
+- **No count of couples turned away.** The sources don't count couples who were refused or never applied.

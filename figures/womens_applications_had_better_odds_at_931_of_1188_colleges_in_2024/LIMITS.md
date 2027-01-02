@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Applications, not people.** One student sends many applications. At a single college each applicant is counted once, across colleges they aren't.
+- **No proof that a college prefers a sex.** The file has no grades, test scores, majors or home states by sex. Different applicants can make different shares without anybody looking at sex. Title IX forbids public colleges that take both sexes to choose by sex; nothing here shows that one did.
+- **Who is counted.** Colleges with open admission aren't in the file. Colleges with fewer than 500 applications from either sex are left out, because a handful of applications can flip them. With every college that had at least one application from each sex it is 1,212 of 1,766 (68.6 percent); from 100 it is 75.1, from 1,000 it is 81.4, from 2,000 it is 82.6 percent (`tables/5_fall_2024_by_smallest_number_of_applications.tsv`).
+- **One college lies abroad.** The College of Micronesia-FSM is in the federal file and in the count, on the women's side. Without it, it is 930 of 1,187.
+- **A count of colleges, each one equal.** A small college weighs as much as a large one. Over all applications of fall 2024 the admitted share was 61.5 percent for women's and 56.2 percent for men's.
+- **What the colleges report.** The numbers are the colleges' own. Brandeis University told the Hechinger Report in 2021 that the federal numbers on it for one year were wrong. One row of 2001 has more women admitted than applied; it stays in the count as it stands in the file. The largest gaps of 2024 (Millikin, Dillard, Bennington) are printed as filed.
+- **Revised files.** For 2013 to 2022 the revised file of each year is used. Against the first file, the number of colleges on the women's side moves by 3 at most. For 2023 and 2024 the file used is the first one.
+- **Only women and men.** From fall 2022 colleges could also report applicants of another or unknown gender. They are left out here. At UMass it was 28 of 50,261 in fall 2024.
+- **UMass by school.** The university's report counts 50,207 first-year applications and 29,969 acceptances, the federal file 50,261 and 30,020. "Accepted" in the report includes people accepted in another major than their first choice: 334 of the 2,495 in computing. The report doesn't split applicants by sex. The reckoning that leaves out computing holds for computing and for computing with engineering; with business and computing together the gap could vanish.
+- **2015 is the narrowest year at UMass.** The gap was 10.5 points in 2001, 2.3 in 2013, 0.8 in 2015, 18.4 in 2022 and 14.4 in 2024.
+- **The lead in grades** is an average over high school graduates nationwide in 2009 and 2019, not of the people who applied to UMass.
+- **The dean's words** are taken from a law review article that quotes them, not from the original paper.
+- **Fall 2024** is the newest year in these files.

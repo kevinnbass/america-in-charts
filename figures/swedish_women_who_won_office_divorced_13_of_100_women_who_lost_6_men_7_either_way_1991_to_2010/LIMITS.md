@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Read off charts.** The four shares (6.1, 13.2, 6.5 and 7.0 percent) and the values by age gap aren't printed as numbers. They are measured from the charts in the draft of January 2019, to about 0.1 point. The rows of pixels are in `sources/`. The published article itself isn't used for them; its summary and its appendix are.
+- **Three years or four.** The legend of figure 9 says "Divorced between t=0 and t=4", four years. The note under it says three. Figure 5 settles it: of the women still married at the election, 13 percent of the winners and 5 percent of the losers had divorced after four years, 11 and 4 percent after three.
+- **The closest elections.** Table W3, third year: -7.04 points in all elections (standard error 2.47), -6.08 within 5 percent of the votes (3.53), -3.22 within 3 percent (4.58). Table W5, couples married in the election year: -8.16 (2.54), -8.68 (3.57), -6.77 (4.52). In table W3 the gap in the closest elections is almost gone by the eighth year (-0.40, standard error 6.59).
+- **Candidacies, not people.** Somebody who lost can stand in the data more than once. Without these repeats the values are about the same.
+- **Who is compared.** For Parliament, the last person elected from a party's list and the first one not elected. For mayor, the top names of the two political blocs; the winning side appoints the mayor. Nobody votes for a mayor directly.
+- **People who had held one of the jobs before are left out,** as are candidates who turned 65 before the term ended.
+- **Married couples only.** People who lived together without marrying aren't counted.
+- **The age gap isn't a cause by itself.** The authors use it as a sign of a marriage built around his career. They call this part of the study descriptive, and the difference between the two groups of couples isn't tested in the paper. The ranges are wide: 5.9 to 22.2 for older husbands in the fourth year, -6.5 to 7.0 for couples closer in age.
+- **Men with older wives.** Men at least four years younger than their wives show more divorces after winning, too. They are 75 candidacies, and the value can't be told from zero.
+- **The parental-leave groups** point the same way, but in the 2019 draft no value for women in either group is clear of zero.
+- **Company heads.** Women and men who all got the job, from 2003 to 2008, in firms with at least 100 employees. The rows have nobody who missed the job, so they compare women with men and not the promoted with the rest.
+- **Divorce isn't a loss by itself.** The authors write that leaving "may very well be the woman's choice, and may be a positive outcome for her" (draft of 2018, page 30).
+- **Other work in Sweden.** Among doctors, police officers and priests, women with higher pay than their classmates were more often divorced than women with lower pay. Among pharmacists they weren't. For men it was the other way around in all four.

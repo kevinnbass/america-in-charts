@@ -1,0 +1,1767 @@
+unitid	college	state	control	men_applied	women_applied	men_admitted	women_admitted
+100654	Alabama A & M University	AL	public	7568	14930	4580	8981
+100663	University of Alabama at Birmingham	AL	public	4211	7144	3593	6420
+100706	University of Alabama in Huntsville	AL	public	3805	3789	2788	2426
+100724	Alabama State University	AL	public	2311	4886	2247	4774
+100751	The University of Alabama	AL	public	23104	33691	17506	26025
+100830	Auburn University at Montgomery	AL	public	1027	1665	940	1525
+100858	Auburn University	AL	public	22200	32856	10586	14698
+101189	Faulkner University	AL	private nonprofit	432	611	344	440
+101365	Herzing University-Birmingham	AL	private nonprofit	9	80	8	75
+101435	Huntingdon College	AL	private nonprofit	1350	1363	944	943
+101453	Heritage Christian University	AL	private nonprofit	8	2	8	1
+101480	Jacksonville State University	AL	public	4115	7084	3208	5493
+101587	University of West Alabama	AL	public	973	1756	436	728
+101648	Marion Military Institute	AL	public	279	125	273	119
+101693	University of Mobile	AL	private nonprofit	479	1305	373	1033
+101709	University of Montevallo	AL	public	2032	3806	1111	2121
+101879	University of North Alabama	AL	public	1817	3235	1573	2838
+101912	Oakwood University	AL	private nonprofit	754	1098	359	486
+102049	Samford University	AL	private nonprofit	1596	2963	1256	2499
+102094	University of South Alabama	AL	public	4626	8311	3205	5980
+102234	Spring Hill College	AL	private nonprofit	783	1547	570	1225
+102270	Stillman College	AL	private nonprofit	1061	2011	608	1308
+102298	Talladega College	AL	private nonprofit	3795	6512	3144	5660
+102368	Troy University	AL	public	3731	5743	3599	5500
+102377	Tuskegee University	AL	private nonprofit	3396	8236	1542	4121
+102395	United States Sports University	AL	private nonprofit	198	79	116	54
+102632	University of Alaska Southeast	AK	public	127	219	101	118
+102669	Alaska Pacific University	AK	private nonprofit	185	407	178	393
+104151	Arizona State University Campus Immersion	AZ	public	34345	36574	30552	33196
+104179	University of Arizona	AZ	public	25635	32704	21436	28816
+104586	Embry-Riddle Aeronautical University-Prescott	AZ	private nonprofit	2784	1316	2156	1002
+104717	Grand Canyon University	AZ	private for profit	17546	33516	14011	26385
+105330	Northern Arizona University	AZ	public	12779	22155	11316	19987
+105589	Prescott College	AZ	private nonprofit	42	122	39	116
+105899	Arizona Christian University	AZ	private nonprofit	784	410	551	295
+106245	University of Arkansas at Little Rock	AR	public	1550	2785	876	1672
+106342	Lyon College	AR	private nonprofit	128	104	128	104
+106397	University of Arkansas	AR	public	12589	17957	8894	13804
+106412	University of Arkansas at Pine Bluff	AR	public	2655	3970	1000	1728
+106458	Arkansas State University	AR	public	5514	6736	4536	5541
+106467	Arkansas Tech University	AR	public	1513	2141	1446	2058
+106546	Baptist Health College Little Rock	AR	private nonprofit	2	20	2	19
+106704	University of Central Arkansas	AR	public	2534	4505	2232	4067
+106713	Central Baptist College	AR	private nonprofit	153	107	94	71
+107044	Harding University	AR	private nonprofit	1271	1442	909	1005
+107080	Hendrix College	AR	private nonprofit	1709	1452	850	909
+107141	John Brown University	AR	private nonprofit	632	1015	493	761
+107512	Ouachita Baptist University	AR	private nonprofit	914	1235	605	845
+107558	University of the Ozarks	AR	private nonprofit	883	1345	488	838
+107585	University of Arkansas Community College-Morrilton	AR	public	356	433	356	433
+107877	Williams Baptist University	AR	private nonprofit	213	396	171	337
+107983	Southern Arkansas University Main Campus	AR	public	1009	1673	755	1265
+108092	University of Arkansas-Fort Smith	AR	public	903	1866	732	1496
+108852	American Academy of Dramatic Arts-Los Angeles	CA	private nonprofit	30	56	24	49
+108861	Berkeley School of Theology	CA	private nonprofit	10	8	8	8
+109651	Art Center College of Design	CA	private nonprofit	432	1029	302	787
+109785	Azusa Pacific University	CA	private nonprofit	1196	2180	1092	1893
+110097	Biola University	CA	private nonprofit	1510	2271	1020	1791
+110361	California Baptist University	CA	private nonprofit	2830	5160	2363	4419
+110370	California College of the Arts	CA	private nonprofit	558	1802	489	1662
+110404	California Institute of Technology	CA	private nonprofit	9401	4446	166	190
+110413	California Lutheran University	CA	private nonprofit	2594	3398	1944	2596
+110422	California Polytechnic State University-San Luis Obispo	CA	public	33952	34419	9124	12292
+110468	Alliant International University-San Diego	CA	private for profit	1	5	0	0
+110486	California State University-Bakersfield	CA	public	5475	7754	5106	7310
+110495	California State University-Stanislaus	CA	public	1941	3478	1899	3419
+110510	California State University-San Bernardino	CA	public	5782	8761	5335	8297
+110529	California State Polytechnic University-Pomona	CA	public	25834	24110	17718	19827
+110538	California State University-Chico	CA	public	9501	13821	8756	12867
+110547	California State University-Dominguez Hills	CA	public	8829	11092	8142	10444
+110556	California State University-Fresno	CA	public	9290	12231	8821	11680
+110565	California State University-Fullerton	CA	public	22461	31098	19933	28549
+110574	California State University-East Bay	CA	public	5016	6851	4893	6664
+110583	California State University-Long Beach	CA	public	34211	49756	14479	24375
+110592	California State University-Los Angeles	CA	public	14247	18476	12802	17058
+110608	California State University-Northridge	CA	public	14995	18010	13870	16972
+110617	California State University-Sacramento	CA	public	12052	15650	11238	14798
+110635	University of California-Berkeley	CA	public	60612	63630	5473	8166
+110644	University of California-Davis	CA	public	43348	52516	17217	24136
+110653	University of California-Irvine	CA	public	57725	64974	14772	20282
+110662	University of California-Los Angeles	CA	public	67788	78484	5468	7646
+110671	University of California-Riverside	CA	public	27684	30364	20031	24312
+110680	University of California-San Diego	CA	public	63349	71101	14810	21107
+110705	University of California-Santa Barbara	CA	public	50112	60147	14725	21622
+110714	University of California-Santa Cruz	CA	public	31765	39957	19903	27283
+111081	California Institute of the Arts	CA	private nonprofit	570	1235	186	398
+111188	California State University Maritime Academy	CA	public	755	206	712	201
+111638	Casa Loma College-Los Angeles	CA	private nonprofit	7	40	4	16
+111948	Chapman University	CA	private nonprofit	5652	9973	3610	6612
+111966	Charles R Drew University of Medicine and Science	CA	private nonprofit	218	590	44	269
+112075	Concordia University-Irvine	CA	private nonprofit	1915	2498	1099	1813
+112084	San Diego Christian College	CA	private nonprofit	56	129	22	35
+112260	Claremont McKenna College	CA	private nonprofit	2967	3225	291	312
+112394	University of Silicon Valley	CA	private for profit	262	78	133	41
+113616	DHARMA REALM BUDDHIST UNIVERSITY	CA	private nonprofit	15	14	6	6
+113698	Dominican University of California	CA	private nonprofit	551	1455	474	1201
+114813	Fresno Pacific University	CA	private nonprofit	555	1213	367	767
+115409	Harvey Mudd College	CA	private nonprofit	3424	1664	293	351
+115755	California State Polytechnic University-Humboldt	CA	public	7300	8425	7160	8282
+117104	Life Pacific University	CA	private nonprofit	106	132	99	129
+117140	University of La Verne	CA	private nonprofit	2549	4561	1717	3343
+117168	Laguna College of Art and Design	CA	private nonprofit	97	431	89	409
+117283	Latin American Bible Institute	CA	private nonprofit	10	12	6	6
+117627	La Sierra University	CA	private nonprofit	645	1272	585	1169
+117751	The Master's University and Seminary	CA	private nonprofit	515	536	416	467
+117946	Loyola Marymount University	CA	private nonprofit	9307	13782	4505	5904
+118198	MTI College	CA	private for profit	620	1084	389	691
+118693	Menlo College	CA	private nonprofit	1760	2548	1181	1984
+118888	Northeastern University Oakland	CA	private nonprofit	8170	9853	1374	1626
+119173	Mount Saint Mary's University	CA	private nonprofit	174	4705	84	3485
+119270	Musicians Institute	CA	private for profit	288	170	218	139
+119775	Newschool of Architecture and Design	CA	private for profit	3	7	3	7
+120166	San Francisco Bay University	CA	private nonprofit	354	487	329	476
+120254	Occidental College	CA	private nonprofit	2628	3821	1066	1783
+120403	Otis College of Art and Design	CA	private nonprofit	646	1888	493	1578
+120537	Hope International University	CA	private nonprofit	310	584	112	187
+120661	Concorde Career College-San Diego	CA	private for profit	24	183	24	183
+120768	Pacific Oaks College	CA	private nonprofit	22	42	9	13
+120865	Pacific Union College	CA	private nonprofit	519	794	232	389
+120883	University of the Pacific	CA	private nonprofit	2613	4936	2007	3442
+121150	Pepperdine University	CA	private nonprofit	4197	7325	2716	4528
+121257	Pitzer College	CA	private nonprofit	973	1565	256	462
+121309	Point Loma Nazarene University	CA	private nonprofit	1084	2181	969	1763
+121345	Pomona College	CA	private nonprofit	5283	6956	401	466
+121691	University of Redlands	CA	private nonprofit	1675	2088	1334	1778
+122409	San Diego State University	CA	public	37490	52482	12805	19756
+122436	University of San Diego	CA	private nonprofit	6311	10697	3262	5646
+122506	San Francisco Conservatory of Music	CA	private nonprofit	206	196	117	102
+122597	San Francisco State University	CA	public	11330	16891	10837	16378
+122612	University of San Francisco	CA	private nonprofit	8588	15958	5098	9993
+122728	William Jessup University	CA	private nonprofit	549	740	498	705
+122755	San Jose State University	CA	public	18614	18518	14620	16799
+122931	Santa Clara University	CA	private nonprofit	8928	10042	3975	5130
+123280	Shasta Bible College and Graduate School	CA	private nonprofit	8	4	8	4
+123457	Simpson University	CA	private nonprofit	414	409	311	397
+123554	Saint Mary's College of California	CA	private nonprofit	2001	3171	1741	2734
+123572	Sonoma State University	CA	public	4389	6857	4082	6425
+123651	Vanguard University of Southern California	CA	private nonprofit	1189	2759	751	1714
+123679	Concorde Career College-Garden Grove	CA	private for profit	77	233	75	227
+123952	Southern California Institute of Architecture	CA	private nonprofit	321	425	237	335
+123961	University of Southern California	CA	private nonprofit	36539	44530	3870	4067
+124292	Thomas Aquinas College	CA	private nonprofit	144	128	119	107
+124706	Concorde Career College-San Bernardino	CA	private for profit	50	311	48	307
+124937	Concorde Career College-North Hollywood	CA	private for profit	67	167	67	167
+125727	Westmont College	CA	private nonprofit	936	1542	658	1252
+125763	Whittier College	CA	private nonprofit	2134	2524	1691	2095
+125897	Woodbury University	CA	private nonprofit	848	1692	678	1398
+126562	University of Colorado Denver/Anschutz Medical Campus	CO	public	6094	8837	4219	6932
+126580	University of Colorado Colorado Springs	CO	public	5083	8016	4918	7834
+126614	University of Colorado Boulder	CO	public	33451	33805	24316	28201
+126678	Colorado College	CO	private nonprofit	3689	4531	651	855
+126687	Concorde Career College-Aurora	CO	private for profit	29	210	23	193
+126775	Colorado School of Mines	CO	public	7915	3510	4517	2412
+126818	Colorado State University-Fort Collins	CO	public	16770	21608	14533	19500
+127060	University of Denver	CO	private nonprofit	7886	10895	6007	8607
+127185	Fort Lewis College	CO	public	2130	2852	1640	2212
+127556	Colorado Mesa University	CO	public	5557	6894	4548	5665
+127565	Metropolitan State University of Denver	CO	public	4804	6463	4740	6393
+127653	Naropa University	CO	private nonprofit	14	50	14	50
+127741	University of Northern Colorado	CO	public	3809	7311	3254	6299
+127918	Regis University	CO	private nonprofit	2139	3517	1790	3145
+128106	Colorado State University Pueblo	CO	public	1312	1586	1258	1494
+128328	United States Air Force Academy	CO	public	7057	3130	999	436
+128391	Western Colorado University	CO	public	1595	1520	1590	1516
+128498	Albertus Magnus College	CT	private nonprofit	1684	1798	857	1207
+128744	University of Bridgeport	CT	private nonprofit	4322	4915	3432	4237
+128771	Central Connecticut State University	CT	public	4185	4734	2974	3566
+128902	Connecticut College	CT	private nonprofit	3464	4473	1048	1889
+129020	University of Connecticut	CT	public	23683	31772	11403	17652
+129215	Eastern Connecticut State University	CT	public	2601	3884	2063	3319
+129242	Fairfield University	CT	private nonprofit	6977	11532	2401	3761
+129525	University of Hartford	CT	private nonprofit	4393	7822	4178	7517
+129774	Mitchell College	CT	private nonprofit	462	565	435	537
+129941	University of New Haven	CT	private nonprofit	8189	13476	4888	8246
+130226	Quinnipiac University	CT	private nonprofit	9209	14726	6582	10689
+130253	Sacred Heart University	CT	private nonprofit	5643	10852	3598	7183
+130314	University of Saint Joseph	CT	private nonprofit	656	1392	459	1150
+130493	Southern Connecticut State University	CT	public	3412	5388	3055	4995
+130590	Trinity College	CT	private nonprofit	3401	4055	939	1242
+130624	United States Coast Guard Academy	CT	public	1394	545	280	156
+130697	Wesleyan University	CT	private nonprofit	5915	8460	1066	1304
+130776	Western Connecticut State University	CT	public	2593	3203	2176	2864
+130794	Yale University	CT	private nonprofit	24951	32540	1136	1091
+130934	Delaware State University	DE	public	3060	5385	1217	2717
+130943	University of Delaware	DE	public	15840	24154	10489	17748
+130989	Goldey-Beacom College	DE	private nonprofit	470	518	364	471
+131159	American University	DC	private nonprofit	6004	11162	3684	6950
+131283	The Catholic University of America	DC	private nonprofit	3080	3634	2476	3082
+131450	Gallaudet University	DC	private nonprofit	199	204	120	114
+131469	George Washington University	DC	private nonprofit	9735	17272	4432	8286
+131496	Georgetown University	DC	private nonprofit	10768	15102	1393	1953
+131520	Howard University	DC	private nonprofit	9963	24248	3967	10177
+131830	National Conservatory of Dramatic Arts	DC	private nonprofit	2	1	2	1
+131876	Trinity Washington University	DC	private nonprofit	21	1121	21	1115
+132408	Baptist University of Florida	FL	private nonprofit	174	190	52	79
+132471	Barry University	FL	private nonprofit	4077	6707	3035	5302
+132602	Bethune-Cookman University	FL	private nonprofit	3535	7459	3016	6685
+132657	Lynn University	FL	private nonprofit	3161	4124	2256	3096
+132842	Albizu University-Miami	FL	private nonprofit	5	65	2	51
+132903	University of Central Florida	FL	public	26263	35187	11176	13476
+133492	Eckerd College	FL	private nonprofit	1378	3691	981	2862
+133526	Edward Waters University	FL	private nonprofit	3886	6196	3296	5294
+133553	Embry-Riddle Aeronautical University-Daytona Beach	FL	private nonprofit	7749	3301	4954	2225
+133650	Florida Agricultural and Mechanical University	FL	public	6509	16247	1525	3153
+133669	Florida Atlantic University	FL	public	12235	19276	7710	13128
+133711	Flagler College	FL	private nonprofit	1470	3493	1152	2853
+133809	Florida College	FL	private nonprofit	158	165	99	126
+133845	Concorde Career Institute-Jacksonville	FL	private for profit	22	280	21	263
+133854	Concorde Career Institute-Miramar	FL	private for profit	37	203	36	203
+133863	Concorde Career Institute-Tampa	FL	private for profit	34	244	34	232
+133881	Florida Institute of Technology	FL	private nonprofit	9976	7291	5781	4187
+133951	Florida International University	FL	public	13435	19420	7192	10765
+133979	Florida Memorial University	FL	private nonprofit	2863	6258	2391	5386
+134079	Florida Southern College	FL	private nonprofit	3656	7138	2343	4610
+134097	Florida State University	FL	public	32146	46088	8588	10359
+134130	University of Florida	FL	public	32729	40826	8260	9542
+134945	Jacksonville University	FL	private nonprofit	3286	4895	1865	2794
+135081	Keiser University-Ft Lauderdale	FL	private nonprofit	899	2272	882	2193
+135364	Luther Rice College & Seminary	GA	private nonprofit	9	3	8	3
+135726	University of Miami	FL	private nonprofit	21427	32497	4816	5361
+136172	University of North Florida	FL	public	8207	13571	4098	7496
+136215	Nova Southeastern University	FL	private nonprofit	5266	12384	3655	9272
+136330	Palm Beach Atlantic University	FL	private nonprofit	2858	7477	2219	6255
+136774	Ringling College of Art and Design	FL	private nonprofit	601	1643	369	1194
+136950	Rollins College	FL	private nonprofit	3492	5367	1573	2639
+137032	Saint Leo University	FL	private nonprofit	2722	3909	2115	3108
+137351	University of South Florida	FL	public	27441	41135	11844	17777
+137476	St. Thomas University	FL	private nonprofit	3010	4085	2944	4003
+137546	Stetson University	FL	private nonprofit	5132	6536	3484	4872
+137564	Southeastern University	FL	private nonprofit	1811	2750	934	1483
+137847	The University of Tampa	FL	private nonprofit	12619	25334	6134	9177
+137953	Trinity Baptist College	FL	private nonprofit	154	105	83	55
+137962	Trinity College of Florida	FL	private nonprofit	14	23	12	22
+138275	Warner University	FL	private nonprofit	747	512	338	201
+138293	Webber International University	FL	private nonprofit	1059	663	767	428
+138354	University of West Florida	FL	public	4036	6165	2349	3592
+138558	Abraham Baldwin Agricultural College	GA	public	999	1680	745	1285
+138761	Andrew College	GA	private nonprofit	1043	538	480	243
+138868	Point University	GA	private nonprofit	529	429	249	175
+138947	Clark Atlanta University	GA	private nonprofit	6781	20464	3739	13758
+139144	Berry College	GA	private nonprofit	2409	4022	1350	2746
+139199	Brenau University	GA	private nonprofit	620	3005	513	2669
+139205	Brewton-Parker College	GA	private nonprofit	590	406	567	394
+139250	College of Coastal Georgia	GA	public	750	1877	744	1834
+139311	Clayton  State University	GA	public	637	1213	437	830
+139366	Columbus State University	GA	public	1277	2371	1260	2356
+139393	Covenant College	GA	private nonprofit	414	409	361	351
+139630	Emmanuel University	GA	private nonprofit	275	225	210	160
+139658	Emory University	GA	private nonprofit	13406	20037	1558	2004
+139719	Fort Valley State University	GA	public	1579	3475	883	2435
+139755	Georgia Institute of Technology-Main Campus	GA	public	40022	19765	4634	3779
+139764	Georgia Southwestern State University	GA	public	724	1604	523	1227
+139861	Georgia College & State University	GA	public	2115	4194	1660	3275
+139931	Georgia Southern University	GA	public	7926	12908	6938	11376
+139940	Georgia State University	GA	public	12411	21036	6726	11817
+139959	University of Georgia	GA	public	17793	24933	6275	9833
+139968	Gordon State College	GA	public	692	1266	598	1084
+140234	LaGrange College	GA	private nonprofit	767	747	481	458
+140252	Life University	GA	private nonprofit	254	314	233	298
+140340	Herzing University-Atlanta	GA	private nonprofit	9	71	8	67
+140447	Mercer University	GA	private nonprofit	3616	6197	2475	4285
+140553	Morehouse College	GA	private nonprofit	5672	60	2516	3
+140696	Oglethorpe University	GA	private nonprofit	834	1298	715	1169
+140720	Paine College	GA	private nonprofit	1006	2099	943	2020
+140818	Piedmont University	GA	private nonprofit	644	1126	597	1054
+140872	Reinhardt University	GA	private nonprofit	882	937	531	588
+140951	Savannah College of Art and Design	GA	private nonprofit	4027	11929	3244	9997
+140988	Shorter University	GA	private nonprofit	463	441	444	428
+141167	Thomas University	GA	private nonprofit	322	195	162	36
+141185	Toccoa Falls College	GA	private nonprofit	440	671	279	453
+141237	Truett McConnell University	GA	private nonprofit	329	338	270	252
+141264	Valdosta State University	GA	public	1827	4426	1199	3321
+141334	University of West Georgia	GA	public	3286	5475	1537	2989
+141361	Young Harris College	GA	private nonprofit	556	813	341	521
+141486	Chaminade University of Honolulu	HI	private nonprofit	490	1447	461	1310
+141565	University of Hawaii at Hilo	HI	public	753	1520	468	912
+141574	University of Hawaii at Manoa	HI	public	5160	11316	4384	9883
+141644	Hawaii Pacific University	HI	private nonprofit	2763	11406	2315	9847
+141981	University of Hawaii-West Oahu	HI	public	254	507	243	482
+142090	Boise Bible College	ID	private nonprofit	20	22	18	20
+142115	Boise State University	ID	public	6677	9405	5749	8276
+142285	University of Idaho	ID	public	6739	6704	4823	5331
+142294	The College of Idaho	ID	private nonprofit	1595	2055	766	1026
+142328	Lewis-Clark State College	ID	public	1644	2442	1386	2197
+142461	Northwest Nazarene University	ID	private nonprofit	1394	1853	852	1250
+142522	Brigham Young University-Idaho	ID	private nonprofit	8873	10078	8486	9660
+142957	American Islamic College	IL	private nonprofit	4	5	4	5
+143048	School of the Art Institute of Chicago	IL	private nonprofit	1373	5235	995	4125
+143084	Augustana College	IL	private nonprofit	3455	4391	2040	2884
+143118	Aurora University	IL	private nonprofit	2142	3182	1710	2597
+143288	Blackburn College	IL	private nonprofit	457	444	274	292
+143358	Bradley University	IL	private nonprofit	3984	5474	2956	4304
+143978	The Chicago School at Chicago	IL	private nonprofit	10	19	2	8
+144005	Chicago State University	IL	public	3813	6780	1188	3411
+144050	University of Chicago	IL	private nonprofit	19195	23636	1070	885
+144281	Columbia College Chicago	IL	private nonprofit	2651	3905	2299	3559
+144351	Concordia University-Chicago	IL	private nonprofit	1832	2368	1665	2232
+144740	DePaul University	IL	private nonprofit	12658	18608	9290	14439
+144892	Eastern Illinois University	IL	public	5718	6808	3417	4772
+144962	Elmhurst University	IL	private nonprofit	2797	3405	1931	2649
+144971	Eureka College	IL	private nonprofit	761	425	633	375
+145239	Fox College	IL	private for profit	3	44	1	32
+145336	Governors State University	IL	public	1417	1527	610	811
+145372	Greenville University	IL	private nonprofit	936	818	910	803
+145497	Hebrew Theological College	IL	private nonprofit	9	5	4	4
+145600	University of Illinois Chicago	IL	public	11727	15358	8636	12315
+145619	Benedictine University	IL	private nonprofit	1439	1602	1350	1546
+145637	University of Illinois Urbana-Champaign	IL	public	41597	32124	15134	16102
+145646	Illinois Wesleyan University	IL	private nonprofit	4671	4857	1496	2241
+145691	Illinois College	IL	private nonprofit	1737	2083	1350	1637
+145725	Illinois Institute of Technology	IL	private nonprofit	7202	4488	3872	2644
+145813	Illinois State University	IL	public	8665	12908	7433	11584
+146339	Judson University	IL	private nonprofit	649	181	280	115
+146427	Knox College	IL	private nonprofit	2792	2101	1911	1551
+146481	Lake Forest College	IL	private nonprofit	2317	3030	1209	1833
+146612	Lewis University	IL	private nonprofit	3273	2980	2239	2220
+146719	Loyola University Chicago	IL	private nonprofit	13086	26209	10143	21927
+147013	McKendree University	IL	private nonprofit	1429	1600	1077	1099
+147129	Methodist College	IL	private nonprofit	2	16	1	6
+147244	Millikin University	IL	private nonprofit	2694	2046	1156	1888
+147341	Monmouth College	IL	private nonprofit	999	563	892	527
+147369	Moody Bible Institute	IL	private nonprofit	182	205	154	166
+147536	National Louis University	IL	private nonprofit	1689	2374	1585	2277
+147660	North Central College	IL	private nonprofit	2094	2500	1595	1958
+147679	North Park University	IL	private nonprofit	1915	2227	1231	1620
+147703	Northern Illinois University	IL	public	10235	13402	6791	9707
+147767	Northwestern University	IL	private nonprofit	23774	25686	1735	2070
+147776	Northeastern Illinois University	IL	public	3644	5294	2499	4173
+147828	Olivet Nazarene University	IL	private nonprofit	2001	2581	1303	1657
+148131	Quincy University	IL	private nonprofit	968	803	480	422
+148405	Rockford University	IL	private nonprofit	995	708	916	666
+148487	Roosevelt University	IL	private nonprofit	2996	4431	2911	4305
+148496	Dominican University	IL	private nonprofit	2327	4543	2040	4165
+148584	University of St Francis	IL	private nonprofit	878	1372	538	931
+148627	Saint Xavier University	IL	private nonprofit	2354	4070	1941	3483
+148654	University of Illinois Springfield	IL	public	886	1544	753	1334
+149222	Southern Illinois University-Carbondale	IL	public	4385	6447	3721	5699
+149231	Southern Illinois University Edwardsville	IL	public	4280	5870	4158	5738
+149310	Taylor Business Institute	IL	private for profit	46	11	43	9
+149505	Trinity Christian College	IL	private nonprofit	255	395	202	350
+149514	Trinity International University-Illinois	IL	private nonprofit	8	5	8	5
+149639	VanderCook College of Music	IL	private nonprofit	23	13	21	12
+149772	Western Illinois University	IL	public	3475	5199	2333	3841
+149781	Wheaton College	IL	private nonprofit	955	1085	806	977
+150066	Anderson University	IN	private nonprofit	2551	2737	1958	2243
+150136	Ball State University	IN	public	7961	13132	6705	11329
+150145	Bethel University	IN	private nonprofit	378	607	366	596
+150163	Butler University	IN	private nonprofit	3909	5558	3302	4752
+150400	DePauw University	IN	private nonprofit	3302	3381	1715	2107
+150455	Earlham College	IN	private nonprofit	1046	961	714	743
+150534	University of Evansville	IN	private nonprofit	1991	2887	1525	2286
+150604	Franklin College	IN	private nonprofit	1222	1360	798	1007
+150668	Goshen College	IN	private nonprofit	673	879	544	762
+150677	Grace College and Theological Seminary	IN	private nonprofit	1588	3054	1223	2590
+150756	Hanover College	IN	private nonprofit	1211	1645	1016	1376
+150774	Holy Cross College	IN	private nonprofit	1038	916	766	703
+150941	Huntington University	IN	private nonprofit	690	1001	472	807
+151102	Purdue University Fort Wayne	IN	public	3689	3920	3139	3261
+151111	Indiana University-Indianapolis	IN	public	5624	10017	4096	7849
+151263	University of Indianapolis	IN	private nonprofit	4417	6406	2766	4433
+151290	Indiana Institute of Technology	IN	private nonprofit	3054	2580	2122	1845
+151306	University of Southern Indiana	IN	public	1524	3078	1442	2967
+151324	Indiana State University	IN	public	4591	7542	3608	6192
+151333	Indiana University-Kokomo	IN	public	610	1327	517	1158
+151342	Indiana University-South Bend	IN	public	879	1930	719	1637
+151351	Indiana University-Bloomington	IN	public	32684	34954	24941	27965
+151360	Indiana University-Northwest	IN	public	863	2065	604	1545
+151379	Indiana University-Southeast	IN	public	662	1378	549	1174
+151388	Indiana University-East	IN	public	668	1367	433	935
+151467	International Business College-Indianapolis	IN	private for profit	15	114	10	87
+151777	Manchester University	IN	private nonprofit	1886	1354	1287	1014
+151786	Marian University	IN	private nonprofit	1562	2155	1486	2062
+151801	Indiana Wesleyan University-Marion	IN	private nonprofit	1555	2206	1370	1975
+152080	University of Notre Dame	IN	private nonprofit	14922	15020	1736	1638
+152099	Oakland City University	IN	private nonprofit	348	201	294	159
+152318	Rose-Hulman Institute of Technology	IN	private nonprofit	4553	1541	3439	1245
+152336	University of Saint Francis-Fort Wayne	IN	private nonprofit	633	1303	610	1252
+152381	Saint Mary-of-the-Woods College	IN	private nonprofit	364	864	257	632
+152497	Saint Elizabeth School of Nursing	IN	private nonprofit	2	16	1	15
+152530	Taylor University	IN	private nonprofit	1101	1324	797	986
+152567	Trine University	IN	private nonprofit	2210	1771	1901	1501
+152600	Valparaiso University	IN	private nonprofit	2839	3181	2531	2859
+153001	Buena Vista University	IA	private nonprofit	646	680	515	527
+153108	Central College	IA	private nonprofit	943	754	821	643
+153126	Clarke University	IA	private nonprofit	2747	647	1943	495
+153144	Coe College	IA	private nonprofit	3984	4461	2229	3165
+153162	Cornell College	IA	private nonprofit	1205	1240	984	961
+153250	Dordt University	IA	private nonprofit	1034	739	685	529
+153269	Drake University	IA	private nonprofit	4466	5380	2564	3729
+153278	University of Dubuque	IA	private nonprofit	876	610	761	556
+153302	Emmaus Bible College	IA	private nonprofit	120	74	62	54
+153320	Faith Baptist Bible College and Theological Seminary	IA	private nonprofit	120	154	83	102
+153366	Graceland University-Lamoni	IA	private nonprofit	759	587	609	479
+153375	Grand View University	IA	private nonprofit	569	855	562	849
+153384	Grinnell College	IA	private nonprofit	5048	4421	637	725
+153603	Iowa State University	IA	public	11855	11240	10534	9941
+153658	University of Iowa	IA	public	11808	15897	9537	13638
+153825	Loras College	IA	private nonprofit	841	567	841	565
+153834	Luther College	IA	private nonprofit	1561	1069	1080	802
+153861	Maharishi International University	IA	private nonprofit	27	66	24	65
+153977	Mercy College of Health Sciences	IA	private nonprofit	85	594	85	592
+154004	Morningside University	IA	private nonprofit	1298	1430	929	1009
+154013	Mount Mercy University	IA	private nonprofit	399	640	327	530
+154095	University of Northern Iowa	IA	public	2009	3349	1848	3122
+154101	Northwestern College	IA	private nonprofit	836	661	674	529
+154235	Saint Ambrose University	IA	private nonprofit	1436	1517	1043	1240
+154262	St Luke's College	IA	private nonprofit	2	13	1	11
+154350	Simpson College	IA	private nonprofit	979	1029	827	904
+154493	Upper Iowa University	IA	private nonprofit	258	192	247	187
+154518	Waldorf University	IA	private for profit	774	464	585	368
+154527	Wartburg College	IA	private nonprofit	1693	1509	1218	1211
+154590	William Penn University	IA	private nonprofit	975	330	472	205
+154688	Baker University	KS	private nonprofit	406	581	382	548
+154712	Benedictine College	KS	private nonprofit	1374	1341	1347	1317
+154721	Bethany College	KS	private nonprofit	1040	504	638	225
+154749	Bethel College-North Newton	KS	private nonprofit	652	502	598	481
+154855	Central Christian College of Kansas	KS	private nonprofit	446	268	231	146
+155025	Emporia State University	KS	public	617	1301	594	1280
+155061	Fort Hays State University	KS	public	904	1715	851	1513
+155070	Barclay College	KS	private nonprofit	68	85	41	37
+155089	Friends University	KS	private nonprofit	463	562	269	297
+155140	Haskell Indian Nations University	KS	public	145	187	125	175
+155283	Concorde Career College-Kansas City	MO	private for profit	22	277	20	268
+155317	University of Kansas	KS	public	9927	12436	9166	11739
+155335	Newman University	KS	private nonprofit	405	662	300	491
+155399	Kansas State University	KS	public	7247	8258	5796	6872
+155414	Kansas Wesleyan University	KS	private nonprofit	1328	638	964	451
+155496	Manhattan Christian College	KS	private nonprofit	28	27	28	27
+155511	McPherson College	KS	private nonprofit	1218	614	947	463
+155520	MidAmerica Nazarene University	KS	private nonprofit	630	469	507	359
+155627	Ottawa University-Ottawa	KS	private nonprofit	1998	613	1721	445
+155681	Pittsburg State University	KS	public	1373	1765	1206	1600
+155812	University of Saint Mary	KS	private nonprofit	701	458	603	401
+155900	Southwestern College	KS	private nonprofit	870	575	679	416
+155937	Sterling College	KS	private nonprofit	569	251	264	131
+155973	Tabor College	KS	private nonprofit	367	192	230	131
+156125	Wichita State University	KS	public	4075	5841	3830	5486
+156189	Alice Lloyd College	KY	private nonprofit	1133	1540	827	1184
+156213	Asbury University	KY	private nonprofit	922	1141	531	777
+156286	Bellarmine University	KY	private nonprofit	1677	3084	1451	2648
+156295	Berea College	KY	private nonprofit	1793	2064	295	451
+156356	Brescia University	KY	private nonprofit	954	1057	225	490
+156365	Campbellsville University	KY	private nonprofit	2189	2774	1782	2178
+156408	Centre College	KY	private nonprofit	1965	1782	988	1049
+156541	University of the Cumberlands	KY	private nonprofit	1103	1922	1076	1913
+156620	Eastern Kentucky University	KY	public	6313	10711	4889	8323
+156745	Georgetown College	KY	private nonprofit	598	751	538	690
+157030	Kentucky Mountain Bible College	KY	private nonprofit	22	9	22	9
+157058	Kentucky State University	KY	public	604	849	584	812
+157076	Kentucky Wesleyan College	KY	private nonprofit	1158	940	795	711
+157085	University of Kentucky	KY	public	12769	18485	11655	17396
+157100	Kentucky Christian University	KY	private nonprofit	739	223	435	151
+157289	University of Louisville	KY	public	6718	8950	5361	7081
+157377	Midway University	KY	private nonprofit	521	550	485	534
+157386	Morehead State University	KY	public	3587	4806	2602	3973
+157401	Murray State University	KY	public	3959	6527	3362	5622
+157447	Northern Kentucky University	KY	public	2009	3999	1379	2704
+157748	The Southern Baptist Theological Seminary	KY	private nonprofit	346	259	193	145
+157757	Spalding University	KY	private nonprofit	266	461	264	459
+157809	Thomas More University	KY	private nonprofit	1625	1617	1441	1488
+157818	Transylvania University	KY	private nonprofit	674	1177	562	1040
+157863	Union Commonwealth University	KY	private nonprofit	549	427	348	281
+157951	Western Kentucky University	KY	public	3622	6042	3357	5714
+158477	Centenary College of Louisiana	LA	private nonprofit	841	874	438	518
+158802	Dillard University	LA	private nonprofit	1233	2788	577	2387
+159009	Grambling State University	LA	public	4805	8170	1877	3944
+159382	Louisiana State University-Alexandria	LA	public	294	665	265	618
+159391	Louisiana State University and Agricultural & Mechanical College	LA	public	17199	29864	12138	22373
+159416	Louisiana State University-Shreveport	LA	public	743	1174	346	623
+159568	Louisiana Christian University	LA	private nonprofit	318	230	249	174
+159647	Louisiana Tech University	LA	public	4058	4433	3379	3957
+159656	Loyola University New Orleans	LA	private nonprofit	1588	3538	1464	3305
+159717	McNeese State University	LA	public	1710	2192	1348	1706
+159939	University of New Orleans	LA	public	2831	4570	1949	3551
+159966	Nicholls State University	LA	public	1199	2170	1076	1983
+159993	University of Louisiana at Monroe	LA	public	1690	2534	1355	2225
+160038	Northwestern State University of Louisiana	LA	public	934	2074	851	1932
+160065	University of Holy Cross	LA	private nonprofit	342	768	269	547
+160074	Franciscan Missionaries of Our Lady University	LA	private nonprofit	37	347	36	343
+160612	Southeastern Louisiana University	LA	public	2366	3888	2348	3864
+160621	Southern University and A & M College	LA	public	7663	16677	2292	6255
+160630	Southern University at New Orleans	LA	public	1523	5003	1181	3968
+160658	University of Louisiana at Lafayette	LA	public	3992	7107	3379	6278
+160755	Tulane University of Louisiana	LA	private nonprofit	12289	20314	1830	2728
+160904	Xavier University of Louisiana	LA	private nonprofit	2603	7644	1596	5481
+160959	College of the Atlantic	ME	private nonprofit	145	326	78	253
+160977	Bates College	ME	private nonprofit	5012	5007	612	724
+161004	Bowdoin College	ME	private nonprofit	6244	7013	434	511
+161086	Colby College	ME	private nonprofit	9391	9785	690	670
+161226	University of Maine at Farmington	ME	public	504	931	490	897
+161235	University of Maine at Fort Kent	ME	public	172	340	167	334
+161253	University of Maine	ME	public	5991	7966	5759	7729
+161299	Maine Maritime Academy	ME	public	1007	304	571	164
+161341	University of Maine at Presque Isle	ME	public	249	482	249	481
+161457	University of New England	ME	private nonprofit	1562	3396	1421	3122
+161509	Maine College of Art & Design	ME	private nonprofit	236	583	156	446
+161518	Saint Joseph's College of Maine	ME	private nonprofit	724	1301	593	1098
+161554	University of Southern Maine	ME	public	2282	3372	1633	2834
+161563	Thomas College	ME	private nonprofit	550	424	528	410
+161873	University of Baltimore	MD	public	46	80	41	58
+162007	Bowie State University	MD	public	1608	3015	1068	2273
+162061	Capitol Technology University	MD	private nonprofit	409	133	311	101
+162210	Washington Adventist University	MD	private nonprofit	1133	1479	517	729
+162283	Coppin State University	MD	public	2945	6001	1211	2889
+162584	Frostburg State University	MD	public	2413	2622	2145	2346
+162654	Goucher College	MD	private nonprofit	1418	2265	1036	1826
+162760	Hood College	MD	private nonprofit	1389	1959	1048	1556
+162928	Johns Hopkins University	MD	private nonprofit	20391	25469	1419	1527
+163046	Loyola University Maryland	MD	private nonprofit	4248	6422	3184	4880
+163268	University of Maryland-Baltimore County	MD	public	6776	7156	4838	5250
+163286	University of Maryland-College Park	MD	public	30014	29998	12660	14213
+163295	Maryland Institute College of Art	MD	private nonprofit	701	2494	462	1992
+163338	University of Maryland Eastern Shore	MD	public	3454	5770	3309	5588
+163453	Morgan State University	MD	public	6947	16419	5475	13739
+163462	Mount St. Mary's University	MD	private nonprofit	2660	3381	1980	2479
+163578	Notre Dame of Maryland University	MD	private nonprofit	829	1970	646	1653
+163851	Salisbury University	MD	public	3660	5180	3106	4627
+163912	St. Mary's College of Maryland	MD	public	1336	2065	862	1472
+163976	St. John's College	MD	private nonprofit	373	413	179	241
+164076	Towson University	MD	public	7715	12062	6102	10110
+164155	United States Naval Academy	MD	public	10288	4861	943	462
+164173	Stevenson University	MD	private nonprofit	2541	3167	1956	2548
+164216	Washington College	MD	private nonprofit	1438	2587	881	1414
+164270	McDaniel College	MD	private nonprofit	1977	2260	1490	1812
+164368	Hult International Business School	MA	private nonprofit	853	893	503	556
+164447	American International College	MA	private nonprofit	1190	1347	1183	1344
+164465	Amherst College	MA	private nonprofit	6121	6776	508	652
+164492	Anna Maria College	MA	private nonprofit	4041	2465	1941	1322
+164535	Assabet Valley Regional Technical School	MA	public	15	47	13	40
+164562	Assumption University	MA	private nonprofit	2615	3283	2066	2828
+164580	Babson College	MA	private nonprofit	5829	3550	813	790
+164614	Boston Baptist College	MA	private nonprofit	6	5	5	5
+164739	Bentley University	MA	private nonprofit	6491	4520	2760	2201
+164748	Berklee College of Music	MA	private nonprofit	3308	3740	1567	1500
+164924	Boston College	MA	private nonprofit	14202	20829	2853	2902
+164988	Boston University	MA	private nonprofit	30456	44822	3492	4975
+165015	Brandeis University	MA	private nonprofit	4566	5888	1642	2591
+165024	Bridgewater State University	MA	public	4022	4977	3449	4449
+165060	Signature Healthcare Brockton Hospital School of Nursing	MA	private nonprofit	4	37	1	13
+165264	Laboure College of Healthcare	MA	private nonprofit	6	26	2	14
+165334	Clark University	MA	private nonprofit	5087	6339	1737	2776
+165529	Curry College	MA	private nonprofit	2000	3016	1719	2693
+165574	Dean College	MA	private nonprofit	2132	2485	1506	1897
+165608	Diman Regional Technical Institute	MA	public	13	117	7	44
+165662	Emerson College	MA	private nonprofit	3040	7317	1481	3833
+165671	Emmanuel College	MA	private nonprofit	1566	4533	1048	3566
+165699	Endicott College	MA	private nonprofit	1875	3647	1303	2629
+165802	Fisher College	MA	private nonprofit	1444	2053	952	1541
+165820	Fitchburg State University	MA	public	2139	2443	1786	2197
+165866	Framingham State University	MA	public	1976	2547	1576	2208
+165936	Gordon College	MA	private nonprofit	961	1405	658	980
+166018	Hampshire College	MA	private nonprofit	763	1039	469	823
+166027	Harvard University	MA	private nonprofit	25613	28372	920	1050
+166054	Hellenic College-Holy Cross Greek Orthodox School of Theology	MA	private nonprofit	36	18	29	14
+166124	College of the Holy Cross	MA	private nonprofit	4481	5084	794	890
+166391	Lasell University	MA	private nonprofit	1061	1996	831	1652
+166452	Lesley University	MA	private nonprofit	681	1838	650	1791
+166513	University of Massachusetts-Lowell	MA	public	7027	6740	5913	5525
+166629	University of Massachusetts-Amherst	MA	public	23690	26543	12346	17655
+166638	University of Massachusetts-Boston	MA	public	7677	13573	6210	11596
+166656	MCPHS University	MA	private nonprofit	1266	4729	1014	4097
+166674	Massachusetts College of Art and Design	MA	public	597	2159	398	1704
+166683	Massachusetts Institute of Technology	MA	private nonprofit	17210	8975	606	612
+166692	Massachusetts Maritime Academy	MA	public	1066	199	1003	195
+166850	Merrimack College	MA	private nonprofit	6033	8037	4142	5710
+167057	The New England Conservatory of Music	MA	private nonprofit	452	469	217	179
+167260	Nichols College	MA	private nonprofit	1468	828	1176	680
+167288	Massachusetts College of Liberal Arts	MA	public	353	851	296	785
+167358	Northeastern University	MA	private nonprofit	42678	55719	2058	3074
+167394	College of Our Lady of the Elms	MA	private nonprofit	152	465	135	413
+167598	Regis College	MA	private nonprofit	787	2636	552	1837
+167729	Salem State University	MA	public	2477	5473	2342	5280
+167792	Bard College at Simon's Rock	MA	private nonprofit	63	80	59	78
+167871	Southeastern Technical Institute	MA	public	98	201	74	137
+167899	Springfield College	MA	private nonprofit	1798	1486	1251	1110
+167987	University of Massachusetts-Dartmouth	MA	public	4703	5955	4208	5453
+167996	Stonehill College	MA	private nonprofit	3644	4739	2307	3249
+168005	Suffolk University	MA	private nonprofit	3257	6221	2626	5279
+168148	Tufts University	MA	private nonprofit	14314	18839	1633	2189
+168227	Wentworth Institute of Technology	MA	private nonprofit	4128	1842	3764	1680
+168254	Western New England University	MA	private nonprofit	3893	3674	3190	3127
+168263	Westfield State University	MA	public	2465	3363	2016	3048
+168281	Wheaton College (Massachusetts)	MA	private nonprofit	2095	3697	1268	2668
+168342	Williams College	MA	private nonprofit	7280	7256	582	638
+168421	Worcester Polytechnic Institute	MA	private nonprofit	8795	3752	5105	2439
+168430	Worcester State University	MA	public	1863	3293	1616	2921
+168528	Adrian College	MI	private nonprofit	1476	999	1066	730
+168546	Albion College	MI	private nonprofit	2660	3761	2081	3101
+168591	Alma College	MI	private nonprofit	2396	2812	1174	1796
+168740	Andrews University	MI	private nonprofit	577	729	467	602
+168786	Aquinas College	MI	private nonprofit	888	1305	796	1175
+168847	Baker College	MI	private nonprofit	262	869	207	720
+169080	Calvin University	MI	private nonprofit	2870	2853	1974	2084
+169248	Central Michigan University	MI	public	8657	13299	7708	12012
+169327	Cleary University	MI	private nonprofit	242	125	177	80
+169363	Concordia University Ann Arbor	MI	private nonprofit	1473	1079	999	769
+169442	College for Creative Studies	MI	private nonprofit	260	819	222	770
+169479	Davenport University	MI	private nonprofit	1886	2505	1848	2448
+169716	University of Detroit Mercy	MI	private nonprofit	2527	3950	1715	3189
+169798	Eastern Michigan University	MI	public	8924	12413	6822	10170
+169910	Ferris State University	MI	public	4863	7597	4371	7016
+169983	Kettering University	MI	private nonprofit	1537	613	1220	470
+170000	Grace Christian University	MI	private nonprofit	130	109	128	109
+170037	Cornerstone University	MI	private nonprofit	923	1088	656	908
+170082	Grand Valley State University	MI	public	10421	16606	8599	13843
+170286	Hillsdale College	MI	private nonprofit	1525	1655	314	345
+170301	Hope College	MI	private nonprofit	2150	2999	1626	2454
+170532	Kalamazoo College	MI	private nonprofit	1604	1777	1377	1165
+170675	Lawrence Technological University	MI	private nonprofit	1831	1142	1357	847
+170806	Madonna University	MI	private nonprofit	564	971	380	593
+170967	Rochester University	MI	private nonprofit	258	334	252	326
+170976	University of Michigan-Ann Arbor	MI	public	48101	50209	6684	8689
+171100	Michigan State University	MI	public	29049	33067	24505	28167
+171128	Michigan Technological University	MI	public	6992	4476	6459	4142
+171137	University of Michigan-Dearborn	MI	public	6915	7013	3537	4208
+171146	University of Michigan-Flint	MI	public	5420	6330	3556	4725
+171456	Northern Michigan University	MI	public	4244	7779	3533	6593
+171492	Northwood University	MI	private nonprofit	1061	790	689	505
+171571	Oakland University	MI	public	7032	10429	6151	9207
+171599	The University of Olivet	MI	private nonprofit	867	646	713	546
+171881	Kuyper College	MI	private nonprofit	104	74	79	44
+172051	Saginaw Valley State University	MI	public	4343	7447	3028	5472
+172264	Siena Heights University	MI	private nonprofit	754	664	531	446
+172334	Spring Arbor University	MI	private nonprofit	884	1643	437	865
+172644	Wayne State University	MI	public	6591	9717	5243	8059
+172699	Western Michigan University	MI	public	9768	11932	8121	10237
+173045	Augsburg University	MN	private nonprofit	1649	2440	1280	2069
+173124	Bemidji State University	MN	public	1617	2179	799	1329
+173142	Bethany Lutheran College	MN	private nonprofit	635	684	215	299
+173160	Bethel University	MN	private nonprofit	791	963	676	864
+173258	Carleton College	MN	private nonprofit	3820	3305	677	776
+173300	Concordia College at Moorhead	MN	private nonprofit	2145	2531	1247	1680
+173328	Concordia University-Saint Paul	MN	private nonprofit	1395	2136	1026	1762
+173452	Martin Luther College	MN	private nonprofit	110	116	95	102
+173647	Gustavus Adolphus College	MN	private nonprofit	2514	2769	1417	1810
+173665	Hamline University	MN	private nonprofit	1331	2139	1153	1887
+173902	Macalester College	MN	private nonprofit	4097	4855	1033	1521
+173920	Minnesota State University-Mankato	MN	public	4108	4924	3544	4455
+173957	Mayo Clinic College of Medicine and Science	MN	private nonprofit	27	114	5	50
+174020	Metropolitan State University	MN	public	278	414	272	412
+174066	University of Minnesota-Twin Cities	MN	public	20012	21345	15827	17170
+174075	University of Minnesota-Crookston	MN	public	619	940	530	839
+174127	Minneapolis College of Art and Design	MN	private nonprofit	209	614	93	321
+174154	Herzing University-Minneapolis	MN	private nonprofit	11	85	10	80
+174233	University of Minnesota-Duluth	MN	public	4054	4920	3542	4424
+174251	University of Minnesota-Morris	MN	public	1453	1472	1050	1139
+174358	Minnesota State University Moorhead	MN	public	1606	2117	845	1346
+174437	North Central University	MN	private nonprofit	208	284	205	282
+174491	University of Northwestern-St Paul	MN	private nonprofit	657	644	603	613
+174783	Saint Cloud State University	MN	public	2860	3116	2736	2929
+174817	Saint Mary's University of Minnesota	MN	private nonprofit	518	909	483	854
+174844	St Olaf College	MN	private nonprofit	2979	3490	1268	1840
+174862	Crown College	MN	private nonprofit	1603	658	334	181
+174899	The College of Saint Scholastica	MN	private nonprofit	1034	1346	954	1259
+174914	University of St Thomas	MN	private nonprofit	4405	5345	3729	4605
+175005	St Catherine University	MN	private nonprofit	4	2437	4	2238
+175078	Southwest Minnesota State University	MN	public	1317	1457	749	971
+175227	Dunwoody College of Technology	MN	private nonprofit	439	94	437	90
+175272	Winona State University	MN	public	2142	4465	1524	3459
+175342	Alcorn State University	MS	public	1924	4608	792	2169
+175421	Belhaven University	MS	private nonprofit	965	1672	506	806
+175430	Blue Mountain Christian University	MS	private nonprofit	86	95	74	87
+175616	Delta State University	MS	public	484	747	484	747
+175856	Jackson State University	MS	public	4703	10784	4325	10101
+175980	Millsaps College	MS	private nonprofit	973	1283	459	550
+176017	University of Mississippi	MS	public	13147	20208	12660	19555
+176035	Mississippi University for Women	MS	public	108	449	101	402
+176044	Mississippi Valley State University	MS	public	502	639	451	603
+176053	Mississippi College	MS	private nonprofit	829	1383	246	398
+176080	Mississippi State University	MS	public	9619	13727	7547	10578
+176318	Rust College	MS	private nonprofit	1438	2369	693	1160
+176336	Southeastern Baptist College	MS	private nonprofit	25	10	25	10
+176372	University of Southern Mississippi	MS	public	2582	4466	2551	4435
+176406	Tougaloo College	MS	private nonprofit	721	1613	416	981
+176451	Wesley Biblical Seminary	MS	private nonprofit	6	1	4	0
+176479	William Carey University	MS	private nonprofit	254	587	171	336
+176628	Avila University	MO	private nonprofit	2134	1817	1880	1593
+176789	Calvary University	MO	private nonprofit	26	20	19	14
+176947	Central Methodist University-College of Liberal Arts and Sciences	MO	private nonprofit	937	602	514	361
+176965	University of Central Missouri	MO	public	2372	3265	1469	2129
+176983	Grand River Technical School	MO	public	37	6	34	4
+177038	Cleveland University-Kansas City	KS	private nonprofit	5	8	4	5
+177144	Culver-Stockton College	MO	private nonprofit	1409	471	1396	467
+177214	Drury University	MO	private nonprofit	1171	1475	657	876
+177339	Evangel University	MO	private nonprofit	524	670	354	501
+177542	Hannibal-LaGrange University	MO	private nonprofit	151	134	113	94
+177746	Kansas City Art Institute	MO	private nonprofit	250	873	133	482
+177968	Lindenwood University	MO	private nonprofit	1919	3208	956	1717
+177986	Logan University	MO	private nonprofit	3	11	1	8
+178059	Maryville University of Saint Louis	MO	private nonprofit	1591	2817	1507	2684
+178183	Midwest Institute	MO	private for profit	3	36	2	32
+178208	Midwestern Baptist Theological Seminary	MO	private nonprofit	96	43	92	42
+178244	Missouri Baptist University	MO	private nonprofit	560	558	374	393
+178341	Missouri Southern State University	MO	public	1356	1833	1322	1772
+178369	Missouri Valley College	MO	private nonprofit	1458	1027	983	737
+178396	University of Missouri-Columbia	MO	public	10422	14037	7933	11271
+178402	University of Missouri-Kansas City	MO	public	2209	3977	1489	2976
+178411	Missouri University of Science and Technology	MO	public	5685	2663	4202	1854
+178420	University of Missouri-St Louis	MO	public	2132	4061	1256	2625
+178615	Truman State University	MO	public	1208	1675	989	1426
+178624	Northwest Missouri State University	MO	public	1862	3323	1587	2877
+178679	Ozark Christian College	MO	private nonprofit	117	149	107	142
+178697	College of the Ozarks	MO	private nonprofit	1261	1658	150	200
+178767	Stevens-The Institute of Business & Arts	MO	private for profit	2	4	2	4
+179043	Rockhurst University	MO	private nonprofit	884	1313	590	939
+179159	Saint Louis University	MO	private nonprofit	6945	8580	5072	6579
+179265	University of Health Sciences and Pharmacy in St. Louis	MO	private nonprofit	460	937	414	841
+179326	Southwest Baptist University	MO	private nonprofit	550	701	382	473
+179548	Stephens College	MO	private nonprofit	131	912	51	753
+179557	Southeast Missouri State University	MO	public	4700	5761	3007	4684
+179566	Missouri State University-Springfield	MO	public	4021	7537	3634	6832
+179867	Washington University in St Louis	MO	private nonprofit	15330	17411	1920	2030
+179894	Webster University	MO	private nonprofit	2706	2497	2418	2069
+179946	Westminster College	MO	private nonprofit	1330	1313	1014	1078
+179955	William Jewell College	MO	private nonprofit	759	814	397	339
+179964	William Woods University	MO	private nonprofit	711	833	468	631
+180106	Carroll College	MT	private nonprofit	811	1030	532	770
+180258	University of Providence	MT	private nonprofit	145	207	69	108
+180416	Montana Technological University	MT	public	988	810	880	758
+180461	Montana State University	MT	public	9725	11547	8165	9318
+180489	The University of Montana	MT	public	4065	5503	3846	5328
+180595	Rocky Mountain College	MT	private nonprofit	665	740	479	499
+180692	The University of Montana-Western	MT	public	549	822	547	821
+180832	Clarkson College	NE	private nonprofit	5	50	4	39
+180878	Bryan College of Health Sciences	NE	private nonprofit	12	172	7	119
+180984	Concordia University-Nebraska	NE	private nonprofit	914	669	757	600
+181002	Creighton University	NE	private nonprofit	3433	4404	2758	3492
+181020	Doane University	NE	private nonprofit	633	614	620	602
+181127	Hastings College	NE	private nonprofit	1035	1067	728	778
+181215	University of Nebraska at Kearney	NE	public	2139	3144	1829	2899
+181297	Nebraska Methodist College of Nursing & Allied Health	NE	private nonprofit	11	162	8	119
+181330	Midland University	NE	private nonprofit	736	647	512	401
+181394	University of Nebraska at Omaha	NE	public	3869	5340	3312	4703
+181446	Nebraska Wesleyan University	NE	private nonprofit	1362	1362	1047	1127
+181464	University of Nebraska-Lincoln	NE	public	7954	9869	6849	8745
+181543	Summit Christian College	NE	private nonprofit	5	7	3	2
+181738	Union Adventist University	NE	private nonprofit	288	478	288	478
+181853	York University	NE	private nonprofit	321	292	177	141
+182281	University of Nevada-Las Vegas	NV	public	5146	7533	4914	7280
+182290	University of Nevada-Reno	NV	public	7075	9891	5227	7290
+182634	Colby-Sawyer College	NH	private nonprofit	702	1427	507	1198
+182670	Dartmouth College	NH	private nonprofit	15153	15812	893	795
+182795	Franklin Pierce University	NH	private nonprofit	1197	1175	1108	1109
+182980	New England College	NH	private nonprofit	1406	1764	1272	1668
+183026	Southern New Hampshire University	NH	private nonprofit	16793	25594	16694	25486
+183044	University of New Hampshire-Main Campus	NH	public	8730	12445	7454	11213
+183062	Keene State College	NH	public	2223	3087	1966	2830
+183071	University of New Hampshire at Manchester	NH	public	193	288	161	228
+183080	Plymouth State University	NH	public	3252	3618	2740	3275
+183211	Rivier University	NH	private nonprofit	593	1176	433	1028
+183239	Saint Anselm College	NH	private nonprofit	1881	2542	1387	2065
+183822	Bloomfield College of Montclair State University	NJ	public	623	972	435	678
+183910	Caldwell University	NJ	private nonprofit	4079	5246	2324	4342
+183974	Centenary University	NJ	private nonprofit	699	1020	560	875
+184348	Drew University	NJ	private nonprofit	2039	2982	1318	2090
+184603	Fairleigh Dickinson University-Metropolitan Campus	NJ	private nonprofit	2604	3172	2260	3021
+184694	Fairleigh Dickinson University-Florham Campus	NJ	private nonprofit	2444	3140	2239	3139
+184773	Georgian Court University	NJ	private nonprofit	828	1525	655	1201
+184782	Rowan University	NJ	public	9092	10501	6900	8316
+185129	New Jersey City University	NJ	public	2217	3462	2200	3387
+185262	Kean University	NJ	public	5419	8517	3881	6697
+185572	Monmouth University	NJ	private nonprofit	3057	6264	2615	5683
+185590	Montclair State University	NJ	public	10368	15889	8886	14190
+185679	JFK Muhlenberg Harold B. and Dorothy A. Snyder Schools	NJ	private nonprofit	26	295	13	175
+185828	New Jersey Institute of Technology	NJ	public	10080	5527	6301	3855
+186131	Princeton University	NJ	private nonprofit	20563	19883	903	965
+186201	Ramapo College of New Jersey	NJ	public	3468	5508	2422	3919
+186283	Rider University	NJ	private nonprofit	4095	5971	3240	4676
+186371	Rutgers University-Camden	NJ	public	14978	17859	9808	11958
+186380	Rutgers University-New Brunswick	NJ	public	32652	35948	18574	21314
+186399	Rutgers University-Newark	NJ	public	17277	19508	12084	14163
+186432	Saint Peter's University	NJ	private nonprofit	2295	2922	2034	2677
+186584	Seton Hall University	NJ	private nonprofit	10500	14270	7673	10476
+186618	Saint Elizabeth University	NJ	private nonprofit	841	1375	520	1054
+186867	Stevens Institute of Technology	NJ	private nonprofit	7086	3585	3252	1824
+186876	Stockton University	NJ	public	3853	6627	3339	5980
+187134	The College of New Jersey	NJ	public	5684	7082	3375	4577
+187444	William Paterson University of New Jersey	NJ	public	3813	5256	3366	4804
+187648	Eastern New Mexico University-Main Campus	NM	public	693	1034	640	943
+187745	Institute of American Indian and Alaska Native Culture and Arts Development	NM	public	25	54	24	53
+187912	New Mexico Military Institute	NM	public	404	95	224	39
+187967	New Mexico Institute of Mining and Technology	NM	public	1027	507	439	241
+187985	University of New Mexico-Main Campus	NM	public	5086	7146	4818	6823
+188030	New Mexico State University-Main Campus	NM	public	5322	7769	4643	7003
+188429	Adelphi University	NY	private nonprofit	7605	12100	4547	8440
+188526	Albany College of Pharmacy and Health Sciences	NY	private nonprofit	872	1944	383	1105
+188641	Alfred University	NY	private nonprofit	2212	2776	1557	2126
+188669	The Ailey School	NY	private nonprofit	13	102	7	31
+188678	American Academy of Dramatic Arts-New York	NY	private nonprofit	110	176	98	165
+188854	American Musical and Dramatic Academy	NY	private nonprofit	1781	4432	397	1117
+188915	Arnot Ogden Medical Center	NY	private nonprofit	1	8	0	6
+189088	Bard College	NY	private nonprofit	2891	4673	1253	2686
+189705	Canisius University	NY	private nonprofit	1945	2216	1314	1696
+190008	Circle in the Square Theatre School	NY	private nonprofit	302	710	58	23
+190044	Clarkson University	NY	private nonprofit	3572	3063	2837	2300
+190099	Colgate University	NY	private nonprofit	10080	10588	1196	1674
+190114	Metropolitan College of New York	NY	private nonprofit	47	93	42	84
+190150	Columbia University in the City of New York	NY	private nonprofit	26607	32507	1122	1226
+190372	The Cooper Union for the Advancement of Science and Art	NY	private nonprofit	994	812	197	177
+190415	Cornell University	NY	private nonprofit	32321	30643	2529	2987
+190503	Culinary Institute of America	NY	private nonprofit	901	1202	795	1125
+190512	CUNY Bernard M Baruch College	NY	public	13680	14047	5684	7489
+190549	CUNY Brooklyn College	NY	public	13710	15943	7381	9910
+190558	College of Staten Island CUNY	NY	public	6452	7372	5945	6819
+190567	CUNY City College	NY	public	16305	17402	8667	11539
+190576	CUNY Graduate School and University Center	NY	public	78	62	47	50
+190594	CUNY Hunter College	NY	public	12586	19071	6135	10875
+190600	CUNY John Jay College of Criminal Justice	NY	public	7900	11069	4051	6776
+190637	CUNY Lehman College	NY	public	9101	12914	4652	7795
+190646	CUNY Medgar Evers College	NY	public	5046	6839	4377	5854
+190655	CUNY New York City College of Technology	NY	public	13602	10891	10967	8695
+190664	CUNY Queens College	NY	public	10079	11683	6005	7992
+190691	CUNY York College	NY	public	6555	8777	4027	5785
+190707	CVPH Medical Center School of Radiologic Technology	NY	private nonprofit	2	12	2	10
+190716	D'Youville  University	NY	private nonprofit	831	1955	675	1592
+190725	Daemen University	NY	private nonprofit	1122	2608	680	1866
+190761	Dominican University New York	NY	private nonprofit	892	1455	551	935
+190983	Elmira College	NY	private nonprofit	934	1699	712	1326
+191126	Fashion Institute of Technology	NY	public	783	3181	396	1991
+191205	Five Towns College	NY	private for profit	285	217	157	118
+191241	Fordham University	NY	private nonprofit	16532	26822	9260	16452
+191515	Hamilton College	NY	private nonprofit	3964	4560	515	645
+191533	Hartwick College	NY	private nonprofit	2204	2500	1423	1851
+191597	Helene Fuld College of Nursing	NY	private nonprofit	17	101	3	17
+191621	Hilbert College	NY	private nonprofit	590	789	566	775
+191630	Hobart William Smith Colleges	NY	private nonprofit	2812	2946	1627	2056
+191649	Hofstra University	NY	private nonprofit	9873	15123	6447	10573
+191676	Houghton University	NY	private nonprofit	408	633	353	570
+191931	Iona University	NY	private nonprofit	3596	4833	2989	4339
+191968	Ithaca College	NY	private nonprofit	5152	6762	3650	4588
+192040	Jewish Theological Seminary of America	NY	private nonprofit	14	25	11	21
+192110	The Juilliard School	NY	private nonprofit	857	1208	111	78
+192192	Keuka College	NY	private nonprofit	900	1990	443	1523
+192271	LIM College	NY	private for profit	183	1031	169	995
+192323	Le Moyne College	NY	private nonprofit	2673	4365	2188	3662
+192448	Long Island University	NY	private nonprofit	6718	11863	5621	10229
+192703	Manhattan University	NY	private nonprofit	4639	5256	3692	4117
+192712	Manhattan School of Music	NY	private nonprofit	644	696	276	272
+192749	Manhattanville University	NY	private nonprofit	1442	2175	1225	1934
+192785	Maria College of Albany	NY	private nonprofit	40	284	13	132
+192819	Marist University	NY	private nonprofit	4410	6852	2736	3627
+192864	Marymount Manhattan College	NY	private nonprofit	1958	5932	1497	5021
+193016	Mercy University	NY	private nonprofit	3129	5509	2598	4816
+193292	Molloy University	NY	private nonprofit	1927	4377	1536	3633
+193308	Monroe University	NY	private for profit	1643	2417	1274	1467
+193353	Mount Saint Mary College	NY	private nonprofit	897	2297	770	2069
+193399	University of Mount Saint Vincent	NY	private nonprofit	1384	2159	1144	1872
+193584	Nazareth University	NY	private nonprofit	1493	3594	1095	2709
+193609	Neighborhood Playhouse School of the Theater	NY	private nonprofit	7	8	4	4
+193654	The New School	NY	private nonprofit	2315	6968	1410	4485
+193751	Northeast College of Health Sciences	NY	private nonprofit	6	29	5	28
+193900	New York University	NY	private nonprofit	45074	65681	4093	6131
+193973	Niagara University	NY	private nonprofit	1438	2758	1251	2415
+194091	New York Institute of Technology	NY	private nonprofit	7149	6071	5576	5137
+194116	New York School of Interior Design	NY	private nonprofit	23	136	13	87
+194310	Pace University	NY	private nonprofit	9696	20312	7015	15771
+194392	Paul Smiths College of Arts and Science	NY	private nonprofit	456	455	359	339
+194499	Plaza College	NY	private for profit	250	1000	75	300
+194569	Davis College	NY	private nonprofit	10	6	5	4
+194578	Pratt Institute-Main	NY	private nonprofit	2122	5727	1455	4298
+194824	Rensselaer Polytechnic Institute	NY	private nonprofit	11175	6000	7307	3594
+194958	Roberts Wesleyan University	NY	private nonprofit	603	885	382	669
+195003	Rochester Institute of Technology	NY	private nonprofit	16374	11507	10916	7742
+195030	University of Rochester	NY	private nonprofit	10565	10806	3971	4591
+195128	Russell Sage College	NY	private nonprofit	807	1529	413	889
+195164	St Bonaventure University	NY	private nonprofit	1888	2309	1489	1941
+195216	St Lawrence University	NY	private nonprofit	2877	3208	1475	1830
+195243	St. Thomas Aquinas College	NY	private nonprofit	1138	1062	1052	995
+195304	Sarah Lawrence College	NY	private nonprofit	872	3727	535	2302
+195474	Siena College	NY	private nonprofit	3997	5277	2751	3651
+195526	Skidmore College	NY	private nonprofit	5086	6783	890	1608
+195544	St. Joseph's University-New York	NY	private nonprofit	1926	3802	1333	2794
+195720	St. John Fisher University	NY	private nonprofit	2037	3013	1311	2042
+195809	St. John's University-New York	NY	private nonprofit	9648	14560	7770	12426
+196006	SUNY College of Technology at Alfred	NY	public	4980	4259	3925	3066
+196015	SUNY College of Technology at Canton	NY	public	1745	1962	1632	1784
+196024	SUNY College of Technology at Delhi	NY	public	3494	4127	3041	3742
+196033	SUNY College of Agriculture and Technology at Cobleskill	NY	public	1647	2152	1325	1867
+196042	Farmingdale State College	NY	public	5560	5183	3714	3084
+196051	SUNY Morrisville	NY	public	2824	2698	2568	2498
+196060	University at Albany	NY	public	14364	18070	9572	12841
+196079	Binghamton University	NY	public	23527	29452	9217	11233
+196088	University at Buffalo	NY	public	19810	21021	14381	15909
+196097	Stony Brook University	NY	public	25499	30344	12091	15295
+196103	SUNY College of Environmental Science and Forestry	NY	public	1579	2154	1019	1344
+196112	SUNY Polytechnic Institute	NY	public	3494	1823	2837	1492
+196121	SUNY Brockport	NY	public	5708	7313	3906	5297
+196130	SUNY Buffalo State University	NY	public	7905	10299	5447	7832
+196149	State University of New York at Cortland	NY	public	7823	9734	4136	6361
+196158	SUNY at Fredonia	NY	public	2580	3751	1909	3010
+196167	SUNY College at Geneseo	NY	public	5449	9803	3406	6756
+196176	State University of New York at New Paltz	NY	public	6878	10287	3832	6752
+196185	SUNY Oneonta	NY	public	6441	9090	4152	6661
+196194	State University of New York at Oswego	NY	public	6609	8530	5275	6918
+196200	SUNY College at Potsdam	NY	public	1900	2623	1431	2083
+196219	SUNY at Purchase College	NY	public	2882	4950	2027	3771
+196237	SUNY Old Westbury	NY	public	3350	4406	2717	3770
+196246	State University of New York at Plattsburgh	NY	public	3329	5501	2506	4418
+196291	SUNY Maritime College	NY	public	1433	304	1040	218
+196413	Syracuse University	NY	private nonprofit	17646	26817	8311	12110
+196592	Touro University	NY	private nonprofit	692	1454	448	859
+196653	Trocaire College	NY	private nonprofit	19	180	18	176
+196866	Union College	NY	private nonprofit	4418	3789	1718	1887
+197027	United States Merchant Marine Academy	NY	public	1086	281	370	98
+197036	United States Military Academy	NY	public	8549	3771	1175	359
+197045	Utica University	NY	private nonprofit	1714	1935	1578	1823
+197133	Vassar College	NY	private nonprofit	4283	8147	874	1433
+197142	Villa Maria College	NY	private nonprofit	409	546	358	476
+197151	School of Visual Arts	NY	private for profit	731	2409	652	2257
+197197	Wagner College	NY	private nonprofit	1070	1496	905	1353
+197221	Webb Institute	NY	private nonprofit	170	62	24	9
+197285	The College of Westchester	NY	private for profit	178	268	167	256
+197708	Yeshiva University	NY	private nonprofit	858	807	478	448
+197869	Appalachian State University	NC	public	10337	14274	9152	13033
+197911	Barton College	NC	private nonprofit	1083	1569	1019	1479
+197984	Belmont Abbey College	NC	private nonprofit	1967	2254	1383	1768
+198066	Brevard College	NC	private nonprofit	1579	1109	688	445
+198109	Cabarrus College of Health Sciences	NC	private nonprofit	6	71	2	16
+198136	Campbell University	NC	private nonprofit	2820	4108	2373	3668
+198215	Catawba College	NC	private nonprofit	1745	1701	1252	1340
+198303	Chowan University	NC	private nonprofit	961	1145	625	835
+198385	Davidson College	NC	private nonprofit	3956	4156	519	565
+198419	Duke University	NC	private nonprofit	24298	27497	1388	1569
+198464	East Carolina University	NC	public	9736	16392	8596	14729
+198507	Elizabeth City State University	NC	public	2118	3368	1304	2220
+198516	Elon University	NC	private nonprofit	6735	11368	4372	7638
+198543	Fayetteville State University	NC	public	2139	4373	1654	3695
+198561	Gardner-Webb University	NC	private nonprofit	1806	3389	1325	2697
+198598	Greensboro College	NC	private nonprofit	1753	2033	1182	1487
+198613	Guilford College	NC	private nonprofit	1921	2283	1472	1891
+198695	High Point University	NC	private nonprofit	6265	11307	4694	8539
+198756	Johnson C Smith University	NC	private nonprofit	2011	3107	1138	1848
+198808	Lees-McRae College	NC	private nonprofit	779	1303	581	1019
+198835	Lenoir-Rhyne University	NC	private nonprofit	1656	2005	1402	1698
+198862	Livingstone College	NC	private nonprofit	2542	4179	1203	2779
+198871	Louisburg College	NC	private nonprofit	642	356	357	200
+198899	Mars Hill University	NC	private nonprofit	785	734	573	532
+198969	Methodist University	NC	private nonprofit	1682	1060	1219	842
+199032	Montreat College	NC	private nonprofit	898	842	595	609
+199069	University of Mount Olive	NC	private nonprofit	778	1148	589	870
+199102	North Carolina A & T State University	NC	public	11234	25254	5563	12645
+199111	University of North Carolina Asheville	NC	public	2713	4664	2486	4295
+199120	University of North Carolina at Chapel Hill	NC	public	27893	38632	4256	5953
+199139	University of North Carolina at Charlotte	NC	public	10408	13465	8130	10875
+199148	University of North Carolina at Greensboro	NC	public	4254	8684	3648	7804
+199157	North Carolina Central University	NC	public	5460	12903	4576	11395
+199184	University of North Carolina School of the Arts	NC	public	507	928	156	274
+199193	North Carolina State University at Raleigh	NC	public	21260	22777	7980	10401
+199209	North Carolina Wesleyan University	NC	private nonprofit	1097	757	877	611
+199218	University of North Carolina Wilmington	NC	public	6787	13602	4100	9000
+199272	William Peace University	NC	private nonprofit	477	566	446	537
+199281	University of North Carolina at Pembroke	NC	public	3490	4086	3242	3805
+199306	Pfeiffer University	NC	private nonprofit	682	856	655	822
+199412	Queens University of Charlotte	NC	private nonprofit	1565	3025	974	1871
+199458	Mid-Atlantic Christian University	NC	private nonprofit	156	103	105	56
+199582	Saint Augustine's University	NC	private nonprofit	1194	787	264	424
+199643	Shaw University	NC	private nonprofit	2580	4810	1964	3960
+199759	Southeastern Baptist Theological Seminary	NC	private nonprofit	115	83	83	66
+199847	Wake Forest University	NC	private nonprofit	8224	10498	1919	2137
+199865	Warren Wilson College	NC	private nonprofit	525	827	306	656
+199962	Wingate University	NC	private nonprofit	12608	17241	11346	15866
+199999	Winston-Salem State University	NC	public	2403	6583	1759	5270
+200004	Western Carolina University	NC	public	7815	11892	6146	9990
+200059	Dickinson State University	ND	public	782	574	232	270
+200156	University of Jamestown	ND	private nonprofit	565	400	492	358
+200217	University of Mary	ND	private nonprofit	663	1147	501	862
+200253	Minot State University	ND	public	291	410	187	266
+200280	University of North Dakota	ND	public	4466	3790	3258	3092
+200332	North Dakota State University-Main Campus	ND	public	3074	4154	2905	3959
+200484	Trinity Bible College and Graduate School	ND	private nonprofit	69	98	19	24
+200572	Valley City State University	ND	public	162	162	161	160
+200785	Herzing University-Akron	OH	private nonprofit	12	80	11	76
+200800	University of Akron Main Campus	OH	public	8876	9071	4962	5736
+200846	University of Akron Wayne College	OH	public	123	248	111	224
+201061	Art Academy of Cincinnati	OH	private nonprofit	401	710	71	287
+201104	Ashland University	OH	private nonprofit	1777	2015	1338	1566
+201177	Aultman College of Nursing and Health Sciences	OH	private nonprofit	17	260	14	114
+201195	Baldwin Wallace University	OH	private nonprofit	2048	2770	1590	2057
+201371	Bluffton University	OH	private nonprofit	2414	713	1507	596
+201441	Bowling Green State University-Main Campus	OH	public	8536	12617	6796	10329
+201539	Canton City Schools Adult Career and Technical Education	OH	public	12	76	8	47
+201548	Capital University	OH	private nonprofit	2008	2510	1257	1917
+201645	Case Western Reserve University	OH	private nonprofit	19086	17983	6924	6614
+201654	Cedarville University	OH	private nonprofit	2179	3119	1523	1936
+201690	Central State University	OH	public	922	1814	911	1792
+201803	Choffin Career  and Technical Center	OH	public	1	7	1	7
+201821	The Christ College of Nursing and Health Sciences	OH	private nonprofit	25	316	14	187
+201885	University of Cincinnati-Main Campus	OH	public	15566	18713	13189	16049
+201964	Ohio Christian University	OH	private nonprofit	447	517	158	208
+202046	Cleveland Institute of Art	OH	private nonprofit	261	717	115	485
+202073	Cleveland Institute of Music	OH	private nonprofit	211	216	105	97
+202134	Cleveland State University	OH	public	4175	6875	3803	6286
+202170	Columbus College of Art & Design	OH	private nonprofit	254	757	143	531
+202480	University of Dayton	OH	private nonprofit	11553	10230	6941	7361
+202514	Defiance College	OH	private nonprofit	1041	293	554	113
+202523	Denison University	OH	private nonprofit	7494	7518	1197	1414
+202763	The University of Findlay	OH	private nonprofit	1286	2754	1033	2356
+202903	Gods Bible School and College	OH	private nonprofit	86	72	60	59
+202912	Good Samaritan College of Nursing and Health Science	OH	private nonprofit	17	206	9	93
+203030	Adult and Community Education-Hudson	OH	public	6	32	6	32
+203085	Heidelberg University	OH	private nonprofit	1061	818	896	716
+203128	Hiram College	OH	private nonprofit	999	671	933	638
+203368	John Carroll University	OH	private nonprofit	2397	2224	1875	1863
+203386	Hondros College of Nursing	OH	private for profit	30	337	29	284
+203517	Kent State University at Kent	OH	public	10017	14594	8497	12751
+203535	Kenyon College	OH	private nonprofit	3872	3843	959	1434
+203544	Kettering College	OH	private nonprofit	14	148	11	113
+203580	Lake Erie College	OH	private nonprofit	794	576	559	405
+203757	Lourdes University	OH	private nonprofit	223	438	153	337
+203775	Malone University	OH	private nonprofit	511	795	373	619
+203845	Marietta College	OH	private nonprofit	1185	1033	918	841
+203960	Mercy College of Ohio	OH	private nonprofit	20	216	20	200
+204024	Miami University-Oxford	OH	public	18051	21529	13382	16461
+204176	Mount Carmel College of Nursing	OH	private nonprofit	5	64	5	53
+204185	University of Mount Union	OH	private nonprofit	2081	1587	1592	1281
+204194	Mount Vernon Nazarene University	OH	private nonprofit	561	667	460	573
+204200	Mount St. Joseph University	OH	private nonprofit	1151	925	728	500
+204264	Muskingum University	OH	private nonprofit	1484	1055	1161	917
+204501	Oberlin College	OH	private nonprofit	4723	5787	1353	2236
+204617	Ohio Dominican University	OH	private nonprofit	956	986	897	933
+204635	Ohio Northern University	OH	private nonprofit	2262	2378	1782	1670
+204796	Ohio State University-Main Campus	OH	public	35783	37046	21328	22788
+204857	Ohio University-Main Campus	OH	public	11418	16068	9373	13987
+204909	Ohio Wesleyan University	OH	private nonprofit	3176	2964	1499	1916
+204936	Otterbein University	OH	private nonprofit	1441	2480	1237	2078
+205054	Professional Skills Institute	OH	private for profit	6	71	3	61
+205391	The Modern College of Design	OH	private for profit	82	183	74	169
+205957	Franciscan University of Steubenville	OH	private nonprofit	1265	1703	765	967
+206048	Tiffin University	OH	private nonprofit	3598	2348	2765	1997
+206084	University of Toledo	OH	public	4788	6276	4321	5861
+206349	Ursuline College	OH	private nonprofit	66	656	37	503
+206437	Walsh University	OH	private nonprofit	1499	1249	1025	919
+206491	Wilberforce University	OH	private nonprofit	1988	4350	1046	1521
+206507	Wilmington College	OH	private nonprofit	793	785	725	733
+206525	Wittenberg University	OH	private nonprofit	2227	2299	1529	1747
+206589	The College of Wooster	OH	private nonprofit	2968	2498	1600	1652
+206604	Wright State University-Main Campus	OH	public	3963	4892	3791	4739
+206622	Xavier University	OH	private nonprofit	6370	8238	5445	7177
+206695	Youngstown State University	OH	public	2979	4290	2514	3641
+206835	Oklahoma Wesleyan University	OK	private nonprofit	522	288	334	202
+206941	University of Central Oklahoma	OK	public	2247	3608	1684	2890
+207041	East Central University	OK	public	899	1249	518	731
+207157	Randall University	OK	private nonprofit	86	73	54	38
+207263	Northeastern State University	OK	public	780	941	775	939
+207306	Northwestern Oklahoma State University	OK	public	597	778	388	512
+207324	Oklahoma Christian University	OK	private nonprofit	544	632	536	609
+207388	Oklahoma State University-Main Campus	OK	public	10828	14082	8177	10516
+207403	Oklahoma Baptist University	OK	private nonprofit	1407	2134	677	1090
+207458	Oklahoma City University	OK	private nonprofit	801	1323	581	1055
+207500	University of Oklahoma-Norman Campus	OK	public	10811	14082	8017	11052
+207582	Oral Roberts University	OK	private nonprofit	2217	2805	2186	2781
+207722	University of Science and Arts of Oklahoma	OK	public	268	650	149	448
+207847	Southeastern Oklahoma State University	OK	public	624	691	446	559
+207971	University of Tulsa	OK	private nonprofit	2224	2864	1562	1577
+208479	Concorde Career College-Portland	OR	private for profit	14	116	14	112
+208512	Sumner College	OR	private for profit	5	13	5	11
+208646	Eastern Oregon University	OR	public	602	971	588	958
+208725	New Hope Christian College-Eugene	OR	private nonprofit	23	27	19	21
+208822	George Fox University	OR	private nonprofit	1703	2504	1607	2327
+209056	Lewis & Clark College	OR	private nonprofit	2276	4033	1649	3301
+209065	Linfield University	OR	private nonprofit	1083	1544	898	1339
+209409	Bushnell University	OR	private nonprofit	378	492	244	342
+209506	Oregon Institute of Technology	OR	public	2054	3030	1949	2882
+209542	Oregon State University	OR	public	14009	16237	10557	12835
+209551	University of Oregon	OR	public	16602	23350	14336	20951
+209603	Pacific Northwest College of Art	OR	private nonprofit	87	398	53	310
+209612	Pacific University	OR	private nonprofit	1319	1603	1169	1451
+209807	Portland State University	OR	public	3296	5591	2958	5115
+209825	University of Portland	OR	private nonprofit	2751	5529	2407	4975
+209922	Reed College	OR	private nonprofit	4099	4597	729	1303
+210146	Southern Oregon University	OR	public	780	1264	688	1133
+210304	Warner Pacific University	OR	private nonprofit	168	277	112	205
+210331	Corban University	OR	private nonprofit	233	324	221	302
+210401	Willamette University	OR	private nonprofit	1563	2235	1130	1799
+210429	Western Oregon University	OR	public	1009	2034	985	2003
+210492	Bryn Athyn College of the New Church	PA	private nonprofit	250	347	205	290
+210571	Albright College	PA	private nonprofit	2507	3239	1748	2638
+210669	Allegheny College	PA	private nonprofit	3109	2626	1484	1650
+210739	DeSales University	PA	private nonprofit	1429	2540	1063	2001
+210775	Alvernia University	PA	private nonprofit	2813	2879	1444	1869
+211088	Arcadia University	PA	private nonprofit	3422	6587	2519	5513
+211291	Bucknell University	PA	private nonprofit	5691	5684	1460	1830
+211431	Carlow University	PA	private nonprofit	267	997	224	875
+211440	Carnegie Mellon University	PA	private nonprofit	20143	12734	1973	1870
+211468	Cedar Crest College	PA	private nonprofit	52	1310	33	1112
+211477	Central Penn College	PA	private for profit	345	863	75	148
+211556	Chatham University	PA	private nonprofit	1248	2197	634	1501
+211583	Chestnut Hill College	PA	private nonprofit	1207	1757	869	1338
+211635	Citizens School of Nursing	PA	private nonprofit	3	15	3	12
+211802	DLP Conemaugh Memorial Medical Center	PA	private for profit	62	439	28	124
+211893	Curtis Institute of Music	PA	private nonprofit	318	227	12	12
+211981	Delaware Valley University	PA	private nonprofit	1020	1323	938	1246
+212009	Dickinson College	PA	private nonprofit	3036	4218	1143	1910
+212054	Drexel University	PA	private nonprofit	17829	18920	13950	15232
+212106	Duquesne University	PA	private nonprofit	4937	7943	4066	6699
+212115	East Stroudsburg University of Pennsylvania	PA	public	3414	4539	3125	4196
+212133	Eastern University	PA	private nonprofit	1462	1548	1323	1415
+212197	Elizabethtown College	PA	private nonprofit	1456	2168	1076	1746
+212577	Franklin and Marshall College	PA	private nonprofit	4983	4893	1262	1519
+212601	Gannon University	PA	private nonprofit	3280	3267	2329	2526
+212674	Gettysburg College	PA	private nonprofit	4538	3828	1527	1727
+212805	Grove City College	PA	private nonprofit	1121	974	816	699
+212832	Gwynedd Mercy University	PA	private nonprofit	376	1008	335	906
+212911	Haverford College	PA	private nonprofit	3631	3705	401	506
+212984	Holy Family University	PA	private nonprofit	1333	2114	841	1609
+213011	Immaculata University	PA	private nonprofit	813	1758	657	1548
+213020	Indiana University of Pennsylvania-Main Campus	PA	public	2861	5377	2543	4935
+213163	UPMC Jameson School of Nursing	PA	private nonprofit	28	190	28	189
+213233	Johnson College	PA	private nonprofit	361	74	359	67
+213251	Juniata College	PA	private nonprofit	1268	1511	959	1234
+213303	Keystone College	PA	private nonprofit	1097	873	905	768
+213321	King's College	PA	private nonprofit	1648	1587	1526	1486
+213349	Kutztown University of Pennsylvania	PA	public	3308	4228	2944	3895
+213358	La Roche University	PA	private nonprofit	940	1036	680	817
+213367	La Salle University	PA	private nonprofit	1669	3080	1614	2972
+213385	Lafayette College	PA	private nonprofit	5322	4871	1566	1640
+213400	Lancaster Bible College	PA	private nonprofit	812	920	415	553
+213507	Lebanon Valley College	PA	private nonprofit	1162	1517	959	1294
+213543	Lehigh University	PA	private nonprofit	10556	9834	2551	2736
+213598	Lincoln University	PA	public	1644	3585	1021	2428
+213622	UPMC St. Margaret School of Nursing	PA	private nonprofit	11	93	10	74
+213668	Lycoming College	PA	private nonprofit	1535	1356	1104	1036
+213774	Manor College	PA	private nonprofit	358	788	333	754
+213826	Marywood University	PA	private nonprofit	1694	2528	837	1720
+213914	Vet Tech Institute	PA	private for profit	2	96	2	74
+213987	Mercyhurst University	PA	private nonprofit	1620	1947	1255	1635
+213996	Messiah University	PA	private nonprofit	1038	1420	799	1142
+214023	ASPIRA City College	PA	private nonprofit	4	2	2	1
+214041	Millersville University of Pennsylvania	PA	public	3476	4186	2941	3663
+214069	Misericordia University	PA	private nonprofit	1546	2186	1127	1520
+214157	Moravian University	PA	private nonprofit	2791	3378	1284	2055
+214166	Mount Aloysius College	PA	private nonprofit	576	994	405	886
+214175	Muhlenberg College	PA	private nonprofit	2233	2730	1519	2054
+214272	Neumann University	PA	private nonprofit	1521	2694	1160	2266
+214476	Heritage Valley Health System School of Nursing	PA	private nonprofit	6	33	5	27
+214528	Orleans Technical College	PA	private nonprofit	88	34	64	33
+214591	Pennsylvania State University-Penn State Erie-Behrend College	PA	public	3222	3100	3116	3004
+214625	Pennsylvania State University-Penn State New Kensington	PA	public	255	335	248	314
+214634	Pennsylvania State University-Penn State Shenango	PA	public	86	118	81	107
+214643	Pennsylvania State University-Penn State Wilkes-Barre	PA	public	362	265	352	256
+214652	Pennsylvania State University-Penn State Scranton	PA	public	958	1179	944	1161
+214670	Pennsylvania State University-Penn State Lehigh Valley	PA	public	888	926	862	904
+214689	Pennsylvania State University-Penn State Altoona	PA	public	3575	4812	3512	4711
+214698	Pennsylvania State University-Penn State Beaver	PA	public	908	775	884	726
+214704	Pennsylvania State University-Penn State Berks	PA	public	2850	3141	2823	3091
+214713	Pennsylvania State University-Penn State Harrisburg	PA	public	4890	4357	4772	4252
+214731	Pennsylvania State University-Penn State Brandywine	PA	public	1258	1142	1240	1114
+214740	Pennsylvania State University-Penn State DuBois	PA	public	236	208	231	200
+214759	Pennsylvania State University-Penn State Fayette- Eberly	PA	public	271	447	257	428
+214768	Pennsylvania State University-Penn State Hazleton	PA	public	252	324	245	310
+214777	Pennsylvania State University-Main Campus	PA	public	40752	47118	23582	29600
+214786	Pennsylvania State University-Penn State Greater Allegheny	PA	public	294	236	284	227
+214795	Pennsylvania State University-Penn State Mont Alto	PA	public	222	385	218	378
+214801	Pennsylvania State University-Penn State Abington	PA	public	3161	3400	3060	3290
+214810	Pennsylvania State University-Penn State Schuylkill	PA	public	249	606	239	587
+214829	Pennsylvania State University-Penn State York	PA	public	924	980	903	952
+214892	Penn Commercial Business/Technical School	PA	private for profit	115	82	62	48
+215053	Pennsylvania College of Art and Design	PA	private nonprofit	106	291	104	290
+215062	University of Pennsylvania	PA	private nonprofit	30339	34887	1634	1889
+215114	Cairn University-Langhorne	PA	private nonprofit	285	290	241	266
+215266	University of Pittsburgh-Bradford	PA	public	1794	2281	1615	1993
+215275	University of Pittsburgh-Greensburg	PA	public	975	1300	927	1239
+215284	University of Pittsburgh-Johnstown	PA	public	1143	1279	1086	1211
+215293	University of Pittsburgh-Pittsburgh Campus	PA	public	26607	34291	14766	20606
+215309	University of Pittsburgh-Titusville	PA	public	7	62	2	22
+215442	Point Park University	PA	private nonprofit	1472	3792	1417	3684
+215594	Reading Hospital School of Health Sciences	PA	private nonprofit	9	97	5	26
+215637	Walnut Hill College	PA	private for profit	93	142	50	58
+215655	Robert Morris University	PA	private nonprofit	3240	3618	2903	3258
+215682	Rosedale Technical College	PA	private nonprofit	268	28	199	23
+215691	Rosemont College	PA	private nonprofit	452	893	345	682
+215743	Saint Francis University	PA	private nonprofit	1102	1317	866	1063
+215770	Saint Joseph's University - Philadelphia	PA	private nonprofit	4190	6441	3797	5646
+215798	Saint Vincent College	PA	private nonprofit	1803	810	1048	565
+215929	University of Scranton	PA	private nonprofit	3786	5873	3173	4677
+215947	Seton Hill University	PA	private nonprofit	1237	1674	937	1378
+215974	UPMC Shadyside School of Nursing	PA	private nonprofit	79	553	64	430
+215992	Laurel Technical Institute	PA	private for profit	26	76	22	65
+216010	Shippensburg University of Pennsylvania	PA	public	3398	3826	2919	3330
+216038	Slippery Rock University of Pennsylvania	PA	public	2571	3893	1849	2771
+216083	South Hills School of Business & Technology	PA	private for profit	25	85	25	82
+216278	Susquehanna University	PA	private nonprofit	2355	3070	1903	2558
+216287	Swarthmore College	PA	private nonprofit	5746	7311	465	510
+216296	Thaddeus Stevens College of Technology	PA	public	1293	151	921	109
+216339	Temple University	PA	public	16283	23394	12908	18984
+216357	Thiel College	PA	private nonprofit	2131	771	1432	644
+216366	Thomas Jefferson University	PA	private nonprofit	1904	5178	1546	4189
+216524	Ursinus College	PA	private nonprofit	1619	1685	1471	1561
+216542	University of Valley Forge	PA	private nonprofit	287	329	185	192
+216597	Villanova University	PA	private nonprofit	10207	13046	2823	3450
+216667	Washington & Jefferson College	PA	private nonprofit	1800	2147	1371	1812
+216694	Waynesburg University	PA	private nonprofit	857	703	760	641
+216764	West Chester University of Pennsylvania	PA	public	6555	10638	4917	8562
+216773	Western Pennsylvania Hospital School of Nursing	PA	private nonprofit	1	24	1	24
+216807	Westminster College	PA	private nonprofit	1146	1189	1047	1113
+216852	Widener University	PA	private nonprofit	4010	5339	2619	4012
+216931	Wilkes University	PA	private nonprofit	3776	3873	3409	3525
+217013	Wilson College	PA	private nonprofit	245	680	220	632
+217059	York College of Pennsylvania	PA	private nonprofit	2951	4668	2020	3614
+217156	Brown University	RI	private nonprofit	18960	29917	1326	1309
+217165	Bryant University	RI	private nonprofit	6200	3623	3675	2755
+217235	Johnson & Wales University-Providence	RI	private nonprofit	2846	4974	2432	4484
+217305	New England Institute of Technology	RI	private nonprofit	1430	1317	1097	736
+217402	Providence College	RI	private nonprofit	5188	7332	2771	3601
+217420	Rhode Island College	RI	public	1780	3629	1606	3361
+217484	University of Rhode Island	RI	public	9498	16968	6672	12776
+217493	Rhode Island School of Design	RI	private nonprofit	1406	5279	287	962
+217518	Roger Williams University	RI	private nonprofit	3458	4537	2985	4038
+217536	Salve Regina University	RI	private nonprofit	1662	4538	1075	3151
+217624	Allen University	SC	private nonprofit	1284	2245	874	1686
+217633	Anderson University	SC	private nonprofit	1627	2921	913	1575
+217688	Charleston Southern University	SC	private nonprofit	1564	3096	1505	2990
+217721	Benedict College	SC	private nonprofit	1897	3201	1818	3061
+217776	Southern Wesleyan University	SC	private nonprofit	168	259	166	259
+217819	College of Charleston	SC	public	8897	22783	4779	14237
+217864	Citadel Military College of South Carolina	SC	public	2544	699	654	85
+217873	Claflin University	SC	private nonprofit	2637	5490	1756	3521
+217882	Clemson University	SC	public	23737	36761	8572	14573
+217907	Coker University	SC	private nonprofit	428	543	398	521
+217925	Columbia International University	SC	private nonprofit	218	198	206	187
+217934	Columbia College	SC	private nonprofit	637	1902	597	1794
+217961	Converse University	SC	private nonprofit	836	2124	489	1520
+217998	Erskine College	SC	private nonprofit	1087	775	718	469
+218061	Francis Marion University	SC	public	1141	2474	987	2136
+218070	Furman University	SC	private nonprofit	4826	5984	1789	2852
+218229	Lander University	SC	public	1261	3304	1052	2660
+218238	Limestone University	SC	private nonprofit	1454	1555	1421	1505
+218414	Newberry College	SC	private nonprofit	1834	2733	1638	2500
+218441	North Greenville University	SC	private nonprofit	1205	1426	844	910
+218539	Presbyterian College	SC	private nonprofit	1416	1874	925	1328
+218645	University of South Carolina Aiken	SC	public	1010	1980	786	1562
+218654	University of South Carolina Beaufort	SC	public	840	2055	590	1509
+218663	University of South Carolina-Columbia	SC	public	20662	32041	11377	20324
+218672	University of South Carolina-Lancaster	SC	public	285	343	246	278
+218681	University of South Carolina-Salkehatchie	SC	public	288	391	222	294
+218690	University of South Carolina-Sumter	SC	public	301	416	239	292
+218706	University of South Carolina-Union	SC	public	161	199	113	111
+218724	Coastal Carolina University	SC	public	8405	12492	5995	9757
+218733	South Carolina State University	SC	public	3911	7106	3288	5814
+218742	University of South Carolina-Upstate	SC	public	1459	3223	948	2201
+218821	Spartanburg Methodist College	SC	private nonprofit	822	1390	642	1087
+218964	Winthrop University	SC	public	2496	5056	1903	4082
+218973	Wofford College	SC	private nonprofit	2027	2432	969	1347
+219000	Augustana University	SD	private nonprofit	1476	1531	923	1112
+219046	Black Hills State University	SD	public	540	1150	523	1105
+219082	Dakota State University	SD	public	1620	767	1426	678
+219091	Dakota Wesleyan University	SD	private nonprofit	706	499	531	350
+219198	Mount Marty University	SD	private nonprofit	1063	687	461	284
+219240	Kairos University	SD	private nonprofit	24	15	19	14
+219259	Northern State University	SD	public	446	640	398	612
+219347	South Dakota School of Mines and Technology	SD	public	1147	418	925	325
+219356	South Dakota State University	SD	public	3598	3689	3526	3640
+219383	University of Sioux Falls	SD	private nonprofit	826	1435	647	1230
+219471	University of South Dakota	SD	public	2424	3541	2383	3509
+219602	Austin Peay State University	TN	public	2358	3907	2255	3785
+219639	Baptist Health Sciences University	TN	private nonprofit	37	330	31	270
+219709	Belmont University	TN	private nonprofit	2829	6336	2677	6055
+219718	Bethel University	TN	private nonprofit	686	796	430	462
+219806	Carson-Newman University	TN	private nonprofit	1017	1443	913	1312
+219833	Christian Brothers University	TN	private nonprofit	627	863	548	742
+219903	Concorde Career College-Memphis	TN	private for profit	53	676	48	645
+219949	Cumberland University	TN	private nonprofit	1065	1430	734	946
+219976	Lipscomb University	TN	private nonprofit	1637	2624	1055	1831
+220075	East Tennessee State University	TN	public	3394	6652	2902	5756
+220181	Fisk University	TN	private nonprofit	4030	7371	1211	3056
+220215	Freed-Hardeman University	TN	private nonprofit	484	818	293	484
+220464	John A Gupton College	TN	private nonprofit	5	29	5	29
+220473	Johnson University	TN	private nonprofit	332	462	214	303
+220516	King University	TN	private nonprofit	287	437	285	437
+220604	Le Moyne-Owen College	TN	private nonprofit	109	150	108	149
+220613	Lee University	TN	private nonprofit	800	1588	575	1109
+220631	Lincoln Memorial University	TN	private nonprofit	1148	2437	674	1571
+220701	The University of Tennessee Southern	TN	public	248	512	218	441
+220710	Maryville College	TN	private nonprofit	1562	1731	861	1147
+220862	University of Memphis	TN	public	5546	9537	3966	6898
+220978	Middle Tennessee State University	TN	public	6579	8410	4569	5787
+221351	Rhodes College	TN	private nonprofit	2797	3459	1255	1879
+221519	The University of the South	TN	private nonprofit	2212	2439	1151	1489
+221661	Southern Adventist University	TN	private nonprofit	1205	1509	832	1069
+221731	Tennessee Wesleyan University	TN	private nonprofit	295	606	196	425
+221740	The University of Tennessee-Chattanooga	TN	public	3789	6705	3120	5390
+221759	The University of Tennessee-Knoxville	TN	public	23936	35827	10765	14098
+221768	The University of Tennessee-Martin	TN	public	2028	4037	1751	3602
+221838	Tennessee State University	TN	public	3045	6590	1997	4763
+221847	Tennessee Technological University	TN	public	5689	5849	4334	4450
+221892	Trevecca Nazarene University	TN	private nonprofit	860	1588	568	1132
+221953	Tusculum University	TN	private nonprofit	1080	580	764	434
+221971	Union University	TN	private nonprofit	709	1261	422	768
+221999	Vanderbilt University	TN	private nonprofit	20851	24553	1238	1424
+222178	Abilene Christian University	TX	private nonprofit	4593	6731	2670	4812
+222831	Angelo State University	TX	public	2754	3661	2236	3089
+222983	Austin College	TX	private nonprofit	2488	2494	1049	1312
+223083	Baptist Health System School of Health Professions	TX	private for profit	1	8	1	8
+223232	Baylor University	TX	private nonprofit	17823	29114	10124	13950
+223472	Vet Tech Institute of Houston	TX	private for profit	4	59	2	49
+224004	Concordia University Texas	TX	private nonprofit	943	1458	846	1345
+224147	Texas A & M University-Corpus Christi	TX	public	4603	7446	4061	6612
+224226	Dallas Baptist University	TX	private nonprofit	2354	3809	2042	3433
+224244	Dallas Christian College	TX	private nonprofit	367	298	81	64
+224323	University of Dallas	TX	private nonprofit	1607	2057	830	1128
+224527	East Texas Baptist University	TX	private nonprofit	838	921	501	515
+224545	Texas A&M University-Texarkana	TX	public	1476	1955	942	1238
+224554	East Texas A&M University	TX	public	4018	6607	3657	6144
+225201	Hallmark University	TX	private nonprofit	170	54	84	31
+225247	Hardin-Simmons University	TX	private nonprofit	1288	2191	1129	2002
+225399	Houston Christian University	TX	private nonprofit	3119	5262	2538	4551
+225414	University of Houston-Clear Lake	TX	public	946	1406	845	1284
+225432	University of Houston-Downtown	TX	public	2629	3922	2311	3582
+225502	University of Houston-Victoria	TX	public	764	1116	737	1066
+225511	University of Houston	TX	public	13836	17880	9914	13532
+225548	Howard Payne University	TX	private nonprofit	563	626	377	424
+225575	Huston-Tillotson University	TX	private nonprofit	1509	1681	608	639
+225627	University of the Incarnate Word	TX	private nonprofit	4311	7005	4208	6897
+225991	KD Conservatory College of Film and Dramatic Arts	TX	private for profit	32	12	21	9
+226091	Lamar University	TX	public	3497	5493	2920	4848
+226152	Texas A & M International University	TX	public	3449	5050	1463	2308
+226231	LeTourneau University	TX	private nonprofit	1923	1702	766	616
+226383	Lubbock Christian University	TX	private nonprofit	589	1080	446	774
+226471	University of Mary Hardin-Baylor	TX	private nonprofit	4285	8719	4064	8388
+226587	McMurry University	TX	private nonprofit	2278	2535	1249	1496
+226833	Midwestern State University	TX	public	3105	4698	2884	4413
+227216	University of North Texas	TX	public	17360	21117	11966	15827
+227368	The University of Texas Rio Grande Valley	TX	public	8124	10253	7439	9871
+227429	Paul Quinn College	TX	private nonprofit	1146	1942	438	806
+227526	Prairie View A & M University	TX	public	4471	8465	3369	6890
+227757	Rice University	TX	private nonprofit	17033	15436	1330	1267
+227845	Saint Edward's University	TX	private nonprofit	2160	3664	1695	3048
+227863	University of St Thomas	TX	private nonprofit	1113	1764	1001	1587
+227881	Sam Houston State University	TX	public	5966	11213	5257	10249
+228042	Schreiner University	TX	private nonprofit	1048	1379	921	1222
+228149	St. Mary's University	TX	private nonprofit	1754	2970	1710	2908
+228246	Southern Methodist University	TX	private nonprofit	7131	8114	4384	5273
+228325	Nelson University	TX	private nonprofit	396	260	344	240
+228343	Southwestern University	TX	private nonprofit	2722	3583	1087	1631
+228431	Stephen F Austin State University	TX	public	5114	8482	4758	8021
+228459	Texas State University	TX	public	12850	21152	11133	19241
+228468	Southwestern Adventist University	TX	private nonprofit	258	500	256	338
+228501	Sul Ross State University	TX	public	623	536	617	527
+228529	Tarleton State University	TX	public	5039	8666	4339	7934
+228705	Texas A&M University-Kingsville	TX	public	4065	4781	3579	4464
+228723	Texas A&M University-College Station	TX	public	27258	27411	15582	15815
+228769	The University of Texas at Arlington	TX	public	10879	13744	8551	11124
+228778	The University of Texas at Austin	TX	public	35912	36750	8101	11264
+228787	The University of Texas at Dallas	TX	public	16064	15725	10064	10640
+228796	The University of Texas at El Paso	TX	public	5631	6365	5626	6360
+228802	The University of Texas at Tyler	TX	public	1969	3634	1823	3445
+228875	Texas Christian University	TX	private nonprofit	8910	13397	3660	6265
+228981	Texas Lutheran University	TX	private nonprofit	1088	1210	1031	1169
+229018	The University of Texas Permian Basin	TX	public	709	856	659	826
+229027	The University of Texas at San Antonio	TX	public	11053	14369	9330	12733
+229063	Texas Southern University	TX	public	3143	6248	3021	6080
+229115	Texas Tech University	TX	public	15756	18600	11319	13639
+229160	Texas Wesleyan University	TX	private nonprofit	2151	2885	1446	2037
+229179	Texas Woman's University	TX	public	613	7639	580	7351
+229267	Trinity University	TX	private nonprofit	5481	7023	1359	1882
+229780	Wayland Baptist University	TX	private nonprofit	993	932	589	494
+229814	West Texas A & M University	TX	public	1406	2254	1388	2223
+230038	Brigham Young University	UT	private nonprofit	5470	6228	3324	4605
+230047	Brigham Young University-Hawaii	HI	private nonprofit	299	721	203	276
+230603	Southern Utah University	UT	public	8584	10445	6880	8694
+230728	Utah State University	UT	public	9989	10882	9256	10043
+230764	University of Utah	UT	public	13715	13092	11633	11418
+230807	Westminster University	UT	private nonprofit	1166	1798	723	1250
+230816	Bennington College	VT	private nonprofit	1125	1854	271	1051
+230852	Champlain College	VT	private nonprofit	1561	2243	1288	1863
+230959	Middlebury College	VT	private nonprofit	5539	6985	677	670
+230995	Norwich University	VT	private nonprofit	3247	2066	2374	1581
+231059	Saint Michael's College	VT	private nonprofit	1281	1502	1018	1335
+231095	Sterling College	VT	private nonprofit	31	38	19	27
+231165	Vermont State University	VT	public	1762	1760	1476	1402
+231174	University of Vermont	VT	public	9662	17476	5951	11771
+231411	Advanced Technology Institute	VA	private for profit	425	53	229	26
+231420	Averett University	VA	private nonprofit	1437	1132	888	566
+231554	Bluefield University	VA	private nonprofit	621	621	395	311
+231581	Bridgewater College	VA	private nonprofit	1814	2091	1640	1942
+231624	William & Mary	VA	public	6742	11047	2519	3544
+231651	Regent University	VA	private nonprofit	3010	5404	1217	1990
+231712	Christopher Newport University	VA	public	3223	4118	2729	3587
+232025	Emory & Henry University	VA	private nonprofit	1043	1526	840	1309
+232043	Eastern Mennonite University	VA	private nonprofit	589	875	589	875
+232089	Ferrum College	VA	private nonprofit	929	840	833	742
+232186	George Mason University	VA	public	11803	13417	10027	12038
+232265	Hampton University	VA	private nonprofit	5050	12808	3039	8081
+232423	James Madison University	VA	public	15832	22589	10663	16813
+232557	Liberty University	VA	private nonprofit	11223	13683	11095	13558
+232566	Longwood University	VA	public	1782	3609	1585	3279
+232609	University of Lynchburg	VA	private nonprofit	3386	3554	1211	1773
+232681	University of Mary Washington	VA	public	1822	3302	1376	2712
+232706	Marymount University	VA	private nonprofit	1657	2668	1527	2503
+232937	Norfolk State University	VA	public	3596	7651	3052	6819
+232982	Old Dominion University	VA	public	6593	8489	5862	7767
+233277	Radford University	VA	public	4503	6449	3929	5877
+233295	Randolph-Macon College	VA	private nonprofit	1532	1710	1307	1501
+233301	Randolph College	VA	private nonprofit	944	1464	884	1375
+233338	Richard Bland College	VA	public	551	786	459	708
+233374	University of Richmond	VA	private nonprofit	6749	9397	1613	1969
+233408	Riverside College of Health Careers	VA	private nonprofit	7	55	1	7
+233426	Roanoke College	VA	private nonprofit	2704	3071	2233	2563
+233541	Shenandoah University	VA	private nonprofit	1608	2592	1334	1898
+233611	Southern Virginia University	VA	private nonprofit	802	637	784	606
+233897	University of Virginia's College at Wise	VA	public	2308	4273	763	1115
+233921	Virginia Polytechnic Institute and State University	VA	public	30054	22242	15531	13105
+234030	Virginia Commonwealth University	VA	public	7699	13232	7029	12357
+234076	University of Virginia-Main Campus	VA	public	27252	31685	4382	5527
+234085	Virginia Military Institute	VA	public	1590	476	1153	319
+234155	Virginia State University	VA	public	4033	7733	3453	6974
+234164	Virginia Union University	VA	private nonprofit	1168	1665	1139	1638
+234173	Virginia Wesleyan University	VA	private nonprofit	1576	2232	1052	1723
+234207	Washington and Lee University	VA	private nonprofit	4222	3990	525	622
+234827	Central Washington University	WA	public	3824	5021	3413	4598
+235024	Cornish College of the Arts	WA	private nonprofit	331	862	187	553
+235097	Eastern Washington University	WA	public	2558	4020	2305	3664
+235167	The Evergreen State College	WA	public	442	840	425	812
+235316	Gonzaga University	WA	private nonprofit	3848	4847	3163	3946
+236133	Northwest University	WA	private nonprofit	230	395	172	348
+236230	Pacific Lutheran University	WA	private nonprofit	1978	2885	1460	2330
+236328	University of Puget Sound	WA	private nonprofit	2370	2869	1555	2230
+236452	Saint Martin's University	WA	private nonprofit	859	1237	762	1119
+236577	Seattle Pacific University	WA	private nonprofit	1024	1861	808	1598
+236595	Seattle University	WA	private nonprofit	3124	5330	2473	4027
+236939	Washington State University	WA	public	10286	15176	8872	13188
+236948	University of Washington-Seattle Campus	WA	public	31651	37515	11110	15966
+237011	Western Washington University	WA	public	5635	8423	5222	7888
+237057	Whitman College	WA	private nonprofit	3271	3957	1017	1735
+237066	Whitworth University	WA	private nonprofit	1745	2452	1561	2207
+237136	Appalachian Bible College	WV	private nonprofit	51	48	37	40
+237181	Bethany College	WV	private nonprofit	427	466	248	389
+237215	Bluefield State University	WV	public	331	356	320	348
+237312	University of Charleston	WV	private nonprofit	800	1021	419	669
+237330	Concord University	WV	public	1217	1365	1085	1305
+237358	Davis & Elkins College	WV	private nonprofit	265	440	244	421
+237367	Fairmont State University	WV	public	775	1180	760	1168
+237525	Marshall University	WV	public	2826	3990	2699	3826
+237561	Monongalia County Technical Education Center	WV	public	29	31	19	16
+237792	Shepherd University	WV	public	733	913	705	888
+237899	West Virginia State University	WV	public	2230	3933	2054	3860
+237932	West Liberty University	WV	public	533	823	515	804
+237950	West Virginia University Institute of Technology	WV	public	904	549	296	237
+237969	West Virginia Wesleyan College	WV	private nonprofit	640	749	593	703
+238032	West Virginia University	WV	public	8626	10103	7469	9200
+238078	Wheeling University	WV	private nonprofit	1500	1252	990	745
+238324	Bellin College	WI	private nonprofit	4	67	4	65
+238333	Beloit College	WI	private nonprofit	2192	1658	1312	1114
+238458	Carroll University	WI	private nonprofit	2407	3676	1527	2548
+238476	Carthage College	WI	private nonprofit	3156	4572	2723	4005
+238616	Concordia University-Wisconsin	WI	private nonprofit	2003	1941	1510	1574
+238661	Edgewood College	WI	private nonprofit	792	1322	551	1034
+238980	Lakeland University	WI	private nonprofit	618	636	540	545
+239017	Lawrence University	WI	private nonprofit	1675	1594	984	1107
+239071	Maranatha Baptist University	WI	private nonprofit	130	144	91	106
+239080	Marian University	WI	private nonprofit	675	941	458	754
+239105	Marquette University	WI	private nonprofit	8211	10490	6450	8762
+239309	Milwaukee Institute of Art & Design	WI	private nonprofit	173	588	103	343
+239318	Milwaukee School of Engineering	WI	private nonprofit	4085	2202	2401	1304
+239512	Northland College	WI	private nonprofit	438	509	319	391
+239628	Ripon College	WI	private nonprofit	1126	848	868	708
+239716	Saint Norbert College	WI	private nonprofit	1478	1684	1214	1507
+240107	Viterbo University	WI	private nonprofit	666	1067	425	830
+240189	University of Wisconsin-Whitewater	WI	public	4874	5312	4156	4575
+240268	University of Wisconsin-Eau Claire	WI	public	3461	5361	2764	4501
+240277	University of Wisconsin-Green Bay	WI	public	2326	3571	1988	3237
+240329	University of Wisconsin-La Crosse	WI	public	3005	4128	2122	3264
+240338	Wisconsin Lutheran College	WI	private nonprofit	941	634	706	525
+240365	University of Wisconsin-Oshkosh	WI	public	3131	4527	2644	3981
+240374	University of Wisconsin-Parkside	WI	public	1168	1477	834	1160
+240392	Herzing University-Madison	WI	private nonprofit	48	548	45	517
+240417	University of Wisconsin-Stout	WI	public	2972	2575	2575	2288
+240426	University of Wisconsin-Superior	WI	public	595	922	546	865
+240444	University of Wisconsin-Madison	WI	public	32837	33037	13832	15941
+240453	University of Wisconsin-Milwaukee	WI	public	6902	9157	6160	8402
+240462	University of Wisconsin-Platteville	WI	public	2817	2116	2553	1856
+240471	University of Wisconsin-River Falls	WI	public	2327	3192	1789	2721
+240480	University of Wisconsin-Stevens Point	WI	public	3492	5096	3152	4733
+240727	University of Wyoming	WY	public	2920	3173	2819	3085
+241191	Universidad Adventista de las Antillas	PR	private nonprofit	93	139	93	139
+241225	Universidad Central de Bayamon	PR	private nonprofit	60	78	39	52
+241331	Albizu University-San Juan	PR	private nonprofit	32	203	32	203
+241395	Pontifical Catholic University of Puerto Rico-Arecibo	PR	private nonprofit	62	126	60	116
+241410	Pontifical Catholic University of Puerto Rico-Ponce	PR	private nonprofit	944	1861	925	1827
+241720	Colegio Universitario de San Juan	PR	public	28	37	24	25
+241766	Puerto Rico Conservatory of Music	PR	public	65	32	52	24
+241836	EDP University of Puerto Rico Inc-San Sebastian	PR	private nonprofit	61	127	58	122
+241951	Escuela de Artes Plasticas y Diseno de Puerto Rico	PR	public	9	53	9	53
+242042	Instituto Tecnologico de Puerto Rico-Recinto de Manati	PR	public	120	46	110	45
+242556	Instituto Tecnologico de Puerto Rico-Recinto de Guayama	PR	public	78	60	61	48
+242583	Instituto Tecnologico de Puerto Rico-Recinto de San Juan	PR	public	43	25	27	16
+242617	Inter American University of Puerto Rico-San German	PR	private nonprofit	520	697	281	316
+242626	Inter American University of Puerto Rico-Aguadilla	PR	private nonprofit	477	838	212	396
+242635	Inter American University of Puerto Rico-Arecibo	PR	private nonprofit	304	539	147	243
+242644	Inter American University of Puerto Rico-Barranquitas	PR	private nonprofit	171	266	162	255
+242653	Inter American University of Puerto Rico-Metro	PR	private nonprofit	573	1038	464	841
+242662	Inter American University of Puerto Rico-Ponce	PR	private nonprofit	393	694	159	262
+242680	Inter American University of Puerto Rico-Fajardo	PR	private nonprofit	102	131	92	108
+242699	Inter American University of Puerto Rico-Guayama	PR	private nonprofit	172	357	87	169
+242705	Inter American University of Puerto Rico-Bayamon	PR	private nonprofit	923	975	463	354
+242954	Modern Hairstyling Institute-Arecibo	PR	private for profit	30	70	19	55
+243106	University of Puerto Rico-Aguadilla	PR	public	291	406	240	327
+243115	University of Puerto Rico-Arecibo	PR	public	577	814	344	480
+243133	University of Puerto Rico-Bayamon	PR	public	1325	1262	468	446
+243142	University of Puerto Rico-Carolina	PR	public	629	1135	354	608
+243151	University of Puerto Rico at Cayey	PR	public	401	745	217	399
+243179	University of Puerto Rico-Humacao	PR	public	438	854	241	484
+243188	University of Puerto Rico-Utuado	PR	public	148	168	99	106
+243197	University of Puerto Rico-Mayaguez	PR	public	2234	2109	1366	1084
+243212	University of Puerto Rico at Ponce	PR	public	608	776	318	401
+243221	University of Puerto Rico-Rio Piedras	PR	public	1841	2849	1021	1556
+243443	Universidad del Sagrado Corazon	PR	private nonprofit	929	2077	560	1200
+243568	Universidad Central Del Caribe	PR	private nonprofit	5	5	4	2
+243586	Pontifical Catholic University of Puerto Rico-Mayaguez	PR	private nonprofit	213	387	210	385
+243638	College of Micronesia-FSM	FM	public	552	770	472	679
+243665	University of the Virgin Islands	VI	public	314	663	311	656
+243744	Stanford University	CA	private nonprofit	29602	27724	1015	1052
+243780	Purdue University-Main Campus	IN	public	48473	30272	22551	16721
+243832	EDP University of Puerto Rico Inc-San Juan	PR	private nonprofit	95	261	56	160
+244233	City College-Hollywood	FL	private for profit	3	34	3	34
+244437	Georgia State University-Perimeter College	GA	public	4902	8171	4450	7417
+245652	St. John's College	NM	private nonprofit	174	156	89	97
+245953	Mid-America Christian University	OK	private nonprofit	151	225	143	202
+246071	Career Technology Center of Lackawanna County	PA	public	1	6	1	6
+247649	Landmark College	VT	private nonprofit	274	173	149	72
+248934	ECPI University	VA	private for profit	1848	3412	1498	2419
+250027	Laurel Business Institute	PA	private for profit	64	273	58	201
+260363	Greene County Career and Technology Center	PA	public	1	5	1	5
+262129	New College of Florida	FL	public	634	989	452	736
+363934	University of Advancing Technology	AZ	private for profit	257	81	255	77
+365213	Autry Technology Center	OK	public	217	220	178	132
+365383	Wilkes-Barre Area Career and Technical Center Practical Nursing	PA	public	7	46	6	36
+365763	Morris County Vocational School District	NJ	public	5	20	5	20
+366261	Commonwealth Institute of Funeral Service	TX	private nonprofit	20	59	18	50
+366711	California State University-San Marcos	CA	public	7595	12126	7198	11557
+367972	Capital Area Career Center	IL	public	5	31	3	31
+368452	Nossi College of Art and Design	TN	private for profit	162	136	74	64
+369455	Worsham College of Mortuary Science	IL	private for profit	5	20	5	18
+369668	Central Pennsylvania Institute of Science and Technology	PA	public	55	129	52	125
+373711	Upper Cape Cod Regional Technical School	MA	public	2	19	2	13
+375966	Eastern Center for Arts and Technology	PA	public	7	92	5	75
+377546	Northwest College of Art & Design	WA	private for profit	21	76	14	50
+377555	University of Washington-Bothell Campus	WA	public	2540	2632	2281	2405
+377564	University of Washington-Tacoma Campus	WA	public	1811	2257	1495	1862
+382416	Greater Lowell Technical School	MA	public	4	20	2	16
+383084	Hacienda La Puente Adult Education	CA	public	165	260	165	260
+384254	Beacon College	FL	private nonprofit	385	289	187	106
+385619	Everglades University	FL	private nonprofit	426	415	356	329
+386472	Herzing University-Orlando	FL	private nonprofit	17	52	16	49
+392354	School of Professional Horticulture, New York Botanical Garden	NY	private nonprofit	2	1	0	0
+399869	Southern California Institute of Technology	CA	private for profit	141	14	108	7
+399911	Soka University of America	CA	private nonprofit	249	384	80	195
+406422	Central Susquehanna Intermediate Unit LPN Career	PA	public	7	80	7	51
+407610	Pacific Bible College	OR	private nonprofit	5	5	5	5
+409698	California State University-Monterey Bay	CA	public	5823	9110	5654	8891
+414878	Trine University-Regional/Non-Traditional Campuses	IN	private nonprofit	60	74	22	32
+417442	Career Center of Southern Illinois	IL	public	1	22	1	12
+417628	Kirksville Area Technical Center	MO	public	4	9	3	5
+417655	Warrensburg Area Career Center	MO	public	1	25	1	25
+417716	Applied Tech	MO	public	6	21	3	8
+417734	Southeast Missouri Hospital College of Nursing and Health Sciences	MO	private nonprofit	1	14	1	14
+417752	Messenger College	TX	private nonprofit	10	14	3	6
+417868	Clinton Essex Warren Washington BOCES	NY	public	7	83	2	26
+417992	Orange Ulster BOCES	NY	public	1	16	1	16
+418010	Broome Delaware Tioga BOCES-Practical Nursing Program	NY	public	6	72	2	31
+418029	Washington Saratoga Warren Hamilton Essex BOCES-Practical Nursing Program	NY	public	5	44	5	38
+418065	Eastern Suffolk BOCES	NY	public	30	122	23	97
+418427	Chester County Intermediate Unit	PA	public	1	23	0	14
+418445	Jefferson County Dubois Area Vocational Technical Practical Nursing Program	PA	public	11	30	10	23
+418524	Venango County Area Vocational Technical School	PA	public	11	54	10	40
+418588	Northern Tier Career Center	PA	public	5	46	2	36
+421708	Arizona College of Nursing-Tempe	AZ	private for profit	8	37	8	37
+421841	New York Conservatory for Dramatic Arts	NY	private for profit	172	403	74	172
+421878	Eastern International College-Jersey City	NJ	private for profit	35	156	19	114
+422695	Pacific College	CA	private for profit	9	16	5	9
+426314	Embry-Riddle Aeronautical University-Worldwide	FL	private nonprofit	1683	294	1006	138
+428170	Southeastern College-West Palm Beach	FL	private for profit	46	365	37	317
+430670	San Juan Bautista School of Medicine	PR	private nonprofit	3	6	3	6
+430883	Cayuga Onondaga BOCES-Practical Nursing Program	NY	public	2	5	1	2
+430971	Delaware County Technical School-Practical Nursing Program	PA	public	2	23	2	23
+431266	Henrico County-Saint Marys Hospital School of Practical Nursing	VA	public	6	119	4	84
+431600	UPMC Mercy School of Nursing	PA	private nonprofit	24	166	21	146
+433040	Monty Tech	MA	public	8	40	8	40
+433174	Carolinas College of Health Sciences	NC	public	30	175	22	102
+433536	Herzing University-New Orleans	LA	private nonprofit	2	48	1	45
+433660	Florida Gulf Coast University	FL	public	7304	13116	4619	8336
+436818	University of Connecticut-Waterbury Campus	CT	public	1012	1154	873	1004
+436827	University of Connecticut-Avery Point	CT	public	725	772	629	691
+436836	University of Connecticut-Stamford	CT	public	4946	5991	4113	4963
+437237	IYRS School of Technology & Trades	RI	private nonprofit	17	1	15	1
+438337	Modern Hairstyling Institute-Carolina	PR	private for profit	95	145	80	135
+439455	MDT College of Health Sciences	IL	private for profit	17	173	11	111
+439701	The King's University	TX	private nonprofit	48	46	31	26
+439862	Pacific Islands University	GU	private nonprofit	2	8	2	8
+440396	New Saint Andrews College	ID	private nonprofit	80	100	71	80
+440828	Oregon State University-Cascades Campus	OR	public	1089	1241	640	831
+441487	Texas County Technical College	MO	private for profit	6	23	6	23
+441636	American Institute of Alternative Medicine	OH	private for profit	25	150	14	123
+441742	Concorde Career College-Grand Prairie	TX	private for profit	17	320	17	320
+441858	Eastern Virginia Career College	VA	private for profit	4	95	4	91
+441900	Nevada State University	NV	public	529	1287	457	1120
+441937	California State University-Channel Islands	CA	public	3444	5366	3278	5075
+441982	Franklin W Olin College of Engineering	MA	private nonprofit	735	265	136	116
+442356	Saint Joseph's University - Lancaster	PA	private nonprofit	50	455	28	181
+442426	St Louis College of Health Careers-Fenton	MO	private for profit	6	64	6	50
+442523	Alaska Christian College	AK	private nonprofit	17	23	15	22
+443058	Family of Faith Christian University	OK	private nonprofit	19	31	17	21
+443261	Southeastern College-Charleston	SC	private for profit	8	88	8	86
+443410	DigiPen Institute of Technology	WA	private for profit	556	318	344	219
+443599	American College of Healthcare Sciences	OR	private for profit	16	113	10	59
+444510	CES College	CA	private nonprofit	16	59	7	44
+444866	Southeastern College-Columbia	SC	private for profit	4	108	4	105
+445188	University of California-Merced	CA	public	15900	16028	14286	14620
+445267	Central Methodist University-College of Graduate and Extended Studies	MO	private nonprofit	356	50	336	19
+445692	Neumont College of Computer Science	UT	private for profit	851	230	733	205
+445708	Johnson & Wales University-Charlotte	NC	private nonprofit	1227	2875	951	2326
+446048	Ave Maria University	FL	private nonprofit	1415	1274	532	581
+446233	Ecclesia College	AR	private nonprofit	35	7	24	7
+446303	Healthcare Training Institute	NJ	private for profit	4	8	1	4
+446385	Los Angeles College of Music	CA	private for profit	204	210	170	193
+446561	Stanbridge University	CA	private for profit	740	2580	74	258
+446640	Harrisburg University of Science and Technology	PA	private nonprofit	730	692	629	614
+447263	Joyce University of Nursing and Health Sciences	UT	private for profit	52	289	34	177
+447689	Georgia Gwinnett College	GA	public	2416	3737	2299	3577
+447953	SUM Bible College and Theological Seminary	CA	private nonprofit	36	23	16	8
+449384	Gnomon	CA	private for profit	32	21	17	6
+449506	SABER College	FL	private nonprofit	52	162	39	133
+449612	Louisiana Culinary Institute	LA	private for profit	13	35	5	13
+449764	Visible Music College	TN	private nonprofit	72	60	20	17
+449861	Milwaukee Career College	WI	private for profit	6	64	4	47
+449870	University of the West	CA	private nonprofit	1	3	1	3
+451352	Southeastern College-Charlotte	NC	private for profit	10	208	10	195
+451413	Center for Allied Health Education	NY	private for profit	19	116	3	22
+451927	Patrick Henry College	VA	private nonprofit	124	142	98	108
+454227	Chamberlain University-Illinois	IL	private for profit	9	112	9	91
+455196	Jersey College	NJ	private for profit	74	686	50	464
+455664	The Chicago School at Los Angeles	CA	private nonprofit	15	67	8	30
+455770	Providence Christian College	CA	private nonprofit	35	20	35	20
+456959	University of Minnesota-Rochester	MN	public	274	992	177	722
+457129	Chamberlain University-Florida	FL	private for profit	5	6	5	5
+457624	Southern Worcester County Regional Vocational School District	MA	public	32	75	0	4
+457800	New York Medical Career Training Center	NY	private for profit	125	442	125	442
+457925	Portland Actors Conservatory	OR	private nonprofit	2	2	2	1
+459842	Herzing University-Kenosha	WI	private nonprofit	8	42	7	39
+459851	Herzing University-Brookfield	WI	private nonprofit	7	65	6	61
+459949	Texas A&M University-San Antonio	TX	public	3760	5722	3470	5329
+460181	Concorde Career College-Dallas	TX	private for profit	38	318	32	290
+460190	Concorde Career Institute-Orlando	FL	private for profit	18	191	17	171
+460206	Concorde Career College-San Antonio	TX	private for profit	60	250	59	236
+460349	Johnson & Wales University-Online	RI	private nonprofit	165	307	152	277
+460871	Chamberlain University-Virginia	VA	private for profit	1	9	1	8
+461528	Manna University	NC	private nonprofit	50	43	24	25
+461759	Simmons College of Kentucky	KY	private nonprofit	77	101	77	101
+462354	John Paul the Great Catholic University	CA	private nonprofit	91	125	67	105
+463056	University of Connecticut-Hartford Campus	CT	public	1495	1770	1341	1535
+464226	Ottawa University-Surprise	AZ	private nonprofit	908	447	723	336
+466930	Chamberlain University-Texas	TX	private for profit	4	27	3	23
+475200	Whitworth University-Adult Degree Programs	WA	private nonprofit	2	4	2	0
+475608	Criswell College	TX	private nonprofit	17	16	17	16
+475705	Annenberg School of Nursing	CA	private nonprofit	1	3	1	3
+475732	Chamberlain University-Georgia	GA	private for profit	5	30	5	27
+476683	Athena Career Academy	OH	private for profit	5	36	2	30
+476939	FVI School of Nursing and Technology	FL	private for profit	78	626	73	445
+476975	Colorado State University Global	CO	public	248	253	245	248
+477233	Evangel University-James River Assembly of God Church	MO	private nonprofit	53	78	36	61
+479956	Pennsylvania State University-World Campus	PA	public	484	682	446	617
+479992	Brand College	CA	private for profit	3	2	3	1
+480198	Warner Pacific University Professional and Graduate Studies	OR	private nonprofit	55	68	47	26
+480569	Florida Institute of Technology-Online	FL	private nonprofit	38	73	16	29
+480781	California Miramar University	CA	private for profit	276	103	60	10
+481182	Ukiah Adult School	CA	public	2	20	0	4
+481289	Xavier College School of Nursing	CA	private for profit	15	58	4	22
+481456	Bonnie Joseph Academy of Cosmetology & Barbering	UT	private for profit	3	31	3	31
+482149	Augusta University	GA	public	1874	4137	1642	3552
+482158	Middle Georgia State University	GA	public	1983	2313	1977	2308
+482185	Academy of Interactive Entertainment	WA	private nonprofit	65	45	27	19
+482228	Veritas Baptist College	IN	private nonprofit	13	7	12	7
+482431	DeVry University-California	CA	private for profit	103	97	100	97
+482468	DeVry University-Georgia	GA	private for profit	7	9	7	9
+482477	DeVry University-Illinois	IL	private for profit	1063	1770	1045	1742
+482680	University of North Georgia	GA	public	5807	7488	4073	4961
+482936	Florida Polytechnic University	FL	public	2967	1140	1762	599
+483018	Antioch College	OH	private nonprofit	51	87	42	81
+483036	Texas A&M University-Central Texas	TX	public	40	22	40	22
+483124	Arizona State University Digital Immersion	AZ	public	3295	5491	2078	3779
+483780	Washington University of Science and Technology	VA	private for profit	224	189	20	10
+483814	Standard Healthcare Services-College of Nursing	VA	private for profit	23	224	11	58
+483948	Bos-Man's Barber College	LA	private for profit	17	2	17	2
+484075	First Coast Barber Academy	FL	private for profit	18	12	15	12
+484473	University of Florida-Online	FL	public	600	786	380	469
+484844	Minerva University	CA	private nonprofit	5121	5662	134	189
+484905	University of North Texas at Dallas	TX	public	2143	2886	1740	2507
+485698	American College of the Building Arts	SC	private nonprofit	112	14	48	8
+486284	Bethany Global University	MN	private nonprofit	10	60	9	56
+486424	Saint Michael College of Allied Health	DC	private for profit	23	78	15	61
+486488	California Jazz Conservatory	CA	private nonprofit	2	1	1	1
+486512	Florida International Training Institute	FL	private for profit	165	132	121	114
+486840	Kennesaw State University	GA	public	15108	19572	10366	13629
+486901	Milligan University	TN	private nonprofit	449	630	323	457
+486938	Chamberlain University-Nevada	NV	private for profit	1	16	1	12
+486956	Chamberlain University-New Jersey	NJ	private for profit	4	14	4	14
+487092	Emory University-Oxford College	GA	private nonprofit	8969	13144	1286	1613
+487375	Arizona College of Nursing-Las Vegas	NV	private for profit	12	29	12	29
+487524	Husson University	ME	private nonprofit	1291	1553	1006	1302
+487588	Concorde Career College-Southaven	MS	private for profit	9	155	9	155
+487658	Academy of Interactive Entertainment	LA	private nonprofit	150	59	53	36
+487861	Felbry College	OH	private for profit	13	35	7	34
+487977	Martinsburg College	WV	private for profit	1	8	1	8
+488305	Elim Bible Institute and College	NY	private nonprofit	14	20	14	20
+488590	Christian Culinary Academy	OR	private nonprofit	4	7	4	6
+488776	John Patrick University of Health and Applied Sciences	IN	private for profit	26	59	20	50
+489344	Chamberlain University-North Carolina	NC	private for profit	1	3	1	3
+489353	Chamberlain University-California	CA	private for profit	1	4	1	3
+489937	Carolina University	NC	private nonprofit	472	264	180	111
+490133	Westcliff University	CA	private for profit	2723	1344	1981	995
+490160	Sacramento Ultrasound Institute	CA	private for profit	11	64	11	42
+490203	Bolivar Technical College	MO	private nonprofit	4	40	4	38
+490382	Harmony Health Care Institute	NH	private for profit	8	11	5	11
+490498	Digital Media Institute	LA	private nonprofit	17	6	4	2
+490805	Purdue University Northwest	IN	public	4417	4072	3124	3028
+491251	The Culinary School of Fort Worth	TX	private for profit	49	40	41	28
+491288	University of Wisconsin-Milwaukee Flex	WI	public	2	3	2	3
+491525	Union Bible College	IN	private nonprofit	60	71	56	63
+492023	Americare Technical School	IL	private for profit	1	1	1	1
+492476	EDP University of Puerto Rico-Villalba	PR	private nonprofit	32	83	21	66
+493619	Young Americans College of the Performing Arts	CA	private nonprofit	2	3	2	3
+493813	Falcon Institute of Health and Science	PA	private for profit	1	32	1	32
+494162	Arizona College of Nursing-Dallas	TX	private for profit	2	72	2	72
+494278	EDP University of Puerto Rico-Humacao	PR	private nonprofit	31	53	14	36
+494287	EDP University of Puerto Rico-Manati	PR	private nonprofit	25	63	14	46
+494542	Sattler College	MA	private nonprofit	23	19	16	13
+494603	The Southwestern Baptist Theological Seminary	TX	private nonprofit	182	94	106	55
+494630	Christ Mission College	TX	private nonprofit	1	2	1	2
+494685	Urshan University	MO	private nonprofit	35	39	26	36
+494807	Ponce Health Sciences University-East	PR	private for profit	27	87	20	71
+495448	Arizona College of Nursing-Tucson	AZ	private for profit	2	34	2	34
+495457	Arizona College of Nursing-Phoenix	AZ	private for profit	18	117	18	117
+496478	Motion Picture Institute	MI	private for profit	20	9	20	6
+496618	National Institute for Medical Assistant Advancement (NIMAA)	CO	private nonprofit	27	391	3	121
+496627	California Northstate University	CA	private for profit	31	62	28	58
+496681	Florida Academy of Nursing	FL	private for profit	2	89	0	5
+496973	Herzing University-Tampa	FL	private nonprofit	5	24	4	22
+497037	Abilene Christian University-Undergraduate Online	TX	private nonprofit	35	147	35	147
+497107	University of Silicon Andhra	CA	private nonprofit	2	16	2	16
+497213	Great Northern University	WA	private nonprofit	5	7	5	7
+497268	Arizona College of Nursing-Salt Lake City	UT	private for profit	2	25	2	25
+497374	Academia Medical Institute	OH	private for profit	75	314	38	212
+497462	Redeemers University North America	TX	private nonprofit	3	2	1	1
+497480	Reach University	CA	private nonprofit	19	180	19	180
+497657	Hawaii Tokai International College	HI	private nonprofit	10	8	8	6
+497824	Evangel University-College of Online Learning	MO	private nonprofit	30	31	15	15
+497833	Marian University-Ancilla	IN	private nonprofit	179	204	161	190
+497912	Concorde Career College-Broadway	MO	private for profit	4	34	4	34
+498049	Arizona College of Nursing-Southfield	MI	private for profit	7	180	7	180
+498340	Chancellor Institute	FL	private for profit	18	137	9	92
+498447	Arizona College of Nursing-Falls Church	VA	private for profit	3	63	3	63
+498456	Arizona College of Nursing-Ontario	CA	private for profit	1	6	1	6
+498562	Commonwealth University of Pennsylvania	PA	public	3600	5291	3360	4917
+498571	Pennsylvania Western University	PA	public	2484	3446	2322	3272
+499149	Herzing University-Nashville	TN	private nonprofit	4	51	3	48
+499370	Arizona College of Nursing-Sarasota	FL	private for profit	1	16	1	16
+499389	Arizona College of Nursing-Aurora	CO	private for profit	9	86	9	86
+499398	Arizona College of Nursing-Cincinnati	OH	private for profit	2	57	2	57
+499404	Arizona College of Nursing-Cleveland	OH	private for profit	4	43	4	43
+499635	EDP University of Puerto Rico-Caguas	PR	private nonprofit	24	96	14	73
+499769	Portland Fashion Institute	OR	private nonprofit	6	14	4	12
+499866	Atlantic Acting School	NY	private nonprofit	28	60	0	2
+500290	Arizona College of Nursing - Chesapeake	VA	private for profit	1	24	1	24
+500306	Arizona College of Nursing - Hartford	CT	private for profit	5	77	5	77
+500333	Arizona College of Nursing-St Louis	MO	private for profit	2	52	2	52
+500449	New Orleans Culinary and Hospitality Institute	LA	private nonprofit	13	10	11	7

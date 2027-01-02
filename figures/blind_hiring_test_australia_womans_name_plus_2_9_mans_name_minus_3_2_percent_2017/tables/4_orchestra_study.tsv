@@ -1,0 +1,8 @@
+table	page	what	estimate	standard_error	estimate_over_error
+Table 4	727	all musicians: women hired minus men hired, completely blind auditions	-0.022	0.012	-1.8
+Table 4	727	all musicians: women hired minus men hired, other auditions	0.006	0.01	0.6
+Table 6, column 2	729	same musicians: extra chance for a woman behind the screen, first round without semifinal	0.111	0.067	1.7
+Table 6, column 4	729	same musicians: first round with semifinal	-0.025	0.251	-0.1
+Table 6, column 6	729	same musicians: semifinal	-0.235	0.133	-1.8
+Table 6, column 8	729	same musicians: final	0.331	0.181	1.8
+Table 10, column 1	735	new members 1970 to 1996: a woman is hired (probit coefficient; 7.5 points)	0.238	0.183	1.3

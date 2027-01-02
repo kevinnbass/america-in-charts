@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **A test, not real hiring.** The candidates and the job were made up. The officials knew that they were in a study. The briefing says that they weren't aware it was about unconscious bias; the report says that a few may have guessed it, and that leaving them out doesn't change the results.
+- **Volunteers.** People who favor diversity may have been likelier to take part. The report answers with a later survey in which participants held the same views as other officials of their rank.
+- **The shortlist only.** Interviews, offers, pay and promotion weren't tested.
+- **Small.** 2.9% and 3.2% of a chance of about 31 in 100 is about one résumé in 100, each way.
+- **Percent, not points.** The report prints no shares and no standard errors. That percent is meant follows from what it calls significant and what not. The briefing and the report use the same words.
+- **Other authors' views.** The report says that its views are those of the authors and not necessarily those of the department or the government.
+- **The sizes of the groups.** The registry prints 709, 705 and 604, which add up to 2,018, and a total of 2,108. With 694 in place of 604 the sum would be 2,108. The page uses the total, which the briefing gives as well.
+- **The plan.** The registry entry names three measures: who was called potentially suitable, the scores and the shortlist. The report gives results for the shortlist only.
+- **The fuller paper.** The report points to a working paper, BETA Working Paper 2017-1, for the full results. This page rests on the report, which prints no standard errors.
+- **Groups of officials and of candidates.** The numbers by age, sex, department and minority rest on fewer answers. Among the minority results the report calls only the Indigenous woman's statistically significant. For human resources it gives no test.
+- **Agencies.** The report says that behavior varied considerably between agencies and that some didn't lean to any significant extent. It prints no table by agency.
+- **What came after.** The report advised caution. It says nothing of what any agency then did. Some agencies had tried blind hiring before the test.
+- **Other countries.** The trials differ in kind: real jobs in France and Sweden, music in America, an online game in 2026. They can't be added up. For the experiment of 2026 the abstract is the source.
+- **Why** the officials leaned to women is the authors' reading, not a result. The report reads it as support for diversity among senior staff.

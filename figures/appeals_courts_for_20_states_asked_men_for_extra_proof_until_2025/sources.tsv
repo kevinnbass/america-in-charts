@@ -1,0 +1,19 @@
+file_here	address	opened	sha256_of_the_saved_file	what
+circuits_28_usc_41.tsv	https://www.law.cornell.edu/uscode/text/28/41	2027-01-02	5ab514f3bc32a9d3d0be5cd5753ccc02e44d2549610bc943f77c71aa6cbd9dd6	28 U.S.C. 41, the places of each appeals court, without the Federal Circuit
+circuits_with_the_rule_ames_note_1.tsv; passages.tsv	https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf	2027-01-02	94838a55da636f3216ac4a0bf3616e27ae885cfc2d4c9080950872a87a036fcc	Supreme Court, No. 23-1039, June 5, 2025
+passages.tsv	https://www.supremecourt.gov/opinions/24pdf/605us1r39_kkg1.pdf	2027-01-02	d4d84b175bc99b5f4b1a74c5c6fab70031b128fb4aac82f4e7e9935684b1f7c0	the same ruling in the preliminary print of 605 U.S., August 2025; same words in the passages used
+passages.tsv	https://www.law.cornell.edu/uscode/text/42/2000e-2	2027-01-02	c26417e8fda5de64f65e98ff686a1647215acd12a1517df627f73280d8a7c7d7	42 U.S.C. 2000e-2
+rulings.tsv	https://www.opn.ca6.uscourts.gov/opinions.pdf/23a0264p-06.pdf	2027-01-02	f04ca8b9e2a1373fca3e202877188e4bdc8c27c2ebddd93eb66f66dabb556aee	Sixth Circuit, 87 F.4th 822, December 4, 2023
+LIMITS.md	https://tile.loc.gov/storage-services/service/ll/usrep/usrep427/usrep427273/usrep427273.pdf	2027-01-02	358538c0066083167abcde4d87888445abb08af41bdbdff576dd460e2351897c	Supreme Court, 427 U.S. 273, June 25, 1976
+rulings.tsv; passages.tsv	https://law.justia.com/cases/federal/appellate-courts/F2/652/1012/56437/	2027-01-02	f9dd34548dd42e9422d7c105970c79edb05cf8a631cdb6b417cf94e1e8ac0a96	652 F.2d 1012; text from the bulk data of CourtListener, opinion 392022
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	77532f7ca03fd0b36a9756873b6cbf9381ae057edf553cfea1cd6e31b774ac28	655 F.2d 258; text from the bulk data of CourtListener, opinion 392796
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	51c340c1d7db4146b8c0cb61629baf8fde95d8f81a244c2b90b23d3d86d0dff2	770 F.2d 63; text from the bulk data of CourtListener, opinion 456430
+rulings.tsv; passages.tsv	https://law.justia.com/cases/federal/appellate-courts/F2/971/585/71941/	2027-01-02	c3d919b2907ba7f8d264eef6c9cb04dde4000dbc37bc6fe6d5b5a82b7a90e679	971 F.2d 585; text from the bulk data of CourtListener, opinion 587736
+rulings.tsv; passages.tsv	https://www.courtlistener.com/	2027-01-02	5671bf7f28b56537b5aa30fa0c920caa2c00d4a95158edd73143520796f84d6b	9 F.3d 150; text from the bulk data of CourtListener, opinion 657159
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	e732df8597d1066d6bd74940fcf0d8425a01e4aa9b7f4490ef9ee402d25d3548	123 F.3d 1026; text from the bulk data of CourtListener, opinion 745421
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	7b6c8c4fc0d1d3c94480674776d300b0a72fc8762047eff22490717115a123e9	171 F.3d 450; text from the bulk data of CourtListener, opinion 762570
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	c6ed47b75dd7dd8b89cd5a50e3e711cf34bdaf50ab19063560a322c2d047145d	190 F.3d 151; text from the bulk data of CourtListener, opinion 765994
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	679acd74f613cbb1ba530335312a0db620c0073a43fb7c73a237cbdaf047287b	347 F.3d 679; text from the bulk data of CourtListener, opinion 783973
+rulings.tsv	https://www.courtlistener.com/	2027-01-02	151c68916c5532be0ab48c78725b027219c78bc2c787ae1b7707363af78f7a59	383 F.3d 722; text from the bulk data of CourtListener, opinion 787748
+rulings.tsv; passages.tsv	https://www.courtlistener.com/	2027-01-02	0c47bb1600691783a8dae55551a4eca1fee97f35782653ff28683263d492f308	416 F.3d 590; text from the bulk data of CourtListener, opinion 791173
+rulings.tsv; passages.tsv	https://www.courtlistener.com/	2027-01-02	c78543bd70a00b29fa83ebde423c622b0ef835fb952d70bc842abf445f742a9f	644 F.3d 1321; text from the bulk data of CourtListener, opinion 220061

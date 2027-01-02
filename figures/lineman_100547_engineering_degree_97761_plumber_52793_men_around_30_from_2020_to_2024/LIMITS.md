@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No cause.** The survey asks what people do, what they studied and what they earn. It doesn't say what the same man would have earned on the other road.
+- **A small group.** 822 linemen stand for about 17,600. The 90 percent margin of their median is $6,210 either way.
+- **Five years together.** The survey answers run from 2020 to 2024, all in dollars of 2024. In single years the lineman's median went from $91,372 to $104,947. In 2024 it was the lowest of the five.
+- **Only men who worked full time all year.** At least 35 hours usually and at least 50 weeks. A man laid off for part of the year isn't in it.
+- **Men who are linemen at 28 to 32.** Whoever began as an apprentice and left the trade, was hurt or wasn't taken isn't counted as one.
+- **Different men at each age.** The table by age is a picture of 2020 to 2024, not a life followed from 18 to 62.
+- **"Engineering degree" means the field of a man's bachelor's,** whatever job he has, with no higher degree. Men with a master's or doctor's in any field are left out. With them, the typical graduate of all subjects made $81,859 instead of $78,204.
+- **"Without a bachelor's" includes some college and two-year degrees.** Of the linemen here, more than half had one or the other. With high school or less the median lineman made $93,708.
+- **Hours.** At 35 to 44 hours the lineman is behind the engineering graduate by about $8,900 and ahead of the typical bachelor's by about $12,200.
+- **The cost of college, debt, and the years of pay before 30 aren't in it.** Neither are pensions, health cover and injuries.
+- **Plumbers' own businesses may report low.** Earnings are what people tell the survey, and many name round sums. The Bureau's price factor turns $75,000 into $76,144 in 2024, so medians move in jumps.
+- **The deaths are an estimate from 2014** for all work on making, moving and distributing electric power that the rule covers. It rests on accident records of earlier years. It isn't a count of linemen and not a rate.
+- **Pell Grants and apprenticeship money are different things.** Pell Grants go to undergraduate students in need, and longer trade programs can qualify. The $285 million is the Labor Department's money for expanding registered apprenticeships in all trades, not all federal money that can reach an apprentice. The Pell total takes in money from laws older than that of 2024.
+- **Linemen and plumbers in the country** are people of any age, sex and schooling who had that job when asked, on average over the five years.
