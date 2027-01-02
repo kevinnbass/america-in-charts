@@ -1146,6 +1146,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Robbed of about $600,000, then billed about $225,000. The House voted 408 to 17 to change that, the Senate has no vote
+
+![Two bars from zero: what the thief took, about $600,000, and what she owed in taxes and penalties, about $225,000. Below, a federal judge in 2023 on a robbed couple in Florida: The Court is bound to follow the law, even where, as here, the outcome seems unjust](figures/robbed_of_600000_then_billed_225000_house_408_to_17_senate_no_vote/CARD.png)
+
+A woman in North Carolina lost about $600,000 to a man she had met online and then owed about $225,000 in taxes and penalties; on September 15, 2026, the House voted 408 to 17 to let fraud victims deduct such losses again, and the Senate's list of recorded votes for 2026 has none on the bill. What speaks against a big reading: two cases are no rate, the tax is on the withdrawal from a retirement account and not on the theft, and people robbed through some fake investments can still deduct the loss.
+
+Folder: [figures/robbed_of_600000_then_billed_225000_house_408_to_17_senate_no_vote/](figures/robbed_of_600000_then_billed_225000_house_408_to_17_senate_no_vote/) · [LIMITS](figures/robbed_of_600000_then_billed_225000_house_408_to_17_senate_no_vote/LIMITS.md)
+
 #### Most of the House voted by proxy on $1.7 trillion: 226 of 427 votes, December 23, 2022
 
 ![427 squares, one for each vote: 226 cast by somebody else, 201 cast in person; below, the court's sentence: "Proxy presence" does not count](figures/most_of_the_house_voted_by_proxy_226_of_427_votes_december_2022/CARD.png)
@@ -2164,6 +2172,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### A city that had to sue its own schools: 53,000 children on a screen, 15,800 in class, San Francisco, February 2021
+
+![265 squares for 53,000 children learning on a screen, 79 squares for 15,800 children learning in class; below, the city's lawyer on the open schools: "Less than five cases of in-school transmission have been reported"](figures/san_francisco_53000_children_on_a_screen_15800_in_class_february_2021/CARD.png)
+
+In February 2021 San Francisco's 108 public schools taught 53,000 children online only, while 15,800 children were learning in person in 114 other schools of the same city, and the city sued its own school board; a judge said no on March 25, and graduating seniors got their turn on May 14, 2021, one day before the deadline for the state's money. What speaks against a big reading: the two groups of schools are not alike, the state's own rules kept middle and high schools from reopening while cases were high, teachers had not yet been offered vaccines, and the study on children's mental health covers 24 California counties and privately insured children, not San Francisco alone.
+
+Folder: [figures/san_francisco_53000_children_on_a_screen_15800_in_class_february_2021/](figures/san_francisco_53000_children_on_a_screen_15800_in_class_february_2021/) · [LIMITS](figures/san_francisco_53000_children_on_a_screen_15800_in_class_february_2021/LIMITS.md)
 
 #### 300 campuses short of men, 54 short of women, fall 2024
 
