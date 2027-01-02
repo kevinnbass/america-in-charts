@@ -1,0 +1,4 @@
+file	address	day_opened	sha256	what_it_is
+democratic_platform_2024.pdf (not published here)	https://democrats.org/where-we-stand/party-platform/	2027-01-02	83689ef6daaa798c417484a0d276d45fb0f5a86f1923ec335410b8a31da0535a	the platform as the party serves it, 92 pages
+republican_platform_2024.pdf (not published here)	https://files-scs.pstatic.net/2024/11/15/w1CLT4AR9l/RNC2024-Platform.pdf	2027-01-02	f8d39656bc2438a7c90d182ea55552a268281e426b52775fa2f1b17bc955b3e9	the platform, 28 pages, a copy on another site; the party's page https://gop.com/about-our-party/ links https://prod-static.gop.com/media/RNC2024-Platform.pdf
+causes_of_mortality_united_states.csv (three rows in sources/oecd_suicides_united_states_2023.tsv)	https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_STAT@DF_COM,/USA............?startPeriod=2022&format=csvfilewithlabels	2027-01-02	1b1ce5b7f8fe7016c8c3d40dc0e990a6c5593d27b2bd22e37dfe4b52203fee2f	deaths by cause, United States, 2022 and 2023

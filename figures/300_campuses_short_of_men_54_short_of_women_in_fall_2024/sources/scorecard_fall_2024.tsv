@@ -1,0 +1,1698 @@
+UNITID	INSTNM	STABBR	CONTROL	UGDS	UGDS_MEN	UGDS_WOMEN	MENONLY	WOMENONLY	DISTANCEONLY	OPEID6	C21BASIC
+100654	Alabama A & M University	AL	1	6124	0.4221	0.5779	0	0	0	001002	18
+100663	University of Alabama at Birmingham	AL	1	11635	0.368	0.632	0	0	0	001052	15
+100690	Amridge University	AL	2	241	0.3444	0.6556	0	0	1	025034	20
+100706	University of Alabama in Huntsville	AL	1	6591	0.6095	0.3905	0	0	0	001055	15
+100724	Alabama State University	AL	1	3477	0.3653	0.6347	0	0	0	001005	17
+100751	The University of Alabama	AL	1	33227	0.438	0.562	0	0	0	001051	15
+100812	Athens State University	AL	1	2446	0.2739	0.7261	0	0	0	001008	22
+100830	Auburn University at Montgomery	AL	1	2542	0.3446	0.6554	0	0	0	008310	18
+100858	Auburn University	AL	1	26816	0.4943	0.5057	0	0	0	001009	15
+101116	South University-Montgomery	AL	3	299	0.1873	0.8127	0	0	0	013039	22
+101189	Faulkner University	AL	2	1549	0.4422	0.5578	0	0	0	001003	18
+101435	Huntingdon College	AL	2	879	0.5597	0.4403	0	0	0	001019	22
+101480	Jacksonville State University	AL	1	7036	0.4062	0.5938	0	0	0	001020	18
+101587	University of West Alabama	AL	1	2974	0.2858	0.7142	0	0	0	001024	18
+101675	Miles College	AL	2	1155	0.5169	0.4831	0	0	0	001028	22
+101693	University of Mobile	AL	2	1307	0.3917	0.6083	0	0	0	001029	20
+101709	University of Montevallo	AL	1	2151	0.4054	0.5946	0	0	0	001004	19
+101879	University of North Alabama	AL	1	5811	0.3841	0.6159	0	0	0	001016	18
+101912	Oakwood University	AL	2	1153	0.4371	0.5629	0	0	0	001033	21
+102049	Samford University	AL	2	4206	0.3493	0.6507	0	0	0	001036	17
+102094	University of South Alabama	AL	1	8879	0.3823	0.6177	0	0	0	001057	16
+102234	Spring Hill College	AL	2	782	0.4284	0.5716	0	0	0	001041	22
+102270	Stillman College	AL	2	706	0.4249	0.5751	0	0	0	001044	22
+102298	Talladega College	AL	2	701	0.5949	0.4051	0	0	0	001046	22
+102368	Troy University	AL	1	9805	0.361	0.639	0	0	0	001047	18
+102377	Tuskegee University	AL	2	2630	0.3787	0.6213	0	0	0	001050	19
+102395	United States Sports University	AL	2	228	0.7281	0.2719	0	0	0	021706	32
+102553	University of Alaska Anchorage	AK	1	7212	0.4099	0.5901	0	0	0	011462	18
+102614	University of Alaska Fairbanks	AK	1	4207	0.3998	0.6002	0	0	0	001063	16
+104151	Arizona State University Campus Immersion	AZ	1	64674	0.5141	0.4859	0	0	0	001081	15
+104179	University of Arizona	AZ	1	42537	0.4416	0.5584	0	0	0	001083	15
+104586	Embry-Riddle Aeronautical University-Prescott	AZ	2	3218	0.7234	0.2766	0	0	0	001479	22
+104717	Grand Canyon University	AZ	2	73371	0.2947	0.7053	0	0	0	001074	17
+105330	Northern Arizona University	AZ	1	22903	0.3694	0.6306	0	0	0	001082	16
+105589	Prescott College	AZ	2	219	0.2785	0.7215	0	0	0	020653	19
+105899	Arizona Christian University	AZ	2	1165	0.5948	0.4052	0	0	0	007113	22
+106245	University of Arkansas at Little Rock	AR	1	4949	0.3686	0.6314	0	0	0	001101	16
+106263	University of Arkansas for Medical Sciences	AR	1	1571	0.1528	0.8472	0	0	0	001109	27
+106306	Arkansas Baptist College	AR	2	342	0.7778	0.2222	0	0	0	001087	23
+106342	Lyon College	AR	2	648	0.5633	0.4367	0	0	0	001088	21
+106397	University of Arkansas	AR	1	28677	0.4403	0.5597	0	0	0	001108	15
+106412	University of Arkansas at Pine Bluff	AR	1	1807	0.4416	0.5584	0	0	0	001086	22
+106458	Arkansas State University	AR	1	9110	0.3653	0.6347	0	0	0	001090	16
+106704	University of Central Arkansas	AR	1	7762	0.3771	0.6229	0	0	0	001092	17
+106713	Central Baptist College	AR	2	484	0.5558	0.4442	0	0	0	001093	22
+107044	Harding University	AR	2	3382	0.4622	0.5378	0	0	0	001097	17
+107071	Henderson State University	AR	1	1456	0.4808	0.5192	0	0	0	001098	19
+107080	Hendrix College	AR	2	1100	0.4918	0.5082	0	0	0	001099	21
+107141	John Brown University	AR	2	1471	0.4466	0.5534	0	0	0	001100	19
+107512	Ouachita Baptist University	AR	2	1602	0.4463	0.5537	0	0	0	001102	21
+107558	University of the Ozarks	AR	2	767	0.442	0.558	0	0	0	001094	22
+107600	Philander Smith University	AR	2	751	0.4874	0.5126	0	0	0	001103	22
+107877	Williams Baptist University	AR	2	478	0.5021	0.4979	0	0	0	001106	22
+107983	Southern Arkansas University Main Campus	AR	1	2708	0.4154	0.5846	0	0	0	001107	18
+108232	Academy of Art University	CA	3	3587	0.4357	0.5643	0	0	0	007531	18
+109651	Art Center College of Design	CA	2	2017	0.4031	0.5969	0	0	0	001116	20
+109785	Azusa Pacific University	CA	2	2759	0.3237	0.6763	0	0	0	001117	16
+110060	Bethesda University	CA	2	205	0.7366	0.2634	0	0	0	032663	22
+110097	Biola University	CA	2	3474	0.418	0.582	0	0	0	001122	17
+110361	California Baptist University	CA	2	8179	0.3776	0.6224	0	0	0	001125	18
+110370	California College of the Arts	CA	2	990	0.3263	0.6737	0	0	0	001127	30
+110404	California Institute of Technology	CA	2	987	0.5481	0.4519	0	0	0	001131	15
+110413	California Lutheran University	CA	2	2296	0.4525	0.5475	0	0	0	001133	18
+110422	California Polytechnic State University-San Luis Obispo	CA	1	21996	0.4919	0.5081	0	0	0	001143	18
+110486	California State University-Bakersfield	CA	1	8577	0.3514	0.6486	0	0	0	007993	18
+110495	California State University-Stanislaus	CA	1	8385	0.3475	0.6525	0	0	0	001157	18
+110510	California State University-San Bernardino	CA	1	15023	0.3911	0.6089	0	0	0	001142	16
+110529	California State Polytechnic University-Pomona	CA	1	25042	0.5623	0.4377	0	0	0	001144	18
+110538	California State University-Chico	CA	1	13631	0.4358	0.5642	0	0	0	001146	18
+110547	California State University-Dominguez Hills	CA	1	12538	0.4022	0.5978	0	0	0	001141	18
+110556	California State University-Fresno	CA	1	21605	0.4158	0.5842	0	0	0	001147	16
+110565	California State University-Fullerton	CA	1	38546	0.4413	0.5587	0	0	0	001137	16
+110574	California State University-East Bay	CA	1	9809	0.4145	0.5855	0	0	0	001138	16
+110583	California State University-Long Beach	CA	1	35924	0.4145	0.5855	0	0	0	001139	16
+110592	California State University-Los Angeles	CA	1	19562	0.4434	0.5566	0	0	0	001140	18
+110608	California State University-Northridge	CA	1	32691	0.4712	0.5288	0	0	0	001153	18
+110617	California State University-Sacramento	CA	1	28350	0.4497	0.5503	0	0	0	001150	18
+110635	University of California-Berkeley	CA	1	33068	0.4421	0.5579	0	0	0	001312	15
+110644	University of California-Davis	CA	1	32253	0.4138	0.5862	0	0	0	001313	15
+110653	University of California-Irvine	CA	1	30197	0.439	0.561	0	0	0	001314	15
+110662	University of California-Los Angeles	CA	1	33475	0.3964	0.6036	0	0	0	001315	15
+110671	University of California-Riverside	CA	1	22593	0.474	0.526	0	0	0	001316	15
+110680	University of California-San Diego	CA	1	34948	0.4516	0.5484	0	0	0	001317	15
+110705	University of California-Santa Barbara	CA	1	23113	0.4245	0.5755	0	0	0	001320	15
+110714	University of California-Santa Cruz	CA	1	17940	0.4723	0.5277	0	0	0	001321	15
+111081	California Institute of the Arts	CA	2	860	0.3965	0.6035	0	0	0	001132	19
+111188	Cal Poly Maritime Academy	CA	1	804	0.8197	0.1803	0	0	0	001134	22
+111948	Chapman University	CA	2	7478	0.3853	0.6147	0	0	0	001164	16
+111966	Charles R Drew University of Medicine and Science	CA	2	282	0.3688	0.6312	0	0	0	010365	26
+112075	Concordia University-Irvine	CA	2	1536	0.3932	0.6068	0	0	0	020705	17
+112260	Claremont McKenna College	CA	2	1388	0.5007	0.4993	0	0	0	001170	21
+112394	University of Silicon Valley	CA	3	455	0.7165	0.2835	0	0	0	001177	22
+113698	Dominican University of California	CA	2	1114	0.2819	0.7181	0	0	0	001196	19
+114813	Fresno Pacific University	CA	2	1544	0.272	0.728	0	0	0	001253	18
+115083	Golden Gate University	CA	2	259	0.6486	0.3514	0	0	0	001205	18
+115409	Harvey Mudd College	CA	2	921	0.4929	0.5071	0	0	0	001171	21
+115755	California State Polytechnic University-Humboldt	CA	1	5612	0.4563	0.5437	0	0	0	001149	18
+117104	Life Pacific University	CA	2	456	0.4627	0.5373	0	0	0	022706	22
+117140	University of La Verne	CA	2	3050	0.3993	0.6007	0	0	0	001216	17
+117168	Laguna College of Art and Design	CA	2	746	0.2493	0.7507	0	0	0	023305	30
+117557	Lincoln University	CA	2	204	0.6814	0.3186	0	0	0	006975	29
+117627	La Sierra University	CA	2	1116	0.4158	0.5842	0	0	0	001215	19
+117636	Loma Linda University	CA	2	909	0.2673	0.7327	0	0	0	001218	16
+117751	The Master's University and Seminary	CA	2	1622	0.5376	0.4624	0	0	0	001220	17
+117946	Loyola Marymount University	CA	2	7094	0.4784	0.5216	0	0	0	011649	16
+118693	Menlo College	CA	2	752	0.5745	0.4255	0	0	0	001236	29
+118888	Northeastern University Oakland	CA	2	464	0.4828	0.5172	0	0	0	002199	19
+119173	Mount Saint Mary's University	CA	2	1719	0.0791	0.9209	0	1	0	001243	18
+119605	National University	CA	2	10794	0.4718	0.5282	0	0	0	011460	18
+120254	Occidental College	CA	2	1877	0.4134	0.5866	0	0	0	001249	21
+120403	Otis College of Art and Design	CA	2	1223	0.2911	0.7089	0	0	0	001251	30
+120537	Hope International University	CA	2	564	0.4592	0.5408	0	0	0	001252	19
+120768	Pacific Oaks College	CA	2	312	0.1058	0.8942	0	0	0	001255	19
+120883	University of the Pacific	CA	2	3204	0.4494	0.5506	0	0	0	001329	17
+121150	Pepperdine University	CA	2	3553	0.4042	0.5958	0	0	0	010149	17
+121257	Pitzer College	CA	2	1227	0.4116	0.5884	0	0	0	001172	21
+121309	Point Loma Nazarene University	CA	2	3188	0.3485	0.6515	0	0	0	001262	18
+121345	Pomona College	CA	2	1666	0.4478	0.5522	0	0	0	001173	21
+121691	University of Redlands	CA	2	2049	0.4363	0.5637	0	0	0	001322	18
+122296	Samuel Merritt University	CA	2	718	0.1713	0.8287	0	0	0	007012	26
+122409	San Diego State University	CA	1	35377	0.4344	0.5656	0	0	0	001151	16
+122436	University of San Diego	CA	2	5671	0.4355	0.5645	0	0	0	010395	16
+122506	San Francisco Conservatory of Music	CA	2	226	0.5841	0.4159	0	0	0	001278	30
+122597	San Francisco State University	CA	1	18639	0.4634	0.5366	0	0	0	001154	16
+122612	University of San Francisco	CA	2	5287	0.3499	0.6501	0	0	0	001325	17
+122728	William Jessup University	CA	2	1294	0.4482	0.5518	0	0	0	001281	19
+122755	San Jose State University	CA	1	27601	0.5233	0.4767	0	0	0	001155	18
+122931	Santa Clara University	CA	2	6552	0.5055	0.4945	0	0	0	001326	17
+123165	Scripps College	CA	2	1113	0.0009	0.9991	0	1	0	001174	21
+123457	Simpson University	CA	2	809	0.5204	0.4796	0	0	0	001291	21
+123554	Saint Mary's College of California	CA	2	1947	0.4571	0.5429	0	0	0	001302	18
+123572	Sonoma State University	CA	1	5166	0.4042	0.5958	0	0	0	001156	18
+123651	Vanguard University of Southern California	CA	2	1933	0.3316	0.6684	0	0	0	001293	19
+123952	Southern California Institute of Architecture	CA	2	236	0.5551	0.4449	0	0	0	020758	32
+123961	University of Southern California	CA	2	20443	0.4782	0.5218	0	0	0	001328	15
+124292	Thomas Aquinas College	CA	2	566	0.4947	0.5053	0	0	0	023580	21
+125231	Walden University	MN	3	9136	0.1422	0.8578	0	0	1	025042	17
+125727	Westmont College	CA	2	1302	0.3902	0.6098	0	0	0	001341	21
+125763	Whittier College	CA	2	764	0.428	0.572	0	0	0	001342	21
+125897	Woodbury University	CA	2	779	0.4557	0.5443	0	0	0	001343	20
+126182	Adams State University	CO	1	1250	0.5736	0.4264	0	0	0	001345	18
+126562	University of Colorado Denver/Anschutz Medical Campus	CO	1	10519	0.44	0.56	0	0	0	004508	15
+126580	University of Colorado Colorado Springs	CO	1	8697	0.472	0.528	0	0	0	004509	16
+126614	University of Colorado Boulder	CO	1	31939	0.5268	0.4732	0	0	0	001370	15
+126669	Colorado Christian University	CO	2	5549	0.302	0.698	0	0	0	009401	18
+126678	Colorado College	CO	2	2014	0.4399	0.5601	0	0	0	001347	21
+126775	Colorado School of Mines	CO	1	6155	0.6811	0.3189	0	0	0	001348	15
+126818	Colorado State University-Fort Collins	CO	1	25538	0.4511	0.5489	0	0	0	001350	15
+126827	Colorado Technical University-Colorado Springs	CO	3	28086	0.3571	0.6429	0	0	0	010148	17
+127060	University of Denver	CO	2	6025	0.4508	0.5492	0	0	0	001371	15
+127185	Fort Lewis College	CO	1	3079	0.4739	0.5261	0	0	0	001353	22
+127565	Metropolitan State University of Denver	CO	1	15002	0.4525	0.5475	0	0	0	001360	18
+127653	Naropa University	CO	2	339	0.2979	0.7021	0	0	0	021175	19
+127714	Nazarene Bible College	CO	2	284	0.5106	0.4894	0	0	1	013007	24
+127741	University of Northern Colorado	CO	1	5598	0.3308	0.6692	0	0	0	001349	17
+127918	Regis University	CO	2	2627	0.3159	0.6841	0	0	0	001363	17
+127945	Rocky Mountain College of Art and Design	CO	3	2050	0.2366	0.7634	0	0	0	007649	22
+128106	Colorado State University Pueblo	CO	1	3042	0.4655	0.5345	0	0	0	001365	19
+128328	United States Air Force Academy	CO	1	4114	0.7049	0.2951	0	0	0	001369	22
+128391	Western Colorado University	CO	1	1586	0.5668	0.4332	0	0	0	001372	19
+128498	Albertus Magnus College	CT	2	991	0.3794	0.6206	0	0	0	001374	19
+128744	University of Bridgeport	CT	2	1534	0.2907	0.7093	0	0	0	001416	17
+128771	Central Connecticut State University	CT	1	7822	0.5398	0.4602	0	0	0	001378	18
+128780	Charter Oak State College	CT	1	1821	0.2131	0.7869	0	0	1	032343	21
+128902	Connecticut College	CT	2	1937	0.3934	0.6066	0	0	0	001379	21
+129020	University of Connecticut	CT	1	19835	0.4487	0.5513	0	0	0	001417	15
+129215	Eastern Connecticut State University	CT	1	3418	0.4102	0.5898	0	0	0	001425	20
+129242	Fairfield University	CT	2	5373	0.4217	0.5783	0	0	0	001385	17
+129525	University of Hartford	CT	2	4146	0.4161	0.5839	0	0	0	001422	17
+129534	Holy Apostles College and Seminary	CT	2	216	0.5231	0.4769	0	0	0	001389	19
+129774	Mitchell College	CT	2	377	0.5517	0.4483	0	0	0	001393	22
+129941	University of New Haven	CT	2	4841	0.3958	0.6042	0	0	0	001397	18
+130183	Post University	CT	3	13603	0.2735	0.7265	0	0	0	001401	18
+130226	Quinnipiac University	CT	2	6531	0.4001	0.5999	0	0	0	001402	17
+130253	Sacred Heart University	CT	2	7087	0.3616	0.6384	0	0	0	001403	17
+130314	University of Saint Joseph	CT	2	838	0.3138	0.6862	0	0	0	001409	18
+130493	Southern Connecticut State University	CT	1	6295	0.3997	0.6003	0	0	0	001406	18
+130590	Trinity College	CT	2	2146	0.4678	0.5322	0	0	0	001414	21
+130624	United States Coast Guard Academy	CT	1	1108	0.6327	0.3673	0	0	0	001415	22
+130697	Wesleyan University	CT	2	3067	0.4783	0.5217	0	0	0	001424	21
+130776	Western Connecticut State University	CT	1	3511	0.4981	0.5019	0	0	0	001380	19
+130794	Yale University	CT	2	6758	0.4851	0.5149	0	0	0	001426	15
+130934	Delaware State University	DE	1	4398	0.3518	0.6482	0	0	0	001428	19
+130943	University of Delaware	DE	1	19071	0.3977	0.6023	0	0	0	001431	15
+130989	Goldey-Beacom College	DE	2	691	0.4891	0.5109	0	0	0	001429	18
+131113	Wilmington University	DE	2	7906	0.3839	0.6161	0	0	0	007948	17
+131159	American University	DC	2	7266	0.3764	0.6236	0	0	0	001434	16
+131283	The Catholic University of America	DC	2	3154	0.4616	0.5384	0	0	0	001437	16
+131450	Gallaudet University	DC	2	812	0.4803	0.5197	0	0	0	001443	17
+131469	George Washington University	DC	2	11182	0.3632	0.6368	0	0	0	001444	15
+131496	Georgetown University	DC	2	7569	0.4104	0.5896	0	0	0	001445	15
+131520	Howard University	DC	2	10108	0.2672	0.7328	0	0	0	001448	16
+131876	Trinity Washington University	DC	2	1414	0.0233	0.9767	0	1	0	001460	19
+132408	Baptist University of Florida	FL	2	360	0.5333	0.4667	0	0	0	021596	22
+132471	Barry University	FL	2	2212	0.3757	0.6243	0	0	0	001466	17
+132602	Bethune-Cookman University	FL	2	2732	0.3745	0.6255	0	0	0	001467	21
+132657	Lynn University	FL	2	2859	0.5082	0.4918	0	0	0	001505	18
+132842	Albizu University-Miami	FL	2	287	0.1429	0.8571	0	0	0	010724	17
+132903	University of Central Florida	FL	1	59146	0.4657	0.5343	0	0	0	003954	15
+133465	South University-West Palm Beach	FL	3	251	0.2629	0.7371	0	0	0	013039	26
+133492	Eckerd College	FL	2	1888	0.2982	0.7018	0	0	0	001487	21
+133526	Edward Waters University	FL	2	1087	0.5299	0.4701	0	0	0	001478	22
+133553	Embry-Riddle Aeronautical University-Daytona Beach	FL	2	7860	0.72	0.28	0	0	0	001479	18
+133650	Florida Agricultural and Mechanical University	FL	1	7582	0.3428	0.6572	0	0	0	001480	16
+133669	Florida Atlantic University	FL	1	23757	0.4275	0.5725	0	0	0	001481	16
+133711	Flagler College	FL	2	2391	0.3187	0.6813	0	0	0	007893	22
+133809	Florida College	FL	2	588	0.4966	0.5034	0	0	0	001482	23
+133872	AdventHealth University	FL	2	1361	0.1396	0.8604	0	0	0	031155	26
+133881	Florida Institute of Technology	FL	2	3404	0.6698	0.3302	0	0	0	001469	16
+133951	Florida International University	FL	1	39508	0.447	0.553	0	0	0	009635	15
+133979	Florida Memorial University	FL	2	1183	0.4421	0.5579	0	0	0	001486	22
+134079	Florida Southern College	FL	2	2656	0.352	0.648	0	0	0	001488	19
+134097	Florida State University	FL	1	32212	0.4385	0.5615	0	0	0	001489	15
+134130	University of Florida	FL	1	35629	0.4535	0.5465	0	0	0	001535	15
+134237	Full Sail University	FL	3	25777	0.6692	0.3308	0	0	0	023621	18
+134945	Jacksonville University	FL	2	2930	0.4416	0.5584	0	0	0	001495	18
+135726	University of Miami	FL	2	12913	0.4546	0.5454	0	0	0	001536	15
+136172	University of North Florida	FL	1	13359	0.4187	0.5813	0	0	0	009841	16
+136215	Nova Southeastern University	FL	2	7240	0.284	0.716	0	0	0	001509	16
+136330	Palm Beach Atlantic University	FL	2	2603	0.3342	0.6658	0	0	0	008849	17
+136774	Ringling College of Art and Design	FL	2	1662	0.2545	0.7455	0	0	0	012574	30
+136950	Rollins College	FL	2	2631	0.3892	0.6108	0	0	0	001515	18
+137032	Saint Leo University	FL	2	6721	0.4172	0.5828	0	0	0	001526	17
+137351	University of South Florida	FL	1	37207	0.432	0.568	0	0	0	001537	15
+137476	St. Thomas University	FL	2	2214	0.5537	0.4463	0	0	0	001468	17
+137546	Stetson University	FL	2	2297	0.4306	0.5694	0	0	0	001531	18
+137564	Southeastern University	FL	2	4813	0.4035	0.5965	0	0	0	001521	17
+137847	The University of Tampa	FL	2	10572	0.4234	0.5766	0	0	0	001538	18
+137953	Trinity College of Jacksonville	FL	2	386	0.6114	0.3886	0	0	0	031019	22
+138275	Warner University	FL	2	756	0.5423	0.4577	0	0	0	008848	20
+138293	Webber International University	FL	2	813	0.7159	0.2841	0	0	0	001540	22
+138354	University of West Florida	FL	1	9330	0.4275	0.5725	0	0	0	003955	18
+138558	Abraham Baldwin Agricultural College	GA	1	3208	0.3971	0.6029	0	0	0	001541	23
+138600	Agnes Scott College	GA	2	836	0	1	0	1	0	001542	21
+138716	Albany State University	GA	1	5956	0.2661	0.7339	0	0	0	001544	19
+138868	Point University	GA	2	1996	0.506	0.494	0	0	0	001547	22
+138947	Clark Atlanta University	GA	2	3603	0.2276	0.7724	0	0	0	001559	16
+139144	Berry College	GA	2	2245	0.3759	0.6241	0	0	0	001554	20
+139199	Brenau University	GA	2	1029	0.0933	0.9067	0	1	0	001556	17
+139311	Clayton  State University	GA	1	4348	0.3013	0.6987	0	0	0	008976	19
+139366	Columbus State University	GA	1	5625	0.4316	0.5684	0	0	0	001561	18
+139393	Covenant College	GA	2	939	0.4846	0.5154	0	0	0	003484	21
+139463	Dalton State College	GA	1	4553	0.3576	0.6424	0	0	0	003956	22
+139579	South University-Savannah	GA	3	270	0.2444	0.7556	0	0	0	013039	18
+139630	Emmanuel University	GA	2	775	0.5548	0.4452	0	0	0	001563	22
+139658	Emory University	GA	2	7298	0.4316	0.5684	0	0	0	001564	15
+139719	Fort Valley State University	GA	1	2684	0.3316	0.6684	0	0	0	001566	20
+139755	Georgia Institute of Technology-Main Campus	GA	1	18785	0.5963	0.4037	0	0	0	001569	15
+139764	Georgia Southwestern State University	GA	1	2424	0.3197	0.6803	0	0	0	001573	19
+139861	Georgia College & State University	GA	1	5947	0.3538	0.6462	0	0	0	001602	18
+139931	Georgia Southern University	GA	1	21790	0.4291	0.5709	0	0	0	001572	16
+139940	Georgia State University	GA	1	26623	0.408	0.592	0	0	0	001574	15
+139959	University of Georgia	GA	1	32137	0.428	0.572	0	0	0	001598	15
+139968	Gordon State College	GA	1	2544	0.3243	0.6757	0	0	0	001575	23
+140234	LaGrange College	GA	2	636	0.5503	0.4497	0	0	0	001578	22
+140252	Life University	GA	2	893	0.4905	0.5095	0	0	0	020748	18
+140340	Herzing University-Atlanta	GA	2	387	0.1395	0.8605	0	0	0	009621	22
+140447	Mercer University	GA	2	4500	0.354	0.646	0	0	0	001580	16
+140553	Morehouse College	GA	2	2844	1	0	1	0	0	001582	21
+140571	Morris Brown College	GA	2	432	0.4514	0.5486	0	0	0	001583	-2
+140696	Oglethorpe University	GA	2	1352	0.372	0.628	0	0	0	001586	21
+140720	Paine College	GA	2	388	0.4201	0.5799	0	0	0	001587	21
+140818	Piedmont University	GA	2	1117	0.3375	0.6625	0	0	0	001588	18
+140872	Reinhardt University	GA	2	1066	0.5441	0.4559	0	0	0	001589	22
+140951	Savannah College of Art and Design	GA	2	15243	0.2944	0.7056	0	0	0	021415	18
+140960	Savannah State University	GA	1	2833	0.3749	0.6251	0	0	0	001590	20
+140988	Shorter University	GA	2	1028	0.5146	0.4854	0	0	0	001591	20
+141060	Spelman College	GA	2	3414	0.0498	0.9502	0	1	0	001594	21
+141167	Thomas University	GA	2	998	0.4148	0.5852	0	0	0	001555	19
+141185	Toccoa Falls College	GA	2	875	0.3829	0.6171	0	0	0	001596	22
+141237	Truett McConnell University	GA	2	744	0.5202	0.4798	0	0	0	001597	22
+141264	Valdosta State University	GA	1	6622	0.3201	0.6799	0	0	0	001599	17
+141325	Wesleyan College	GA	2	400	0	1	0	1	0	001600	22
+141334	University of West Georgia	GA	1	7520	0.3797	0.6203	0	0	0	001601	17
+141361	Young Harris College	GA	2	755	0.4424	0.5576	0	0	0	001604	21
+141486	Chaminade University of Honolulu	HI	2	1672	0.2901	0.7099	0	0	0	001605	19
+141565	University of Hawaii at Hilo	HI	1	2160	0.3745	0.6255	0	0	0	001611	17
+141574	University of Hawaii at Manoa	HI	1	15029	0.4088	0.5912	0	0	0	001610	15
+141644	Hawaii Pacific University	HI	2	2392	0.362	0.638	0	0	0	007279	18
+141981	University of Hawaii-West Oahu	HI	1	2519	0.3462	0.6538	0	0	0	021078	22
+142115	Boise State University	ID	1	17674	0.4272	0.5728	0	0	0	001616	16
+142276	Idaho State University	ID	1	7583	0.4099	0.5901	0	0	0	001620	16
+142285	University of Idaho	ID	1	7747	0.5122	0.4878	0	0	0	001626	16
+142294	The College of Idaho	ID	2	1041	0.4861	0.5139	0	0	0	001617	22
+142328	Lewis-Clark State College	ID	1	2385	0.3623	0.6377	0	0	0	001621	22
+142461	Northwest Nazarene University	ID	2	1024	0.4395	0.5605	0	0	0	001624	18
+143048	School of the Art Institute of Chicago	IL	2	2805	0.2271	0.7729	0	0	0	001753	30
+143084	Augustana College	IL	2	2490	0.4687	0.5313	0	0	0	001633	21
+143118	Aurora University	IL	2	3974	0.3344	0.6656	0	0	0	001634	17
+143288	Blackburn College	IL	2	471	0.4204	0.5796	0	0	0	001639	22
+143358	Bradley University	IL	2	3574	0.4891	0.5109	0	0	0	001641	17
+144005	Chicago State University	IL	1	1384	0.3049	0.6951	0	0	0	001694	18
+144050	University of Chicago	IL	2	7569	0.5423	0.4577	0	0	0	001774	15
+144281	Columbia College Chicago	IL	2	5368	0.3957	0.6043	0	0	0	001665	19
+144351	Concordia University-Chicago	IL	2	1323	0.4754	0.5246	0	0	0	001666	18
+144740	DePaul University	IL	2	14090	0.4491	0.5509	0	0	0	001671	16
+144883	East-West University	IL	2	468	0.5	0.5	0	0	0	021686	21
+144892	Eastern Illinois University	IL	1	4188	0.3983	0.6017	0	0	0	001674	18
+144962	Elmhurst University	IL	2	3006	0.3812	0.6188	0	0	0	001676	18
+144971	Eureka College	IL	2	522	0.5517	0.4483	0	0	0	001678	22
+145336	Governors State University	IL	1	2556	0.3685	0.6315	0	0	0	009145	18
+145372	Greenville University	IL	2	955	0.533	0.467	0	0	0	001684	20
+145600	University of Illinois Chicago	IL	1	22170	0.4654	0.5346	0	0	0	001776	15
+145619	Benedictine University	IL	2	1942	0.5175	0.4825	0	0	0	001767	18
+145637	University of Illinois Urbana-Champaign	IL	1	36258	0.52	0.48	0	0	0	001775	15
+145646	Illinois Wesleyan University	IL	2	1582	0.5038	0.4962	0	0	0	001696	22
+145691	Illinois College	IL	2	930	0.4796	0.5204	0	0	0	001688	21
+145725	Illinois Institute of Technology	IL	2	2833	0.6555	0.3445	0	0	0	001691	16
+145813	Illinois State University	IL	1	19057	0.4324	0.5676	0	0	0	001692	16
+146339	Judson University	IL	2	708	0.5904	0.4096	0	0	0	001700	20
+146427	Knox College	IL	2	1127	0.504	0.496	0	0	0	001704	21
+146481	Lake Forest College	IL	2	1813	0.4335	0.5665	0	0	0	001706	21
+146612	Lewis University	IL	2	4015	0.4949	0.5051	0	0	0	001707	18
+146719	Loyola University Chicago	IL	2	11737	0.3083	0.6917	0	0	0	001710	16
+147013	McKendree University	IL	2	1752	0.4589	0.5411	0	0	0	001722	19
+147129	Methodist College	IL	2	245	0.098	0.902	0	0	0	006228	26
+147244	Millikin University	IL	2	1382	0.4638	0.5362	0	0	0	001724	22
+147341	Monmouth College	IL	2	702	0.5356	0.4644	0	0	0	001725	21
+147369	Moody Bible Institute	IL	2	1510	0.5417	0.4583	0	0	0	001727	24
+147536	National Louis University	IL	2	4406	0.2519	0.7481	0	0	0	001733	17
+147660	North Central College	IL	2	2428	0.4864	0.5136	0	0	0	001734	20
+147679	North Park University	IL	2	1818	0.44	0.56	0	0	0	001735	18
+147703	Northern Illinois University	IL	1	11301	0.47	0.53	0	0	0	001737	16
+147767	Northwestern University	IL	2	9201	0.4568	0.5432	0	0	0	001739	15
+147776	Northeastern Illinois University	IL	1	3982	0.4269	0.5731	0	0	0	001693	18
+147828	Olivet Nazarene University	IL	2	2603	0.4591	0.5409	0	0	0	001741	18
+148016	Principia College	IL	2	339	0.587	0.413	0	0	0	001744	21
+148131	Quincy University	IL	2	1010	0.5881	0.4119	0	0	0	001745	22
+148405	Rockford University	IL	2	972	0.4897	0.5103	0	0	0	001748	20
+148487	Roosevelt University	IL	2	2849	0.371	0.629	0	0	0	001749	17
+148496	Dominican University	IL	2	2561	0.305	0.695	0	0	0	001750	18
+148575	Saint Francis Medical Center College of Nursing	IL	2	273	0.1538	0.8462	0	0	0	006240	26
+148584	University of St Francis	IL	2	1223	0.3467	0.6533	0	0	0	001664	17
+148627	Saint Xavier University	IL	2	3096	0.3889	0.6111	0	0	0	001768	18
+148654	University of Illinois Springfield	IL	1	2263	0.4375	0.5625	0	0	0	009333	18
+149222	Southern Illinois University-Carbondale	IL	1	8494	0.4787	0.5213	0	0	0	001758	16
+149231	Southern Illinois University Edwardsville	IL	1	8750	0.4234	0.5766	0	0	0	001759	17
+149505	Trinity Christian College	IL	2	820	0.4305	0.5695	0	0	0	001771	22
+149772	Western Illinois University	IL	1	4410	0.4122	0.5878	0	0	0	001780	18
+149781	Wheaton College	IL	2	2121	0.4573	0.5427	0	0	0	001781	21
+150066	Anderson University	IN	2	1057	0.5166	0.4834	0	0	0	001785	20
+150136	Ball State University	IN	1	13988	0.3918	0.6082	0	0	0	001786	16
+150145	Bethel University	IN	2	1008	0.4385	0.5615	0	0	0	001787	20
+150163	Butler University	IN	2	4317	0.3998	0.6002	0	0	0	001788	18
+150172	Calumet College of Saint Joseph	IN	2	529	0.673	0.327	0	0	0	001834	20
+150400	DePauw University	IN	2	1905	0.4992	0.5008	0	0	0	001792	21
+150455	Earlham College	IN	2	670	0.4746	0.5254	0	0	0	001793	21
+150534	University of Evansville	IN	2	1539	0.3983	0.6017	0	0	0	001795	19
+150604	Franklin College	IN	2	900	0.5011	0.4989	0	0	0	001798	21
+150668	Goshen College	IN	2	773	0.4179	0.5821	0	0	0	001799	22
+150677	Grace College and Theological Seminary	IN	2	1464	0.4057	0.5943	0	0	0	001800	19
+150756	Hanover College	IN	2	1031	0.4995	0.5005	0	0	0	001801	21
+150774	Holy Cross College	IN	2	639	0.6651	0.3349	0	0	0	007263	21
+150941	Huntington University	IN	2	1082	0.3882	0.6118	0	0	0	001803	20
+151102	Purdue University Fort Wayne	IN	1	5484	0.5215	0.4785	0	0	0	001828	19
+151111	Indiana University-Indianapolis	IN	1	13830	0.3274	0.6726	0	0	0	001813	16
+151263	University of Indianapolis	IN	2	3005	0.4116	0.5884	0	0	0	001804	17
+151290	Indiana Institute of Technology	IN	2	1441	0.6037	0.3963	0	0	0	001805	18
+151324	Indiana State University	IN	1	6188	0.443	0.557	0	0	0	001807	17
+151333	Indiana University-Kokomo	IN	1	2352	0.3321	0.6679	0	0	0	001814	20
+151342	Indiana University-South Bend	IN	1	3933	0.346	0.654	0	0	0	001816	19
+151351	Indiana University-Bloomington	IN	1	37806	0.5007	0.4993	0	0	0	001809	15
+151360	Indiana University-Northwest	IN	1	2661	0.2623	0.7377	0	0	0	001815	20
+151379	Indiana University-Southeast	IN	1	3170	0.3776	0.6224	0	0	0	001817	19
+151388	Indiana University-East	IN	1	2589	0.3353	0.6647	0	0	0	001811	20
+151777	Manchester University	IN	2	936	0.5214	0.4786	0	0	0	001820	20
+151786	Marian University	IN	2	2266	0.4276	0.5724	0	0	0	001821	17
+151801	Indiana Wesleyan University-Marion	IN	2	1974	0.3982	0.6018	0	0	0	001822	20
+152080	University of Notre Dame	IN	2	8818	0.5127	0.4873	0	0	0	001840	15
+152099	Oakland City University	IN	2	499	0.6192	0.3808	0	0	0	001824	17
+152318	Rose-Hulman Institute of Technology	IN	2	2309	0.7557	0.2443	0	0	0	001830	28
+152336	University of Saint Francis-Fort Wayne	IN	2	1567	0.3274	0.6726	0	0	0	001832	19
+152381	Saint Mary-of-the-Woods College	IN	2	853	0.3142	0.6858	0	0	0	001835	20
+152390	Saint Mary's College	IN	2	1458	0	1	0	1	0	001836	21
+152530	Taylor University	IN	2	2025	0.4593	0.5407	0	0	0	001838	22
+152567	Trine University	IN	2	2324	0.6097	0.3903	0	0	0	001839	22
+152600	Valparaiso University	IN	2	2083	0.4325	0.5675	0	0	0	001842	17
+152673	Wabash College	IN	2	866	1	0	1	0	0	001844	21
+152798	Allen College	IA	2	261	0.0766	0.9234	0	0	0	030691	26
+152992	Briar Cliff University	IA	2	624	0.5401	0.4599	0	0	0	001846	17
+153001	Buena Vista University	IA	2	1366	0.3653	0.6347	0	0	0	001847	19
+153108	Central College	IA	2	1070	0.5486	0.4514	0	0	0	001850	21
+153126	Clarke University	IA	2	742	0.5404	0.4596	0	0	0	001852	17
+153144	Coe College	IA	2	1164	0.5043	0.4957	0	0	0	001854	21
+153162	Cornell College	IA	2	1086	0.5368	0.4632	0	0	0	001856	21
+153250	Dordt University	IA	2	1597	0.4959	0.5041	0	0	0	001859	20
+153269	Drake University	IA	2	2543	0.3921	0.6079	0	0	0	001860	17
+153278	University of Dubuque	IA	2	1440	0.6063	0.3938	0	0	0	001891	19
+153320	Faith Baptist Bible College and Theological Seminary	IA	2	405	0.4593	0.5407	0	0	0	007121	22
+153366	Graceland University-Lamoni	IA	2	798	0.5877	0.4123	0	0	0	001866	18
+153375	Grand View University	IA	2	1486	0.4529	0.5471	0	0	0	001867	20
+153384	Grinnell College	IA	2	1729	0.4563	0.5437	0	0	0	001868	21
+153603	Iowa State University	IA	1	25367	0.552	0.448	0	0	0	001869	15
+153658	University of Iowa	IA	1	22264	0.4335	0.5665	0	0	0	001892	15
+153825	Loras College	IA	2	1083	0.5854	0.4146	0	0	0	001873	22
+153834	Luther College	IA	2	1379	0.4793	0.5207	0	0	0	001874	21
+153861	Maharishi International University	IA	2	922	0.2137	0.7863	0	0	0	011113	18
+153977	Mercy College of Health Sciences	IA	2	867	0.1269	0.8731	0	0	0	006273	26
+154004	Morningside University	IA	2	1163	0.4884	0.5116	0	0	0	001879	18
+154013	Mount Mercy University	IA	2	1107	0.4137	0.5863	0	0	0	001880	19
+154022	The University of Arizona Global Campus	AZ	1	20152	0.3896	0.6104	0	0	0	001881	17
+154095	University of Northern Iowa	IA	1	7529	0.387	0.613	0	0	0	001890	18
+154101	Northwestern College	IA	2	1175	0.4766	0.5234	0	0	0	001883	19
+154235	Saint Ambrose University	IA	2	1916	0.4692	0.5308	0	0	0	001889	17
+154350	Simpson College	IA	2	1227	0.5045	0.4955	0	0	0	001887	22
+154493	Upper Iowa University	IA	2	1994	0.4112	0.5888	0	0	0	001893	18
+154518	Waldorf University	IA	2	1827	0.6289	0.3711	0	0	0	001895	19
+154527	Wartburg College	IA	2	1452	0.5544	0.4456	0	0	0	001896	21
+154590	William Penn University	IA	2	1301	0.5327	0.4673	0	0	0	001900	22
+154688	Baker University	KS	2	1100	0.4736	0.5264	0	0	0	001903	17
+154712	Benedictine College	KS	2	2272	0.5053	0.4947	0	0	0	010256	22
+154721	Bethany College	KS	2	569	0.6643	0.3357	0	0	0	001904	22
+154749	Bethel College-North Newton	KS	2	504	0.506	0.494	0	0	0	001905	22
+154855	Central Christian College of Kansas	KS	2	380	0.5632	0.4368	0	0	0	001908	22
+155025	Emporia State University	KS	1	2239	0.3595	0.6405	0	0	0	001927	18
+155061	Fort Hays State University	KS	1	9733	0.3798	0.6202	0	0	0	001915	18
+155089	Friends University	KS	2	1048	0.5019	0.4981	0	0	0	001918	18
+155317	University of Kansas	KS	1	21217	0.4643	0.5357	0	0	0	001948	15
+155335	Newman University	KS	2	851	0.3514	0.6486	0	0	0	001939	19
+155399	Kansas State University	KS	1	15142	0.4874	0.5126	0	0	0	001928	15
+155414	Kansas Wesleyan University	KS	2	956	0.568	0.432	0	0	0	001929	22
+155511	McPherson College	KS	2	872	0.6732	0.3268	0	0	0	001933	22
+155520	MidAmerica Nazarene University	KS	2	983	0.4832	0.5168	0	0	0	007032	19
+155627	Ottawa University-Ottawa	KS	2	870	0.6184	0.3816	0	0	0	001937	22
+155636	Ottawa University-Kansas City	KS	2	219	0.1872	0.8128	0	0	0	001937	20
+155681	Pittsburg State University	KS	1	4210	0.4931	0.5069	0	0	0	001926	18
+155812	University of Saint Mary	KS	2	925	0.5503	0.4497	0	0	0	001943	19
+155900	Southwestern College	KS	2	924	0.6634	0.3366	0	0	0	001940	22
+155937	Sterling College	KS	2	538	0.5836	0.4164	0	0	0	001945	22
+155973	Tabor College	KS	2	494	0.6053	0.3947	0	0	0	001946	22
+156082	Washburn University	KS	1	4562	0.3387	0.6613	0	0	0	001949	19
+156125	Wichita State University	KS	1	10780	0.438	0.562	0	0	0	001950	16
+156189	Alice Lloyd College	KY	2	558	0.4946	0.5054	0	0	0	001951	22
+156213	Asbury University	KY	2	1420	0.3845	0.6155	0	0	0	001952	20
+156286	Bellarmine University	KY	2	2161	0.3901	0.6099	0	0	0	001954	17
+156295	Berea College	KY	2	1513	0.4098	0.5902	0	0	0	001955	21
+156356	Brescia University	KY	2	545	0.4459	0.5541	0	0	0	001958	22
+156365	Campbellsville University	KY	2	2840	0.3933	0.6067	0	0	0	001959	18
+156408	Centre College	KY	2	1400	0.48	0.52	0	0	0	001961	21
+156471	Galen College of Nursing-Louisville	KY	3	4801	0.1089	0.8911	0	0	0	030837	26
+156541	University of the Cumberlands	KY	2	6941	0.3191	0.6809	0	0	0	001962	17
+156620	Eastern Kentucky University	KY	1	12318	0.4032	0.5968	0	0	0	001963	17
+156745	Georgetown College	KY	2	1097	0.5278	0.4722	0	0	0	001964	21
+157058	Kentucky State University	KY	1	1309	0.4179	0.5821	0	0	0	001968	22
+157076	Kentucky Wesleyan College	KY	2	842	0.5012	0.4988	0	0	0	001969	22
+157085	University of Kentucky	KY	1	24763	0.4162	0.5838	0	0	0	001989	15
+157100	Kentucky Christian University	KY	2	429	0.69	0.31	0	0	0	001965	22
+157216	Lindsey Wilson University	KY	2	1585	0.4334	0.5666	0	0	0	001972	18
+157289	University of Louisville	KY	1	14727	0.4355	0.5645	0	0	0	001999	15
+157377	Midway University	KY	2	1262	0.3669	0.6331	0	0	0	001975	20
+157386	Morehead State University	KY	1	4578	0.3912	0.6088	0	0	0	001976	18
+157401	Murray State University	KY	1	6688	0.3946	0.6054	0	0	0	001977	18
+157447	Northern Kentucky University	KY	1	8246	0.4138	0.5862	0	0	0	009275	17
+157535	University of Pikeville	KY	2	1135	0.4819	0.5181	0	0	0	001980	17
+157748	The Southern Baptist Theological Seminary	KY	2	848	0.5637	0.4363	0	0	0	001982	24
+157757	Spalding University	KY	2	583	0.3894	0.6106	0	0	0	001960	18
+157809	Thomas More University	KY	2	1293	0.5066	0.4934	0	0	0	002001	20
+157818	Transylvania University	KY	2	1005	0.4279	0.5721	0	0	0	001987	21
+157863	Union Commonwealth University	KY	2	746	0.6113	0.3887	0	0	0	001988	20
+157951	Western Kentucky University	KY	1	12155	0.3876	0.6124	0	0	0	002002	17
+158477	Centenary College of Louisiana	LA	2	685	0.4964	0.5036	0	0	0	002003	21
+158802	Dillard University	LA	2	1063	0.2766	0.7234	0	0	0	002004	21
+159009	Grambling State University	LA	1	4164	0.3893	0.6107	0	0	0	002006	18
+159373	Louisiana State University Health Sciences Center-New Orleans	LA	1	862	0.1323	0.8677	0	0	0	002014	25
+159382	Louisiana State University at Alexandria	LA	1	5632	0.2695	0.7305	0	0	0	002011	22
+159391	Louisiana State University and Agricultural & Mechanical College	LA	1	30594	0.4337	0.5663	0	0	0	002010	15
+159416	Louisiana State University-Shreveport	LA	1	2153	0.4357	0.5643	0	0	0	002013	18
+159568	Louisiana Christian University	LA	2	672	0.5923	0.4077	0	0	0	002007	20
+159647	Louisiana Tech University	LA	1	8312	0.5638	0.4362	0	0	0	002008	16
+159656	Loyola University New Orleans	LA	2	2812	0.3567	0.6433	0	0	0	002016	17
+159717	McNeese State University	LA	1	5005	0.3834	0.6166	0	0	0	002017	18
+159939	University of New Orleans	LA	1	4638	0.5166	0.4834	0	0	0	002015	16
+159948	New Orleans Baptist Theological Seminary	LA	2	865	0.6301	0.3699	0	0	0	002019	24
+159966	Nicholls State University	LA	1	4737	0.3895	0.6105	0	0	0	002005	19
+159993	University of Louisiana at Monroe	LA	1	5022	0.3562	0.6438	0	0	0	002020	17
+160038	Northwestern State University of Louisiana	LA	1	5519	0.2856	0.7144	0	0	0	002021	18
+160065	University of Holy Cross	LA	2	471	0.1529	0.8471	0	0	0	002023	20
+160074	Franciscan Missionaries of Our Lady University	LA	2	821	0.1315	0.8685	0	0	0	031062	26
+160612	Southeastern Louisiana University	LA	1	9514	0.3852	0.6148	0	0	0	002024	18
+160621	Southern University and A & M College	LA	1	5519	0.3265	0.6735	0	0	0	002025	16
+160630	Southern University at New Orleans	LA	1	1055	0.2919	0.7081	0	0	0	002026	19
+160658	University of Louisiana at Lafayette	LA	1	12428	0.4122	0.5878	0	0	0	002031	15
+160755	Tulane University of Louisiana	LA	2	7767	0.3802	0.6198	0	0	0	002029	15
+160904	Xavier University of Louisiana	LA	2	2628	0.2466	0.7534	0	0	0	002032	19
+160959	College of the Atlantic	ME	2	353	0.2776	0.7224	0	0	0	011385	21
+160977	Bates College	ME	2	1760	0.4818	0.5182	0	0	0	002036	21
+161004	Bowdoin College	ME	2	1873	0.4794	0.5206	0	0	0	002038	21
+161086	Colby College	ME	2	2407	0.4882	0.5118	0	0	0	002039	21
+161217	University of Maine at Augusta	ME	1	2659	0.3287	0.6713	0	0	0	006760	22
+161226	University of Maine at Farmington	ME	1	1140	0.3553	0.6447	0	0	0	002040	22
+161235	University of Maine at Fort Kent	ME	1	599	0.2705	0.7295	0	0	0	002041	22
+161253	University of Maine	ME	1	8496	0.5215	0.4785	0	0	0	002053	15
+161299	Maine Maritime Academy	ME	1	942	0.8004	0.1996	0	0	0	002044	22
+161341	University of Maine at Presque Isle	ME	1	1913	0.4302	0.5698	0	0	0	002033	22
+161457	University of New England	ME	2	2135	0.3194	0.6806	0	0	0	002050	16
+161509	Maine College of Art & Design	ME	2	415	0.2193	0.7807	0	0	0	011673	30
+161518	Saint Joseph's College of Maine	ME	2	964	0.3683	0.6317	0	0	0	002051	18
+161554	University of Southern Maine	ME	1	4222	0.4133	0.5867	0	0	0	002054	18
+161563	Thomas College	ME	2	647	0.5363	0.4637	0	0	0	002052	20
+161572	Unity Environmental University	ME	2	6483	0.2329	0.7671	0	0	0	006858	20
+161873	University of Baltimore	MD	1	1133	0.3981	0.6019	0	0	0	002102	18
+162007	Bowie State University	MD	1	5043	0.3976	0.6024	0	0	0	002062	18
+162061	Capitol Technology University	MD	2	315	0.819	0.181	0	0	0	001436	17
+162210	Washington Adventist University	MD	2	452	0.4447	0.5553	0	0	0	002067	20
+162283	Coppin State University	MD	1	1844	0.2554	0.7446	0	0	0	002068	20
+162584	Frostburg State University	MD	1	2909	0.4579	0.5421	0	0	0	002072	18
+162654	Goucher College	MD	2	964	0.361	0.639	0	0	0	002073	21
+162760	Hood College	MD	2	1194	0.3451	0.6549	0	0	0	002076	18
+162928	Johns Hopkins University	MD	2	5693	0.4506	0.5494	0	0	0	002077	15
+163046	Loyola University Maryland	MD	2	3869	0.4391	0.5609	0	0	0	002078	18
+163204	University of Maryland Global Campus	MD	1	49664	0.5446	0.4554	0	0	0	011644	18
+163259	University of Maryland Baltimore	MD	1	958	0.1701	0.8299	0	0	0	002104	27
+163268	University of Maryland-Baltimore County	MD	1	10701	0.5441	0.4559	0	0	0	002105	15
+163286	University of Maryland-College Park	MD	1	30760	0.5069	0.4931	0	0	0	002103	15
+163295	Maryland Institute College of Art	MD	2	1189	0.2372	0.7628	0	0	0	002080	30
+163338	University of Maryland Eastern Shore	MD	1	2391	0.458	0.542	0	0	0	002106	16
+163453	Morgan State University	MD	1	9019	0.3864	0.6136	0	0	0	002083	16
+163462	Mount St. Mary's University	MD	2	1768	0.4972	0.5028	0	0	0	002086	19
+163532	Ner Israel Rabbinical College	MD	2	280	1	0	1	0	0	002087	24
+163578	Notre Dame of Maryland University	MD	2	709	0.213	0.787	0	0	0	002065	18
+163851	Salisbury University	MD	1	6057	0.4349	0.5651	0	0	0	002091	18
+163912	St. Mary's College of Maryland	MD	1	1603	0.4011	0.5989	0	0	0	002095	21
+163976	St. John's College	MD	2	471	0.5074	0.4926	0	0	0	002092	21
+164076	Towson University	MD	1	16136	0.4136	0.5864	0	0	0	002099	18
+164155	United States Naval Academy	MD	1	4474	0.7041	0.2959	0	0	0	002101	21
+164173	Stevenson University	MD	2	3102	0.3901	0.6099	0	0	0	002107	18
+164216	Washington College	MD	2	891	0.4388	0.5612	0	0	0	002108	21
+164270	McDaniel College	MD	2	1617	0.4416	0.5584	0	0	0	002109	18
+164368	Hult International Business School	MA	2	618	0.6019	0.3981	0	0	0	041432	29
+164447	American International College	MA	2	1017	0.5447	0.4553	0	0	0	002114	17
+164465	Amherst College	MA	2	1911	0.4505	0.5495	0	0	0	002115	21
+164562	Assumption University	MA	2	1669	0.4554	0.5446	0	0	0	002118	19
+164580	Babson College	MA	2	2728	0.5601	0.4399	0	0	0	002121	29
+164632	Bay Path University	MA	2	1108	0.0009	0.9991	0	1	0	002122	18
+164739	Bentley University	MA	2	4474	0.6062	0.3938	0	0	0	002124	18
+164748	Berklee College of Music	MA	2	7468	0.5497	0.4503	0	0	0	002126	18
+164924	Boston College	MA	2	10085	0.4776	0.5224	0	0	0	002128	15
+164988	Boston University	MA	2	18248	0.4187	0.5813	0	0	0	002130	15
+165015	Brandeis University	MA	2	3618	0.429	0.571	0	0	0	002133	15
+165024	Bridgewater State University	MA	1	7829	0.4274	0.5726	0	0	0	002183	18
+165167	Cambridge College	MA	2	532	0.1936	0.8064	0	0	0	021829	18
+165334	Clark University	MA	2	2214	0.4345	0.5655	0	0	0	002139	16
+165529	Curry College	MA	2	1780	0.427	0.573	0	0	0	002143	20
+165574	Dean College	MA	2	1089	0.4922	0.5078	0	0	0	002144	22
+165662	Emerson College	MA	2	3870	0.3426	0.6574	0	0	0	002146	18
+165671	Emmanuel College	MA	2	1854	0.2357	0.7643	0	0	0	002147	21
+165699	Endicott College	MA	2	3125	0.3411	0.6589	0	0	0	002148	18
+165802	Fisher College	MA	2	1167	0.4764	0.5236	0	0	0	002150	22
+165820	Fitchburg State University	MA	1	2752	0.4735	0.5265	0	0	0	002184	18
+165866	Framingham State University	MA	1	2566	0.4579	0.5421	0	0	0	002185	18
+165936	Gordon College	MA	2	1278	0.4249	0.5751	0	0	0	002153	21
+166018	Hampshire College	MA	2	839	0.3754	0.6246	0	0	0	004661	21
+166027	Harvard University	MA	2	7601	0.4623	0.5377	0	0	0	002155	15
+166124	College of the Holy Cross	MA	2	3106	0.4601	0.5399	0	0	0	002141	21
+166391	Lasell University	MA	2	1226	0.3532	0.6468	0	0	0	002158	18
+166452	Lesley University	MA	2	1122	0.2923	0.7077	0	0	0	002160	17
+166513	University of Massachusetts-Lowell	MA	1	11434	0.5765	0.4235	0	0	0	002161	16
+166629	University of Massachusetts-Amherst	MA	1	23671	0.4773	0.5227	0	0	0	002221	15
+166638	University of Massachusetts-Boston	MA	1	11512	0.4455	0.5545	0	0	0	002222	16
+166656	Massachusetts College of Pharmacy and Health Sciences	MA	2	3451	0.2283	0.7717	0	0	0	002165	26
+166674	Massachusetts College of Art and Design	MA	1	1831	0.2469	0.7531	0	0	0	002180	30
+166683	Massachusetts Institute of Technology	MA	2	4535	0.5184	0.4816	0	0	0	002178	15
+166692	Massachusetts Maritime Academy	MA	1	1395	0.8538	0.1462	0	0	0	002181	20
+166850	Merrimack College	MA	2	3916	0.464	0.536	0	0	0	002120	18
+166911	Montserrat College of Art	MA	2	226	0.2788	0.7212	0	0	0	020630	22
+166939	Mount Holyoke College	MA	2	2169	0	1	0	1	0	002192	21
+167057	The New England Conservatory of Music	MA	2	393	0.5522	0.4478	0	0	0	002194	30
+167260	Nichols College	MA	2	1163	0.6586	0.3414	0	0	0	002197	19
+167288	Massachusetts College of Liberal Arts	MA	1	713	0.446	0.554	0	0	0	002187	21
+167358	Northeastern University	MA	2	17326	0.4343	0.5657	0	0	0	002199	15
+167394	College of Our Lady of the Elms	MA	2	949	0.2708	0.7292	0	0	0	002140	19
+167598	Regis College	MA	2	956	0.2165	0.7835	0	0	0	002206	18
+167729	Salem State University	MA	1	4291	0.364	0.636	0	0	0	002188	18
+167783	Simmons University	MA	2	1670	0	1	0	1	0	002208	17
+167835	Smith College	MA	2	2544	0.0004	0.9996	0	1	0	002209	21
+167899	Springfield College	MA	2	1751	0.5151	0.4849	0	0	0	002211	17
+167987	University of Massachusetts-Dartmouth	MA	1	5221	0.4786	0.5214	0	0	0	002210	16
+167996	Stonehill College	MA	2	2528	0.4573	0.5427	0	0	0	002217	21
+168005	Suffolk University	MA	2	4268	0.3568	0.6432	0	0	0	002218	17
+168148	Tufts University	MA	2	7061	0.4346	0.5654	0	0	0	002219	15
+168218	Wellesley College	MA	2	2300	0.0013	0.9987	0	1	0	002224	21
+168227	Wentworth Institute of Technology	MA	2	3747	0.7353	0.2647	0	0	0	002225	20
+168254	Western New England University	MA	2	2603	0.5643	0.4357	0	0	0	002226	17
+168263	Westfield State University	MA	1	3615	0.447	0.553	0	0	0	002189	18
+168281	Wheaton College (Massachusetts)	MA	2	1773	0.3457	0.6543	0	0	0	002227	21
+168342	Williams College	MA	2	2076	0.4754	0.5246	0	0	0	002229	21
+168421	Worcester Polytechnic Institute	MA	2	5447	0.6745	0.3255	0	0	0	002233	16
+168430	Worcester State University	MA	1	3930	0.3957	0.6043	0	0	0	002190	18
+168528	Adrian College	MI	2	1604	0.5742	0.4258	0	0	0	002234	22
+168546	Albion College	MI	2	1300	0.4677	0.5323	0	0	0	002235	21
+168591	Alma College	MI	2	1148	0.4747	0.5253	0	0	0	002236	22
+168740	Andrews University	MI	2	1224	0.482	0.518	0	0	0	002238	17
+168786	Aquinas College	MI	2	1083	0.4755	0.5245	0	0	0	002239	21
+168847	Baker College	MI	2	3026	0.2135	0.7865	0	0	0	004673	19
+169080	Calvin University	MI	2	3193	0.5005	0.4995	0	0	0	002241	20
+169248	Central Michigan University	MI	1	10035	0.3836	0.6164	0	0	0	002243	16
+169327	Cleary University	MI	2	738	0.607	0.393	0	0	0	002246	29
+169363	Concordia University Ann Arbor	MI	2	702	0.4986	0.5014	0	0	0	003842	20
+169442	College for Creative Studies	MI	2	1230	0.3195	0.6805	0	0	0	006771	30
+169479	Davenport University	MI	2	3134	0.4365	0.5635	0	0	0	002249	18
+169716	University of Detroit Mercy	MI	2	2438	0.3589	0.6411	0	0	0	002323	17
+169798	Eastern Michigan University	MI	1	10055	0.4132	0.5868	0	0	0	002259	16
+169910	Ferris State University	MI	1	8106	0.4576	0.5424	0	0	0	002260	17
+169983	Kettering University	MI	2	1205	0.7975	0.2025	0	0	0	002262	19
+170000	Grace Christian University	MI	2	716	0.4595	0.5405	0	0	0	002265	22
+170037	Cornerstone University	MI	2	1298	0.4137	0.5863	0	0	0	002266	18
+170082	Grand Valley State University	MI	1	18854	0.3959	0.6041	0	0	0	002268	17
+170286	Hillsdale College	MI	2	1573	0.4908	0.5092	0	0	0	002272	21
+170301	Hope College	MI	2	3288	0.3981	0.6019	0	0	0	002273	21
+170532	Kalamazoo College	MI	2	1149	0.4473	0.5527	0	0	0	002275	21
+170639	Lake Superior State University	MI	1	1325	0.4574	0.5426	0	0	0	002293	22
+170675	Lawrence Technological University	MI	2	1668	0.6613	0.3387	0	0	0	002279	18
+170806	Madonna University	MI	2	1632	0.3578	0.6422	0	0	0	002282	19
+170967	Rochester Christian University	MI	2	792	0.3965	0.6035	0	0	0	002288	22
+170976	University of Michigan-Ann Arbor	MI	1	34177	0.461	0.539	0	0	0	002325	15
+171100	Michigan State University	MI	1	40922	0.4835	0.5165	0	0	0	002290	15
+171128	Michigan Technological University	MI	1	5955	0.7097	0.2903	0	0	0	002292	16
+171137	University of Michigan-Dearborn	MI	1	5952	0.5195	0.4805	0	0	0	002326	18
+171146	University of Michigan-Flint	MI	1	4411	0.3636	0.6364	0	0	0	002327	17
+171456	Northern Michigan University	MI	1	6556	0.3926	0.6074	0	0	0	002301	19
+171492	Northwood University	MI	2	1974	0.6256	0.3744	0	0	0	004072	29
+171571	Oakland University	MI	1	12351	0.4281	0.5719	0	0	0	002307	16
+171599	The University of Olivet	MI	2	892	0.574	0.426	0	0	0	002308	22
+172051	Saginaw Valley State University	MI	1	5989	0.3652	0.6348	0	0	0	002314	18
+172334	Spring Arbor University	MI	2	1010	0.3525	0.6475	0	0	0	002318	18
+172608	Walsh College	MI	2	445	0.5213	0.4787	0	0	0	004071	29
+172644	Wayne State University	MI	1	15587	0.4125	0.5875	0	0	0	002329	15
+172699	Western Michigan University	MI	1	12568	0.4839	0.5161	0	0	0	002330	16
+173045	Augsburg University	MN	2	2494	0.4519	0.5481	0	0	0	002334	18
+173124	Bemidji State University	MN	1	3139	0.3899	0.6101	0	0	0	002336	20
+173142	Bethany Lutheran College	MN	2	669	0.4828	0.5172	0	0	0	002337	21
+173160	Bethel University	MN	2	1871	0.449	0.551	0	0	0	009058	17
+173258	Carleton College	MN	2	2086	0.4966	0.5034	0	0	0	002340	21
+173300	Concordia College at Moorhead	MN	2	1829	0.4686	0.5314	0	0	0	002346	21
+173328	Concordia University-Saint Paul	MN	2	3018	0.3254	0.6746	0	0	0	002347	18
+173452	Martin Luther College	MN	2	725	0.4634	0.5366	0	0	0	002361	32
+173647	Gustavus Adolphus College	MN	2	1878	0.4691	0.5309	0	0	0	002353	21
+173665	Hamline University	MN	2	1776	0.3604	0.6396	0	0	0	002354	18
+173902	Macalester College	MN	2	2131	0.4341	0.5659	0	0	0	002358	21
+173920	Minnesota State University-Mankato	MN	1	11703	0.453	0.547	0	0	0	002360	18
+174020	Metropolitan State University	MN	1	5616	0.4311	0.5689	0	0	0	010374	19
+174066	University of Minnesota-Twin Cities	MN	1	31855	0.4601	0.5399	0	0	0	003969	15
+174075	University of Minnesota-Crookston	MN	1	1729	0.4222	0.5778	0	0	0	004069	22
+174127	Minneapolis College of Art and Design	MN	2	705	0.3007	0.6993	0	0	0	002365	30
+174154	Herzing University-Minneapolis	MN	2	740	0.1068	0.8932	0	0	0	009621	26
+174233	University of Minnesota-Duluth	MN	1	7336	0.5119	0.4881	0	0	0	002388	18
+174251	University of Minnesota-Morris	MN	1	936	0.4797	0.5203	0	0	0	002389	21
+174358	Minnesota State University Moorhead	MN	1	3072	0.3701	0.6299	0	0	0	002367	18
+174437	North Central University	MN	2	709	0.4542	0.5458	0	0	0	002369	22
+174491	University of Northwestern-St Paul	MN	2	1442	0.4417	0.5583	0	0	0	002371	20
+174747	College of Saint Benedict	MN	2	1370	0	1	0	1	0	002341	21
+174783	Saint Cloud State University	MN	1	5088	0.4623	0.5377	0	0	0	002377	18
+174792	Saint Johns University	MN	2	1395	1	0	1	0	0	002379	21
+174817	Saint Mary's University of Minnesota	MN	2	1073	0.4464	0.5536	0	0	0	002380	17
+174844	St Olaf College	MN	2	3093	0.4158	0.5842	0	0	0	002382	21
+174862	Crown College	MN	2	796	0.5163	0.4837	0	0	0	002383	19
+174899	The College of Saint Scholastica	MN	2	1765	0.3484	0.6516	0	0	0	002343	17
+174914	University of St Thomas	MN	2	6245	0.5017	0.4983	0	0	0	002345	17
+175005	St Catherine University	MN	2	2473	0.0421	0.9579	0	1	0	002342	17
+175078	Southwest Minnesota State University	MN	1	2315	0.3287	0.6713	0	0	0	002375	18
+175272	Winona State University	MN	1	5144	0.3134	0.6866	0	0	0	002394	19
+175342	Alcorn State University	MS	1	2363	0.3339	0.6661	0	0	0	002396	20
+175421	Belhaven University	MS	2	1471	0.3657	0.6343	0	0	0	002397	17
+175430	Blue Mountain Christian University	MS	2	498	0.508	0.492	0	0	0	002398	22
+175616	Delta State University	MS	1	1620	0.4698	0.5302	0	0	0	002403	18
+175856	Jackson State University	MS	1	4600	0.3683	0.6317	0	0	0	002410	16
+175980	Millsaps College	MS	2	549	0.5464	0.4536	0	0	0	002414	21
+176017	University of Mississippi	MS	1	21473	0.4277	0.5723	0	0	0	002440	15
+176035	Mississippi University for Women	MS	1	1605	0.2012	0.7988	0	0	0	002422	20
+176044	Mississippi Valley State University	MS	1	1439	0.4962	0.5038	0	0	0	002424	20
+176053	Mississippi Christian University	MS	2	2518	0.4234	0.5766	0	0	0	002415	17
+176080	Mississippi State University	MS	1	18397	0.4919	0.5081	0	0	0	002423	15
+176318	Rust College	MS	2	467	0.4775	0.5225	0	0	0	002433	21
+176372	University of Southern Mississippi	MS	1	10075	0.3753	0.6247	0	0	0	002441	15
+176406	Tougaloo College	MS	2	639	0.4194	0.5806	0	0	0	002439	21
+176479	William Carey University	MS	2	2201	0.3058	0.6942	0	0	0	002447	17
+176628	Avila University	MO	2	1312	0.3567	0.6433	0	0	0	002449	19
+176664	Mission University	MO	2	381	0.6378	0.3622	0	0	0	013208	24
+176947	Central Methodist University-College of Liberal Arts and Sciences	MO	2	1040	0.4875	0.5125	0	0	0	002453	22
+176965	University of Central Missouri	MO	1	5648	0.4734	0.5266	0	0	0	002454	18
+177065	Columbia College	MO	2	4950	0.4055	0.5945	0	0	0	002456	18
+177117	Cottey College	MO	2	254	0	1	0	1	0	002458	23
+177144	Culver-Stockton College	MO	2	807	0.5477	0.4523	0	0	0	002460	22
+177214	Drury University	MO	2	1383	0.4852	0.5148	0	0	0	002461	20
+177339	Evangel University	MO	2	1229	0.4988	0.5012	0	0	0	002463	19
+177542	Hannibal-LaGrange University	MO	2	410	0.4951	0.5049	0	0	0	009089	22
+177551	Harris-Stowe State University	MO	1	960	0.3292	0.6708	0	0	0	002466	22
+177719	Barnes-Jewish College Goldfarb School of Nursing	MO	2	446	0.1166	0.8834	0	0	0	006389	26
+177746	Kansas City Art Institute	MO	2	812	0.218	0.782	0	0	0	002473	30
+177940	Lincoln University	MO	1	1392	0.421	0.579	0	0	0	002479	22
+177968	Lindenwood University	MO	2	4624	0.3968	0.6032	0	0	0	002480	18
+177986	Logan University	MO	2	229	0.2926	0.7074	0	0	0	004703	26
+178059	Maryville University of Saint Louis	MO	2	5658	0.3294	0.6706	0	0	0	002482	17
+178208	Midwestern Baptist Theological Seminary	MO	2	747	0.7108	0.2892	0	0	0	002485	24
+178244	Missouri Baptist University	MO	2	1488	0.4489	0.5511	0	0	0	007540	18
+178341	Missouri Southern State University	MO	1	3019	0.3955	0.6045	0	0	0	002488	20
+178369	Missouri Valley College	MO	2	1443	0.5863	0.4137	0	0	0	002489	22
+178387	Missouri Western State University	MO	1	2219	0.4065	0.5935	0	0	0	002490	20
+178396	University of Missouri-Columbia	MO	1	23929	0.4498	0.5502	0	0	0	002516	15
+178402	University of Missouri-Kansas City	MO	1	6817	0.3994	0.6006	0	0	0	002518	16
+178411	Missouri University of Science and Technology	MO	1	5521	0.7705	0.2295	0	0	0	002517	16
+178420	University of Missouri-St Louis	MO	1	5024	0.4522	0.5478	0	0	0	002519	16
+178615	Truman State University	MO	1	2513	0.4003	0.5997	0	0	0	002495	19
+178624	Northwest Missouri State University	MO	1	4378	0.3917	0.6083	0	0	0	002496	18
+178679	Ozark Christian College	MO	2	602	0.5316	0.4684	0	0	0	022027	24
+178697	College of the Ozarks	MO	2	1444	0.4467	0.5533	0	0	0	002500	22
+178721	Park University	MO	2	4555	0.5565	0.4435	0	0	0	002498	18
+179043	Rockhurst University	MO	2	1580	0.3722	0.6278	0	0	0	002499	18
+179159	Saint Louis University	MO	2	7267	0.4081	0.5919	0	0	0	002506	16
+179265	University of Health Sciences and Pharmacy in St. Louis	MO	2	337	0.4125	0.5875	0	0	0	002504	26
+179326	Southwest Baptist University	MO	2	1341	0.3788	0.6212	0	0	0	002502	18
+179548	Stephens College	MO	2	391	0.0384	0.9616	0	1	0	002512	20
+179557	Southeast Missouri State University	MO	1	6373	0.4113	0.5887	0	0	0	002501	18
+179566	Missouri State University-Springfield	MO	1	13313	0.3865	0.6135	0	0	0	002503	17
+179867	Washington University in St Louis	MO	2	7857	0.4551	0.5449	0	0	0	002520	15
+179894	Webster University	MO	2	2304	0.428	0.572	0	0	0	002521	18
+179946	Westminster College	MO	2	638	0.5878	0.4122	0	0	0	002523	21
+179955	William Jewell College	MO	2	924	0.5043	0.4957	0	0	0	002524	22
+179964	William Woods University	MO	2	1300	0.3946	0.6054	0	0	0	002525	17
+180106	Carroll College	MT	2	1092	0.4139	0.5861	0	0	0	002526	22
+180179	Montana State University Billings	MT	1	2626	0.3545	0.6455	0	0	0	002530	19
+180258	University of Providence	MT	2	528	0.4034	0.5966	0	0	0	002527	20
+180416	Montana Technological University	MT	1	1480	0.6277	0.3723	0	0	0	002531	20
+180461	Montana State University	MT	1	14451	0.535	0.465	0	0	0	002532	15
+180489	The University of Montana	MT	1	7488	0.4263	0.5737	0	0	0	002536	15
+180522	Montana State University-Northern	MT	1	761	0.5979	0.4021	0	0	0	002533	22
+180595	Rocky Mountain College	MT	2	840	0.5464	0.4536	0	0	0	002534	20
+180692	The University of Montana-Western	MT	1	1198	0.3623	0.6377	0	0	0	002537	22
+180814	Bellevue University	NE	2	10220	0.4676	0.5324	0	0	0	009743	18
+180832	Clarkson College	NE	2	622	0.1624	0.8376	0	0	0	009862	26
+180878	Bryan College of Health Sciences	NE	2	553	0.0705	0.9295	0	0	0	006399	26
+180948	Chadron State College	NE	1	1540	0.3474	0.6526	0	0	0	002539	19
+180984	Concordia University-Nebraska	NE	2	1283	0.4895	0.5105	0	0	0	002541	18
+181002	Creighton University	NE	2	4348	0.4207	0.5793	0	0	0	002542	16
+181020	Doane University	NE	2	978	0.5481	0.4519	0	0	0	002544	18
+181127	Hastings College	NE	2	891	0.5129	0.4871	0	0	0	002548	22
+181215	University of Nebraska at Kearney	NE	1	4088	0.3831	0.6169	0	0	0	002551	18
+181297	Nebraska Methodist College of Nursing & Allied Health	NE	2	781	0.0986	0.9014	0	0	0	006404	26
+181330	Midland University	NE	2	1159	0.5626	0.4374	0	0	0	002553	20
+181394	University of Nebraska at Omaha	NE	1	11488	0.4446	0.5554	0	0	0	002554	16
+181428	University of Nebraska Medical Center	NE	1	938	0.1205	0.8795	0	0	0	006895	27
+181446	Nebraska Wesleyan University	NE	2	1453	0.457	0.543	0	0	0	002555	20
+181464	University of Nebraska-Lincoln	NE	1	19178	0.5023	0.4977	0	0	0	002565	15
+181534	Peru State College	NE	1	1092	0.4551	0.5449	0	0	0	002559	19
+181604	College of Saint Mary	NE	2	445	0	1	0	1	0	002540	19
+181738	Union Adventist University	NE	2	471	0.4183	0.5817	0	0	0	002563	22
+181783	Wayne State College	NE	1	3010	0.4322	0.5678	0	0	0	002566	18
+181853	York University	NE	2	428	0.528	0.472	0	0	0	002567	22
+182281	University of Nevada-Las Vegas	NV	1	24622	0.4412	0.5588	0	0	0	002569	15
+182290	University of Nevada-Reno	NV	1	15599	0.4593	0.5407	0	0	0	002568	15
+182634	Colby-Sawyer College	NH	2	771	0.3074	0.6926	0	0	0	002572	22
+182670	Dartmouth College	NH	2	4541	0.5177	0.4823	0	0	0	002573	15
+182795	Franklin Pierce University	NH	2	992	0.5252	0.4748	0	0	0	002575	19
+182980	New England College	NH	2	1022	0.4286	0.5714	0	0	0	002579	18
+183026	Southern New Hampshire University	NH	2	163164	0.368	0.632	0	0	0	002580	18
+183044	University of New Hampshire-Main Campus	NH	1	11261	0.4421	0.5579	0	0	0	002589	15
+183062	Keene State College	NH	1	2699	0.4872	0.5128	0	0	0	002590	22
+183071	University of New Hampshire at Manchester	NH	1	443	0.5666	0.4334	0	0	0	002589	21
+183080	Plymouth State University	NH	1	3153	0.5182	0.4818	0	0	0	002591	18
+183211	Rivier University	NH	2	1231	0.2713	0.7287	0	0	0	002586	19
+183239	Saint Anselm College	NH	2	2087	0.4058	0.5942	0	0	0	002587	21
+183257	University of New Hampshire College of Professional Studies Online	NH	1	1157	0.2627	0.7373	0	0	1	002589	20
+183789	Berkeley College-Woodland Park	NJ	3	1778	0.2317	0.7683	0	0	0	007502	20
+183804	Beth Medrash Govoha	NJ	2	4027	1	0	1	0	0	007947	24
+183822	Bloomfield College of Montclair State University	NJ	1	781	0.4277	0.5723	0	0	0	002617	21
+183910	Caldwell University	NJ	2	1575	0.4229	0.5771	0	0	0	002598	19
+183974	Centenary University	NJ	2	910	0.4	0.6	0	0	0	002599	19
+184348	Drew University	NJ	2	1533	0.4442	0.5558	0	0	0	002603	21
+184603	Fairleigh Dickinson University-Metropolitan Campus	NJ	2	2627	0.499	0.501	0	0	0	002607	18
+184612	Felician University	NJ	2	1774	0.2982	0.7018	0	0	0	002610	19
+184694	Fairleigh Dickinson University-Florham Campus	NJ	2	1990	0.4678	0.5322	0	0	0	002607	18
+184773	Georgian Court University	NJ	2	1195	0.3096	0.6904	0	0	0	002608	18
+184782	Rowan University	NJ	1	15841	0.5047	0.4953	0	0	0	002609	16
+185129	New Jersey City University	NJ	1	3681	0.448	0.552	0	0	0	002613	18
+185262	Kean University	NJ	1	11433	0.3933	0.6067	0	0	0	002622	17
+185572	Monmouth University	NJ	2	3684	0.3667	0.6333	0	0	0	002616	18
+185590	Montclair State University	NJ	1	18376	0.4146	0.5854	0	0	0	002617	16
+185828	New Jersey Institute of Technology	NJ	1	9019	0.7165	0.2835	0	0	0	002621	15
+186131	Princeton University	NJ	2	5709	0.4962	0.5038	0	0	0	002627	15
+186201	Ramapo College of New Jersey	NJ	1	4898	0.4159	0.5841	0	0	0	009344	18
+186283	Rider University	NJ	2	3106	0.4369	0.5631	0	0	0	002628	18
+186371	Rutgers University-Camden	NJ	1	3753	0.4005	0.5995	0	0	0	002629	16
+186380	Rutgers University-New Brunswick	NJ	1	37751	0.4988	0.5012	0	0	0	002629	15
+186399	Rutgers University-Newark	NJ	1	7709	0.4733	0.5267	0	0	0	002629	16
+186432	Saint Peter's University	NJ	2	2135	0.4108	0.5892	0	0	0	002638	18
+186584	Seton Hall University	NJ	2	6036	0.4379	0.5621	0	0	0	002632	16
+186618	Saint Elizabeth University	NJ	2	557	0.4039	0.5961	0	0	0	002600	19
+186867	Stevens Institute of Technology	NJ	2	4222	0.6618	0.3382	0	0	0	002639	16
+186876	Stockton University	NJ	1	7537	0.3975	0.6025	0	0	0	009345	17
+187046	Thomas Edison State University	NJ	1	6707	0.6101	0.3899	0	0	0	021922	19
+187134	The College of New Jersey	NJ	1	7105	0.4407	0.5593	0	0	0	002642	18
+187444	William Paterson University of New Jersey	NJ	1	6614	0.3874	0.6126	0	0	0	002625	18
+187648	Eastern New Mexico University-Main Campus	NM	1	3357	0.3721	0.6279	0	0	0	002651	18
+187745	Institute of American Indian and Alaska Native Culture and Arts Development	NM	1	334	0.3443	0.6557	0	0	0	021464	33
+187897	New Mexico Highlands University	NM	1	1451	0.379	0.621	0	0	0	002653	18
+187967	New Mexico Institute of Mining and Technology	NM	1	995	0.7166	0.2834	0	0	0	002654	20
+187985	University of New Mexico-Main Campus	NM	1	17244	0.4269	0.5731	0	0	0	002663	15
+188030	New Mexico State University-Main Campus	NM	1	11946	0.4207	0.5793	0	0	0	002657	16
+188182	University of the Southwest	NM	2	346	0.526	0.474	0	0	0	002650	18
+188304	Western New Mexico University	NM	1	2026	0.3258	0.6742	0	0	0	002664	18
+188429	Adelphi University	NY	2	5276	0.3332	0.6668	0	0	0	002666	17
+188526	Albany College of Pharmacy and Health Sciences	NY	2	481	0.3576	0.6424	0	0	0	002885	26
+188641	Alfred University	NY	2	1423	0.4772	0.5228	0	0	0	002668	18
+189088	Bard College	NY	2	2414	0.4296	0.5704	0	0	0	002671	21
+189097	Barnard College	NY	2	3264	0	1	0	1	0	002708	21
+189228	Berkeley College-New York	NY	3	1449	0.2933	0.7067	0	0	0	007394	22
+189282	Mount Sinai Phillips School of Nursing	NY	2	311	0.1254	0.8746	0	0	0	006438	26
+189413	Boricua College	NY	2	391	0.1841	0.8159	0	0	0	013029	22
+189565	Bryant & Stratton College-Syracuse North	NY	2	458	0.2598	0.7402	0	0	0	002678	14
+189705	Canisius University	NY	2	1685	0.4902	0.5098	0	0	0	002681	18
+189857	Central Yeshiva Tomchei Tmimim Lubavitz	NY	2	863	1	0	1	0	0	004776	24
+190044	Clarkson University	NY	2	2196	0.6949	0.3051	0	0	0	002699	16
+190099	Colgate University	NY	2	3180	0.4321	0.5679	0	0	0	002701	21
+190114	Metropolitan College of New York	NY	2	402	0.3085	0.6915	0	0	0	009769	19
+190150	Columbia University in the City of New York	NY	2	8973	0.502	0.498	0	0	0	002707	15
+190372	The Cooper Union for the Advancement of Science and Art	NY	2	842	0.4727	0.5273	0	0	0	002710	22
+190415	Cornell University	NY	2	15995	0.4544	0.5456	0	0	0	002711	15
+190512	CUNY Bernard M Baruch College	NY	1	16154	0.5014	0.4986	0	0	0	007273	18
+190549	CUNY Brooklyn College	NY	1	10543	0.4558	0.5442	0	0	0	002687	18
+190558	College of Staten Island CUNY	NY	1	9657	0.4866	0.5134	0	0	0	002698	18
+190567	CUNY City College	NY	1	12505	0.4874	0.5126	0	0	0	002688	16
+190576	CUNY Graduate School and University Center	NY	1	3254	0.2747	0.7253	0	0	0	004765	15
+190594	CUNY Hunter College	NY	1	16289	0.341	0.659	0	0	0	002689	18
+190600	CUNY John Jay College of Criminal Justice	NY	1	11590	0.364	0.636	0	0	0	002693	18
+190637	CUNY Lehman College	NY	1	10696	0.35	0.65	0	0	0	007022	18
+190646	CUNY Medgar Evers College	NY	1	3233	0.2688	0.7312	0	0	0	010097	21
+190655	CUNY New York City College of Technology	NY	1	13580	0.5306	0.4694	0	0	0	002696	22
+190664	CUNY Queens College	NY	1	12550	0.4906	0.5094	0	0	0	002690	18
+190691	CUNY York College	NY	1	4345	0.353	0.647	0	0	0	004759	20
+190716	D'Youville  University	NY	2	1258	0.2711	0.7289	0	0	0	002712	17
+190725	Daemen University	NY	2	1643	0.2635	0.7365	0	0	0	002808	17
+190761	Dominican University New York	NY	2	1105	0.371	0.629	0	0	0	002713	17
+190983	Elmira College	NY	2	708	0.3362	0.6638	0	0	0	002718	22
+191205	Five Towns College	NY	3	547	0.6709	0.3291	0	0	0	012561	30
+191241	Fordham University	NY	2	10512	0.39	0.61	0	0	0	002722	16
+191515	Hamilton College	NY	2	2030	0.4443	0.5557	0	0	0	002728	21
+191533	Hartwick College	NY	2	1087	0.3836	0.6164	0	0	0	002729	21
+191621	Hilbert College	NY	2	921	0.4169	0.5831	0	0	0	002735	22
+191630	Hobart William Smith Colleges	NY	2	1786	0.4647	0.5353	0	0	0	002731	21
+191649	Hofstra University	NY	2	6488	0.4254	0.5746	0	0	0	002732	17
+191676	Houghton University	NY	2	753	0.4024	0.5976	0	0	0	002734	21
+191931	Iona University	NY	2	2951	0.4544	0.5456	0	0	0	002737	18
+191968	Ithaca College	NY	2	4242	0.4573	0.5427	0	0	0	002739	18
+192110	The Juilliard School	NY	2	468	0.5449	0.4551	0	0	0	002742	30
+192165	Kehilath Yakov Rabbinical Seminary	NY	2	205	1	0	1	0	0	010549	24
+192192	Keuka College	NY	2	966	0.2443	0.7557	0	0	0	002744	19
+192271	LIM College	NY	3	1187	0.1137	0.8863	0	0	0	007466	29
+192323	Le Moyne College	NY	2	2439	0.4063	0.5937	0	0	0	002748	18
+192448	Long Island University	NY	2	5520	0.3431	0.6569	0	0	0	002751	16
+192703	Manhattan University	NY	2	2744	0.598	0.402	0	0	0	002758	18
+192712	Manhattan School of Music	NY	2	539	0.4972	0.5028	0	0	0	002759	30
+192749	Manhattanville University	NY	2	1362	0.3957	0.6043	0	0	0	002760	18
+192819	Marist University	NY	2	5182	0.4195	0.5805	0	0	0	002765	18
+192864	Marymount Manhattan College	NY	2	1577	0.1737	0.8263	0	0	0	002769	21
+193016	Mercy University	NY	2	5735	0.318	0.682	0	0	0	002772	18
+193052	Mesivta Torah Vodaath Rabbinical Seminary	NY	2	399	1	0	1	0	0	007264	24
+193292	Molloy University	NY	2	3162	0.2682	0.7318	0	0	0	002775	18
+193353	Mount Saint Mary College	NY	2	1148	0.3179	0.6821	0	0	0	002778	19
+193399	University of Mount Saint Vincent	NY	2	2692	0.2292	0.7708	0	0	0	002703	22
+193584	Nazareth University	NY	2	1873	0.2856	0.7144	0	0	0	002779	18
+193654	The New School	NY	2	6563	0.2322	0.7678	0	0	0	020662	16
+193900	New York University	NY	2	28663	0.4074	0.5926	0	0	0	002785	15
+193973	Niagara University	NY	2	2653	0.3351	0.6649	0	0	0	002788	18
+194091	New York Institute of Technology	NY	2	3440	0.614	0.386	0	0	0	002782	18
+194310	Pace University	NY	2	7665	0.3459	0.6541	0	0	0	002791	17
+194392	Paul Smiths College of Arts and Science	NY	2	579	0.6339	0.3661	0	0	0	002795	22
+194578	Pratt Institute-Main	NY	2	3910	0.2793	0.7207	0	0	0	002798	30
+194666	Rabbinical College Bobover Yeshiva Bnei Zion	NY	2	473	1	0	1	0	0	008614	24
+194763	Rabbinical Seminary of America	NY	2	397	1	0	1	0	0	003978	24
+194824	Rensselaer Polytechnic Institute	NY	2	5714	0.6887	0.3113	0	0	0	002803	15
+194958	Roberts Wesleyan University	NY	2	1149	0.3394	0.6606	0	0	0	002805	18
+195003	Rochester Institute of Technology	NY	2	13215	0.6489	0.3511	0	0	0	002806	16
+195030	University of Rochester	NY	2	6331	0.4728	0.5272	0	0	0	002894	15
+195128	Russell Sage College	NY	2	1244	0.328	0.672	0	0	0	002810	17
+195164	St Bonaventure University	NY	2	2012	0.5209	0.4791	0	0	0	002817	19
+195173	St. Francis College	NY	2	1684	0.3219	0.6781	0	0	0	002820	22
+195216	St Lawrence University	NY	2	1918	0.475	0.525	0	0	0	002829	21
+195243	St. Thomas Aquinas College	NY	2	972	0.5453	0.4547	0	0	0	002832	20
+195304	Sarah Lawrence College	NY	2	1530	0.2007	0.7993	0	0	0	002813	21
+195474	Siena University	NY	2	3409	0.4588	0.5412	0	0	0	002816	20
+195526	Skidmore College	NY	2	2694	0.4013	0.5987	0	0	0	002814	21
+195544	St. Joseph's University-New York	NY	2	3144	0.3359	0.6641	0	0	0	002825	18
+195720	St. John Fisher University	NY	2	2565	0.4226	0.5774	0	0	0	002821	17
+195809	St. John's University-New York	NY	2	9477	0.4477	0.5523	0	0	0	002823	17
+196015	SUNY College of Technology at Canton	NY	1	2741	0.4341	0.5659	0	0	0	002855	22
+196033	SUNY College of Agriculture and Technology at Cobleskill	NY	1	1904	0.4286	0.5714	0	0	0	002856	22
+196042	Farmingdale State College	NY	1	9552	0.5911	0.4089	0	0	0	002858	22
+196060	University at Albany	NY	1	12564	0.4585	0.5415	0	0	0	002835	15
+196079	Binghamton University	NY	1	14655	0.4793	0.5207	0	0	0	002836	15
+196088	University at Buffalo	NY	1	20112	0.5422	0.4578	0	0	0	002837	15
+196097	Stony Brook University	NY	1	18101	0.4877	0.5123	0	0	0	002838	15
+196103	SUNY College of Environmental Science and Forestry	NY	1	1839	0.4666	0.5334	0	0	0	002851	16
+196112	SUNY Polytechnic Institute	NY	1	1849	0.6782	0.3218	0	0	0	011678	18
+196121	SUNY Brockport	NY	1	5784	0.4206	0.5794	0	0	0	002841	18
+196130	SUNY Buffalo State University	NY	1	5097	0.444	0.556	0	0	0	002842	18
+196149	State University of New York at Cortland	NY	1	5901	0.4714	0.5286	0	0	0	002843	19
+196158	SUNY at Fredonia	NY	1	2755	0.4377	0.5623	0	0	0	002844	20
+196167	SUNY College at Geneseo	NY	1	3869	0.3551	0.6449	0	0	0	002845	20
+196176	State University of New York at New Paltz	NY	1	6086	0.3676	0.6324	0	0	0	002846	18
+196185	SUNY Oneonta	NY	1	4643	0.4112	0.5888	0	0	0	002847	19
+196194	State University of New York at Oswego	NY	1	5473	0.4862	0.5138	0	0	0	002848	18
+196200	SUNY College at Potsdam	NY	1	1823	0.4366	0.5634	0	0	0	002850	19
+196219	SUNY at Purchase College	NY	1	3197	0.416	0.584	0	0	0	006791	21
+196237	SUNY Old Westbury	NY	1	4162	0.425	0.575	0	0	0	007109	19
+196246	State University of New York at Plattsburgh	NY	1	3769	0.4041	0.5959	0	0	0	002849	19
+196255	SUNY Downstate Health Sciences University	NY	1	293	0.215	0.785	0	0	0	002839	25
+196264	Empire State University	NY	1	7585	0.3187	0.6813	0	0	0	010286	18
+196291	SUNY Maritime College	NY	1	1285	0.8794	0.1206	0	0	0	002853	20
+196413	Syracuse University	NY	2	15477	0.4416	0.5584	0	0	0	002882	15
+196431	Talmudical Seminary Oholei Torah	NY	2	400	1	0	1	0	0	012011	24
+196592	Touro University	NY	2	4040	0.2965	0.7035	0	0	0	010142	17
+196680	Excelsior University	NY	2	11550	0.4716	0.5284	0	0	1	002834	18
+196866	Union College	NY	2	2046	0.5313	0.4687	0	0	0	002889	21
+197018	United Talmudical Seminary	NY	2	2241	1	0	1	0	0	011189	24
+197027	United States Merchant Marine Academy	NY	1	962	0.8181	0.1819	0	0	0	002892	22
+197036	United States Military Academy	NY	1	4408	0.7779	0.2221	0	0	0	002893	21
+197045	Utica University	NY	2	2278	0.446	0.554	0	0	0	002883	18
+197133	Vassar College	NY	2	2444	0.383	0.617	0	0	0	002895	21
+197142	Villa Maria College	NY	2	603	0.4826	0.5174	0	0	0	002896	22
+197151	School of Visual Arts	NY	3	3244	0.2648	0.7352	0	0	0	007468	18
+197197	Wagner College	NY	2	1651	0.3889	0.6111	0	0	0	002899	19
+197285	The College of Westchester	NY	3	759	0.307	0.693	0	0	0	005208	22
+197674	Yeshiva of Nitra Rabbinical College	NY	2	243	1	0	1	0	0	011670	24
+197708	Yeshiva University	NY	2	2852	0.5449	0.4551	0	0	0	002903	17
+197735	Yeshivath Viznitz	NY	2	1159	1	0	1	0	0	013027	24
+197869	Appalachian State University	NC	1	19444	0.4466	0.5534	0	0	0	002906	18
+197911	Barton College	NC	2	982	0.5214	0.4786	0	0	0	002908	22
+197984	Belmont Abbey College	NC	2	1276	0.5408	0.4592	0	0	0	002910	22
+198066	Brevard College	NC	2	815	0.6196	0.3804	0	0	0	002912	22
+198136	Campbell University	NC	2	2680	0.4713	0.5287	0	0	0	002913	17
+198215	Catawba College	NC	2	1235	0.481	0.519	0	0	0	002914	22
+198303	Chowan University	NC	2	603	0.6036	0.3964	0	0	0	002916	22
+198385	Davidson College	NC	2	1867	0.4697	0.5303	0	0	0	002918	21
+198419	Duke University	NC	2	6442	0.4632	0.5368	0	0	0	002920	15
+198464	East Carolina University	NC	1	19896	0.4292	0.5708	0	0	0	002923	16
+198507	Elizabeth City State University	NC	1	1975	0.4997	0.5003	0	0	0	002926	22
+198516	Elon University	NC	2	6452	0.4072	0.5928	0	0	0	002927	17
+198543	Fayetteville State University	NC	1	5762	0.3192	0.6808	0	0	0	002928	19
+198561	Gardner-Webb University	NC	2	1856	0.3788	0.6212	0	0	0	002929	17
+198598	Greensboro College	NC	2	708	0.6186	0.3814	0	0	0	002930	20
+198613	Guilford College	NC	2	1001	0.5205	0.4795	0	0	0	002931	21
+198695	High Point University	NC	2	5129	0.4449	0.5551	0	0	0	002933	22
+198756	Johnson C Smith University	NC	2	1244	0.4815	0.5185	0	0	0	002936	21
+198808	Lees-McRae College	NC	2	873	0.3333	0.6667	0	0	0	002939	22
+198835	Lenoir-Rhyne University	NC	2	1359	0.4658	0.5342	0	0	0	002941	18
+198862	Livingstone College	NC	2	924	0.5823	0.4177	0	0	0	002942	22
+198899	Mars Hill University	NC	2	1044	0.5029	0.4971	0	0	0	002944	22
+198950	Meredith College	NC	2	1188	0	1	0	1	0	002945	21
+198969	Methodist University	NC	2	1448	0.5684	0.4316	0	0	0	002946	20
+199032	Montreat College	NC	2	762	0.5525	0.4475	0	0	0	002948	22
+199069	University of Mount Olive	NC	2	1796	0.3396	0.6604	0	0	0	002949	20
+199102	North Carolina A & T State University	NC	1	12182	0.3751	0.6249	0	0	0	002905	16
+199111	University of North Carolina Asheville	NC	1	2910	0.4141	0.5859	0	0	0	002907	21
+199120	University of North Carolina at Chapel Hill	NC	1	20752	0.3923	0.6077	0	0	0	002974	15
+199139	University of North Carolina at Charlotte	NC	1	24453	0.5142	0.4858	0	0	0	002975	16
+199148	University of North Carolina at Greensboro	NC	1	14062	0.3362	0.6638	0	0	0	002976	16
+199157	North Carolina Central University	NC	1	6081	0.2965	0.7035	0	0	0	002950	18
+199184	University of North Carolina School of the Arts	NC	1	945	0.4032	0.5968	0	0	0	003981	30
+199193	North Carolina State University at Raleigh	NC	1	27371	0.5011	0.4989	0	0	0	002972	15
+199209	North Carolina Wesleyan University	NC	2	1214	0.4687	0.5313	0	0	0	002951	22
+199218	University of North Carolina Wilmington	NC	1	14922	0.3671	0.6329	0	0	0	002984	16
+199272	William Peace University	NC	2	666	0.503	0.497	0	0	0	002953	22
+199281	University of North Carolina at Pembroke	NC	1	5330	0.3726	0.6274	0	0	0	002954	18
+199306	Pfeiffer University	NC	2	655	0.5573	0.4427	0	0	0	002955	19
+199412	Queens University of Charlotte	NC	2	1211	0.384	0.616	0	0	0	002957	18
+199607	Salem College	NC	2	423	0.0047	0.9953	0	1	0	002960	21
+199643	Shaw University	NC	2	875	0.4857	0.5143	0	0	0	002962	22
+199759	Southeastern Baptist Theological Seminary	NC	2	585	0.5863	0.4137	0	0	0	002963	17
+199847	Wake Forest University	NC	2	5485	0.4485	0.5515	0	0	0	002978	16
+199865	Warren Wilson College	NC	2	707	0.3324	0.6676	0	0	0	002979	21
+199962	Wingate University	NC	2	2668	0.4145	0.5855	0	0	0	002985	17
+199999	Winston-Salem State University	NC	1	4170	0.2643	0.7357	0	0	0	002986	17
+200004	Western Carolina University	NC	1	10024	0.4247	0.5753	0	0	0	002981	17
+200059	Dickinson State University	ND	1	1090	0.4486	0.5514	0	0	0	002989	22
+200156	University of Jamestown	ND	2	1041	0.5648	0.4352	0	0	0	002990	20
+200217	University of Mary	ND	2	2416	0.4027	0.5973	0	0	0	002992	17
+200226	Mayville State University	ND	1	733	0.4297	0.5703	0	0	0	002993	22
+200253	Minot State University	ND	1	2062	0.3875	0.6125	0	0	0	002994	19
+200280	University of North Dakota	ND	1	9981	0.549	0.451	0	0	0	003005	16
+200332	North Dakota State University-Main Campus	ND	1	9471	0.4863	0.5137	0	0	0	002997	15
+200572	Valley City State University	ND	1	958	0.4645	0.5355	0	0	0	003008	22
+200800	University of Akron Main Campus	OH	1	9052	0.5394	0.4606	0	0	0	003123	16
+200846	University of Akron Wayne College	OH	1	457	0.3392	0.6608	0	0	0	003123	3
+201061	Art Academy of Cincinnati	OH	2	205	0.2293	0.7707	0	0	0	003011	30
+201104	Ashland University	OH	2	2199	0.4843	0.5157	0	0	0	003012	18
+201195	Baldwin Wallace University	OH	2	2842	0.4581	0.5419	0	0	0	003014	18
+201371	Bluffton University	OH	2	582	0.5773	0.4227	0	0	0	003016	22
+201441	Bowling Green State University-Main Campus	OH	1	12812	0.4308	0.5692	0	0	0	003018	16
+201548	Capital University	OH	2	1585	0.4315	0.5685	0	0	0	003023	18
+201645	Case Western Reserve University	OH	2	6437	0.5206	0.4794	0	0	0	003024	15
+201654	Cedarville University	OH	2	4024	0.463	0.537	0	0	0	003025	19
+201690	Central State University	OH	1	2620	0.3599	0.6401	0	0	0	003026	22
+201821	The Christ College of Nursing and Health Sciences	OH	2	713	0.0898	0.9102	0	0	0	006489	26
+201885	University of Cincinnati-Main Campus	OH	1	29882	0.497	0.503	0	0	0	003125	15
+201964	Ohio Christian University	OH	2	862	0.4188	0.5812	0	0	0	003030	19
+202046	Cleveland Institute of Art	OH	2	539	0.2597	0.7403	0	0	0	003982	30
+202134	Cleveland State University	OH	1	8969	0.4646	0.5354	0	0	0	003032	16
+202170	Columbus College of Art & Design	OH	2	882	0.2698	0.7302	0	0	0	003039	30
+202480	University of Dayton	OH	2	7682	0.5268	0.4732	0	0	0	003127	16
+202514	Defiance College	OH	2	499	0.6353	0.3647	0	0	0	003041	22
+202523	Denison University	OH	2	2380	0.4777	0.5223	0	0	0	003042	21
+202763	The University of Findlay	OH	2	2223	0.3221	0.6779	0	0	0	003045	17
+202806	Franklin University	OH	2	5562	0.3804	0.6196	0	0	0	003046	18
+203085	Heidelberg University	OH	2	915	0.5486	0.4514	0	0	0	003048	20
+203128	Hiram College	OH	2	777	0.5264	0.4736	0	0	0	003049	22
+203368	John Carroll University	OH	2	2274	0.5405	0.4595	0	0	0	003050	18
+203517	Kent State University at Kent	OH	1	19320	0.3803	0.6197	0	0	0	003051	15
+203535	Kenyon College	OH	2	1732	0.4359	0.5641	0	0	0	003065	21
+203544	Kettering College	OH	2	549	0.1475	0.8525	0	0	0	007035	26
+203580	Lake Erie College	OH	2	852	0.4847	0.5153	0	0	0	003066	20
+203775	Malone University	OH	2	798	0.4311	0.5689	0	0	0	003072	19
+203845	Marietta College	OH	2	952	0.5336	0.4664	0	0	0	003073	22
+203960	Mercy College of Ohio	OH	2	939	0.1257	0.8743	0	0	0	030970	26
+204006	Miami University-Hamilton	OH	1	2043	0.4704	0.5296	0	0	0	003077	22
+204015	Miami University-Middletown	OH	1	837	0.4803	0.5197	0	0	0	003077	22
+204024	Miami University-Oxford	OH	1	16656	0.4789	0.5211	0	0	0	003077	16
+204176	Mount Carmel College of Nursing	OH	2	532	0.1353	0.8647	0	0	0	030719	26
+204185	University of Mount Union	OH	2	1995	0.5068	0.4932	0	0	0	003083	20
+204194	Mount Vernon Nazarene University	OH	2	1358	0.408	0.592	0	0	0	007085	19
+204200	Mount St. Joseph University	OH	2	1129	0.4615	0.5385	0	0	0	003033	17
+204264	Muskingum University	OH	2	1376	0.4673	0.5327	0	0	0	003084	20
+204501	Oberlin College	OH	2	2887	0.4098	0.5902	0	0	0	003086	21
+204617	Ohio Dominican University	OH	2	760	0.5118	0.4882	0	0	0	003035	19
+204635	Ohio Northern University	OH	2	2489	0.5504	0.4496	0	0	0	003089	22
+204671	Ohio State University-Lima Campus	OH	1	621	0.4251	0.5749	0	0	0	003090	22
+204796	Ohio State University-Main Campus	OH	1	45638	0.495	0.505	0	0	0	003090	15
+204802	Ohio University-Eastern Campus	OH	1	298	0.3289	0.6711	0	0	0	003100	3
+204848	Ohio University-Lancaster Campus	OH	1	691	0.3546	0.6454	0	0	0	003100	6
+204857	Ohio University-Main Campus	OH	1	19633	0.3838	0.6162	0	0	0	003100	15
+204909	Ohio Wesleyan University	OH	2	1516	0.436	0.564	0	0	0	003109	21
+204936	Otterbein University	OH	2	2157	0.3973	0.6027	0	0	0	003110	19
+205443	Shawnee State University	OH	1	2247	0.4188	0.5812	0	0	0	009942	20
+205957	Franciscan University of Steubenville	OH	2	2901	0.4629	0.5371	0	0	0	003036	19
+206048	Tiffin University	OH	2	2051	0.4973	0.5027	0	0	0	003121	18
+206084	University of Toledo	OH	1	9770	0.4879	0.5121	0	0	0	003131	16
+206349	Ursuline College	OH	2	670	0.0776	0.9224	0	0	0	003134	19
+206437	Walsh University	OH	2	1390	0.5288	0.4712	0	0	0	003135	17
+206491	Wilberforce University	OH	2	822	0.4696	0.5304	0	0	0	003141	22
+206507	Wilmington College	OH	2	1006	0.4702	0.5298	0	0	0	003142	22
+206525	Wittenberg University	OH	2	1215	0.5235	0.4765	0	0	0	003143	21
+206589	The College of Wooster	OH	2	1730	0.4717	0.5283	0	0	0	003037	21
+206604	Wright State University-Main Campus	OH	1	6762	0.4465	0.5535	0	0	0	003078	16
+206613	Wright State University-Lake Campus	OH	1	892	0.3913	0.6087	0	0	0	003078	22
+206622	Xavier University	OH	2	4207	0.4502	0.5498	0	0	0	003144	17
+206695	Youngstown State University	OH	1	7961	0.4497	0.5503	0	0	0	003145	18
+206835	Oklahoma Wesleyan University	OK	2	673	0.5409	0.4591	0	0	0	003151	20
+206862	Southern Nazarene University	OK	2	1455	0.4515	0.5485	0	0	0	003149	18
+206914	Cameron University	OK	1	2492	0.3652	0.6348	0	0	0	003150	20
+206941	University of Central Oklahoma	OK	1	10170	0.3785	0.6215	0	0	0	003152	18
+207041	East Central University	OK	1	2467	0.4033	0.5967	0	0	0	003154	18
+207157	Randall University	OK	2	267	0.6217	0.3783	0	0	0	010266	21
+207263	Northeastern State University	OK	1	4772	0.3826	0.6174	0	0	0	003161	18
+207306	Northwestern Oklahoma State University	OK	1	1498	0.4226	0.5774	0	0	0	003163	20
+207324	Oklahoma Christian University	OK	2	1885	0.443	0.557	0	0	0	003165	19
+207342	University of Oklahoma-Health Sciences Center	OK	1	1214	0.1244	0.8756	0	0	0	003184	27
+207351	Oklahoma Panhandle State University	OK	1	917	0.4471	0.5529	0	0	0	003174	22
+207388	Oklahoma State University-Main Campus	OK	1	21773	0.4723	0.5277	0	0	0	003170	15
+207403	Oklahoma Baptist University	OK	2	1308	0.4526	0.5474	0	0	0	003164	20
+207458	Oklahoma City University	OK	2	1514	0.3382	0.6618	0	0	0	003166	17
+207500	University of Oklahoma-Norman Campus	OK	1	22734	0.4787	0.5213	0	0	0	003184	15
+207582	Oral Roberts University	OK	2	3487	0.4219	0.5781	0	0	0	003985	19
+207661	Rogers State University	OK	1	2657	0.4008	0.5992	0	0	0	003168	22
+207722	University of Science and Arts of Oklahoma	OK	1	941	0.3486	0.6514	0	0	0	003167	21
+207847	Southeastern Oklahoma State University	OK	1	3018	0.4235	0.5765	0	0	0	003179	18
+207856	Southwestern Christian University	OK	2	377	0.6154	0.3846	0	0	0	003180	22
+207865	Southwestern Oklahoma State University	OK	1	3514	0.3756	0.6244	0	0	0	003181	18
+207971	University of Tulsa	OK	2	2813	0.4785	0.5215	0	0	0	003185	16
+208646	Eastern Oregon University	OR	1	2172	0.4194	0.5806	0	0	0	003193	20
+208822	George Fox University	OR	2	2699	0.4153	0.5847	0	0	0	003194	17
+209056	Lewis & Clark College	OR	2	2120	0.3679	0.6321	0	0	0	003197	21
+209065	Linfield University	OR	2	1621	0.356	0.644	0	0	0	003198	21
+209409	Bushnell University	OR	2	517	0.4584	0.5416	0	0	0	003208	20
+209490	Oregon Health & Science University	OR	1	836	0.1842	0.8158	0	0	0	004882	27
+209506	Oregon Institute of Technology	OR	1	2892	0.5121	0.4879	0	0	0	003211	22
+209542	Oregon State University	OR	1	30743	0.5081	0.4919	0	0	0	003210	15
+209551	University of Oregon	OR	1	20497	0.438	0.562	0	0	0	003223	15
+209603	Pacific Northwest College of Art	OR	2	420	0.2143	0.7857	0	0	0	003207	-2
+209612	Pacific University	OR	2	1516	0.4387	0.5613	0	0	0	003212	17
+209807	Portland State University	OR	1	13182	0.4383	0.5617	0	0	0	003216	16
+209825	University of Portland	OR	2	2957	0.3504	0.6496	0	0	0	003224	19
+209922	Reed College	OR	2	1320	0.4144	0.5856	0	0	0	003217	21
+210146	Southern Oregon University	OR	1	2751	0.366	0.634	0	0	0	003219	18
+210304	Warner Pacific University	OR	2	375	0.3973	0.6027	0	0	0	003225	22
+210331	Corban University	OR	2	678	0.4705	0.5295	0	0	0	001339	20
+210401	Willamette University	OR	2	1592	0.3813	0.6187	0	0	0	003227	21
+210429	Western Oregon University	OR	1	3103	0.3571	0.6429	0	0	0	003209	18
+210492	Bryn Athyn College of the New Church	PA	2	244	0.5287	0.4713	0	0	0	003228	21
+210571	Albright College	PA	2	1217	0.4684	0.5316	0	0	0	003229	21
+210669	Allegheny College	PA	2	1156	0.4853	0.5147	0	0	0	003230	21
+210739	DeSales University	PA	2	2128	0.3637	0.6363	0	0	0	003986	17
+210775	Alvernia University	PA	2	2152	0.355	0.645	0	0	0	003233	17
+211088	Arcadia University	PA	2	1948	0.3701	0.6299	0	0	0	003235	18
+211273	Bryn Mawr College	PA	2	1359	0	1	0	1	0	003237	21
+211291	Bucknell University	PA	2	3876	0.4786	0.5214	0	0	0	003238	21
+211431	Carlow University	PA	2	1348	0.1625	0.8375	0	0	0	003303	18
+211440	Carnegie Mellon University	PA	2	7304	0.5086	0.4914	0	0	0	003242	15
+211468	Cedar Crest College	PA	2	834	0.0851	0.9149	0	1	0	003243	20
+211556	Chatham University	PA	2	1232	0.3271	0.6729	0	0	0	003244	17
+211583	Chestnut Hill College	PA	2	815	0.4442	0.5558	0	0	0	003245	19
+211608	Cheyney University of Pennsylvania	PA	1	617	0.3387	0.6613	0	0	0	003317	21
+211981	Delaware Valley University	PA	2	1628	0.3784	0.6216	0	0	0	003252	20
+212009	Dickinson College	PA	2	2273	0.3995	0.6005	0	0	0	003253	21
+212054	Drexel University	PA	2	13233	0.5076	0.4924	0	0	0	003256	15
+212106	Duquesne University	PA	2	5350	0.3746	0.6254	0	0	0	003258	16
+212115	East Stroudsburg University of Pennsylvania	PA	1	4814	0.4497	0.5503	0	0	0	003320	18
+212133	Eastern University	PA	2	2404	0.374	0.626	0	0	0	003259	18
+212197	Elizabethtown College	PA	2	1868	0.4149	0.5851	0	0	0	003262	20
+212577	Franklin and Marshall College	PA	2	1799	0.4864	0.5136	0	0	0	003265	21
+212601	Gannon University	PA	2	2365	0.4279	0.5721	0	0	0	003266	17
+212656	Geneva College	PA	2	1096	0.5374	0.4626	0	0	0	003267	20
+212674	Gettysburg College	PA	2	2099	0.5088	0.4912	0	0	0	003268	21
+212805	Grove City College	PA	2	2216	0.523	0.477	0	0	0	003269	22
+212832	Gwynedd Mercy University	PA	2	1067	0.2858	0.7142	0	0	0	003270	17
+212911	Haverford College	PA	2	1430	0.4308	0.5692	0	0	0	003274	21
+212984	Holy Family University	PA	2	2464	0.3072	0.6928	0	0	0	003275	18
+213011	Immaculata University	PA	2	1320	0.3045	0.6955	0	0	0	003276	17
+213020	Indiana University of Pennsylvania	PA	1	6764	0.38	0.62	0	0	0	003277	16
+213251	Juniata College	PA	2	1191	0.4811	0.5189	0	0	0	003279	21
+213303	Keystone College	PA	2	771	0.4708	0.5292	0	0	0	003280	22
+213321	King's College	PA	2	1484	0.5243	0.4757	0	0	0	003282	19
+213349	Kutztown University of Pennsylvania	PA	1	6180	0.429	0.571	0	0	0	003322	18
+213358	La Roche University	PA	2	751	0.4567	0.5433	0	0	0	003987	20
+213367	La Salle University	PA	2	1953	0.3451	0.6549	0	0	0	003287	17
+213385	Lafayette College	PA	2	2757	0.5009	0.4991	0	0	0	003284	21
+213400	Lancaster Bible College	PA	2	1569	0.441	0.559	0	0	0	003285	20
+213507	Lebanon Valley College	PA	2	1684	0.4406	0.5594	0	0	0	003288	20
+213543	Lehigh University	PA	2	5898	0.52	0.48	0	0	0	003289	16
+213598	Lincoln University	PA	1	1539	0.3613	0.6387	0	0	0	003290	19
+213668	Lycoming College	PA	2	996	0.492	0.508	0	0	0	003293	21
+213826	Marywood University	PA	2	1784	0.3571	0.6429	0	0	0	003296	18
+213987	Mercyhurst University	PA	2	2191	0.4267	0.5733	0	0	0	003297	19
+213996	Messiah University	PA	2	2259	0.4254	0.5746	0	0	0	003298	18
+214041	Millersville University of Pennsylvania	PA	1	5728	0.4152	0.5848	0	0	0	003325	18
+214069	Misericordia University	PA	2	1672	0.3774	0.6226	0	0	0	003247	17
+214148	Moore College of Art and Design	PA	2	535	0	1	0	1	0	003300	30
+214157	Moravian University	PA	2	1949	0.3879	0.6121	0	0	0	003301	20
+214166	Mount Aloysius College	PA	2	1094	0.2907	0.7093	0	0	0	003302	22
+214175	Muhlenberg College	PA	2	1727	0.421	0.579	0	0	0	003304	21
+214272	Neumann University	PA	2	1533	0.3881	0.6119	0	0	0	003988	19
+214591	Pennsylvania State University-Penn State Erie-Behrend College	PA	1	3240	0.6238	0.3762	0	0	0	003329	-2
+214625	Pennsylvania State University-Penn State New Kensington	PA	1	416	0.6514	0.3486	0	0	0	003329	-2
+214634	Pennsylvania State University-Penn State Shenango	PA	1	256	0.4063	0.5938	0	0	0	003329	-2
+214643	Pennsylvania State University-Penn State Wilkes-Barre	PA	1	313	0.6613	0.3387	0	0	0	003329	-2
+214652	Pennsylvania State University-Penn State Scranton	PA	1	793	0.5763	0.4237	0	0	0	003329	-2
+214670	Pennsylvania State University-Penn State Lehigh Valley	PA	1	859	0.5925	0.4075	0	0	0	003329	-2
+214689	Pennsylvania State University-Penn State Altoona	PA	1	2367	0.537	0.463	0	0	0	003329	-2
+214698	Pennsylvania State University-Penn State Beaver	PA	1	482	0.5685	0.4315	0	0	0	003329	-2
+214704	Pennsylvania State University-Penn State Berks	PA	1	1872	0.5855	0.4145	0	0	0	003329	-2
+214713	Pennsylvania State University-Penn State Harrisburg	PA	1	4031	0.5956	0.4044	0	0	0	003329	-2
+214731	Pennsylvania State University-Penn State Brandywine	PA	1	1223	0.6255	0.3745	0	0	0	003329	-2
+214740	Pennsylvania State University-Penn State DuBois	PA	1	349	0.6304	0.3696	0	0	0	003329	-2
+214759	Pennsylvania State University-Penn State Fayette- Eberly	PA	1	402	0.4701	0.5299	0	0	0	003329	-2
+214768	Pennsylvania State University-Penn State Hazleton	PA	1	501	0.5609	0.4391	0	0	0	003329	-2
+214777	Pennsylvania State University-Main Campus	PA	1	42284	0.5265	0.4735	0	0	0	003329	15
+214786	Pennsylvania State University-Penn State Greater Allegheny	PA	1	349	0.6246	0.3754	0	0	0	003329	-2
+214795	Pennsylvania State University-Penn State Mont Alto	PA	1	559	0.4025	0.5975	0	0	0	003329	-2
+214801	Pennsylvania State University-Penn State Abington	PA	1	2877	0.5836	0.4164	0	0	0	003329	-2
+214810	Pennsylvania State University-Penn State Schuylkill	PA	1	620	0.3661	0.6339	0	0	0	003329	-2
+214829	Pennsylvania State University-Penn State York	PA	1	668	0.6198	0.3802	0	0	0	003329	-2
+214883	Peirce College	PA	2	799	0.2441	0.7559	0	0	0	003309	22
+215053	Pennsylvania College of Art and Design	PA	2	400	0.315	0.685	0	0	0	022699	30
+215062	University of Pennsylvania	PA	2	10650	0.4499	0.5501	0	0	0	003378	15
+215114	Cairn University-Langhorne	PA	2	775	0.5071	0.4929	0	0	0	003351	19
+215266	University of Pittsburgh-Bradford	PA	1	995	0.4874	0.5126	0	0	0	003379	22
+215275	University of Pittsburgh-Greensburg	PA	1	1305	0.4559	0.5441	0	0	0	003379	21
+215284	University of Pittsburgh-Johnstown	PA	1	1808	0.5608	0.4392	0	0	0	003379	22
+215293	University of Pittsburgh-Pittsburgh Campus	PA	1	20370	0.4206	0.5794	0	0	0	003379	15
+215442	Point Park University	PA	2	2331	0.3531	0.6469	0	0	0	003357	17
+215655	Robert Morris University	PA	2	2896	0.5483	0.4517	0	0	0	003359	17
+215691	Rosemont College	PA	2	486	0.5123	0.4877	0	0	0	003360	19
+215743	Saint Francis University	PA	2	1557	0.3982	0.6018	0	0	0	003366	18
+215770	Saint Joseph's University - Philadelphia	PA	2	4948	0.4576	0.5424	0	0	0	003367	18
+215798	Saint Vincent College	PA	2	1259	0.5941	0.4059	0	0	0	003368	21
+215929	University of Scranton	PA	2	3554	0.4415	0.5585	0	0	0	003384	18
+215947	Seton Hill University	PA	2	1492	0.3613	0.6387	0	0	0	003362	19
+216010	Shippensburg University of Pennsylvania	PA	1	4086	0.4909	0.5091	0	0	0	003326	18
+216038	Slippery Rock University of Pennsylvania	PA	1	6788	0.4451	0.5549	0	0	0	003327	18
+216278	Susquehanna University	PA	2	2163	0.4304	0.5696	0	0	0	003369	21
+216287	Swarthmore College	PA	2	1613	0.4792	0.5208	0	0	0	003370	21
+216339	Temple University	PA	1	20970	0.4438	0.5562	0	0	0	003371	15
+216357	Thiel College	PA	2	788	0.519	0.481	0	0	0	003376	22
+216366	Thomas Jefferson University	PA	2	3755	0.2639	0.7361	0	0	0	012393	16
+216524	Ursinus College	PA	2	1491	0.5218	0.4782	0	0	0	003385	21
+216597	Villanova University	PA	2	6938	0.4618	0.5382	0	0	0	003388	16
+216667	Washington & Jefferson College	PA	2	1295	0.5436	0.4564	0	0	0	003389	21
+216694	Waynesburg University	PA	2	1009	0.4856	0.5144	0	0	0	003391	19
+216764	West Chester University of Pennsylvania	PA	1	14164	0.4175	0.5825	0	0	0	003328	16
+216807	Westminster College	PA	2	1041	0.512	0.488	0	0	0	003392	21
+216852	Widener University	PA	2	2951	0.3887	0.6113	0	0	0	003313	17
+216931	Wilkes University	PA	2	1985	0.4816	0.5184	0	0	0	003394	17
+217013	Wilson College	PA	2	865	0.1595	0.8405	0	0	0	003396	19
+217059	York College of Pennsylvania	PA	2	3265	0.4306	0.5694	0	0	0	003399	20
+217156	Brown University	RI	2	7226	0.4997	0.5003	0	0	0	003401	15
+217165	Bryant University	RI	2	3194	0.6456	0.3544	0	0	0	003402	18
+217235	Johnson & Wales University-Providence	RI	2	3868	0.3749	0.6251	0	0	0	003404	18
+217402	Providence College	RI	2	4229	0.459	0.541	0	0	0	003406	18
+217420	Rhode Island College	RI	1	5049	0.322	0.678	0	0	0	003407	18
+217484	University of Rhode Island	RI	1	13381	0.4178	0.5822	0	0	0	003414	16
+217493	Rhode Island School of Design	RI	2	2084	0.2937	0.7063	0	0	0	003409	18
+217518	Roger Williams University	RI	2	3946	0.4812	0.5188	0	0	0	003410	19
+217536	Salve Regina University	RI	2	2121	0.3022	0.6978	0	0	0	003411	18
+217624	Allen University	SC	2	576	0.5608	0.4392	0	0	0	003417	21
+217633	Anderson University	SC	2	3183	0.3823	0.6177	0	0	0	003418	18
+217688	Charleston Southern University	SC	2	2893	0.3747	0.6253	0	0	0	003419	19
+217721	Benedict College	SC	2	1536	0.4948	0.5052	0	0	0	003420	22
+217749	Bob Jones University	SC	2	2005	0.4678	0.5322	0	0	0	003421	20
+217776	Southern Wesleyan University	SC	2	747	0.3842	0.6158	0	0	0	003422	20
+217819	College of Charleston	SC	1	10558	0.322	0.678	0	0	0	003428	19
+217864	Citadel Military College of South Carolina	SC	1	2705	0.8643	0.1357	0	0	0	003423	18
+217873	Claflin University	SC	2	1706	0.2943	0.7057	0	0	0	003424	21
+217882	Clemson University	SC	1	23300	0.4571	0.5429	0	0	0	003425	15
+217907	Coker University	SC	2	840	0.4321	0.5679	0	0	0	003427	20
+217925	Columbia International University	SC	2	716	0.4902	0.5098	0	0	0	003429	19
+217934	Columbia College	SC	2	1343	0.2137	0.7863	0	0	0	003430	20
+217961	Converse University	SC	2	1173	0.2702	0.7298	0	0	0	003431	20
+217998	Erskine College	SC	2	766	0.6893	0.3107	0	0	0	003432	17
+218061	Francis Marion University	SC	1	2628	0.3634	0.6366	0	0	0	009226	19
+218070	Furman University	SC	2	2379	0.4216	0.5784	0	0	0	003434	21
+218229	Lander University	SC	1	3397	0.3241	0.6759	0	0	0	003435	22
+218335	Medical University of South Carolina	SC	1	303	0.099	0.901	0	0	0	003438	27
+218399	Morris College	SC	2	383	0.5013	0.4987	0	0	0	003439	22
+218414	Newberry College	SC	2	1479	0.4888	0.5112	0	0	0	003440	22
+218441	North Greenville University	SC	2	1819	0.4744	0.5256	0	0	0	003441	20
+218539	Presbyterian College	SC	2	852	0.5	0.5	0	0	0	003445	21
+218645	University of South Carolina Aiken	SC	1	2962	0.3913	0.6087	0	0	0	003449	20
+218654	University of South Carolina Beaufort	SC	1	2052	0.3294	0.6706	0	0	0	003450	22
+218663	University of South Carolina-Columbia	SC	1	29820	0.4077	0.5923	0	0	0	003448	15
+218724	Coastal Carolina University	SC	1	10377	0.4393	0.5607	0	0	0	003451	18
+218733	South Carolina State University	SC	1	2934	0.4543	0.5457	0	0	0	003446	20
+218742	University of South Carolina-Upstate	SC	1	4038	0.3462	0.6538	0	0	0	006951	22
+218919	Voorhees University	SC	2	440	0.525	0.475	0	0	0	003455	22
+218964	Winthrop University	SC	1	3523	0.3568	0.6432	0	0	0	003456	18
+218973	Wofford College	SC	2	1816	0.4846	0.5154	0	0	0	003457	21
+219000	Augustana University	SD	2	1965	0.3929	0.6071	0	0	0	003458	19
+219046	Black Hills State University	SD	1	1928	0.3351	0.6649	0	0	0	003459	20
+219082	Dakota State University	SD	1	2071	0.6427	0.3573	0	0	0	003463	19
+219091	Dakota Wesleyan University	SD	2	670	0.503	0.497	0	0	0	003461	22
+219198	Mount Marty University	SD	2	697	0.571	0.429	0	0	0	003465	20
+219204	National American University-Rapid City	SD	3	764	0.5497	0.4503	0	0	1	004057	17
+219259	Northern State University	SD	1	1273	0.4297	0.5703	0	0	0	003466	20
+219347	South Dakota School of Mines and Technology	SD	1	2071	0.7885	0.2115	0	0	0	003470	19
+219356	South Dakota State University	SD	1	9198	0.4568	0.5432	0	0	0	003471	16
+219383	University of Sioux Falls	SD	2	1218	0.3859	0.6141	0	0	0	003469	19
+219471	University of South Dakota	SD	1	5439	0.3552	0.6448	0	0	0	003474	16
+219602	Austin Peay State University	TN	1	7560	0.4136	0.5864	0	0	0	003478	18
+219639	Baptist Health Sciences University	TN	2	770	0.0779	0.9221	0	0	0	034403	26
+219709	Belmont University	TN	2	7137	0.351	0.649	0	0	0	003479	17
+219718	Bethel University	TN	2	1547	0.5559	0.4441	0	0	0	003480	18
+219790	Bryan College-Dayton	TN	2	814	0.5086	0.4914	0	0	0	003536	20
+219806	Carson-Newman University	TN	2	1387	0.4924	0.5076	0	0	0	003481	17
+219833	Christian Brothers University	TN	2	905	0.4641	0.5359	0	0	0	003482	19
+219949	Cumberland University	TN	2	2104	0.4406	0.5594	0	0	0	003485	19
+219976	Lipscomb University	TN	2	2997	0.3931	0.6069	0	0	0	003486	17
+220075	East Tennessee State University	TN	1	10004	0.3951	0.6049	0	0	0	003487	16
+220181	Fisk University	TN	2	1035	0.3691	0.6309	0	0	0	003490	21
+220206	Welch College	TN	2	226	0.5221	0.4779	0	0	0	030018	22
+220215	Freed-Hardeman University	TN	2	1212	0.4736	0.5264	0	0	0	003492	19
+220473	Johnson University	TN	2	743	0.502	0.498	0	0	0	003495	19
+220516	King University	TN	2	908	0.4141	0.5859	0	0	0	003496	18
+220598	Lane College	TN	2	736	0.5516	0.4484	0	0	0	003499	21
+220604	Le Moyne-Owen College	TN	2	581	0.3787	0.6213	0	0	0	003501	22
+220613	Lee University	TN	2	2617	0.3909	0.6091	0	0	0	003500	19
+220631	Lincoln Memorial University	TN	2	1572	0.2952	0.7048	0	0	0	003502	17
+220701	The University of Tennessee Southern	TN	1	864	0.3947	0.6053	0	0	0	003504	22
+220710	Maryville College	TN	2	1005	0.4597	0.5403	0	0	0	003505	21
+220862	University of Memphis	TN	1	12701	0.4008	0.5992	0	0	0	003509	15
+220978	Middle Tennessee State University	TN	1	16301	0.4814	0.5186	0	0	0	003510	16
+221351	Rhodes College	TN	2	1836	0.4118	0.5882	0	0	0	003519	21
+221519	The University of the South	TN	2	1607	0.4692	0.5308	0	0	0	003534	21
+221661	Southern Adventist University	TN	2	2773	0.4602	0.5398	0	0	0	003518	19
+221731	Tennessee Wesleyan University	TN	2	846	0.3617	0.6383	0	0	0	003525	22
+221740	The University of Tennessee-Chattanooga	TN	1	10074	0.4175	0.5825	0	0	0	003529	17
+221759	The University of Tennessee-Knoxville	TN	1	30418	0.4654	0.5346	0	0	0	003530	15
+221768	The University of Tennessee-Martin	TN	1	4866	0.3835	0.6165	0	0	0	003531	19
+221838	Tennessee State University	TN	1	4848	0.3455	0.6545	0	0	0	003522	16
+221847	Tennessee Technological University	TN	1	8698	0.5531	0.4469	0	0	0	003523	16
+221892	Trevecca Nazarene University	TN	2	1737	0.3851	0.6149	0	0	0	003526	17
+221953	Tusculum University	TN	2	785	0.5516	0.4484	0	0	0	003527	19
+221971	Union University	TN	2	1607	0.3746	0.6254	0	0	0	003528	17
+221999	Vanderbilt University	TN	2	7208	0.4752	0.5248	0	0	0	003535	15
+222178	Abilene Christian University	TX	2	3195	0.4041	0.5959	0	0	0	003537	17
+222831	Angelo State University	TX	1	5643	0.4366	0.5634	0	0	0	003541	18
+222877	Arlington Baptist University	TX	2	284	0.6831	0.3169	0	0	0	020814	22
+222983	Austin College	TX	2	1165	0.4867	0.5133	0	0	0	003543	21
+223232	Baylor University	TX	2	14785	0.4073	0.5927	0	0	0	003545	15
+224004	Concordia University Texas	TX	2	1185	0.3561	0.6439	0	0	0	003557	18
+224147	Texas A & M University-Corpus Christi	TX	1	8034	0.3958	0.6042	0	0	0	011161	16
+224226	Dallas Baptist University	TX	2	2403	0.4141	0.5859	0	0	0	003560	17
+224244	Dallas Christian College	TX	2	224	0.625	0.375	0	0	0	006941	22
+224323	University of Dallas	TX	2	1403	0.4683	0.5317	0	0	0	003651	18
+224527	East Texas Baptist University	TX	2	1352	0.4778	0.5222	0	0	0	003564	20
+224545	Texas A&M University-Texarkana	TX	1	1982	0.3946	0.6054	0	0	0	031703	19
+224554	East Texas A&M University	TX	1	9912	0.4036	0.5964	0	0	0	003565	17
+225201	Hallmark University	TX	2	769	0.6515	0.3485	0	0	0	010509	22
+225247	Hardin-Simmons University	TX	2	1283	0.5043	0.4957	0	0	0	003571	17
+225399	Houston Christian University	TX	2	2886	0.4092	0.5908	0	0	0	003576	18
+225414	University of Houston-Clear Lake	TX	1	6078	0.3896	0.6104	0	0	0	011711	17
+225432	University of Houston-Downtown	TX	1	12555	0.3787	0.6213	0	0	0	003612	18
+225502	Texas A&M University-Victoria	TX	1	2513	0.3824	0.6176	0	0	0	013231	18
+225511	University of Houston	TX	1	38380	0.4795	0.5205	0	0	0	003652	15
+225548	Howard Payne University	TX	2	713	0.5189	0.4811	0	0	0	003575	22
+225575	Huston-Tillotson University	TX	2	1005	0.4597	0.5403	0	0	0	003577	22
+225627	University of the Incarnate Word	TX	2	4440	0.357	0.643	0	0	0	003578	17
+225885	Jarvis Christian University	TX	2	577	0.4697	0.5303	0	0	0	003637	22
+226091	Lamar University	TX	1	8150	0.406	0.594	0	0	0	003581	17
+226152	Texas A & M International University	TX	1	6667	0.4036	0.5964	0	0	0	009651	18
+226231	LeTourneau University	TX	2	1468	0.6287	0.3713	0	0	0	003584	19
+226383	Lubbock Christian University	TX	2	1252	0.4034	0.5966	0	0	0	003586	19
+226471	University of Mary Hardin-Baylor	TX	2	2759	0.3824	0.6176	0	0	0	003588	17
+226587	McMurry University	TX	2	1176	0.4923	0.5077	0	0	0	003591	22
+226833	Midwestern State University	TX	1	4087	0.3646	0.6354	0	0	0	003592	18
+227216	University of North Texas	TX	1	34341	0.4652	0.5348	0	0	0	003594	15
+227331	Our Lady of the Lake University	TX	2	1066	0.3255	0.6745	0	0	0	003598	17
+227368	The University of Texas Rio Grande Valley	TX	1	28666	0.4316	0.5684	0	0	0	003599	16
+227429	Paul Quinn College	TX	2	620	0.3565	0.6435	0	0	0	003602	22
+227526	Prairie View A & M University	TX	1	8877	0.3381	0.6619	0	0	0	003630	16
+227757	Rice University	TX	2	4776	0.5042	0.4958	0	0	0	003604	15
+227845	Saint Edward's University	TX	2	2493	0.4067	0.5933	0	0	0	003621	18
+227863	University of St Thomas	TX	2	3220	0.4084	0.5916	0	0	0	003654	17
+227881	Sam Houston State University	TX	1	17743	0.3745	0.6255	0	0	0	003606	16
+228042	Schreiner University	TX	2	1053	0.4634	0.5366	0	0	0	003610	20
+228149	St. Mary's University	TX	2	1951	0.3977	0.6023	0	0	0	003623	18
+228246	Southern Methodist University	TX	2	7277	0.488	0.512	0	0	0	003613	16
+228325	Nelson University	TX	2	1479	0.5064	0.4936	0	0	0	003616	20
+228343	Southwestern University	TX	2	1440	0.4535	0.5465	0	0	0	003620	21
+228431	Stephen F Austin State University	TX	1	8728	0.3684	0.6316	0	0	0	003624	18
+228459	Texas State University	TX	1	36177	0.4051	0.5949	0	0	0	003615	16
+228468	Southwestern Adventist University	TX	2	570	0.4368	0.5632	0	0	0	003619	22
+228501	Sul Ross State University	TX	1	1396	0.4284	0.5716	0	0	0	003625	18
+228529	Tarleton State University	TX	1	12673	0.3905	0.6095	0	0	0	003631	16
+228644	The University of Texas Health Science Center at San Antonio	TX	1	930	0.2505	0.7495	0	0	0	003659	27
+228653	The University of Texas Medical Branch at Galveston	TX	1	545	0.1963	0.8037	0	0	0	004952	27
+228705	Texas A&M University-Kingsville	TX	1	4748	0.5067	0.4933	0	0	0	003639	16
+228723	Texas A&M University-College Station	TX	1	59615	0.5264	0.4736	0	0	0	003632	15
+228769	The University of Texas at Arlington	TX	1	32294	0.4135	0.5865	0	0	0	003656	15
+228778	The University of Texas at Austin	TX	1	42855	0.4224	0.5776	0	0	0	003658	15
+228787	The University of Texas at Dallas	TX	1	21751	0.5635	0.4365	0	0	0	009741	15
+228796	The University of Texas at El Paso	TX	1	21005	0.4544	0.5456	0	0	0	003661	15
+228802	The University of Texas at Tyler	TX	1	7440	0.3863	0.6137	0	0	0	011163	16
+228875	Texas Christian University	TX	2	11026	0.3854	0.6146	0	0	0	003636	16
+228884	Texas College	TX	2	614	0.6352	0.3648	0	0	0	003638	22
+228981	Texas Lutheran University	TX	2	1304	0.4716	0.5284	0	0	0	003641	22
+229018	The University of Texas Permian Basin	TX	1	3911	0.3899	0.6101	0	0	0	009930	18
+229027	The University of Texas at San Antonio	TX	1	30580	0.4898	0.5102	0	0	0	010115	15
+229063	Texas Southern University	TX	1	6844	0.353	0.647	0	0	0	003642	16
+229115	Texas Tech University	TX	1	32394	0.4997	0.5003	0	0	0	003644	15
+229160	Texas Wesleyan University	TX	2	1741	0.4584	0.5416	0	0	0	003645	17
+229179	Texas Woman's University	TX	1	8767	0.0821	0.9179	0	0	0	003646	17
+229267	Trinity University	TX	2	2505	0.4539	0.5461	0	0	0	003647	21
+229300	The University of Texas Health Science Center at Houston	TX	1	465	0.1591	0.8409	0	0	0	004951	27
+229337	Texas Tech University Health Sciences Center	TX	1	1482	0.1329	0.8671	0	0	0	010674	27
+229780	Wayland Baptist University	TX	2	2041	0.4978	0.5022	0	0	0	003663	18
+229814	West Texas A & M University	TX	1	6917	0.4239	0.5761	0	0	0	003665	18
+229887	Wiley University	TX	2	712	0.4817	0.5183	0	0	0	003669	22
+230038	Brigham Young University	UT	2	32952	0.4842	0.5158	0	0	0	003670	16
+230047	Brigham Young University-Hawaii	HI	2	2889	0.4178	0.5822	0	0	0	001606	22
+230603	Southern Utah University	UT	1	9289	0.4474	0.5526	0	0	0	003678	18
+230728	Utah State University	UT	1	20272	0.4635	0.5365	0	0	0	003677	15
+230764	University of Utah	UT	1	27264	0.5203	0.4797	0	0	0	003675	15
+230807	Westminster University	UT	2	823	0.4228	0.5772	0	0	0	003681	19
+230816	Bennington College	VT	2	780	0.2654	0.7346	0	0	0	003682	21
+230852	Champlain College	VT	2	2752	0.6086	0.3914	0	0	0	003684	18
+230959	Middlebury College	VT	2	2738	0.4649	0.5351	0	0	0	003691	21
+230995	Norwich University	VT	2	2428	0.7195	0.2805	0	0	0	003692	18
+231059	Saint Michael's College	VT	2	1092	0.4643	0.5357	0	0	0	003694	21
+231165	Vermont State University	VT	1	3590	0.4382	0.5618	0	0	0	003698	23
+231174	University of Vermont	VT	1	11743	0.3683	0.6317	0	0	0	003696	16
+231420	Averett University	VA	2	1231	0.4874	0.5126	0	0	0	003702	19
+231554	Bluefield University	VA	2	614	0.5586	0.4414	0	0	0	003703	19
+231581	Bridgewater College	VA	2	1400	0.5271	0.4729	0	0	0	003704	21
+231624	William & Mary	VA	1	7055	0.413	0.587	0	0	0	003705	16
+231651	Regent University	VA	2	4729	0.3878	0.6122	0	0	0	030913	17
+231712	Christopher Newport University	VA	1	4365	0.4751	0.5249	0	0	0	003706	20
+232025	Emory & Henry University	VA	2	1078	0.4416	0.5584	0	0	0	003709	19
+232043	Eastern Mennonite University	VA	2	754	0.4416	0.5584	0	0	0	003708	19
+232089	Ferrum College	VA	2	699	0.6052	0.3948	0	0	0	003711	22
+232186	George Mason University	VA	1	27752	0.5125	0.4875	0	0	0	003749	15
+232256	Hampden-Sydney College	VA	2	946	1	0	1	0	0	003713	21
+232265	Hampton University	VA	2	3727	0.3222	0.6778	0	0	0	003714	17
+232308	Hollins University	VA	2	665	0	1	0	1	0	003715	21
+232423	James Madison University	VA	1	20888	0.4358	0.5642	0	0	0	003721	16
+232557	Liberty University	VA	2	50012	0.4541	0.5459	0	0	0	020530	17
+232566	Longwood University	VA	1	3015	0.2925	0.7075	0	0	0	003719	19
+232609	University of Lynchburg	VA	2	1577	0.4306	0.5694	0	0	0	003720	17
+232672	Mary Baldwin University	VA	2	1090	0.2523	0.7477	0	0	0	003723	17
+232681	University of Mary Washington	VA	1	3566	0.3589	0.6411	0	0	0	003746	21
+232706	Marymount University	VA	2	1810	0.3978	0.6022	0	0	0	003724	17
+232885	Sentara College of Health Sciences	VA	2	242	0.0785	0.9215	0	0	0	031065	26
+232937	Norfolk State University	VA	1	5392	0.3246	0.6754	0	0	0	003765	19
+232982	Old Dominion University	VA	1	17514	0.4585	0.5415	0	0	0	003728	15
+233277	Radford University	VA	1	6038	0.3587	0.6413	0	0	0	003732	17
+233295	Randolph-Macon College	VA	2	1639	0.4692	0.5308	0	0	0	003733	21
+233301	Randolph College	VA	2	658	0.4316	0.5684	0	0	0	003734	21
+233356	Bon Secours Memorial College of Nursing	VA	2	591	0.0998	0.9002	0	0	0	010043	26
+233374	University of Richmond	VA	2	2980	0.4591	0.5409	0	0	0	003744	21
+233426	Roanoke College	VA	2	1767	0.4759	0.5241	0	0	0	003736	21
+233541	Shenandoah University	VA	2	2116	0.4239	0.5761	0	0	0	003737	17
+233611	Southern Virginia University	VA	2	936	0.531	0.469	0	0	0	003738	21
+233684	Strayer University-Virginia	VA	3	1668	0.3147	0.6853	0	0	0	001459	18
+233718	Sweet Briar College	VA	2	443	0	1	0	1	0	003742	21
+233897	University of Virginia's College at Wise	VA	1	1101	0.4741	0.5259	0	0	0	003747	21
+233921	Virginia Polytechnic Institute and State University	VA	1	30923	0.5669	0.4331	0	0	0	003754	15
+234030	Virginia Commonwealth University	VA	1	20753	0.3661	0.6339	0	0	0	003735	15
+234076	University of Virginia-Main Campus	VA	1	17597	0.4388	0.5612	0	0	0	003745	15
+234085	Virginia Military Institute	VA	1	1527	0.8559	0.1441	0	0	0	003753	21
+234155	Virginia State University	VA	1	5074	0.4101	0.5899	0	0	0	003764	19
+234164	Virginia Union University	VA	2	1203	0.4796	0.5204	0	0	0	003766	21
+234173	Virginia Wesleyan University	VA	2	1256	0.4315	0.5685	0	0	0	003767	21
+234207	Washington and Lee University	VA	2	1881	0.4891	0.5109	0	0	0	003768	21
+234827	Central Washington University	WA	1	7833	0.4651	0.5349	0	0	0	003771	18
+234915	City University of Seattle	WA	2	1137	0.4767	0.5233	0	0	0	013022	17
+235097	Eastern Washington University	WA	1	6222	0.4352	0.5648	0	0	0	003775	18
+235167	The Evergreen State College	WA	1	2160	0.3912	0.6088	0	0	0	008155	19
+235316	Gonzaga University	WA	2	5198	0.4659	0.5341	0	0	0	003778	17
+235422	Heritage University	WA	2	812	0.2254	0.7746	0	0	0	003777	20
+236133	Northwest University	WA	2	645	0.4031	0.5969	0	0	0	003783	19
+236230	Pacific Lutheran University	WA	2	2401	0.3578	0.6422	0	0	0	003785	19
+236328	University of Puget Sound	WA	2	1594	0.4373	0.5627	0	0	0	003797	21
+236452	Saint Martin's University	WA	2	1158	0.437	0.563	0	0	0	003794	20
+236577	Seattle Pacific University	WA	2	1762	0.3507	0.6493	0	0	0	003788	17
+236595	Seattle University	WA	2	4062	0.3973	0.6027	0	0	0	003790	17
+236896	Walla Walla University	WA	2	1252	0.5184	0.4816	0	0	0	003799	20
+236939	Washington State University	WA	1	21099	0.4674	0.5326	0	0	0	003800	15
+236948	University of Washington-Seattle Campus	WA	1	31942	0.4336	0.5664	0	0	0	003798	15
+237011	Western Washington University	WA	1	13544	0.4309	0.5691	0	0	0	003802	18
+237057	Whitman College	WA	2	1531	0.4278	0.5722	0	0	0	003803	21
+237066	Whitworth University	WA	2	1858	0.451	0.549	0	0	0	003804	19
+237181	Bethany College	WV	2	614	0.5863	0.4137	0	0	0	003808	21
+237215	Bluefield State University	WV	1	1042	0.4107	0.5893	0	0	0	003809	22
+237312	University of Charleston	WV	2	2259	0.622	0.378	0	0	0	003818	17
+237330	Concord University	WV	1	1504	0.4056	0.5944	0	0	0	003810	19
+237358	Davis & Elkins College	WV	2	661	0.4312	0.5688	0	0	0	003811	22
+237367	Fairmont State University	WV	1	2590	0.4266	0.5734	0	0	0	003812	20
+237385	Glenville State University	WV	1	1096	0.5739	0.4261	0	0	0	003813	22
+237525	Marshall University	WV	1	7266	0.4399	0.5601	0	0	0	003815	16
+237783	Salem University	WV	3	892	0.3419	0.6581	0	0	0	003820	19
+237792	Shepherd University	WV	1	2344	0.3946	0.6054	0	0	0	003822	20
+237899	West Virginia State University	WV	1	1321	0.4459	0.5541	0	0	0	003826	20
+237932	West Liberty University	WV	1	1511	0.3944	0.6056	0	0	0	003823	19
+237950	West Virginia University Institute of Technology	WV	1	981	0.5739	0.4261	0	0	0	003827	22
+237969	West Virginia Wesleyan College	WV	2	954	0.4927	0.5073	0	0	0	003830	22
+238032	West Virginia University	WV	1	17385	0.4878	0.5122	0	0	0	003827	15
+238078	Wheeling University	WV	2	589	0.601	0.399	0	0	0	003831	19
+238193	Alverno College	WI	2	631	0.0143	0.9857	0	1	0	003832	18
+238324	Bellin College	WI	2	372	0.0726	0.9274	0	0	0	006639	26
+238333	Beloit College	WI	2	926	0.4935	0.5065	0	0	0	003835	21
+238458	Carroll University	WI	2	2523	0.3258	0.6742	0	0	0	003838	18
+238476	Carthage College	WI	2	2660	0.4267	0.5733	0	0	0	003839	20
+238616	Concordia University-Wisconsin	WI	2	2197	0.3983	0.6017	0	0	0	003842	17
+238661	Edgewood University	WI	2	1107	0.3505	0.6495	0	0	0	003848	17
+238980	Lakeland University	WI	2	1212	0.4505	0.5495	0	0	0	003854	18
+239017	Lawrence University	WI	2	1396	0.4835	0.5165	0	0	0	003856	21
+239071	Maranatha Baptist University	WI	2	541	0.4362	0.5638	0	0	0	023172	20
+239080	Marian University	WI	2	1010	0.3812	0.6188	0	0	0	003861	19
+239105	Marquette University	WI	2	7660	0.4396	0.5604	0	0	0	003863	16
+239309	Milwaukee Institute of Art & Design	WI	2	837	0.1912	0.8088	0	0	0	020771	30
+239318	Milwaukee School of Engineering	WI	2	2654	0.7076	0.2924	0	0	0	003868	19
+239390	Mount Mary University	WI	2	631	0.0016	0.9984	0	1	0	003869	18
+239628	Ripon College	WI	2	688	0.5436	0.4564	0	0	0	003884	21
+239716	Saint Norbert College	WI	2	1662	0.4645	0.5355	0	0	0	003892	21
+240107	Viterbo University	WI	2	1249	0.289	0.711	0	0	0	003911	18
+240189	University of Wisconsin-Whitewater	WI	1	9405	0.5105	0.4895	0	0	0	003926	18
+240268	University of Wisconsin-Eau Claire	WI	1	8895	0.3974	0.6026	0	0	0	003917	19
+240277	University of Wisconsin-Green Bay	WI	1	6341	0.3794	0.6206	0	0	0	003899	19
+240329	University of Wisconsin-La Crosse	WI	1	9277	0.4337	0.5663	0	0	0	003919	18
+240338	Wisconsin Lutheran College	WI	2	943	0.4846	0.5154	0	0	0	021366	22
+240365	University of Wisconsin-Oshkosh	WI	1	6877	0.4413	0.5587	0	0	0	003920	17
+240374	University of Wisconsin-Parkside	WI	1	2844	0.4529	0.5471	0	0	0	005015	19
+240417	University of Wisconsin-Stout	WI	1	5842	0.5705	0.4295	0	0	0	003915	18
+240426	University of Wisconsin-Superior	WI	1	1807	0.3625	0.6375	0	0	0	003925	19
+240444	University of Wisconsin-Madison	WI	1	36902	0.4661	0.5339	0	0	0	003895	15
+240453	University of Wisconsin-Milwaukee	WI	1	16758	0.4437	0.5563	0	0	0	003896	15
+240462	University of Wisconsin-Platteville	WI	1	5837	0.6287	0.3713	0	0	0	003921	18
+240471	University of Wisconsin-River Falls	WI	1	4205	0.3819	0.6181	0	0	0	003923	19
+240480	University of Wisconsin-Stevens Point	WI	1	7306	0.4348	0.5652	0	0	0	003924	19
+240727	University of Wyoming	WY	1	7944	0.4572	0.5428	0	0	0	003932	16
+240754	University of Guam	GU	1	2515	0.4346	0.5654	0	0	0	003935	19
+241191	Universidad Adventista de las Antillas	PR	2	830	0.4325	0.5675	0	0	0	005019	20
+241216	Atlantic University	PR	2	1451	0.5879	0.4121	0	0	0	025054	20
+241225	Universidad Central de Bayamon	PR	2	539	0.3358	0.6642	0	0	0	005022	20
+241331	Albizu University-San Juan	PR	2	728	0.169	0.831	0	0	0	010724	26
+241395	Pontifical Catholic University of Puerto Rico-Arecibo	PR	2	273	0.2967	0.7033	0	0	0	003936	17
+241410	Pontifical Catholic University of Puerto Rico-Ponce	PR	2	3874	0.3588	0.6412	0	0	0	003936	17
+241739	Universidad Ana G. Mendez-Cupey Campus	PR	2	4540	0.3346	0.6654	0	0	0	025875	18
+241766	Puerto Rico Conservatory of Music	PR	1	307	0.6971	0.3029	0	0	0	010819	30
+241951	Escuela de Artes Plasticas y Diseno de Puerto Rico	PR	1	466	0.2167	0.7833	0	0	0	025694	30
+242617	Inter American University of Puerto Rico-San German	PR	2	2569	0.4726	0.5274	0	0	0	042542	20
+242626	Inter American University of Puerto Rico-Aguadilla	PR	2	2906	0.3978	0.6022	0	0	0	003939	20
+242635	Inter American University of Puerto Rico-Arecibo	PR	2	2220	0.3586	0.6414	0	0	0	005026	19
+242644	Inter American University of Puerto Rico-Barranquitas	PR	2	937	0.3554	0.6446	0	0	0	005027	22
+242653	Inter American University of Puerto Rico-Metro	PR	2	2607	0.4028	0.5972	0	0	0	003940	18
+242662	Inter American University of Puerto Rico-Ponce	PR	2	2404	0.3698	0.6302	0	0	0	005029	22
+242680	Inter American University of Puerto Rico-Fajardo	PR	2	1072	0.3937	0.6063	0	0	0	022828	22
+242705	Inter American University of Puerto Rico-Bayamon	PR	2	3476	0.5762	0.4238	0	0	0	005028	22
+243106	University of Puerto Rico-Aguadilla	PR	1	1883	0.4503	0.5497	0	0	0	012123	22
+243115	University of Puerto Rico-Arecibo	PR	1	2669	0.4069	0.5931	0	0	0	007228	22
+243133	University of Puerto Rico	PR	1	2851	0.5093	0.4907	0	0	0	010975	22
+243142	University of Puerto Rico-Carolina	PR	1	2404	0.3507	0.6493	0	0	0	030160	22
+243151	University of Puerto Rico at Cayey	PR	1	2069	0.3175	0.6825	0	0	0	007206	21
+243179	University of Puerto Rico-Humacao	PR	1	2529	0.3337	0.6663	0	0	0	003943	22
+243197	University of Puerto Rico-Mayaguez	PR	1	9539	0.5626	0.4374	0	0	0	003944	19
+243203	University of Puerto Rico-Medical Sciences	PR	1	233	0.1631	0.8369	0	0	0	024600	25
+243212	University of Puerto Rico at Ponce	PR	1	2278	0.4666	0.5334	0	0	0	009652	22
+243221	University of Puerto Rico-Rio Piedras	PR	1	8572	0.3747	0.6253	0	0	0	007108	16
+243346	Universidad Ana G. Mendez-Carolina Campus	PR	2	4468	0.3876	0.6124	0	0	0	003941	18
+243443	Universidad del Sagrado Corazon	PR	2	4442	0.3453	0.6547	0	0	0	003937	19
+243577	Universidad Politecnica de Puerto Rico	PR	2	3594	0.7104	0.2896	0	0	0	021000	19
+243586	Pontifical Catholic University of Puerto Rico-Mayaguez	PR	2	555	0.3676	0.6324	0	0	0	003936	22
+243601	Universidad Ana G. Mendez-Gurabo Campus	PR	2	7868	0.3951	0.6049	0	0	0	011719	17
+243665	University of the Virgin Islands	VI	1	1518	0.3136	0.6864	0	0	0	003946	20
+243744	Stanford University	CA	2	7554	0.4837	0.5163	0	0	0	001305	15
+243780	Purdue University-Main Campus	IN	1	44503	0.5901	0.4099	0	0	0	001825	15
+243823	Parker University	TX	2	607	0.3015	0.6985	0	0	0	023053	18
+245652	St. John's College	NM	2	368	0.5	0.5	0	0	0	002093	21
+245953	Mid-America Christian University	OK	2	1666	0.3325	0.6675	0	0	0	006942	19
+251312	South University-Columbia	SC	3	450	0.2067	0.7933	0	0	0	013039	17
+262086	University of Massachusetts Global	CA	1	4491	0.3164	0.6836	0	0	0	041618	17
+262129	New College of Florida	FL	1	843	0.4614	0.5386	0	0	0	039574	21
+363907	Caribbean University-Ponce	PR	2	414	0.6353	0.3647	0	0	0	012525	22
+366711	California State University-San Marcos	CA	1	14877	0.4254	0.5746	0	0	0	030113	18
+368452	Nossi College of Art and Design	TN	3	247	0.4453	0.5547	0	0	0	025782	30
+375230	Yeshiva Gedolah Imrei Yosef D'spinka	NY	2	226	1	0	1	0	0	030001	24
+377555	University of Washington-Bothell Campus	WA	1	5457	0.5435	0.4565	0	0	0	003798	18
+377564	University of Washington-Tacoma Campus	WA	1	4185	0.529	0.471	0	0	0	003798	18
+380438	Provo College	UT	3	669	0.1181	0.8819	0	0	0	023608	26
+384254	Beacon College	FL	2	506	0.6482	0.3518	0	0	0	033733	22
+385619	Everglades University	FL	2	2789	0.498	0.502	0	0	0	031085	20
+388520	College of Biblical Studies-Houston	TX	2	419	0.6038	0.3962	0	0	0	034224	24
+399911	Soka University of America	CA	2	484	0.3822	0.6178	0	0	0	038144	21
+401223	World Mission University	CA	2	207	0.3043	0.6957	0	0	0	038683	24
+405854	Rabbinical College of Ohr Shimon Yisroel	NY	2	232	1	0	1	0	0	031292	24
+409698	California State University-Monterey Bay	CA	1	6819	0.4053	0.5947	0	0	0	032603	18
+413413	Capella University	MN	3	18364	0.151	0.849	0	0	1	032673	17
+414878	Trine University-Regional/Non-Traditional Campuses	IN	2	607	0.4399	0.5601	0	0	0	001839	19
+416801	The University of Texas MD Anderson Cancer Center	TX	1	334	0.2156	0.7844	0	0	0	025554	26
+421708	Arizona College of Nursing-Tempe	AZ	3	1202	0.1389	0.8611	0	0	0	031150	10
+421878	Eastern International College-Jersey City	NJ	3	495	0.0768	0.9232	0	0	0	031226	26
+426314	Embry-Riddle Aeronautical University-Worldwide	FL	2	9139	0.8373	0.1627	0	0	0	001479	18
+430184	Strayer University-Maryland	MD	3	1043	0.2713	0.7287	0	0	0	001459	29
+433004	American University of Health Sciences	CA	3	351	0.2735	0.7265	0	0	0	032253	26
+433387	Western Governors University	UT	2	155088	0.4443	0.5557	0	0	1	033394	18
+433420	California Aeronautical University	CA	3	347	0.8674	0.1326	0	0	0	009989	28
+433660	Florida Gulf Coast University	FL	1	13874	0.4333	0.5667	0	0	0	032553	17
+436429	Los Angeles Film School	CA	3	5472	0.6162	0.3838	0	0	0	040373	30
+436818	University of Connecticut-Waterbury Campus	CT	1	733	0.4789	0.5211	0	0	0	001417	-2
+436827	University of Connecticut-Avery Point	CT	1	454	0.5727	0.4273	0	0	0	001417	-2
+436836	University of Connecticut-Stamford	CT	1	2432	0.5313	0.4688	0	0	0	001417	-2
+437097	University of Management and Technology	VA	3	294	0.4966	0.5034	0	0	0	041103	17
+438586	American InterContinental University-Atlanta	GA	3	734	0.2984	0.7016	0	0	0	021136	19
+439701	The King's University	TX	2	251	0.3785	0.6215	0	0	0	035163	24
+440396	New Saint Andrews College	ID	2	305	0.4361	0.5639	0	0	0	041502	21
+440794	Pillar College	NJ	2	498	0.0904	0.9096	0	0	0	036663	21
+440828	Oregon State University-Cascades Campus	OR	1	1044	0.5316	0.4684	0	0	0	003210	-2
+440916	Southern University Law Center	LA	1	607	0.3262	0.6738	0	0	0	002025	31
+441900	Nevada State University	NV	1	3762	0.2111	0.7889	0	0	0	041143	22
+441937	California State University-Channel Islands	CA	1	5013	0.3373	0.6627	0	0	0	039803	20
+441982	Franklin W Olin College of Engineering	MA	2	377	0.5279	0.4721	0	0	0	039463	28
+442569	University of Arkansas Grantham	AR	1	2833	0.3417	0.6583	0	0	1	041223	18
+443049	Faith International University	WA	2	276	0.471	0.529	0	0	0	036894	20
+443331	West Coast University-Texas	TX	3	2673	0.2151	0.7849	0	0	0	036983	26
+443410	DigiPen Institute of Technology	WA	3	995	0.6704	0.3296	0	0	0	037243	22
+443562	Dewey University-Hato Rey	PR	2	244	0.1352	0.8648	0	0	0	031121	26
+443766	Strayer University-Tennessee	TN	3	1784	0.1939	0.8061	0	0	0	001459	29
+443784	Strayer University-Pennsylvania	PA	3	1226	0.2349	0.7651	0	0	0	001459	20
+444088	Brookline College-Albuquerque	NM	3	542	0.1402	0.8598	0	0	0	022188	26
+444413	Beis Medrash Heichal Dovid	NY	2	206	1	0	1	0	0	037133	24
+444787	Nightingale College	UT	3	5986	0.1504	0.8496	0	0	0	038383	26
+445027	American InterContinental University System	AZ	3	7111	0.3686	0.6314	0	0	1	021136	18
+445188	University of California-Merced	CA	1	8372	0.548	0.452	0	0	0	041271	16
+445267	Central Methodist University-College of Graduate and Extended Studies	MO	2	2092	0.4804	0.5196	0	0	0	002453	20
+445692	Neumont College of Computer Science	UT	3	453	0.8389	0.1611	0	0	0	010098	28
+445735	Roseman University of Health Sciences	NV	2	536	0.2407	0.7593	0	0	0	040653	26
+446048	Ave Maria University	FL	2	1298	0.47	0.53	0	0	0	039413	21
+446385	Los Angeles College of Music	CA	3	227	0.5419	0.4581	0	0	0	038684	30
+446561	Stanbridge University	CA	3	2643	0.1994	0.8006	0	0	0	038893	26
+446604	Uta Mesivta of Kiryas Joel	NY	2	2957	1	0	1	0	0	038023	24
+446640	Harrisburg University of Science and Technology	PA	2	615	0.7057	0.2943	0	0	0	039483	18
+447421	Eagle Gate College-Layton	UT	3	226	0.0973	0.9027	0	0	0	021785	26
+447689	Georgia Gwinnett College	GA	1	11344	0.4079	0.5921	0	0	0	041429	22
+449038	Strayer University-Florida	FL	3	1107	0.2782	0.7218	0	0	0	001459	19
+449339	American Public University System	WV	3	40074	0.6446	0.3554	0	0	1	038193	18
+449384	Gnomon	CA	3	294	0.5714	0.4286	0	0	0	040764	30
+449889	American College of Education	IN	3	359	0.1866	0.8134	0	0	1	041513	32
+449898	South University-Tampa	FL	3	388	0.2526	0.7474	0	0	0	013039	26
+450377	Strayer University-Alabama	AL	3	1196	0.1915	0.8085	0	0	0	001459	20
+450933	Columbia Southern University	AL	3	12176	0.6402	0.3598	0	0	1	041215	18
+451398	Yeshiva Toras Chaim	NJ	2	227	1	0	0	0	0	041311	24
+451404	Talmudical Seminary of Bobov	NY	2	602	1	0	0	0	0	041155	24
+451927	Patrick Henry College	VA	2	395	0.5494	0.4506	0	0	0	039513	21
+453163	Strayer University-North Carolina	NC	3	2671	0.2127	0.7873	0	0	0	001459	18
+453215	Strayer University-New Jersey	NJ	3	702	0.2293	0.7707	0	0	0	001459	-2
+454227	Chamberlain University-Illinois	IL	3	14027	0.1031	0.8969	0	0	0	006385	26
+454236	Chamberlain University-Ohio	OH	3	257	0.0739	0.9261	0	0	0	006385	26
+454245	Chamberlain University-Arizona	AZ	3	693	0.1558	0.8442	0	0	0	006385	26
+454582	Ottawa University-Online	KS	2	259	0.3282	0.6718	0	0	0	001937	22
+454829	Aspen University	AZ	3	1466	0.1576	0.8424	0	0	1	040803	26
+454856	Denver College of Nursing	CO	3	757	0.144	0.856	0	0	0	041483	26
+455257	Yeshiva of Machzikai Hadas	NY	2	515	1	0	0	0	0	041381	24
+455664	The Chicago School at Los Angeles	CA	2	337	0.1424	0.8576	0	0	0	021553	26
+456621	Strayer University-West Virginia	WV	3	234	0.2607	0.7393	0	0	0	001459	29
+456959	University of Minnesota-Rochester	MN	1	568	0.206	0.794	0	0	0	003969	26
+457129	Chamberlain University-Florida	FL	3	821	0.1084	0.8916	0	0	0	006385	26
+457402	University of Fort Lauderdale	FL	2	314	0.7771	0.2229	0	0	0	041563	32
+458210	West Coast University-Anaheim-Orange County	CA	3	3192	0.2274	0.7726	0	0	0	036983	26
+458229	West Coast University-Ontario	CA	3	2671	0.2449	0.7551	0	0	0	036983	26
+458885	Strayer University-Arkansas	AR	3	695	0.2144	0.7856	0	0	0	001459	22
+458919	Strayer University-Georgia	GA	3	4299	0.2428	0.7572	0	0	0	001459	29
+458955	Strayer University-Mississippi	MS	3	882	0.1984	0.8016	0	0	0	001459	29
+458964	Strayer University-South Carolina	SC	3	1868	0.1751	0.8249	0	0	0	001459	29
+458973	Strayer University-Texas	TX	3	2293	0.2765	0.7235	0	0	0	001459	29
+459259	South University-Richmond	VA	3	232	0.2241	0.7759	0	0	0	013039	26
+459268	South University-Virginia Beach	VA	3	240	0.1875	0.8125	0	0	0	013039	22
+459727	Touro University Worldwide	CA	2	454	0.2489	0.7511	0	0	0	041425	18
+459842	Herzing University-Kenosha	WI	2	522	0.1207	0.8793	0	0	0	009621	26
+459949	Texas A&M University-San Antonio	TX	1	6599	0.3682	0.6318	0	0	0	042485	18
+459994	Strayer University-Global Region	DC	3	9376	0.326	0.674	0	0	0	001459	29
+460349	Johnson & Wales University-Online	RI	2	2202	0.3102	0.6898	0	0	1	003404	18
+460871	Chamberlain University-Virginia	VA	3	557	0.1203	0.8797	0	0	0	006385	26
+461023	Crestpoint University	AZ	3	385	0.1766	0.8234	0	0	1	041574	31
+461148	New York Film Academy	CA	3	849	0.5559	0.4441	0	0	0	041188	30
+461263	American Medical Sciences Center	CA	3	365	0.0219	0.9781	0	0	0	041597	10
+461795	North American University	TX	2	609	0.7094	0.2906	0	0	0	041795	19
+462354	John Paul the Great Catholic University	CA	2	286	0.5594	0.4406	0	0	0	041937	22
+463056	University of Connecticut-Hartford Campus	CT	1	1525	0.5128	0.4872	0	0	0	001417	-2
+464226	Ottawa University-Surprise	AZ	2	836	0.6567	0.3433	0	0	0	001937	22
+466921	Chamberlain University-Missouri	MO	3	284	0.0704	0.9296	0	0	0	006385	26
+466930	Chamberlain University-Texas	TX	3	2270	0.122	0.878	0	0	0	006385	26
+474863	Los Angeles Pacific University	CA	2	1483	0.1699	0.8301	0	0	1	042788	19
+475121	South University-Savannah Online	GA	3	6433	0.2649	0.7351	0	0	1	013039	17
+475732	Chamberlain University-Georgia	GA	3	1940	0.0907	0.9093	0	0	0	006385	26
+476717	Be'er Yaakov Talmudic Seminary	NY	2	765	1	0	0	0	0	041928	24
+476975	Colorado State University Global	CO	1	6563	0.4804	0.5196	0	0	1	042087	18
+479956	Pennsylvania State University-World Campus	PA	1	7877	0.4762	0.5238	0	0	0	003329	-2
+480073	South University-Austin	TX	3	211	0.218	0.782	0	0	0	013039	22
+480985	Midwives College of Utah	UT	2	234	0.0043	0.9957	0	0	1	042183	26
+481401	Grace School of Theology	TX	2	229	0.607	0.393	0	0	0	042154	24
+482149	Augusta University	GA	1	5613	0.3715	0.6285	0	0	0	001579	16
+482158	Middle Georgia State University	GA	1	6574	0.4714	0.5286	0	0	0	001581	19
+482468	DeVry University-Georgia	GA	3	516	0.3818	0.6182	0	0	0	010727	29
+482574	DeVry University-Ohio	OH	3	210	0.3524	0.6476	0	0	0	010727	22
+482680	University of North Georgia	GA	1	16146	0.4457	0.5543	0	0	0	001585	18
+482705	Northeastern University Professional Programs	MA	2	1802	0.3984	0.6016	0	0	0	002199	17
+482936	Florida Polytechnic University	FL	1	1689	0.8022	0.1978	0	0	0	042634	22
+483036	Texas A&M University-Central Texas	TX	1	1750	0.4086	0.5914	0	0	0	042295	19
+483124	Arizona State University Digital Immersion	AZ	1	53782	0.3754	0.6246	0	0	1	001081	16
+483595	Ana G. Mendez University	FL	2	4763	0.2379	0.7621	0	0	0	042404	32
+483780	Washington University of Science and Technology	VA	3	400	0.655	0.345	0	0	0	042190	19
+484473	University of Florida-Online	FL	1	4627	0.4435	0.5565	0	0	1	001535	22
+484613	University of Phoenix-Arizona	AZ	3	85991	0.3342	0.6658	0	0	0	020988	17
+484844	Minerva University	CA	2	637	0.4349	0.5651	0	0	0	NA	-2
+484905	University of North Texas at Dallas	TX	1	2878	0.3492	0.6508	0	0	0	042421	18
+485272	West Coast University-Miami	FL	3	961	0.129	0.871	0	0	0	036983	26
+485519	Lionel University	CA	3	370	0.6838	0.3162	0	0	1	042434	13
+486840	Kennesaw State University	GA	1	41254	0.5012	0.4988	0	0	0	001577	16
+486901	Milligan University	TN	2	818	0.5098	0.4902	0	0	0	003511	19
+486938	Chamberlain University-Nevada	NV	3	652	0.1902	0.8098	0	0	0	006385	26
+486947	Chamberlain University-Michigan	MI	3	629	0.1447	0.8553	0	0	0	006385	26
+486956	Chamberlain University-New Jersey	NJ	3	1226	0.1264	0.8736	0	0	0	006385	26
+487010	The University of Tennessee Health Science Center	TN	1	394	0.0888	0.9112	0	0	0	006725	27
+487375	Arizona College of Nursing-Las Vegas	NV	3	1222	0.1399	0.8601	0	0	0	031150	26
+487524	Husson University	ME	2	2618	0.3476	0.6524	0	0	0	002043	17
+487603	Northwest University-Center for Online and Extended Education	WA	2	405	0.4296	0.5704	0	0	0	003783	22
+488679	Indiana Wesleyan University-National & Global	IN	2	6656	0.253	0.747	0	0	0	001822	17
+488846	University of the People	CA	2	22688	0.5257	0.4743	0	0	1	NA	18
+489344	Chamberlain University-North Carolina	NC	3	202	0.0792	0.9208	0	0	0	006385	26
+489353	Chamberlain University-California	CA	3	751	0.1984	0.8016	0	0	0	006385	26
+489937	Carolina University	NC	2	460	0.5674	0.4326	0	0	0	002956	20
+490133	Westcliff University	CA	3	2363	0.6327	0.3673	0	0	0	042496	29
+490805	Purdue University Northwest	IN	1	5671	0.4722	0.5278	0	0	0	001827	18
+491057	Yeshiva Kollel Tifereth Elizer	NY	2	499	1	0	0	0	0	042659	24
+491288	University of Wisconsin-Milwaukee Flex	WI	1	543	0.3112	0.6888	0	0	1	003896	22
+492689	Texas Tech University Health Sciences Center El Paso	TX	1	242	0.1653	0.8347	0	0	0	042808	25
+492759	Chamberlain University-Louisiana	LA	3	622	0.0852	0.9148	0	0	0	006385	-2
+492801	Drury University-College of Continuing Professional Studies	MO	2	632	0.3623	0.6377	0	0	0	002461	22
+492962	Indiana Institute of Technology-College of Professional Studies	IN	2	2686	0.3995	0.6005	0	0	0	001805	22
+493822	College Unbound	RI	2	491	0.2872	0.7128	0	0	0	042836	32
+494162	Arizona College of Nursing-Dallas	TX	3	588	0.0969	0.9031	0	0	0	031150	-2
+494685	Urshan University	MO	2	472	0.4047	0.5953	0	0	0	042827	22
+494737	Yeshiva Yesoda Hatorah Vetz Chaim	NY	2	223	1	0	0	0	0	042876	24
+495420	Arizona College of Nursing-Tampa	FL	3	335	0.1134	0.8866	0	0	0	031150	-2
+495439	Arizona College of Nursing-Fort Lauderdale	FL	3	428	0.0748	0.9252	0	0	0	031150	-2
+495448	Arizona College of Nursing-Tucson	AZ	3	562	0.1228	0.8772	0	0	0	031150	-2
+495457	Arizona College of Nursing-Phoenix	AZ	3	1229	0.1155	0.8845	0	0	0	031150	-2
+496283	Provo College-Idaho Falls Campus	ID	3	257	0.1012	0.8988	0	0	0	023608	-2
+496326	Eagle Gate College-Boise Campus	ID	3	594	0.096	0.904	0	0	0	021785	-2
+497037	Abilene Christian University-Undergraduate Online	TX	2	1219	0.1706	0.8294	0	0	1	003537	-2
+497268	Arizona College of Nursing-Salt Lake City	UT	3	306	0.1013	0.8987	0	0	0	031150	-2
+497480	Reach University	CA	2	1946	0.075	0.925	0	0	1	042637	-2
+497824	Evangel University-College of Online Learning	MO	2	240	0.4	0.6	0	0	1	002463	-2
+498049	Arizona College of Nursing-Southfield	MI	3	594	0.0724	0.9276	0	0	0	031150	-2
+498447	Arizona College of Nursing-Falls Church	VA	3	348	0.0632	0.9368	0	0	0	031150	-2
+498456	Arizona College of Nursing-Ontario	CA	3	380	0.1368	0.8632	0	0	0	031150	-2
+498562	Commonwealth University of Pennsylvania	PA	1	9210	0.4031	0.5969	0	0	0	003315	-2
+498571	Pennsylvania Western University	PA	1	7451	0.3932	0.6068	0	0	0	003316	18
+499389	Arizona College of Nursing-Aurora	CO	3	336	0.0833	0.9167	0	0	0	031150	-2
+500306	Arizona College of Nursing - Hartford	CT	3	334	0.0719	0.9281	0	0	0	031150	-2
+500342	EDvance College	CA	2	201	0.0199	0.9801	0	0	1	NA	-2

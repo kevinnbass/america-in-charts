@@ -608,6 +608,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### The 2024 platforms of both parties: women 88 times, boys zero
+
+![Bars for eight words in both platforms. Women 82 and 6, girls 6 and 1, mothers 5 and 1, men 4 and 5; boys, fathers, sons and husbands 0 and 0](figures/women_88_times_boys_zero_in_both_2024_party_platforms/CARD.png)
+
+The Democratic platform of 2024 has the word "women" 82 times in 92 pages and the Republican platform of 2024 has it 6 times in 28 pages, and the words boys, fathers, sons and husbands stand in neither; "men" comes up 4 and 5 times. What speaks against a big reading: a word count isn't a budget, the two platforms differ in length, and both write about children and students, who are boys, too.
+
+Folder: [figures/women_88_times_boys_zero_in_both_2024_party_platforms/](figures/women_88_times_boys_zero_in_both_2024_party_platforms/) · [LIMITS](figures/women_88_times_boys_zero_in_both_2024_party_platforms/LIMITS.md)
+
 #### In Florida, deserting your wife is a felony. Deserting your husband isn't.
 
 ![Florida Statutes 856.04: Any man who shall in this state desert his wife shall be guilty of a felony of the third degree. He deserts her: 5 years in prison at most. She deserts him: nothing, this law has no line for it](figures/florida_856_04_wife_deserted_a_felony_5_years_husband_deserted_not_in_the_law_2026/CARD.png)
@@ -1025,6 +1033,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Pan Am said no to men: the 1970 ruling, and who flies and nurses now
+
+![The judge's summary of the testimony, with the words more masculine than they and less masculine marked, and two bars: in an actual emergency 54 percent of passengers wanted a steward and 25 percent a stewardess](figures/pan_am_said_no_to_men_1970_ruling_flight_attendants_4_in_100_men_in_1967_25_in_2025/CARD.png)
+
+In April 1970 a federal judge let Pan Am hire only women as flight attendants, after a psychiatrist testified that male passengers would resent a steward more masculine than they were and respond badly to one less masculine; an appeals court reversed it on April 6, 1971, and men went from about 4 in 100 flight attendants in 1967 to 25 in 2025, and from 3 in 100 registered nurses in 1970 to 13. What speaks against a big reading: the counts name no cause, 79 percent of passengers did prefer a stewardess for the whole job, nursing as a whole was never closed to men, and women were shut out of far more jobs in those years.
+
+Folder: [figures/pan_am_said_no_to_men_1970_ruling_flight_attendants_4_in_100_men_in_1967_25_in_2025/](figures/pan_am_said_no_to_men_1970_ruling_flight_attendants_4_in_100_men_in_1967_25_in_2025/) · [LIMITS](figures/pan_am_said_no_to_men_1970_ruling_flight_attendants_4_in_100_men_in_1967_25_in_2025/LIMITS.md)
 
 #### A wife who owns half doesn't own enough: $12.9 billion in contracts for companies at least 51% owned by women
 
@@ -1956,6 +1972,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### 300 campuses short of men, 54 short of women, fall 2024
+
+![One dot for each of 1,643 college campuses by its share of men: 300 under a third men, 54 under a third women](figures/300_campuses_short_of_men_54_short_of_women_in_fall_2024/CARD.png)
+
+In the fall of 2024, fewer than one in three of the undergraduates working toward a degree was a man on 300 American college campuses open to both sexes, and fewer than one in three was a woman on 54; in 1980 it was 132 and 102. What speaks against a big reading: 90 of the 300 are nursing or health schools, 24 took only women in 1980, branches of chains count one by one, and on the 1,217 campuses found in both years the change is smaller, from 82 and 76 to 115 and 34.
+
+Folder: [figures/300_campuses_short_of_men_54_short_of_women_in_fall_2024/](figures/300_campuses_short_of_men_54_short_of_women_in_fall_2024/) · [LIMITS](figures/300_campuses_short_of_men_54_short_of_women_in_fall_2024/LIMITS.md)
 
 #### Women's applications had better odds at 931 of 1,188 American colleges in fall 2024
 
