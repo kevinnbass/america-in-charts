@@ -1170,6 +1170,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### New York City's teachers' pension fund made a mistake for about 20 years. 183 injured school aides get the bill
+
+![Two bars from zero, $22,882 a year before the cut and $12,251 after it, above two pieces of the fund's appeal form: question 1 with the printed answer TRS CALCULATION ERROR, and the sentence The correction of your retirement allowance cannot be appealed](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/CARD.png)
+
+New York City's teachers' pension fund made a mistake for about 20 years, and the correction takes the average pension of 183 retired school aides who were hurt at work from $22,882 a year, by the teachers' union's count, to $12,251; its own appeal form of 2026 has the reason printed in, "TRS CALCULATION ERROR", and says that the correction "cannot be appealed". What speaks against a big reading: state law does give an aide one third of the last pay where a teacher gets two thirds, because aides can get workers' compensation, the cut is put off until February 28, 2027 for aides who asked, and the union's suit is open.
+
+Folder: [figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/) · [LIMITS](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/LIMITS.md)
+
 #### At one Family Dollar 124 of 300 prices were wrong, at another seven. Each was fined $5,000 (North Carolina, 2025 and 2026)
 
 ![300 marks for each of two stores: 124 in color for New Bern, seven in color for Indian Trail, and under each the same fine, $5,000](figures/family_dollar_124_wrong_prices_in_300_or_seven_the_same_5000_dollar_fine_north_carolina/CARD.png)
