@@ -37,7 +37,7 @@ def card1():
     c = Card(); y = c.title(85, ['Laws against the Communist Party', 'began before McCarthy', 'and outlived him'])
     c.t(L, y, 'From the year of each law to 2026, when it still stood in the code', 84, INK2); y += 170
     X = lambda v: L + (v - 1940) * (2500 - L) / 86; B = bars(); mc = [b for b in B if b[0] == 'Joe McCarthy'][0]; top = y
-    label = {'Kansas: off the ballot': 'Kansas law bars the party from the ballot', 'Joe McCarthy': 'Joe McCarthy, from fame to death', 'Congress: Communist Control Act': 'Communist Control Act', 'Congress: Civil Rights Act': 'Civil Rights Act leaves members out', 'Louisiana: register': 'Louisiana wants fingerprints every January'}
+    label = {'Kansas: off the ballot': 'Kansas law bars the party from the ballot', 'Joe McCarthy': 'Joe McCarthy, from fame to death', 'Congress: Communist Control Act': 'Communist Control Act', 'Congress: Civil Rights Act': 'Civil Rights Act: no job protection for members', 'Louisiana: register': 'Louisiana wants fingerprints every January'}
     step, h = 375, 150; bottom = top + step * len(B) - 40
     c.d.rectangle([X(mc[1]), top - 20, X(mc[2]), bottom], fill=BAND)
     for n, a, b in B:
@@ -52,7 +52,7 @@ def card1():
     for v in (1941, 1957, 1980, 2000, 2026): c.t(X(v), y, str(v), 80, MUTE, 400, 'ma' if v > 1941 else 'la')
     c.foot(y + 150, ['McCarthy: known since February 1950, died in 1957. In Louisiana a court must first', 'find that somebody is a Communist. Courts have struck down several laws like these.', 'Sources: Kansas and Louisiana codes, U.S. Code, Eisenhower Library, U.S. Senate.'], 'CARD.png')
 def card2():
-    c = Card(); y = c.title(85, ['The Civil Rights Act leaves out', 'members of the Communist Party'])
+    c = Card(); y = c.title(85, ["The Civil Rights Act doesn't protect", "a Communist Party member's job"])
     c.t(L, y, 'Civil Rights Act of 1964, Title VII, on jobs, section 703(f)', 92, INK, 650); y += 175; top = y
     w = S['civil_rights']['words'].replace('"', "'"); y = c.marked(y, '"... ' + w + ' ..."', ["shall not be deemed to include any action", 'member of the Communist Party of the United States'], 148)
     c.d.rectangle([L, top + 8, L + 16, y - 25], fill=ACC); y += 55
