@@ -2056,6 +2056,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The Times reported the Soviets finished or nearly finished 91 times
+
+![Twelve bars, what The New York Times reported of the Soviets from November 1917 to November 1919: power on the wane 30 times, a serious counter-revolutionary menace 20, collapse in progress 14, certain to collapse 5, tottering 5, then in red Lenin and Trotsky planning to flee 4, a fall that was imminent 3, in red already fled 3, Lenin in prison 3, Lenin planning to retire 2, desertions from the Red army 1, in red Lenin killed 1](figures/new_york_times_reported_the_soviets_finished_or_nearly_finished_91_times_1917_to_1919/CARD.png)
+
+From November 1917 to November 1919 The New York Times reported at least 91 times that the Soviets were at their end or close to it, as Walter Lippmann and Charles Merz counted in The New Republic of August 4, 1920: four times Lenin and Trotsky were planning to flee, three times they had already fled. All twelve kinds of report with the study's words. What speaks against a big reading: 50 of the 91 are the two milder kinds, many were dispatches passing on what others said, and the authors saw no reason to charge a conspiracy.
+
+Folder: [figures/new_york_times_reported_the_soviets_finished_or_nearly_finished_91_times_1917_to_1919/](figures/new_york_times_reported_the_soviets_finished_or_nearly_finished_91_times_1917_to_1919/) · [LIMITS](figures/new_york_times_reported_the_soviets_finished_or_nearly_finished_91_times_1917_to_1919/LIMITS.md)
+
 #### In August 1933 The New York Times put the soft famine story on page 1 and four million dead on page 7
 
 ![Two passages from The New York Times side by side: August 24, 1933, page 1, and August 25, 1933, page 7](figures/the_times_famine_exaggeration_page_1_four_million_dead_page_7_august_1933/CARD.png)
