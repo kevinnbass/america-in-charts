@@ -2096,6 +2096,14 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The New York Times, 1924: “No Peril to Public Seen in Ethyl Gas.” 170 million Americans had too much lead as children
+
+![Title: The Times: “No Peril to Public.” A generation got too much lead. Twelve bars, the estimated share of Americans alive in 2015 who had too much lead in their blood as small children, by years of birth: 1940 to 1945 50.9%, 1946 to 1950 62.8%, 1951 to 1955 89.6%, 1956 to 1960 93.7%, 1961 to 1965 97.1%, 1966 to 1970 100.0%, 1971 to 1975 100.0%, 1976 to 1980 99.0%, 1981 to 1985 72.5%, 1986 to 1990 37.0%, 1991 to 1995 23.8%, 1996 to 2000 13.1%. The six groups born 1951 to 1980 are in red.](figures/new_york_times_1924_no_peril_in_leaded_gasoline_170_million_got_too_much_lead_as_children/CARD.png)
+
+In November 1924, after five workers had died making the lead additive, The New York Times headlined a government study of leaded gasoline “No Peril to Public Seen in Ethyl Gas”; by a study of 2022, more than 170 million Americans alive in 2015 had too much lead in their blood as small children, about 100% of those born from 1966 to 1975. What speaks against a big reading: the headline passed on a finding of the federal Bureau of Mines, the shares for births before 1976 are worked out from leaded gasoline use, lead came from paint and pipes, too, and “too much” is the level of concern of 2015.
+
+Folder: [figures/new_york_times_1924_no_peril_in_leaded_gasoline_170_million_got_too_much_lead_as_children/](figures/new_york_times_1924_no_peril_in_leaded_gasoline_170_million_got_too_much_lead_as_children/) · [LIMITS](figures/new_york_times_1924_no_peril_in_leaded_gasoline_170_million_got_too_much_lead_as_children/LIMITS.md)
+
 #### The New York Times printed slashed throats at Attica. All nine dead hostages had been shot
 
 ![The editorial of September 14, 1971, with the sentence marked, and under it the medical examiner's finding: 0 of 9 dead hostages had died of a cut throat](figures/new_york_times_1971_attica_slashed_throats_all_9_dead_hostages_were_shot/CARD.png)

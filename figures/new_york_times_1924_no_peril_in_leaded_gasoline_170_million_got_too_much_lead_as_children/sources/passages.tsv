@@ -1,0 +1,26 @@
+key	source_key	where	for	exact_words
+headline	nation	section "Ethyl Adrift"	the headline of the Times	“No Peril to Public Seen in Ethyl Gas/Bureau of Mines Reports after Long Experiments with Motor Exhausts/More Deaths Unlikely.”
+policy	nation	section "Ethyl Adrift"	the Times backed leaded gasoline	had decided as editorial policy to support the use of TEL
+month	nation	section "Ethyl Adrift"	November 1924, after five deaths	In early November 1924, after the fifth Bayway worker died, the Bureau of Mines study on TEL was released
+five	nation	section "Death by Loony Gas"	the five workers	On October 26, 1924, the first of five workers who would die in quick succession at Standard Oil’s Bayway TEL works perished
+approval	nation	section "Death by Loony Gas"	who could approve the study	before publication of any papers or articles by your Bureau, they should be submitted to them [Ethyl] for comment, criticism, and approval.
+bureau	nation	section "Ethyl Adrift"	what the Bureau of Mines found	based on limited animal testing it had conducted, gave the substance a clean bill of health
+ban	nation	section "Ethyl Adrift"	the city of New York	the New York City Board of Health banned the sale of TEL-enhanced gasoline
+henderson	nation	section "Ethyl Adrift"	the warning of Yandell Henderson of Yale; The Nation gives no day for it	it seems more likely that the conditions will grow worse so gradually and the development of lead poisoning will come on so insidiously
+henderson_day	mielke	Discussion, pages 4 and 5	the day of his talk	at a conference of engineers in New York
+henderson_question	mielke	Discussion, page 5	what he called it in April 1925	is probably the greatest single question in the field of public health that has ever faced the American public
+times_1925	mielke	note 18	the headline of the Times on his warning, page 25	Sees deadly gas a peril in streets: Dr. Henderson Warns Public against auto exhaust of tetra-ethyl lead
+grand_jury	nation	section "Enter the Surgeon General"	what the Times wrote of the grand jury	The report found that the deaths were directly due to poisoning
+estimate	study	introduction, last paragraph	an estimate of people alive in 2015	we estimate the number of people living in the United States in 2015 that were exposed to various lead levels
+generation	study	abstract	born 1951 to 1980	BLLs greater than 5 µg/dL were nearly universal (>90%) among those born 1951 to 1980
+level	study	Results, first paragraph	the level of concern in 2015	5 µg/dL, the 2015 threshold for clinical concern and case management
+new_level	study	Data and Methods	the level since 2021	was updated from 5 to 3.5 µg/dL in November of 2021
+harmless	study	introduction	what was thought at the time	these exposures were deemed harmless at the time
+predicted	study	Limitations	births before 1976	BLLs were predicted rather than observed for the years 1940 to 1975
+model	study	Analytical Strategy	births before 1976	Year-specific leaded gasoline consumption levels were then included in this regression equation to predict BLL exposure proportions for each year from 1940 to 1975.
+dominant	study	Analytical Strategy	where the lead came from	leaded gasoline consumption, the dominant source of lead exposure from the 1940s until the late 1980s
+sample	study	abstract	the blood tests	a nationally representative sample of US children aged 1 to 5 (n = 11,616) from 1976 to 1980 to 2015 to 2016
+paint	study	Limitations	paint and pipes	may also have underpredicted high-lead exposures owing to leaded paints and pipes
+born_1940	study	note under Table 1	nobody born before 1940	Lead estimates exclude everyone born before 1940.
+text_1956	study	Results, by birth cohort	the text and the table differ	1956 to 1960 (∼99%)
+duke_170	duke	the article	170 million	As of 2015, more than 170 million Americans (more than half of the U.S. population) had clinically concerning levels of lead in their blood when they were children
