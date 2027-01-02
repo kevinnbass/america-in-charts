@@ -1,0 +1,78 @@
+place	county	count	people_living_alone	homes_with_four_or_more	people_alone_per_100_such_homes
+Pittsburgh	Allegheny County, Pennsylvania	1980	136533	140220	97
+Pittsburgh	Allegheny County, Pennsylvania	1990	160489	114506	140
+Pittsburgh	Allegheny County, Pennsylvania	2000	175738	102796	171
+Pittsburgh	Allegheny County, Pennsylvania	2010	186958	89853	208
+Pittsburgh	Allegheny County, Pennsylvania	2020	196626	91612	215
+Pittsburgh	Allegheny County, Pennsylvania	2020-2024	200796	84059	239
+Pittsburgh	Allegheny County, Pennsylvania	2025	216261	78700	275
+Chicago	Cook County, Illinois	1980	502522	539108	93
+Chicago	Cook County, Illinois	1990	530253	510086	104
+Chicago	Cook County, Illinois	2000	580001	536084	108
+Chicago	Cook County, Illinois	2010	609582	499374	122
+Chicago	Cook County, Illinois	2020	678279	486755	139
+Chicago	Cook County, Illinois	2020-2024	727904	443667	164
+Chicago	Cook County, Illinois	2025	752782	424270	177
+Detroit	Wayne County, Michigan	1980	200831	245462	82
+Detroit	Wayne County, Michigan	1990	208078	210890	99
+Detroit	Wayne County, Michigan	2000	217664	201023	108
+Detroit	Wayne County, Michigan	2010	215710	171551	126
+Detroit	Wayne County, Michigan	2020	230085	163756	141
+Detroit	Wayne County, Michigan	2020-2024	246089	145786	169
+Detroit	Wayne County, Michigan	2025	250949	142617	176
+Dallas	Dallas County, Texas	1980	145815	152838	95
+Dallas	Dallas County, Texas	1990	194927	178402	109
+Dallas	Dallas County, Texas	2000	220183	223771	98
+Dallas	Dallas County, Texas	2010	239846	244412	98
+Dallas	Dallas County, Texas	2020	278902	266345	105
+Dallas	Dallas County, Texas	2020-2024	301277	244886	123
+Dallas	Dallas County, Texas	2025	323420	250765	129
+Houston	Harris County, Texas	1980	211299	251139	84
+Houston	Harris County, Texas	1990	269285	292978	92
+Houston	Harris County, Texas	2000	302192	360337	84
+Houston	Harris County, Texas	2010	361888	440567	82
+Houston	Harris County, Texas	2020	433934	503704	86
+Houston	Harris County, Texas	2020-2024	486685	467670	104
+Houston	Harris County, Texas	2025	505552	470399	107
+Phoenix	Maricopa County, Arizona	1980	114539	149310	77
+Phoenix	Maricopa County, Arizona	1990	202012	196483	103
+Phoenix	Maricopa County, Arizona	2000	277967	297302	93
+Phoenix	Maricopa County, Arizona	2010	365212	373398	98
+Phoenix	Maricopa County, Arizona	2020	419935	423994	99
+Phoenix	Maricopa County, Arizona	2020-2024	458472	413297	111
+Phoenix	Maricopa County, Arizona	2025	500091	421625	119
+Los Angeles	Los Angeles County, California	1980	747614	733227	102
+Los Angeles	Los Angeles County, California	1990	745936	933288	80
+Los Angeles	Los Angeles County, California	2000	771854	1047183	74
+Los Angeles	Los Angeles County, California	2010	784928	1076336	73
+Los Angeles	Los Angeles County, California	2020	847158	1064263	80
+Los Angeles	Los Angeles County, California	2020-2024	906129	958776	95
+Los Angeles	Los Angeles County, California	2025	978429	903689	108
+Long Island, east	Suffolk County, New York	1980	52754	164078	32
+Long Island, east	Suffolk County, New York	1990	67834	155871	44
+Long Island, east	Suffolk County, New York	2000	85993	160798	53
+Long Island, east	Suffolk County, New York	2010	102900	165418	62
+Long Island, east	Suffolk County, New York	2020	113040	164818	69
+Long Island, east	Suffolk County, New York	2020-2024	114090	151482	75
+Long Island, east	Suffolk County, New York	2025	110629	154364	72
+Long Island, west	Nassau County, New York	1980	59813	156756	38
+Long Island, west	Nassau County, New York	1990	73804	145614	51
+Long Island, west	Nassau County, New York	2000	84280	151509	56
+Long Island, west	Nassau County, New York	2010	90292	151468	60
+Long Island, west	Nassau County, New York	2020	89729	163332	55
+Long Island, west	Nassau County, New York	2020-2024	87683	155384	56
+Long Island, west	Nassau County, New York	2025	90165	161982	56
+Orange County, California	Orange County, California	1980	144054	198675	73
+Orange County, California	Orange County, California	1990	171119	244407	70
+Orange County, California	Orange County, California	2000	197650	306910	64
+Orange County, California	Orange County, California	2010	207849	329628	63
+Orange County, California	Orange County, California	2020	222131	345462	64
+Orange County, California	Orange County, California	2020-2024	235585	320729	73
+Orange County, California	Orange County, California	2025	236361	315781	75
+Provo	Utah County, Utah	1980	6774	26480	26
+Provo	Utah County, Utah	1990	8568	32357	26
+Provo	Utah County, Utah	2000	11146	46796	24
+Provo	Utah County, Utah	2010	16307	65845	25
+Provo	Utah County, Utah	2020	23748	82033	29
+Provo	Utah County, Utah	2020-2024	25960	86237	30
+Provo	Utah County, Utah	2025	29156	93547	31

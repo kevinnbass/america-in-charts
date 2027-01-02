@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Shares, not heads.** Every number is married men among 100 men of that age in that state. The number of husbands depends on how many people live there.
+- **Two different counts.** 1980 is a sample of one person in 20 out of the census. 2024 and 2025 are the American Community Survey, which asks all year round. Both count everybody who lives in the state, people in barracks, dormitories and prisons among them.
+- **Who counts as married.** Men who said they were married, with or without the wife at home. Men who were separated don't count, in any of the years. Same-sex marriages are in the counts of 2024 and 2025; in 1980 there were none by law.
+- **Nevada in 1980** rests on 5,619 men in the sample: 71.3, give or take 1.2. California was next with 72.4. A separate sample of one person in 100 gives Nevada 70.6 and California 73.0.
+- **2025.** Utah 66.1, give or take 1.5; Idaho 65.7, give or take 2.0. Which of the two is first isn't certain. In 2024 Wyoming was first with 66.5, give or take 3.3. In all fifty states the distance to Nevada of 1980 is larger than four standard errors in 2025; for Wyoming in 2024 it is smaller than that, because few people are asked there.
+- **Margins.** For the states they are worked out from the margins printed in the table, added up as if the lines were independent, and turned from 90 to 95 percent. For the jobs they come from the 80 replicate weights of the file. For 1980 they are those of a simple random sample, so they are somewhat too small.
+- **Two points, not a line.** The states were counted for 1980, 2024 and 2025. The page says nothing about the years between.
+- **People move.** The men of 2025 in a state aren't the sons of the men of 1980 there. Who moved in and out changes a state's share, too.
+- **Married now, not ever.** A divorced man and a man who never married both count as not married.
+- **The 62 jobs** are those that could be matched between the two code lists and that have at least 500 men aged 30 to 49 in each sample. The codes stand in `sources/jobs_men_30_to_49_1980_and_2024.tsv`. Some groups changed in between; the butchers of 2024 also hold workers of meat, poultry and fish plants.
+- **The clergy** is everybody whose job is coded so, Catholic priests included. The separate sample of 1980 gives 81.4 instead of 84.0. The rise to 86.0 is within chance: "as many", not "more". For registered nurses, dentists and architects the fall is within chance, too.
+- **Persons of 2025.** The file of single persons for 2025 wasn't on the Census Bureau's server on January 2, 2027, so the jobs and the live-in partners end with 2024.
+- **Nevada's law.** The words of 1931 are those the Supreme Court printed in 1942. The count doesn't say that the law made Nevada's share low.
+- **Why it fell** is not measured here.

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **The last year is 2010.** The two surveys are of the school years 1998-99 and 2010-11. Nothing here measures a classroom of the 2020s. A review of April 2026 by Arizona State University still uses the same two years.
+- **Public schools only.** The teacher numbers leave out private kindergartens. The full-day numbers include them (1970: 11.8% in public and 21.4% in private ones).
+- **Teachers answered, nobody counted classrooms.** The shares are shares of teachers, weighted to stand for the country and rounded to whole points. They aren't shares of children.
+- **A corner is not the same as play.** The surveys ask whether the classroom has a dramatic play area or corner. They don't ask how long children play there. The nearest measure is the time for activities that the children choose, and the survey doesn't say that all of it is play.
+- **Dinosaurs.** In spring 1999 teachers picked one of seven answers from "not taught" to "daily", in spring 2011 one of two, taught or not taught. The question is called "dinosaurs and fossils". Other topics in the same list, asked in the same changed way, hardly moved: plants and animals 99 to 95, measuring temperature 66 to 69. So the new form alone is an unlikely reason for a fall of 35 points, but it can have played a part.
+- **Reading.** "Should learn to read" is what a teacher thinks. It doesn't say how many children could read at the end of the year.
+- **Worksheets.** The item is "work in a reading workbook or on a worksheet", every day.
+- **More full-day classes.** They grew between the two surveys, from 56% to 80% of children by the authors' count. The play corner fell in both kinds: 88 to 57 in half-day classes and 86 to 60 in full-day classes.
+- **Recess** rose over all. In half-day classes it went from 62 to 55, a change that isn't statistically significant.
+- **Standardized tests.** The 29 of 100 is for 2010 only, state or local tests. The same survey asked first-grade teachers in 1999, and there it was 11.
+- **No cause.** The authors name the law of 2002, more public preschool and more teaching at home as possible reasons and measure none of them. The law's yearly tests start in third grade. Another part of it, Reading First, paid for reading programs and reading checks from kindergarten on in the schools that took part.
+- **Full day, 1970 and 2024.** In 1970 the Census Bureau counted children who attended "both in the morning and afternoon". Both numbers come from a household survey, where an adult answers for the child. In 1970 many five-year-olds weren't in kindergarten at all.
+- **The laws.** They order play-based learning. Whether classrooms changed after them is not measured here. Oklahoma passed a law in 2021 that bars districts from forbidding play-based teaching; it doesn't order it.
+- **Reading scores** of fourth graders went from 213 (1998) to 221 (2015) and 214 (2024) in public schools. They neither prove nor disprove anything about kindergarten.

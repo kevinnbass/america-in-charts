@@ -1,0 +1,13 @@
+# What these papers can't carry
+- **The headline is an opinion.** The Institute wrote of a forbidden distinction on grounds of sex. It did not use the word sexism, and it called the goal legitimate.
+- **Not shut out altogether.** The Institute says itself that this was no absolute exclusion. A job was opened to men if no woman had been interviewed in six months, and two exceptions existed. It adds that it wasn't shown that any man had been hired through the exceptions.
+- **Who got the other two jobs** the ruling doesn't say. It says that two jobs "became available" to male candidates.
+- **Two counts of the first women.** The ruling has 33 women in 35 jobs, as the university reported them. The university's own page of May 6, 2020 speaks of 35 women hired by April 1, 2020, and its statement of July 2020 of 48. The pages don't explain the difference.
+- **The hires of 2019 to 2024** cover jobs inside and outside the program, and the table gives no single years. It can't show how many men were hired in the first year.
+- **Ranks.** "Professor job" here means full, associate and assistant professor, the three ranks that the rule covered.
+- **The 100,000 euros** are research money, not salary, on top of the department's normal research budget. In 2021 one professor told the university's news site that the package for women only was never put into practice in his department. The plan of 2025 promises it to all new women scientists in departments short of women, and the sentence is about women only.
+- **The smaller version.** Cursor gives the limit as under 30 percent women in March 2021 and as under 35 percent in April 2021. The share of 30 to 50 percent is of the openings that meet it.
+- **Dates.** The ruling is dated July 2, 2020 and was published on July 3. An article of April 2021 puts the stop of the program in May 2020, before the ruling.
+- **The 2018 share** of full professors, 13.9 percent, rose to 17.2 percent in 2019. Among associate professors it fell from 12.6 to 10.5 percent.
+- **The rector's words on 1-0** are quoted by the university's news site, which says that they were spoken when the program began.
+- **Translation.** The ruling is in Dutch, and the English is ours.

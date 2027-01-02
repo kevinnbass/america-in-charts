@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **No full year 2026.** The early count ends with October 2026, the count of Japanese only with July. Both can still change a little. "Births in 2026 fell by less than 1 percent" is true only with "through October".
+- **The weaker end.** January to June was 0.8% above 2025, July to October 2.9% below it. Births were falling before as well: 5.7% in 2024 and 2.2% in 2025 (final figures). The tables don't say whether any part of the months since July has to do with the Fire Horse.
+- **Fifteen babies** is the difference between two sums of seven months, Japanese in Japan only, both not yet final. July alone was 1,394 lower. It's no measure of what the superstition did.
+- **Different counts.** The early count holds every report received: Japanese and foreigners in Japan, Japanese abroad, and late reports for earlier years. The yearly table holds Japanese in Japan, and until 1972 it leaves out Okinawa. With Okinawa, 1966 would be higher, not lower.
+- **Yearly figures from the newest table.** The births of 1955 to 2025 come from the table printed with the final figures for 2025. They weren't compared with the yearbook of each year. Kikkawa gives the same 1,361,000 for 1966. The ministry notes a recount that changed some years up to 2017.
+- **Moved or never born.** "Fewer than expected" depends on the line that is expected. A line from 1963 to 1969 gives 414,000 missing and 51% of them made up in 1965 and 1967. A line from 1964 to 1968 gives 433,000 and 39%. Against 1965 alone, 1966 is 462,723 lower. Births made up after 1967 aren't in any of these.
+- **Why couples waited.** That the superstition moved them is the finding of a sociologist, drawn from the records and by ruling out other ways. He sees it as a pretext for spacing births as much as a fear. The birth tables hold no reasons.
+- **1906 was no deep notch.** Births fell 4.0% in the Fire Horse year 1906 and rose 15.8% in 1907. Kikkawa sees no noticeable dip there.
+- **Children per woman at a year's pace** falls when women have children later, even if they have as many in the end. 1966 itself is low for that reason in part. The women who were 35 to 39 in 2025 had 1.37 children so far, by the ministry's count.
+- **The words "cursed" and "curse"** are ours, for the superstition. The sources speak of superstition, taboo and an inauspicious year.

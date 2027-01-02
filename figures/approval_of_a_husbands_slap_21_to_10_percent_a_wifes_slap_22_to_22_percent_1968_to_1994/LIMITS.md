@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Not today.** The last survey is from the mid-1990s. The papers used here give no later repeat of the two questions.
+- **Any situation that one can imagine.** That is a low bar. It isn't approval of slapping, of beating or of violence as a habit, and it isn't a count of slaps.
+- **Summaries, not the full table.** The full table stands in Straus, Kaufman Kantor and Moore, "Change in cultural norms approving marital violence from 1968 to 1994", a chapter of the book Out of the Darkness (Sage, 1997). The numbers here come from summaries of it and of the earlier papers.
+- **The summaries differ by a point.** For the husband's slap in 1968 the bibliography gives 21 percent and Straus himself 20. The Tennessee Bar Journal gives about 13, 11 and 9 for 1985, 1992 and 1994, and about 21 for the wife's slap throughout. In every one of them the husband's number falls by half and the wife's doesn't.
+- **1994 or 1995.** The bibliography and the book's title date the last survey 1994, Straus's later paper 1995.
+- **The wife's two middle years aren't printed in these summaries.** They say that approval "has not declined over the years". The card draws a straight line between 1968 and 1994.
+- **Size.** 1,176, 6,002, 1,970 and 524 adults. Counted as simple random samples, give or take is 2.3 points for the 21 of 1968, 2.6 for the 10 and 3.5 for the 22 of 1994. Margins of real surveys are usually somewhat larger, and the summaries don't print them.
+- **Men and women apart only for 1968.** 26 percent of the men and 19 percent of the women could approve of the wife's slap. The papers used here don't give the later years by sex in numbers.
+- **New York isn't the nation,** and its question is another one: what the law says, not what one approves of. It was asked by phone between January 6 and March 2, 2000, of 200 adults at each of six places. Each slap was put to half of the 1,200, so different people judged the two. Its title page says "Draft Report" and carries a stamp "Final Report".
+- **Much of New York's gap is "don't know":** 29 percent for the husband's slap, 43 for the wife's. 60 of 100 didn't say that her slap is legal; 17 did.
+- **The order of questions matters.** The survey published in 2001 found more tolerance when people were asked first about women hitting men. The summaries of the four surveys don't say in which order these two questions came.
+- **No cause.** Nothing here shows why the husband's number fell, and no law, campaign or group is named as the reason.
+- **Injury.** Women are injured far more often and worse. An equal question doesn't mean equal harm.

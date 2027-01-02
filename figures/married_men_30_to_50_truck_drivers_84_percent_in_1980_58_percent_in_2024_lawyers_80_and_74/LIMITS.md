@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No cause.** The files count who is married. They don't say why, and they don't say who didn't want whom.
+- **Snapshots, not lives.** The drivers of 2024 are other men than the drivers of 1980. Nobody was followed.
+- **The job at the time of the count.** A man who used to drive and doesn't any more isn't among the drivers.
+- **Drivers are a wide group.** Heavy trucks, light trucks, delivery vans and drivers who also sell are together in all six years, because the files from 2000 on don't separate them.
+- **Judges are with the lawyers,** for the same reason. In 1980, when they can be taken apart, lawyers alone stand at 80.1 percent, lawyers and judges at 80.2.
+- **Married** means now married. Separated men are not counted as married in any year. Married men whose wife lives elsewhere for a time are. In 2024, marriages between two men are among them.
+- **Live-in partners are not married here.** The survey of 2024 records only partners of the person who heads the home, so a few couples are missed.
+- **High school only** was twelve years of school finished in 1980. Since 1990 it is a diploma or a GED. In 2024 a GED is included. **College degree** was four years of college or more in 1980 and is a bachelor's degree or more since 1990.
+- **Two kinds of survey.** 1980, 1990 and 2000 are census samples, counted in spring. 2010, 2019 and 2024 are the American Community Survey, asked all year round.
+- **Six years, not every year.** The lines between the dots are drawn straight. The drivers fell behind somewhere between 1980 and 1990.
+- **Small steps are within chance.** From 2019 to 2024 the lawyers' lead went from 15.8 to 16.2 points, which is no clear change.
+- **Born elsewhere.** 28 of 100 drivers in 2024 were born abroad. Among the US-born alone the gap is wider: 53 of 100 drivers, 74 of 100 lawyers.
+- **Men only.** Women in the same jobs aren't counted on this page.
+- **It ends with 2024,** the newest person file on the Bureau's server on January 2, 2027.

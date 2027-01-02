@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **A full count against a survey.** 1980, 1990, 2000, 2010 and 2020 are censuses. 2020 to 2024 is the American Community Survey, five years taken together. It finds fewer homes with four or more people (28.6 million) than the census of 2020 (30.4 million). 231 counties stand on one side in the 2020 census and on the other in the survey. So the step from 82% to 86% is partly a change of method.
+- **Small counties.** Of the 3,144 counties in the survey, 573 are closer than their margin of error (90 percent). The margin of the difference was worked out from the margins of its parts, which is an approximation.
+- **The 2020 census carries added noise.** The Census Bureau changes small numbers a little to protect privacy.
+- **Nothing for every county after 2024.** The survey for 2025 alone covers 839 large counties. In 668 of them more people lived alone; for 2020 to 2024 it was 646 of the same 839.
+- **County borders changed a little.** 3,116 county codes stand in both 1980 and now. Connecticut is counted by its planning regions now. Alaska has other areas than in 1980. On the map of 1980 the borders are those of 1990, and six areas made between the two years have the color of the county they were cut out of.
+- **Ties.** In 1980 four counties had exactly as many of one as of the other, now one. They are gray on the maps.
+- **People living in dormitories, nursing homes, prisons and barracks** aren't in a home by this count.
+- **"Full house" and "table for one" are figures of speech.** The tables count who lives in a home. They don't say who eats with whom, and nothing on loneliness.
+- **Living alone isn't the same as having no family.** Many people who live alone have children who moved out.
+- **No cause.** The tables don't say what part longer lives, fewer children, later marriage, divorce or money had.

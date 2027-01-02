@@ -6,6 +6,62 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### The top job on big campaign gifts in 1980 was housewife
+
+![Of every 100 big gifts with an occupation or employer filled in: housewife 11 in 1980 and 2 in 2024, retired 6 and 16, lawyer 5 and 7](figures/the_top_job_on_big_campaign_gifts_in_1980_was_housewife_14463_gifts/CARD.png)
+
+In the 1980 election, "housewife" or "homemaker" stood on 14,463 gifts of $500 or more in federal politics, 10.8 of every 100 with an occupation or employer filled in and more than any other line of work; in 2024 it was 2.0 of every 100 among gifts of $2,000 or more, about the same money. What speaks against a big reading: a couple could give twice as much in two names and the file doesn't say whose money it was, far fewer women kept house in 2024, and some of them may stand under "not employed", an answer that was rare in 1980.
+
+Folder: [figures/the_top_job_on_big_campaign_gifts_in_1980_was_housewife_14463_gifts/](figures/the_top_job_on_big_campaign_gifts_in_1980_was_housewife_14463_gifts/) · [LIMITS](figures/the_top_job_on_big_campaign_gifts_in_1980_was_housewife_14463_gifts/LIMITS.md)
+
+#### The Year of the Fire Horse: Japan's births fell 25% in 1966 and less than 1% in 2026
+
+![Births in Japan every year from 1955 to 1975 with a deep notch in 1966, beside births from January to October of 2025 and 2026, which are almost equal](figures/japan_fire_horse_year_births_down_25_percent_in_1966_under_1_percent_in_2026/CARD.png)
+
+Japan's births fell 25.4% in 1966, the Year of the Fire Horse, when an old superstition warned against girls born that year, and only 0.8% from January to October 2026, when the Fire Horse came back; every year since 1987 has had fewer births than 1966. What speaks against a big reading: the count for 2026 ends in October and its last months were weaker, about half of the missing births of 1966 were only moved to 1965 and 1967, and the birth counts show no cause.
+
+Folder: [figures/japan_fire_horse_year_births_down_25_percent_in_1966_under_1_percent_in_2026/](figures/japan_fire_horse_year_births_down_25_percent_in_1966_under_1_percent_in_2026/) · [LIMITS](figures/japan_fire_horse_year_births_down_25_percent_in_1966_under_1_percent_in_2026/LIMITS.md)
+
+#### Poland's monthly child check began in 2016: 369,308 births in 2015, 238,264 in 2025
+
+![Live births in Poland in every year from 2010 to 2025, with the start of the monthly check in April 2016: 369,308 in 2015, 401,982 in 2017, 238,264 in 2025](figures/poland_monthly_check_2016_births_369308_in_2015_238264_in_2025/CARD.png)
+
+Poland began a monthly check for children in April 2016; births went from 369,308 in 2015 to 401,982 in 2017 and 238,264 in 2025, below the lowest of four forecasts made in 2014 (294,790). What speaks against a big reading: the numbers show no cause, one study finds about 6% more births at first, women aged 25 to 34 fell by 27% from January 2016 to January 2025, and births per woman fell less than births, from 1.32 in 2015 to 1.14 in 2024.
+
+Folder: [figures/poland_monthly_check_2016_births_369308_in_2015_238264_in_2025/](figures/poland_monthly_check_2016_births_369308_in_2015_238264_in_2025/) · [LIMITS](figures/poland_monthly_check_2016_births_369308_in_2015_238264_in_2025/LIMITS.md)
+
+#### Asked their job at 30, three of 1,962 girls said raising children
+
+![1,962 dots, one for each American girl of 15 who answered in 2022; three are colored, for those who said raising children and keeping house](figures/asked_their_job_at_30_3_of_1962_american_girls_said_raising_children_2022/CARD.png)
+
+In 2022, 1,962 American girls of 15 answered what job they expect to have at 30, and three said raising children and keeping house; in another survey, 13.2% of American high school senior girls expected to be housewives at 30 in 1976, and 1.7% in 2000-2009. What speaks against a big reading: the question asks for a job, so a girl who wants children and a job names the job, the answer was already rare in this study in 2000 (7 of 1,642 girls), and girls in Japan and South Korea gave it more often than girls in America.
+
+Folder: [figures/asked_their_job_at_30_3_of_1962_american_girls_said_raising_children_2022/](figures/asked_their_job_at_30_3_of_1962_american_girls_said_raising_children_2022/) · [LIMITS](figures/asked_their_job_at_30_3_of_1962_american_girls_said_raising_children_2022/LIMITS.md)
+
+#### Counties where more people live alone than there are homes with four or more people: 428 in 1980, 2,715 in 2020 to 2024
+
+![Two maps of American counties. In 1980 most are gray, more homes with four or more people. In 2020 to 2024 most are orange, more people living alone](figures/counties_where_more_people_live_alone_428_in_1980_2715_in_2024/CARD.png)
+
+In 1980, 428 of 3,137 American counties had more people living alone than homes with four or more people; in the survey of 2020 to 2024 it is 2,715 of 3,144. What speaks against a big reading: the newest number is a survey in which 573 counties are too close to call, the full census of 2020 has 2,578, and the tables show no cause.
+
+Folder: [figures/counties_where_more_people_live_alone_428_in_1980_2715_in_2024/](figures/counties_where_more_people_live_alone_428_in_1980_2715_in_2024/) · [LIMITS](figures/counties_where_more_people_live_alone_428_in_1980_2715_in_2024/LIMITS.md)
+
+#### Married men: 71 of 100 in Nevada in 1980, the lowest state. 66 in Utah in 2025, the highest
+
+![Fifty dots for 1980 and fifty for 2025, one for each state: married men among every 100 men aged 30 to 49. The lowest state of 1980 is Nevada with 71, the highest of 2025 is Utah with 66](figures/even_utah_66_married_men_of_100_in_2025_nevada_71_in_1980/CARD.png)
+
+In 1980 Nevada had the smallest share of married men aged 30 to 49 of all fifty states, 71 of every 100, and in 2025 the highest state, Utah, had 66; of 62 common jobs for men, only in the clergy was the share no smaller in 2024 (86 of 100) than in 1980 (84). What speaks against a big reading: live-in partners don't count as married, and with them five states reach 71 in 2024; among women of these ages New York, not Nevada, was the lowest state of 1980; and the clergy's rise and the falls for nurses, dentists and architects are within the margin.
+
+Folder: [figures/even_utah_66_married_men_of_100_in_2025_nevada_71_in_1980/](figures/even_utah_66_married_men_of_100_in_2025_nevada_71_in_1980/) · [LIMITS](figures/even_utah_66_married_men_of_100_in_2025_nevada_71_in_1980/LIMITS.md)
+
+#### Married at 30 to 50: truck drivers 84% in 1980 and 58% in 2024, lawyers 80% and 74%
+
+![Share of American men aged 30 to 50 who were married: truck drivers 84 percent in 1980 and 58 percent in 2024, lawyers 80 percent and 74 percent](figures/married_men_30_to_50_truck_drivers_84_percent_in_1980_58_percent_in_2024_lawyers_80_and_74/CARD.png)
+
+In 1980, 84 of 100 American men aged 30 to 50 who drove a truck or a delivery van were married, and 80 of 100 lawyers; in 2024 it was 58 of the drivers and 74 of the lawyers, and men who stopped at high school went from 81 to 46 while men with a college degree went from 80 to 68. What speaks against a big reading: more than half of the drivers were still married, counting live-in partners the gap between drivers and lawyers in 2024 is 14 points instead of 16, each year counts other men, and the census files show no cause.
+
+Folder: [figures/married_men_30_to_50_truck_drivers_84_percent_in_1980_58_percent_in_2024_lawyers_80_and_74/](figures/married_men_30_to_50_truck_drivers_84_percent_in_1980_58_percent_in_2024_lawyers_80_and_74/) · [LIMITS](figures/married_men_30_to_50_truck_drivers_84_percent_in_1980_58_percent_in_2024_lawyers_80_and_74/LIMITS.md)
+
 #### A city ordered a man to stop before about 12 guests could pray at his house
 
 ![The passage on page 12 of the city's brief: a planning commissioner did not know why anyone would need a special use permit to invite 10 friends to pray with them, or how this would be different than his having friends over regularly for parties. Below it: about 12 people invited to pray, more than 3 hours of hearing about it](figures/a_city_ordered_a_man_to_stop_before_12_guests_could_pray_at_his_house_2021/CARD.png)
@@ -671,6 +727,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Approval of a husband's slap fell from 21 to 10 percent, of a wife's slap it stayed at 22, 1968 to 1994
+
+![Approval of a husband slapping his wife: 21 percent in 1968, 13 in 1985, 12 in 1992, 10 in 1994. Approval of a wife slapping her husband: 22 percent in 1968 and in 1994](figures/approval_of_a_husbands_slap_21_to_10_percent_a_wifes_slap_22_to_22_percent_1968_to_1994/CARD.png)
+
+In 1968, 21 percent of American adults could imagine approving of a husband slapping his wife and 22 percent of a wife slapping her husband; in 1994 it was 10 percent for the husband and still 22 for the wife. What speaks against a big reading: the last survey is from the mid-1990s and asked 524 adults, the question covers any situation that one can imagine, the numbers come from summaries that differ by a point, and women are hurt far more often.
+
+Folder: [figures/approval_of_a_husbands_slap_21_to_10_percent_a_wifes_slap_22_to_22_percent_1968_to_1994/](figures/approval_of_a_husbands_slap_21_to_10_percent_a_wifes_slap_22_to_22_percent_1968_to_1994/) · [LIMITS](figures/approval_of_a_husbands_slap_21_to_10_percent_a_wifes_slap_22_to_22_percent_1968_to_1994/LIMITS.md)
+
+#### By a federal hiring rule of 1979, a job can be short of women, never of men
+
+![The definition in the rule with the words "women or members of a minority group" marked, and the number 38: men held 38 of 100 clerical federal jobs in 2025](figures/federal_rule_short_of_women_never_of_men_43_and_38_of_100_in_2025/CARD.png)
+
+A federal hiring rule of 1979 can find a kind of job short of women or of a minority group and has no word for a job short of men: in 2025 women held 43% of administrative federal jobs (47% of American workers), which is short by its test, and men held 38% of clerical ones (53% of American workers), which isn't in it. What speaks against a big reading: women were scarce in the upper grades in 1979, men are still 54% of federal workers, women's gap in blue-collar jobs is far wider (13%), and the personnel office has since told agencies not to use such numbers in hiring.
+
+Folder: [figures/federal_rule_short_of_women_never_of_men_43_and_38_of_100_in_2025/](figures/federal_rule_short_of_women_never_of_men_43_and_38_of_100_in_2025/) · [LIMITS](figures/federal_rule_short_of_women_never_of_men_43_and_38_of_100_in_2025/LIMITS.md)
+
+#### At Eindhoven, men's applications spent six months at the bottom of the pile, and women got 33 of the first 35 jobs
+
+![The university's sentence with the pile, marked; the two ways around it for a man; 33 of the first 35 jobs went to women](figures/eindhoven_33_of_first_35_professor_jobs_to_women_mens_applications_at_the_bottom_of_the_pile_2019/CARD.png)
+
+From July 2019, Eindhoven University of Technology in the Netherlands opened every new professor job to women only for the first six months, with men's applications "at the bottom of the pile" in its own words, and women got 33 of the first 35 jobs; in July 2020 the Netherlands Institute for Human Rights called the goal legitimate and the policy unlawful. What speaks against a big reading: women were only 13.9 percent of its full professors in 2018, the Institute accepted a smaller version in 2021, and from July 2019 to December 2024 men got 178 of 328 such jobs.
+
+Folder: [figures/eindhoven_33_of_first_35_professor_jobs_to_women_mens_applications_at_the_bottom_of_the_pile_2019/](figures/eindhoven_33_of_first_35_professor_jobs_to_women_mens_applications_at_the_bottom_of_the_pile_2019/) · [LIMITS](figures/eindhoven_33_of_first_35_professor_jobs_to_women_mens_applications_at_the_bottom_of_the_pile_2019/LIMITS.md)
 
 #### In Connecticut, 7 in 100 adults pay 71 cents of every gambling dollar (survey of 2023)
 
@@ -2244,6 +2324,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Kindergarten, 1998 and 2010: pretend play corners fell from 87 to 58 of 100 teachers, and 80 wanted most children to learn to read
+
+![Four pairs of bars, 1998 and 2010: pretend play corner 87 and 58, sand or water table 49 and 24, dinosaurs 68 and 33, most children should learn to read in kindergarten 31 and 80](figures/kindergarten_pretend_play_corner_87_of_100_teachers_in_1998_58_in_2010/CARD.png)
+
+In 1998, 87 of 100 American public kindergarten teachers had a corner for pretend play in the classroom and in 2010 it was 58; those who taught about dinosaurs went from 68 to 33, and those who said that most children should learn to read in kindergarten went from 31 to 80. What speaks against a big reading: the newer survey is from the school year 2010-11, daily recess rose from 73 to 82 of 100 teachers, the dinosaur question offered other answers in 2010, and no cause is measured.
+
+Folder: [figures/kindergarten_pretend_play_corner_87_of_100_teachers_in_1998_58_in_2010/](figures/kindergarten_pretend_play_corner_87_of_100_teachers_in_1998_58_in_2010/) · [LIMITS](figures/kindergarten_pretend_play_corner_87_of_100_teachers_in_1998_58_in_2010/LIMITS.md)
 
 #### New York spent $31,918 per student, Mississippi $12,324. New York led on none of four national tests
 

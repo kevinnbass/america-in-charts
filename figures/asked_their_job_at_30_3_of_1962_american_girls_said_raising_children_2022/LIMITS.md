@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **A job was asked for.** Nothing here says how many girls want children, or how many want to stay home with them for some years.
+- **Who is counted.** 2,235 American girls are in the 2022 file. 273 gave no answer that could be used and are left out. The 1,962 include 139 who said they don't know and 163 whose answer was too vague to sort. 1,653 named a paid job.
+- **Small numbers.** With three answers of 1,962, chance alone allows for about one to nine (95 percent, counted as if it were a simple random sample; the real one is drawn by school, so the range is wider).
+- **Counted heads, not weights.** With the study's weights the share is 0.16 percent; three of 1,962 is 0.15 percent.
+- **Coders.** Each country sorts its own answers. A zero in one country and 28 in another can come partly from coders. In Baku (Azerbaijan) 465 of 1,694 girls and 418 of 1,415 boys carry this code, which points to a mistake in the coding, so Baku is not used in any sentence.
+- **The label of the code.** 9701 is "Doing housework, bringing up children" in a European project's guide to the files of 2012 to 2018. For 2022 we take the same code to mean the same answer.
+- **Years of the school study.** In 2000 and 2006 the code was 9501. The American file of 2003 carries no code of this kind, so 2003 is left out. 2009, 2012 and 2018 are not in the table: this page has no count for them. The American file of 2000 was masked in places to protect students.
+- **The round of 2025 is not counted here.** The OECD has published its files, and the American questionnaire has the same question.
+- **Two surveys.** 13.2 percent (1976) and 1.7 percent (2000-2009) come from the same survey and the same question. Three of 1,962 comes from another survey, with younger girls and no list of answers. The difference between them is not a measured fall.
+- **1976 to 1980.** The figures were read from a scan. In each year the 15 answers of the girls add up to between 99.8 and 100.5 percent.
+- **The averages.** 6.8, 2.3 and 1.7 percent are 100 minus the paper's share of girls "in the Labor Force", which the paper computes the same way from the same answer. The paper is the version of March 2013.
+- **Why it fell** is not measured here.

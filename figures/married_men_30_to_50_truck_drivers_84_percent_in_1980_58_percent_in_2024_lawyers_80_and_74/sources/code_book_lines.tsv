@@ -1,0 +1,34 @@
+year	what	code	words_of_the_code_book
+1980	job	804	Truck drivers, heavy
+1980	job	805	Truck drivers, light
+1980	job	806	Driver-sales workers
+1980	job	178	Lawyers
+1980	job	179	Judges
+1990	job	804-805	Truck drivers
+1990	job	806-807	Driver-sales workers
+1990	job	178	Lawyers
+1990	job	179-182	Judges
+1990	MARITAL	0	Now married, except separated
+1990	MARITAL	4	Never married or under 15 years old
+1990	YEARSCH	10	High school graduate, diploma or GED
+1990	YEARSCH	14	Bachelor's degree
+2000	OCCCEN5	913	Driver/Sales Workers and Truck Drivers
+2000	OCCCEN5	210	Lawyers
+2000	OCCCEN5	211	Judges, Magistrates, and Other Judicial Workers
+2000	MARSTAT	1	Now married
+2000	MARSTAT	4	Separated
+2000	EDUC	09	High school graduate
+2000	EDUC	13	Bachelor's degree
+2024	OCCP	9130	TRN-Driver/Sales Workers And Truck Drivers
+2024	OCCP	2100	LGL-Lawyers, And Judges, Magistrates, And Other Judicial Workers
+2024	MAR	1	Married
+2024	MAR	4	Separated
+2024	MAR	5	Never married or under 15 years old
+2024	SCHL	16	Regular high school diploma
+2024	SCHL	17	GED or alternative credential
+2024	SCHL	21	Bachelor's degree
+2024	ESR	1	Civilian employed, at work
+2024	ESR	2	Civilian employed, with a job but not at work
+2024	RELSHIPP	22	Opposite-sex unmarried partner
+2024	RELSHIPP	24	Same-sex unmarried partner
+2024	NATIVITY	1	Native

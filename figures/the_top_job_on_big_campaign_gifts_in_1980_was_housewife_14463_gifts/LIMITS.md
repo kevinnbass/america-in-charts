@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No cause.** The files show what was written beside a gift. They don't say why homemakers became rarer there.
+- **Not whose money.** A gift in the wife's name can be the husband's money. The comparison of last names is rough: couples with two last names, spelling and gifts under $500 are missed, common names in big cities are matched by chance, and a woman written once under her own and once under her husband's first name counts as two givers.
+- **Gifts, not people.** One donor can stand on several gifts. By name and state, 1980 has about 12,263 givers listed as housewives, 6,375 as retired and 5,697 as lawyers. A name can hide two people or split one.
+- **Big gifts only.** The FEC's description says that the files of 1975 to 1988 take in gifts of $500 or more. Smaller donors of 1980 aren't counted here.
+- **The two columns differ.** In 1980 occupation and employer share one column. Since then they have been apart. In 2024 only the occupation is counted. Some donors of 1980 named only an employer, so lawyers and others, and housewives too, may be undercounted.
+- **Entries without an answer are left out:** blank ones and those such as "requested" or "none", 37,404 of 171,085 gifts in 1980 and 20,249 of 555,434 in 2024.
+- **Wide groups.** In 1980 the largest other lines of work, taken widely, are oil (5,453), real estate and building (4,751) and investments (4,557). They overlap a little.
+- **Kinds of gifts.** 1980: types 15, 15C and 15E. 2024: types 10, 11, 15, 15C and 15E, without organizations. Type 10, gifts to committees that may take unlimited sums, didn't exist in 1980. The FEC says to keep memo items, so they are in; without them homemakers are 1.8 of 100 in 2024 instead of 2.0.
+- **The dollar line.** $500 of 1980 is about $1,904 of 2024. The line is set at $2,000. With $1,000 in 1980, housewives were 12.9 of 100. With $500 in 2024, which is far less money, homemakers were 0.9 of 100.
+- **"Not employed" is not "mother at home".** Retired people and others use it, too. The file doesn't sort them. In 2024, 57,071 of the 73,886 were gifts forwarded by a go-between, the type that fundraising sites use.
+- **The 2024 file** was counted in a database copy of the FEC's edition of October 2026. The FEC still corrects old files.
+- **The survey** asked 827 women in 1980 and 1,819 in 2024, and since 2021 many answer on the internet instead of in person. Its question isn't the one on the gift.
+- **Two entries are masked.** Two donors of 2024 wrote a mail address as their occupation, on 5 gifts. `sources/` shows them as left out; they count as an answer, as before.

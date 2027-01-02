@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **No cause.** Births fell after the check began. That doesn't show that the check failed for every family, and it doesn't show that the check lowered births. One study finds about 6% more births at first. Its author writes that overall effects in the longer run can't be cleanly identified.
+- **Fewer women.** Women aged 25 to 34 fell from 2,914,647 (January 2016) to 2,138,978 (January 2025), by 26.6%. From 2021 on these counts rest on a newer census, so a part of the step between 2020 and 2021 is a change in counting. Eurostat marks the years from 2021 as a break, estimated or provisional.
+- **Births per woman** are marked estimated or provisional for 2018, 2020, 2021, 2023 and 2024, and as a break for 2010 and 2022. The series ends in 2024.
+- **The forecasts.** The four variants rest on data up to 2013. Births were above the highest variant in 2014 already, before the check, and again in 2016, 2017 and 2018. They were below it in 2015. The table has no yearly numbers from 2021 to 2024, so the card joins 2020 and 2025 with dashes.
+- **The 278,000.** The number is the one that TVN24 reported on February 7, 2016, out of the impact assessment attached to the government's bill. News reports differ on which baseline it was counted from, so no total is set against it here.
+- **The dates of the check.** The study prints both June and July 2019 for the change to every child. The year is the same.
+- **Dollars.** $213 is 800 zloty at the average official rate of 2025. In 2024 the same 800 zloty were worth about $201.
+- **Poverty.** The line is relative: 60% of the median income in Poland in that survey. Incomes are those of the year before the survey. On another measure, extreme poverty by national rules, the whole population stood at 6.6% in 2023 and 6.5% before the check, while the share among children was still lower than before it (Rzeczpospolita, October 2024, on the government's report to parliament: https://www.rp.pl/spoleczenstwo/art41323621-500-plus-na-minusie-rzad-przyznaje-ze-skutecznosc-programu-jest-marna ).
+- **The last twelve months** are a sum of twelve rounded, preliminary monthly numbers. The count for 2025 is from Eurostat and may be revised.
+- **"The fewest since 1960"** means the fewest in Eurostat's series, which starts in 1960.

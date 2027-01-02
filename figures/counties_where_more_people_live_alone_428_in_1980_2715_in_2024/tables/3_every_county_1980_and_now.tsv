@@ -1,0 +1,3166 @@
+county_code	name	alone_1980	four_or_more_1980	alone_2020_2024	four_or_more_2020_2024	margin_of_error_of_the_difference	more_alone_1980	more_alone_2020_2024
+01001	Autauga County, Alabama	1535	3910	6371	5518	907	no	yes
+01003	Baldwin County, Alabama	4854	8469	27446	18795	1892	no	yes
+01005	Barbour County, Alabama	1827	2661	2971	1498	424	no	yes
+01007	Bibb County, Alabama	1003	1770	1987	1807	453	no	yes
+01009	Blount County, Alabama	2072	3969	5314	5667	821	no	no
+01011	Bullock County, Alabama	804	1167	1433	626	334	no	yes
+01013	Butler County, Alabama	1666	2264	2801	1129	376	no	yes
+01015	Calhoun County, Alabama	7796	11856	14457	8390	1122	no	yes
+01017	Chambers County, Alabama	2829	4040	4067	2278	605	no	yes
+01019	Cherokee County, Alabama	1066	1983	3248	1647	518	no	yes
+01021	Chilton County, Alabama	2012	3259	4720	3610	733	no	yes
+01023	Choctaw County, Alabama	1044	1905	1890	694	305	no	yes
+01025	Clarke County, Alabama	1842	3089	2998	1094	412	no	yes
+01027	Clay County, Alabama	934	1419	1542	1038	344	no	yes
+01029	Cleburne County, Alabama	706	1357	1862	1092	369	no	yes
+01031	Coffee County, Alabama	2355	4107	5937	4214	570	no	yes
+01033	Colbert County, Alabama	3474	5732	7761	4355	807	no	yes
+01035	Conecuh County, Alabama	1287	1677	1666	524	309	no	yes
+01037	Coosa County, Alabama	776	1164	1409	664	273	no	yes
+01039	Covington County, Alabama	3115	3517	4456	2772	511	no	yes
+01041	Crenshaw County, Alabama	1118	1435	1875	994	304	no	yes
+01043	Cullman County, Alabama	3731	6376	8814	7731	1073	no	yes
+01045	Dale County, Alabama	2596	4903	6431	3199	711	no	yes
+01047	Dallas County, Alabama	4019	5797	6402	2365	749	no	yes
+01049	DeKalb County, Alabama	3661	5504	7082	6085	818	no	yes
+01051	Elmore County, Alabama	2425	4544	8085	6909	997	no	yes
+01053	Escambia County, Alabama	2612	4032	4426	2150	553	no	yes
+01055	Etowah County, Alabama	7364	10526	11637	7652	987	no	yes
+01057	Fayette County, Alabama	1348	1947	1981	1273	348	no	yes
+01059	Franklin County, Alabama	1885	2861	3358	3019	597	no	yes
+01061	Geneva County, Alabama	1655	2499	2998	2226	467	no	yes
+01063	Greene County, Alabama	871	1197	1357	527	299	no	yes
+01065	Hale County, Alabama	1058	1661	2299	612	337	no	yes
+01067	Henry County, Alabama	1054	1574	2307	1190	361	no	yes
+01069	Houston County, Alabama	5047	7858	13457	8344	727	no	yes
+01071	Jackson County, Alabama	2927	5693	6569	3539	580	no	yes
+01073	Jefferson County, Alabama	56233	66347	90965	51456	3075	no	yes
+01075	Lamar County, Alabama	1148	1718	1241	942	279	no	yes
+01077	Lauderdale County, Alabama	5221	8382	11879	6274	1009	no	yes
+01079	Lawrence County, Alabama	1599	3522	3806	2726	544	no	yes
+01081	Lee County, Alabama	6442	7005	21847	13630	1423	no	yes
+01083	Limestone County, Alabama	2533	5119	10394	9597	1212	no	yes
+01085	Lowndes County, Alabama	736	1566	1384	732	315	no	yes
+01087	Macon County, Alabama	2201	2610	2777	851	347	no	yes
+01089	Madison County, Alabama	12452	20681	53156	28270	2214	no	yes
+01091	Marengo County, Alabama	1789	2807	3323	1156	436	no	yes
+01093	Marion County, Alabama	2013	3079	3600	1846	466	no	yes
+01095	Marshall County, Alabama	4356	6722	9288	8531	884	no	yes
+01097	Mobile County, Alabama	25650	39598	52819	31259	2203	no	yes
+01099	Monroe County, Alabama	1439	2543	2651	967	400	no	yes
+01101	Montgomery County, Alabama	16142	20033	31941	18187	1811	no	yes
+01103	Morgan County, Alabama	5680	9721	14762	9461	1249	no	yes
+01105	Perry County, Alabama	1047	1604	1053	632	347	no	yes
+01107	Pickens County, Alabama	1374	2346	2399	758	300	no	yes
+01109	Pike County, Alabama	2287	2567	4203	1683	474	no	yes
+01111	Randolph County, Alabama	1501	2079	2705	1886	450	no	yes
+01113	Russell County, Alabama	3325	4981	8458	4433	790	no	yes
+01115	St. Clair County, Alabama	2244	4575	8494	8232	1002	no	yes
+01117	Shelby County, Alabama	3298	7402	20419	19644	1444	no	yes
+01119	Sumter County, Alabama	1207	1779	1781	751	321	no	yes
+01121	Talladega County, Alabama	4411	7941	9753	6036	1046	no	yes
+01123	Tallapoosa County, Alabama	2675	3971	5172	2467	619	no	yes
+01125	Tuscaloosa County, Alabama	10697	13003	28753	18406	1868	no	yes
+01127	Walker County, Alabama	4368	7401	7839	4836	843	no	yes
+01129	Washington County, Alabama	896	2038	1303	1461	429	no	no
+01131	Wilcox County, Alabama	975	1665	1434	723	260	no	yes
+01133	Winston County, Alabama	1325	2324	2362	2130	452	no	yes
+02010	ALEUTIAN ISLANDS CENSUS AREA	225	661				no	
+02013	Aleutians East Borough, Alaska			377	197	92		yes
+02016	Aleutians West Census Area, Alaska			295	214	80		yes
+02020	Anchorage Municipality, Alaska	12189	18584	30956	24433	1910	no	yes
+02050	Bethel Census Area, Alaska	490	1398	998	2199	232	no	no
+02060	Bristol Bay Borough, Alaska	49	88	100	34	32	no	yes
+02063	Chugach Census Area, Alaska			820	474	188		yes
+02066	Copper River Census Area, Alaska			384	205	101		yes
+02068	Denali Borough, Alaska			248	113	76		yes
+02070	Dillingham Census Area, Alaska	197	594	303	491	96	no	no
+02090	Fairbanks North Star Borough, Alaska	4065	5631	11033	7093	1085	no	yes
+02100	Haines Borough, Alaska	113	190	308	105	96	no	yes
+02105	Hoonah-Angoon Census Area, Alaska			362	109	81		yes
+02110	Juneau City and Borough, Alaska	1547	1987	4246	2366	616	no	yes
+02122	Kenai Peninsula Borough, Alaska	1683	2881	7643	4453	715	no	yes
+02130	Ketchikan Gateway Borough, Alaska	984	1208	1835	1011	214	no	yes
+02140	KOBUK CENSUS AREA	199	596				no	
+02150	Kodiak Island Borough, Alaska	537	1089	1219	1375	393	no	no
+02158	Kusilvak Census Area, Alaska			238	1023	115		no
+02164	Lake and Peninsula Borough, Alaska			83	87	31		no
+02170	Matanuska-Susitna Borough, Alaska	924	2091	9568	11386	745	no	no
+02180	Nome Census Area, Alaska	342	817	607	1204	129	no	no
+02185	North Slope Borough, Alaska	160	497	450	956	203	no	no
+02188	Northwest Arctic Borough, Alaska			333	904	103		no
+02195	Petersburg Borough, Alaska			399	287	118		yes
+02198	Prince of Wales-Hyder Census Area, Alaska			822	575	134		yes
+02201	PRINCE OF WALES-OUTER KETCHIKAN CENSUS AREA	179	450				no	
+02220	Sitka City and Borough, Alaska	431	898	951	660	179	no	yes
+02230	Skagway Municipality, Alaska			202	55	58		yes
+02231	SKAGWAY-YAKUTAT-ANGOON CENSUS AREA	226	386				no	
+02240	Southeast Fairbanks Census Area, Alaska	242	670	760	582	170	no	yes
+02261	VALDEZ-CORDOVA CENSUS AREA	582	843				no	
+02270	WADE HAMPTON CENSUS AREA	114	589				no	
+02275	Wrangell City and Borough, Alaska			359	112	76		yes
+02280	WRANGELL-PETERSBURG CENSUS AREA	426	677				no	
+02282	Yakutat City and Borough, Alaska			62	47	34		yes
+02290	Yukon-Koyukuk Census Area, Alaska	563	882	895	398	207	no	yes
+04001	Apache County, Arizona	1805	6753	6193	5990	666	no	yes
+04003	Cochise County, Arizona	5848	8884	17419	9318	1199	no	yes
+04005	Coconino County, Arizona	3945	7907	15419	11752	1250	no	yes
+04007	Gila County, Arizona	2593	3865	7694	3993	887	no	yes
+04009	Graham County, Arizona	1119	2516	3084	4113	573	no	no
+04011	Greenlee County, Arizona	577	1388	1135	921	349	no	yes
+04012	La Paz County, Arizona			2887	1038	474		yes
+04013	Maricopa County, Arizona	114539	149310	458472	413297	7989	no	yes
+04015	Mohave County, Arizona	3691	4763	32380	15369	1854	no	yes
+04017	Navajo County, Arizona	2787	8481	10321	10442	1008	no	no
+04019	Pima County, Arizona	45705	50121	139688	83994	3493	no	yes
+04021	Pinal County, Arizona	4776	9947	35439	41517	2337	no	no
+04023	Santa Cruz County, Arizona	956	2585	4000	4888	671	no	no
+04025	Yavapai County, Arizona	5961	5655	33372	14754	1818	yes	yes
+04027	Yuma County, Arizona	5397	9430	18708	22539	1773	no	no
+05001	Arkansas County, Arkansas	1933	2255	1976	1109	358	no	yes
+05003	Ashley County, Arkansas	1832	2856	2713	1178	402	no	yes
+05005	Baxter County, Arkansas	2187	2086	6160	2533	680	yes	yes
+05007	Benton County, Arkansas	5105	7467	24841	30945	1912	no	no
+05009	Boone County, Arkansas	2039	2491	4542	3106	680	no	yes
+05011	Bradley County, Arkansas	1142	1353	1427	524	220	no	yes
+05013	Calhoun County, Arkansas	460	578	495	364	172	no	yes
+05015	Carroll County, Arkansas	1465	1416	3253	2200	507	yes	yes
+05017	Chicot County, Arkansas	1471	1873	1509	501	257	no	yes
+05019	Clark County, Arkansas	1988	1988	2619	1387	393	no	yes
+05021	Clay County, Arkansas	1794	1900	1878	953	278	no	yes
+05023	Cleburne County, Arkansas	1129	1553	3243	1743	477	no	yes
+05025	Cleveland County, Arkansas	560	852	846	427	199	no	yes
+05027	Columbia County, Arkansas	2332	2494	2695	1491	459	no	yes
+05029	Conway County, Arkansas	1331	1989	2166	1588	376	no	yes
+05031	Craighead County, Arkansas	4421	5971	12461	10238	1362	no	yes
+05033	Crawford County, Arkansas	2019	4052	5421	5879	782	no	no
+05035	Crittenden County, Arkansas	2972	5538	5250	3350	567	no	yes
+05037	Cross County, Arkansas	1279	2249	1792	1488	361	no	yes
+05039	Dallas County, Arkansas	884	1079	912	322	206	no	yes
+05041	Desha County, Arkansas	1605	2135	1541	866	275	no	yes
+05043	Drew County, Arkansas	1357	1815	2526	1158	406	no	yes
+05045	Faulkner County, Arkansas	2996	4405	12325	10710	1206	no	yes
+05047	Franklin County, Arkansas	1004	1468	2111	1434	362	no	yes
+05049	Fulton County, Arkansas	756	921	1646	796	306	no	yes
+05051	Garland County, Arkansas	7426	5914	13749	7467	1119	yes	yes
+05053	Grant County, Arkansas	778	1460	2059	1278	361	no	yes
+05055	Greene County, Arkansas	2203	3060	4947	3842	615	no	yes
+05057	Hempstead County, Arkansas	1970	2385	2770	1465	429	no	yes
+05059	Hot Spring County, Arkansas	1905	2774	3590	2502	584	no	yes
+05061	Howard County, Arkansas	1055	1385	1565	1242	340	no	yes
+05063	Independence County, Arkansas	2105	2996	4038	3280	621	no	yes
+05065	Izard County, Arkansas	878	879	1745	877	306	no	yes
+05067	Jackson County, Arkansas	1685	2230	1910	1244	342	no	yes
+05069	Jefferson County, Arkansas	6610	9309	8211	3807	858	no	yes
+05071	Johnson County, Arkansas	1356	1690	3138	2100	546	no	yes
+05073	Lafayette County, Arkansas	927	1066	808	401	204	no	yes
+05075	Lawrence County, Arkansas	1417	1780	1905	1291	305	no	yes
+05077	Lee County, Arkansas	1094	1686	980	495	228	no	yes
+05079	Lincoln County, Arkansas	828	1266	955	694	239	no	yes
+05081	Little River County, Arkansas	948	1538	1575	962	349	no	yes
+05083	Logan County, Arkansas	1498	1996	2440	1754	365	no	yes
+05085	Lonoke County, Arkansas	1973	3936	6945	7378	853	no	no
+05087	Madison County, Arkansas	729	1161	1475	1280	344	no	yes
+05089	Marion County, Arkansas	799	1039	2152	1081	326	no	yes
+05091	Miller County, Arkansas	2948	3744	5509	3123	647	no	yes
+05093	Mississippi County, Arkansas	3935	6379	5095	2777	677	no	yes
+05095	Monroe County, Arkansas	1247	1387	1232	372	214	no	yes
+05097	Montgomery County, Arkansas	542	721	942	549	190	no	yes
+05099	Nevada County, Arkansas	896	1099	1163	524	319	no	yes
+05101	Newton County, Arkansas	473	831	677	556	209	no	yes
+05103	Ouachita County, Arkansas	2660	3067	3006	1253	437	no	yes
+05105	Perry County, Arkansas	489	754	1149	896	270	no	yes
+05107	Phillips County, Arkansas	2673	3714	2128	1023	365	no	yes
+05109	Pike County, Arkansas	820	1006	1298	959	241	no	yes
+05111	Poinsett County, Arkansas	1830	2880	2947	1686	426	no	yes
+05113	Polk County, Arkansas	1313	1621	2699	1393	395	no	yes
+05115	Pope County, Arkansas	2569	3903	7054	5257	840	no	yes
+05117	Prairie County, Arkansas	798	1079	1166	500	211	no	yes
+05119	Pulaski County, Arkansas	29308	33113	64263	28037	2574	no	yes
+05121	Randolph County, Arkansas	1221	1697	2027	2187	435	no	no
+05123	St. Francis County, Arkansas	2075	3420	2945	1394	502	no	yes
+05125	Saline County, Arkansas	2584	5949	12302	10568	1321	no	yes
+05127	Scott County, Arkansas	699	983	1377	516	260	no	yes
+05129	Searcy County, Arkansas	660	843	1006	418	201	no	yes
+05131	Sebastian County, Arkansas	8512	9230	15285	11004	1375	no	yes
+05133	Sevier County, Arkansas	1025	1451	1663	1435	417	no	yes
+05135	Sharp County, Arkansas	1075	1246	1979	1382	340	no	yes
+05137	Stone County, Arkansas	595	879	1743	895	392	no	yes
+05139	Union County, Arkansas	4454	4634	5459	2069	685	no	yes
+05141	Van Buren County, Arkansas	881	1222	2130	1076	372	no	yes
+05143	Washington County, Arkansas	7651	9136	27278	22096	1807	no	yes
+05145	White County, Arkansas	3397	5112	7758	6742	907	no	yes
+05147	Woodruff County, Arkansas	997	1166	1118	419	193	no	yes
+05149	Yell County, Arkansas	1270	1704	2297	1998	481	no	yes
+06001	Alameda County, California	120682	100351	152739	153050	4120	yes	no
+06003	Alpine County, California	74	112	104	89	61	no	yes
+06005	Amador County, California	1513	1558	4558	2823	639	no	yes
+06007	Butte County, California	13844	11839	23413	16599	1535	yes	yes
+06009	Calaveras County, California	1590	1809	4470	3515	684	no	yes
+06011	Colusa County, California	1088	1265	2015	2240	570	no	no
+06013	Contra Costa County, California	51126	66375	91534	118394	3798	no	no
+06015	Del Norte County, California	1498	1703	2639	2305	499	no	yes
+06017	El Dorado County, California	6141	8032	17857	16219	1376	no	yes
+06019	Fresno County, California	37896	53403	73707	109618	3482	no	no
+06021	Glenn County, California	1666	2186	2462	2613	542	no	no
+06023	Humboldt County, California	10104	9757	17747	9494	1173	yes	yes
+06025	Imperial County, California	5212	10903	10555	18740	1477	no	no
+06027	Inyo County, California	1944	1571	3100	1007	428	yes	yes
+06029	Kern County, California	28987	42404	58746	99823	3091	no	no
+06031	Kings County, California	3996	8222	8349	15790	1238	no	no
+06033	Lake County, California	3675	2694	8736	5245	885	yes	yes
+06035	Lassen County, California	1490	2025	2880	1592	405	no	yes
+06037	Los Angeles County, California	747614	733227	906129	958776	10117	yes	no
+06039	Madera County, California	3543	6970	8539	16490	1136	no	no
+06041	Marin County, California	23810	18722	29804	20320	1693	yes	yes
+06043	Mariposa County, California	940	880	2584	1235	470	yes	yes
+06045	Mendocino County, California	5755	6225	12142	6824	1009	no	yes
+06047	Merced County, California	8227	15045	19557	30327	1813	no	no
+06049	Modoc County, California	681	804	1129	497	239	no	yes
+06051	Mono County, California	910	699	1645	1068	528	yes	yes
+06053	Monterey County, California	20183	28534	26575	47943	2104	no	no
+06055	Napa County, California	8886	8756	12952	12021	1612	yes	yes
+06057	Nevada County, California	4098	4540	12301	7455	1041	no	yes
+06059	Orange County, California	144054	198675	235585	320729	5593	no	no
+06061	Placer County, California	8320	11860	36837	38487	1853	no	no
+06063	Plumas County, California	1304	1605	2363	1040	453	no	yes
+06065	Riverside County, California	53164	63688	151971	272146	5073	no	no
+06067	Sacramento County, California	74789	72079	150433	154643	4066	yes	no
+06069	San Benito County, California	1408	2897	3361	8039	796	no	no
+06071	San Bernardino County, California	60440	93923	122902	245693	4937	no	no
+06073	San Diego County, California	159098	167495	288146	297648	6237	no	no
+06075	San Francisco County, California	123710	48150	141320	56889	3049	yes	yes
+06077	San Joaquin County, California	28872	34570	49106	89026	2898	no	no
+06079	San Luis Obispo County, California	13321	12722	28536	22405	1588	yes	yes
+06081	San Mateo County, California	57013	54735	64481	66787	2634	yes	no
+06083	Santa Barbara County, California	26362	27427	37020	43590	2009	no	no
+06085	Santa Clara County, California	99917	133952	145354	182691	4002	no	no
+06087	Santa Cruz County, California	18171	16292	24367	23605	1569	yes	yes
+06089	Shasta County, California	8745	11327	20507	13677	1228	no	yes
+06091	Sierra County, California	334	248	564	100	170	yes	yes
+06093	Siskiyou County, California	3439	3843	6065	3168	486	no	yes
+06095	Solano County, California	15573	24875	39085	42474	2068	no	no
+06097	Sonoma County, California	27338	27670	53067	41141	2354	no	yes
+06099	Stanislaus County, California	19841	27466	35991	61136	2414	no	no
+06101	Sutter County, California	4002	5424	7450	10582	977	no	no
+06103	Tehama County, California	3032	3768	6299	5894	873	no	yes
+06105	Trinity County, California	897	1139	2287	500	394	no	yes
+06107	Tulare County, California	14799	27005	23793	57268	2293	no	no
+06109	Tuolumne County, California	2702	2947	7714	3569	782	no	yes
+06111	Ventura County, California	29488	59609	60926	82992	2674	no	no
+06113	Yolo County, California	9964	10275	18383	20546	1632	no	no
+06115	Yuba County, California	3608	5068	6426	8747	1051	no	no
+08001	Adams County, Colorado	15285	27385	44510	51186	2499	no	no
+08003	Alamosa County, Colorado	859	1173	2149	1443	414	no	yes
+08005	Arapahoe County, Colorado	21774	31612	69863	59779	2549	no	yes
+08007	Archuleta County, Colorado	193	405	1362	835	308	no	yes
+08009	Baca County, Colorado	469	543	703	235	108	no	yes
+08011	Bent County, Colorado	480	589	701	389	154	no	yes
+08013	Boulder County, Colorado	15409	17922	41209	24760	1929	no	yes
+08014	Broomfield County, Colorado			9264	6601	729		yes
+08015	Chaffee County, Colorado	1048	1257	2659	1376	565	no	yes
+08017	Cheyenne County, Colorado	195	211	198	117	60	no	yes
+08019	Clear Creek County, Colorado	698	714	1793	547	312	no	yes
+08021	Conejos County, Colorado	410	935	1225	832	237	no	yes
+08023	Costilla County, Colorado	195	357	583	221	128	no	yes
+08025	Crowley County, Colorado	252	259	425	284	133	no	yes
+08027	Custer County, Colorado	110	151	924	346	196	no	yes
+08029	Delta County, Colorado	1691	2037	4432	2087	443	no	yes
+08031	Denver County, Colorado	76124	37180	135459	49988	3082	yes	yes
+08033	Dolores County, Colorado	123	173	279	134	125	no	yes
+08035	Douglas County, Colorado	745	3289	28134	36955	1875	no	no
+08037	Eagle County, Colorado	1121	1093	6022	4603	933	yes	yes
+08039	Elbert County, Colorado	337	844	1391	2579	383	no	no
+08041	El Paso County, Colorado	22829	30943	73279	66426	2983	no	yes
+08043	Fremont County, Colorado	2384	2519	5561	2260	644	no	yes
+08045	Garfield County, Colorado	1641	2302	6307	5532	815	no	yes
+08047	Gilpin County, Colorado	228	210	1004	336	307	yes	yes
+08049	Grand County, Colorado	582	746	2672	842	494	no	yes
+08051	Gunnison County, Colorado	939	813	2687	802	511	yes	yes
+08053	Hinsdale County, Colorado	33	33	97	89	58	no	yes
+08055	Huerfano County, Colorado	625	631	1089	347	258	no	yes
+08057	Jackson County, Colorado	137	212	188	130	104	no	yes
+08059	Jefferson County, Colorado	23205	40863	67369	44780	2266	no	yes
+08061	Kiowa County, Colorado	88	156	169	111	57	no	yes
+08063	Kit Carson County, Colorado	582	803	962	743	200	no	yes
+08065	Lake County, Colorado	575	974	945	619	364	no	yes
+08067	La Plata County, Colorado	1978	2583	7206	3972	811	no	yes
+08069	Larimer County, Colorado	11485	14000	40405	28688	2089	no	yes
+08071	Las Animas County, Colorado	1390	1438	2162	1035	276	no	yes
+08073	Lincoln County, Colorado	474	421	712	261	110	yes	yes
+08075	Logan County, Colorado	1647	1969	3078	1375	388	no	yes
+08077	Mesa County, Colorado	6342	8139	20183	11989	1344	no	yes
+08079	Mineral County, Colorado	82	79	147	34	62	yes	yes
+08081	Moffat County, Colorado	840	1475	1476	1083	346	no	yes
+08083	Montezuma County, Colorado	1110	1815	3513	1830	564	no	yes
+08085	Montrose County, Colorado	1497	2658	5133	3202	581	no	yes
+08087	Morgan County, Colorado	1645	2364	2885	3032	546	no	no
+08089	Otero County, Colorado	1867	2378	2420	1521	436	no	yes
+08091	Ouray County, Colorado	157	203	815	287	207	no	yes
+08093	Park County, Colorado	295	590	1923	1167	515	no	yes
+08095	Phillips County, Colorado	461	436	628	512	207	yes	yes
+08097	Pitkin County, Colorado	1436	804	3499	1090	629	yes	yes
+08099	Prowers County, Colorado	1114	1398	1320	986	293	no	yes
+08101	Pueblo County, Colorado	10277	12943	22391	13827	1291	no	yes
+08103	Rio Blanco County, Colorado	419	705	956	619	234	no	yes
+08105	Rio Grande County, Colorado	661	1161	1547	787	330	no	yes
+08107	Routt County, Colorado	1005	1389	2724	1983	488	no	yes
+08109	Saguache County, Colorado	278	439	1306	342	239	no	yes
+08111	San Juan County, Colorado	88	87	99	69	73	yes	yes
+08113	San Miguel County, Colorado	341	302	1814	504	360	yes	yes
+08115	Sedgwick County, Colorado	305	300	346	183	85	yes	yes
+08117	Summit County, Colorado	849	755	3800	1413	572	yes	yes
+08119	Teller County, Colorado	463	817	3366	1889	507	no	yes
+08121	Washington County, Colorado	450	520	690	366	91	no	yes
+08123	Weld County, Colorado	8604	12779	26193	35602	1768	no	no
+08125	Yuma County, Colorado	855	1010	1253	757	274	no	yes
+09001	FAIRFIELD COUNTY	56795	87584				no	
+09003	HARTFORD COUNTY	65257	82353				no	
+09005	LITCHFIELD COUNTY	11455	16544				no	
+09007	MIDDLESEX COUNTY	10012	13123				no	
+09009	NEW HAVEN COUNTY	62014	77483				no	
+09011	NEW LONDON COUNTY	16870	24462				no	
+09013	TOLLAND COUNTY	6421	11866				no	
+09015	WINDHAM COUNTY	6944	9745				no	
+09110	Capitol Planning Region, Connecticut			117311	79048	3219		yes
+09120	Greater Bridgeport Planning Region, Connecticut			33269	30349	1885		yes
+09130	Lower Connecticut River Valley Planning Region, Connecticut			22369	12515	1312		yes
+09140	Naugatuck Valley Planning Region, Connecticut			52318	40342	2470		yes
+09150	Northeastern Connecticut Planning Region, Connecticut			10026	8323	1032		yes
+09160	Northwest Hills Planning Region, Connecticut			13793	8841	1045		yes
+09170	South Central Connecticut Planning Region, Connecticut			71990	44676	2456		yes
+09180	Southeastern Connecticut Planning Region, Connecticut			34980	20674	1665		yes
+09190	Western Connecticut Planning Region, Connecticut			60667	59414	2638		yes
+10001	Kent County, Delaware	6192	10411	19739	16842	1525	no	yes
+10003	New Castle County, Delaware	29520	41583	66381	46359	2517	no	yes
+10005	Sussex County, Delaware	7498	9487	28523	18181	1682	no	yes
+11001	District of Columbia, District of Columbia	100021	53627	153560	39281	3333	yes	yes
+12001	Alachua County, Florida	12559	13101	39141	18566	1997	no	yes
+12003	Baker County, Florida	638	1647	1649	2439	618	no	no
+12005	Bay County, Florida	6736	9800	22992	14447	1504	no	yes
+12007	Bradford County, Florida	1213	1978	2551	2102	520	no	yes
+12009	Brevard County, Florida	19864	25134	77257	43769	2656	no	yes
+12011	Broward County, Florida	103981	80930	220523	163915	5965	yes	yes
+12013	Calhoun County, Florida	670	981	1384	1075	326	no	yes
+12015	Charlotte County, Florida	5649	3420	25551	9779	1683	yes	yes
+12017	Citrus County, Florida	4686	3693	21716	9058	1447	yes	yes
+12019	Clay County, Florida	2989	8186	17437	21905	1876	no	no
+12021	Collier County, Florida	7266	6842	45886	25130	2376	yes	yes
+12023	Columbia County, Florida	2376	3789	7041	5967	935	no	yes
+12025	DADE COUNTY	158243	155079				yes	
+12027	DeSoto County, Florida	1291	1720	3098	2740	679	no	yes
+12029	Dixie County, Florida	545	775	1859	1201	412	no	yes
+12031	Duval County, Florida	48314	55600	133241	74224	3913	no	yes
+12033	Escambia County, Florida	16329	23455	39119	23508	1971	no	yes
+12035	Flagler County, Florida	924	859	13071	8579	1229	yes	yes
+12037	Franklin County, Florida	634	745	1611	764	312	no	yes
+12039	Gadsden County, Florida	2168	4569	5370	3122	700	no	yes
+12041	Gilchrist County, Florida	381	606	1632	1529	364	no	yes
+12043	Glades County, Florida	475	553	1149	876	385	no	yes
+12045	Gulf County, Florida	706	1156	1621	1114	385	no	yes
+12047	Hamilton County, Florida	623	1000	1114	925	325	no	yes
+12049	Hardee County, Florida	1134	2170	1734	2765	544	no	no
+12051	Hendry County, Florida	1038	2091	2861	4224	801	no	no
+12053	Hernando County, Florida	3273	3345	21680	16792	1645	no	yes
+12055	Highlands County, Florida	4352	3557	15175	6216	1205	yes	yes
+12057	Hillsborough County, Florida	53764	62080	162121	126156	4286	no	yes
+12059	Holmes County, Florida	1048	1534	2386	1432	426	no	yes
+12061	Indian River County, Florida	5162	4820	22699	9541	1376	yes	yes
+12063	Jackson County, Florida	3007	3786	5706	2938	677	no	yes
+12065	Jefferson County, Florida	748	1204	1691	1209	346	no	yes
+12067	Lafayette County, Florida	280	443	750	540	225	no	yes
+12069	Lake County, Florida	9292	8267	43822	31781	2282	yes	yes
+12071	Lee County, Florida	17122	15677	92227	51003	3249	yes	yes
+12073	Leon County, Florida	13307	13096	41154	20410	1936	yes	yes
+12075	Levy County, Florida	1517	1921	5307	3658	761	no	yes
+12077	Liberty County, Florida	333	439	723	608	208	no	yes
+12079	Madison County, Florida	1032	1620	2686	1291	449	no	yes
+12081	Manatee County, Florida	15349	10903	50815	28448	2321	yes	yes
+12083	Marion County, Florida	9041	11016	48126	27969	2453	no	yes
+12085	Martin County, Florida	5780	4761	21328	9718	1472	yes	yes
+12086	Miami-Dade County, Florida			250122	247342	6094		yes
+12087	Monroe County, Florida	7036	4541	9484	4893	960	yes	yes
+12089	Nassau County, Florida	1864	3756	9111	7480	1124	no	yes
+12091	Okaloosa County, Florida	6511	11542	22778	18217	1702	no	yes
+12093	Okeechobee County, Florida	1335	2070	4410	3301	696	no	yes
+12095	Orange County, Florida	38838	43807	129869	132046	4693	no	no
+12097	Osceola County, Florida	4064	4437	29077	42875	2635	no	no
+12099	Palm Beach County, Florida	57903	44524	182799	116752	4741	yes	yes
+12101	Pasco County, Florida	16701	12623	67551	47355	2768	yes	yes
+12103	Pinellas County, Florida	94491	49673	157757	52222	3347	yes	yes
+12105	Polk County, Florida	23853	30216	71983	67879	3318	no	yes
+12107	Putnam County, Florida	3739	4828	9687	5793	988	no	yes
+12109	St. Johns County, Florida	4018	4596	24435	27520	2169	no	no
+12111	St. Lucie County, Florida	6681	7758	35186	28026	2558	no	yes
+12113	Santa Rosa County, Florida	2760	6254	15780	18168	1588	no	no
+12115	Sarasota County, Florida	22552	12911	63713	24568	2226	yes	yes
+12117	Seminole County, Florida	11459	19325	48281	42242	2485	no	yes
+12119	Sumter County, Florida	1763	2182	21433	3940	1663	no	yes
+12121	Suwannee County, Florida	1545	2327	3756	3163	690	no	yes
+12123	Taylor County, Florida	1187	1771	2634	1405	515	no	yes
+12125	Union County, Florida	409	693	1120	1234	317	no	no
+12127	Volusia County, Florida	27341	19573	69731	40390	2772	yes	yes
+12129	Wakulla County, Florida	692	1201	3130	2956	626	no	yes
+12131	Walton County, Florida	1767	2013	8433	6368	1022	no	yes
+12133	Washington County, Florida	1150	1508	2467	1662	432	no	yes
+13001	Appling County, Georgia	966	1768	2090	1436	412	no	yes
+13003	Atkinson County, Georgia	426	702	795	782	310	no	yes
+13005	Bacon County, Georgia	580	1086	1221	859	327	no	yes
+13007	Baker County, Georgia	234	427	343	170	134	no	yes
+13009	Baldwin County, Georgia	2120	3153	5410	3150	714	no	yes
+13011	Banks County, Georgia	513	967	1482	1555	372	no	no
+13013	Barrow County, Georgia	1363	2380	5776	8833	896	no	no
+13015	Bartow County, Georgia	2407	4512	8812	10628	1215	no	no
+13017	Ben Hill County, Georgia	1309	1661	2139	1502	483	no	yes
+13019	Berrien County, Georgia	862	1482	1796	1618	414	no	yes
+13021	Bibb County, Georgia	11777	15249	20894	10354	1388	no	yes
+13023	Bleckley County, Georgia	749	1092	1079	1113	302	no	no
+13025	Brantley County, Georgia	412	1070	2121	1375	531	no	yes
+13027	Brooks County, Georgia	1046	1609	2352	939	429	no	yes
+13029	Bryan County, Georgia	476	1210	2598	5287	800	no	no
+13031	Bulloch County, Georgia	2324	3399	8736	6723	1053	no	yes
+13033	Burke County, Georgia	1377	2196	2639	2007	570	no	yes
+13035	Butts County, Georgia	725	1405	1666	2065	493	no	no
+13037	Calhoun County, Georgia	424	630	523	254	127	no	yes
+13039	Camden County, Georgia	839	1485	5331	5020	878	no	yes
+13043	Candler County, Georgia	524	770	1374	883	317	no	yes
+13045	Carroll County, Georgia	3665	5920	9742	11490	1228	no	no
+13047	Catoosa County, Georgia	1865	4172	6448	6038	875	no	yes
+13049	Charlton County, Georgia	350	861	1299	1133	349	no	yes
+13051	Chatham County, Georgia	16251	20529	38320	19884	1861	no	yes
+13053	Chattahoochee County, Georgia	214	1714	402	672	209	no	no
+13055	Chattooga County, Georgia	1454	2221	2958	1583	453	no	yes
+13057	Cherokee County, Georgia	2081	6034	19617	26901	1671	no	no
+13059	Clarke County, Georgia	7178	5822	18197	8847	1416	yes	yes
+13061	Clay County, Georgia	283	384	501	194	166	no	yes
+13063	Clayton County, Georgia	7803	17497	31119	24991	2161	no	yes
+13065	Clinch County, Georgia	391	756	783	394	249	no	yes
+13067	Cobb County, Georgia	19888	31691	76792	67617	3128	no	yes
+13069	Coffee County, Georgia	1705	2875	4232	3269	728	no	yes
+13071	Colquitt County, Georgia	2476	3816	4493	4038	696	no	yes
+13073	Columbia County, Georgia	1631	4930	12350	14655	1613	no	no
+13075	Cook County, Georgia	851	1505	1823	1378	374	no	yes
+13077	Coweta County, Georgia	2552	4321	11794	13935	1327	no	no
+13079	Crawford County, Georgia	378	896	1231	529	292	no	yes
+13081	Crisp County, Georgia	1382	2078	2277	1254	442	no	yes
+13083	Dade County, Georgia	605	1370	1611	1205	359	no	yes
+13085	Dawson County, Georgia	284	517	2469	2925	584	no	no
+13087	Decatur County, Georgia	1668	2748	3521	1923	556	no	yes
+13089	DeKalb County, Georgia	37277	48954	97793	52298	3553	no	yes
+13091	Dodge County, Georgia	1305	1784	1869	1379	410	no	yes
+13093	Dooly County, Georgia	804	1174	1147	712	361	no	yes
+13095	Dougherty County, Georgia	6342	10991	12141	5209	1045	no	yes
+13097	Douglas County, Georgia	1782	6800	12390	13839	1413	no	no
+13099	Early County, Georgia	937	1453	1223	835	275	no	yes
+13101	Echols County, Georgia	117	278	201	470	158	no	no
+13103	Effingham County, Georgia	811	2212	5350	6524	816	no	no
+13105	Elbert County, Georgia	1343	1980	2520	1594	427	no	yes
+13107	Emanuel County, Georgia	1437	2166	2555	1952	462	no	yes
+13109	Evans County, Georgia	610	903	1233	940	306	no	yes
+13111	Fannin County, Georgia	1157	1423	3384	1731	623	no	yes
+13113	Fayette County, Georgia	920	3751	8828	11621	1142	no	no
+13115	Floyd County, Georgia	5930	7933	9630	8713	1025	no	yes
+13117	Forsyth County, Georgia	1300	3200	13359	30124	1464	no	no
+13119	Franklin County, Georgia	1023	1544	2384	1900	450	no	yes
+13121	Fulton County, Georgia	67239	52966	177709	74461	4592	yes	yes
+13123	Gilmer County, Georgia	746	1126	2988	2695	639	no	yes
+13125	Glascock County, Georgia	193	229	302	150	116	no	yes
+13127	Glynn County, Georgia	4188	5527	10774	5731	1101	no	yes
+13129	Gordon County, Georgia	1829	3298	5401	5195	851	no	yes
+13131	Grady County, Georgia	1251	2198	2694	2415	521	no	yes
+13133	Greene County, Georgia	852	1229	2099	1193	410	no	yes
+13135	Gwinnett County, Georgia	7002	19848	69995	100749	3847	no	no
+13137	Habersham County, Georgia	1438	2428	4245	3977	544	no	yes
+13139	Hall County, Georgia	4446	8012	15452	21678	1424	no	no
+13141	Hancock County, Georgia	577	1113	883	533	339	no	yes
+13143	Haralson County, Georgia	1282	1950	2788	3273	618	no	no
+13145	Harris County, Georgia	946	1660	2607	3103	575	no	no
+13147	Hart County, Georgia	1157	1969	3470	2116	511	no	yes
+13149	Heard County, Georgia	403	712	1249	1037	300	no	yes
+13151	Henry County, Georgia	1565	4187	20192	22426	1864	no	no
+13153	Houston County, Georgia	4290	8764	16699	15049	1779	no	yes
+13155	Irwin County, Georgia	611	967	983	653	304	no	yes
+13157	Jackson County, Georgia	1507	2797	4437	8439	744	no	no
+13159	Jasper County, Georgia	559	855	1497	1365	368	no	yes
+13161	Jeff Davis County, Georgia	617	1323	1609	1179	395	no	yes
+13163	Jefferson County, Georgia	1274	2028	1479	1249	342	no	yes
+13165	Jenkins County, Georgia	631	932	937	821	388	no	yes
+13167	Johnson County, Georgia	629	924	1135	625	219	no	yes
+13169	Jones County, Georgia	827	1972	2712	2997	504	no	no
+13171	Lamar County, Georgia	763	1336	2094	1328	494	no	yes
+13173	Lanier County, Georgia	351	643	718	777	285	no	no
+13175	Laurens County, Georgia	2539	3903	5475	4194	749	no	yes
+13177	Lee County, Georgia	511	1369	2511	3443	660	no	no
+13179	Liberty County, Georgia	1273	3520	6657	5591	804	no	yes
+13181	Lincoln County, Georgia	390	748	627	505	218	no	yes
+13183	Long County, Georgia	308	504	1381	1795	538	no	no
+13185	Lowndes County, Georgia	4469	7255	14284	10234	1283	no	yes
+13187	Lumpkin County, Georgia	586	1035	2716	2438	500	no	yes
+13189	McDuffie County, Georgia	1184	2002	2214	1514	532	no	yes
+13191	McIntosh County, Georgia	529	928	1370	829	309	no	yes
+13193	Macon County, Georgia	938	1570	1569	786	309	no	yes
+13195	Madison County, Georgia	990	1951	2623	2513	496	no	yes
+13197	Marion County, Georgia	308	605	694	674	247	no	yes
+13199	Meriwether County, Georgia	1450	2289	2238	1945	404	no	yes
+13201	Miller County, Georgia	486	759	777	312	182	no	yes
+13205	Mitchell County, Georgia	1224	2432	2348	1589	452	no	yes
+13207	Monroe County, Georgia	890	1573	2646	2737	571	no	no
+13209	Montgomery County, Georgia	490	707	772	673	181	no	yes
+13211	Morgan County, Georgia	677	1311	1977	1724	423	no	yes
+13213	Murray County, Georgia	1055	2308	2886	4175	696	no	no
+13215	Muscogee County, Georgia	12669	16745	28668	15559	1444	no	yes
+13217	Newton County, Georgia	1752	3957	8351	10545	1215	no	no
+13219	Oconee County, Georgia	638	1407	2080	4804	558	no	no
+13221	Oglethorpe County, Georgia	492	981	1387	1216	298	no	yes
+13223	Paulding County, Georgia	1483	3060	9971	20851	1689	no	no
+13225	Peach County, Georgia	1245	2041	2796	2332	546	no	yes
+13227	Pickens County, Georgia	802	1199	2748	2714	597	no	yes
+13229	Pierce County, Georgia	689	1424	2035	1830	516	no	yes
+13231	Pike County, Georgia	450	994	1162	1968	337	no	no
+13233	Polk County, Georgia	2443	3395	3725	4210	804	no	no
+13235	Pulaski County, Georgia	659	991	1260	597	381	no	yes
+13237	Putnam County, Georgia	669	1090	2943	1799	612	no	yes
+13239	Quitman County, Georgia	165	263	440	73	142	no	yes
+13241	Rabun County, Georgia	782	1017	2256	975	352	no	yes
+13243	Randolph County, Georgia	778	1002	1187	322	373	no	yes
+13245	Richmond County, Georgia	13345	17715	27063	13313	1908	no	yes
+13247	Rockdale County, Georgia	1381	4581	8989	8393	1182	no	yes
+13249	Schley County, Georgia	227	406	423	351	170	no	yes
+13251	Screven County, Georgia	1027	1450	1486	940	317	no	yes
+13253	Seminole County, Georgia	662	928	1112	694	299	no	yes
+13255	Spalding County, Georgia	3055	5278	7690	5340	908	no	yes
+13257	Stephens County, Georgia	1581	2137	3169	1903	511	no	yes
+13259	Stewart County, Georgia	408	644	857	170	235	no	yes
+13261	Sumter County, Georgia	2160	3042	3628	1507	577	no	yes
+13263	Talbot County, Georgia	429	740	790	331	192	no	yes
+13265	Taliaferro County, Georgia	230	193	172	191	101	yes	no
+13267	Tattnall County, Georgia	1202	1667	2510	1766	446	no	yes
+13269	Taylor County, Georgia	607	906	1098	514	247	no	yes
+13271	Telfair County, Georgia	837	1176	1003	630	242	no	yes
+13273	Terrell County, Georgia	836	1271	905	636	262	no	yes
+13275	Thomas County, Georgia	2639	4114	5995	3775	725	no	yes
+13277	Tift County, Georgia	2182	3494	4673	3960	665	no	yes
+13279	Toombs County, Georgia	1560	2490	3194	2432	573	no	yes
+13281	Towns County, Georgia	393	456	1945	647	348	no	yes
+13283	Treutlen County, Georgia	458	664	666	403	241	no	yes
+13285	Troup County, Georgia	3798	5124	7896	5775	1008	no	yes
+13287	Turner County, Georgia	601	1074	1261	603	333	no	yes
+13289	Twiggs County, Georgia	462	1108	888	522	205	no	yes
+13291	Union County, Georgia	610	923	3179	1934	616	no	yes
+13293	Upson County, Georgia	1911	2627	3390	1820	591	no	yes
+13295	Walker County, Georgia	3389	6123	7049	5216	906	no	yes
+13297	Walton County, Georgia	1593	3627	7187	9959	1048	no	no
+13299	Ware County, Georgia	2616	3982	4613	2222	691	no	yes
+13301	Warren County, Georgia	435	716	689	333	163	no	yes
+13303	Washington County, Georgia	1278	2096	2216	1501	401	no	yes
+13305	Wayne County, Georgia	1255	2302	3229	2627	635	no	yes
+13307	Webster County, Georgia	140	281	290	118	122	no	yes
+13309	Wheeler County, Georgia	370	559	524	341	193	no	yes
+13311	White County, Georgia	629	986	2353	2328	503	no	yes
+13313	Whitfield County, Georgia	3703	7302	8842	10438	1135	no	no
+13315	Wilcox County, Georgia	573	788	696	502	186	no	yes
+13317	Wilkes County, Georgia	873	1134	1491	766	328	no	yes
+13319	Wilkinson County, Georgia	641	1170	1217	516	221	no	yes
+13321	Worth County, Georgia	1021	2005	2185	1427	402	no	yes
+15001	Hawaii County, Hawaii	4852	10407	19824	17366	1374	no	yes
+15003	Honolulu County, Hawaii	39601	86166	84997	93840	2666	no	no
+15005	Kalawao County, Hawaii	39	0	32	0	25	yes	yes
+15007	Kauai County, Hawaii	1837	4533	5195	6057	700	no	no
+15009	Maui County, Hawaii	3975	7843	13139	15484	1210	no	no
+16001	Ada County, Idaho	13858	17365	50724	43242	2370	no	yes
+16003	Adams County, Idaho	245	353	506	191	137	no	yes
+16005	Bannock County, Idaho	4759	6903	10401	8113	902	no	yes
+16007	Bear Lake County, Idaho	385	808	633	458	138	no	yes
+16009	Benewah County, Idaho	603	904	1214	747	235	no	yes
+16011	Bingham County, Idaho	1634	4510	3299	5185	585	no	no
+16013	Blaine County, Idaho	1115	822	2891	1561	562	yes	yes
+16015	Boise County, Idaho	225	302	974	650	236	no	yes
+16017	Bonner County, Idaho	1752	2499	5565	3845	676	no	yes
+16019	Bonneville County, Idaho	3742	7683	10790	12564	1137	no	no
+16021	Boundary County, Idaho	449	831	1336	1092	311	no	yes
+16023	Butte County, Idaho	199	376	384	173	107	no	yes
+16025	Camas County, Idaho	60	92	130	52	59	no	yes
+16027	Canyon County, Idaho	5505	8878	16768	26284	1682	no	no
+16029	Caribou County, Idaho	397	1056	705	583	176	no	yes
+16031	Cassia County, Idaho	1026	2245	1762	2542	385	no	no
+16033	Clark County, Idaho	43	86	96	75	58	no	yes
+16035	Clearwater County, Idaho	698	1123	1145	461	178	no	yes
+16037	Custer County, Idaho	280	343	661	141	177	no	yes
+16039	Elmore County, Idaho	1074	2292	3169	2429	445	no	yes
+16041	Franklin County, Idaho	441	1040	699	1342	305	no	no
+16043	Fremont County, Idaho	552	1246	958	1403	293	no	no
+16045	Gem County, Idaho	767	1268	1774	1686	363	no	yes
+16047	Gooding County, Idaho	871	1194	1556	1267	330	no	yes
+16049	Idaho County, Idaho	1050	1567	1853	1197	326	no	yes
+16051	Jefferson County, Idaho	622	1891	1440	3863	481	no	no
+16053	Jerome County, Idaho	901	1614	1420	2969	461	no	no
+16055	Kootenai County, Idaho	4287	6382	16299	15398	1398	no	yes
+16057	Latah County, Idaho	2437	2320	4534	2974	618	yes	yes
+16059	Lemhi County, Idaho	547	757	1449	415	238	no	yes
+16061	Lewis County, Idaho	350	417	486	252	70	no	yes
+16063	Lincoln County, Idaho	258	383	416	494	121	no	no
+16065	Madison County, Idaho	582	2500	1507	4475	740	no	no
+16067	Minidoka County, Idaho	936	2271	2039	2430	478	no	no
+16069	Nez Perce County, Idaho	2873	3201	5124	3257	632	no	yes
+16071	Oneida County, Idaho	242	345	476	505	166	no	no
+16073	Owyhee County, Idaho	509	878	1090	1189	265	no	no
+16075	Payette County, Idaho	1126	1649	2417	2804	535	no	no
+16077	Power County, Idaho	382	821	618	870	264	no	no
+16079	Shoshone County, Idaho	1491	2084	2015	847	278	no	yes
+16081	Teton County, Idaho	134	335	1350	943	298	no	yes
+16083	Twin Falls County, Idaho	4046	5358	8846	9460	1034	no	no
+16085	Valley County, Idaho	416	565	1236	624	364	no	yes
+16087	Washington County, Idaho	671	879	1151	840	273	no	yes
+17001	Adams County, Illinois	6734	6834	9834	4939	796	no	yes
+17003	Alexander County, Illinois	1438	1077	739	233	132	yes	yes
+17005	Bond County, Illinois	1322	1533	2041	1094	305	no	yes
+17007	Boone County, Illinois	1747	3301	4161	5083	735	no	no
+17009	Brown County, Illinois	545	522	710	326	174	yes	yes
+17011	Bureau County, Illinois	3276	4048	4142	2440	391	no	yes
+17013	Calhoun County, Illinois	458	585	271	283	84	no	no
+17015	Carroll County, Illinois	1577	1869	2282	969	266	no	yes
+17017	Cass County, Illinois	1432	1475	1474	1123	263	no	yes
+17019	Champaign County, Illinois	15368	13805	32262	12597	1409	yes	yes
+17021	Christian County, Illinois	3337	3642	4965	2030	419	no	yes
+17023	Clark County, Illinois	1617	1635	1779	1106	310	no	yes
+17025	Clay County, Illinois	1358	1391	1722	1131	320	no	yes
+17027	Clinton County, Illinois	2147	3553	4124	3168	478	no	yes
+17029	Coles County, Illinois	4830	4424	7412	2895	653	yes	yes
+17031	Cook County, Illinois	502522	539108	727904	443667	8370	no	yes
+17033	Crawford County, Illinois	1912	1987	2453	1507	322	no	yes
+17035	Cumberland County, Illinois	892	1164	1307	854	204	no	yes
+17037	DeKalb County, Illinois	5635	6387	11649	8517	951	no	yes
+17039	De Witt County, Illinois	1635	1801	2288	893	272	no	yes
+17041	Douglas County, Illinois	1565	1953	2116	2017	364	no	yes
+17043	DuPage County, Illinois	39141	75620	88108	87628	2804	no	yes
+17045	Edgar County, Illinois	2044	2085	2419	1166	338	no	yes
+17047	Edwards County, Illinois	765	755	779	447	139	yes	yes
+17049	Effingham County, Illinois	2291	3333	3999	3229	485	no	yes
+17051	Fayette County, Illinois	1849	2060	2521	1548	327	no	yes
+17053	Ford County, Illinois	1353	1498	1897	1289	270	no	yes
+17055	Franklin County, Illinois	4481	4018	5317	2746	542	yes	yes
+17057	Fulton County, Illinois	3728	4392	4375	2247	422	no	yes
+17059	Gallatin County, Illinois	690	766	742	311	124	no	yes
+17061	Greene County, Illinois	1453	1654	1321	905	200	no	yes
+17063	Grundy County, Illinois	2132	3364	5174	5486	703	no	no
+17065	Hamilton County, Illinois	922	801	1104	693	238	yes	yes
+17067	Hancock County, Illinois	2080	2306	2476	1213	270	no	yes
+17069	Hardin County, Illinois	507	488	520	250	141	yes	yes
+17071	Henderson County, Illinois	739	943	806	502	151	no	yes
+17073	Henry County, Illinois	4215	6367	5917	4034	594	no	yes
+17075	Iroquois County, Illinois	2653	3370	3757	2290	359	no	yes
+17077	Jackson County, Illinois	6568	4762	9382	3335	756	yes	yes
+17079	Jasper County, Illinois	799	1185	1013	810	233	no	yes
+17081	Jefferson County, Illinois	3400	3503	4663	3024	420	no	yes
+17083	Jersey County, Illinois	1323	2161	2151	1679	388	no	yes
+17085	Jo Daviess County, Illinois	1851	2542	3198	1422	339	no	yes
+17087	Johnson County, Illinois	678	885	1292	697	235	no	yes
+17089	Kane County, Illinois	18599	31203	41759	53434	2527	no	no
+17091	Kankakee County, Illinois	7755	10854	12061	8696	956	no	yes
+17093	Kendall County, Illinois	1771	4714	7823	16040	1388	no	no
+17095	Knox County, Illinois	5581	5804	8272	3152	601	no	yes
+17097	Lake County, Illinois	23681	49049	60715	70278	2541	no	no
+17099	LaSalle County, Illinois	9738	11381	13852	8697	938	no	yes
+17101	Lawrence County, Illinois	1702	1669	1976	933	287	yes	yes
+17103	Lee County, Illinois	2899	3691	3952	2560	465	no	yes
+17105	Livingston County, Illinois	3114	3852	4116	2754	475	no	yes
+17107	Logan County, Illinois	2736	2826	3496	2012	407	no	yes
+17109	McDonough County, Illinois	3331	2913	5075	1463	447	yes	yes
+17111	McHenry County, Illinois	7775	17517	26662	32081	1879	no	no
+17113	McLean County, Illinois	10345	10803	23191	12829	1254	no	yes
+17115	Macon County, Illinois	11221	13139	16474	6030	955	no	yes
+17117	Macoupin County, Illinois	4201	4867	4940	3198	550	no	yes
+17119	Madison County, Illinois	18646	25354	34014	20234	1513	no	yes
+17121	Marion County, Illinois	4032	4106	5402	2999	504	no	yes
+17123	Marshall County, Illinois	1124	1537	1405	1008	204	no	yes
+17125	Mason County, Illinois	1643	2044	1937	875	243	no	yes
+17127	Massac County, Illinois	1327	1397	1624	958	287	no	yes
+17129	Menard County, Illinois	857	1248	1455	1048	237	no	yes
+17131	Mercer County, Illinois	1333	2143	1726	1442	251	no	yes
+17133	Monroe County, Illinois	1441	2164	3512	3061	487	no	yes
+17135	Montgomery County, Illinois	2951	3021	4012	2044	443	no	yes
+17137	Morgan County, Illinois	3523	3378	4498	1808	441	yes	yes
+17139	Moultrie County, Illinois	1028	1428	1601	1221	299	no	yes
+17141	Ogle County, Illinois	3248	5018	5849	4350	605	no	yes
+17143	Peoria County, Illinois	17970	19581	28891	13985	1508	no	yes
+17145	Perry County, Illinois	2008	2166	2406	1432	368	no	yes
+17147	Piatt County, Illinois	1126	1794	1784	1191	297	no	yes
+17149	Pike County, Illinois	1777	1761	2125	1197	286	yes	yes
+17151	Pope County, Illinois	349	410	503	243	120	no	yes
+17153	Pulaski County, Illinois	904	830	795	265	152	yes	yes
+17155	Putnam County, Illinois	409	666	707	443	130	no	yes
+17157	Randolph County, Illinois	2629	3302	3657	2093	417	no	yes
+17159	Richland County, Illinois	1600	1640	2143	1237	321	no	yes
+17161	Rock Island County, Illinois	14600	16384	20919	10701	1114	no	yes
+17163	St. Clair County, Illinois	19637	28571	32115	21391	1784	no	yes
+17165	Saline County, Illinois	3066	2450	3425	1936	449	yes	yes
+17167	Sangamon County, Illinois	18239	16646	30883	13120	1293	yes	yes
+17169	Schuyler County, Illinois	710	813	882	513	195	no	yes
+17171	Scott County, Illinois	542	590	645	415	125	no	yes
+17173	Shelby County, Illinois	1891	2534	2374	1830	351	no	yes
+17175	Stark County, Illinois	602	772	752	423	110	no	yes
+17177	Stephenson County, Illinois	4352	4998	6081	2972	622	no	yes
+17179	Tazewell County, Illinois	8540	14443	17421	10110	1009	no	yes
+17181	Union County, Illinois	1186	1484	2487	1256	358	no	yes
+17183	Vermilion County, Illinois	8641	9450	10987	5112	722	no	yes
+17185	Wabash County, Illinois	1256	1351	1485	904	284	no	yes
+17187	Warren County, Illinois	1878	2192	2039	1408	311	no	yes
+17189	Washington County, Illinois	1266	1588	1709	1235	227	no	yes
+17191	Wayne County, Illinois	1602	1682	2234	1357	291	no	yes
+17193	White County, Illinois	1756	1516	1966	947	274	yes	yes
+17195	Whiteside County, Illinois	4733	7173	7622	4273	631	no	yes
+17197	Will County, Illinois	17830	38949	51545	73373	2397	no	no
+17199	Williamson County, Illinois	5451	5197	8950	5882	883	yes	yes
+17201	Winnebago County, Illinois	18937	26499	36324	22863	1590	no	yes
+17203	Woodford County, Illinois	1959	3746	4060	3477	473	no	yes
+18001	Adams County, Indiana	1787	3359	3172	3144	506	no	yes
+18003	Allen County, Indiana	23612	31346	48152	34303	2118	no	yes
+18005	Bartholomew County, Indiana	4277	7266	9903	7185	1009	no	yes
+18007	Benton County, Indiana	799	1075	1058	777	196	no	yes
+18009	Blackford County, Indiana	1272	1703	1840	932	338	no	yes
+18011	Boone County, Indiana	2288	4003	6928	7500	853	no	no
+18013	Brown County, Indiana	803	1284	1478	1123	340	no	yes
+18015	Carroll County, Indiana	1312	2156	2405	1670	404	no	yes
+18017	Cass County, Indiana	3287	4240	4443	3058	526	no	yes
+18019	Clark County, Indiana	6069	9754	15044	10074	1118	no	yes
+18021	Clay County, Indiana	2101	2503	2705	2095	498	no	yes
+18023	Clinton County, Indiana	2453	3290	3469	2606	442	no	yes
+18025	Crawford County, Indiana	685	1056	1477	675	267	no	yes
+18027	Daviess County, Indiana	2175	2856	2740	3514	498	no	no
+18029	Dearborn County, Indiana	2104	3919	5297	4582	677	no	yes
+18031	Decatur County, Indiana	1582	2676	2713	2261	525	no	yes
+18033	DeKalb County, Indiana	2096	3862	4310	3649	593	no	yes
+18035	Delaware County, Indiana	9722	12401	14416	7697	1041	no	yes
+18037	Dubois County, Indiana	2196	3844	4654	3827	724	no	yes
+18039	Elkhart County, Indiana	9606	14821	19243	16519	1348	no	yes
+18041	Fayette County, Indiana	2016	3023	2920	1761	430	no	yes
+18043	Floyd County, Indiana	4277	6669	9452	6399	795	no	yes
+18045	Fountain County, Indiana	1522	2004	1870	1400	321	no	yes
+18047	Franklin County, Indiana	992	2368	2493	1895	494	no	yes
+18049	Fulton County, Indiana	1570	1917	2199	1691	395	no	yes
+18051	Gibson County, Indiana	2713	3282	3656	2690	462	no	yes
+18053	Grant County, Indiana	5781	8414	8694	5139	831	no	yes
+18055	Greene County, Indiana	2714	2991	3703	2185	418	no	yes
+18057	Hamilton County, Indiana	3991	9811	29872	36718	2214	no	no
+18059	Hancock County, Indiana	2096	5387	7928	7796	946	no	yes
+18061	Harrison County, Indiana	1446	3151	4407	3289	588	no	yes
+18063	Hendricks County, Indiana	3185	8239	13798	17842	1453	no	no
+18065	Henry County, Indiana	3705	5708	5937	3451	612	no	yes
+18067	Howard County, Indiana	6449	9425	11917	6487	901	no	yes
+18069	Huntington County, Indiana	2575	3770	4160	2973	508	no	yes
+18071	Jackson County, Indiana	2535	3991	4849	4439	665	no	yes
+18073	Jasper County, Indiana	1347	3054	3436	2983	538	no	yes
+18075	Jay County, Indiana	1778	2460	2289	1642	369	no	yes
+18077	Jefferson County, Indiana	2084	3086	3642	2445	593	no	yes
+18079	Jennings County, Indiana	1296	2576	2511	2858	567	no	no
+18081	Johnson County, Indiana	3963	8861	15283	15921	1450	no	no
+18083	Knox County, Indiana	3923	3819	4993	3014	538	yes	yes
+18085	Kosciusko County, Indiana	3881	6284	8465	7145	899	no	yes
+18087	LaGrange County, Indiana	1220	2934	2359	4262	503	no	no
+18089	Lake County, Indiana	35215	58686	57803	42809	2283	no	yes
+18091	LaPorte County, Indiana	7756	11386	12918	8603	1030	no	yes
+18093	Lawrence County, Indiana	3233	4327	5858	3227	597	no	yes
+18095	Madison County, Indiana	10803	14133	16958	9809	1050	no	yes
+18097	Marion County, Indiana	73136	73066	141921	75887	4120	yes	yes
+18099	Marshall County, Indiana	2705	4314	4968	4476	587	no	yes
+18101	Martin County, Indiana	801	1214	1301	768	281	no	yes
+18103	Miami County, Indiana	2662	4361	3893	2666	462	no	yes
+18105	Monroe County, Indiana	9152	7518	20648	9982	1256	yes	yes
+18107	Montgomery County, Indiana	2858	3531	4747	3063	594	no	yes
+18109	Morgan County, Indiana	2654	6205	6480	6993	828	no	no
+18111	Newton County, Indiana	989	1730	1323	1197	343	no	yes
+18113	Noble County, Indiana	2225	3882	4634	4055	627	no	yes
+18115	Ohio County, Indiana	383	541	717	492	184	no	yes
+18117	Orange County, Indiana	1485	1871	2292	1584	340	no	yes
+18119	Owen County, Indiana	1150	1660	2455	1702	405	no	yes
+18121	Parke County, Indiana	1276	1645	1781	1458	313	no	yes
+18123	Perry County, Indiana	1399	2079	2579	1421	363	no	yes
+18125	Pike County, Indiana	1095	1349	1416	886	258	no	yes
+18127	Porter County, Indiana	6559	13922	18658	15594	1288	no	yes
+18129	Posey County, Indiana	1653	2983	2568	2281	429	no	yes
+18131	Pulaski County, Indiana	1023	1443	1534	841	251	no	yes
+18133	Putnam County, Indiana	1828	2757	3733	2941	593	no	yes
+18135	Randolph County, Indiana	2139	3257	2998	2213	424	no	yes
+18137	Ripley County, Indiana	1605	2708	3059	2171	418	no	yes
+18139	Rush County, Indiana	1301	2102	1837	1365	348	no	yes
+18141	St. Joseph County, Indiana	20017	23489	36211	21257	1575	no	yes
+18143	Scott County, Indiana	1123	2314	3339	2026	554	no	yes
+18145	Shelby County, Indiana	2614	4449	5147	3898	704	no	yes
+18147	Spencer County, Indiana	1167	2154	2088	1698	332	no	yes
+18149	Starke County, Indiana	1453	2462	2383	1884	386	no	yes
+18151	Steuben County, Indiana	1846	2501	3801	2424	504	no	yes
+18153	Sullivan County, Indiana	1853	2096	2338	1533	354	no	yes
+18155	Switzerland County, Indiana	519	761	1140	738	231	no	yes
+18157	Tippecanoe County, Indiana	9647	10257	23459	15710	1534	no	yes
+18159	Tipton County, Indiana	1194	1876	1358	1199	294	no	yes
+18161	Union County, Indiana	449	759	755	443	178	no	yes
+18163	Vanderburgh County, Indiana	16673	15279	26487	13846	1337	yes	yes
+18165	Vermillion County, Indiana	1713	1818	1994	1439	340	no	yes
+18167	Vigo County, Indiana	10327	9941	15345	7723	1165	yes	yes
+18169	Wabash County, Indiana	2591	3739	4045	2260	556	no	yes
+18171	Warren County, Indiana	552	1016	864	750	202	no	yes
+18173	Warrick County, Indiana	2159	5004	6137	5524	731	no	yes
+18175	Washington County, Indiana	1428	2387	2911	2147	479	no	yes
+18177	Wayne County, Indiana	6075	7649	8456	4789	782	no	yes
+18179	Wells County, Indiana	1696	2867	3620	2349	423	no	yes
+18181	White County, Indiana	1884	2465	3079	2161	386	no	yes
+18183	Whitley County, Indiana	1642	2908	3435	2846	518	no	yes
+19001	Adair County, Iowa	836	885	1161	627	150	no	yes
+19003	Adams County, Iowa	517	526	498	272	107	no	yes
+19005	Allamakee County, Iowa	1198	1558	1754	1260	311	no	yes
+19007	Appanoose County, Iowa	1522	1471	1660	811	263	yes	yes
+19009	Audubon County, Iowa	749	801	961	322	134	no	yes
+19011	Benton County, Iowa	1937	2519	2745	2302	355	no	yes
+19013	Black Hawk County, Iowa	10390	13664	17663	10657	1075	no	yes
+19015	Boone County, Iowa	2329	2416	3075	2076	422	no	yes
+19017	Bremer County, Iowa	1704	2622	2602	1906	330	no	yes
+19019	Buchanan County, Iowa	1608	2539	2315	1714	309	no	yes
+19021	Buena Vista County, Iowa	1879	1913	1999	1737	402	no	yes
+19023	Butler County, Iowa	1314	1868	1494	1064	186	no	yes
+19025	Calhoun County, Iowa	1277	1226	1318	769	174	yes	yes
+19027	Carroll County, Iowa	1901	2410	3263	1431	360	no	yes
+19029	Cass County, Iowa	1667	1602	2104	977	230	yes	yes
+19031	Cedar County, Iowa	1443	1938	2027	1518	286	no	yes
+19033	Cerro Gordo County, Iowa	4925	4511	6597	3071	683	yes	yes
+19035	Cherokee County, Iowa	1524	1604	1754	790	249	no	yes
+19037	Chickasaw County, Iowa	1209	1692	1540	943	293	no	yes
+19039	Clarke County, Iowa	830	826	1199	648	284	yes	yes
+19041	Clay County, Iowa	1730	1956	2813	1027	403	no	yes
+19043	Clayton County, Iowa	1656	2179	2547	1189	298	no	yes
+19045	Clinton County, Iowa	4496	6017	6228	3738	682	no	yes
+19047	Crawford County, Iowa	1474	2006	1702	1596	391	no	yes
+19049	Dallas County, Iowa	2236	3111	11490	10472	1066	no	yes
+19051	Davis County, Iowa	697	901	655	819	181	no	no
+19053	Decatur County, Iowa	855	835	909	637	160	yes	yes
+19055	Delaware County, Iowa	1286	2102	2098	1413	329	no	yes
+19057	Des Moines County, Iowa	4247	4581	5840	3060	553	no	yes
+19059	Dickinson County, Iowa	1387	1464	2898	1327	381	no	yes
+19061	Dubuque County, Iowa	6575	10381	12563	7996	797	no	yes
+19063	Emmet County, Iowa	1152	1394	1521	531	226	no	yes
+19065	Fayette County, Iowa	2128	2605	2965	1322	288	no	yes
+19067	Floyd County, Iowa	1623	2047	2193	1123	319	no	yes
+19069	Franklin County, Iowa	1205	1260	1488	703	235	no	yes
+19071	Fremont County, Iowa	872	898	927	561	148	no	yes
+19073	Greene County, Iowa	1202	1152	1363	614	225	yes	yes
+19075	Grundy County, Iowa	1111	1533	1473	1134	182	no	yes
+19077	Guthrie County, Iowa	1125	1130	1235	825	230	no	yes
+19079	Hamilton County, Iowa	1501	1804	2033	1333	313	no	yes
+19081	Hancock County, Iowa	1074	1405	1233	799	217	no	yes
+19083	Hardin County, Iowa	2018	2038	2377	1135	276	no	yes
+19085	Harrison County, Iowa	1379	1682	1665	1276	222	no	yes
+19087	Henry County, Iowa	1552	1802	2265	1382	360	no	yes
+19089	Howard County, Iowa	976	1126	990	775	199	no	yes
+19091	Humboldt County, Iowa	1026	1175	1310	867	199	no	yes
+19093	Ida County, Iowa	837	882	1080	553	175	no	yes
+19095	Iowa County, Iowa	1208	1589	2356	1402	303	no	yes
+19097	Jackson County, Iowa	1636	2474	2268	1364	312	no	yes
+19099	Jasper County, Iowa	2944	3677	4795	2917	477	no	yes
+19101	Jefferson County, Iowa	1352	1429	2547	1182	410	no	yes
+19103	Johnson County, Iowa	8488	6658	20581	10560	1201	yes	yes
+19105	Jones County, Iowa	1469	2135	2235	1389	316	no	yes
+19107	Keokuk County, Iowa	1197	1266	1331	715	161	no	yes
+19109	Kossuth County, Iowa	1793	2291	2331	1067	294	no	yes
+19111	Lee County, Iowa	3804	4308	4667	2559	515	no	yes
+19113	Linn County, Iowa	14231	17440	29343	18081	1397	no	yes
+19115	Louisa County, Iowa	799	1311	972	1091	201	no	no
+19117	Lucas County, Iowa	1089	962	1202	821	207	yes	yes
+19119	Lyon County, Iowa	983	1388	1200	1053	188	no	yes
+19121	Madison County, Iowa	1015	1285	1875	1523	339	no	yes
+19123	Mahaska County, Iowa	2062	2116	2704	1853	328	no	yes
+19125	Marion County, Iowa	2304	2906	3367	3018	441	no	yes
+19127	Marshall County, Iowa	3668	4109	4570	3315	524	no	yes
+19129	Mills County, Iowa	989	1354	1364	1153	264	no	yes
+19131	Mitchell County, Iowa	1070	1222	1458	915	232	no	yes
+19133	Monona County, Iowa	1095	1126	1279	706	177	no	yes
+19135	Monroe County, Iowa	924	924	1023	686	228	no	yes
+19137	Montgomery County, Iowa	1336	1225	1439	913	267	yes	yes
+19139	Muscatine County, Iowa	3064	4373	4797	4208	677	no	yes
+19141	O'Brien County, Iowa	1491	1691	1767	1133	284	no	yes
+19143	Osceola County, Iowa	698	852	854	487	169	no	yes
+19145	Page County, Iowa	1943	1714	2316	1122	294	yes	yes
+19147	Palo Alto County, Iowa	1169	1311	1364	652	197	no	yes
+19149	Plymouth County, Iowa	1847	2638	2835	2310	437	no	yes
+19151	Pocahontas County, Iowa	1068	1099	1001	421	129	no	yes
+19153	Polk County, Iowa	29076	29064	64069	44466	2630	yes	yes
+19155	Pottawattamie County, Iowa	6523	9160	11327	7618	821	no	yes
+19157	Poweshiek County, Iowa	1608	1836	2601	1243	401	no	yes
+19159	Ringgold County, Iowa	586	535	542	364	111	yes	yes
+19161	Sac County, Iowa	1286	1340	1400	739	201	no	yes
+19163	Scott County, Iowa	12371	17101	22876	13861	1214	no	yes
+19165	Shelby County, Iowa	1111	1579	1506	1028	250	no	yes
+19167	Sioux County, Iowa	2001	3333	3083	3522	462	no	no
+19169	Story County, Iowa	5509	5683	13233	6829	881	no	yes
+19171	Tama County, Iowa	1618	2003	1734	1324	265	no	yes
+19173	Taylor County, Iowa	815	736	722	495	116	yes	yes
+19175	Union County, Iowa	1361	1317	1939	851	275	yes	yes
+19177	Van Buren County, Iowa	735	840	883	607	171	no	yes
+19179	Wapello County, Iowa	3811	3724	3909	3108	498	yes	yes
+19181	Warren County, Iowa	1937	4136	5441	4812	549	no	yes
+19183	Washington County, Iowa	1640	2027	2475	2088	376	no	yes
+19185	Wayne County, Iowa	856	707	808	520	130	yes	yes
+19187	Webster County, Iowa	4191	4483	5795	2285	575	no	yes
+19189	Winnebago County, Iowa	1250	1216	1686	747	243	yes	yes
+19191	Winneshiek County, Iowa	1623	2121	2580	1441	345	no	yes
+19193	Woodbury County, Iowa	8747	10157	12034	10078	1034	no	yes
+19195	Worth County, Iowa	848	893	876	644	142	no	yes
+19197	Wright County, Iowa	1513	1551	1486	1237	297	no	yes
+20001	Allen County, Kansas	1572	1456	1515	894	227	yes	yes
+20003	Anderson County, Kansas	833	830	948	623	225	yes	yes
+20005	Atchison County, Kansas	1544	1784	1789	1157	317	no	yes
+20007	Barber County, Kansas	688	562	528	299	115	yes	yes
+20009	Barton County, Kansas	2797	3017	3220	1857	400	no	yes
+20011	Bourbon County, Kansas	1784	1386	1722	1182	310	yes	yes
+20013	Brown County, Kansas	1242	1124	1300	703	212	yes	yes
+20015	Butler County, Kansas	3158	4712	5922	6754	706	no	no
+20017	Chase County, Kansas	345	284	428	144	84	yes	yes
+20019	Chautauqua County, Kansas	527	395	415	256	93	yes	yes
+20021	Cherokee County, Kansas	2143	2183	2311	1588	403	no	yes
+20023	Cheyenne County, Kansas	433	316	564	189	112	yes	yes
+20025	Clark County, Kansas	278	221	274	137	71	yes	yes
+20027	Clay County, Kansas	947	880	860	764	206	yes	yes
+20029	Cloud County, Kansas	1334	1083	1226	840	253	yes	yes
+20031	Coffey County, Kansas	815	882	977	612	161	no	yes
+20033	Comanche County, Kansas	249	224	317	116	93	yes	yes
+20035	Cowley County, Kansas	3492	3364	4621	2739	484	yes	yes
+20037	Crawford County, Kansas	4600	3138	5064	3000	585	yes	yes
+20039	Decatur County, Kansas	514	384	538	199	118	yes	yes
+20041	Dickinson County, Kansas	1948	1924	2200	1642	359	yes	yes
+20043	Doniphan County, Kansas	783	950	687	634	148	no	yes
+20045	Douglas County, Kansas	6234	5114	16464	8188	1361	yes	yes
+20047	Edwards County, Kansas	473	367	415	193	95	yes	yes
+20049	Elk County, Kansas	475	308	315	152	74	yes	yes
+20051	Ellis County, Kansas	2263	2433	3609	2681	551	no	yes
+20053	Ellsworth County, Kansas	701	562	790	534	166	yes	yes
+20055	Finney County, Kansas	1651	2616	3290	4022	584	no	no
+20057	Ford County, Kansas	2127	2446	2878	3832	648	no	no
+20059	Franklin County, Kansas	1857	2104	2727	2413	451	no	yes
+20061	Geary County, Kansas	1972	2805	3831	3299	559	no	yes
+20063	Gove County, Kansas	339	384	407	265	91	no	yes
+20065	Graham County, Kansas	362	395	476	187	102	no	yes
+20067	Grant County, Kansas	367	807	590	773	253	no	no
+20069	Gray County, Kansas	349	562	496	520	125	no	no
+20071	Greeley County, Kansas	134	188	144	147	60	no	no
+20073	Greenwood County, Kansas	982	745	853	460	145	yes	yes
+20075	Hamilton County, Kansas	254	224	197	180	100	yes	yes
+20077	Harper County, Kansas	931	635	815	358	153	yes	yes
+20079	Harvey County, Kansas	2481	2890	3989	3007	560	no	yes
+20081	Haskell County, Kansas	214	440	446	372	120	no	yes
+20083	Hodgeman County, Kansas	191	215	286	136	76	no	yes
+20085	Jackson County, Kansas	856	1255	1429	950	214	no	yes
+20087	Jefferson County, Kansas	972	1632	1720	1457	324	no	yes
+20089	Jewell County, Kansas	526	449	427	176	97	yes	yes
+20091	Johnson County, Kansas	17519	28748	67830	55761	2518	no	yes
+20093	Kearny County, Kansas	227	383	327	441	148	no	no
+20095	Kingman County, Kansas	801	861	923	579	208	no	yes
+20097	Kiowa County, Kansas	400	336	296	184	73	yes	yes
+20099	Labette County, Kansas	2587	2473	2853	1728	380	yes	yes
+20101	Lane County, Kansas	250	236	283	143	95	yes	yes
+20103	Leavenworth County, Kansas	3440	5659	8110	7712	922	no	yes
+20105	Lincoln County, Kansas	468	337	450	179	97	yes	yes
+20107	Linn County, Kansas	743	769	1322	852	223	no	yes
+20109	Logan County, Kansas	346	328	496	232	109	yes	yes
+20111	Lyon County, Kansas	3469	3045	4605	2618	611	yes	yes
+20113	McPherson County, Kansas	2280	2405	3370	2456	498	no	yes
+20115	Marion County, Kansas	1265	1130	1569	943	223	yes	yes
+20117	Marshall County, Kansas	1223	1084	1216	821	201	yes	yes
+20119	Meade County, Kansas	440	467	514	363	117	no	yes
+20121	Miami County, Kansas	1601	2168	3320	3153	568	no	yes
+20123	Mitchell County, Kansas	915	720	892	410	180	yes	yes
+20125	Montgomery County, Kansas	4215	3944	4349	2454	522	yes	yes
+20127	Morris County, Kansas	645	547	879	379	161	yes	yes
+20129	Morton County, Kansas	238	380	274	128	83	no	yes
+20131	Nemaha County, Kansas	1017	1096	1285	870	233	no	yes
+20133	Neosho County, Kansas	1849	1791	2116	1139	339	yes	yes
+20135	Ness County, Kansas	486	418	315	189	80	yes	yes
+20137	Norton County, Kansas	713	546	682	347	200	yes	yes
+20139	Osage County, Kansas	1251	1563	1916	1297	256	no	yes
+20141	Osborne County, Kansas	669	492	597	254	99	yes	yes
+20143	Ottawa County, Kansas	554	545	600	486	128	yes	yes
+20145	Pawnee County, Kansas	802	660	963	422	205	yes	yes
+20147	Phillips County, Kansas	750	693	931	295	163	yes	yes
+20149	Pottawatomie County, Kansas	1158	1520	2189	2906	505	no	no
+20151	Pratt County, Kansas	1069	902	1240	573	218	yes	yes
+20153	Rawlins County, Kansas	397	361	432	177	95	yes	yes
+20155	Reno County, Kansas	5877	6138	8744	4811	786	no	yes
+20157	Republic County, Kansas	871	610	803	271	113	yes	yes
+20159	Rice County, Kansas	1137	1019	1208	787	217	yes	yes
+20161	Riley County, Kansas	4550	4860	8971	4512	954	no	yes
+20163	Rooks County, Kansas	693	664	725	381	145	yes	yes
+20165	Rush County, Kansas	469	377	524	209	105	yes	yes
+20167	Russell County, Kansas	949	727	1100	552	238	yes	yes
+20169	Saline County, Kansas	4552	4594	7744	4143	782	no	yes
+20171	Scott County, Kansas	427	616	855	369	273	no	yes
+20173	Sedgwick County, Kansas	33716	35142	64181	43745	2620	no	yes
+20175	Seward County, Kansas	1289	1774	2051	2075	518	no	no
+20177	Shawnee County, Kansas	15107	14365	25674	13806	1315	yes	yes
+20179	Sheridan County, Kansas	289	381	363	106	65	no	yes
+20181	Sherman County, Kansas	690	769	788	342	228	no	yes
+20183	Smith County, Kansas	621	496	585	251	93	yes	yes
+20185	Stafford County, Kansas	609	469	452	335	94	yes	yes
+20187	Stanton County, Kansas	132	250	284	123	123	no	yes
+20189	Stevens County, Kansas	328	501	661	530	203	no	yes
+20191	Sumner County, Kansas	2209	2379	3074	1856	424	no	yes
+20193	Thomas County, Kansas	766	853	965	477	242	no	yes
+20195	Trego County, Kansas	404	392	390	206	119	yes	yes
+20197	Wabaunsee County, Kansas	518	700	737	617	169	no	yes
+20199	Wallace County, Kansas	153	208	234	88	65	no	yes
+20201	Washington County, Kansas	848	782	866	437	111	yes	yes
+20203	Wichita County, Kansas	208	340	216	181	105	no	yes
+20205	Wilson County, Kansas	1244	1107	1023	783	207	yes	yes
+20207	Woodson County, Kansas	482	377	425	233	99	yes	yes
+20209	Wyandotte County, Kansas	15625	17107	17978	14613	1252	no	yes
+21001	Adair County, Kentucky	1028	1502	2172	1364	434	no	yes
+21003	Allen County, Kentucky	1033	1292	2106	1646	405	no	yes
+21005	Anderson County, Kentucky	748	1320	2202	1959	448	no	yes
+21007	Ballard County, Kentucky	716	868	949	596	184	no	yes
+21009	Barren County, Kentucky	2312	3346	4603	3468	615	no	yes
+21011	Bath County, Kentucky	619	1051	1229	1167	344	no	yes
+21013	Bell County, Kentucky	2179	3882	3567	1545	455	no	yes
+21015	Boone County, Kentucky	2143	5456	12351	13204	1244	no	no
+21017	Bourbon County, Kentucky	1305	2071	2440	1637	408	no	yes
+21019	Boyd County, Kentucky	4011	5588	5984	3590	683	no	yes
+21021	Boyle County, Kentucky	1955	2354	3571	2285	528	no	yes
+21023	Bracken County, Kentucky	560	828	599	904	202	no	no
+21025	Breathitt County, Kentucky	792	1985	1864	1142	300	no	yes
+21027	Breckinridge County, Kentucky	1117	1786	2366	1593	411	no	yes
+21029	Bullitt County, Kentucky	1368	5850	6570	7310	810	no	no
+21031	Butler County, Kentucky	694	1144	1151	1047	256	no	yes
+21033	Caldwell County, Kentucky	1075	1266	1331	887	374	no	yes
+21035	Calloway County, Kentucky	2493	2314	4857	2635	626	yes	yes
+21037	Campbell County, Kentucky	6340	8967	12867	7463	889	no	yes
+21039	Carlisle County, Kentucky	423	529	479	371	129	no	yes
+21041	Carroll County, Kentucky	788	933	1151	974	319	no	yes
+21043	Carter County, Kentucky	1316	2806	3093	2325	528	no	yes
+21045	Casey County, Kentucky	884	1552	1957	1594	357	no	yes
+21047	Christian County, Kentucky	3436	6404	7187	5722	866	no	yes
+21049	Clark County, Kentucky	1878	3034	4662	2527	570	no	yes
+21051	Clay County, Kentucky	898	2698	1886	1939	452	no	no
+21053	Clinton County, Kentucky	546	956	1173	792	258	no	yes
+21055	Crittenden County, Kentucky	787	888	1139	666	229	no	yes
+21057	Cumberland County, Kentucky	538	676	1025	417	227	no	yes
+21059	Daviess County, Kentucky	6382	9118	12501	8286	983	no	yes
+21061	Edmonson County, Kentucky	515	1065	1241	1093	316	no	yes
+21063	Elliott County, Kentucky	314	801	546	401	182	no	yes
+21065	Estill County, Kentucky	895	1590	1593	1234	339	no	yes
+21067	Fayette County, Kentucky	19160	18155	49060	24451	2021	yes	yes
+21069	Fleming County, Kentucky	857	1288	1538	1070	320	no	yes
+21071	Floyd County, Kentucky	2454	5483	4095	3183	644	no	yes
+21073	Franklin County, Kentucky	3849	3865	7651	3816	785	no	yes
+21075	Fulton County, Kentucky	920	871	979	350	208	yes	yes
+21077	Gallatin County, Kentucky	296	532	712	875	228	no	no
+21079	Garrard County, Kentucky	738	1052	1540	1480	326	no	yes
+21081	Grant County, Kentucky	724	1487	2583	1710	434	no	yes
+21083	Graves County, Kentucky	2625	3238	3845	2948	612	no	yes
+21085	Grayson County, Kentucky	1276	2191	3426	2048	427	no	yes
+21087	Green County, Kentucky	711	1059	1069	963	271	no	yes
+21089	Greenup County, Kentucky	1880	4484	4334	3205	542	no	yes
+21091	Hancock County, Kentucky	420	911	904	787	222	no	yes
+21093	Hardin County, Kentucky	3815	8330	13061	9464	1113	no	yes
+21095	Harlan County, Kentucky	2504	4788	2694	2302	444	no	yes
+21097	Harrison County, Kentucky	1142	1558	1855	1869	434	no	no
+21099	Hart County, Kentucky	1034	1581	1976	1560	379	no	yes
+21101	Henderson County, Kentucky	3075	4173	5596	3502	679	no	yes
+21103	Henry County, Kentucky	908	1312	1664	1594	340	no	yes
+21105	Hickman County, Kentucky	477	570	432	402	167	no	yes
+21107	Hopkins County, Kentucky	3323	4664	5288	3395	658	no	yes
+21109	Jackson County, Kentucky	642	1291	1461	870	377	no	yes
+21111	Jefferson County, Kentucky	58921	67526	114580	55822	2998	no	yes
+21113	Jessamine County, Kentucky	1236	2875	4787	4525	639	no	yes
+21115	Johnson County, Kentucky	1429	2615	2237	2076	435	no	yes
+21117	Kenton County, Kentucky	11135	14460	20107	13991	1285	no	yes
+21119	Knott County, Kentucky	749	2108	1404	1192	376	no	yes
+21121	Knox County, Kentucky	1796	3378	3445	2061	522	no	yes
+21123	Larue County, Kentucky	812	1224	1394	1399	348	no	no
+21125	Laurel County, Kentucky	1948	4377	5602	5810	803	no	no
+21127	Lawrence County, Kentucky	845	1598	1967	1487	384	no	yes
+21129	Lee County, Kentucky	457	799	806	390	211	no	yes
+21131	Leslie County, Kentucky	569	1827	1463	814	398	no	yes
+21133	Letcher County, Kentucky	1632	3574	2431	1942	491	no	yes
+21135	Lewis County, Kentucky	769	1659	1401	1064	277	no	yes
+21137	Lincoln County, Kentucky	1157	2062	2496	2300	467	no	yes
+21139	Livingston County, Kentucky	688	920	898	621	227	no	yes
+21141	Logan County, Kentucky	1621	2515	3146	2054	561	no	yes
+21143	Lyon County, Kentucky	486	470	1178	638	276	yes	yes
+21145	McCracken County, Kentucky	5520	5773	9130	4707	773	no	yes
+21147	McCreary County, Kentucky	776	1795	2067	1436	471	no	yes
+21149	McLean County, Kentucky	730	1048	917	999	240	no	no
+21151	Madison County, Kentucky	3320	4515	10475	6787	869	no	yes
+21153	Magoffin County, Kentucky	615	1569	1468	1029	341	no	yes
+21155	Marion County, Kentucky	1012	2069	2417	1478	376	no	yes
+21157	Marshall County, Kentucky	1626	2498	3412	2490	562	no	yes
+21159	Martin County, Kentucky	518	1761	1086	662	281	no	yes
+21161	Mason County, Kentucky	1353	1811	2437	1177	409	no	yes
+21163	Meade County, Kentucky	894	2900	2526	2738	484	no	no
+21165	Menifee County, Kentucky	266	582	673	437	210	no	yes
+21167	Mercer County, Kentucky	1298	1965	2951	1907	498	no	yes
+21169	Metcalfe County, Kentucky	502	961	1135	878	251	no	yes
+21171	Monroe County, Kentucky	838	1191	1247	984	282	no	yes
+21173	Montgomery County, Kentucky	1184	2173	2923	2185	469	no	yes
+21175	Morgan County, Kentucky	578	1266	1209	1156	272	no	yes
+21177	Muhlenberg County, Kentucky	1989	3367	3462	2217	513	no	yes
+21179	Nelson County, Kentucky	1452	3207	5169	4032	772	no	yes
+21181	Nicholas County, Kentucky	565	724	652	706	217	no	no
+21183	Ohio County, Kentucky	1361	2321	2469	2240	459	no	yes
+21185	Oldham County, Kentucky	999	3243	3650	7426	682	no	no
+21187	Owen County, Kentucky	717	934	1067	998	289	no	yes
+21189	Owsley County, Kentucky	295	644	648	244	213	no	yes
+21191	Pendleton County, Kentucky	716	1195	1482	1220	313	no	yes
+21193	Perry County, Kentucky	1587	4073	2792	2370	557	no	yes
+21195	Pike County, Kentucky	3799	9357	7819	3837	691	no	yes
+21197	Powell County, Kentucky	520	1334	1297	1110	375	no	yes
+21199	Pulaski County, Kentucky	2984	4632	7596	5256	830	no	yes
+21201	Robertson County, Kentucky	150	231	220	194	111	no	yes
+21203	Rockcastle County, Kentucky	810	1509	1971	1537	360	no	yes
+21205	Rowan County, Kentucky	1246	1618	3190	1520	515	no	yes
+21207	Russell County, Kentucky	924	1351	2360	1140	390	no	yes
+21209	Scott County, Kentucky	1278	2291	5500	4997	597	no	yes
+21211	Shelby County, Kentucky	1363	2432	4278	4570	699	no	no
+21213	Simpson County, Kentucky	1026	1502	2547	1616	457	no	yes
+21215	Spencer County, Kentucky	334	667	1178	2033	392	no	no
+21217	Taylor County, Kentucky	1345	1998	3392	1672	509	no	yes
+21219	Todd County, Kentucky	773	1196	1196	1198	299	no	no
+21221	Trigg County, Kentucky	601	898	1799	1024	361	no	yes
+21223	Trimble County, Kentucky	318	679	862	684	265	no	yes
+21225	Union County, Kentucky	1064	1685	1623	868	316	no	yes
+21227	Warren County, Kentucky	5379	6590	16688	12694	1376	no	yes
+21229	Washington County, Kentucky	578	1191	1547	987	321	no	yes
+21231	Wayne County, Kentucky	976	1787	2315	1434	430	no	yes
+21233	Webster County, Kentucky	1178	1469	1163	971	271	no	yes
+21235	Whitley County, Kentucky	2168	3488	3539	2886	598	no	yes
+21237	Wolfe County, Kentucky	413	711	703	336	226	no	yes
+21239	Woodford County, Kentucky	969	1948	2655	2184	427	no	yes
+22001	Acadia Parish, Louisiana	3204	6430	7182	4450	804	no	yes
+22003	Allen Parish, Louisiana	1658	2389	2527	1843	492	no	yes
+22005	Ascension Parish, Louisiana	2410	6263	10046	12943	1439	no	no
+22007	Assumption Parish, Louisiana	980	2781	2473	1777	516	no	yes
+22009	Avoyelles Parish, Louisiana	2623	4525	4601	2770	646	no	yes
+22011	Beauregard Parish, Louisiana	1706	3309	3703	3514	610	no	yes
+22013	Bienville Parish, Louisiana	1416	1710	2352	721	346	no	yes
+22015	Bossier Parish, Louisiana	4580	8996	16116	11431	1416	no	yes
+22017	Caddo Parish, Louisiana	22088	25538	34757	15436	1728	no	yes
+22019	Calcasieu Parish, Louisiana	10819	18425	22688	16465	1898	no	yes
+22021	Caldwell Parish, Louisiana	1004	1125	1124	848	313	no	yes
+22023	Cameron Parish, Louisiana	491	1079	323	521	203	no	no
+22025	Catahoula Parish, Louisiana	804	1360	892	810	285	no	yes
+22027	Claiborne Parish, Louisiana	1471	1678	2210	640	284	no	yes
+22029	Concordia Parish, Louisiana	1439	2577	1859	1461	368	no	yes
+22031	De Soto Parish, Louisiana	2106	2705	3289	2233	503	no	yes
+22033	East Baton Rouge Parish, Louisiana	26569	38290	59847	31847	2861	no	yes
+22035	East Carroll Parish, Louisiana	856	1329	791	585	265	no	yes
+22037	East Feliciana Parish, Louisiana	883	2018	1977	1263	412	no	yes
+22039	Evangeline Parish, Louisiana	2270	3602	4071	2923	591	no	yes
+22041	Franklin Parish, Louisiana	1726	2542	2176	1476	423	no	yes
+22043	Grant Parish, Louisiana	1192	1821	2105	1392	402	no	yes
+22045	Iberia Parish, Louisiana	3302	7433	7635	5873	843	no	yes
+22047	Iberville Parish, Louisiana	1862	3670	3484	2287	679	no	yes
+22049	Jackson Parish, Louisiana	1408	1752	1844	1064	338	no	yes
+22051	Jefferson Parish, Louisiana	30745	50293	61781	34154	2438	no	yes
+22053	Jefferson Davis Parish, Louisiana	1904	3683	3328	3013	638	no	yes
+22055	Lafayette Parish, Louisiana	10107	16006	30809	20141	1926	no	yes
+22057	Lafourche Parish, Louisiana	3597	9711	9983	8413	1092	no	yes
+22059	LaSalle Parish, Louisiana	1325	1774	1320	956	342	no	yes
+22061	Lincoln Parish, Louisiana	2836	3256	6476	2918	778	no	yes
+22063	Livingston Parish, Louisiana	2600	7152	12188	13440	1398	no	no
+22065	Madison Parish, Louisiana	1327	1746	1049	468	215	no	yes
+22067	Morehouse Parish, Louisiana	2615	3736	3361	1741	522	no	yes
+22069	Natchitoches Parish, Louisiana	3128	4029	5031	2191	471	no	yes
+22071	Orleans Parish, Louisiana	63965	52466	68576	20571	1874	yes	yes
+22073	Ouachita Parish, Louisiana	10321	14749	19408	12246	1299	no	yes
+22075	Plaquemines Parish, Louisiana	1132	3137	1896	2324	558	no	no
+22077	Pointe Coupee Parish, Louisiana	1457	2789	2678	1173	474	no	yes
+22079	Rapides Parish, Louisiana	9290	14180	15217	9509	1194	no	yes
+22081	Red River Parish, Louisiana	735	1113	886	726	272	no	yes
+22083	Richland Parish, Louisiana	1469	2432	1751	1513	404	no	yes
+22085	Sabine Parish, Louisiana	1977	2697	2634	1853	402	no	yes
+22087	St. Bernard Parish, Louisiana	2701	7554	4416	3869	609	no	yes
+22089	St. Charles Parish, Louisiana	1689	4544	3914	4423	828	no	no
+22091	St. Helena Parish, Louisiana	650	1163	1730	844	458	no	yes
+22093	St. James Parish, Louisiana	840	2792	2071	1754	414	no	yes
+22095	St. John the Baptist Parish, Louisiana	1264	4058	3963	3433	711	no	yes
+22097	St. Landry Parish, Louisiana	5090	9644	10477	6479	1029	no	yes
+22099	St. Martin Parish, Louisiana	1893	4865	5766	4349	789	no	yes
+22101	St. Mary Parish, Louisiana	3556	7609	5474	3684	665	no	yes
+22103	St. Tammany Parish, Louisiana	5575	13189	26791	24113	1943	no	yes
+22105	Tangipahoa Parish, Louisiana	5299	8783	15410	11060	1683	no	yes
+22107	Tensas Parish, Louisiana	767	904	712	161	160	no	yes
+22109	Terrebonne Parish, Louisiana	4594	11449	10731	9805	1400	no	yes
+22111	Union Parish, Louisiana	1466	2256	2869	1352	471	no	yes
+22113	Vermilion Parish, Louisiana	2989	5318	5481	4951	819	no	yes
+22115	Vernon Parish, Louisiana	2474	5297	4973	3980	527	no	yes
+22117	Washington Parish, Louisiana	3413	4734	5955	3322	787	no	yes
+22119	Webster Parish, Louisiana	3517	4304	4604	2867	543	no	yes
+22121	West Baton Rouge Parish, Louisiana	970	2325	3327	2051	603	no	yes
+22123	West Carroll Parish, Louisiana	950	1405	1282	742	291	no	yes
+22125	West Feliciana Parish, Louisiana	428	869	1035	892	341	no	yes
+22127	Winn Parish, Louisiana	1320	1774	1578	697	312	no	yes
+23001	Androscoggin County, Maine	7986	10050	14832	8625	1095	no	yes
+23003	Aroostook County, Maine	4925	10264	9906	4626	713	no	yes
+23005	Cumberland County, Maine	18612	21091	41144	22009	1696	no	yes
+23007	Franklin County, Maine	2049	2897	4573	1916	565	no	yes
+23009	Hancock County, Maine	3420	3951	8198	3045	693	no	yes
+23011	Kennebec County, Maine	8702	11248	17132	8959	1136	no	yes
+23013	Knox County, Maine	2817	3031	6101	2572	593	no	yes
+23015	Lincoln County, Maine	1986	2546	5252	2064	682	no	yes
+23017	Oxford County, Maine	3647	5108	7373	3965	719	no	yes
+23019	Penobscot County, Maine	9108	13977	19813	11519	1206	no	yes
+23021	Piscataquis County, Maine	1245	1845	2255	1231	332	no	yes
+23023	Sagadahoc County, Maine	1966	3035	4351	2480	534	no	yes
+23025	Somerset County, Maine	2889	4875	7389	3928	679	no	yes
+23027	Waldo County, Maine	1836	3040	4829	2439	488	no	yes
+23029	Washington County, Maine	2459	3659	4659	2006	344	no	yes
+23031	York County, Maine	10646	14499	25811	15697	1562	no	yes
+24001	Allegany County, Maryland	7153	7684	9722	4536	765	no	yes
+24003	Anne Arundel County, Maryland	19380	41259	57192	54171	2814	no	yes
+24005	Baltimore County, Maryland	47309	64534	101190	69382	2944	no	yes
+24009	Calvert County, Maryland	1560	4206	6378	9643	919	no	no
+24011	Caroline County, Maryland	1621	2347	3600	2558	415	no	yes
+24013	Carroll County, Maryland	4245	11022	14222	17208	1229	no	no
+24015	Cecil County, Maryland	3135	6904	9985	9599	1083	no	yes
+24017	Charles County, Maryland	2566	9441	14911	17402	1356	no	no
+24019	Dorchester County, Maryland	2650	2805	4475	2143	595	no	yes
+24021	Frederick County, Maryland	6075	13070	23659	28968	1588	no	no
+24023	Garrett County, Maryland	1529	2942	4015	2184	441	no	yes
+24025	Harford County, Maryland	6624	17279	24640	23410	1534	no	yes
+24027	Howard County, Maryland	6739	13915	26158	34498	1687	no	no
+24029	Kent County, Maryland	1455	1536	2754	1048	386	no	yes
+24031	Montgomery County, Maryland	43574	61675	101429	103582	3337	no	no
+24033	Prince George's County, Maryland	45104	71795	103564	90442	3534	no	yes
+24035	Queen Anne's County, Maryland	1503	2716	4625	4308	634	no	yes
+24037	St. Mary's County, Maryland	3192	6944	9823	10657	1162	no	no
+24039	Somerset County, Maryland	1546	1858	2931	1077	442	no	yes
+24041	Talbot County, Maryland	2371	2280	5384	2262	476	yes	yes
+24043	Washington County, Maryland	8429	10838	16841	12378	1241	no	yes
+24045	Wicomico County, Maryland	4802	6238	10621	9005	1131	no	yes
+24047	Worcester County, Maryland	2802	2895	7085	3529	746	no	yes
+24510	Baltimore city, Maryland	78843	76851	111920	34997	2719	yes	yes
+25001	Barnstable County, Massachusetts	14446	12516	34083	14143	1717	yes	yes
+25003	Berkshire County, Massachusetts	12533	14180	20257	7401	1119	no	yes
+25005	Bristol County, Massachusetts	36731	49330	67020	50974	2519	no	yes
+25007	Dukes County, Massachusetts	1262	700	2198	1494	670	yes	yes
+25009	Essex County, Massachusetts	55121	66069	86115	74074	2847	no	yes
+25011	Franklin County, Massachusetts	5706	6207	10352	5044	687	no	yes
+25013	Hampden County, Massachusetts	37114	45114	57784	37315	2266	no	yes
+25015	Hampshire County, Massachusetts	9922	11853	19059	9656	1233	no	yes
+25017	Middlesex County, Massachusetts	110766	142424	168028	144597	3992	no	yes
+25019	Nantucket County, Massachusetts	672	389	1113	1755	579	yes	no
+25021	Norfolk County, Massachusetts	45377	65055	76412	67843	2644	no	yes
+25023	Plymouth County, Massachusetts	25220	47558	49341	50799	2269	no	no
+25025	Suffolk County, Massachusetts	89894	52934	119464	54652	3240	yes	yes
+25027	Worcester County, Massachusetts	50913	66525	89515	75641	3089	no	yes
+26001	Alcona County, Michigan	759	864	1827	604	151	no	yes
+26003	Alger County, Michigan	711	961	975	464	156	no	yes
+26005	Allegan County, Michigan	4625	9305	9836	11370	972	no	no
+26007	Alpena County, Michigan	2237	3551	4545	1736	435	no	yes
+26009	Antrim County, Michigan	1055	1689	3092	1702	338	no	yes
+26011	Arenac County, Michigan	938	1575	2020	1041	183	no	yes
+26013	Baraga County, Michigan	695	882	1050	456	154	no	yes
+26015	Barry County, Michigan	2508	5236	6595	5568	669	no	yes
+26017	Bay County, Michigan	8721	13618	15433	7558	1010	no	yes
+26019	Benzie County, Michigan	753	1143	1988	1061	226	no	yes
+26021	Berrien County, Michigan	12836	18090	20035	11588	1067	no	yes
+26023	Branch County, Michigan	2799	4175	4763	3383	495	no	yes
+26025	Calhoun County, Michigan	11606	14258	17366	10084	1113	no	yes
+26027	Cass County, Michigan	3159	5433	5693	4549	591	no	yes
+26029	Charlevoix County, Michigan	1457	2119	3361	1809	325	no	yes
+26031	Cheboygan County, Michigan	1385	2202	3552	1550	335	no	yes
+26033	Chippewa County, Michigan	2196	2821	4683	2413	413	no	yes
+26035	Clare County, Michigan	1700	2362	4043	2106	408	no	yes
+26037	Clinton County, Michigan	2617	6982	8114	7023	721	no	yes
+26039	Crawford County, Michigan	656	986	1982	789	282	no	yes
+26041	Delta County, Michigan	2869	4323	5181	2500	473	no	yes
+26043	Dickinson County, Michigan	2253	2477	3713	1674	451	no	yes
+26045	Eaton County, Michigan	5482	10191	13487	8010	922	no	yes
+26047	Emmet County, Michigan	1840	2396	4224	2700	447	no	yes
+26049	Genesee County, Michigan	31487	50532	51411	30798	2031	no	yes
+26051	Gladwin County, Michigan	1358	2063	3453	1828	302	no	yes
+26053	Gogebic County, Michigan	2075	1757	2692	723	305	yes	yes
+26055	Grand Traverse County, Michigan	3930	5581	11721	7118	898	no	yes
+26057	Gratiot County, Michigan	2544	4493	3948	3051	431	no	yes
+26059	Hillsdale County, Michigan	2748	4551	4783	3561	434	no	yes
+26061	Houghton County, Michigan	3321	3360	4516	2791	457	no	yes
+26063	Huron County, Michigan	2724	3785	4965	1999	274	no	yes
+26065	Ingham County, Michigan	22319	25838	42406	19891	1738	no	yes
+26067	Ionia County, Michigan	2981	5717	6091	5431	585	no	yes
+26069	Iosco County, Michigan	2076	2750	4514	1391	359	no	yes
+26071	Iron County, Michigan	1391	1139	2080	724	211	yes	yes
+26073	Isabella County, Michigan	2938	5517	7937	4158	605	no	yes
+26075	Jackson County, Michigan	10324	15780	21046	10896	1134	no	yes
+26077	Kalamazoo County, Michigan	17218	20658	33574	20411	1525	no	yes
+26079	Kalkaska County, Michigan	676	1202	2216	1430	283	no	yes
+26081	Kent County, Michigan	34004	46951	69386	60986	2741	no	yes
+26083	Keweenaw County, Michigan	228	142	345	62	65	yes	yes
+26085	Lake County, Michigan	768	673	1874	689	232	yes	yes
+26087	Lapeer County, Michigan	2859	8913	8635	7451	778	no	yes
+26089	Leelanau County, Michigan	939	1410	2273	1567	304	no	yes
+26091	Lenawee County, Michigan	5528	10051	10609	8003	780	no	yes
+26093	Livingston County, Michigan	4206	12647	17301	16912	1186	no	yes
+26095	Luce County, Michigan	445	667	752	404	168	no	yes
+26097	Mackinac County, Michigan	788	1004	1702	656	209	no	yes
+26099	Macomb County, Michigan	39494	82235	109873	74912	3127	no	yes
+26101	Manistee County, Michigan	2056	2358	3174	1581	317	no	yes
+26103	Marquette County, Michigan	4853	7594	8843	4401	649	no	yes
+26105	Mason County, Michigan	2140	2624	3994	2300	413	no	yes
+26107	Mecosta County, Michigan	2085	3493	4619	3076	433	no	yes
+26109	Menominee County, Michigan	2013	2782	3735	1397	293	no	yes
+26111	Midland County, Michigan	4182	8564	10259	7249	784	no	yes
+26113	Missaukee County, Michigan	582	1143	1543	1341	224	no	yes
+26115	Monroe County, Michigan	6794	16392	17400	13038	1043	no	yes
+26117	Montcalm County, Michigan	3203	5200	6253	4759	664	no	yes
+26119	Montmorency County, Michigan	552	716	1785	627	207	no	yes
+26121	Muskegon County, Michigan	11275	17052	17484	14242	1238	no	yes
+26123	Newaygo County, Michigan	2365	3858	4857	4083	482	no	yes
+26125	Oakland County, Michigan	71427	110386	167224	101272	3604	no	yes
+26127	Oceana County, Michigan	1390	2490	2732	2372	283	no	yes
+26129	Ogemaw County, Michigan	1193	1668	2841	1284	291	no	yes
+26131	Ontonagon County, Michigan	777	1018	1150	348	127	no	yes
+26133	Osceola County, Michigan	1293	2110	2512	2012	250	no	yes
+26135	Oscoda County, Michigan	508	665	1266	522	179	no	yes
+26137	Otsego County, Michigan	842	1679	2954	1867	423	no	yes
+26139	Ottawa County, Michigan	7645	18784	24739	30209	1646	no	no
+26141	Presque Isle County, Michigan	1002	1508	2144	860	207	no	yes
+26143	Roscommon County, Michigan	1379	1350	4063	1422	380	yes	yes
+26145	Saginaw County, Michigan	14899	26242	25302	15208	1354	no	yes
+26147	St. Clair County, Michigan	9259	15973	19112	13757	1043	no	yes
+26149	St. Joseph County, Michigan	3951	6079	6627	5366	630	no	yes
+26151	Sanilac County, Michigan	2594	4500	5432	3262	366	no	yes
+26153	Schoolcraft County, Michigan	621	886	1183	405	188	no	yes
+26155	Shiawassee County, Michigan	4032	8544	8047	5304	607	no	yes
+26157	Tuscola County, Michigan	3068	6779	6631	4000	487	no	yes
+26159	Van Buren County, Michigan	4541	7273	8294	6732	773	no	yes
+26161	Washtenaw County, Michigan	22440	24151	46605	27772	1929	no	yes
+26163	Wayne County, Michigan	200831	245462	246089	145786	4441	no	yes
+26165	Wexford County, Michigan	1883	2625	3864	2894	420	no	yes
+27001	Aitkin County, Minnesota	1098	1283	2429	864	176	no	yes
+27003	Anoka County, Minnesota	8061	25719	31363	35428	1610	no	no
+27005	Becker County, Minnesota	2167	3208	4644	3065	405	no	yes
+27007	Beltrami County, Minnesota	2047	3178	5368	3819	519	no	yes
+27009	Benton County, Minnesota	1680	2856	4867	3735	546	no	yes
+27011	Big Stone County, Minnesota	781	750	689	350	97	yes	yes
+27013	Blue Earth County, Minnesota	4153	4898	7752	5536	795	no	yes
+27015	Brown County, Minnesota	2422	2972	3829	1951	361	no	yes
+27017	Carlton County, Minnesota	2055	3340	3783	2769	438	no	yes
+27019	Carver County, Minnesota	2056	4395	8617	11415	787	no	no
+27021	Cass County, Minnesota	1539	2051	3657	2175	254	no	yes
+27023	Chippewa County, Minnesota	1357	1491	1713	1023	230	no	yes
+27025	Chisago County, Minnesota	1400	3065	4833	5225	544	no	no
+27027	Clay County, Minnesota	3402	4929	7878	5798	739	no	yes
+27029	Clearwater County, Minnesota	654	959	1005	714	119	no	yes
+27031	Cook County, Minnesota	402	391	1015	293	179	yes	yes
+27033	Cottonwood County, Minnesota	1301	1520	1273	954	203	no	yes
+27035	Crow Wing County, Minnesota	3444	4202	8678	4988	527	no	yes
+27037	Dakota County, Minnesota	11441	24069	45090	41328	2093	no	yes
+27039	Dodge County, Minnesota	870	1704	1924	2092	297	no	no
+27041	Douglas County, Minnesota	2156	2871	5372	3231	419	no	yes
+27043	Faribault County, Minnesota	1854	1937	1927	1049	180	no	yes
+27045	Fillmore County, Minnesota	1753	2250	2418	1760	222	no	yes
+27047	Freeborn County, Minnesota	2937	3763	4063	2430	367	no	yes
+27049	Goodhue County, Minnesota	2978	4077	6115	3831	550	no	yes
+27051	Grant County, Minnesota	592	695	725	482	89	no	yes
+27053	Hennepin County, Minnesota	102136	86835	186397	102410	3846	yes	yes
+27055	Houston County, Minnesota	1321	1997	2420	1413	315	no	yes
+27057	Hubbard County, Minnesota	1010	1459	2603	1496	230	no	yes
+27059	Isanti County, Minnesota	1340	2867	4198	3483	477	no	yes
+27061	Itasca County, Minnesota	2953	4745	5296	2995	468	no	yes
+27063	Jackson County, Minnesota	1103	1429	1573	814	208	no	yes
+27065	Kanabec County, Minnesota	863	1291	1757	1361	214	no	yes
+27067	Kandiyohi County, Minnesota	2653	3816	4858	3848	555	no	yes
+27069	Kittson County, Minnesota	618	646	523	335	127	no	yes
+27071	Koochiching County, Minnesota	1297	1953	2127	887	283	no	yes
+27073	Lac qui Parle County, Minnesota	911	1069	875	499	95	no	yes
+27075	Lake County, Minnesota	907	1400	1459	811	219	no	yes
+27077	Lake of the Woods County, Minnesota	317	371	607	223	127	no	yes
+27079	Le Sueur County, Minnesota	1681	2572	2873	2775	346	no	yes
+27081	Lincoln County, Minnesota	715	842	789	448	91	no	yes
+27083	Lyon County, Minnesota	2069	2520	3196	2043	351	no	yes
+27085	McLeod County, Minnesota	2168	3306	4617	3024	482	no	yes
+27087	Mahnomen County, Minnesota	391	620	535	460	72	no	yes
+27089	Marshall County, Minnesota	960	1463	1237	667	120	no	yes
+27091	Martin County, Minnesota	2256	2408	3017	1323	342	no	yes
+27093	Meeker County, Minnesota	1534	2191	2717	1850	243	no	yes
+27095	Mille Lacs County, Minnesota	1403	1936	2962	2296	358	no	yes
+27097	Morrison County, Minnesota	1973	3284	4077	2975	314	no	yes
+27099	Mower County, Minnesota	3483	3998	4241	4012	515	no	yes
+27101	Murray County, Minnesota	847	1219	1098	596	119	no	yes
+27103	Nicollet County, Minnesota	1821	2749	4180	2638	411	no	yes
+27105	Nobles County, Minnesota	1707	2242	2153	1911	359	no	yes
+27107	Norman County, Minnesota	892	923	834	462	99	no	yes
+27109	Olmsted County, Minnesota	7360	9835	19709	14247	1255	no	yes
+27111	Otter Tail County, Minnesota	4084	5170	7554	4509	476	no	yes
+27113	Pennington County, Minnesota	1232	1586	2196	1247	259	no	yes
+27115	Pine County, Minnesota	1506	2090	3651	2184	301	no	yes
+27117	Pipestone County, Minnesota	1122	1155	1345	794	185	no	yes
+27119	Polk County, Minnesota	2882	3597	3971	2425	388	no	yes
+27121	Pope County, Minnesota	977	1165	1425	951	180	no	yes
+27123	Ramsey County, Minnesota	46300	43861	77366	43551	2229	yes	yes
+27125	Red Lake County, Minnesota	400	606	514	336	79	no	yes
+27127	Redwood County, Minnesota	1646	1954	1986	1208	202	no	yes
+27129	Renville County, Minnesota	1688	2117	1897	1138	168	no	yes
+27131	Rice County, Minnesota	3176	4649	6811	5184	598	no	yes
+27133	Rock County, Minnesota	862	1123	1276	810	193	no	yes
+27135	Roseau County, Minnesota	915	1388	1827	1291	204	no	yes
+27137	St. Louis County, Minnesota	20163	22606	29986	13566	1193	no	yes
+27139	Scott County, Minnesota	1968	5554	10573	16547	1212	no	no
+27141	Sherburne County, Minnesota	1207	3697	7297	10499	873	no	no
+27143	Sibley County, Minnesota	1074	1687	1774	1306	189	no	yes
+27145	Stearns County, Minnesota	6095	11917	17672	13983	1087	no	yes
+27147	Steele County, Minnesota	2220	3239	4572	3624	524	no	yes
+27149	Stevens County, Minnesota	935	1130	1096	962	204	no	yes
+27151	Swift County, Minnesota	1164	1330	1338	836	191	no	yes
+27153	Todd County, Minnesota	1822	2741	2866	2217	286	no	yes
+27155	Traverse County, Minnesota	480	529	518	185	87	no	yes
+27157	Wabasha County, Minnesota	1478	2076	2549	1906	288	no	yes
+27159	Wadena County, Minnesota	1021	1541	1970	1149	240	no	yes
+27161	Waseca County, Minnesota	1440	1990	1992	1479	308	no	yes
+27163	Washington County, Minnesota	5015	14712	24248	26855	1506	no	no
+27165	Watonwan County, Minnesota	1098	1190	1251	1031	244	no	yes
+27167	Wilkin County, Minnesota	669	951	859	581	159	no	yes
+27169	Winona County, Minnesota	3740	4461	6918	3513	608	no	yes
+27171	Wright County, Minnesota	2971	7321	12102	15860	1243	no	no
+27173	Yellow Medicine County, Minnesota	1152	1392	1120	778	155	no	yes
+28001	Adams County, Mississippi	2769	4122	3958	1775	528	no	yes
+28003	Alcorn County, Mississippi	2481	3388	4760	2791	624	no	yes
+28005	Amite County, Mississippi	899	1450	2188	964	407	no	yes
+28007	Attala County, Mississippi	1461	2013	2230	1143	371	no	yes
+28009	Benton County, Mississippi	445	865	974	586	236	no	yes
+28011	Bolivar County, Mississippi	3045	5047	4293	2191	546	no	yes
+28013	Calhoun County, Mississippi	1103	1627	1899	968	282	no	yes
+28015	Carroll County, Mississippi	596	1059	1591	699	351	no	yes
+28017	Chickasaw County, Mississippi	1156	2006	2083	1346	352	no	yes
+28019	Choctaw County, Mississippi	574	969	1108	688	233	no	yes
+28021	Claiborne County, Mississippi	906	1091	1116	530	279	no	yes
+28023	Clarke County, Mississippi	1161	1849	1613	966	322	no	yes
+28025	Clay County, Mississippi	1380	2300	2286	1559	481	no	yes
+28027	Coahoma County, Mississippi	2989	4008	3009	1908	438	no	yes
+28029	Copiah County, Mississippi	1903	2785	2944	2157	526	no	yes
+28031	Covington County, Mississippi	983	1814	1820	1901	533	no	no
+28033	DeSoto County, Mississippi	1846	6872	16600	18781	1659	no	no
+28035	Forrest County, Mississippi	5742	6059	8650	6752	960	no	yes
+28037	Franklin County, Mississippi	694	839	863	609	269	no	yes
+28039	George County, Mississippi	749	1850	2192	2230	545	no	no
+28041	Greene County, Mississippi	479	1175	958	845	335	no	yes
+28043	Grenada County, Mississippi	1529	2258	2459	1676	527	no	yes
+28045	Hancock County, Mississippi	1621	2630	5844	3550	812	no	yes
+28047	Harrison County, Mississippi	11159	16013	25085	16414	1422	no	yes
+28049	Hinds County, Mississippi	19552	25512	33166	15867	1856	no	yes
+28051	Holmes County, Mississippi	1682	2458	2034	1212	391	no	yes
+28053	Humphreys County, Mississippi	997	1572	981	521	201	no	yes
+28055	Issaquena County, Mississippi	163	285	199	22	51	no	yes
+28057	Itawamba County, Mississippi	1147	2140	2708	1920	561	no	yes
+28059	Jackson County, Mississippi	5947	13887	16644	12870	1339	no	yes
+28061	Jasper County, Mississippi	1044	1907	2246	1051	421	no	yes
+28063	Jefferson County, Mississippi	621	1051	733	599	268	no	yes
+28065	Jefferson Davis County, Mississippi	905	1545	1386	763	315	no	yes
+28067	Jones County, Mississippi	4524	6268	7175	5326	976	no	yes
+28069	Kemper County, Mississippi	668	1110	853	553	303	no	yes
+28071	Lafayette County, Mississippi	2157	2570	5845	3604	785	no	yes
+28073	Lamar County, Mississippi	1269	2741	6237	6234	934	no	yes
+28075	Lauderdale County, Mississippi	6278	7574	9583	5609	895	no	yes
+28077	Lawrence County, Mississippi	803	1391	1300	909	337	no	yes
+28079	Leake County, Mississippi	1281	1974	2172	1535	441	no	yes
+28081	Lee County, Mississippi	3806	5985	9344	7302	1047	no	yes
+28083	Leflore County, Mississippi	3235	4311	3633	1956	524	no	yes
+28085	Lincoln County, Mississippi	2056	3339	3894	3049	685	no	yes
+28087	Lowndes County, Mississippi	3592	5973	7637	4183	726	no	yes
+28089	Madison County, Mississippi	2382	4579	12923	10039	1323	no	yes
+28091	Marion County, Mississippi	1659	2745	2540	1486	525	no	yes
+28093	Marshall County, Mississippi	1369	3393	3645	2643	594	no	yes
+28095	Monroe County, Mississippi	2395	3904	3817	2503	530	no	yes
+28097	Montgomery County, Mississippi	994	1411	1479	567	309	no	yes
+28099	Neshoba County, Mississippi	1525	2549	2526	2748	543	no	no
+28101	Newton County, Mississippi	1499	2060	2448	1742	450	no	yes
+28103	Noxubee County, Mississippi	835	1477	1125	846	326	no	yes
+28105	Oktibbeha County, Mississippi	2282	3196	6855	2988	942	no	yes
+28107	Panola County, Mississippi	1784	3046	3918	2455	669	no	yes
+28109	Pearl River County, Mississippi	1903	3891	6210	5006	816	no	yes
+28111	Perry County, Mississippi	557	1166	1565	628	312	no	yes
+28113	Pike County, Mississippi	2803	3804	5462	2311	687	no	yes
+28115	Pontotoc County, Mississippi	1455	2188	3362	3036	663	no	yes
+28117	Prentiss County, Mississippi	1558	2425	2698	1883	447	no	yes
+28119	Quitman County, Mississippi	854	1387	1026	544	204	no	yes
+28121	Rankin County, Mississippi	3090	7959	16290	13131	1517	no	yes
+28123	Scott County, Mississippi	1420	2762	2363	2484	518	no	no
+28125	Sharkey County, Mississippi	447	923	481	322	139	no	yes
+28127	Simpson County, Mississippi	1407	2589	2383	2223	506	no	yes
+28129	Smith County, Mississippi	843	1668	1721	1005	384	no	yes
+28131	Stone County, Mississippi	554	1006	1548	1585	384	no	no
+28133	Sunflower County, Mississippi	2027	3669	2475	1653	406	no	yes
+28135	Tallahatchie County, Mississippi	1163	1908	1506	948	332	no	yes
+28137	Tate County, Mississippi	1037	2203	2703	2626	654	no	yes
+28139	Tippah County, Mississippi	1207	1959	1949	1780	478	no	yes
+28141	Tishomingo County, Mississippi	1223	1836	3038	1594	424	no	yes
+28143	Tunica County, Mississippi	679	1078	1465	865	404	no	yes
+28145	Union County, Mississippi	1478	2213	2616	2273	558	no	yes
+28147	Walthall County, Mississippi	819	1497	1605	1143	450	no	yes
+28149	Warren County, Mississippi	3830	5699	5368	2928	716	no	yes
+28151	Washington County, Mississippi	5071	8088	6571	2924	636	no	yes
+28153	Wayne County, Mississippi	1133	2176	2492	1452	458	no	yes
+28155	Webster County, Mississippi	718	1042	1107	987	271	no	yes
+28157	Wilkinson County, Mississippi	707	1121	1407	390	314	no	yes
+28159	Winston County, Mississippi	1329	2045	2324	1206	392	no	yes
+28161	Yalobusha County, Mississippi	1061	1345	1682	811	326	no	yes
+28163	Yazoo County, Mississippi	1950	2958	3138	1939	526	no	yes
+29001	Adair County, Missouri	2500	1937	3219	1592	475	yes	yes
+29003	Andrew County, Missouri	902	1513	1761	1536	329	no	yes
+29005	Atchison County, Missouri	851	751	711	319	119	yes	yes
+29007	Audrain County, Missouri	2282	2499	2889	1625	390	no	yes
+29009	Barry County, Missouri	2029	2226	3444	2860	501	no	yes
+29011	Barton County, Missouri	1115	1029	1076	846	260	yes	yes
+29013	Bates County, Missouri	1489	1491	1597	1401	284	no	yes
+29015	Benton County, Missouri	1122	1043	2614	1153	384	yes	yes
+29017	Bollinger County, Missouri	728	1010	952	743	241	no	yes
+29019	Boone County, Missouri	9015	8063	24681	14521	1429	yes	yes
+29021	Buchanan County, Missouri	8513	8381	11199	6343	865	yes	yes
+29023	Butler County, Missouri	3352	3573	5694	3338	609	no	yes
+29025	Caldwell County, Missouri	806	841	1148	683	166	no	yes
+29027	Callaway County, Missouri	2171	3092	4270	3722	636	no	yes
+29029	Camden County, Missouri	1596	1629	4903	2390	574	no	yes
+29031	Cape Girardeau County, Missouri	4711	5392	10253	6012	914	no	yes
+29033	Carroll County, Missouri	1269	1122	1005	711	196	yes	yes
+29035	Carter County, Missouri	437	548	717	368	182	no	yes
+29037	Cass County, Missouri	2911	5902	10581	10044	1063	no	yes
+29039	Cedar County, Missouri	1180	954	1932	1149	387	yes	yes
+29041	Chariton County, Missouri	1016	933	720	561	144	yes	yes
+29043	Christian County, Missouri	1344	2399	7699	9229	890	no	no
+29045	Clark County, Missouri	751	879	758	477	176	no	yes
+29047	Clay County, Missouri	9917	13749	29085	24031	1619	no	yes
+29049	Clinton County, Missouri	1143	1732	2138	1805	382	no	yes
+29051	Cole County, Missouri	4925	5349	10526	5355	774	no	yes
+29053	Cooper County, Missouri	1292	1385	1756	1093	232	no	yes
+29055	Crawford County, Missouri	1359	1861	2571	1899	461	no	yes
+29057	Dade County, Missouri	728	634	941	568	178	yes	yes
+29059	Dallas County, Missouri	915	1150	1650	1559	406	no	yes
+29061	Daviess County, Missouri	843	824	766	736	140	yes	yes
+29063	DeKalb County, Missouri	719	810	1120	673	824	no	yes
+29065	Dent County, Missouri	1149	1397	1877	1173	324	no	yes
+29067	Douglas County, Missouri	824	1145	1135	1067	296	no	yes
+29069	Dunklin County, Missouri	3188	3464	3484	2445	415	no	yes
+29071	Franklin County, Missouri	4361	8092	11444	9269	970	no	yes
+29073	Gasconade County, Missouri	1196	1221	1604	1171	242	no	yes
+29075	Gentry County, Missouri	858	653	811	524	130	yes	yes
+29077	Greene County, Missouri	16891	16513	43449	20688	1829	yes	yes
+29079	Grundy County, Missouri	1399	1046	1527	678	231	yes	yes
+29081	Harrison County, Missouri	1171	839	950	548	185	yes	yes
+29083	Henry County, Missouri	2118	1763	3014	1703	426	yes	yes
+29085	Hickory County, Missouri	568	497	1334	440	230	yes	yes
+29087	Holt County, Missouri	786	603	519	351	92	yes	yes
+29089	Howard County, Missouri	944	881	945	804	166	yes	yes
+29091	Howell County, Missouri	2314	2801	4738	3347	645	no	yes
+29093	Iron County, Missouri	771	1158	1138	771	194	no	yes
+29095	Jackson County, Missouri	67913	58908	110395	56995	2975	yes	yes
+29097	Jasper County, Missouri	8739	8025	14271	10777	1189	yes	yes
+29099	Jefferson County, Missouri	6346	17438	20473	20945	1678	no	no
+29101	Johnson County, Missouri	2548	3479	6249	4374	745	no	yes
+29103	Knox County, Missouri	544	525	461	315	117	yes	yes
+29105	Laclede County, Missouri	1953	2383	4226	3199	705	no	yes
+29107	Lafayette County, Missouri	2555	2965	3272	2951	551	no	yes
+29109	Lawrence County, Missouri	2402	2794	3920	3447	600	no	yes
+29111	Lewis County, Missouri	982	1057	1116	446	177	no	yes
+29113	Lincoln County, Missouri	1471	2399	5100	6109	862	no	no
+29115	Linn County, Missouri	1782	1279	1589	930	257	yes	yes
+29117	Livingston County, Missouri	1571	1455	1777	1135	270	yes	yes
+29119	McDonald County, Missouri	1178	1479	2027	2312	434	no	no
+29121	Macon County, Missouri	1557	1464	1887	1091	269	yes	yes
+29123	Madison County, Missouri	953	998	1339	926	275	no	yes
+29125	Maries County, Missouri	596	759	1180	650	274	no	yes
+29127	Marion County, Missouri	2724	2691	3585	2403	462	yes	yes
+29129	Mercer County, Missouri	496	374	357	172	87	yes	yes
+29131	Miller County, Missouri	1537	1872	3186	1804	460	no	yes
+29133	Mississippi County, Missouri	1230	1565	1502	785	303	no	yes
+29135	Moniteau County, Missouri	985	1155	1675	1296	273	no	yes
+29137	Monroe County, Missouri	883	953	1196	569	198	no	yes
+29139	Montgomery County, Missouri	1010	1142	1225	1099	221	no	yes
+29141	Morgan County, Missouri	1145	1165	2724	1702	418	no	yes
+29143	New Madrid County, Missouri	1706	2421	2063	1430	317	no	yes
+29145	Newton County, Missouri	3083	4095	5260	5192	671	no	yes
+29147	Nodaway County, Missouri	1915	1899	2738	1375	347	yes	yes
+29149	Oregon County, Missouri	899	951	994	713	234	no	yes
+29151	Osage County, Missouri	812	1310	1502	1151	265	no	yes
+29153	Ozark County, Missouri	576	727	1009	697	221	no	yes
+29155	Pemiscot County, Missouri	2290	2469	2096	1344	358	no	yes
+29157	Perry County, Missouri	1233	1743	2171	1443	294	no	yes
+29159	Pettis County, Missouri	3363	3468	4961	3770	533	no	yes
+29161	Phelps County, Missouri	2500	3040	4958	2987	531	no	yes
+29163	Pike County, Missouri	1495	1787	1795	1157	331	no	yes
+29165	Platte County, Missouri	3077	5090	11442	10250	1063	no	yes
+29167	Polk County, Missouri	1552	1698	3319	2862	547	no	yes
+29169	Pulaski County, Missouri	1812	3424	4702	3882	827	no	yes
+29171	Putnam County, Missouri	665	566	689	285	161	yes	yes
+29173	Ralls County, Missouri	548	917	935	735	242	no	yes
+29175	Randolph County, Missouri	2327	2337	2778	1851	442	no	yes
+29177	Ray County, Missouri	1400	2356	2386	2041	355	no	yes
+29179	Reynolds County, Missouri	545	728	720	380	161	no	yes
+29181	Ripley County, Missouri	939	1150	1183	905	255	no	yes
+29183	St. Charles County, Missouri	6714	17632	39617	38576	1880	no	yes
+29185	St. Clair County, Missouri	871	768	1292	807	252	yes	yes
+29186	Ste. Genevieve County, Missouri	867	1776	1873	1508	397	no	yes
+29187	St. Francois County, Missouri	3240	4259	6873	5391	720	no	yes
+29189	St. Louis County, Missouri	69945	102029	135312	78115	3488	no	yes
+29195	Saline County, Missouri	2490	2277	2572	1530	329	yes	yes
+29197	Schuyler County, Missouri	513	472	416	246	94	yes	yes
+29199	Scotland County, Missouri	542	522	420	382	122	yes	yes
+29201	Scott County, Missouri	2926	4148	4706	3131	593	no	yes
+29203	Shannon County, Missouri	528	808	801	567	220	no	yes
+29205	Shelby County, Missouri	846	701	762	439	147	yes	yes
+29207	Stoddard County, Missouri	2235	2747	3614	2479	499	no	yes
+29209	Stone County, Missouri	1103	1312	3813	1971	485	no	yes
+29211	Sullivan County, Missouri	803	666	787	351	151	yes	yes
+29213	Taney County, Missouri	1756	1533	6479	4543	718	yes	yes
+29215	Texas County, Missouri	1702	2054	2784	1710	386	no	yes
+29217	Vernon County, Missouri	2023	1745	2575	1449	388	yes	yes
+29219	Warren County, Missouri	947	1583	3063	3294	568	no	no
+29221	Washington County, Missouri	1048	2110	2261	2144	438	no	yes
+29223	Wayne County, Missouri	917	1038	1562	801	297	no	yes
+29225	Webster County, Missouri	1253	2236	2802	3634	516	no	no
+29227	Worth County, Missouri	339	267	322	115	66	yes	yes
+29229	Wright County, Missouri	1331	1563	2005	1393	409	no	yes
+29510	St. Louis city, Missouri	64128	39290	69545	16633	2155	yes	yes
+30001	Beaverhead County, Montana	829	830	1525	652	272	no	yes
+30003	Big Horn County, Montana	624	1342	1037	1294	262	no	no
+30005	Blaine County, Montana	517	780	564	603	137	no	no
+30007	Broadwater County, Montana	226	368	588	528	197	no	yes
+30009	Carbon County, Montana	797	789	1439	615	690	yes	yes
+30011	Carter County, Montana	142	197	209	87	69	no	yes
+30013	Cascade County, Montana	6955	8023	12463	6253	779	no	yes
+30015	Chouteau County, Montana	488	648	763	443	141	no	yes
+30017	Custer County, Montana	1315	1277	1634	1122	250	yes	yes
+30019	Daniels County, Montana	249	293	307	86	77	no	yes
+30021	Dawson County, Montana	919	1303	1257	557	291	no	yes
+30023	Deer Lodge County, Montana	1174	1196	1962	599	281	no	yes
+30025	Fallon County, Montana	266	422	361	233	121	no	yes
+30027	Fergus County, Montana	1192	1271	1713	936	317	no	yes
+30029	Flathead County, Montana	3898	5431	12901	8521	981	no	yes
+30031	Gallatin County, Montana	3246	3863	12852	9539	1153	no	yes
+30033	Garfield County, Montana	130	165	131	95	40	no	yes
+30035	Glacier County, Montana	672	1215	1104	1184	281	no	no
+30037	Golden Valley County, Montana	83	106	146	57	39	no	yes
+30039	Granite County, Montana	243	263	505	210	121	no	yes
+30041	Hill County, Montana	1461	1857	2188	1266	322	no	yes
+30043	Jefferson County, Montana	510	745	982	1110	268	no	no
+30045	Judith Basin County, Montana	201	290	301	141	71	no	yes
+30047	Lake County, Montana	1374	1986	3643	2106	365	no	yes
+30049	Lewis and Clark County, Montana	4170	4196	10255	5349	850	no	yes
+30051	Liberty County, Montana	214	258	292	115	93	no	yes
+30053	Lincoln County, Montana	1166	2103	2991	961	425	no	yes
+30055	McCone County, Montana	175	318	308	110	88	no	yes
+30057	Madison County, Montana	516	508	1089	495	212	yes	yes
+30059	Meagher County, Montana	181	220	255	87	97	no	yes
+30061	Mineral County, Montana	297	408	774	293	150	no	yes
+30063	Missoula County, Montana	6468	6945	16995	8103	1170	no	yes
+30065	Musselshell County, Montana	454	451	671	324	162	yes	yes
+30067	Park County, Montana	1244	1200	2962	1019	378	yes	yes
+30069	Petroleum County, Montana	45	75	69	26	33	no	yes
+30071	Phillips County, Montana	458	572	616	235	144	no	yes
+30073	Pondera County, Montana	532	735	714	479	139	no	yes
+30075	Powder River County, Montana	161	267	188	136	75	no	yes
+30077	Powell County, Montana	558	662	740	393	204	no	yes
+30079	Prairie County, Montana	153	195	215	68	70	no	yes
+30081	Ravalli County, Montana	1610	2326	5435	3148	623	no	yes
+30083	Richland County, Montana	880	1378	1424	772	259	no	yes
+30085	Roosevelt County, Montana	716	1199	1145	654	167	no	yes
+30087	Rosebud County, Montana	718	1176	917	664	200	no	yes
+30089	Sanders County, Montana	722	893	1746	780	296	no	yes
+30091	Sheridan County, Montana	463	542	526	249	116	no	yes
+30093	Silver Bow County, Montana	4351	3829	6187	2597	593	yes	yes
+30095	Stillwater County, Montana	466	575	1179	751	208	no	yes
+30097	Sweet Grass County, Montana	350	323	416	223	115	yes	yes
+30099	Teton County, Montana	524	677	764	467	134	no	yes
+30101	Toole County, Montana	516	576	674	367	155	no	yes
+30103	Treasure County, Montana	70	104	101	61	47	no	yes
+30105	Valley County, Montana	908	1085	1029	442	193	no	yes
+30107	Wheatland County, Montana	232	219	259	215	113	yes	yes
+30109	Wibaux County, Montana	140	167	156	96	64	no	yes
+30111	Yellowstone County, Montana	9331	11032	22375	13703	1491	no	yes
+30113	YELLOWSTONE NATIONAL PARK	50	21				yes	
+31001	Adams County, Nebraska	3269	2732	3844	2493	445	yes	yes
+31003	Antelope County, Nebraska	803	902	887	436	131	no	yes
+31005	Arthur County, Nebraska	47	51	58	57	27	no	yes
+31007	Banner County, Nebraska	30	102	71	56	44	no	yes
+31009	Blaine County, Nebraska	66	91	50	21	24	no	yes
+31011	Boone County, Nebraska	666	762	571	412	96	no	yes
+31013	Box Butte County, Nebraska	1221	1414	1358	861	338	no	yes
+31015	Boyd County, Nebraska	298	289	213	109	58	yes	yes
+31017	Brown County, Nebraska	450	437	511	200	104	yes	yes
+31019	Buffalo County, Nebraska	2906	3254	6326	4365	624	no	yes
+31021	Burt County, Nebraska	839	813	917	636	149	yes	yes
+31023	Butler County, Nebraska	838	946	1143	664	191	no	yes
+31025	Cass County, Nebraska	1396	2211	2727	2370	372	no	yes
+31027	Cedar County, Nebraska	909	1217	931	751	162	no	yes
+31029	Chase County, Nebraska	404	493	509	302	132	no	yes
+31031	Cherry County, Nebraska	589	684	696	381	160	no	yes
+31033	Cheyenne County, Nebraska	1055	928	1610	592	228	yes	yes
+31035	Clay County, Nebraska	715	813	628	570	101	no	yes
+31037	Colfax County, Nebraska	960	988	700	1454	385	no	no
+31039	Cuming County, Nebraska	921	1234	1294	716	219	no	yes
+31041	Custer County, Nebraska	1335	1337	1445	792	211	no	yes
+31043	Dakota County, Nebraska	1213	1864	1801	2182	492	no	no
+31045	Dawes County, Nebraska	971	784	1398	628	284	yes	yes
+31047	Dawson County, Nebraska	1777	2318	2264	2597	488	no	no
+31049	Deuel County, Nebraska	262	238	256	104	44	yes	yes
+31051	Dixon County, Nebraska	609	759	675	417	114	no	yes
+31053	Dodge County, Nebraska	3207	3472	4253	2867	494	no	yes
+31055	Douglas County, Nebraska	38515	39722	78501	53439	2471	no	yes
+31057	Dundy County, Nebraska	312	259	333	108	73	yes	yes
+31059	Fillmore County, Nebraska	792	766	815	438	120	yes	yes
+31061	Franklin County, Nebraska	469	389	443	185	73	yes	yes
+31063	Frontier County, Nebraska	297	369	282	175	72	no	yes
+31065	Furnas County, Nebraska	747	527	684	351	105	yes	yes
+31067	Gage County, Nebraska	2338	2165	3166	1625	344	yes	yes
+31069	Garden County, Nebraska	301	239	370	128	83	yes	yes
+31071	Garfield County, Nebraska	253	222	160	69	56	yes	yes
+31073	Gosper County, Nebraska	141	208	226	155	69	no	yes
+31075	Grant County, Nebraska	76	92	103	49	38	no	yes
+31077	Greeley County, Nebraska	334	358	342	177	71	no	yes
+31079	Hall County, Nebraska	4304	4936	7087	6119	851	no	yes
+31081	Hamilton County, Nebraska	657	979	716	910	200	no	no
+31083	Harlan County, Nebraska	411	377	399	269	98	yes	yes
+31085	Hayes County, Nebraska	78	141	107	61	47	no	yes
+31087	Hitchcock County, Nebraska	334	378	380	236	84	no	yes
+31089	Holt County, Nebraska	1130	1456	1333	694	185	no	yes
+31091	Hooker County, Nebraska	95	91	171	42	46	yes	yes
+31093	Howard County, Nebraska	460	710	668	529	141	no	yes
+31095	Jefferson County, Nebraska	1061	879	1118	478	199	yes	yes
+31097	Johnson County, Nebraska	516	492	576	237	108	yes	yes
+31099	Kearney County, Nebraska	593	691	799	620	185	no	yes
+31101	Keith County, Nebraska	803	933	1457	396	205	no	yes
+31103	Keya Paha County, Nebraska	102	143	86	50	33	no	yes
+31105	Kimball County, Nebraska	414	509	582	291	128	no	yes
+31107	Knox County, Nebraska	1050	1117	1064	617	147	no	yes
+31109	Lancaster County, Nebraska	18743	17076	42469	27162	1865	yes	yes
+31111	Lincoln County, Nebraska	2898	3812	5108	2781	560	no	yes
+31113	Logan County, Nebraska	68	103	75	52	31	no	yes
+31115	Loup County, Nebraska	71	94	81	38	32	no	yes
+31117	McPherson County, Nebraska	41	53	29	27	18	no	yes
+31119	Madison County, Nebraska	2915	3024	5023	3026	499	no	yes
+31121	Merrick County, Nebraska	643	965	997	577	176	no	yes
+31123	Morrill County, Nebraska	500	606	642	387	129	no	yes
+31125	Nance County, Nebraska	440	494	410	270	92	no	yes
+31127	Nemaha County, Nebraska	838	778	1014	416	188	yes	yes
+31129	Nuckolls County, Nebraska	675	634	580	286	108	yes	yes
+31131	Otoe County, Nebraska	1501	1413	1970	1361	289	yes	yes
+31133	Pawnee County, Nebraska	415	331	413	232	85	yes	yes
+31135	Perkins County, Nebraska	321	354	343	201	80	no	yes
+31137	Phelps County, Nebraska	905	931	1331	802	224	no	yes
+31139	Pierce County, Nebraska	659	877	660	626	140	no	yes
+31141	Platte County, Nebraska	2225	3208	4091	3319	531	no	yes
+31143	Polk County, Nebraska	566	653	616	380	113	no	yes
+31145	Red Willow County, Nebraska	1223	1204	1515	702	289	yes	yes
+31147	Richardson County, Nebraska	1277	1009	1242	554	216	yes	yes
+31149	Rock County, Nebraska	210	255	206	96	53	no	yes
+31151	Saline County, Nebraska	1314	1167	1088	1439	299	yes	no
+31153	Sarpy County, Nebraska	3368	11132	17354	20068	1314	no	no
+31155	Saunders County, Nebraska	1412	2016	2327	2044	360	no	yes
+31157	Scotts Bluff County, Nebraska	3066	3992	5211	2703	505	no	yes
+31159	Seward County, Nebraska	1099	1524	1641	1522	280	no	yes
+31161	Sheridan County, Nebraska	722	754	601	368	124	no	yes
+31163	Sherman County, Nebraska	371	416	454	153	80	no	yes
+31165	Sioux County, Nebraska	116	188	155	116	58	no	yes
+31167	Stanton County, Nebraska	382	757	629	502	167	no	yes
+31169	Thayer County, Nebraska	748	690	676	386	100	yes	yes
+31171	Thomas County, Nebraska	83	107	103	15	31	no	yes
+31173	Thurston County, Nebraska	501	793	543	638	112	no	no
+31175	Valley County, Nebraska	584	515	547	253	124	yes	yes
+31177	Washington County, Nebraska	1030	1695	2132	1962	432	no	yes
+31179	Wayne County, Nebraska	785	860	1152	690	283	no	yes
+31181	Webster County, Nebraska	535	445	357	308	85	yes	yes
+31183	Wheeler County, Nebraska	78	117	117	46	39	no	yes
+31185	York County, Nebraska	1275	1452	1775	1098	256	no	yes
+32001	Churchill County, Nevada	1145	1355	3066	1938	522	no	yes
+32003	Clark County, Nevada	42329	44071	240530	203800	5172	no	yes
+32005	Douglas County, Nevada	1317	1783	4984	3417	554	no	yes
+32007	Elko County, Nevada	1676	1728	5383	4913	779	no	yes
+32009	Esmeralda County, Nevada	84	67	168	79	139	yes	yes
+32011	Eureka County, Nevada	131	126	206	123	146	yes	yes
+32013	Humboldt County, Nevada	859	900	2146	1630	468	no	yes
+32015	Lander County, Nevada	304	441	492	472	230	no	yes
+32017	Lincoln County, Nevada	316	397	503	300	232	no	yes
+32019	Lyon County, Nevada	1002	1320	5599	5741	813	no	no
+32021	Mineral County, Nevada	598	604	625	319	253	no	yes
+32023	Nye County, Nevada	914	873	6221	3288	802	yes	yes
+32027	Pershing County, Nevada	279	298	506	324	201	no	yes
+32029	Storey County, Nevada	154	121	740	248	246	yes	yes
+32031	Washoe County, Nevada	20057	16385	56762	42271	2119	yes	yes
+32033	White Pine County, Nevada	739	851	1351	488	273	no	yes
+32510	Carson City, Nevada	2939	2652	7224	4764	793	yes	yes
+33001	Belknap County, New Hampshire	3491	4216	7316	4954	837	no	yes
+33003	Carroll County, New Hampshire	2748	2496	6925	2914	620	yes	yes
+33005	Cheshire County, New Hampshire	4631	6124	8568	5275	898	no	yes
+33007	Coos County, New Hampshire	2990	3588	4840	1687	424	no	yes
+33009	Grafton County, New Hampshire	5671	5990	11220	5366	926	no	yes
+33011	Hillsborough County, New Hampshire	19855	30290	46673	34738	2318	no	yes
+33013	Merrimack County, New Hampshire	7655	9852	15687	12249	1001	no	yes
+33015	Rockingham County, New Hampshire	12505	21145	31208	25804	1580	no	yes
+33017	Strafford County, New Hampshire	6129	8391	15059	9186	1123	no	yes
+33019	Sullivan County, New Hampshire	2968	3667	4854	2391	585	no	yes
+34001	Atlantic County, New Jersey	18523	19366	31393	23845	1837	no	yes
+34003	Bergen County, New Jersey	60479	90286	85043	96141	3170	no	no
+34005	Burlington County, New Jersey	18990	41208	47388	41722	1852	no	yes
+34007	Camden County, New Jersey	34092	52086	57779	48671	2329	no	yes
+34009	Cape May County, New Jersey	8786	6961	13405	7481	1152	yes	yes
+34011	Cumberland County, New Jersey	9073	14294	13829	15083	1308	no	no
+34013	Essex County, New Jersey	75502	88867	97967	82418	3536	no	yes
+34015	Gloucester County, New Jersey	10853	23646	27501	29025	1750	no	no
+34017	Hudson County, New Jersey	57947	54898	94089	59918	3304	yes	yes
+34019	Hunterdon County, New Jersey	4650	10242	11636	11573	923	no	yes
+34021	Mercer County, New Jersey	23674	31043	41944	35774	2190	no	yes
+34023	Middlesex County, New Jersey	35677	66195	70280	90557	3102	no	no
+34025	Monmouth County, New Jersey	34885	57231	66519	60922	2529	no	yes
+34027	Morris County, New Jersey	21253	48801	47370	48707	2264	no	no
+34029	Ocean County, New Jersey	27029	34214	68307	57337	2448	no	yes
+34031	Passaic County, New Jersey	32239	48427	42173	53786	2220	no	no
+34033	Salem County, New Jersey	4330	7067	7537	5106	739	no	yes
+34035	Somerset County, New Jersey	11292	23029	30540	33530	1893	no	no
+34037	Sussex County, New Jersey	5422	14372	13589	13430	1084	no	yes
+34039	Union County, New Jersey	36985	53082	46479	63943	2452	no	no
+34041	Warren County, New Jersey	5829	9336	12817	9646	1040	no	yes
+35001	Bernalillo County, New Mexico	34217	43359	103262	49402	3234	no	yes
+35003	Catron County, New Mexico	206	272	710	127	218	no	yes
+35005	Chaves County, New Mexico	4018	5038	7061	5787	875	no	yes
+35006	Cibola County, New Mexico			2437	1830	604		yes
+35007	Colfax County, New Mexico	1247	1421	2070	679	302	no	yes
+35009	Curry County, New Mexico	2981	4427	5734	4029	720	no	yes
+35011	De Baca County, New Mexico	270	203	389	203	270	yes	yes
+35013	Doña Ana County, New Mexico	5752	10554	24457	18723	1875	no	yes
+35015	Eddy County, New Mexico	3183	5002	7083	5818	1086	no	yes
+35017	Grant County, New Mexico	1606	3001	4398	1232	554	no	yes
+35019	Guadalupe County, New Mexico	326	508	505	295	177	no	yes
+35021	Harding County, New Mexico	109	109	118	38	50	no	yes
+35023	Hidalgo County, New Mexico	358	717	467	208	122	no	yes
+35025	Lea County, New Mexico	3369	6120	6536	7066	974	no	no
+35027	Lincoln County, New Mexico	951	1014	3103	1261	541	no	yes
+35028	Los Alamos County, New Mexico	1129	1986	2476	1299	391	no	yes
+35029	Luna County, New Mexico	1162	1525	3140	1891	520	no	yes
+35031	McKinley County, New Mexico	2589	7232	5190	6930	657	no	no
+35033	Mora County, New Mexico	299	472	565	396	247	no	yes
+35035	Otero County, New Mexico	2480	4834	7954	4845	914	no	yes
+35037	Quay County, New Mexico	969	1060	1643	527	390	no	yes
+35039	Rio Arriba County, New Mexico	1729	3532	4917	3036	644	no	yes
+35041	Roosevelt County, New Mexico	1421	1344	2514	1608	479	yes	yes
+35043	Sandoval County, New Mexico	1469	3968	12898	13378	1152	no	no
+35045	San Juan County, New Mexico	4775	9833	11358	10895	1115	no	yes
+35047	San Miguel County, New Mexico	1897	2392	4608	1842	595	no	yes
+35049	Santa Fe County, New Mexico	6406	7782	25577	9779	1426	no	yes
+35051	Sierra County, New Mexico	1165	598	2351	335	403	yes	yes
+35053	Socorro County, New Mexico	851	1375	2054	622	358	no	yes
+35055	Taos County, New Mexico	1393	2286	5899	1917	732	no	yes
+35057	Torrance County, New Mexico	616	835	1752	914	420	no	yes
+35059	Union County, New Mexico	410	470	571	320	190	no	yes
+35061	Valencia County, New Mexico	3509	7447	7464	6434	906	no	yes
+36001	Albany County, New York	30039	26045	48447	21225	2091	yes	yes
+36003	Allegany County, New York	3523	5123	5521	3171	361	no	yes
+36005	Bronx County, New York	121691	113563	177679	124877	4999	yes	yes
+36007	Broome County, New York	18411	21110	28884	14252	1487	no	yes
+36009	Cattaraugus County, New York	6603	9107	10497	6244	610	no	yes
+36011	Cayuga County, New York	5917	8475	9962	5759	743	no	yes
+36013	Chautauqua County, New York	12365	14745	17766	9070	1090	no	yes
+36015	Chemung County, New York	7917	9874	12291	6357	837	no	yes
+36017	Chenango County, New York	3405	5450	6220	3637	559	no	yes
+36019	Clinton County, New York	4840	8593	10412	5278	816	no	yes
+36021	Columbia County, New York	4746	5935	7928	4165	774	no	yes
+36023	Cortland County, New York	3733	5031	5836	3784	607	no	yes
+36025	Delaware County, New York	3727	4653	6245	2992	485	no	yes
+36027	Dutchess County, New York	17104	25961	35869	23490	1644	no	yes
+36029	Erie County, New York	88399	103548	143470	72263	3331	no	yes
+36031	Essex County, New York	3076	3749	5447	2264	474	no	yes
+36033	Franklin County, New York	3599	4785	6095	3687	575	no	yes
+36035	Fulton County, New York	4924	5504	7055	3994	708	no	yes
+36037	Genesee County, New York	4053	6627	7664	4544	626	no	yes
+36039	Greene County, New York	3574	3963	6237	2703	698	no	yes
+36041	Hamilton County, New York	453	458	836	225	107	no	yes
+36043	Herkimer County, New York	5399	7094	8057	4149	704	no	yes
+36045	Jefferson County, New York	7041	9591	13682	9656	1085	no	yes
+36047	Kings County, New York	231830	219005	312763	225978	5824	yes	yes
+36049	Lewis County, New York	1564	2959	3034	2585	368	no	yes
+36051	Livingston County, New York	3524	5976	7255	4514	656	no	yes
+36053	Madison County, New York	4100	6908	7814	4783	599	no	yes
+36055	Monroe County, New York	61218	71759	105043	55933	2911	no	yes
+36057	Montgomery County, New York	4844	5125	6380	3404	581	no	yes
+36059	Nassau County, New York	59813	156756	87683	155384	3821	no	no
+36061	New York County, New York	349781	87584	369128	77241	5761	yes	yes
+36063	Niagara County, New York	17563	24204	29569	16180	1476	no	yes
+36065	Oneida County, New York	20742	26073	31278	17878	1529	no	yes
+36067	Onondaga County, New York	40040	47017	67118	34907	1780	no	yes
+36069	Ontario County, New York	6206	9476	14263	8754	893	no	yes
+36071	Orange County, New York	16570	29111	33745	41941	1910	no	no
+36073	Orleans County, New York	2550	4292	4825	3027	585	no	yes
+36075	Oswego County, New York	7488	12494	13041	9703	837	no	yes
+36077	Otsego County, New York	4843	5469	7318	3356	522	no	yes
+36079	Putnam County, New York	3683	9661	7668	9565	975	no	no
+36081	Queens County, New York	188177	181608	227974	226013	5637	yes	yes
+36083	Rensselaer County, New York	12394	15737	21911	11171	1246	no	yes
+36085	Richmond County, New York	20866	41708	40007	54039	2449	no	no
+36087	Rockland County, New York	11530	32574	21617	38109	1808	no	no
+36089	St. Lawrence County, New York	7555	11945	13374	7598	894	no	yes
+36091	Saratoga County, New York	10022	17505	29404	19030	1621	no	yes
+36093	Schenectady County, New York	14064	14490	22056	12338	1334	no	yes
+36095	Schoharie County, New York	1951	2987	4159	2177	404	no	yes
+36097	Schuyler County, New York	1161	1943	2368	1513	362	no	yes
+36099	Seneca County, New York	2349	3443	4838	2429	403	no	yes
+36101	Steuben County, New York	7955	10552	12374	7111	699	no	yes
+36103	Suffolk County, New York	52754	164078	114090	151482	3821	no	no
+36105	Sullivan County, New York	5889	5965	10409	6572	874	no	yes
+36107	Tioga County, New York	2818	5922	5781	3605	652	no	yes
+36109	Tompkins County, New York	7572	7187	14789	7133	1188	yes	yes
+36111	Ulster County, New York	12926	15784	25490	11953	1427	no	yes
+36113	Warren County, New York	4497	5838	9552	4200	712	no	yes
+36115	Washington County, New York	3685	6068	7177	4246	705	no	yes
+36117	Wayne County, New York	5360	9482	11210	7500	880	no	yes
+36119	Westchester County, New York	70560	89273	101979	96375	3546	no	yes
+36121	Wyoming County, New York	2418	4445	4846	2947	439	no	yes
+36123	Yates County, New York	1924	2175	2740	1712	361	no	yes
+37001	Alamance County, North Carolina	7126	9526	21184	14095	1322	no	yes
+37003	Alexander County, North Carolina	1330	2785	3888	2844	636	no	yes
+37005	Alleghany County, North Carolina	762	920	1590	579	302	no	yes
+37007	Anson County, North Carolina	1685	2790	3119	1436	454	no	yes
+37009	Ashe County, North Carolina	1396	2237	3361	1641	482	no	yes
+37011	Avery County, North Carolina	920	1401	2050	1244	406	no	yes
+37013	Beaufort County, North Carolina	3021	4221	5256	3108	613	no	yes
+37015	Bertie County, North Carolina	1378	2260	2220	969	421	no	yes
+37017	Bladen County, North Carolina	1895	3372	4070	1685	531	no	yes
+37019	Brunswick County, North Carolina	2248	3829	17290	8807	1326	no	yes
+37021	Buncombe County, North Carolina	13798	15039	30910	14702	1763	no	yes
+37023	Burke County, North Carolina	4868	6998	10294	6665	946	no	yes
+37025	Cabarrus County, North Carolina	5660	8775	18910	21681	1792	no	no
+37027	Caldwell County, North Carolina	3763	7305	9768	5727	965	no	yes
+37029	Camden County, North Carolina	320	629	815	1018	298	no	no
+37031	Carteret County, North Carolina	3110	3832	9803	4601	779	no	yes
+37033	Caswell County, North Carolina	1011	2390	2517	1717	513	no	yes
+37035	Catawba County, North Carolina	6949	10724	18018	13300	1363	no	yes
+37037	Chatham County, North Carolina	2412	3389	8364	6204	1047	no	yes
+37039	Cherokee County, North Carolina	1283	1908	4189	1621	585	no	yes
+37041	Chowan County, North Carolina	823	1314	1838	728	391	no	yes
+37043	Clay County, North Carolina	478	620	1774	512	417	no	yes
+37045	Cleveland County, North Carolina	5114	8798	10992	7879	1092	no	yes
+37047	Columbus County, North Carolina	3328	5571	6578	3675	662	no	yes
+37049	Craven County, North Carolina	4495	7083	13050	7122	1210	no	yes
+37051	Cumberland County, North Carolina	11993	25537	41645	25033	1488	no	yes
+37053	Currituck County, North Carolina	721	1134	2478	2728	480	no	no
+37055	Dare County, North Carolina	1279	1102	4752	2916	680	yes	yes
+37057	Davidson County, North Carolina	6933	11588	19788	13585	1625	no	yes
+37059	Davie County, North Carolina	1391	2637	4761	3406	691	no	yes
+37061	Duplin County, North Carolina	2739	4450	5696	4285	837	no	yes
+37063	Durham County, North Carolina	13364	13624	49801	22293	2281	no	yes
+37065	Edgecombe County, North Carolina	3540	6067	6074	3905	753	no	yes
+37067	Forsyth County, North Carolina	20979	22600	52095	29456	2174	no	yes
+37069	Franklin County, North Carolina	1968	3014	6846	6916	977	no	no
+37071	Gaston County, North Carolina	9904	17346	26460	18669	1573	no	yes
+37073	Gates County, North Carolina	541	958	1325	637	277	no	yes
+37075	Graham County, North Carolina	388	772	1252	595	266	no	yes
+37077	Granville County, North Carolina	2032	3417	5543	4449	791	no	yes
+37079	Greene County, North Carolina	803	1743	2338	1274	385	no	yes
+37081	Guilford County, North Carolina	25159	30152	70852	42523	2918	no	yes
+37083	Halifax County, North Carolina	3822	5772	6927	3385	664	no	yes
+37085	Harnett County, North Carolina	3890	5895	12581	13202	1127	no	no
+37087	Haywood County, North Carolina	3145	4546	8083	3937	864	no	yes
+37089	Henderson County, North Carolina	4766	5395	14105	8466	1130	no	yes
+37091	Hertford County, North Carolina	1518	2428	2958	1433	380	no	yes
+37093	Hoke County, North Carolina	968	2405	5415	4805	660	no	yes
+37095	Hyde County, North Carolina	423	604	654	213	221	no	yes
+37097	Iredell County, North Carolina	5455	8543	18556	17586	1482	no	yes
+37099	Jackson County, North Carolina	1680	2222	5720	2387	832	no	yes
+37101	Johnston County, North Carolina	4990	7204	19795	21696	1870	no	no
+37103	Jones County, North Carolina	591	1046	1188	708	250	no	yes
+37105	Lee County, North Carolina	2490	3890	6427	5693	936	no	yes
+37107	Lenoir County, North Carolina	4426	5996	8119	4125	914	no	yes
+37109	Lincoln County, North Carolina	2414	4462	8148	7582	1016	no	yes
+37111	McDowell County, North Carolina	2153	3620	4986	3575	771	no	yes
+37113	Macon County, North Carolina	1462	1788	6226	2608	715	no	yes
+37115	Madison County, North Carolina	1110	1607	2693	1224	418	no	yes
+37117	Martin County, North Carolina	1643	2808	3097	1426	462	no	yes
+37119	Mecklenburg County, North Carolina	33313	40143	157589	89141	4181	no	yes
+37121	Mitchell County, North Carolina	862	1357	2155	791	337	no	yes
+37123	Montgomery County, North Carolina	1610	2357	2659	1900	464	no	yes
+37125	Moore County, North Carolina	4099	4827	12830	7250	988	no	yes
+37127	Nash County, North Carolina	4819	6981	12363	6762	1057	no	yes
+37129	New Hanover County, North Carolina	8191	10156	35392	14082	1937	no	yes
+37131	Northampton County, North Carolina	1421	2345	3062	1265	363	no	yes
+37133	Onslow County, North Carolina	4251	9899	17991	15990	1530	no	yes
+37135	Orange County, North Carolina	6797	5839	17258	11414	1110	yes	yes
+37137	Pamlico County, North Carolina	733	1080	1786	716	263	no	yes
+37139	Pasquotank County, North Carolina	2133	2772	4308	2683	662	no	yes
+37141	Pender County, North Carolina	1477	2417	6949	5271	858	no	yes
+37143	Perquimans County, North Carolina	649	976	1582	704	302	no	yes
+37145	Person County, North Carolina	1764	3132	4365	2875	713	no	yes
+37147	Pitt County, North Carolina	6523	8336	24150	12510	1570	no	yes
+37149	Polk County, North Carolina	1160	1165	2842	1416	393	no	yes
+37151	Randolph County, North Carolina	5793	9287	16592	13088	1389	no	yes
+37153	Richmond County, North Carolina	3429	4800	5282	3801	708	no	yes
+37155	Robeson County, North Carolina	5703	11963	13352	9283	829	no	yes
+37157	Rockingham County, North Carolina	5796	8415	12362	6650	1007	no	yes
+37159	Rowan County, North Carolina	7417	9336	15725	11975	1501	no	yes
+37161	Rutherford County, North Carolina	3731	5478	8436	4579	839	no	yes
+37163	Sampson County, North Carolina	3092	5470	6214	4744	755	no	yes
+37165	Scotland County, North Carolina	1937	3626	3976	2316	377	no	yes
+37167	Stanly County, North Carolina	3268	4781	7387	5186	795	no	yes
+37169	Stokes County, North Carolina	1706	3637	6583	3162	783	no	yes
+37171	Surry County, North Carolina	3806	5988	8717	5654	736	no	yes
+37173	Swain County, North Carolina	685	1043	1573	1085	357	no	yes
+37175	Transylvania County, North Carolina	1483	2277	4516	1957	570	no	yes
+37177	Tyrrell County, North Carolina	283	418	429	190	166	no	yes
+37179	Union County, North Carolina	3593	7990	14125	26747	1693	no	no
+37181	Vance County, North Carolina	2403	3901	4894	2817	691	no	yes
+37183	Wake County, North Carolina	23129	28401	123818	100852	3847	no	yes
+37185	Warren County, North Carolina	1016	1734	2676	1202	354	no	yes
+37187	Washington County, North Carolina	823	1653	1626	708	316	no	yes
+37189	Watauga County, North Carolina	2398	2452	6667	2839	833	no	yes
+37191	Wayne County, North Carolina	5974	10148	13244	11027	1190	no	yes
+37193	Wilkes County, North Carolina	3448	6107	7231	5233	818	no	yes
+37195	Wilson County, North Carolina	4461	6393	10285	6634	909	no	yes
+37197	Yadkin County, North Carolina	1767	2837	4288	3031	603	no	yes
+37199	Yancey County, North Carolina	854	1495	2311	1553	437	no	yes
+38001	Adams County, North Dakota	345	372	430	187	84	no	yes
+38003	Barnes County, North Dakota	1264	1325	2008	714	267	no	yes
+38005	Benson County, North Dakota	529	880	587	583	129	no	yes
+38007	Billings County, North Dakota	62	129	94	67	45	no	yes
+38009	Bottineau County, North Dakota	751	925	855	473	161	no	yes
+38011	Bowman County, North Dakota	383	477	530	218	97	no	yes
+38013	Burke County, North Dakota	327	362	298	133	73	no	yes
+38015	Burleigh County, North Dakota	4325	5847	13871	7678	980	no	yes
+38017	Cass County, North Dakota	8626	8483	31151	14573	1697	yes	yes
+38019	Cavalier County, North Dakota	633	809	607	216	121	no	yes
+38021	Dickey County, North Dakota	549	703	593	514	131	no	yes
+38023	Divide County, North Dakota	319	321	383	125	97	no	yes
+38025	Dunn County, North Dakota	287	519	497	356	110	no	yes
+38027	Eddy County, North Dakota	361	341	569	162	91	yes	yes
+38029	Emmons County, North Dakota	390	623	574	237	97	no	yes
+38031	Foster County, North Dakota	361	476	502	369	137	no	yes
+38033	Golden Valley County, North Dakota	221	236	186	122	59	no	yes
+38035	Grand Forks County, North Dakota	5037	6411	11906	5066	835	no	yes
+38037	Grant County, North Dakota	335	449	412	187	77	no	yes
+38039	Griggs County, North Dakota	320	355	375	147	73	no	yes
+38041	Hettinger County, North Dakota	337	436	462	148	94	no	yes
+38043	Kidder County, North Dakota	303	414	538	153	100	no	yes
+38045	LaMoure County, North Dakota	504	637	563	298	104	no	yes
+38047	Logan County, North Dakota	221	367	264	124	53	no	yes
+38049	McHenry County, North Dakota	654	836	711	440	130	no	yes
+38051	McIntosh County, North Dakota	408	409	472	200	85	no	yes
+38053	McKenzie County, North Dakota	508	846	1767	1694	488	no	yes
+38055	McLean County, North Dakota	887	1349	1333	818	183	no	yes
+38057	Mercer County, North Dakota	618	1010	1115	594	226	no	yes
+38059	Morton County, North Dakota	1731	2776	4237	2808	660	no	yes
+38061	Mountrail County, North Dakota	609	811	1232	845	248	no	yes
+38063	Nelson County, North Dakota	533	486	499	163	97	yes	yes
+38065	Oliver County, North Dakota	115	310	157	133	62	no	yes
+38067	Pembina County, North Dakota	863	1061	1192	570	153	no	yes
+38069	Pierce County, North Dakota	477	638	665	205	160	no	yes
+38071	Ramsey County, North Dakota	1105	1325	2365	749	405	no	yes
+38073	Ransom County, North Dakota	564	671	778	444	137	no	yes
+38075	Renville County, North Dakota	291	373	293	158	64	no	yes
+38077	Richland County, North Dakota	1413	1778	2156	1171	262	no	yes
+38079	Rolette County, North Dakota	671	1477	909	1269	251	no	no
+38081	Sargent County, North Dakota	447	592	597	224	85	no	yes
+38083	Sheridan County, North Dakota	173	280	253	65	45	no	yes
+38085	Sioux County, North Dakota	147	453	284	345	88	no	no
+38087	Slope County, North Dakota	74	133	164	59	47	no	yes
+38089	Stark County, North Dakota	1641	2561	4131	3306	641	no	yes
+38091	Steele County, North Dakota	252	329	243	141	76	no	yes
+38093	Stutsman County, North Dakota	2109	2351	4146	1109	422	no	yes
+38095	Towner County, North Dakota	377	397	333	174	100	no	yes
+38097	Traill County, North Dakota	822	891	1015	587	159	no	yes
+38099	Walsh County, North Dakota	1228	1522	1448	680	199	no	yes
+38101	Ward County, North Dakota	4165	6219	8892	5955	965	no	yes
+38103	Wells County, North Dakota	587	694	704	246	122	no	yes
+38105	Williams County, North Dakota	1769	2343	4609	3234	848	no	yes
+39001	Adams County, Ohio	1537	2647	2898	2286	395	no	yes
+39003	Allen County, Ohio	8531	11982	13561	8143	1000	no	yes
+39005	Ashland County, Ohio	3244	4784	6058	3861	618	no	yes
+39007	Ashtabula County, Ohio	7251	11365	11920	7337	898	no	yes
+39009	Athens County, Ohio	4473	4833	8031	3723	634	no	yes
+39011	Auglaize County, Ohio	2728	4748	5524	4350	652	no	yes
+39013	Belmont County, Ohio	6624	8534	8990	4837	780	no	yes
+39015	Brown County, Ohio	1958	3580	4506	3692	667	no	yes
+39017	Butler County, Ohio	16996	26736	40164	35059	2105	no	yes
+39019	Carroll County, Ohio	1385	2892	3168	2180	448	no	yes
+39021	Champaign County, Ohio	2288	3619	4294	3234	498	no	yes
+39023	Clark County, Ohio	11411	15489	17370	11198	1013	no	yes
+39025	Clermont County, Ohio	6093	15264	22175	18820	1450	no	yes
+39027	Clinton County, Ohio	2555	3686	5098	3659	669	no	yes
+39029	Columbiana County, Ohio	7932	12323	13460	7390	954	no	yes
+39031	Coshocton County, Ohio	2842	3676	4584	3066	542	no	yes
+39033	Crawford County, Ohio	4001	5226	5590	3280	637	no	yes
+39035	Cuyahoga County, Ohio	151251	144940	219952	86397	3600	yes	yes
+39037	Darke County, Ohio	3587	6086	6328	4792	577	no	yes
+39039	Defiance County, Ohio	2552	4597	4242	3188	507	no	yes
+39041	Delaware County, Ohio	2983	5885	17009	23120	1391	no	no
+39043	Erie County, Ohio	6069	8572	10283	5505	905	no	yes
+39045	Fairfield County, Ohio	5542	10844	13322	15047	1218	no	no
+39047	Fayette County, Ohio	1867	2859	3540	2330	510	no	yes
+39049	Franklin County, Ohio	83780	82919	183802	109391	4170	yes	yes
+39051	Fulton County, Ohio	2156	4471	4451	3973	525	no	yes
+39053	Gallia County, Ohio	2060	3113	3233	2388	534	no	yes
+39055	Geauga County, Ohio	2777	9295	7861	8886	881	no	no
+39057	Greene County, Ohio	7158	14060	19723	13370	1244	no	yes
+39059	Guernsey County, Ohio	3579	4301	5409	3169	538	no	yes
+39061	Hamilton County, Ohio	87998	86076	126551	64892	3310	yes	yes
+39063	Hancock County, Ohio	5013	6860	9783	6331	897	no	yes
+39065	Hardin County, Ohio	2426	3334	3293	2559	522	no	yes
+39067	Harrison County, Ohio	1195	1959	2062	1092	289	no	yes
+39069	Henry County, Ohio	1909	3164	3119	2438	415	no	yes
+39071	Highland County, Ohio	2477	3495	4458	3794	571	no	yes
+39073	Hocking County, Ohio	1775	2590	3113	2220	506	no	yes
+39075	Holmes County, Ohio	1270	3390	2468	5077	522	no	no
+39077	Huron County, Ohio	3800	6172	7306	5190	741	no	yes
+39079	Jackson County, Ohio	2155	3235	3863	3009	663	no	yes
+39081	Jefferson County, Ohio	6860	9599	9106	4114	692	no	yes
+39083	Knox County, Ohio	3336	4446	6757	5268	803	no	yes
+39085	Lake County, Ohio	12409	24269	32537	16933	1384	no	yes
+39087	Lawrence County, Ohio	4125	6941	6636	4302	777	no	yes
+39089	Licking County, Ohio	8535	13012	17247	16056	1243	no	yes
+39091	Logan County, Ohio	3122	4056	5663	4134	706	no	yes
+39093	Lorain County, Ohio	16621	31627	40358	24320	1782	no	yes
+39095	Lucas County, Ohio	43771	48021	65388	32572	2048	no	yes
+39097	Madison County, Ohio	1852	3491	4065	3129	547	no	yes
+39099	Mahoning County, Ohio	22082	30594	34758	15672	1432	no	yes
+39101	Marion County, Ohio	5013	7101	7961	4368	698	no	yes
+39103	Medina County, Ohio	4948	14245	18206	16247	1196	no	yes
+39105	Meigs County, Ohio	1667	2490	2914	1378	438	no	yes
+39107	Mercer County, Ohio	2233	4411	4594	3795	610	no	yes
+39109	Miami County, Ohio	6095	9870	13181	9574	1045	no	yes
+39111	Monroe County, Ohio	1134	1977	1704	940	270	no	yes
+39113	Montgomery County, Ohio	50677	56056	83548	37760	2549	no	yes
+39115	Morgan County, Ohio	970	1555	1458	1193	268	no	yes
+39117	Morrow County, Ohio	1418	3119	3008	3441	576	no	no
+39119	Muskingum County, Ohio	6602	8839	10237	6679	857	no	yes
+39121	Noble County, Ohio	825	1230	1545	610	250	no	yes
+39123	Ottawa County, Ohio	2761	4288	6038	2451	565	no	yes
+39125	Paulding County, Ohio	1219	2563	2434	1535	345	no	yes
+39127	Perry County, Ohio	2047	3522	3161	3001	539	no	yes
+39129	Pickaway County, Ohio	2386	4747	6057	4992	715	no	yes
+39131	Pike County, Ohio	1501	2452	3297	2461	625	no	yes
+39133	Portage County, Ohio	7766	14726	19592	12245	1440	no	yes
+39135	Preble County, Ohio	2197	4253	4583	3478	522	no	yes
+39137	Putnam County, Ohio	1752	4040	3270	3444	419	no	no
+39139	Richland County, Ohio	9851	13699	17014	8361	1136	no	yes
+39141	Ross County, Ohio	4502	6685	9583	5887	953	no	yes
+39143	Sandusky County, Ohio	4197	7092	7696	4501	660	no	yes
+39145	Scioto County, Ohio	6667	8754	9405	5197	781	no	yes
+39147	Seneca County, Ohio	4353	6674	6792	4261	656	no	yes
+39149	Shelby County, Ohio	2505	4925	4863	4709	632	no	yes
+39151	Stark County, Ohio	27754	39610	48265	29207	2065	no	yes
+39153	Summit County, Ohio	42906	53755	75354	40242	2612	no	yes
+39155	Trumbull County, Ohio	16518	26703	29732	14056	1452	no	yes
+39157	Tuscarawas County, Ohio	6421	8858	11733	7692	940	no	yes
+39159	Union County, Ohio	1809	3312	4953	6850	786	no	no
+39161	Van Wert County, Ohio	2287	3176	3405	2358	399	no	yes
+39163	Vinton County, Ohio	772	1255	1318	1129	308	no	yes
+39165	Warren County, Ohio	4071	11395	19113	24246	1673	no	no
+39167	Washington County, Ohio	4354	6790	7527	4271	550	no	yes
+39169	Wayne County, Ohio	5836	10535	12324	10058	969	no	yes
+39171	Williams County, Ohio	2634	3964	4856	3238	551	no	yes
+39173	Wood County, Ohio	7161	11011	17637	10704	1069	no	yes
+39175	Wyandot County, Ohio	1581	2444	2570	1636	372	no	yes
+40001	Adair County, Oklahoma	1189	2042	2159	1707	285	no	yes
+40003	Alfalfa County, Oklahoma	815	583	575	382	107	yes	yes
+40005	Atoka County, Oklahoma	914	1228	1215	1072	182	no	yes
+40007	Beaver County, Oklahoma	504	677	394	437	136	no	no
+40009	Beckham County, Oklahoma	1927	1757	2464	1628	484	yes	yes
+40011	Blaine County, Oklahoma	1351	1266	1074	657	182	yes	yes
+40013	Bryan County, Oklahoma	2927	2809	5050	3886	526	yes	yes
+40015	Caddo County, Oklahoma	2607	3083	2757	2163	287	no	yes
+40017	Canadian County, Oklahoma	2900	6595	12995	14891	1280	no	no
+40019	Carter County, Oklahoma	3866	4183	5843	3887	415	no	yes
+40021	Cherokee County, Oklahoma	2205	2981	5480	3721	500	no	yes
+40023	Choctaw County, Oklahoma	1614	1702	2132	972	235	no	yes
+40025	Cimarron County, Oklahoma	330	349	161	134	88	no	yes
+40027	Cleveland County, Oklahoma	9166	13212	33000	26054	2019	no	yes
+40029	Coal County, Oklahoma	554	602	708	443	125	no	yes
+40031	Comanche County, Oklahoma	6534	11060	13924	9746	962	no	yes
+40033	Cotton County, Oklahoma	682	674	628	294	112	yes	yes
+40035	Craig County, Oklahoma	1346	1343	1527	958	218	yes	yes
+40037	Creek County, Oklahoma	3925	6344	7770	6502	618	no	yes
+40039	Custer County, Oklahoma	2353	2265	3404	2388	505	yes	yes
+40041	Delaware County, Oklahoma	1700	2287	5160	3111	454	no	yes
+40043	Dewey County, Oklahoma	601	565	501	387	85	yes	yes
+40045	Ellis County, Oklahoma	582	519	465	322	115	yes	yes
+40047	Garfield County, Oklahoma	5756	5736	7319	5002	741	yes	yes
+40049	Garvin County, Oklahoma	2421	2510	3037	2163	337	no	yes
+40051	Grady County, Oklahoma	3088	4103	4900	4949	440	no	no
+40053	Grant County, Oklahoma	705	551	556	284	118	yes	yes
+40055	Greer County, Oklahoma	883	503	775	511	192	yes	yes
+40057	Harmon County, Oklahoma	493	386	256	194	82	yes	yes
+40059	Harper County, Oklahoma	497	417	374	399	136	yes	no
+40061	Haskell County, Oklahoma	937	1074	1211	1042	175	no	yes
+40063	Hughes County, Oklahoma	1436	1277	1329	753	181	yes	yes
+40065	Jackson County, Oklahoma	2203	3097	3116	2264	436	no	yes
+40067	Jefferson County, Oklahoma	857	753	771	401	108	yes	yes
+40069	Johnston County, Oklahoma	926	976	1143	863	176	no	yes
+40071	Kay County, Oklahoma	4903	4459	5267	3647	483	yes	yes
+40073	Kingfisher County, Oklahoma	1103	1489	1356	1560	310	no	no
+40075	Kiowa County, Oklahoma	1361	1122	1007	692	173	yes	yes
+40077	Latimer County, Oklahoma	732	943	1255	791	158	no	yes
+40079	Le Flore County, Oklahoma	3033	4268	4967	4151	437	no	yes
+40081	Lincoln County, Oklahoma	1953	2758	3486	2968	381	no	yes
+40083	Logan County, Oklahoma	2078	2631	3547	4598	663	no	no
+40085	Love County, Oklahoma	653	753	991	931	180	no	yes
+40087	McClain County, Oklahoma	1245	2260	3712	4197	562	no	no
+40089	McCurtain County, Oklahoma	2585	3930	3265	2628	335	no	yes
+40091	McIntosh County, Oklahoma	1350	1382	2340	1160	277	no	yes
+40093	Major County, Oklahoma	683	866	657	684	161	no	no
+40095	Marshall County, Oklahoma	985	898	1769	1190	257	yes	yes
+40097	Mayes County, Oklahoma	2291	3235	3966	3595	404	no	yes
+40099	Murray County, Oklahoma	1130	1126	1253	976	253	yes	yes
+40101	Muskogee County, Oklahoma	6005	6498	8374	5119	673	no	yes
+40103	Noble County, Oklahoma	1058	1108	1202	751	221	no	yes
+40105	Nowata County, Oklahoma	1045	1093	929	755	145	no	yes
+40107	Okfuskee County, Oklahoma	1096	1060	1073	892	172	yes	yes
+40109	Oklahoma County, Oklahoma	57120	52035	106115	68010	3023	yes	yes
+40111	Okmulgee County, Oklahoma	3524	3659	4377	2990	396	no	yes
+40113	Osage County, Oklahoma	3015	3884	4991	3459	461	no	yes
+40115	Ottawa County, Oklahoma	2993	3010	3633	2540	223	no	yes
+40117	Pawnee County, Oklahoma	1188	1487	1607	1280	215	no	yes
+40119	Payne County, Oklahoma	5904	4406	12034	5607	1084	yes	yes
+40121	Pittsburg County, Oklahoma	3562	3677	5501	3176	442	no	yes
+40123	Pontotoc County, Oklahoma	2949	2902	4443	3215	403	yes	yes
+40125	Pottawatomie County, Oklahoma	4500	5507	7468	6259	552	no	yes
+40127	Pushmataha County, Oklahoma	1009	1171	1306	825	174	no	yes
+40129	Roger Mills County, Oklahoma	355	456	349	334	77	no	yes
+40131	Rogers County, Oklahoma	2503	5417	8392	9051	647	no	no
+40133	Seminole County, Oklahoma	2482	2616	2556	2114	265	no	yes
+40135	Sequoyah County, Oklahoma	1922	3364	4325	3548	430	no	yes
+40137	Stephens County, Oklahoma	3489	4006	4821	3796	466	no	yes
+40139	Texas County, Oklahoma	1285	1837	2088	1842	506	no	yes
+40141	Tillman County, Oklahoma	1278	1144	972	559	152	yes	yes
+40143	Tulsa County, Oklahoma	46391	43418	85079	59007	1856	yes	yes
+40145	Wagoner County, Oklahoma	2031	5103	6906	7689	718	no	no
+40147	Washington County, Oklahoma	4324	4441	6492	4289	564	no	yes
+40149	Washita County, Oklahoma	1053	1317	1195	805	187	no	yes
+40151	Woods County, Oklahoma	1258	851	1239	504	225	yes	yes
+40153	Woodward County, Oklahoma	1546	2220	2231	1401	448	no	yes
+41001	Baker County, Oregon	1422	1534	2692	1180	363	no	yes
+41003	Benton County, Oregon	5678	5655	11527	7051	901	yes	yes
+41005	Clackamas County, Oregon	15078	26280	38905	37919	2006	no	yes
+41007	Clatsop County, Oregon	3476	2805	6519	2945	670	yes	yes
+41009	Columbia County, Oregon	2541	3877	4969	4876	709	no	yes
+41011	Coos County, Oregon	4971	6266	9179	4482	836	no	yes
+41013	Crook County, Oregon	974	1297	2359	2141	564	no	yes
+41015	Curry County, Oregon	1445	1461	3338	1078	484	no	yes
+41017	Deschutes County, Oregon	4213	6185	21028	15139	1701	no	yes
+41019	Douglas County, Oregon	6110	9873	13408	8337	1058	no	yes
+41021	Gilliam County, Oregon	160	188	352	158	101	no	yes
+41023	Grant County, Oregon	607	848	1191	411	212	no	yes
+41025	Harney County, Oregon	571	909	1104	631	228	no	yes
+41027	Hood River County, Oregon	1378	1550	2546	2128	447	no	yes
+41029	Jackson County, Oregon	10438	12516	27380	17627	1781	no	yes
+41031	Jefferson County, Oregon	738	1264	1876	2297	415	no	no
+41033	Josephine County, Oregon	4316	5716	10260	7381	958	no	yes
+41035	Klamath County, Oregon	4672	5956	9150	5350	781	no	yes
+41037	Lake County, Oregon	601	759	1129	566	251	no	yes
+41039	Lane County, Oregon	23375	25725	46787	27866	1973	no	yes
+41041	Lincoln County, Oregon	3686	2758	7684	3052	747	yes	yes
+41043	Linn County, Oregon	6554	9062	12645	11705	1108	no	yes
+41045	Malheur County, Oregon	1842	2828	2889	2625	465	no	yes
+41047	Marion County, Oregon	17066	18934	33169	32140	1938	no	yes
+41049	Morrow County, Oregon	510	815	836	1262	300	no	no
+41051	Multnomah County, Oregon	72859	45946	122896	56818	3174	yes	yes
+41053	Polk County, Oregon	3452	4412	7930	7343	856	no	yes
+41055	Sherman County, Oregon	175	223	236	127	67	no	yes
+41057	Tillamook County, Oregon	2066	1868	3685	1954	520	yes	yes
+41059	Umatilla County, Oregon	4470	5898	6771	7086	939	no	no
+41061	Union County, Oregon	1883	2404	3163	1824	358	no	yes
+41063	Wallowa County, Oregon	651	670	1162	525	226	no	yes
+41065	Wasco County, Oregon	1814	2096	3695	1860	454	no	yes
+41067	Washington County, Oregon	19378	25034	56977	53584	2570	no	yes
+41069	Wheeler County, Oregon	128	145	227	65	61	no	yes
+41071	Yamhill County, Oregon	3659	5648	9128	9172	1079	no	no
+42001	Adams County, Pennsylvania	4057	7098	10230	8171	709	no	yes
+42003	Allegheny County, Pennsylvania	136533	140220	200796	84059	3374	no	yes
+42005	Armstrong County, Pennsylvania	6002	8126	7951	4890	533	no	yes
+42007	Beaver County, Pennsylvania	13685	21746	24018	12093	1218	no	yes
+42009	Bedford County, Pennsylvania	3108	5103	6008	3582	584	no	yes
+42011	Berks County, Pennsylvania	25354	30177	44798	37374	2044	no	yes
+42013	Blair County, Pennsylvania	11017	13940	16864	8266	1015	no	yes
+42015	Bradford County, Pennsylvania	4302	7106	7727	4722	553	no	yes
+42017	Bucks County, Pennsylvania	25584	56675	58932	60892	2696	no	no
+42019	Butler County, Pennsylvania	9130	16319	24477	15135	1273	no	yes
+42021	Cambria County, Pennsylvania	13912	18989	19944	8852	956	no	yes
+42023	Cameron County, Pennsylvania	681	652	804	278	162	yes	yes
+42025	Carbon County, Pennsylvania	4326	5281	8059	4855	822	no	yes
+42027	Centre County, Pennsylvania	7766	9906	20065	10613	1207	no	yes
+42029	Chester County, Pennsylvania	19195	34692	47313	51725	2215	no	no
+42031	Clarion County, Pennsylvania	2932	4431	4359	2807	400	no	yes
+42033	Clearfield County, Pennsylvania	6116	9092	10006	5846	782	no	yes
+42035	Clinton County, Pennsylvania	2780	3802	4283	2712	395	no	yes
+42037	Columbia County, Pennsylvania	4543	6025	8285	4656	627	no	yes
+42039	Crawford County, Pennsylvania	6543	9189	10028	5906	658	no	yes
+42041	Cumberland County, Pennsylvania	12950	17730	31983	20270	1522	no	yes
+42043	Dauphin County, Pennsylvania	22902	22046	38645	22016	1718	yes	yes
+42045	Delaware County, Pennsylvania	41964	57257	65273	48949	2111	no	yes
+42047	Elk County, Pennsylvania	2646	4223	4553	2011	467	no	yes
+42049	Erie County, Pennsylvania	21281	29601	36553	19899	1669	no	yes
+42051	Fayette County, Pennsylvania	12202	16631	18260	9576	1040	no	yes
+42053	Forest County, Pennsylvania	463	474	759	169	98	no	yes
+42055	Franklin County, Pennsylvania	7671	11834	17225	13164	1200	no	yes
+42057	Fulton County, Pennsylvania	832	1419	1945	1277	198	no	yes
+42059	Greene County, Pennsylvania	2999	4206	4082	3000	453	no	yes
+42061	Huntingdon County, Pennsylvania	3198	4265	5044	3201	372	no	yes
+42063	Indiana County, Pennsylvania	6016	9532	10826	5447	719	no	yes
+42065	Jefferson County, Pennsylvania	3761	5041	5626	3075	403	no	yes
+42067	Juniata County, Pennsylvania	1256	2021	2239	1725	238	no	yes
+42069	Lackawanna County, Pennsylvania	19673	22635	29426	16732	1355	no	yes
+42071	Lancaster County, Pennsylvania	24248	37131	53057	50018	2268	no	yes
+42073	Lawrence County, Pennsylvania	7610	11122	11930	6440	807	no	yes
+42075	Lebanon County, Pennsylvania	7551	11053	15148	11646	1109	no	yes
+42077	Lehigh County, Pennsylvania	23133	26299	38734	32954	2046	no	yes
+42079	Luzerne County, Pennsylvania	30584	33656	44075	24567	1654	no	yes
+42081	Lycoming County, Pennsylvania	9088	12062	14781	8406	939	no	yes
+42083	McKean County, Pennsylvania	4309	5141	5111	3075	451	no	yes
+42085	Mercer County, Pennsylvania	9079	13112	15649	7892	850	no	yes
+42087	Mifflin County, Pennsylvania	3655	4934	5258	3407	586	no	yes
+42089	Monroe County, Pennsylvania	5565	6850	14706	14798	1318	no	no
+42091	Montgomery County, Pennsylvania	45502	66996	92902	77930	2822	no	yes
+42093	Montour County, Pennsylvania	1206	1575	2533	1177	327	no	yes
+42095	Northampton County, Pennsylvania	16200	22560	31968	25786	1600	no	yes
+42097	Northumberland County, Pennsylvania	9077	9835	12124	6784	859	no	yes
+42099	Perry County, Pennsylvania	2170	3925	4738	3862	454	no	yes
+42101	Philadelphia County, Pennsylvania	179052	164788	262989	115059	5453	yes	yes
+42103	Pike County, Pennsylvania	1577	1649	6139	4692	744	no	yes
+42105	Potter County, Pennsylvania	1282	1915	2016	1205	198	no	yes
+42107	Schuylkill County, Pennsylvania	14413	15644	17170	10079	1000	no	yes
+42109	Snyder County, Pennsylvania	1833	3420	3759	3272	427	no	yes
+42111	Somerset County, Pennsylvania	5771	8631	8679	4966	619	no	yes
+42113	Sullivan County, Pennsylvania	527	634	798	360	107	no	yes
+42115	Susquehanna County, Pennsylvania	2505	4249	4655	2800	335	no	yes
+42117	Tioga County, Pennsylvania	2760	4352	4526	2998	420	no	yes
+42119	Union County, Pennsylvania	1951	3059	4165	2831	493	no	yes
+42121	Venango County, Pennsylvania	4902	6737	6398	3785	542	no	yes
+42123	Warren County, Pennsylvania	3622	4960	5187	2467	415	no	yes
+42125	Washington County, Pennsylvania	15668	22507	26988	15863	1328	no	yes
+42127	Wayne County, Pennsylvania	2583	3660	6628	3455	564	no	yes
+42129	Westmoreland County, Pennsylvania	27643	41647	49353	25529	1720	no	yes
+42131	Wyoming County, Pennsylvania	1648	3032	3023	1764	277	no	yes
+42133	York County, Pennsylvania	21806	32635	47401	39747	2185	no	yes
+44001	Bristol County, Rhode Island	2710	4970	5948	3818	697	no	yes
+44003	Kent County, Rhode Island	10978	16818	21166	13971	1484	no	yes
+44005	Newport County, Rhode Island	6330	8061	11255	5433	870	no	yes
+44007	Providence County, Rhode Island	55358	54580	81897	54039	2909	yes	yes
+44009	Washington County, Rhode Island	6012	9480	13898	9491	1077	no	yes
+45001	Abbeville County, South Carolina	1601	2331	2933	1814	469	no	yes
+45003	Aiken County, South Carolina	6976	11418	18977	12660	1380	no	yes
+45005	Allendale County, South Carolina	786	1242	1199	592	243	no	yes
+45007	Anderson County, South Carolina	8949	13854	23589	17173	1652	no	yes
+45009	Bamberg County, South Carolina	1207	1971	1841	665	325	no	yes
+45011	Barnwell County, South Carolina	1269	2263	2801	1412	384	no	yes
+45013	Beaufort County, South Carolina	3707	5776	21240	12106	1635	no	yes
+45015	Berkeley County, South Carolina	3710	11968	24043	22343	1912	no	yes
+45017	Calhoun County, South Carolina	748	1390	1953	1136	402	no	yes
+45019	Charleston County, South Carolina	19051	27687	58945	27854	2329	no	yes
+45021	Cherokee County, South Carolina	2522	4528	7241	3979	739	no	yes
+45023	Chester County, South Carolina	1909	3325	3806	2310	487	no	yes
+45025	Chesterfield County, South Carolina	2634	4256	5726	3711	673	no	yes
+45027	Clarendon County, South Carolina	1489	3219	3844	2291	464	no	yes
+45029	Colleton County, South Carolina	2005	3642	5141	2903	788	no	yes
+45031	Darlington County, South Carolina	3709	7242	8633	4461	883	no	yes
+45033	Dillon County, South Carolina	1746	3698	3386	2313	538	no	yes
+45035	Dorchester County, South Carolina	2508	7183	15449	15375	1543	no	yes
+45037	Edgefield County, South Carolina	982	2020	2397	1933	423	no	yes
+45039	Fairfield County, South Carolina	1231	2388	2824	1318	415	no	yes
+45041	Florence County, South Carolina	6642	12373	17096	10034	1333	no	yes
+45043	Georgetown County, South Carolina	2403	4972	7398	4311	818	no	yes
+45045	Greenville County, South Carolina	21068	29054	62767	44401	2938	no	yes
+45047	Greenwood County, South Carolina	4199	5892	9880	4705	889	no	yes
+45049	Hampton County, South Carolina	1251	2110	2361	1256	368	no	yes
+45051	Horry County, South Carolina	6344	10504	46507	23464	2192	no	yes
+45053	Jasper County, South Carolina	900	1709	3482	2120	684	no	yes
+45055	Kershaw County, South Carolina	2481	4381	6965	6143	797	no	yes
+45057	Lancaster County, South Carolina	3095	6035	11293	7903	1252	no	yes
+45059	Laurens County, South Carolina	3398	5304	7813	5639	866	no	yes
+45061	Lee County, South Carolina	1009	2277	2372	1405	425	no	yes
+45063	Lexington County, South Carolina	7676	15941	32469	27144	1847	no	yes
+45065	McCormick County, South Carolina	479	869	1298	259	251	no	yes
+45067	Marion County, South Carolina	2146	3961	5260	1884	653	no	yes
+45069	Marlboro County, South Carolina	1946	3736	4418	1164	462	no	yes
+45071	Newberry County, South Carolina	2436	3145	4362	2770	604	no	yes
+45073	Oconee County, South Carolina	3390	4977	8816	6250	949	no	yes
+45075	Orangeburg County, South Carolina	5016	9168	11663	5370	957	no	yes
+45077	Pickens County, South Carolina	4515	7575	14991	10431	1261	no	yes
+45079	Richland County, South Carolina	19125	24320	56984	30183	2450	no	yes
+45081	Saluda County, South Carolina	1018	1797	1965	1712	367	no	yes
+45083	Spartanburg County, South Carolina	13470	20998	34407	29830	1968	no	yes
+45085	Sumter County, South Carolina	4704	10064	13038	7657	1180	no	yes
+45087	Union County, South Carolina	2064	3289	4201	1768	474	no	yes
+45089	Williamsburg County, South Carolina	1971	4677	4334	1963	628	no	yes
+45091	York County, South Carolina	5894	11625	26495	27977	1863	no	no
+46003	Aurora County, South Dakota	299	357	353	226	66	no	yes
+46005	Beadle County, South Dakota	1905	1823	2490	1870	411	yes	yes
+46007	Bennett County, South Dakota	209	351	171	263	106	no	no
+46009	Bon Homme County, South Dakota	718	700	777	324	115	yes	yes
+46011	Brookings County, South Dakota	1871	2113	4881	2966	572	no	yes
+46013	Brown County, South Dakota	3325	3576	6203	3025	704	no	yes
+46015	Brule County, South Dakota	459	525	638	365	130	no	yes
+46017	Buffalo County, South Dakota	52	239	173	174	74	no	no
+46019	Butte County, South Dakota	716	871	1128	988	308	no	yes
+46021	Campbell County, South Dakota	150	222	227	128	65	no	yes
+46023	Charles Mix County, South Dakota	769	1021	957	731	163	no	yes
+46025	Clark County, South Dakota	447	457	409	242	94	no	yes
+46027	Clay County, South Dakota	1145	1050	2123	834	361	yes	yes
+46029	Codington County, South Dakota	1889	2119	4108	2410	595	no	yes
+46031	Corson County, South Dakota	252	636	253	396	77	no	no
+46033	Custer County, South Dakota	448	574	1194	630	297	no	yes
+46035	Davison County, South Dakota	1772	1690	3358	1494	469	yes	yes
+46037	Day County, South Dakota	758	798	820	473	151	no	yes
+46039	Deuel County, South Dakota	414	553	530	398	125	no	yes
+46041	Dewey County, South Dakota	313	646	471	575	120	no	no
+46043	Douglas County, South Dakota	305	443	312	224	77	no	yes
+46045	Edmunds County, South Dakota	379	488	434	297	119	no	yes
+46047	Fall River County, South Dakota	880	742	1179	418	235	yes	yes
+46049	Faulk County, South Dakota	288	332	367	141	96	no	yes
+46051	Grant County, South Dakota	754	952	982	612	234	no	yes
+46053	Gregory County, South Dakota	572	606	608	270	101	no	yes
+46055	Haakon County, South Dakota	229	330	187	113	77	no	yes
+46057	Hamlin County, South Dakota	453	480	471	651	118	no	no
+46059	Hand County, South Dakota	383	500	533	258	100	no	yes
+46061	Hanson County, South Dakota	245	364	227	306	78	no	no
+46063	Harding County, South Dakota	139	195	195	61	66	no	yes
+46065	Hughes County, South Dakota	1328	1486	2449	1425	401	no	yes
+46067	Hutchinson County, South Dakota	829	872	888	497	144	no	yes
+46069	Hyde County, South Dakota	187	205	157	114	63	no	yes
+46071	Jackson County, South Dakota	199	410	207	292	101	no	no
+46073	Jerauld County, South Dakota	272	298	273	153	80	no	yes
+46075	Jones County, South Dakota	141	143	106	66	47	no	yes
+46077	Kingsbury County, South Dakota	648	630	673	402	96	yes	yes
+46079	Lake County, South Dakota	992	971	1437	781	267	yes	yes
+46081	Lawrence County, South Dakota	1730	1664	4187	1812	570	yes	yes
+46083	Lincoln County, South Dakota	911	1539	6439	6909	826	no	no
+46085	Lyman County, South Dakota	267	448	382	243	91	no	yes
+46087	McCook County, South Dakota	527	643	545	500	101	no	yes
+46089	McPherson County, South Dakota	336	356	350	133	65	no	yes
+46091	Marshall County, South Dakota	454	559	537	254	126	no	yes
+46093	Meade County, South Dakota	1092	2383	2864	2638	561	no	yes
+46095	Mellette County, South Dakota	139	253	220	107	80	no	yes
+46097	Miner County, South Dakota	329	339	289	166	70	no	yes
+46099	Minnehaha County, South Dakota	9911	10680	28716	17824	1440	no	yes
+46101	Moody County, South Dakota	555	702	686	716	158	no	no
+46102	Oglala Lakota County, South Dakota			443	1798	431		no
+46103	Pennington County, South Dakota	5285	7163	15276	7494	1076	no	yes
+46105	Perkins County, South Dakota	411	471	396	170	99	no	yes
+46107	Potter County, South Dakota	335	384	391	144	78	no	yes
+46109	Roberts County, South Dakota	923	1146	1075	759	152	no	yes
+46111	Sanborn County, South Dakota	240	308	312	189	82	no	yes
+46113	SHANNON COUNTY	275	1402				no	
+46115	Spink County, South Dakota	832	837	893	444	136	no	yes
+46117	Stanley County, South Dakota	166	288	443	226	129	no	yes
+46119	Sully County, South Dakota	135	221	218	50	51	no	yes
+46121	Todd County, South Dakota	293	928	679	912	248	no	no
+46123	Tripp County, South Dakota	567	758	865	374	182	no	yes
+46125	Turner County, South Dakota	812	879	1086	729	162	no	yes
+46127	Union County, South Dakota	866	1141	1818	1437	345	no	yes
+46129	Walworth County, South Dakota	624	686	840	479	226	no	yes
+46135	Yankton County, South Dakota	1652	1711	3735	1580	445	no	yes
+46137	Ziebach County, South Dakota	108	299	121	253	62	no	no
+47001	Anderson County, Tennessee	5137	6649	10167	6237	945	no	yes
+47003	Bedford County, Tennessee	1928	2867	4760	4754	819	no	yes
+47005	Benton County, Tennessee	1165	1407	2392	1173	414	no	yes
+47007	Bledsoe County, Tennessee	510	949	1065	935	297	no	yes
+47009	Blount County, Tennessee	5185	7691	14735	10407	1111	no	yes
+47011	Bradley County, Tennessee	3828	7240	10848	9510	1125	no	yes
+47013	Campbell County, Tennessee	2322	3733	4784	3069	589	no	yes
+47015	Cannon County, Tennessee	663	1072	1828	1292	358	no	yes
+47017	Carroll County, Tennessee	1976	2715	3601	2121	462	no	yes
+47019	Carter County, Tennessee	3253	5000	8246	3926	793	no	yes
+47021	Cheatham County, Tennessee	929	2543	3526	3394	560	no	yes
+47023	Chester County, Tennessee	830	1203	1623	1676	429	no	no
+47025	Claiborne County, Tennessee	1357	2604	4440	2662	583	no	yes
+47027	Clay County, Tennessee	491	770	1115	794	309	no	yes
+47029	Cocke County, Tennessee	1951	2974	4074	2630	647	no	yes
+47031	Coffee County, Tennessee	2557	3967	6698	4929	768	no	yes
+47033	Crockett County, Tennessee	1140	1475	1423	1182	285	no	yes
+47035	Cumberland County, Tennessee	1636	3068	7648	4639	799	no	yes
+47037	Davidson County, Tennessee	44946	42391	120293	54748	3573	yes	yes
+47039	Decatur County, Tennessee	838	1013	1336	919	279	no	yes
+47041	DeKalb County, Tennessee	948	1313	2229	1616	459	no	yes
+47043	Dickson County, Tennessee	1859	3202	4818	4073	713	no	yes
+47045	Dyer County, Tennessee	2810	3485	4784	2493	715	no	yes
+47047	Fayette County, Tennessee	1143	2852	4155	3187	528	no	yes
+47049	Fentress County, Tennessee	901	1683	2623	1726	516	no	yes
+47051	Franklin County, Tennessee	1883	3403	5621	3228	659	no	yes
+47053	Gibson County, Tennessee	3922	4732	5483	4250	724	no	yes
+47055	Giles County, Tennessee	1704	2459	3376	2210	502	no	yes
+47057	Grainger County, Tennessee	829	1782	2882	1845	473	no	yes
+47059	Greene County, Tennessee	3576	5379	8616	5072	883	no	yes
+47061	Grundy County, Tennessee	724	1592	1401	915	253	no	yes
+47063	Hamblen County, Tennessee	2943	5161	7316	5935	1004	no	yes
+47065	Hamilton County, Tennessee	22745	28385	46835	26344	2071	no	yes
+47067	Hancock County, Tennessee	373	712	1013	691	202	no	yes
+47069	Hardeman County, Tennessee	1549	2466	3358	1517	511	no	yes
+47071	Hardin County, Tennessee	1447	2258	3519	1757	486	no	yes
+47073	Hawkins County, Tennessee	2543	4661	6351	4203	746	no	yes
+47075	Haywood County, Tennessee	1274	2179	2366	1209	418	no	yes
+47077	Henderson County, Tennessee	1391	2119	3199	2436	572	no	yes
+47079	Henry County, Tennessee	2430	2632	4860	1857	508	no	yes
+47081	Hickman County, Tennessee	880	1525	1941	2122	470	no	no
+47083	Houston County, Tennessee	407	720	837	624	194	no	yes
+47085	Humphreys County, Tennessee	1054	1734	2105	1322	381	no	yes
+47087	Jackson County, Tennessee	605	957	1397	831	321	no	yes
+47089	Jefferson County, Tennessee	1791	3092	5248	4607	800	no	yes
+47091	Johnson County, Tennessee	789	1350	2233	1446	464	no	yes
+47093	Knox County, Tennessee	27230	29689	62236	38653	2396	no	yes
+47095	Lake County, Tennessee	533	747	808	448	187	no	yes
+47097	Lauderdale County, Tennessee	1779	2526	2815	1866	396	no	yes
+47099	Lawrence County, Tennessee	2155	3602	4856	3492	584	no	yes
+47101	Lewis County, Tennessee	543	905	1656	991	367	no	yes
+47103	Lincoln County, Tennessee	1804	2670	4491	2913	684	no	yes
+47105	Loudon County, Tennessee	1921	2882	5763	4136	736	no	yes
+47107	McMinn County, Tennessee	2663	4355	5476	4853	702	no	yes
+47109	McNairy County, Tennessee	1569	2230	2832	2005	431	no	yes
+47111	Macon County, Tennessee	1005	1531	2264	2206	589	no	yes
+47113	Madison County, Tennessee	6136	7130	13157	7197	1011	no	yes
+47115	Marion County, Tennessee	1427	2753	2953	2577	579	no	yes
+47117	Marshall County, Tennessee	1455	1948	3566	3337	635	no	yes
+47119	Maury County, Tennessee	3577	5241	11465	8551	1104	no	yes
+47121	Meigs County, Tennessee	400	844	1605	1103	339	no	yes
+47123	Monroe County, Tennessee	1623	3120	5417	3551	733	no	yes
+47125	Montgomery County, Tennessee	4444	8340	21059	20870	1988	no	yes
+47127	Moore County, Tennessee	219	519	728	499	211	no	yes
+47129	Morgan County, Tennessee	848	1848	1828	1490	389	no	yes
+47131	Obion County, Tennessee	2602	3366	4163	2453	443	no	yes
+47133	Overton County, Tennessee	988	1844	2836	2217	454	no	yes
+47135	Perry County, Tennessee	449	575	799	765	263	no	yes
+47137	Pickett County, Tennessee	257	438	748	198	181	no	yes
+47139	Polk County, Tennessee	754	1560	2204	1400	383	no	yes
+47141	Putnam County, Tennessee	3334	4226	9665	6214	996	no	yes
+47143	Rhea County, Tennessee	1523	2580	3454	3021	688	no	yes
+47145	Roane County, Tennessee	2978	5133	6341	4254	733	no	yes
+47147	Robertson County, Tennessee	2072	4048	6216	6991	886	no	no
+47149	Rutherford County, Tennessee	5131	8605	30559	33313	2275	no	no
+47151	Scott County, Tennessee	1026	2248	2430	1859	464	no	yes
+47153	Sequatchie County, Tennessee	458	962	1276	1209	353	no	yes
+47155	Sevier County, Tennessee	2433	4197	11207	8066	1090	no	yes
+47157	Shelby County, Tennessee	61883	78499	124335	71435	3474	no	yes
+47159	Smith County, Tennessee	935	1494	2007	1765	362	no	yes
+47161	Stewart County, Tennessee	506	892	1656	897	294	no	yes
+47163	Sullivan County, Tennessee	9478	14657	21990	11928	1396	no	yes
+47165	Sumner County, Tennessee	4123	9983	18800	18400	1515	no	yes
+47167	Tipton County, Tennessee	1963	3756	5546	5049	706	no	yes
+47169	Trousdale County, Tennessee	420	575	991	774	332	no	yes
+47171	Unicoi County, Tennessee	1081	1591	2382	1422	477	no	yes
+47173	Union County, Tennessee	589	1283	1641	1802	399	no	no
+47175	Van Buren County, Tennessee	222	512	706	695	242	no	yes
+47177	Warren County, Tennessee	2333	3375	4771	3221	630	no	yes
+47179	Washington County, Tennessee	6447	8454	17984	9704	1204	no	yes
+47181	Wayne County, Tennessee	830	1501	1732	1110	329	no	yes
+47183	Weakley County, Tennessee	2371	2802	3629	2560	533	no	yes
+47185	White County, Tennessee	1229	1988	3185	1963	502	no	yes
+47187	Williamson County, Tennessee	2232	7064	17461	26307	1744	no	no
+47189	Wilson County, Tennessee	2912	6330	13249	15177	1416	no	no
+48001	Anderson County, Texas	2790	3366	4459	4627	837	no	no
+48003	Andrews County, Texas	686	1453	1577	2340	558	no	no
+48005	Angelina County, Texas	4222	6848	8351	8131	950	no	yes
+48007	Aransas County, Texas	982	1349	4021	2093	617	no	yes
+48009	Archer County, Texas	517	742	907	718	183	no	yes
+48011	Armstrong County, Texas	166	177	176	118	69	no	yes
+48013	Atascosa County, Texas	1526	2899	4131	5039	835	no	no
+48015	Austin County, Texas	1512	1803	2838	3187	554	no	no
+48017	Bailey County, Texas	461	845	489	788	290	no	no
+48019	Bandera County, Texas	704	585	2740	1570	482	yes	yes
+48021	Bastrop County, Texas	1930	2440	8237	9814	1390	no	no
+48023	Baylor County, Texas	550	392	385	202	133	yes	yes
+48025	Bee County, Texas	1423	2859	2663	2340	645	no	yes
+48027	Bell County, Texas	10146	15432	38945	32939	2392	no	yes
+48029	Bexar County, Texas	66115	107619	213613	192571	5989	no	yes
+48031	Blanco County, Texas	454	423	1209	824	319	yes	yes
+48033	Borden County, Texas	42	91	42	63	38	no	no
+48035	Bosque County, Texas	1527	1083	2009	1582	346	yes	yes
+48037	Bowie County, Texas	6289	7440	11522	7685	1062	no	yes
+48039	Brazoria County, Texas	8430	18793	27840	39710	2363	no	no
+48041	Brazos County, Texas	7437	7668	27719	20436	1796	no	yes
+48043	Brewster County, Texas	740	666	2006	584	449	yes	yes
+48045	Briscoe County, Texas	219	247	192	88	72	no	yes
+48047	Brooks County, Texas	440	1020	945	608	443	no	yes
+48049	Brown County, Texas	3071	2972	4690	2619	585	yes	yes
+48051	Burleson County, Texas	1046	1221	2351	1599	439	no	yes
+48053	Burnet County, Texas	1441	1533	4947	4067	748	no	yes
+48055	Caldwell County, Texas	1671	2203	4152	4299	690	no	no
+48057	Calhoun County, Texas	1134	2210	1903	1928	740	no	no
+48059	Callahan County, Texas	875	1037	1516	803	297	no	yes
+48061	Cameron County, Texas	8754	25897	29728	45495	2243	no	no
+48063	Camp County, Texas	790	923	1174	1219	347	no	no
+48065	Carson County, Texas	493	689	768	406	190	no	yes
+48067	Cass County, Texas	2242	2986	3461	2441	492	no	yes
+48069	Castro County, Texas	490	1269	441	774	239	no	no
+48071	Chambers County, Texas	1037	2132	2929	5442	877	no	no
+48073	Cherokee County, Texas	3239	3628	4288	4831	695	no	no
+48075	Childress County, Texas	746	592	502	317	185	yes	yes
+48077	Clay County, Texas	760	905	1014	805	212	no	yes
+48079	Cochran County, Texas	249	518	262	307	87	no	no
+48081	Coke County, Texas	291	253	528	237	129	yes	yes
+48083	Coleman County, Texas	1173	859	1219	485	256	yes	yes
+48085	Collin County, Texas	6308	18182	93158	120533	3531	no	no
+48087	Collingsworth County, Texas	479	421	172	295	107	yes	no
+48089	Colorado County, Texas	1707	1775	2137	1277	422	no	yes
+48091	Comal County, Texas	2342	3697	16564	15064	1438	no	yes
+48093	Comanche County, Texas	1223	1086	1386	1075	289	yes	yes
+48095	Concho County, Texas	260	269	280	111	93	no	yes
+48097	Cooke County, Texas	2234	2667	4015	4233	665	no	no
+48099	Coryell County, Texas	1976	5182	6565	7208	866	no	no
+48101	Cottle County, Texas	302	237	180	72	96	yes	yes
+48103	Crane County, Texas	264	520	451	346	256	no	yes
+48105	Crockett County, Texas	309	524	403	281	253	no	yes
+48107	Crosby County, Texas	571	956	528	501	152	no	yes
+48109	Culberson County, Texas	141	408	401	144	192	no	yes
+48111	Dallam County, Texas	590	680	775	905	338	no	no
+48113	Dallas County, Texas	145815	152838	301277	244886	6544	no	yes
+48115	Dawson County, Texas	1050	1713	1278	1079	331	no	yes
+48117	Deaf Smith County, Texas	981	2550	1279	2117	443	no	no
+48119	Delta County, Texas	541	418	532	542	199	yes	no
+48121	Denton County, Texas	9319	14650	81319	95375	3430	no	no
+48123	DeWitt County, Texas	1848	1709	2210	1323	394	yes	yes
+48125	Dickens County, Texas	361	315	250	125	71	yes	yes
+48127	Dimmit County, Texas	458	1438	834	835	368	no	no
+48129	Donley County, Texas	397	331	358	143	107	yes	yes
+48131	Duval County, Texas	648	1484	1136	605	339	no	yes
+48133	Eastland County, Texas	2194	1563	2096	1300	420	yes	yes
+48135	Ector County, Texas	7729	12416	17511	18569	1845	no	no
+48137	Edwards County, Texas	152	222	160	103	113	no	yes
+48139	Ellis County, Texas	3583	6531	13114	22462	1578	no	no
+48141	El Paso County, Texas	22854	57834	72020	90071	3610	no	no
+48143	Erath County, Texas	2204	1840	4229	3660	578	yes	yes
+48145	Falls County, Texas	2039	1567	2104	1184	462	yes	yes
+48147	Fannin County, Texas	2336	2131	3272	3430	508	yes	no
+48149	Fayette County, Texas	1950	1611	2935	2006	465	yes	yes
+48151	Fisher County, Texas	526	547	384	368	103	no	yes
+48153	Floyd County, Texas	676	1017	383	489	158	no	no
+48155	Foard County, Texas	241	185	175	71	73	yes	yes
+48157	Fort Bend County, Texas	4784	15644	46155	104621	4083	no	no
+48159	Franklin County, Texas	575	638	769	749	274	no	yes
+48161	Freestone County, Texas	1458	1341	1931	1803	391	yes	yes
+48163	Frio County, Texas	733	1684	1367	1132	448	no	yes
+48165	Gaines County, Texas	708	1492	1542	2331	548	no	no
+48167	Galveston County, Texas	14733	20272	38914	32117	2142	no	yes
+48169	Garza County, Texas	363	570	387	410	183	no	no
+48171	Gillespie County, Texas	1166	1147	3129	2239	574	yes	yes
+48173	Glasscock County, Texas	59	161	95	99	71	no	no
+48175	Goliad County, Texas	362	535	960	611	227	no	yes
+48177	Gonzales County, Texas	1472	1690	2214	1597	489	no	yes
+48179	Gray County, Texas	2323	2409	2153	1796	443	no	yes
+48181	Grayson County, Texas	7888	8319	14518	12768	1291	no	yes
+48183	Gregg County, Texas	7830	9948	13069	11797	1303	no	yes
+48185	Grimes County, Texas	1155	1349	2569	2408	655	no	yes
+48187	Guadalupe County, Texas	2890	4941	13772	19030	1579	no	no
+48189	Hale County, Texas	2335	3982	2925	3033	590	no	no
+48191	Hall County, Texas	600	509	303	236	105	yes	yes
+48193	Hamilton County, Texas	926	638	1165	548	255	yes	yes
+48195	Hansford County, Texas	474	652	474	480	189	no	no
+48197	Hardeman County, Texas	669	557	420	240	132	yes	yes
+48199	Hardin County, Texas	2285	4633	5374	5425	866	no	no
+48201	Harris County, Texas	211299	251139	486685	467670	8935	no	yes
+48203	Harrison County, Texas	3897	5351	6812	6131	934	no	yes
+48205	Hartley County, Texas	199	433	457	345	201	no	yes
+48207	Haskell County, Texas	717	661	618	375	167	yes	yes
+48209	Hays County, Texas	2531	3603	23456	24657	2237	no	no
+48211	Hemphill County, Texas	344	587	542	291	145	no	yes
+48213	Henderson County, Texas	3273	3815	8788	7004	951	no	yes
+48215	Hidalgo County, Texas	10102	35904	51587	103110	3518	no	no
+48217	Hill County, Texas	2530	2162	4071	2935	433	yes	yes
+48219	Hockley County, Texas	1317	2575	1948	2028	362	no	no
+48221	Hood County, Texas	1165	1552	6340	5067	830	no	yes
+48223	Hopkins County, Texas	2129	2424	3445	3408	456	no	yes
+48225	Houston County, Texas	1793	1717	2436	1491	405	yes	yes
+48227	Howard County, Texas	2624	3148	3971	3649	591	no	yes
+48229	Hudspeth County, Texas	123	350	260	235	110	no	yes
+48231	Hunt County, Texas	4829	5011	9358	10060	1076	no	no
+48233	Hutchinson County, Texas	1964	2524	2266	1160	347	no	yes
+48235	Irion County, Texas	112	147	136	107	78	no	yes
+48237	Jack County, Texas	685	659	801	696	251	yes	yes
+48239	Jackson County, Texas	969	1434	1282	1943	459	no	no
+48241	Jasper County, Texas	2092	3338	3843	2914	677	no	yes
+48243	Jeff Davis County, Texas	130	161	338	165	181	no	yes
+48245	Jefferson County, Texas	20025	24843	27877	21120	1964	no	yes
+48247	Jim Hogg County, Texas	233	633	476	449	220	no	yes
+48249	Jim Wells County, Texas	1803	4450	2719	4171	741	no	no
+48251	Johnson County, Texas	3966	7518	12571	19478	1416	no	no
+48253	Jones County, Texas	1507	1622	1557	1330	367	no	yes
+48255	Karnes County, Texas	932	1423	1311	877	348	no	yes
+48257	Kaufman County, Texas	2707	3960	9763	18699	1465	no	no
+48259	Kendall County, Texas	765	1077	3841	4067	722	no	no
+48261	Kenedy County, Texas	32	60	9	13	17	no	no
+48263	Kent County, Texas	88	106	120	14	60	no	yes
+48265	Kerr County, Texas	2633	2242	6704	3888	690	yes	yes
+48267	Kimble County, Texas	377	364	786	351	213	yes	yes
+48269	King County, Texas	32	46	13	13	25	no	no
+48271	Kinney County, Texas	162	234	334	164	175	no	yes
+48273	Kleberg County, Texas	1983	3581	2972	3360	754	no	no
+48275	Knox County, Texas	495	456	325	256	89	yes	yes
+48277	Lamar County, Texas	3842	4038	5728	4524	750	no	yes
+48279	Lamb County, Texas	1270	1919	1466	1120	302	no	yes
+48281	Lampasas County, Texas	1018	1191	1940	1790	406	no	yes
+48283	La Salle County, Texas	359	654	377	500	230	no	no
+48285	Lavaca County, Texas	1795	1728	2643	1587	377	yes	yes
+48287	Lee County, Texas	879	1075	1535	1814	541	no	no
+48289	Leon County, Texas	1078	837	1869	1260	407	yes	yes
+48291	Liberty County, Texas	3057	5127	6504	10551	1370	no	no
+48293	Limestone County, Texas	2199	1592	2360	1980	394	yes	yes
+48295	Lipscomb County, Texas	296	393	260	311	87	no	no
+48297	Live Oak County, Texas	600	1053	1300	848	328	no	yes
+48299	Llano County, Texas	973	578	3361	1560	502	yes	yes
+48301	Loving County, Texas	5	9	23	0	28	no	yes
+48303	Lubbock County, Texas	15589	20684	37875	25964	2184	no	yes
+48305	Lynn County, Texas	523	974	399	662	153	no	no
+48307	McCulloch County, Texas	919	740	1198	516	269	yes	yes
+48309	McLennan County, Texas	14488	16024	26623	23818	1879	no	yes
+48311	McMullen County, Texas	67	84	36	26	34	no	yes
+48313	Madison County, Texas	771	792	1176	1299	619	no	no
+48315	Marion County, Texas	948	982	1671	507	282	no	yes
+48317	Martin County, Texas	272	514	321	617	210	no	no
+48319	Mason County, Texas	370	305	541	360	203	yes	yes
+48321	Matagorda County, Texas	2860	4014	5106	3450	800	no	yes
+48323	Maverick County, Texas	919	4147	4348	6011	923	no	no
+48325	Medina County, Texas	1302	2601	3791	4594	734	no	no
+48327	Menard County, Texas	250	208	437	87	167	yes	yes
+48329	Midland County, Texas	6097	8578	18935	18927	2098	no	yes
+48331	Milam County, Texas	2019	2245	2830	2508	533	no	yes
+48333	Mills County, Texas	422	346	477	344	136	yes	yes
+48335	Mitchell County, Texas	806	856	823	479	212	no	yes
+48337	Montague County, Texas	1708	1489	2289	1631	388	yes	yes
+48339	Montgomery County, Texas	5687	15808	52248	68585	3659	no	no
+48341	Moore County, Texas	858	1876	2030	2291	545	no	no
+48343	Morris County, Texas	1032	1490	1388	1049	290	no	yes
+48345	Motley County, Texas	241	173	119	60	50	yes	yes
+48347	Nacogdoches County, Texas	3966	3952	7274	5025	809	yes	yes
+48349	Navarro County, Texas	3348	3241	4588	5072	761	yes	no
+48351	Newton County, Texas	858	1441	1496	904	308	no	yes
+48353	Nolan County, Texas	1459	1634	1880	1236	362	no	yes
+48355	Nueces County, Texas	16764	30142	33755	29896	2221	no	yes
+48357	Ochiltree County, Texas	693	1002	1110	983	331	no	yes
+48359	Oldham County, Texas	116	212	121	224	75	no	no
+48361	Orange County, Texas	4414	9700	8109	8035	1037	no	yes
+48363	Palo Pinto County, Texas	2041	2313	2868	2216	466	no	yes
+48365	Panola County, Texas	1573	2096	2450	2096	516	no	yes
+48367	Parker County, Texas	2681	4710	11085	15304	1329	no	no
+48369	Parmer County, Texas	545	1296	474	936	238	no	no
+48371	Pecos County, Texas	754	1688	1552	1248	448	no	yes
+48373	Polk County, Texas	1878	2393	4597	4410	716	no	yes
+48375	Potter County, Texas	10052	9097	13944	9443	1150	yes	yes
+48377	Presidio County, Texas	392	581	942	323	335	no	yes
+48379	Rains County, Texas	410	431	1059	756	340	no	yes
+48381	Randall County, Texas	4839	7741	16551	11906	1333	no	yes
+48383	Reagan County, Texas	178	503	295	374	152	no	no
+48385	Real County, Texas	202	230	467	92	156	no	yes
+48387	Red River County, Texas	1524	1507	1408	975	289	yes	yes
+48389	Reeves County, Texas	833	1900	1296	1119	417	no	yes
+48391	Refugio County, Texas	681	1007	705	379	167	no	yes
+48393	Roberts County, Texas	83	143	112	85	54	no	yes
+48395	Robertson County, Texas	1667	1364	1873	1518	360	yes	yes
+48397	Rockwall County, Texas	729	1682	7065	13235	1163	no	no
+48399	Runnels County, Texas	1151	1115	1081	781	236	yes	yes
+48401	Rusk County, Texas	3233	4006	4252	4419	709	no	no
+48403	Sabine County, Texas	766	758	1248	833	341	yes	yes
+48405	San Augustine County, Texas	694	843	765	582	240	no	yes
+48407	San Jacinto County, Texas	836	1181	2282	2719	596	no	no
+48409	San Patricio County, Texas	2586	7111	6356	6506	958	no	no
+48411	San Saba County, Texas	609	547	628	302	157	yes	yes
+48413	Schleicher County, Texas	188	293	220	284	146	no	no
+48415	Scurry County, Texas	1242	1878	1722	1440	455	no	yes
+48417	Shackelford County, Texas	354	364	380	301	118	no	yes
+48419	Shelby County, Texas	2035	2216	2151	2406	476	no	no
+48421	Sherman County, Texas	211	333	217	197	102	no	yes
+48423	Smith County, Texas	9817	12843	20932	19927	1695	no	yes
+48425	Somervell County, Texas	329	421	831	873	301	no	no
+48427	Starr County, Texas	899	3614	3860	6992	821	no	no
+48429	Stephens County, Texas	1061	900	1199	691	308	yes	yes
+48431	Sterling County, Texas	75	127	57	106	58	no	no
+48433	Stonewall County, Texas	223	200	155	127	76	yes	yes
+48435	Sutton County, Texas	281	597	305	279	168	no	yes
+48437	Swisher County, Texas	645	1022	827	559	222	no	yes
+48439	Tarrant County, Texas	65957	86420	208651	203562	5098	no	yes
+48441	Taylor County, Texas	8383	10261	15231	12099	1141	no	yes
+48443	Terrell County, Texas	128	165	200	23	104	no	yes
+48445	Terry County, Texas	873	1580	979	1098	350	no	no
+48447	Throckmorton County, Texas	233	161	280	122	75	yes	yes
+48449	Titus County, Texas	1686	2173	2800	3145	517	no	no
+48451	Tom Green County, Texas	6992	7977	14416	9711	1264	no	yes
+48453	Travis County, Texas	42646	36399	194806	104760	5277	yes	yes
+48455	Trinity County, Texas	892	839	2041	1010	371	yes	yes
+48457	Tyler County, Texas	1191	1607	1973	1564	381	no	yes
+48459	Upshur County, Texas	1967	2991	3885	3517	556	no	yes
+48461	Upton County, Texas	284	500	333	298	147	no	yes
+48463	Uvalde County, Texas	1294	2514	2443	2198	647	no	yes
+48465	Val Verde County, Texas	1564	4287	4052	5444	853	no	no
+48467	Van Zandt County, Texas	2380	3026	5638	5469	774	no	yes
+48469	Victoria County, Texas	4197	7594	8631	7956	1045	no	yes
+48471	Walker County, Texas	3064	2703	9488	5315	1211	yes	yes
+48473	Waller County, Texas	1159	1925	3176	5176	798	no	no
+48475	Ward County, Texas	936	1540	1111	1255	386	no	no
+48477	Washington County, Texas	1943	1983	4809	3181	689	no	yes
+48479	Webb County, Texas	3570	12876	14359	33309	1903	no	no
+48481	Wharton County, Texas	3138	4276	3894	4073	695	no	no
+48483	Wheeler County, Texas	625	677	452	575	165	no	no
+48485	Wichita County, Texas	9845	11187	15251	9303	1107	no	yes
+48487	Wilbarger County, Texas	1557	1366	1850	785	385	yes	yes
+48489	Willacy County, Texas	705	2158	1349	1851	477	no	no
+48491	Williamson County, Texas	3993	8888	59932	65133	2779	no	no
+48493	Wilson County, Texas	950	1936	3398	5744	686	no	no
+48495	Winkler County, Texas	608	1085	636	940	248	no	no
+48497	Wise County, Texas	1724	2792	4908	7279	799	no	no
+48499	Wood County, Texas	2046	2151	5380	3595	800	no	yes
+48501	Yoakum County, Texas	401	972	502	939	366	no	no
+48503	Young County, Texas	1670	1722	2323	1663	459	no	yes
+48505	Zapata County, Texas	297	761	1172	1462	388	no	no
+48507	Zavala County, Texas	416	1490	658	1144	378	no	no
+49001	Beaver County, Utah	248	477	533	808	255	no	no
+49003	Box Elder County, Utah	1485	4027	3895	6507	608	no	no
+49005	Cache County, Utah	3070	6376	6805	15227	1021	no	no
+49007	Carbon County, Utah	1269	2585	2454	1814	369	no	yes
+49009	Daggett County, Utah	39	88	118	50	40	no	yes
+49011	Davis County, Utah	4165	19037	19739	43403	1850	no	no
+49013	Duchesne County, Utah	434	1660	1309	2284	257	no	no
+49015	Emery County, Utah	421	1499	801	965	217	no	no
+49017	Garfield County, Utah	224	409	522	370	152	no	yes
+49019	Grand County, Utah	490	944	1444	927	365	no	yes
+49021	Iron County, Utah	837	2005	4267	6209	804	no	no
+49023	Juab County, Utah	310	661	524	1577	272	no	no
+49025	Kane County, Utah	242	443	1071	684	349	no	yes
+49027	Millard County, Utah	479	1021	913	1138	224	no	no
+49029	Morgan County, Utah	172	653	329	1439	242	no	no
+49031	Piute County, Utah	73	142	173	119	71	no	yes
+49033	Rich County, Utah	107	246	163	217	92	no	no
+49035	Salt Lake County, Utah	40634	70488	107332	119001	3744	no	no
+49037	San Juan County, Utah	405	1595	970	1453	239	no	no
+49039	Sanpete County, Utah	883	1624	1629	2733	371	no	no
+49041	Sevier County, Utah	766	1726	1403	2114	282	no	no
+49043	Summit County, Utah	614	1161	3376	3627	531	no	no
+49045	Tooele County, Utah	1294	3197	3422	9540	826	no	no
+49047	Uintah County, Utah	791	2564	2817	3878	546	no	no
+49049	Utah County, Utah	6774	26480	25960	86237	2440	no	no
+49051	Wasatch County, Utah	424	1000	2287	4258	580	no	no
+49053	Washington County, Utah	1160	2837	14302	18497	1592	no	no
+49055	Wayne County, Utah	101	212	244	260	116	no	no
+49057	Weber County, Utah	9185	16186	20762	28459	1617	no	no
+50001	Addison County, Vermont	1731	3149	4304	2192	393	no	yes
+50003	Bennington County, Vermont	2756	3317	5017	2375	487	no	yes
+50005	Caledonia County, Vermont	2079	2649	3801	2175	420	no	yes
+50007	Chittenden County, Vermont	8185	11956	21788	11244	1203	no	yes
+50009	Essex County, Vermont	426	648	913	419	132	no	yes
+50011	Franklin County, Vermont	2197	4007	5019	3871	583	no	yes
+50013	Grand Isle County, Vermont	289	508	889	462	167	no	yes
+50015	Lamoille County, Vermont	1365	1759	3572	2139	511	no	yes
+50017	Orange County, Vermont	1489	2452	3835	2495	436	no	yes
+50019	Orleans County, Vermont	1678	2575	3434	1967	364	no	yes
+50021	Rutland County, Vermont	4683	5734	8593	3372	671	no	yes
+50023	Washington County, Vermont	4556	5127	8365	3671	697	no	yes
+50025	Windham County, Vermont	3490	3549	6915	2529	528	no	yes
+50027	Windsor County, Vermont	4359	5069	8284	3698	708	no	yes
+51001	Accomack County, Virginia	2808	2891	4891	2323	621	no	yes
+51003	Albemarle County, Virginia	3876	5084	13442	9156	1078	no	yes
+51005	Alleghany County, Virginia	821	1606	2351	905	364	no	yes
+51007	Amelia County, Virginia	442	911	1103	1321	421	no	no
+51009	Amherst County, Virginia	1508	2925	3944	2448	515	no	yes
+51011	Appomattox County, Virginia	688	1324	1978	1449	413	no	yes
+51013	Arlington County, Virginia	28953	9429	46575	15599	1548	yes	yes
+51015	Augusta County, Virginia	2944	5668	8469	5652	877	no	yes
+51017	Bath County, Virginia	377	550	576	207	172	no	yes
+51019	Bedford County, Virginia	1843	3716	8538	6421	831	no	yes
+51021	Bland County, Virginia	366	633	812	379	251	no	yes
+51023	Botetourt County, Virginia	1234	2531	3628	2397	540	no	yes
+51025	Brunswick County, Virginia	985	1633	2230	831	325	no	yes
+51027	Buchanan County, Virginia	1383	4481	2199	1332	427	no	yes
+51029	Buckingham County, Virginia	780	1267	1794	1319	341	no	yes
+51031	Campbell County, Virginia	2289	5242	6466	4586	747	no	yes
+51033	Caroline County, Virginia	988	2013	2960	2862	554	no	yes
+51035	Carroll County, Virginia	1653	2627	3752	1692	486	no	yes
+51036	Charles City County, Virginia	286	851	930	461	225	no	yes
+51037	Charlotte County, Virginia	758	1267	1564	773	288	no	yes
+51041	Chesterfield County, Virginia	6011	16816	32037	35420	1930	no	no
+51043	Clarke County, Virginia	733	974	1602	1274	351	no	yes
+51045	Craig County, Virginia	297	398	433	378	236	no	yes
+51047	Culpeper County, Virginia	1406	2462	4011	5855	673	no	no
+51049	Cumberland County, Virginia	477	903	1039	584	259	no	yes
+51051	Dickenson County, Virginia	888	2336	1669	959	368	no	yes
+51053	Dinwiddie County, Virginia	892	2402	2672	2005	513	no	yes
+51057	Essex County, Virginia	637	910	1785	449	327	no	yes
+51059	Fairfax County, Virginia	35002	66515	100106	110604	3176	no	no
+51061	Fauquier County, Virginia	1816	4176	5910	7038	753	no	no
+51063	Floyd County, Virginia	770	1139	1989	964	376	no	yes
+51065	Fluvanna County, Virginia	608	1134	2179	2116	497	no	yes
+51067	Franklin County, Virginia	1948	3642	6116	4369	839	no	yes
+51069	Frederick County, Virginia	1648	3900	8461	8456	866	no	yes
+51071	Giles County, Virginia	1124	1882	2081	1104	356	no	yes
+51073	Gloucester County, Virginia	1252	2113	3956	3102	693	no	yes
+51075	Goochland County, Virginia	579	1258	2160	1582	483	no	yes
+51077	Grayson County, Virginia	1093	1611	1985	1007	303	no	yes
+51079	Greene County, Virginia	379	873	1629	2060	443	no	no
+51081	Greensville County, Virginia	592	1247	901	692	271	no	yes
+51083	Halifax County, Virginia	1720	3265	4799	2505	581	no	yes
+51085	Hanover County, Virginia	2146	5709	9854	9462	974	no	yes
+51087	Henrico County, Virginia	13211	17256	41982	27871	1910	no	yes
+51089	Henry County, Virginia	2964	6199	7401	2681	699	no	yes
+51091	Highland County, Virginia	224	273	311	145	124	no	yes
+51093	Isle of Wight County, Virginia	1157	2336	3841	3017	526	no	yes
+51095	James City County, Virginia	1538	2320	7837	5913	870	no	yes
+51097	King and Queen County, Virginia	380	610	740	514	220	no	yes
+51099	King George County, Virginia	668	1208	2422	2820	452	no	no
+51101	King William County, Virginia	540	1035	1713	1473	385	no	yes
+51103	Lancaster County, Virginia	909	841	2166	613	406	yes	yes
+51105	Lee County, Virginia	1597	2796	2762	1497	449	no	yes
+51107	Loudoun County, Virginia	2769	6996	24437	50434	1858	no	no
+51109	Louisa County, Virginia	1054	1917	3467	4129	672	no	no
+51111	Lunenburg County, Virginia	907	1240	1685	751	295	no	yes
+51113	Madison County, Virginia	598	1117	1249	1202	303	no	yes
+51115	Mathews County, Virginia	763	720	1449	435	330	yes	yes
+51117	Mecklenburg County, Virginia	2003	2958	4803	2052	569	no	yes
+51119	Middlesex County, Virginia	688	677	1385	576	309	yes	yes
+51121	Montgomery County, Virginia	4155	5026	11264	6711	1125	no	yes
+51125	Nelson County, Virginia	887	1264	2117	961	348	no	yes
+51127	New Kent County, Virginia	456	966	1497	2177	482	no	no
+51131	Northampton County, Virginia	1414	1438	1598	749	251	no	yes
+51133	Northumberland County, Virginia	861	820	1818	401	391	yes	yes
+51135	Nottoway County, Virginia	1060	1466	1864	1020	378	no	yes
+51137	Orange County, Virginia	1193	1892	3447	3349	690	no	yes
+51139	Page County, Virginia	1324	1938	3410	1676	493	no	yes
+51141	Patrick County, Virginia	1068	1786	2408	1013	395	no	yes
+51143	Pittsylvania County, Virginia	3536	7001	7644	4021	726	no	yes
+51145	Powhatan County, Virginia	423	1375	2039	2363	475	no	no
+51147	Prince Edward County, Virginia	1151	1409	2360	1341	411	no	yes
+51149	Prince George County, Virginia	680	2780	2175	3753	615	no	no
+51153	Prince William County, Virginia	4654	19088	30644	56164	2325	no	no
+51155	Pulaski County, Virginia	2193	3685	4958	2313	563	no	yes
+51157	Rappahannock County, Virginia	417	653	771	410	248	no	yes
+51159	Richmond County, Virginia	495	705	984	570	245	no	yes
+51161	Roanoke County, Virginia	4159	7612	11728	7788	984	no	yes
+51163	Rockbridge County, Virginia	1139	1852	2785	1276	392	no	yes
+51165	Rockingham County, Virginia	3058	5953	8470	7249	835	no	yes
+51167	Russell County, Virginia	1486	3481	3227	1705	528	no	yes
+51169	Scott County, Virginia	1419	2603	3218	1543	373	no	yes
+51171	Shenandoah County, Virginia	2070	2715	5241	3386	587	no	yes
+51173	Smyth County, Virginia	1978	3348	4049	1828	396	no	yes
+51175	Southampton County, Virginia	974	1997	1838	1164	322	no	yes
+51177	Spotsylvania County, Virginia	1385	4232	10025	14720	1101	no	no
+51179	Stafford County, Virginia	1383	4917	9321	17947	1177	no	no
+51181	Surry County, Virginia	440	662	741	416	184	no	yes
+51183	Sussex County, Virginia	717	1211	1180	596	243	no	yes
+51185	Tazewell County, Virginia	2704	5485	5079	2688	638	no	yes
+51187	Warren County, Virginia	1585	2074	3535	3714	637	no	no
+51191	Washington County, Virginia	2669	4797	6589	3543	580	no	yes
+51193	Westmoreland County, Virginia	1093	1337	2770	1518	514	no	yes
+51195	Wise County, Virginia	2570	4760	4033	2826	674	no	yes
+51197	Wythe County, Virginia	1669	2601	4056	2501	596	no	yes
+51199	York County, Virginia	1366	4388	6282	6733	880	no	no
+51510	Alexandria city, Virginia	20222	6466	33789	9639	1298	yes	yes
+51515	BEDFORD CITY	624	440				yes	
+51520	Bristol city, Virginia	1872	1685	2840	938	426	yes	yes
+51530	Buena Vista city, Virginia	401	723	808	382	194	no	yes
+51540	Charlottesville city, Virginia	4145	3405	7539	3306	661	yes	yes
+51550	Chesapeake city, Virginia	4758	13312	22721	23981	1686	no	no
+51560	CLIFTON FORGE CITY	549	442				yes	
+51570	Colonial Heights city, Virginia	983	1735	2404	1356	395	no	yes
+51580	Covington city, Virginia	861	806	957	267	226	yes	yes
+51590	Danville city, Virginia	4464	3910	8178	2365	683	yes	yes
+51595	Emporia city, Virginia	422	436	714	530	234	no	yes
+51600	Fairfax city, Virginia	1284	1892	2300	2482	453	no	no
+51610	Falls Church city, Virginia	1417	672	2162	1234	328	yes	yes
+51620	Franklin city, Virginia	551	725	1001	830	330	no	yes
+51630	Fredericksburg city, Virginia	1999	1057	4570	2038	655	yes	yes
+51640	Galax city, Virginia	672	516	1105	456	265	yes	yes
+51650	Hampton city, Virginia	7678	12571	20451	10621	1345	no	yes
+51660	Harrisonburg city, Virginia	1620	1282	4790	5072	772	yes	no
+51670	Hopewell city, Virginia	1830	2337	2928	1831	543	no	yes
+51678	Lexington city, Virginia	692	447	851	184	259	yes	yes
+51680	Lynchburg city, Virginia	5935	5867	9122	4417	746	yes	yes
+51683	Manassas city, Virginia	777	1776	3113	5026	702	no	no
+51685	Manassas Park city, Virginia	131	876	1431	1882	486	no	no
+51690	Martinsville city, Virginia	1561	1606	2352	1103	388	no	yes
+51700	Newport News city, Virginia	10795	14045	27269	13060	1486	no	yes
+51710	Norfolk city, Virginia	21404	22015	33560	16154	1520	no	yes
+51720	Norton city, Virginia	363	493	667	270	229	no	yes
+51730	Petersburg city, Virginia	3605	3953	7632	1668	634	no	yes
+51735	Poquoson city, Virginia	323	1139	809	1289	335	no	no
+51740	Portsmouth city, Virginia	7808	10391	13351	6497	1013	no	yes
+51750	Radford city, Virginia	1015	944	1700	1009	317	yes	yes
+51760	Richmond city, Virginia	26922	17012	44982	12859	1570	yes	yes
+51770	Roanoke city, Virginia	11178	8344	17189	5781	1092	yes	yes
+51775	Salem city, Virginia	1938	1942	3170	1566	412	no	yes
+51780	SOUTH BOSTON CITY	645	632				yes	
+51790	Staunton city, Virginia	1958	1842	4311	1404	502	yes	yes
+51800	Suffolk city, Virginia	2762	5171	10172	8775	886	no	yes
+51810	Virginia Beach city, Virginia	12989	29223	47629	37280	2148	no	yes
+51820	Waynesboro city, Virginia	1311	1478	3486	1815	456	no	yes
+51830	Williamsburg city, Virginia	1001	355	1796	620	392	yes	yes
+51840	Winchester city, Virginia	2331	1633	4227	2003	527	yes	yes
+53001	Adams County, Washington	893	1484	1455	2461	380	no	no
+53003	Asotin County, Washington	1617	1590	3107	1718	426	yes	yes
+53005	Benton County, Washington	7630	11855	20402	19215	1473	no	yes
+53007	Chelan County, Washington	4562	4034	8539	7243	919	yes	yes
+53009	Clallam County, Washington	4633	4696	11386	4915	807	no	yes
+53011	Clark County, Washington	14095	20687	49018	46215	2302	no	yes
+53013	Columbia County, Washington	386	372	564	274	138	yes	yes
+53015	Cowlitz County, Washington	6486	8164	11969	9469	1072	no	yes
+53017	Douglas County, Washington	1469	2339	3609	4650	669	no	no
+53019	Ferry County, Washington	373	633	1164	419	190	no	yes
+53021	Franklin County, Washington	2446	3819	4738	10983	1084	no	no
+53023	Garfield County, Washington	216	243	354	197	122	no	yes
+53025	Grant County, Washington	3626	5115	8314	11070	1176	no	no
+53027	Grays Harbor County, Washington	6202	6513	9648	5468	771	no	yes
+53029	Island County, Washington	2938	4158	9168	5828	833	no	yes
+53031	Jefferson County, Washington	1472	1305	5630	1766	575	yes	yes
+53033	King County, Washington	138538	115201	297911	185256	4896	yes	yes
+53035	Kitsap County, Washington	11332	14583	25834	22131	1540	no	yes
+53037	Kittitas County, Washington	2702	1992	4854	3606	681	yes	yes
+53039	Klickitat County, Washington	1227	1656	2856	1605	450	no	yes
+53041	Lewis County, Washington	4719	5691	8657	7759	880	no	yes
+53043	Lincoln County, Washington	869	882	1380	900	194	no	yes
+53045	Mason County, Washington	2764	2819	6335	5039	806	no	yes
+53047	Okanogan County, Washington	2566	3124	4619	3557	630	no	yes
+53049	Pacific County, Washington	1798	1466	3755	1574	445	yes	yes
+53051	Pend Oreille County, Washington	591	919	1446	1098	296	no	yes
+53053	Pierce County, Washington	40146	46852	86268	86743	3048	no	no
+53055	San Juan County, Washington	859	536	2801	1054	234	yes	yes
+53057	Skagit County, Washington	5639	6075	13330	11238	927	no	yes
+53059	Skamania County, Washington	571	865	1326	874	253	no	yes
+53061	Snohomish County, Washington	23495	35720	75533	80162	3177	no	no
+53063	Spokane County, Washington	32602	32373	63377	45792	2347	yes	yes
+53065	Stevens County, Washington	1831	3337	5004	3811	556	no	yes
+53067	Thurston County, Washington	10471	12392	31575	24503	1941	no	yes
+53069	Wahkiakum County, Washington	252	402	583	407	193	no	yes
+53071	Walla Walla County, Washington	4284	4132	7782	4879	774	yes	yes
+53073	Whatcom County, Washington	9378	10069	27099	19490	1707	no	yes
+53075	Whitman County, Washington	3311	2867	6163	2839	609	yes	yes
+53077	Yakima County, Washington	13280	17746	21111	27819	1629	no	no
+54001	Barbour County, West Virginia	1215	1723	1706	1245	346	no	yes
+54003	Berkeley County, West Virginia	3510	4819	13017	10784	1284	no	yes
+54005	Boone County, West Virginia	1645	3494	2293	1335	364	no	yes
+54007	Braxton County, West Virginia	995	1460	1301	912	299	no	yes
+54009	Brooke County, West Virginia	2027	3342	3708	1231	425	no	yes
+54011	Cabell County, West Virginia	10158	9866	13806	6157	1023	yes	yes
+54013	Calhoun County, West Virginia	549	838	684	338	187	no	yes
+54015	Clay County, West Virginia	673	1316	900	587	265	no	yes
+54017	Doddridge County, West Virginia	544	807	637	409	179	no	yes
+54019	Fayette County, West Virginia	4173	6049	4999	2443	587	no	yes
+54021	Gilmer County, West Virginia	596	809	740	356	203	no	yes
+54023	Grant County, West Virginia	635	1144	1277	868	289	no	yes
+54025	Greenbrier County, West Virginia	2940	3821	5276	2291	648	no	yes
+54027	Hampshire County, West Virginia	1052	1593	2807	1186	432	no	yes
+54029	Hancock County, West Virginia	2755	4366	4535	1784	573	no	yes
+54031	Hardy County, West Virginia	700	1062	1988	1021	347	no	yes
+54033	Harrison County, West Virginia	6419	7743	9398	4707	764	no	yes
+54035	Jackson County, West Virginia	1367	2929	3719	1635	565	no	yes
+54037	Jefferson County, West Virginia	1861	3109	5228	5651	685	no	no
+54039	Kanawha County, West Virginia	19324	22605	26472	10915	1535	no	yes
+54041	Lewis County, West Virginia	1553	1837	2074	1198	350	no	yes
+54043	Lincoln County, West Virginia	1207	2791	2254	1672	509	no	yes
+54045	Logan County, West Virginia	2644	5941	3587	2675	635	no	yes
+54047	McDowell County, West Virginia	2769	5710	2357	976	413	no	yes
+54049	Marion County, West Virginia	5762	6589	6378	3679	583	no	yes
+54051	Marshall County, West Virginia	2800	4469	3303	2107	460	no	yes
+54053	Mason County, West Virginia	1683	2891	3033	2029	522	no	yes
+54055	Mercer County, West Virginia	5646	7418	7732	4269	875	no	yes
+54057	Mineral County, West Virginia	1834	2985	3038	2061	567	no	yes
+54059	Mingo County, West Virginia	1986	4335	2632	1658	452	no	yes
+54061	Monongalia County, West Virginia	6654	6713	15770	6732	1116	no	yes
+54063	Monroe County, West Virginia	810	1358	1480	488	343	no	yes
+54065	Morgan County, West Virginia	772	1068	2068	1517	418	no	yes
+54067	Nicholas County, West Virginia	1593	3186	2945	1544	517	no	yes
+54069	Ohio County, West Virginia	6271	5557	6982	2828	531	yes	yes
+54071	Pendleton County, West Virginia	587	818	575	320	179	no	yes
+54073	Pleasants County, West Virginia	512	841	721	451	190	no	yes
+54075	Pocahontas County, West Virginia	768	991	1190	431	212	no	yes
+54077	Preston County, West Virginia	1937	3465	3407	2418	529	no	yes
+54079	Putnam County, West Virginia	1828	4367	5999	5254	846	no	yes
+54081	Raleigh County, West Virginia	5887	9293	8906	4821	1031	no	yes
+54083	Randolph County, West Virginia	2006	2930	3313	1936	509	no	yes
+54085	Ritchie County, West Virginia	894	1173	1050	614	195	no	yes
+54087	Roane County, West Virginia	1060	1603	2051	864	305	no	yes
+54089	Summers County, West Virginia	1173	1500	1903	540	363	no	yes
+54091	Taylor County, West Virginia	1240	1746	1789	1224	440	no	yes
+54093	Tucker County, West Virginia	700	900	1015	382	164	no	yes
+54095	Tyler County, West Virginia	779	1282	1081	592	211	no	yes
+54097	Upshur County, West Virginia	1702	2321	2856	1610	458	no	yes
+54099	Wayne County, West Virginia	2513	5104	4599	2958	695	no	yes
+54101	Webster County, West Virginia	842	1370	852	252	175	no	yes
+54103	Wetzel County, West Virginia	1538	2431	2040	1242	346	no	yes
+54105	Wirt County, West Virginia	284	550	512	393	163	no	yes
+54107	Wood County, West Virginia	7060	9711	11993	5540	877	no	yes
+54109	Wyoming County, West Virginia	1599	4329	1981	1799	533	no	yes
+55001	Adams County, Wisconsin	1050	1190	2988	1004	246	no	yes
+55003	Ashland County, Wisconsin	1657	1629	2501	1068	281	yes	yes
+55005	Barron County, Wisconsin	2878	4090	6001	3406	480	no	yes
+55007	Bayfield County, Wisconsin	1175	1374	2112	961	194	no	yes
+55009	Brown County, Wisconsin	13310	19547	34426	22518	1737	no	yes
+55011	Buffalo County, Wisconsin	1019	1508	1794	1012	182	no	yes
+55013	Burnett County, Wisconsin	930	1200	2409	823	169	no	yes
+55015	Calumet County, Wisconsin	1552	3764	5458	4874	634	no	yes
+55017	Chippewa County, Wisconsin	3431	5807	7992	5097	702	no	yes
+55019	Clark County, Wisconsin	2394	3533	3392	3050	273	no	yes
+55021	Columbia County, Wisconsin	3430	4544	6743	4643	551	no	yes
+55023	Crawford County, Wisconsin	1321	1779	2133	1069	232	no	yes
+55025	Dane County, Wisconsin	30826	30157	85429	42100	2561	yes	yes
+55027	Dodge County, Wisconsin	4735	8058	11326	6953	741	no	yes
+55029	Door County, Wisconsin	2090	2475	5093	1752	508	no	yes
+55031	Douglas County, Wisconsin	4336	4366	6752	3137	530	no	yes
+55033	Dunn County, Wisconsin	2225	3411	5179	3339	473	no	yes
+55035	Eau Claire County, Wisconsin	6215	7860	13371	7846	1042	no	yes
+55037	Florence County, Wisconsin	330	428	694	242	154	no	yes
+55039	Fond du Lac County, Wisconsin	6136	9681	13934	8021	983	no	yes
+55041	Forest County, Wisconsin	597	906	1112	665	151	no	yes
+55043	Grant County, Wisconsin	3649	5466	6147	3888	483	no	yes
+55045	Green County, Wisconsin	2415	3203	5121	2881	424	no	yes
+55047	Green Lake County, Wisconsin	1492	1818	2586	1380	266	no	yes
+55049	Iowa County, Wisconsin	1491	2186	2948	1650	275	no	yes
+55051	Iron County, Wisconsin	703	558	1063	378	127	yes	yes
+55053	Jackson County, Wisconsin	1441	1685	2546	1520	260	no	yes
+55055	Jefferson County, Wisconsin	4596	6746	10719	6268	778	no	yes
+55057	Juneau County, Wisconsin	1810	2158	3417	1880	295	no	yes
+55059	Kenosha County, Wisconsin	9467	13189	20834	14802	1238	no	yes
+55061	Kewaunee County, Wisconsin	1301	2243	2147	1769	314	no	yes
+55063	La Crosse County, Wisconsin	7553	9114	16267	8919	1193	no	yes
+55065	Lafayette County, Wisconsin	1218	1967	1885	1395	185	no	yes
+55067	Langlade County, Wisconsin	1637	2160	3032	1169	318	no	yes
+55069	Lincoln County, Wisconsin	2054	2727	4227	1910	388	no	yes
+55071	Manitowoc County, Wisconsin	6225	8943	11142	5989	753	no	yes
+55073	Marathon County, Wisconsin	7275	12646	16435	11205	1053	no	yes
+55075	Marinette County, Wisconsin	3266	4078	6121	2906	503	no	yes
+55077	Marquette County, Wisconsin	964	1134	2057	990	205	no	yes
+55078	Menominee County, Wisconsin	86	441	242	524	129	no	no
+55079	Milwaukee County, Wisconsin	100014	90013	148785	68886	2821	yes	yes
+55081	Monroe County, Wisconsin	2607	3633	5643	3813	501	no	yes
+55083	Oconto County, Wisconsin	2007	3139	4227	2948	387	no	yes
+55085	Oneida County, Wisconsin	2413	3040	5653	2141	521	no	yes
+55087	Outagamie County, Wisconsin	8390	14732	22483	16809	1125	no	yes
+55089	Ozaukee County, Wisconsin	3218	8026	11319	7435	892	no	yes
+55091	Pepin County, Wisconsin	548	797	790	628	132	no	yes
+55093	Pierce County, Wisconsin	1867	3352	4100	3286	501	no	yes
+55095	Polk County, Wisconsin	2337	3458	5630	3551	423	no	yes
+55097	Portage County, Wisconsin	3730	6110	8778	5272	638	no	yes
+55099	Price County, Wisconsin	1365	1613	2397	850	168	no	yes
+55101	Racine County, Wisconsin	12246	19219	24609	15358	1395	no	yes
+55103	Richland County, Wisconsin	1358	1786	2278	1189	247	no	yes
+55105	Rock County, Wisconsin	10560	15112	20416	13270	1131	no	yes
+55107	Rusk County, Wisconsin	1133	1622	2130	1001	205	no	yes
+55109	St. Croix County, Wisconsin	2586	5203	8870	8974	830	no	no
+55111	Sauk County, Wisconsin	3414	4527	7906	5453	633	no	yes
+55113	Sawyer County, Wisconsin	966	1271	2897	1186	328	no	yes
+55115	Shawano County, Wisconsin	2542	3824	5011	2948	381	no	yes
+55117	Sheboygan County, Wisconsin	7646	10751	15861	9022	941	no	yes
+55119	Taylor County, Wisconsin	1220	2127	2377	1549	245	no	yes
+55121	Trempealeau County, Wisconsin	2119	2764	3688	2403	324	no	yes
+55123	Vernon County, Wisconsin	2125	2582	3708	2458	327	no	yes
+55125	Vilas County, Wisconsin	1234	1505	3762	1278	386	no	yes
+55127	Walworth County, Wisconsin	5429	7209	12062	8347	868	no	yes
+55129	Washburn County, Wisconsin	1127	1308	2349	1117	210	no	yes
+55131	Washington County, Wisconsin	3940	10600	14601	11031	1110	no	yes
+55133	Waukesha County, Wisconsin	12163	34849	45526	34708	1860	no	yes
+55135	Waupaca County, Wisconsin	3297	4362	6527	3830	589	no	yes
+55137	Waushara County, Wisconsin	1559	1766	3360	1703	256	no	yes
+55139	Winnebago County, Wisconsin	10671	13391	23758	12355	1121	no	yes
+55141	Wood County, Wisconsin	5155	8017	10176	5071	729	no	yes
+56001	Albany County, Wyoming	2831	2370	5631	2402	673	yes	yes
+56003	Big Horn County, Wyoming	885	1275	1370	923	260	no	yes
+56005	Campbell County, Wyoming	1258	2959	4383	3992	715	no	yes
+56007	Carbon County, Wyoming	1576	2461	1931	940	352	no	yes
+56009	Converse County, Wyoming	826	1705	1729	1142	341	no	yes
+56011	Crook County, Wyoming	355	591	743	522	206	no	yes
+56013	Fremont County, Wyoming	2316	4289	4742	3009	498	no	yes
+56015	Goshen County, Wyoming	1073	1178	1737	937	285	no	yes
+56017	Hot Springs County, Wyoming	603	533	642	342	199	yes	yes
+56019	Johnson County, Wyoming	603	685	1400	571	292	no	yes
+56021	Laramie County, Wyoming	5848	6916	13810	8089	1065	no	yes
+56023	Lincoln County, Wyoming	676	1457	2383	1758	458	no	yes
+56025	Natrona County, Wyoming	5340	7590	11328	6072	909	no	yes
+56027	Niobrara County, Wyoming	303	275	520	141	143	yes	yes
+56029	Park County, Wyoming	1668	2237	4423	2160	591	no	yes
+56031	Platte County, Wyoming	966	1284	1392	686	294	no	yes
+56033	Sheridan County, Wyoming	2361	2500	4875	2192	607	no	yes
+56035	Sublette County, Wyoming	310	513	1128	592	317	no	yes
+56037	Sweetwater County, Wyoming	2711	4925	5855	4109	658	no	yes
+56039	Teton County, Wyoming	929	810	2278	2058	622	yes	yes
+56041	Uinta County, Wyoming	718	1541	2006	1876	415	no	yes
+56043	Washakie County, Wyoming	667	1045	1263	702	236	no	yes
+56045	Weston County, Wyoming	504	789	933	507	228	no	yes
