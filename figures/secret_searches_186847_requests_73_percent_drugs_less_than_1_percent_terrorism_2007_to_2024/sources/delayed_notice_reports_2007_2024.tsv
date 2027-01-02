@@ -1,0 +1,19 @@
+fiscal_year	all_requests	warrant_requests	extension_requests	all_drugs	warrants_drugs	extensions_drugs	all_terrorism	warrants_terrorism	extensions_terrorism	warrants_granted	warrants_granted_changed	warrants_refused	court_districts_reporting	report	table_2
+2007	690	419	271	473	300	173	7	6	1	404	15	0	48	https://www.uscourts.gov/file/18403/download	
+2008	1291	763	528	843	474	369	5	3	2	737	23	3	65	https://www.uscourts.gov/file/18402/download	
+2009	1899	1150	749	1456	844	612	14	6	8	1124	21	5	69	https://www.uscourts.gov/file/18401/download	
+2010	3970	2395	1575	3034	1764	1270	37	21	16	2356	23	16	72	https://www.uscourts.gov/file/18400/download	
+2011	6775	3743	3032	5093	2693	2400	31	11	20	3698	35	10	85	https://www.uscourts.gov/file/18399/download	
+2012	10183	5606	4577	8307	4321	3986	58	34	24	5559	42	5	92	https://www.uscourts.gov/file/18398/download	
+2013	11129	6480	4649	9401	5191	4210	51	39	12	6428	43	9	91	https://www.uscourts.gov/file/18397/download	
+2014	12870	7627	5243	10706	5982	4724	38	28	10	7563	38	26	91	https://www.uscourts.gov/file/18430/download	
+2015	14801	9256	5545	12056	7173	4883	83	76	7	9191	43	22	91	https://www.uscourts.gov/file/20408/download	
+2016	15241	9191	6050	12439	7059	5380	71	66	5	9140	33	18	92	https://www.uscourts.gov/file/24077/download	
+2017	22085	14280	7805	17120	10431	6689	122	107	15	14221	23	36	92	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2017	https://www.uscourts.gov/sites/default/files/2017_Table_DNSW-2_v.1.xlsx
+2018	26485	15996	10489	20723	11496	9227	166	124	42	15972	15	9	92	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2018	https://www.uscourts.gov/sites/default/files/data_tables/2018_Table_DNSW-2_v.1.xlsx
+2019	30029	18106	11923	23634	13067	10567	152	127	25	18067	13	26	92	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2019	https://www.uscourts.gov/sites/default/files/2019_Table_DNSW-2_v.1.xlsx
+2020	31116	19478	11638	23955	13822	10133	220	176	44	19432	30	16	92	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2020	https://www.uscourts.gov/sites/default/files/2020_table_dnsw-2_v.1_0.xlsx
+2021	32282	19666	12616	24617	13827	10790	169	126	43	19598	16	52	93	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2021	https://www.uscourts.gov/sites/default/files/data_tables/2021_Table_DNSW-2_v.1.xlsx
+2022	28409	18229	10180	21939	13021	8918	124	88	36	18157	17	55	94	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2022	https://www.uscourts.gov/sites/default/files/2022_table_dnsw-2_v.1.xlsx_0.xlsx
+2023	26315	16987	9328	20329	12278	8051	186	145	41	16881	33	73	94	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2023	https://www.uscourts.gov/sites/default/files/2024-12/dnsw-table-2-11.9.2023.xlsx
+2024	25217	17475	7742	18506	12040	6466	199	145	54	17424	26	25	93	https://www.uscourts.gov/data-news/reports/statistical-reports/delayed-notice-search-warrant-report/delayed-notice-search-warrant-report-2024	https://www.uscourts.gov/sites/default/files/2025-01/dnsw_table_2.xlsx

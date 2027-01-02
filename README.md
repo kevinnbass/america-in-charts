@@ -736,6 +736,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### 15,520 women held for a venereal disease by 1921, and 28 of 43 places permanent
+
+![The number 15,520 beside the report's own sentence: Twenty-eight are now permanent factors in the communities in which they are located](figures/women_held_for_a_venereal_disease_15520_by_1921_and_28_of_43_places_permanent/CARD.png)
+
+From May 1918 to January 1, 1921, 15,520 women and girls with a venereal disease were held in 43 places that Washington helped pay for, to protect soldiers, and by 1922 28 of the 43 were "now permanent", by the government's own report. What speaks against a big reading: some women came by themselves, States and cities paid 85 percent of the cost of keeping them, 15 of the 32 detention houses had "freedom under supervision", and some of the 28 had stood before the war.
+
+Folder: [figures/women_held_for_a_venereal_disease_15520_by_1921_and_28_of_43_places_permanent/](figures/women_held_for_a_venereal_disease_15520_by_1921_and_28_of_43_places_permanent/) · [LIMITS](figures/women_held_for_a_venereal_disease_15520_by_1921_and_28_of_43_places_permanent/LIMITS.md)
+
+#### Women ahead in college: 7% called it bad. Men behind: 46% did
+
+![Two questions with the same meaning. Women are more likely than men to get a college degree: 52% good, 7% bad. Men are less likely than women to get one: 12% good, 46% bad](figures/women_ahead_in_college_7_percent_say_bad_men_behind_46_percent_2011/CARD.png)
+
+In March 2011 the Pew Research Center told one group of Americans that women were more likely than men to get a college degree, and 52% called that good for society and 7% bad; it told a second group that men were less likely than women to get one, and 12% called that good and 46% bad. What speaks against a big reading: these were two groups of people a week apart and not one that changed its mind, about four in ten saw no difference either way, and it is one poll from 2011.
+
+Folder: [figures/women_ahead_in_college_7_percent_say_bad_men_behind_46_percent_2011/](figures/women_ahead_in_college_7_percent_say_bad_men_behind_46_percent_2011/) · [LIMITS](figures/women_ahead_in_college_7_percent_say_bad_men_behind_46_percent_2011/LIMITS.md)
+
 #### Approval of a husband's slap fell from 21 to 10 percent, of a wife's slap it stayed at 22, 1968 to 1994
 
 ![Approval of a husband slapping his wife: 21 percent in 1968, 13 in 1985, 12 in 1992, 10 in 1994. Approval of a wife slapping her husband: 22 percent in 1968 and in 1994](figures/approval_of_a_husbands_slap_21_to_10_percent_a_wifes_slap_22_to_22_percent_1968_to_1994/CARD.png)
@@ -1257,6 +1273,30 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### The VA told a veteran he was fine, then put a $210,000 debt on him
+
+![The title of the inspector general's memo with the words "VA Errors Created a $210,000 Debt" marked, and under it the memo's sentence on the letter which told the veteran that the overpayment would be waived](figures/va_told_a_veteran_he_was_fine_then_put_a_210000_debt_on_him_in_2020/CARD.png)
+
+The Department of Veterans Affairs overpaid one veteran for almost seven years, confirmed his rating or told him he wouldn't have to pay in 2014, 2017, 2019 and 2020, and on October 19, 2020 put a debt of almost $210,000 on him, with a plan to keep his whole monthly check of over $1,100. What speaks against a big reading: it is one case, the letter of the next day told him the debt would be waived, and it was erased on April 30, 2021, after the inspector general stepped in.
+
+Folder: [figures/va_told_a_veteran_he_was_fine_then_put_a_210000_debt_on_him_in_2020/](figures/va_told_a_veteran_he_was_fine_then_put_a_210000_debt_on_him_in_2020/) · [LIMITS](figures/va_told_a_veteran_he_was_fine_then_put_a_210000_debt_on_him_in_2020/LIMITS.md)
+
+#### Wells Fargo's software wrongly refused 870 homeowners, and 545 of them lost their homes
+
+![870 small houses for 870 homeowners, 545 of them in the strong color for those who lost their homes](figures/wells_fargo_software_wrongly_refused_870_homeowners_and_545_lost_their_homes/CARD.png)
+
+Between 2010 and 2018, Wells Fargo's software wrongly refused 870 homeowners easier mortgage terms, and 545 of them lost their homes, by a federal court's order of June 3, 2019; after the settlement of October 2020 the bank identified 741 more whose homes it had sold in foreclosure. What speaks against a big reading: the homeowners were behind on their loans, no order finds that the refusal alone cost a family its home, and the court's account that the bank discovered the error in October 2015 rests on the plaintiffs' complaint.
+
+Folder: [figures/wells_fargo_software_wrongly_refused_870_homeowners_and_545_lost_their_homes/](figures/wells_fargo_software_wrongly_refused_870_homeowners_and_545_lost_their_homes/) · [LIMITS](figures/wells_fargo_software_wrongly_refused_870_homeowners_and_545_lost_their_homes/LIMITS.md)
+
+#### Hawaii paid in full for 273 tiny homes. A year later, some were in Korea.
+
+![Hawaii paid in full. A year later, some homes were in Korea. 273 tiny homes, paid in full on October 11, 2024, above the passage from page 26 of the state auditor's report](figures/hawaii_paid_in_full_for_273_tiny_homes_a_year_later_some_were_in_korea/CARD.png)
+
+Hawaii declared an emergency on homelessness in January 2023, suspended its purchasing law, and in October 2024 paid in full, $5.86 million, for 273 tiny homes; in October 2025 the official in charge told the state auditor that the state had most of them, that some were in a yard on Oahu and others in Korea. What speaks against a big reading: the homes were shipped from Korea, the report doesn't say how many were still there, and the office says that its program has added 896 beds and that people without shelter fell from 4,042 in 2024 to 3,513 in 2026.
+
+Folder: [figures/hawaii_paid_in_full_for_273_tiny_homes_a_year_later_some_were_in_korea/](figures/hawaii_paid_in_full_for_273_tiny_homes_a_year_later_some_were_in_korea/) · [LIMITS](figures/hawaii_paid_in_full_for_273_tiny_homes_a_year_later_some_were_in_korea/LIMITS.md)
 
 #### New York City's teachers' pension fund made a mistake for about 20 years. 183 injured school aides get the bill
 
@@ -2751,6 +2791,14 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### The Patriot Act's secret searches: 73 of 100 requests were for drugs, less than 1 for terrorism, 2007 to 2024
+
+![Requests for secret search warrants in every fiscal year from 2007 to 2024: 135,783 for drugs, 1,328 for terrorism](figures/secret_searches_186847_requests_73_percent_drugs_less_than_1_percent_terrorism_2007_to_2024/CARD.png)
+
+From 2007 to 2024, federal courts got 186,847 requests for the Patriot Act's secret search warrants, 73 of every 100 for drug cases and less than 1 for terrorism; the Senate had passed the clause in a bill against meth labs in 1999, a House committee had taken it out in 2000, and 45 days after September 11 it was law. What speaks against a big reading: the law never limited these searches to terrorism, two appeals courts had allowed them before, a judge signs each one, and the count is of warrants asked for, which can include trackers on cars, not of homes.
+
+Folder: [figures/secret_searches_186847_requests_73_percent_drugs_less_than_1_percent_terrorism_2007_to_2024/](figures/secret_searches_186847_requests_73_percent_drugs_less_than_1_percent_terrorism_2007_to_2024/) · [LIMITS](figures/secret_searches_186847_requests_73_percent_drugs_less_than_1_percent_terrorism_2007_to_2024/LIMITS.md)
+
 #### Washington's 2012 pat-down rule for prisons covers women, and 93 percent of the prisoners were men
 
 ![The rule's sentence with the words "of female inmates" marked; 93% of the people in prison were men; the Justice Department's reason: a ban for men "would impose significant financial costs and could limit employment opportunities for women"](figures/prison_pat_down_rule_of_2012_covers_women_not_the_93_percent_who_were_men/CARD.png)
@@ -3265,6 +3313,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### The War Department struck one line on Japanese Americans and burned the drafts
+
+![Two passages from the general's report: the line that was struck on page 9 and the line that was put in on page iii, with the date of the paper on the burning](figures/war_department_struck_one_line_on_112000_japanese_americans_and_burned_the_drafts_1943/CARD.png)
+
+In 1943 the War Department had the line "It was not that there was insufficient time" struck from the general's report on removing Japanese Americans from the West Coast, had "time was of the essence" put in, and had the drafts burned; in December 1944 the Supreme Court upheld the removal, which hit about 112,000 people, 70,000 of them citizens by Justice Murphy's dissent. What speaks against a big reading: the first report was no kinder, since it said that no check could ever tell who was loyal, it was written more than a year after the orders, and the government's own lawyers didn't know of the line.
+
+Folder: [figures/war_department_struck_one_line_on_112000_japanese_americans_and_burned_the_drafts_1943/](figures/war_department_struck_one_line_on_112000_japanese_americans_and_burned_the_drafts_1943/) · [LIMITS](figures/war_department_struck_one_line_on_112000_japanese_americans_and_burned_the_drafts_1943/LIMITS.md)
+
 #### America filed the most patent applications abroad in 2025: 220,183. China was third with 135,541
 
 ![Patent applications filed at foreign patent offices in 2025, top 10: United States 220,183, Japan 178,719, China 135,541, South Korea 109,905, Germany 65,859, Switzerland 31,444, United Kingdom 27,427, France 27,204, Canada 19,774, Netherlands 17,521](figures/america_filed_the_most_patent_applications_abroad_in_2025_220183_china_third_135541/CARD.png)
@@ -3675,6 +3731,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### It wasn't swine flu. The vaccine makers got their shield anyway.
+
+![Time line of August 1 to 12, 1976, every day drawn: news of the deaths on August 1, the CDC's no on August 5, the vote in both houses on August 10, the signature on August 12](figures/swine_flu_1976_cdc_said_no_august_5_vaccine_makers_shielded_august_12/CARD.png)
+
+On August 5, 1976, the CDC said that the deaths after a veterans' convention in Philadelphia weren't swine flu; seven days later, on August 12, a law on the swine flu shot sent everyone hurt by it to the federal government and barred lawsuits against the makers. What speaks against a big reading: the injured could sue the government instead, it could go back to a careless maker, the disease and the fear were real, and the CDC's director told the Senate "almost certainly" on August 5.
+
+Folder: [figures/swine_flu_1976_cdc_said_no_august_5_vaccine_makers_shielded_august_12/](figures/swine_flu_1976_cdc_said_no_august_5_vaccine_makers_shielded_august_12/) · [LIMITS](figures/swine_flu_1976_cdc_said_no_august_5_vaccine_makers_shielded_august_12/LIMITS.md)
 
 #### Grok 5 beside its rivals: price, time and wrong answers, January 2027
 

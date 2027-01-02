@@ -1,0 +1,17 @@
+question	page	group	good	bad	no_difference
+women_ahead	7	All	52	7	39
+women_ahead	7	Men	50	5	45
+women_ahead	7	Women	55	9	34
+women_ahead	7	White	54	6	38
+women_ahead	7	Black	42	16	40
+women_ahead	7	Hispanic	59	4	35
+women_ahead	7	18-29	45	6	48
+women_ahead	7	30-49	52	7	40
+women_ahead	7	50-64	56	8	33
+women_ahead	7	65 and older	55	6	35
+men_behind	8	All	12	46	38
+men_behind	8	Men	14	43	39
+men_behind	8	Women	10	50	37
+men_behind	8	White	7	49	41
+men_behind	8	Black	16	55	27
+men_behind	8	Hispanic	26	33	33

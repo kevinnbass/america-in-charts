@@ -39,7 +39,7 @@ The printed reason helps the aides: they don't have to write it themselves. The 
 
 | Day | What | Paper |
 |---|---|---|
-| 2002 | A state law raises the accident pension to two thirds of the final average pay "for certain members" | the fund's page on legislation |
+| 2002 | A state law raises the accident pension to two thirds of the final average pay "for certain members" | the fund's page on the laws of 2000 to 2009 (source 15) |
 | June 18, 2026 | Letter of the fund to one of the aides: "We sincerely apologize for our error" | The City Reporter, August 6, 2026 |
 | July 2026 | The cut comes with the July check. Aides who ask can have it put off, at first until the check of January 2027 | the retirees' group's page |
 | November 17, 2026 | The teachers' union files its notice of claim | Chalkbeat and The City Reporter, November 19, 2026 |
@@ -105,3 +105,4 @@ The whole scene belongs to it. By the article of December 2, 2026, the trustees 
 12. The teachers' union's report to the U.S. Department of Labor for the year to July 31, 2025: https://olmsapps.dol.gov/query/orgReport.do?rptId=926526&rptForm=LM2Form
 13. The union's ruling caucus, February 10, 2026: https://www.unitycaucus.org/p/unity-caucus-members-vote-unanimously
 14. Transcript of the board's meeting of November 19, 2026: https://www.trsnyc.org/memberportal/getmedia/ee734d4c-0aec-45e4-b642-0a6dca0de915/boardMeetingMinutes111926.pdf
+15. The fund's page on the laws of 2000 to 2009, with Chapter 215 of the Laws of 2002: https://trsnyc.org/memberportal/about-us/legislation/2024

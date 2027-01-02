@@ -1,0 +1,4 @@
+file_here	address	opened	sha256_of_the_official_file	what
+pew_2011_answers.tsv	https://www.pewresearch.org/wp-content/uploads/sites/3/2011/08/Gender-and-higher-ed-FNL-RPT.pdf	2027-01-02	054155e299439e11874220591672d1b069885c2101a83022f12268f1f6bcec11	Pew Research Center, August 17, 2011, the numbers in the two charts on pages 7 and 8
+pew_2011_passages.tsv	https://www.pewresearch.org/wp-content/uploads/sites/3/2011/08/Gender-and-higher-ed-FNL-RPT.pdf	2027-01-02	054155e299439e11874220591672d1b069885c2101a83022f12268f1f6bcec11	the same report: both questions, who was asked, the sentences used, with pages
+pew_2011_passages.tsv	https://www.pewresearch.org/social-trends/2011/08/17/iii-public-reactions-to-changing-gender-patterns/	2027-01-02	31a2b2193b4cdc8ab32c832984e2a363c72a5d430a528996f313f17c9e119d15	the same part of the report as a web page
