@@ -1,0 +1,401 @@
+lot	address	file_number	year	danger	rescuer	died	in_danger	sha256_of_the_page
+1	https://www.carnegiehero.org/hero-search/harry-m-rakosky/	69210-7928	1994	Assault	male	no	number of people unknown	332c182041a7aa15d69d3c7d2f27da105f95af6a18836b730ad113aa398a5814
+2	https://www.carnegiehero.org/hero-search/bryon-snyder/	86750-9775	2014	Assault	male	no	woman	2c3623a5f8a55b63c496c1b8a9fe8ed5f38bf5815cf68516b582047207e7d87f
+3	https://www.carnegiehero.org/hero-search/edward-a-brown/	67532-7793	1993	Burning Building	male	no	child	b86aadb07ca844f5c294bb07aa7a4c815be37aa6e217d787597877a594a4b501
+4	https://www.carnegiehero.org/hero-search/curtis-dawson/	80579-9182	2005	Drowning	male	no	man	d5592bd712eb5a675794bcf6b8953fb64cd66f9cccfd3ef92fc1914cc5828609
+5	https://www.carnegiehero.org/hero-search/william-t-donovan/	1349-139	1906	Drowning	male	no	woman	1c4364e8afe9a1246b9dd05d662f32c4b2ee4d0b1609a6a7207272487097f894
+6	https://www.carnegiehero.org/hero-search/joseph-t-madrigal/	49473-5354	1967	Submerging Vehicle	male	no	man	690af05225072b80d125334dda5a18a9b283e0ffcb66db7c8a6099d0227bd866
+7	https://www.carnegiehero.org/hero-search/sally-t-toepp/	41603-3628	1949	Ice	female	no	child	3f8f7789995c2274b1c77c6eccd6f051c03f97c1f1ddd95a95e181bb850c829e
+8	https://www.carnegiehero.org/hero-search/wilbur-davis-bailey/	43933-4107	1956	Drowning	male	no	woman	c3b37be964b7098dd4419bc8c30f919fe2c885f7eadc5a2fffb0c1d1ca14479a
+9	https://www.carnegiehero.org/hero-search/richard-c-dorner/	44154-4147	1957	Burning Building	male	no	woman	b43c6e3efa1c1ae196478b0d00de6a533d35ef25d6468ddb4eb319a4a45b0a4e
+10	https://www.carnegiehero.org/hero-search/jason-allen-williams/	88444-9974	2016	Burning Vehicle	male	no	man	7a60c099d1e4188a78e730ad4c38a927ff462d158956f3f294318f533720c8f8
+11	https://www.carnegiehero.org/hero-search/john-francis-mccarthy/	60050-6948	1984	Assault	male	no	child, woman	7ac08d2780634a63bbb49561721471b79f5489bc54117dee4b22eb1b67b589ee
+12	https://www.carnegiehero.org/hero-search/bret-m-lincoln/	60904-7064	1986	Drowning	male	no	child	0a5f3465286bb91a465b349b4f79e7896f72580f62faa2f499c8109a28e3efc8
+13	https://www.carnegiehero.org/hero-search/norene-anne-harvey/	45557-4505	1961	Drowning	female	yes	woman	6fc6c3c160a60c545b47509c31d594da311dbbd76b601c8b304c0a9641473bb6
+14	https://www.carnegiehero.org/hero-search/peter-f-pontzer/	87588-9894	2015	Drowning	male	no	child	5ee6ea9020da8a9080fac4c83ae6d9d8b4f2a2c0ff1725152a674737d772f1af
+15	https://www.carnegiehero.org/hero-search/james-n-tennant/	45920-4627	1961	Burning Vehicle	male	no	man	15537380cc49691254d9358563f9a4d6f15034e8e968033f9a7406e1fad17908
+16	https://www.carnegiehero.org/hero-search/patrick-w-tesselaar/	56871-6445	1978	Drowning	male	no	child	bb6ea13862b1056f5387e04d3d4028180e441be3c824169eb79a3d3ceb5b94cc
+17	https://www.carnegiehero.org/hero-search/chester-h-taylor/	58663-6766	1981	Burning Vehicle	male	no	man	9ed4fbcf7a29f7bcac89655c5c26a159155e6406ace1866da127ee0773ec73a2
+18	https://www.carnegiehero.org/hero-search/patrick-ramnauth/	73802-8501	1999	Assault	male	no	woman	16316cf28634b03ebb935cd0aeb5bedb91d3a2770e61512f39f1cffdca53c5fb
+19	https://www.carnegiehero.org/hero-search/joseph-p-shuda/	39759-3311	1942	Drowning	male	no	child	07adf1b275bb2d9e3ea697916b050759c0e968d1070e68e52f58f7e6c438a0f6
+20	https://www.carnegiehero.org/hero-search/edmund-james-watchuk/	55105-6236	1975	Animal Attack	male	no	man	c180bac17b2afb1056191a58f406e814fc4bad1b76a6df135bb655f2043e771a
+21	https://www.carnegiehero.org/hero-search/fredrik-c-pedersen/	47854-4975	1964	Burning Vehicle	male	no	woman, man	782d2838ce71b88245485ba5ad758ee24c79b86471959ab7231ea0e07c225507
+22	https://www.carnegiehero.org/hero-search/derek-robert-vitale/	75593-8635	2001	Burning Building	male	no	child	9533acbe293cd80ec58a03c6eec2114c59a552a6f4f7a35983a50fedc8e99d19
+23	https://www.carnegiehero.org/hero-search/floyd-l-young/	15982-1221	1916	Ice	male	no	man	12492c12ab9f67b79b9ebfe3aac19b790d873c77cf08ae593b035d8564ade4b4
+24	https://www.carnegiehero.org/hero-search/olive-m-j-cooper/	7241-1234	1911	Drowning	female	no	child, woman	55d0d84388cb4765853d04f8ee2670b98ade7d0d40d96d854583abbed8692c68
+25	https://www.carnegiehero.org/hero-search/garry-brem/	50693-5559	1969	Drowning	male	no	child	04bfa36b85b9a5d44409f9e02c10364175e54ffcb46b300eef4c416707b913a9
+26	https://www.carnegiehero.org/hero-search/virginia-l-donaca/	50737-5611	1967	Drowning	female	no	child	9a26dbd9d40dabbe789f73de7375a1f19baff1853814493fd4469cac813a61ca
+27	https://www.carnegiehero.org/hero-search/leotis-g-sivley/	43694-4052	1955	Cave-in	male	yes	man	d4b8c4f1dfc497397236017b4453522b966bf5c3f2cccb51affa664fddecb36c
+28	https://www.carnegiehero.org/hero-search/james-benoit/	22614-1830	1922	Drowning	male	yes	child	4b77670dd556cd09170ae88e2d0e43c67fad314473b6dfa88ac38c0b2f63515f
+29	https://www.carnegiehero.org/hero-search/thomas-n-hazlett/	6835-608	1911	Electrocution	male	no	man	bfecfb2cb8b4f29e223196e4818372c02235a2b87446356d225b26e246dd5c0f
+30	https://www.carnegiehero.org/hero-search/thomas-c-ritson/	25398-2044	1925	Drowning	male	no	child	b89e8a1b1ee3b0ff2b041c73269b743f99eda05df0dacb02cb08ce75dfcac96e
+31	https://www.carnegiehero.org/hero-search/paul-edwards-maney/	23846-1876	1923	Drowning	male	yes	child	ad4ebef6e929296d838b461c221d9c77d3189c188ae4cfa1da7087fd6860b620
+32	https://www.carnegiehero.org/hero-search/william-j-kelly/	41701-3619	1949	Suffocation	male	yes	not in this text	e788bd419619b6c39940229ef7bf6b32ebf54c8f1a7f681815ce4c12cac0141d
+33	https://www.carnegiehero.org/hero-search/mary-b-sipos/	47500-4848	1964	Burning Building	female	no	child	3879c2cb1f4f6107acee311a2da14c850ce40f47e530a14763049f4b64051fc8
+34	https://www.carnegiehero.org/hero-search/timothy-l-kuczmarski/	57414-6568	1980	Drowning	male	no	man	8bf580a32820f9ae4fdedc6435c54b7a1ff9318a3a7365b15d1375e6ffaaccfa
+35	https://www.carnegiehero.org/hero-search/lloyd-a-osborne/	19361-1559	1918	Drowning	male	yes	child	42f971c72c66e7d9cddf59b172f60d76ca877a73eae221d759296db856bf2ccf
+36	https://www.carnegiehero.org/hero-search/rodney-carl-bobbitt/	53694-6062	1973	Burning Building	male	yes	child	0162d63b9013ee39e438563737293c88b5026290bd959427365fed63084b88da
+37	https://www.carnegiehero.org/hero-search/frank-p-axiotes/	91989-10318	2020	Burning Building	male	no	woman	0529ede83d432407440fb434c7076ac91b3d6c7100f74eea08a8a61ff0336d99
+38	https://www.carnegiehero.org/hero-search/steven-w-blake/	59074-6804	1982	Assault	male	no	woman	c457f53d818f0ed1c030d3d8a5e4b3db864f823dfbd5960d20569821b16fb387
+39	https://www.carnegiehero.org/hero-search/william-b-fleming/	26683-2233	1926	Drowning	male	no	man	8c128a5d79adc2f73577084ed22e86572dfaeb001538b752a02a6a060f904b2c
+40	https://www.carnegiehero.org/hero-search/william-h-t-seamon/	19389-1557	1919	Moving Vehicle (rescue from path of)	male	yes	woman	0ea9e0a5fc1f465a24fa4b871c57d9e432ce59895efaee4140a71d1b7fd98d88
+41	https://www.carnegiehero.org/hero-search/joseph-campesino/	61096-7091	1986	Drowning	male	no	child	5d70d985965387c6de4c1250d412d2e2e0cce4edf98305349205393f16f4012f
+42	https://www.carnegiehero.org/hero-search/william-h-carey/	9028-1099	1911	Ice	male	no	child	a203e6b8001df293cebab48a1548479f48a540c106c600ba06b6f333bd291834
+43	https://www.carnegiehero.org/hero-search/brian-d-martin/	52351-5869	1969	Cave-in	male	no	man	e6b75908109df262ca2e69ce6324535dc56e8741931afaf8ab79460dc85bbf91
+44	https://www.carnegiehero.org/hero-search/deborah-l-waroe/	51700-5726	1969	Ice	female	no	child	dd8133f319c5d7c1682e8149aca04797ea39e82670cbb51dc5bc132d11dac694
+45	https://www.carnegiehero.org/hero-search/william-curtis-lentz/	53831-6141	1974	Drowning	male	no	man	15060199521b5e88b94fa02b953a0a25fc4231dc79db78ee433c0517c4d3f148
+46	https://www.carnegiehero.org/hero-search/charles-c-barker/	32218-2684	1932	Drowning	male	yes	woman	348dd905c9a75dd161afdc418681b3b25e28372957b413df321d9774fc64b2be
+47	https://www.carnegiehero.org/hero-search/anthony-moss/	90870-10173	2018	Burning Vehicle	male	no	man	a1b489d77127e8a274b33d8efff3aca4759c0b52fc9421492fa56e011ae65b6e
+48	https://www.carnegiehero.org/hero-search/robert-w-ellis/	44355-4199	1958	Boat	male	no	not in this text	fae082f24c06402f53cf7df2a3e433d21f17b699444a4d20454a6a4ec0921bbb
+49	https://www.carnegiehero.org/hero-search/melvin-hagen/	13802-1142	1914	Moving Vehicle (rescue from path of)	male	yes	child	ce53370b300065a9b7240cd8d5df0e574dd79e99e973c7a990456f66b0e39597
+50	https://www.carnegiehero.org/hero-search/walter-g-cloninger/	35075-2916	1935	Burning Building	male	no	man	f6a58db6c2bf7da7368e61cf79793fe471e0497d082a5a69481a0b5db1abf240
+51	https://www.carnegiehero.org/hero-search/kelly-l-hughes/	44392-4189	1958	Boat	male	no	man	fd27b8eeabe43591d2b1bca58df995c5025879a78d57729a1e3ca3955c47417d
+52	https://www.carnegiehero.org/hero-search/ronald-e-cole/	43326-3983	1954	Burning Building	male	no	child	ef0ff9cd016eaae8ccbeaad607059efb7b8526d6b20fab594e4048829bec261f
+53	https://www.carnegiehero.org/hero-search/robert-h-blasko/	77287-8983	2003	Assault	male	no	woman	7b959e03ee330be5614137e6f709a20da6cef976d53783bf53317e47b42f3077
+54	https://www.carnegiehero.org/hero-search/james-h-rimmer/	33181-2763	1933	Suffocation	male	no	man	1e8a76e330b765a8d9b591e231d58d97e5bb934c9efa6333d8f6442c3bca287c
+55	https://www.carnegiehero.org/hero-search/billy-chang/	10432-	2022	Assault	male	no	number of people unknown	bf8a1d0c5d4d9066db95c44cb553a4ac99a8107f435974e155d7649ceef8ddec
+56	https://www.carnegiehero.org/hero-search/henry-f-f-grant/	90873-10170	2019	Elevation	male	no	woman	4eca151a0ef8730630d6f36c4dd4372585975f377592b97142edca2a7929e553
+57	https://www.carnegiehero.org/hero-search/charles-p-mcguire/	38442-3192	1940	Drowning	male	no	man	5cb5f856304ddaef85f329f5aaf20b0e9d510720981c63213fee7cc0378750d3
+58	https://www.carnegiehero.org/hero-search/sean-christopher-hough/	77003-8805	2003	Burning Building	male	no	child	8ff84e157822b4262cecf6bfbbb122514ec103c0897e7f21b5c27dad8d11402c
+59	https://www.carnegiehero.org/hero-search/john-d-fulton/	27635-2196	1927	Burning Building	male	yes	man	f5ef9c9a980b64b18b1885bcf9db72231ce1ddc286ad73d6e53992f757b6e398
+60	https://www.carnegiehero.org/hero-search/lillard-w-shaffer/	49997-5417	1968	Suffocation	male	no	man	34947360bd9a70dd0868711e22bba467546e524c2fa28c0412348be7da926e44
+61	https://www.carnegiehero.org/hero-search/jessica-m-willers/	78836-9050	2004	Assault	female	yes	man	11e87c042a6f4c3e1aa2289a3cd812284b5e43f85c25dccdfa17491673f7eaed
+62	https://www.carnegiehero.org/hero-search/mahlon-v-fales/	29457-2426	1926	Drowning	male	no	man	4d618840356553ed2944a5c114bfe94c57ff4074f322e788e4e339daf9dc458e
+63	https://www.carnegiehero.org/hero-search/j-ray-shepard/	6242-791	1911	Ice	male	no	child, man	b252a97f383385ed8d66c347d9412ddb643e2b8959c5942b774eb8c207d34080
+64	https://www.carnegiehero.org/hero-search/rollo-w-eastman/	1524-207	1906	Ice	male	yes	man	4620fc8082e32e9d12ea536ca737a790cb468f8607130b6d545088f25d7548a4
+65	https://www.carnegiehero.org/hero-search/warren-h-a-mccollum/	74236-8434	2000	Submerging Vehicle	male	no	woman	e696536ea6e8ea465fd70c0f5ee9b314cabd486f289b5b9fc3536b759321c796
+66	https://www.carnegiehero.org/hero-search/anthony-s-larock/	78544-8991	2004	Burning Vehicle	male	no	woman, man	fbe7fb50766adf3b858d1db3e3de6b8c417b8eadc2e71555b20ad7689c45a7f7
+67	https://www.carnegiehero.org/hero-search/frank-j-nagel/	19015-1571	1916	Drowning	male	yes	child	a5bb832f7c45a6477747cb5b32e5ca96a8aeb5debd4336179029abd5152c2b9d
+68	https://www.carnegiehero.org/hero-search/patrick-mcmahon/	8348-693	1910	Suffocation	male	yes	man	128ca7307420b322ac6349c8df39232453b34f09791e373f64722f24484a1b6d
+69	https://www.carnegiehero.org/hero-search/john-w-donnell/	41312-3539	1947	Drowning	male	no	woman, man	c1c757f0cf7016f65add93ddf2e46d9edee4809a7964198156926a7915ea2664
+70	https://www.carnegiehero.org/hero-search/sandra-s-baldwin/	80626-9197	2007	Burning Vehicle	female	no	child	3840a3c187cc266e44af955e719d804a07dc47d8a27e6f60ff894cc9ef8ec27a
+71	https://www.carnegiehero.org/hero-search/henry-denenkamp/	20057-1695	1919	Drowning	male	yes	child	eddc79e7f51fe7afc681b93d0a8ad652b53d94690f8d5472c89ec629096786b2
+72	https://www.carnegiehero.org/hero-search/larry-d-loden/	47338-4901	1963	Drowning	male	no	not in this text	9a2644eea947dcdff45833aa2e4dde88f4dec7e3294339f1abf309a9a70f144f
+73	https://www.carnegiehero.org/hero-search/edward-r-poling/	29503-2406	1929	Drowning	male	no	man	23b199d03525af3a321bfb782b5cb8bfd434c27d63d77f8d05375eb8faa6b394
+74	https://www.carnegiehero.org/hero-search/levi-hardy/	36829-3052	1937	Boat	male	no	man	7bf05f1c6176bdc58fdb23f4e630998a07e269d84c32f0498b600942f5eed34a
+75	https://www.carnegiehero.org/hero-search/melinda-wilms/	91492-10235	2019	Drowning	female	no	child	f9bdb89c5bb2f18f33a8a8b6bbb179463113b303c893c633901ef0f9cfb9f5f6
+76	https://www.carnegiehero.org/hero-search/robert-e-tindal/	62355-7205	1987	Drowning	male	no	woman	9628291a163c20ab6d5a6595ef87b876e3412c47fcada122825a7de1c71b8af9
+77	https://www.carnegiehero.org/hero-search/jason-alan-doig/	88730-10003	2017	Elevation	male	no	woman	0618ea6ee8741f8fdf63d8cf5f4f591c7275a6857785e077ae6f8d9439feb851
+78	https://www.carnegiehero.org/hero-search/christopher-e-lawless/	90082-10132	2017	Drowning	male	no	woman	8103be3f0ab6f999977362e0dafe98dc0fc11dd60435c6a52c56589a0af10c3c
+79	https://www.carnegiehero.org/hero-search/j-f-thomas/	43155-3935	1954	Drowning	male	no	child	d70ebf1d7b65404f466e74f56829fdc14a9689a379efb4e64265745cca949d1e
+80	https://www.carnegiehero.org/hero-search/frank-b-wise/	43163-3934	1954	Assault	male	no	number of people unknown	5c807e996e81da0ae9145823280a1ef53533556601a3da6a44ee140c7ad01e9a
+81	https://www.carnegiehero.org/hero-search/steven-b-wahler/	89427-10063	2017	Drowning	male	yes	child	4fe4e53c276472444b45b6a11c3dea805d31780afdbc0a45d2a3de67c04b08f0
+82	https://www.carnegiehero.org/hero-search/lincoln-o-harrington/	40972-3576	1947	Ice	male	no	child	5b13ff3109372cf076ea23d4b799fb58797ea5994aecb8d91baf903b05b08376
+83	https://www.carnegiehero.org/hero-search/philip-j-spear/	37379-3129	1938	Drowning	male	no	man	2683fcee24b5bbab2ba96873930d0a70077427fe26d7cbd7c713394c52d0d77f
+84	https://www.carnegiehero.org/hero-search/william-h-edwards/	5748-443	1910	Assault	male	no	man	dc496d4d46bde997853151d94a7b8984aa5899264c7f6f7ffcb7de749197e333
+85	https://www.carnegiehero.org/hero-search/thomas-p-edwards/	25997-2160	1925	Drowning	male	yes	woman	7af28bed15ecd617e701e7c35f6303abdb73e3a5c744003bddab81dd75106501
+86	https://www.carnegiehero.org/hero-search/john-s-barrett/	12811-1064	1914	Suffocation	male	yes	man	679faaac22c49ba715b2b21c7b06ab30198b30b7b1e4625440f3de0adc33b9aa
+87	https://www.carnegiehero.org/hero-search/michael-s-munn/	73754-8397	1998	Burning Building	male	no	woman, man	041858b0fc06c5c9e57bf3f15a47e6372b5f112988eb9d395852e9950cb489cb
+88	https://www.carnegiehero.org/hero-search/william-price/	68386-7888	1993	Burning Building	male	no	man	5d2183f4a479708f1cae1032e7fe487a65dd3bf81b8a110ec7982b34206f1010
+89	https://www.carnegiehero.org/hero-search/john-aaron-relick/	77110-8843	2003	Burning Vehicle	male	no	woman	2a76726c3a3ed8bdb8a6a7987d076692bb4c41862a0b3d9713d54febc27cfd88
+90	https://www.carnegiehero.org/hero-search/glynn-e-williams/	55566-6274	1976	Burning Building	male	no	man	e98fc9a51150fcba20c1b4fed1c1ecc16610492d0e993c7147cfe9e500a84667
+91	https://www.carnegiehero.org/hero-search/ralph-m-angelotti/	68951-7997	1994	Drowning	male	no	child	1bf5288b1707d7c49379544faccac4343135f9d56405926855b5e363e0cbff35
+92	https://www.carnegiehero.org/hero-search/edward-minor-brown/	42601-3827	1952	Drowning	male	no	child, woman	6d5aa6f80a2cc968f0506d6176024ec9705932734180e323155498ee99e54934
+93	https://www.carnegiehero.org/hero-search/walter-c-blair/	37624-3120	1939	Burning Building	male	no	man	d79767422b96f83607bb6aa940c87e356e495264fd0a905722767079c4f99b67
+94	https://www.carnegiehero.org/hero-search/bojan-savric/	74691-8608	2000	Burning Vehicle	male	no	woman	a76a43636c467c112f7b01c15d97cc8f6d63908970827d0c2f13ae10d1dd45ac
+95	https://www.carnegiehero.org/hero-search/austin-e-fitch/	11835-889	1913	Drowning	male	no	man	dcf4f9e6e82797cdf8cb7873a9853e06b9711dd74a4c1df77fe8fa178844d443
+96	https://www.carnegiehero.org/hero-search/george-w-billings/	19535-1583	1919	Moving Vehicle (rescue from path of)	male	no	child	084ea9c77c091ec83f0e5a0890dcc9a0539afac4a98abf006cc4b1c3fcc93e62
+97	https://www.carnegiehero.org/hero-search/agostino-cobuccio/	27461-2216	1927	Suffocation	male	yes	man	fa7cf620bbdbcc3156e54618cf36477eaccf5ea9f5fccd88467b72364915493e
+98	https://www.carnegiehero.org/hero-search/mark-john-thanos/	81588-9285	2008	Drowning	male	yes	child	7fb120ebaa8f769a5286490ed3152320719cc414b8346489b74841df7b13362c
+99	https://www.carnegiehero.org/hero-search/adam-a-oberst/	6229-707	1911	Suffocation	male	yes	man	b5240a177d8d3ad83e4dc21df46077395ea5c0f6f34e6163315fae43f2600178
+100	https://www.carnegiehero.org/hero-search/john-f-johnson/	56421-6388	1978	Drowning	male	yes	man	c19d2bc8242db5c6c5c58e1b9395853058a1aa06bd0117ea8fc5f001ed07cca0
+101	https://www.carnegiehero.org/hero-search/lawrence-m-balma/	47141-4814	1963	Drowning	male	no	man	381bd0b13fa3b1836d1df66d1cf92e0fc2089b0025bbb66265723947c303edd0
+102	https://www.carnegiehero.org/hero-search/james-martin-fletcher/	75588-8638	2000	Burning Vehicle	male	no	child	fae9f5daae28e23344661a94538851fb899f4c88c38910a0a2db2dc7496c3b2d
+103	https://www.carnegiehero.org/hero-search/morris-v-jacks/	41207-3560	1947	Burning Vehicle	male	no	man	444f22dc4c29ad52ef6dea18d67591bd58e214af3388ac2da1c7d7da1488f4da
+104	https://www.carnegiehero.org/hero-search/richard-f-fassio/	49680-5339	1967	Suffocation	male	no	child	3abb01700af02f7766781b58e0328e79373996f3e8449cb5ad1fa7bc5b709c03
+105	https://www.carnegiehero.org/hero-search/dale-robert-layton/	63669-7418	1988	Moving Vehicle (rescue from path of)	male	no	man	320a32a70a8bcffbd12796976c5bfe50b93f1853b9e9a39d111838d9d1f03669
+106	https://www.carnegiehero.org/hero-search/robert-p-connelly/	49089-5197	1966	Moving Vehicle (rescue from path of)	male	yes	woman	86c9850c8402ff29b2ab1b1771ada758d59a064da3e74f684c8c79af35f0d354
+107	https://www.carnegiehero.org/hero-search/joseph-michalski/	16039-1242	1916	Ice	male	yes	child	6aa40661e3a294ad893128b229bc95b7d0e0d0111d16c0fbf5eeeb960cc3a459
+108	https://www.carnegiehero.org/hero-search/philip-a-cochran/	21716-1863	1921	Burning Building	male	yes	child	45f598276e04bf0fc1901703c2218856157ebe05077d152c7239dd0b4ede486d
+109	https://www.carnegiehero.org/hero-search/zachary-johnson-haugen/	92007-10290	2020	Drowning	male	no	child, woman	48af5f9f4bb0d2c369fc3ecca4c20307c8901cd18f7608cdc1d5d1e3479b9460
+110	https://www.carnegiehero.org/hero-search/nathaniel-raines/	58174-6630	1981	Burning Building	male	no	child	c29c9afca0f55a9b1d4651dc005989e0c8f81509e239f700dbd6456dc234c279
+111	https://www.carnegiehero.org/hero-search/wesley-c-patton/	29079-2325	1929	Ice	male	no	man	031b154e21b07c7d4e69a66cf7f173d9e54acef6144f825cf7f1a3c4b6982863
+112	https://www.carnegiehero.org/hero-search/james-o-vernon/	87771-9971	2015	Assault	male	no	child, woman	d3f1a9dd9522c42b618b3d8dec2fcd4be078ff430bd75a25f1e12fd4ddeb9c87
+113	https://www.carnegiehero.org/hero-search/alfred-stephen-mandel/	52597-5959	1972	Drowning	male	no	child	2f4554ae7bebcef35379fa06e5f9ee764dd62a90be7d1897f64c1726c6cc0d21
+114	https://www.carnegiehero.org/hero-search/francis-c-skinner/	2772-234	1908	Cave-in	male	yes	man	5ddb9d96896bc422d217bca8d7e9b79256a08c1221a4347a32506335d9117e26
+115	https://www.carnegiehero.org/hero-search/john-henry-ross/	39996-3315	1943	Burning Vehicle	male	no	not in this text	9445ddba0093494abe98c2df0eb5b9d24f59e20d5e48ce03c2da8429d43c0b50
+116	https://www.carnegiehero.org/hero-search/guy-f-empey/	3274-433	1906	Ice	male	no	child	10501896aca2e00b98597a84d07ca8d6d8c2880e6e214bd97869dcef259b55ee
+117	https://www.carnegiehero.org/hero-search/arthur-l-mcguire/	10533-783	1913	Boat	male	no	child, woman, man	3e79a88b4912aca7ee79e932800fb3f99194c5be57857552e551c788a25c187a
+118	https://www.carnegiehero.org/hero-search/malo-enrique-paul/	85876-9718	2013	Drowning	male	yes	child	c73ad2028147121d5c2e1b7fbe2a76c95bef09f362a99e6a45ad7dee2e318415
+119	https://www.carnegiehero.org/hero-search/donald-e-sapp/	75066-8553	2001	Assault	male	no	woman	51da353a8f15d404b22a88e2df465837ab5fb0ced53a135615162c18cf7c3a45
+120	https://www.carnegiehero.org/hero-search/amos-thornburgh/	32597-2650	1931	Drowning	male	no	woman	2b02c87819fa3892ec404f318a8a69e1577ead6f592e4cdaca2b7b1c03eec56a
+121	https://www.carnegiehero.org/hero-search/john-shannon-gibson/	86127-9736	2013	Burning Vehicle	male	no	woman	e9f33762fda86f59e3699e34fd4ecf39193334963ea92a44810d09ffd6a3b717
+122	https://www.carnegiehero.org/hero-search/neal-w-beattie/	2488-225	1906	Ice	male	no	man	17c98ff8cae2028a60423ffe9a46fe750eca94898a05178640e18922bc1d289d
+123	https://www.carnegiehero.org/hero-search/vernon-w-gist/	62871-7255	1988	Assault	male	no	woman	db9cfecee5b506a76d1eec35e3b365510eee58ba539986282fd7328d202b9bab
+124	https://www.carnegiehero.org/hero-search/george-l-mccullough/	46415-4718	1962	Suffocation	male	no	child	49683f5f079ce20e5c5c9b4bcc3cfe057c91c4ab9ad79acd1e042f281f3b1d30
+125	https://www.carnegiehero.org/hero-search/paul-b-dostie/	63710-7326	1988	Burning Vehicle	male	no	man	e9ab685e5d4a1812ed87d928a9c9c8735323ea2fb519fc40728182ee3ec3a301
+126	https://www.carnegiehero.org/hero-search/ernest-e-boggess/	6095-704	1910	Burning Building	male	no	man	0750345872023533d36c489938d142f1797f0f146f36f9d89029b1ff67a991f6
+127	https://www.carnegiehero.org/hero-search/glenn-a-miller/	36046-3003	1936	Drowning	male	yes	child	800c0f7c8a005b7cde04ef0b8f0bb914c244e835d75515e7c3fa65806a0fa133
+128	https://www.carnegiehero.org/hero-search/martin-l-hoffman/	59269-6811	1983	Falling Object	male	yes	child	2f4215e9073033b355bd3a8dfded6917833807f8639297e5275db39fa8577225
+129	https://www.carnegiehero.org/hero-search/brian-l-schmelzer/	68346-7879	1993	Burning Vehicle	male	no	child, woman, man	d6bd2e395723141fb953d78a0a8c998f4b046c91b93d9bdf2ace61dcf0d84014
+130	https://www.carnegiehero.org/hero-search/clayton-j-warren/	49620-5495	1967	Suffocation	male	no	woman	45d653cd60ef504a7885762d2940c9861d63f71ded997f3ffca2e6433c6576ba
+131	https://www.carnegiehero.org/hero-search/clyde-c-morris/	11274-1212	1912	Drowning	male	no	man	9f2e934c26053c999bc4a3b3e4a8fc5c2330c5d0a09b7fe23c58938c853aadd5
+132	https://www.carnegiehero.org/hero-search/nelson-w-babcock/	37269-3102	1937	Drowning	male	no	woman	b36bf2eedcaddf9dd9cf2c0f43a6846e36f002f14bbc260e4ccc4e68f6886d7c
+133	https://www.carnegiehero.org/hero-search/robert-w-jacques/	20018-1734	1919	Drowning	male	no	child	abb381a9d908c80492420367cdc7fd9fee25c8d5b7362e6704cf53d41ee89f6d
+134	https://www.carnegiehero.org/hero-search/wanda-m-blackburn/	76785-8786	2003	Burning Building	female	no	woman	34ea6c922546db3bf06097c2fab0bc573fe3463ab3838c515d6cd3ad9ea7adf3
+135	https://www.carnegiehero.org/hero-search/robert-e-bailey/	52872-5970	1972	Drowning	male	yes	child	e06399e9d9e3a5bf4072390945ce3d88b3ad79f8c9326e31bf2747c20384ecfc
+136	https://www.carnegiehero.org/hero-search/charles-noland-pierceall/	42968-3911	1953	Suffocation	male	no	man	1f75634ba125b75cbee4dfdbbfb2f796713c93648e5a9e038515a42fd4db95ff
+137	https://www.carnegiehero.org/hero-search/joshua-gary-grimmett/	88319-9913	2016	Drowning	male	no	woman	c57ecb6f6bb56a8b358ab27bb513a128d495d9e458b6a34cf99ef392d072538e
+138	https://www.carnegiehero.org/hero-search/armon-james-beck/	56642-6431	1978	Burning Building	male	no	child	4333b4ac7feafa58df4671f00f8a72bd818a8627eabcd7271f50886dcbcf5aac
+139	https://www.carnegiehero.org/hero-search/terry-m-coats/	62187-7192	1987	Burning Building	male	no	man	ffde6eceb46d875da4bd5709ef91fa8874eed1bc37943421f87c9ad945c08ffd
+140	https://www.carnegiehero.org/hero-search/christopher-s-copeland/	2025-0000264-10529	2023	Assault	male	no	man	11ee1e1c547ca29197ae43b0a3aa841be78c11bcb7f85ec264acd098b1ac0b6e
+141	https://www.carnegiehero.org/hero-search/harold-wilford/	43272-3936	1953	Elevation	male	no	man	7326bc8f17ed3744ca7b25680a79e97a19b61ab2862fbc995d91e621b38646d2
+142	https://www.carnegiehero.org/hero-search/g-daniel-lankford/	11092-946	1913	Moving Vehicle (rescue from path of)	male	no	man	6e4fd02c07d24f749917429781966a3e6eda3f4fb509611c22923ce19f88c6f9
+143	https://www.carnegiehero.org/hero-search/edward-j-mchugh/	37450-3135	1938	Drowning	male	no	child	cc319baa65baf593801b62b0a6371d25cf110b8606c109ef703c9bfefd6d6c34
+144	https://www.carnegiehero.org/hero-search/william-e-johnson/	45669-4503	1961	Drowning	male	yes	child	ecd0d5429a6870b484cf92d67023bab51e09646cd1180f93d5e491ac612fe60c
+145	https://www.carnegiehero.org/hero-search/wilma-r-hart/	34254-2862	1934	Drowning	female	no	not in this text	8a2c77588c6b59987b1b03f7ec5ee202ec3b927833303ff206320d502ae2f520
+146	https://www.carnegiehero.org/hero-search/ted-l-davis/	51455-5752	1970	Burning Building	male	no	child	af768d8a6a322377735fab71cce8238c5d9109bf11edf055c320ae671dc43922
+147	https://www.carnegiehero.org/hero-search/curtis-f-brown/	51336-5719	1969	Suffocation	male	no	child	b3a5d901255e544e406aa2c4195fdb20659dbce61402012af90655b4f34947b5
+148	https://www.carnegiehero.org/hero-search/william-h-chittum/	14179-1303	1914	Drowning	male	no	child	ed791395d600983896507aa00f9a44e9e72f405625954b39d0f132bfa50d9120
+149	https://www.carnegiehero.org/hero-search/ronald-m-robertson/	74563-8518	2000	Burning Building	male	no	child, woman	52f0107959590430cd52e61f5eb469732c71d2a67fd93933e0617d0327fd202b
+150	https://www.carnegiehero.org/hero-search/joseph-e-mander/	42561-3795	1952	Drowning	male	yes	child	c258c8524ad6d8e884d643cc74d7d93122cd81a0855c830ae7948352bbf56de6
+151	https://www.carnegiehero.org/hero-search/edwin-t-moser/	33043-2789	1931	Drowning	male	no	woman	7e6e9c86426ac107f0031a6df8757647ac848ccf2565d504ddbcea3b7f0e87f7
+152	https://www.carnegiehero.org/hero-search/j-warren-hershey/	35525-2928	1936	Assault	male	no	woman	1d27e74b790c35cba6d524f9dd0e54b6176400cd6579aecdc49c61129cf38241
+153	https://www.carnegiehero.org/hero-search/reynard-chumley/	59004-6783	1983	Drowning	male	yes	child	375eeccc98024f3bcb1c22fef0074be2099f13b34e7e2df9a54d027a18e48af2
+154	https://www.carnegiehero.org/hero-search/michael-s-simon/	32907-2799	1933	Ice	male	yes	child	761b736a51bd0bbd3a1b8e13d65e9b25a6a8b8fa3189af23732a5fbeedd7f90d
+155	https://www.carnegiehero.org/hero-search/bruce-o-johnson/	49459-5381	1967	Suffocation	male	no	man	f3d568b3625f1b86a273d45cfbce042dd36d6a44ae2c35d1a0ab0090930b7437
+156	https://www.carnegiehero.org/hero-search/william-paul-holena/	48177-5024	1964	Cave-in	male	no	man	7cbae8c17ed5798c8aaee92c3d48e53e57535b9a519be1079e5a73bf4907a8e7
+157	https://www.carnegiehero.org/hero-search/clifford-v-graves/	1637-156	1907	Animal Attack	male	no	man	f510f2a0719393edc77c92c18636d4cd9c42284e398da1cae5dd295a16c6488d
+158	https://www.carnegiehero.org/hero-search/lucien-verreault/	39778-3300	1942	Suffocation	male	no	not in this text	2b22eeae9a995e2c94a83fbb60707b89b7ea4a17e4247e30925bc84eeed172c7
+159	https://www.carnegiehero.org/hero-search/donald-leftridge/	73836-8437	1999	Drowning	male	yes	man	825104383ba9dd2cc83bf034b8042ed8b549144cf152c99feb9565f7f6c88886
+160	https://www.carnegiehero.org/hero-search/paul-h-olson/	45452-4437	1961	Drowning	male	no	woman	2f6a3f6b04422e4c56b36b3498524a3368d60e8a93d72f13ac99dd0f819226a0
+161	https://www.carnegiehero.org/hero-search/donald-m-thomas/	42606-3799	1952	Drowning	male	no	man	91998edaa0bf3a8b6b4767cfbc9e71e73e5d2f3b1061f1a8ac34aec1390aa261
+162	https://www.carnegiehero.org/hero-search/john-e-lindberg/	35110-2844	1935	Ice	male	no	child	52f069824121e916fc7ec4a17be750133f800495715dc27abfad413eb5a6217a
+163	https://www.carnegiehero.org/hero-search/bernardo-vazquez/	68127-7856	1993	Moving Vehicle (rescue from path of)	male	no	child, woman	0af47c031d618a0fa49e5af62d6d9ce532f6d169b71831e11beb5b602368b63a
+164	https://www.carnegiehero.org/hero-search/david-michael-alder/	54060-6123	1974	Drowning	male	no	child	dca4219cd354c7b1b18a3f5434e8c1ff6a8315ae3710b7d7358f304f32ff834f
+165	https://www.carnegiehero.org/hero-search/e-mike-papirny/	51763-5757	1970	Submerging Vehicle	male	no	man	860e60ea8ea60c36a9ffcb7628970751ca8a3525bb0c0fa5ba537c5048c2e2dc
+166	https://www.carnegiehero.org/hero-search/john-l-gridley/	5904-599	1910	Burning Building	male	yes	not in this text	87086b58080307a692734e747cec03dcce3936e8743aeb815f8c4043898085cb
+167	https://www.carnegiehero.org/hero-search/shirley-l-starkey/	14403-1399	1915	Assault	male	no	woman	2336ab59b393ed1258b5f3ea86bad51a41f866fd2f09403a38dc80fff5d9dda8
+168	https://www.carnegiehero.org/hero-search/shalinder-kaur-basran/	81322-9247	2006	Assault	female	no	woman	2121d4dc82f111dd15fdd30db99f1de06d73900c713c9cccc7815812702eca91
+169	https://www.carnegiehero.org/hero-search/christopher-f-n-schultz/	90575-10196	2019	Drowning	male	yes	child	f781bb3b18a32240b07c6a8a6cf5e88a51198a7d0a57c3f2a06694b7c41787d3
+170	https://www.carnegiehero.org/hero-search/marion-a-hyland/	6064-483	1910	Drowning	male	yes	child, man	7325552d82f00383f78c09ec3e4654d1b66de13f8f9188dd1f36f84ef42f1fb9
+171	https://www.carnegiehero.org/hero-search/fannie-l-rollins/	31162-2670	1930	Animal Attack	female	no	child	9268714b2b00a1449c96405b0a88f23e9784bc1e3dea5cf0358844ce2c4274da
+172	https://www.carnegiehero.org/hero-search/andrew-mca-stovall/	11596-1305	1913	Drowning	male	no	child	63818e34433345c3380678d3fd2f3ed6c51f051b3d74da3a949a9c628efe87cc
+173	https://www.carnegiehero.org/hero-search/philip-eugene-cerenzia/	40373-3418	1944	Drowning	male	yes	child	094945af34c98be7d3818c14041cbfb2676c628973ef84a6dc5f0e00b055d42a
+174	https://www.carnegiehero.org/hero-search/frank-grabinski/	18533-1359	1917	Drowning	male	yes	child	28076cf34bf27f790e0fd42a30caae7ba7c985926f6007cc815361be11f0ef00
+175	https://www.carnegiehero.org/hero-search/henry-a-kelly/	4736-554	1910	Boat	male	no	woman, man	cf89dcd1c2ad2c84b62e0d49e0ee84724302056dfd2ea59128c533bc737e5bdf
+176	https://www.carnegiehero.org/hero-search/michael-f-tromp/	65659-7605	1991	Burning Building	male	no	man	4f7b322d6d9f7622f3582cea4ea2e711a6740c64a408b3be0d903e3fceb1052f
+177	https://www.carnegiehero.org/hero-search/mozelle-lilburn-ridout/	45138-4417	1960	Drowning	female	no	child	508b39fc711c0978ec58b167bb3bc60ec25cda917bf9260dca996abc6ab7da33
+178	https://www.carnegiehero.org/hero-search/william-r-bennett/	46100-4616	1962	Moving Vehicle (rescue from path of)	male	no	child	232b25775abddc429036a8ebb53ba1eaedf7827f4626e0b549592ff8e5d871cf
+179	https://www.carnegiehero.org/hero-search/kelly-mark-sullivan/	68077-7886	1993	Drowning	male	no	man	3b446c39f2bbbeb11912d4dd5f817ceacb1a3a669e525cba208d7e5d291452de
+180	https://www.carnegiehero.org/hero-search/trevor-fox/	84062-9525	2011	Burning Vehicle	male	no	man	163b5f32ad24462648cd9312bc2c594cdc1e6fd12ac36f319d9dd497b9a8f1f0
+181	https://www.carnegiehero.org/hero-search/leo-alvin-daniels/	48728-5132	1965	Burning Vehicle	male	no	man	80cae676d19c32018eb7a9e5e443a98f5c9e1dd478ffc4c1a00304c0be1bfd44
+182	https://www.carnegiehero.org/hero-search/hazel-e-mcmurdo/	43547-4078	1954	Drowning	female	no	child	9eb35a9a93425e0ad3afebb475cac6f33392973698c465440680b0c7f82ae3ef
+183	https://www.carnegiehero.org/hero-search/walter-gabriel-emmons/	35359-2942	1935	Drowning	male	no	man	bdd866f9c1577a0021c6721b3fc91d71a2e3b7e830d6bff958beb309c7860c36
+184	https://www.carnegiehero.org/hero-search/gary-f-lamberty/	65906-7649	1991	Assault	male	no	number of people unknown	a7dee7159dc4b75ebcecb85d9061bf72eed126762220955e00272f731282c0f0
+185	https://www.carnegiehero.org/hero-search/jeremy-day/	85350-9623	2012	Burning Vehicle	male	no	child	9895fed74d28c84247ac2560c1793bc75d75bba907be3376c6ebf4445a322278
+186	https://www.carnegiehero.org/hero-search/edith-marie-macinnis/	60304-6946	1984	Drowning	female	no	child	b5bd3ba4acb595af73c7d00f401992ea230f7ce1194d1e308a2a1b67381b6997
+187	https://www.carnegiehero.org/hero-search/sharid-e-gantz/	50815-5581	1969	Assault	male	no	number of people unknown	177c5584d8bcb9c9645c41684ef8a56c0c24e7246e961fae5bdadfca85910574
+188	https://www.carnegiehero.org/hero-search/harry-l-hamilton/	20025-1617	1916	Drowning	male	no	man	db508cd7dfd09c32f85fc570b1151d2b00d976a501b4a8ae42b64fdc8a4d4891
+189	https://www.carnegiehero.org/hero-search/howard-p-judson/	44036-4128	1957	Burning Vehicle	male	no	woman	ca9f94b34062ab5047c5089cb1e14c9033364a2916ad61acec74a09d5e818d5e
+190	https://www.carnegiehero.org/hero-search/john-w-gallie/	86609-9833	2014	Burning Building	male	no	woman, man	6712dfcf1e50f12d2f4bc8ba3c25fab1f8342f3477e76a962d7364a2b6d70346
+191	https://www.carnegiehero.org/hero-search/victor-m-durgin/	4777-449	1909	Drowning	male	yes	child, woman	f12815a9590cdae9868b87a093410f1672e419c5f5870226692ee1a4de31a23c
+192	https://www.carnegiehero.org/hero-search/leo-daniel-mccarthy/	20014-1596	1919	Drowning	male	yes	man	67845000a9a60c85b10bc2f3df13dc143eccc839aebbf42826c0817c25dc1bf9
+193	https://www.carnegiehero.org/hero-search/heather-zabrowski/	90033-10115	2018	Burning Vehicle	female	no	man	a3d47b9329d9bb269ad4ae7e2638d71ad0724931bac7d20a3c12ee0596e4f544
+194	https://www.carnegiehero.org/hero-search/barthelemy-w-louis/	57863-6579	1981	Assault	male	no	woman	9a9eade7f8e331018fc53abc322019bf86825b0e29b64c19e5bd32b3fb67f377
+195	https://www.carnegiehero.org/hero-search/jason-paul-gordon/	75835-8736	2002	Burning Vehicle	male	no	woman	0c2ee93b745afbda34e6574fb9875f746f491ca3e9cdbca9381fb2d5ed9d88e6
+196	https://www.carnegiehero.org/hero-search/p-rosco-chapman/	41037-3533	1947	Elevation	male	no	man	f480123821e54284915c3189fdf26bd398a857f5c7c30d4e5903a8cdf54b91cd
+197	https://www.carnegiehero.org/hero-search/cullen-sellers/	75424-8517	2000	Moving Vehicle (inside)	male	no	child	a12013929fb213f47b2422324b3a42c494f1c44a2786b013492e2a5a46db9b88
+198	https://www.carnegiehero.org/hero-search/shirley-ewen-bayerle/	52310-5861	1971	Assault	female	no	woman	ecfeffed3790e0b194b584bb9ce9728259a264158f8f90da1f37b648f54dd8ed
+199	https://www.carnegiehero.org/hero-search/samuel-m-graves/	60248-6975	1985	Burning Building	male	yes	child	defa45c06eed8835801142a95b0173e820028da40b65f97d5a9786f9da189b72
+200	https://www.carnegiehero.org/hero-search/matt-vasey/	2023-0000118-10547	2023	Submerging Vehicle	male	no	man	80f162b03a5e6458d2ce5681b83d7c0d53bd841de5cd39be122466a47ff4049c
+201	https://www.carnegiehero.org/hero-search/ralph-r-thompson/	45501-4482	1960	Moving Vehicle (rescue from path of)	male	no	child	9b519f31f0ac0f5625988f929a369ad634261545b9a68427a7eb5d2175d18b8a
+202	https://www.carnegiehero.org/hero-search/jacob-farley/	90629-10137	2019	Drowning	male	yes	woman	84d60b11d644d895427277df4f12ee519970146bf3b0462b775d5cb550fa2741
+203	https://www.carnegiehero.org/hero-search/jack-w-poupard/	54053-6105	1973	Drowning	male	no	man	638ccd85f9e0b0ac2e8129b76a6a3ff7467569f323a59ccd5b2ca6d149b4e47b
+204	https://www.carnegiehero.org/hero-search/charles-g-matlock/	15084-1178	1915	Drowning	male	yes	woman	56920b694f0559930b88bb64e03b303a1cceabcf398da753e88927a6c6098992
+205	https://www.carnegiehero.org/hero-search/william-h-vonada/	33542-2832	1933	Moving Vehicle (rescue from path of)	male	no	man	f74355f5aed17be62f3925f8395bc2a2bbd074b5203f0574f83fdb150d9813ba
+206	https://www.carnegiehero.org/hero-search/gary-allen/	75798-8680	2001	Burning Vehicle	male	no	man	e9d73c04527ae41db5e9b95b1eacb143d55a3dbf607652b627ff3f98ac5d9d4a
+207	https://www.carnegiehero.org/hero-search/herbert-j-wright/	45347-4400	1960	Assault	male	no	woman	7d75f805843953aef7fd7718e0d7b29732a04f91a8638c4163996e8f6ccc5965
+208	https://www.carnegiehero.org/hero-search/gisele-gagnon/	63366-7358	1987	Burning Building	female	no	child	3dc94bfeae586a2e9a48637fedb3c214925a0d78b9e993d9a0bfd6ea4687cf67
+209	https://www.carnegiehero.org/hero-search/michael-rangus/	82326-9352	2009	Burning Vehicle	male	no	man	658641918c1031f47572204b175b70035f83cfba62ca0ed4ae83f4a9b235aa6a
+210	https://www.carnegiehero.org/hero-search/george-l-brown/	43923-4084	1955	Ice	male	no	child	a3f0d690630d4ca3a0d8afc5a2e2d7486e76e0b46b5fc90cefee780ed3a9de24
+211	https://www.carnegiehero.org/hero-search/normand-boucher/	78163-8954	2003	Ice	male	no	woman, man	d6b9128c8ebf81cb53c2611411d743721b5afa5b76fa6f67121583aed4d08cec
+212	https://www.carnegiehero.org/hero-search/william-a-brown/	75179-8575	2000	Burning Building	male	no	child, man	c39e50205d2be6ca245db8fa0d83e068dd44e8819d1ba4e1b94621afee596c88
+213	https://www.carnegiehero.org/hero-search/arthur-a-hilberg/	33023-2803	1933	Drowning	male	yes	man	ab81cac3a6032eae72d149aaf05d63a704f25366e0fe3d61eba6ad4016260236
+214	https://www.carnegiehero.org/hero-search/alfred-j-beard/	33112-2790	1933	Suffocation	male	no	man	d53f12f89172101bc4fbe755e417b6a8b7c2cb0adcd4087bce719926678a5eea
+215	https://www.carnegiehero.org/hero-search/charles-a-krell/	50078-5442	1968	Ice	male	yes	child	f86e60f42a3addc7bf02aee7f7a19677c8de9cf360349ff2e11260823df4e326
+216	https://www.carnegiehero.org/hero-search/janet-helen-mcgowan/	57104-6493	1979	Suffocation	female	no	woman, man	da965609dde3c55f594fb0b33b29c802d6fdf262b2e7761221ceb40216d68aa9
+217	https://www.carnegiehero.org/hero-search/james-j-kennedy/	42151-3691	1950	Drowning	male	no	woman	15a52eecc13e13b6932dcf9959abc140126a8f32b830ef02ef71b24518d58794
+218	https://www.carnegiehero.org/hero-search/eldon-a-bonnicksen/	48018-4999	1965	Suffocation	male	yes	man	85324fb01cc331d7cbb4634795f0c92fe641c8dee67463a0e1621c319c84fc34
+219	https://www.carnegiehero.org/hero-search/dennis-francis-keefe/	54338-6188	1974	Burning Vehicle	male	no	child	17421c0488f90fee8e4832a9c87bde6a64c57ef0ba0a2528fe543024c00280f9
+220	https://www.carnegiehero.org/hero-search/billy-g-carnes/	44980-4380	1959	Ice	male	no	not in this text	e9bcc4a200d5c8f8bd90934dfbbd09cd30b48ce13669aff2334f6039fd0fecb4
+221	https://www.carnegiehero.org/hero-search/l-paul-marchman/	49732-5424	1967	Boat	male	no	not in this text	9f461ea2a6351d0f68bd062d90dde112504ead39d0a0ec5e738fd9126338a142
+222	https://www.carnegiehero.org/hero-search/willie-e-west/	65800-7627	1991	Burning Vehicle	male	no	woman	50d8279c7cd2a3a86a552186bd74cc71cf1852930e2123e4d2e589c5be5b8e37
+223	https://www.carnegiehero.org/hero-search/steven-j-gerstner/	70682-8081	1996	Drowning	male	yes	child	2247f2e2a65ea7376850c1f4455678dc63e2734d76096ef4b3312a07c8486ba3
+224	https://www.carnegiehero.org/hero-search/namon-campbell/	42390-3777	1951	Submerging Vehicle	male	no	child	2e5dd07cdac8fbd00c956c0add5736fdccd160b9cb1f8943af57ee37e4f1e962
+225	https://www.carnegiehero.org/hero-search/roger-brian-nelson/	49041-5376	1966	Drowning	male	no	child	cc9c24ad153d5c56b0d2502f9e856cda369575a8f80d89b8f2bf8db297d5f0ee
+226	https://www.carnegiehero.org/hero-search/donald-l-satterly/	68136-7842	1993	Burning Building	male	no	child, woman	fc7ea4476507b4586f6733d976f7d2a7480a32b3dc7854e9b0ff8724f936c71e
+227	https://www.carnegiehero.org/hero-search/robert-p-thompson/	44281-4166	1957	Cave-in	male	yes	child	a279c84d68a6c3e21147970d440abbaed5f50474e18863b65bb7c8275a6b0b65
+228	https://www.carnegiehero.org/hero-search/oscar-r-villarreal/	45180-4422	1959	Drowning	male	no	man	67aada68d6333c9ca18e66996599fd1b646bac0ce52f2b6cdb040c843790c0c4
+229	https://www.carnegiehero.org/hero-search/robert-wolf/	36258-3012	1936	Drowning	male	no	woman	5d3783aad301ef64c1a3e0be5ba1d5df91dd5efbfa6c0d2f744221d9f3e707b1
+230	https://www.carnegiehero.org/hero-search/stanley-c-delanoy/	24475-2045	1924	Drowning	male	yes	child	4811b69be51e27dd6569a28062920ebe911c9bed1f1a813d729de9faf4add01f
+231	https://www.carnegiehero.org/hero-search/paul-frederick-knollenberg/	16502-1618	1916	Drowning	male	no	man	b00e2c54369f241d9464f4e82323a64b2de25f45f5c7ff90ecb44b3ab6d313a4
+232	https://www.carnegiehero.org/hero-search/reat-i-medcalf/	27621-2337	1927	Elevation	male	no	man	7e1737f26e5403b55538e41d8d3c3261f4c719313476dcce6280aa84d5a44bff
+233	https://www.carnegiehero.org/hero-search/damian-languell/	89283-10022	2017	Burning Vehicle	male	no	child	58040150715f320019f325137e45408201a201f948731deb4437fb93d7c7c114
+234	https://www.carnegiehero.org/hero-search/joseph-a-carson/	42578-3783	1951	Burning Vehicle	male	no	not in this text	b4aa768e045a19a4c5fdf30149a684a324d32f82c0d2421f5c5b3a61b2ce9c28
+235	https://www.carnegiehero.org/hero-search/jason-michael-quirino/	77950-8914	2004	Animal Attack	male	no	woman	428499f0084990c0d1318fef110a91f4b2cf6dda577e6d7031415dac3475c8a7
+236	https://www.carnegiehero.org/hero-search/lillie-belle-baukat/	35945-2991	1936	Submerging Vehicle	female	no	woman	c29b752182ba40db94adfb48cded8613decd6d53e263fd51bbb11a2633b7c2b8
+237	https://www.carnegiehero.org/hero-search/john-murdock/	5950-491	1910	Ice	male	no	child	65cf1e09fde8776a4f64f16bc07cbc7bcafcd0e0170526bed303c7fa65f0741c
+238	https://www.carnegiehero.org/hero-search/y-francis-beaty/	26392-2236	1926	Suffocation	male	no	man	7f77a4ba7a06b9797bf76efe110abb258346bed20597edd7e88977a756d59bd6
+239	https://www.carnegiehero.org/hero-search/o-herman-henderson/	18299-1421	1917	Drowning	male	yes	child	dc813ca2455b8c2d6d929a8741e6fa32988a17b74f8bfa376914dd47391a466d
+240	https://www.carnegiehero.org/hero-search/william-j-a-darst/	307-52	1904	Boat	male	no	child	b8163c529f356ed4fb160ef86f6e01a5f1f20e6529db7a88434ca8663114c4d9
+241	https://www.carnegiehero.org/hero-search/john-w-graham/	18643-1417	1917	Suffocation	male	no	man	bb816b0649b2c680388e87d9b7f058549229749e23b086e8d417dbe31b9396ca
+242	https://www.carnegiehero.org/hero-search/robert-raymond-church/	34270-2836	1934	Ice	male	yes	child	965e41f7b36edfe086ac0a2d4eeb622bf95b3d7a0fc21cb2d9bbbbed0d3e93d1
+243	https://www.carnegiehero.org/hero-search/harmanjeet-singh-gill/	90053-10194	2018	Burning Vehicle	male	no	man	fcdd805ff3cc562610d49b8140b527ae813e110e8dac9f58c502117d02edfc85
+244	https://www.carnegiehero.org/hero-search/william-w-meeteer/	46425-4753	1963	Ice	male	no	child	990789de4f3389cf221ca36b8bc28cca5917d5f7f3bfec2233effcc8cae33405
+245	https://www.carnegiehero.org/hero-search/gernot-kurt-fischer/	56432-6386	1977	Ice	male	no	woman	f079a7de84c376185ff0d8e33e00d1d50759e7e18d90298574c1edad22b9741c
+246	https://www.carnegiehero.org/hero-search/charlton-lee/	81893-9336	2008	Assault	male	no	woman	f4e97694734f1a9aeb29eead38373b51579516a26ead91687daee1ff078e8dd7
+247	https://www.carnegiehero.org/hero-search/dale-c-willoughby/	44467-4228	1958	Drowning	male	no	not in this text	dba5a687a4258cff2170e8e6ad81e49352fc3b384d378f4c4b5fad622195567d
+248	https://www.carnegiehero.org/hero-search/joseph-j-dadurka/	47492-4864	1964	Boat	male	no	man	611e89fdbce15aaefedb37bca2554ad4e0106f4db1f0d6b6c44f6df939669895
+249	https://www.carnegiehero.org/hero-search/thomas-h-porter/	83765-9499	2011	Burning Vehicle	male	no	child	31ac0ee43a9b6ad1e6a7ec618c6a4f2d50884da7de13cbddaaf5a9cbbc896f67
+250	https://www.carnegiehero.org/hero-search/john-william-oplinger/	78320-8976	2004	Burning Vehicle	male	no	child	d1eabece41ca88ba8c700fdcf187536d12d3cbc4b019358dcd259308931d9948
+251	https://www.carnegiehero.org/hero-search/richard-b-trevathan/	47958-4966	1965	Suffocation	male	no	not in this text	1d6244ed96448bd407505434310c75a90097f7d1885a6a99236cbcd590824f5a
+252	https://www.carnegiehero.org/hero-search/lazaro-ortega/	75500-8653	2001	Drowning	male	no	child	78c072b5e5e9d9cd34b6ae522d9439d754960d640b8c67f10465829a5f00f25c
+253	https://www.carnegiehero.org/hero-search/david-c-parker/	61298-7089	1986	Drowning	male	no	man	bdbf124f0d1ba2cc6b466010773024fb8f82bce6204d92500df35513c83e51c9
+254	https://www.carnegiehero.org/hero-search/eli-j-hardin/	12902-1126	1913	Suffocation	male	yes	man	5a7e5f69ff74aed1e5f13a4212da5b45b52bedcd0b33b0a1d84fd50e8f926306
+255	https://www.carnegiehero.org/hero-search/wayne-kitt/	85829-9727	2012	Boat	male	no	man	f682c2fce994fc42e1bfed526c1c13c38a6dc1935ecab86a1cbad3069854d92d
+256	https://www.carnegiehero.org/hero-search/james-e-thorne/	49904-5414	1967	Burning Building	male	no	woman	8f1edf2a0d1cb8badef73d0bf7c260d6bce4a0613be4e29cdd84c543fbfbb17b
+257	https://www.carnegiehero.org/hero-search/pamela-sue-quick/	60542-6999	1985	Drowning	female	yes	child	3aa345a27d2c4f75f9bd86f0fb39de0a9791feaa75592566dfc52c32d5bb1178
+258	https://www.carnegiehero.org/hero-search/murl-jay-sines/	63638-7362	1988	Burning Building	male	no	child, man	d4c45e2b0287b7634859138ead20c579e6cb91bcdbcafd115f32662d607cee35
+259	https://www.carnegiehero.org/hero-search/myron-l-reynolds/	6674-560	1911	Drowning	male	yes	child	56a3047c925f0087c85deddc51222319138794a3c6e4f304d5586a0b03e6a791
+260	https://www.carnegiehero.org/hero-search/b-michael-thompson/	61790-7136	1986	Drowning	male	yes	man	6bf4234846c04f00e55344246f080a13631a6b627b19a6091c886455f1e92784
+261	https://www.carnegiehero.org/hero-search/claude-a-jones/	13204-1049	1913	Drowning	male	yes	child, woman	221f628d53c3c7c0f3d0609e242a191f37f6343cc257236464bdb846c976d368
+262	https://www.carnegiehero.org/hero-search/norma-k-pittman/	54911-6283	1974	Drowning	female	no	child	2baba89c0a3c6d66047868e1dbd19ae5f81181b7bce292b8767ff42a6bafbd3c
+263	https://www.carnegiehero.org/hero-search/duoc-dang-pham/	52388-5954	1971	Assault	male	no	man	72637140071eb02ed1f3dac3441273941ec63c18174febb680e9fd3d5c2a590e
+264	https://www.carnegiehero.org/hero-search/g-frank-flynn/	21586-1850	1921	Drowning	male	no	child	1d22071e77fcb56ebe7d7f8aab78b676ad9ac354ca7d91c67459c18be611ba73
+265	https://www.carnegiehero.org/hero-search/james-k-hamm/	71984-8187	1997	Burning Building	male	no	child	6612bfefa9a273aa40cf38ed9aa7f797f3d263b0324059eaeda24207c9a188e0
+266	https://www.carnegiehero.org/hero-search/christopher-sims/	68663-7903	1994	Burning Building	male	no	woman	79fbb33d8b4082cbb13daf1c46fc0878bb28191ee1e1e921deafe6ddab010c11
+267	https://www.carnegiehero.org/hero-search/joseph-diener/	92545-10333	2021	Drowning	male	no	woman	a6957930900eab3c2498429db37400231ab1d00e50c16c436df7fe7aa0c0de91
+268	https://www.carnegiehero.org/hero-search/d-michael-russell/	52011-5899	1970	Drowning	male	no	woman	ec557e52478be5b55424573ffae13d86b2e71d56c28349dfa420f97bd7c7ccb5
+269	https://www.carnegiehero.org/hero-search/tahir-m-alkenani/	74278-8466	2000	Burning Building	male	no	child	eea918074e99576d92d93110c1366f4858fdf788d4a5bc35bf5289d4e77bdb17
+270	https://www.carnegiehero.org/hero-search/william-a-cross/	1741-178	1906	Drowning	male	no	man	aa63bc8d5d7b0c57dbc5d9a14b4180eb8b02dff11e6429ec24d9898e9790cafd
+271	https://www.carnegiehero.org/hero-search/bobby-lynn-arnold/	88388-9969	2016	Drowning	male	yes	child	9793329aae1fc3ac5c16954cd825ad3f5acfe1b8778151f0f938d786a9207105
+272	https://www.carnegiehero.org/hero-search/george-m-mink/	55214-6249	1974	Drowning	male	no	man	476c216282863b36370ac59bacfec3b2c8f2ade2692b8d9c173980fe0e66b41e
+273	https://www.carnegiehero.org/hero-search/wendy-l-gibbons/	61402-7104	1986	Animal Attack	female	no	man	0a84665517cf8fab7a690e54963bae35d83bb8c570e1a190d0a700aeba85a007
+274	https://www.carnegiehero.org/hero-search/martin-charter-ott/	54955-6232	1975	Cave-in	male	no	man	430389f95152adcf333a18a0018953e74d2ff6312b9732efd9cfdba507e5ca94
+275	https://www.carnegiehero.org/hero-search/jason-leary/	2025-0000278-10550	2025	Drowning	male	no	woman	ceb69d62605d7caceec7883c4b8afc9a832d8319b5146836fe8fa9e63dc2f686
+276	https://www.carnegiehero.org/hero-search/tray-hughes-ross/	84522-9579	2011	Burning Building	male	no	man	a90161bbc2f7244966f8f18454aa3a64c8aecf342a0c8971f691757cdea54484
+277	https://www.carnegiehero.org/hero-search/ronald-s-whisenant/	44651-4272	1959	Burning Building	male	no	man	0bac43c03bb8864d4cb91cd2b11bca351e1f39daefae2f16b5f6390db2ae5572
+278	https://www.carnegiehero.org/hero-search/earle-r-porter/	13185-1199	1914	Drowning	male	no	man	621a42231a6da1372029ba0bda9347e3ee0ae2e369bb72f07cabffb72d7f88be
+279	https://www.carnegiehero.org/hero-search/thomas-alan-wallace/	52102-5881	1971	Drowning	male	no	man	79fcc9a05e60efa1e31fcc2eda8f1361b1f1b9c4428bb70459f88689dafe0c8d
+280	https://www.carnegiehero.org/hero-search/david-philip-duffey/	92727-10384	2022	Burning Vehicle	male	no	man	09e160a64669dc9f400f8ae8c9ff002a381210648453ca08d36afc75bf2e8a3e
+281	https://www.carnegiehero.org/hero-search/merida-r-edwards/	40247-3409	1944	Burning Vehicle	male	no	man	f6adf93b6bdf0378d39809959a8c5a98cef36cc0bdae376ec03d3e25e1147538
+282	https://www.carnegiehero.org/hero-search/calvin-l-markwardt/	44815-4338	1959	Boat	male	no	child, woman, man	a70d1bd6ec366bc7838138dce91c51918a1f179b7e46a4c977dad24ceecfd635
+283	https://www.carnegiehero.org/hero-search/herbert-mitchell/	47943-5047	1964	Drowning	male	no	child	0499fd8c495a1b5ca753faa7c85dad1691f7435822137a62a0787d163f47d675
+284	https://www.carnegiehero.org/hero-search/cordice-ward/	46561-4752	1962	Electrocution	male	no	child	4a25a8d71deb2c4bab0b709f9ed54ff273f5463dd18bb6be6e5b275677947bb9
+285	https://www.carnegiehero.org/hero-search/joaquim-marques/	70408-8183	1995	Impending Explosion	male	no	man	c9e4a9e967478d40c9214e1c1d689d4c3e84dea384ff8618baddcc1e0d9a0d3b
+286	https://www.carnegiehero.org/hero-search/dominic-viet/	92546-10334	2021	Drowning	male	no	woman	5f0a0e1445cb13daaf20ae1e47371a2c2484010497f53c92981bacef005832f1
+287	https://www.carnegiehero.org/hero-search/samuel-w-obrien/	52962-5996	1972	Drowning	male	no	woman	b84bcd68f9988162df75abc24accf042556519650d9d0ed01ee1bff1279b2149
+288	https://www.carnegiehero.org/hero-search/randy-d-corder/	76866-8790	2003	Burning Vehicle	male	no	man	c69e19291488929a74ba96af09276df121a3b1ef4fc34be148dd31e21a32c8e5
+289	https://www.carnegiehero.org/hero-search/joseph-douglas-mckay/	68094-7849	1993	Burning Building	male	no	child, woman	3bac56f1af01b3016b6c516613cf449d74bfc723757f1ebc17315adecb8277df
+290	https://www.carnegiehero.org/hero-search/fred-j-prann/	30015-2549	1930	Burning Building	male	yes	woman	905fce607abcafaa3774d6d8b015048fcf34193704abd33b440ed8ba6a619532
+291	https://www.carnegiehero.org/hero-search/brian-w-coblentz/	82921-9409	2010	Ice	male	no	child	da84f298aa959f7a33a11e7a7fef9455fa09bfc5175059ff0e07bd0e450bf9e5
+292	https://www.carnegiehero.org/hero-search/christopher-alan-duggan/	79685-9088	2005	Drowning	male	yes	child	659f163160eb355948fc94677786feeee9d7eb341feebce108cc4ba705d0b11c
+293	https://www.carnegiehero.org/hero-search/william-h-prather/	6719-702	1911	Drowning	male	no	man	080f60efc1dbd23a5e0275da5f6e89fefd3141a50d15a17bb3e2b95827e5af8d
+294	https://www.carnegiehero.org/hero-search/henry-rosen/	39175-3249	1941	Drowning	male	no	child	2c26e8c2f1e6fb0dc61df7671d518df16d77df2ce0a7422a2ecc8e8af91134ce
+295	https://www.carnegiehero.org/hero-search/steven-p-clothier/	77643-8887	2003	Suffocation	male	no	man	4c4ddd08cdcdf78972c0e5c22f4c787f0c4b055a042f5cabad2afc16b9a169a5
+296	https://www.carnegiehero.org/hero-search/james-a-madison/	10360-1024	1913	Drowning	male	no	child	ead558c61ceb4e5837c11677b154aa700cd9b76d26ced20aa4726cfdda0d1722
+297	https://www.carnegiehero.org/hero-search/brenda-s-maw/	58191-6639	1982	Assault	female	no	man	62d854e0849cec6aef32bd1fe20ee4c96397f70d860b9069d0466479be7504bb
+298	https://www.carnegiehero.org/hero-search/ronald-stephen-nelson/	67224-7745	1992	Burning Building	male	no	child	9161febef233a1b7a06f6c3be73132cf9bd4d3bb991c8a346b10ec8735d61b45
+299	https://www.carnegiehero.org/hero-search/cody-fields/	88138-9903	2015	Burning Vehicle	male	no	man	efcdd752976261e20fdc5d9887e2e36b43b545b466b45fdc66f4289260331ef8
+300	https://www.carnegiehero.org/hero-search/john-j-stickovich/	2024-0000144-10476	2024	Burning Building	male	no	child	0475b490d9e6a08ed2a674140f25a7f1b05f695120f997b1ef415acaaa39a266
+301	https://www.carnegiehero.org/hero-search/andrew-torre/	55077-6261	1975	Burning Building	male	no	child	2994a0096ff24faf8a49c119384c415d0d9f960ad6232a52f9830754c1ad5c63
+302	https://www.carnegiehero.org/hero-search/james-j-wadden/	58450-6744	1981	Burning Building	male	no	man	c96623b4f0097b209190a39030ffe6ccd9d7b5ff5a1832bae74e715b3afcac6c
+303	https://www.carnegiehero.org/hero-search/john-samuel-montegna/	64132-7448	1989	Drowning	male	no	child	8210324300f45b24ca5ece81e1a224b24f5d06434f2c2c4b50ecc1170c8902a2
+304	https://www.carnegiehero.org/hero-search/herbert-e-saindon/	46176-4730	1962	Drowning	male	no	man	2afb8307dbf7145069d1546568c178931a31a33379e100fa762063f80bd1a886
+305	https://www.carnegiehero.org/hero-search/forrest-e-brock/	49866-5372	1966	Impending Explosion	male	no	number of people unknown	b5ee4aeed37d379f7f328eb1475fac8ef223ddd72e3fdc36707c2351f0285283
+306	https://www.carnegiehero.org/hero-search/matthew-baxter/	2025-0000301-10573	2025	Drowning	male	no	child	339bac81a1ac626909abb13962e9d35fedccc747bb08376860891ee0b746ccb0
+307	https://www.carnegiehero.org/hero-search/charles-a-bandaccari/	53570-6099	1973	Assault	male	no	man	2f054a870d0545045b52f2f6f1fb1c1a7491fd973783b9b98e16e2a1ff7ecdd2
+308	https://www.carnegiehero.org/hero-search/edward-h-cherry/	52332-5919	1972	Drowning	male	yes	child	5b831eabc4dd2694bfb0a21d1360befede065a5b257637abbac29025e65a096d
+309	https://www.carnegiehero.org/hero-search/howard-e-little/	8268-775	1911	Electrocution	male	no	man	315525a24033fa5d302cfc6d9049e4a6295d90bf8a082b468eb1ace9f39d1a5b
+310	https://www.carnegiehero.org/hero-search/luther-grey-hinkle/	57192-6492	1980	Impending Explosion	male	no	child, man	0eadc32e0fa8fbf0d1e4414988cb4b88b7c006c8faa939f925a527fd5b420a7d
+311	https://www.carnegiehero.org/hero-search/geoffrey-r-milne/	36355-3008	1937	Drowning	male	yes	man	8b1dd32020e5af39e872a6e4275063a3a5d3a92b34f11f279148753622bf1840
+312	https://www.carnegiehero.org/hero-search/randal-l-cates/	46713-4837	1963	Burning Building	male	no	child	b3f391466e8d2d200d8cda37892e36cc4ebd436c521c4e6e14dd32e0b58a63c2
+313	https://www.carnegiehero.org/hero-search/gregory-j-carson/	80684-9223	2007	Drowning	male	yes	woman	6087fb8c2d5090b230d27f4b60d3fcf7fe60fde97a58ab5c1da51e729a5d23ac
+314	https://www.carnegiehero.org/hero-search/joseph-p-jackson/	62230-7224	1987	Submerging Vehicle	male	no	child	e7932f0bfe3f5244b2fb20f3db827ab6757353a698825319e4cfe5779be49f25
+315	https://www.carnegiehero.org/hero-search/emery-l-mclendon/	41229-3541	1947	Burning Building	male	no	child	73c6e5605f90fbb44b503e0c5f314bfe4599dbb561410b10a754b8d23f04173b
+316	https://www.carnegiehero.org/hero-search/james-p-webb/	74803-8533	2000	Electrocution	male	no	man	0b908811d5eac118972e2633bb910a254b581a7b7c7265b661d389b69b9c7c98
+317	https://www.carnegiehero.org/hero-search/grant-a-goffinet/	90175-10160	2018	Burning Vehicle	male	no	man	282ba8b6c09542f8630f344cfd02e8d13881c027ec4743e467457955c1226ec6
+318	https://www.carnegiehero.org/hero-search/john-kuchinsky/	39878-3337	1943	Cave-in	male	no	not in this text	67fefef122a82e90f02c781b49085faf88505d3618f8cfb250c8d343cd58d3d6
+319	https://www.carnegiehero.org/hero-search/lyle-allen-roger-olsen/	46949-4838	1963	Boat	male	no	child, woman	f934211ef4d26f60a9d780e4eef0850c8175d3e4db7018eeeb09e1dffb6ebdca
+320	https://www.carnegiehero.org/hero-search/murray-richard-baltus/	72921-8235	1996	Suffocation	male	no	man	5fd95e39930d2e6d65c8906a2f0490ea8309247aa2a9a343d9757294cba7c47d
+321	https://www.carnegiehero.org/hero-search/kent-deskins/	64764-7573	1990	Burning Building	male	no	child	384fc61bc9050d58224374a8446c8ec09369d7757ebd92809d1a021126995e3e
+322	https://www.carnegiehero.org/hero-search/lucy-e-ernst/	579-34	1905	Animal Attack	female	no	child	9b6ad283ce79323591ccc3af17b6b711e9100adada7fe8bf38f717d6a90e7ddf
+323	https://www.carnegiehero.org/hero-search/edith-m-grigor/	3045-332	1907	Drowning	female	yes	child	869e2f6e02b64776a8ab6aad69768ffdcbb1bb14dd2f58510a61f1f97f652217
+324	https://www.carnegiehero.org/hero-search/glen-rakestraw/	26325-2282	1926	Animal Attack	male	no	man	833c0b583ed420b6a5bee8c42c0bbe369828bfb574184366e5d1257df1d58d7d
+325	https://www.carnegiehero.org/hero-search/jeffery-allen-connell/	80519-9180	2007	Burning Building	male	no	man	450756e509f2fad2c0e6151982a8500ca47403b9ab4394f9771d4a7d1395b70c
+326	https://www.carnegiehero.org/hero-search/charles-f-mort/	30945-2523	1929	Drowning	male	no	child	84061616add0dbf4b557395da902920f8c74a8da011ecc05bc48fb2161ef830b
+327	https://www.carnegiehero.org/hero-search/edward-e-pritchett/	47551-4920	1964	Burning Building	male	yes	child	454f07f327f30e7f43a66407adfcadb7fa98e32774dbfaa2d2e96aeea4257344
+328	https://www.carnegiehero.org/hero-search/patrick-k-magee/	64326-7467	1989	Burning Vehicle	male	no	woman	9c9964ea36ddbe4767a8448e4c704a6914b48a5fce39db828f3e6136d9185f54
+329	https://www.carnegiehero.org/hero-search/maurice-b-pickard/	47181-4774	1964	Suffocation	male	no	not in this text	7d8a58c469eb9368efd6f64f6efdf3a9a5adda54b47454af365d6e4e6f4d2608
+330	https://www.carnegiehero.org/hero-search/herbert-b-eddy/	30192-2431	1928	Boat	male	no	man	cbc02d13bafbd7fa69a42deace12a9086ad1ffa34e5821ee20294a557f1d5095
+331	https://www.carnegiehero.org/hero-search/wayne-e-black/	48541-5059	1966	Moving Vehicle (rescue from path of)	male	no	child	c5e308b65110783076970fefbe6d08ab7116f491cd0b97c3e03d39f4aaf7d113
+332	https://www.carnegiehero.org/hero-search/joseph-oport/	30174-2601	1930	Drowning	male	yes	child	3fc6ffba30728b5b203d0d8295e42fdf84dc97ddd061abfe62673e21e5d0f72a
+333	https://www.carnegiehero.org/hero-search/chang-bae-cho/	75698-8657	2001	Drowning	male	yes	woman	32d34975780a408c339efd31881b6b5e0fe7b56dddf33bf485b39a48bc7059ec
+334	https://www.carnegiehero.org/hero-search/dale-b-walden/	49709-5385	1967	Boat	male	no	man	57fecdbf43cbb42f812ad9f5ebac67a60c1ee39b0f88d2c50fbe9b73fafd7fd2
+335	https://www.carnegiehero.org/hero-search/harold-ledyard-towle/	42342-3773	1951	Drowning	male	no	child	176103ff8b5516f6005befd8cf46d599977aad10a7390181f89a37efc1684106
+336	https://www.carnegiehero.org/hero-search/bobby-a-qualls/	83148-9448	2010	Drowning	male	yes	child	0d43534d1068b0323d6620c80e297b2c5c57c5d72459aae6e18693cbaa6371b9
+337	https://www.carnegiehero.org/hero-search/johnny-ray-clark/	56236-6432	1978	Burning Building	male	no	man	95217231512092902ca043faf96f35d05203207dbaea75b92a68196d720ac859
+338	https://www.carnegiehero.org/hero-search/ralph-s-pensyl/	25848-2101	1924	Burning Building	male	yes	woman	e622d9905cad230dedd942af49e4717655b007d44c3c126dcd67e587a4c20f65
+339	https://www.carnegiehero.org/hero-search/kristine-kelly-keaton/	82685-9384	2009	Animal Attack	female	no	child	f210cffc4917324645588364973b56356a4915db0aa610b9cd24edbe8e6f2e6e
+340	https://www.carnegiehero.org/hero-search/vincent-castigliola/	74252-8455	2000	Drowning	male	no	child	c99e0e94ae42c039dd95208582ed91034cac4dcbc0c07f15385065ae6b6bd027
+341	https://www.carnegiehero.org/hero-search/columbus-l-matthews/	47105-4888	1963	Burning Building	male	no	not in this text	6f1bd5fd96e49513ce635677d83332c9c92c32ac9651ef3b5fb4b095016a3488
+342	https://www.carnegiehero.org/hero-search/michael-james-jordan/	89525-10077	2017	Burning Vehicle	male	no	woman	6aa7c5f9ecdf52eefcdda8c9695f6893c5bc004ee57043b19662ef71fb18c782
+343	https://www.carnegiehero.org/hero-search/gerald-kazuo-yanaba/	61562-7128	1986	Drowning	male	yes	woman	ab3605d8bb2f48ede094ea58c6cfe9c26d116a87632d463cf6b5aa38a4663aae
+344	https://www.carnegiehero.org/hero-search/bernhard-leppla/	55848-6330	1977	Drowning	male	yes	child	df1a2145e24999ef5354d007ad2698c3e0dd29bafac0daeb6adb09b3bd0ddf8d
+345	https://www.carnegiehero.org/hero-search/robert-c-little/	38194-3158	1939	Drowning	male	no	child	85567d3263d52e2eb89b71c2cef32f67e7eada35a02f6c5d47f0a94d4f9aee57
+346	https://www.carnegiehero.org/hero-search/john-merrick/	3922-391	1907	Cave-in	male	no	man	ff11211303db81ff79d013b7362415e60284ab0a5924a53e4d22447e02207e0c
+347	https://www.carnegiehero.org/hero-search/rick-a-alvarado/	73861-8426	1999	Burning Building	male	no	child	3ef76bc715f688e11354b9d406f00cdf6810381dfadaf944cb3e8568b713209b
+348	https://www.carnegiehero.org/hero-search/timothy-a-maloney/	65214-7558	1990	Burning Vehicle	male	no	woman	64081692d25c4f7268edc82750841b72503cc788756899ac895e9acf7589556a
+349	https://www.carnegiehero.org/hero-search/rickie-d-mcdowell/	83522-9465	2010	Drowning	male	no	man	bbfa02e3613d9824c17f5d2f9453b273409e53b778cd8a950bfb500a559a521f
+350	https://www.carnegiehero.org/hero-search/edward-s-joy/	57475-6564	1980	Drowning	male	no	man	4f2432530c20efd9414d2e06732193719bf92714d1800a063587bcf8b531103e
+351	https://www.carnegiehero.org/hero-search/carrie-bashlin/	4056-589	1909	Drowning	female	no	man	a50f2e9220b7175b70e17f82ea3857fa2c358ce2f80284775bd73dfc3c04a2a0
+352	https://www.carnegiehero.org/hero-search/charles-s-baker/	34729-2901	1934	Drowning	male	yes	child	332b9bff2cae5304c402bd8bdc7de2347266a62efae1083d1cef320c475c16bb
+353	https://www.carnegiehero.org/hero-search/robert-w-ballentine/	42072-3695	1950	Submerging Vehicle	male	no	woman, man	5f254bc7b4fe79ef832a605a0d20fa1e209d0fdd1ad621f718e96f8b73ac04fb
+354	https://www.carnegiehero.org/hero-search/patrick-ogrady/	70189-8093	1995	General	male	no	man	3ca169dd62a2fd0f5375de940c6ce8bef9588604298bed358ca781df177027df
+355	https://www.carnegiehero.org/hero-search/james-n-louque/	51115-5791	1969	Impending Explosion	male	no	child, woman, man	588ec74ae6ff356830e705541469019e411fa4c9265b9ea78dc4f31035559b93
+356	https://www.carnegiehero.org/hero-search/robert-t-vann/	42311-3762	1951	Burning Building	male	no	child	f5d2da7429dd95c31ce04269f4c4af1e35ddf2a686feb7cf011bf25ad70dcb75
+357	https://www.carnegiehero.org/hero-search/richard-x-hughes/	315-43	1904	Impending Explosion	male	no	man	4874718a45869d85d58794901b40af7a23887e5bc19b623c86e20d3a6c266864
+358	https://www.carnegiehero.org/hero-search/john-j-hutt/	14269-1157	1915	Ice	male	no	child	9a5860aae23be649bfcc2c8f3ea6c74d9603416edd09d98c415482494de6d18a
+359	https://www.carnegiehero.org/hero-search/w-maurice-steppacher/	16123-1180	1915	Drowning	male	no	woman	7a100adb7894a0f9374980a9582bce62c8a036029c663a9209a53551a96a4da6
+360	https://www.carnegiehero.org/hero-search/calvin-hayes-elliott/	23747-1855	1922	Drowning	male	no	woman	0ee6ff25011720380634d3f904388bdbb0fe7691f09842439fc8866bd8260264
+361	https://www.carnegiehero.org/hero-search/calvin-s-orth/	24909-2037	1924	Ice	male	no	child	26ce5243f2859c01dbcfafc92e0bb919183c1efcfbb4e035839effcf81393ee3
+362	https://www.carnegiehero.org/hero-search/kerry-r-ramey/	64492-7446	1989	Burning Vehicle	male	no	man	d824d13eafe682c1fb457bd6e835fb2faed46ee3f5c8d8450c1e07e83229ed83
+363	https://www.carnegiehero.org/hero-search/orville-dale-loos/	40782-3518	1946	Drowning	male	yes	child	32d15aa797d55faa7e46495c2f95628fb727d9a4e67c4051e3cdb861d21978c1
+364	https://www.carnegiehero.org/hero-search/eugene-brown/	75750-8636	2001	Assault	male	no	woman	98b30bcd5d385deeaa0b868b8ca69736232c5d1b87ec12a49795b99e7deb35ea
+365	https://www.carnegiehero.org/hero-search/mark-richard-leppo/	65351-7569	1990	Submerging Vehicle	male	no	woman	8d20ad16467b92767eef3c0dd28d0409ee3f2b6552dacf9c7d8ac48bf2f3f70d
+366	https://www.carnegiehero.org/hero-search/sean-r-dias/	90339-10121	2017	Burning Building	male	no	woman	7da994be44551a0e1571f0161880285829d03258434c63c82e1197c63f78fa2b
+367	https://www.carnegiehero.org/hero-search/michael-clark/	2024-0000122-10460	2024	Assault	male	no	woman	9ebe2ad39074653eb7ec7a67f61c25b8276fb45cf2f63ddd2772261d650c8c67
+368	https://www.carnegiehero.org/hero-search/mitchell-e-davis/	66650-7700	1992	Burning Vehicle	male	no	child, man	5e9faff811e34d39ad1672ba25a27a4be18fb90c0bde6718e83a2c7882567815
+369	https://www.carnegiehero.org/hero-search/raymond-w-ralston/	39104-3248	1941	Drowning	male	yes	man	af0d9654bb25486754699cffcff93e342940a54beaa676cffeb8d39709fcdf51
+370	https://www.carnegiehero.org/hero-search/thomas-gardner/	40822-3493	1946	Burning Building	male	no	man	035ef962228eae2ea21b50f0f21d5be5b18e065db9b0abfc3fe04b5131ba9bbf
+371	https://www.carnegiehero.org/hero-search/harrison-l-kelley/	41856-3682	1949	Burning Building	male	no	man	f60e6b174529a8dc8ba003f6ab76b5974e0000e47e4726382785da2bde83fc55
+372	https://www.carnegiehero.org/hero-search/neil-c-burkhardt/	87077-9813	2014	Assault	male	no	man	cef8a234c87f0b28f869a3d27a2a4f12271caf82ba93627ae9b87abb27713f90
+373	https://www.carnegiehero.org/hero-search/denis-l-beall/	65172-7513	1990	Moving Vehicle (inside)	male	no	woman, man	5c39b46c75a4dfc67c61312f4fb99d32f241847c843c333af9a425c4974ec932
+374	https://www.carnegiehero.org/hero-search/gregory-j-soukoreff/	59083-6802	1981	Burning Vehicle	male	no	child, woman, man	009df2eec206b802fa5c397a7e36c4ea19d91282fa597bdf411fd7f46cb5b6bf
+375	https://www.carnegiehero.org/hero-search/jack-timothy-dicus/	78555-8993	2005	Animal Attack	male	no	child	56a795d23c1d686990fb5b436d5b1998f4a6127340b43f9b3cb0d0be9e3511a0
+376	https://www.carnegiehero.org/hero-search/larry-eugene-loveless/	73196-8351	1998	Burning Building	male	no	child	f6092d52f42257755535ff319a69f5b49bbff1490505f40c6479dfdc2a79647d
+377	https://www.carnegiehero.org/hero-search/robert-w-lucio/	47774-4998	1965	Suffocation	male	yes	man	42b70b41dbb87fe2ceae6c99048170acd9963f588f9a91903462c434d826705d
+378	https://www.carnegiehero.org/hero-search/c-ericsson-tripp/	15204-1190	1915	Drowning	male	yes	man	c8ddec155248de75aa4d8c9606b68c2da0da827cb0fbe1c673ed3eb812560847
+379	https://www.carnegiehero.org/hero-search/zachary-michael-mortenson/	84098-9537	2011	Drowning	male	no	man	0bc755bb4faa94ccaef0dab7a9c4aa6a93c018ebfc8d8eaae54556bfe5b7f6eb
+380	https://www.carnegiehero.org/hero-search/giuseppe-tordio/	14759-1128	1915	Drowning	male	yes	child	15defed9e63f17f7354929210ae65d849897965e86270346b07d2aab7caf24e0
+381	https://www.carnegiehero.org/hero-search/jacob-d-kirinovic/	88033-9889	2014	Burning Building	male	no	woman	2081e28c6f39020c067ffb717b5bc9369bccec7d671ecc52b14e79668b1ca1bc
+382	https://www.carnegiehero.org/hero-search/alton-e-grove/	43703-4044	1955	Drowning	male	no	man	ed14b42c553b435fbd33d390acd2e7272b8b3521673752dff6c05a083130fb5e
+383	https://www.carnegiehero.org/hero-search/leslie-orr-white/	49491-5298	1967	Burning Building	male	no	man	5de2fc5699daf05b8b2d4af63df6983254f543a89e7ad6a8f7bac664639ae05b
+384	https://www.carnegiehero.org/hero-search/lyle-schweighardt/	68782-7887	1993	Burning Vehicle	male	no	man	8bad8f6823b7e292610dda35e67c2b4fa2ff4d5120c2a991055b106bdc38170e
+385	https://www.carnegiehero.org/hero-search/michael-bruce-nelson/	52816-6054	1972	Drowning	male	no	child	91832389f855c5c64000b5422ae45679adeac09cbe9b3f82dfa956a8cf985b4b
+386	https://www.carnegiehero.org/hero-search/william-timothy-purdy/	68607-7882	1994	Burning Building	male	no	woman	183bce50c2c1a741f9052648c7a98876288996a38b2f0962f58b373e1512f771
+387	https://www.carnegiehero.org/hero-search/james-v-logan/	4608-434	1909	Drowning	male	no	child	8952a76928898741587f36ca21a6dd8310db3b97bcd3b2773b7e7dc75ef046c9
+388	https://www.carnegiehero.org/hero-search/juan-miguel-pichardo/	68973-7952	1994	Drowning	male	yes	child	d02539865de5cd406d259f3a54e8c407f1bf8312df4de121f0f0cfdca17e088f
+389	https://www.carnegiehero.org/hero-search/ubald-a-arel/	18136-1376	1917	Drowning	male	no	man	3fba3f835bf8e9218ea0588dd905d28ab6811827891a1221f5c401e392113a46
+390	https://www.carnegiehero.org/hero-search/robert-b-washam/	61347-7088	1986	Submerging Vehicle	male	no	child	f7147b679b6e9c5bb0fb7daa7d58af9ee7795751d8dbc3080f32603aaff849e4
+391	https://www.carnegiehero.org/hero-search/lillian-e-shaw/	17282-1278	1915	Drowning	female	no	child	d908b48a680119b8f1f6aca9c2786cf1fdfc047b647b43d4fba56715b200e61e
+392	https://www.carnegiehero.org/hero-search/william-h-jordan/	52042-5876	1971	Drowning	male	no	woman	b9f572716e445ad64b4da16d6f33aec447478bac47cd9049e5349334c4219dda
+393	https://www.carnegiehero.org/hero-search/james-w-potter/	62305-7232	1987	Burning Vehicle	male	no	man	6e0c0251c44473df11eb142a3d7df4121c0ed04e67e0dc9af07730cd67068d57
+394	https://www.carnegiehero.org/hero-search/michael-allen-hill/	81744-9313	2008	Submerging Vehicle	male	no	woman	6ba566c36627f5ad7008f60ebec31043baa43cc6fed77bc31d359281c4386e1f
+395	https://www.carnegiehero.org/hero-search/sidney-a-guptill/	46455-4697	1963	Exposure	male	no	man	4f87553058c65e38c2f09e8b586d522a194c2e87a555c558da92b9ceb77c52fe
+396	https://www.carnegiehero.org/hero-search/stanley-m-mitchell/	56503-6390	1978	Burning Building	male	yes	child, woman	7c3dbb5a41a1e807dd234d47ff2985c81c03a1500f6f94e458aad790f5a1c16e
+397	https://www.carnegiehero.org/hero-search/felicidad-g-flores/	43435-3998	1955	Drowning	female	no	not in this text	14f02593526328b062ede39ee5ad36b34e9c46fff98e955981ddb12abfc34862
+398	https://www.carnegiehero.org/hero-search/frederick-l-guenther/	3812-281	1907	Boat	male	no	woman, man	6b36c6f61a06768a0ada0ff20526c700b391c717da66d25224c09c8659bae302
+399	https://www.carnegiehero.org/hero-search/fred-m-clay/	17420-1537	1916	Moving Vehicle (inside)	male	no	child, woman	3441ca007d77e53782a42247e0301e4044f5e00bd08c550f3e6422078acbc007
+400	https://www.carnegiehero.org/hero-search/philip-l-hall/	90235-10130	2018	Burning Building	male	no	child	38c060ba54e39ad8b4a2e29a86ecc9ee3c19503080dc94c9390bb7cc1ef30ebf

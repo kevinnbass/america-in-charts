@@ -1,0 +1,5 @@
+file_here	address	opened	sha256_of_the_saved_file	what
+passages.tsv; car_wash_prices_1979.tsv; nightclub_cover_charge.tsv; justices.tsv; other_rulings.tsv	https://scocal.stanford.edu/opinion/koire-v-metro-car-wash-28485/	2027-01-02	c5385552b44e15cc61e6816510d7ad5d4c78c918badc99923b8ed140c4762555	40 Cal.3d 24, October 17, 1985
+other_rulings.tsv	https://www.courtlistener.com/opinion/2622140/angelucci-v-century-supper-club/	2027-01-02	77d3061763295ecbde8c4a792b378b37697e5c563246bbf169f5db8a79dd1f10	41 Cal.4th 160, May 31, 2007; text from the bulk data of CourtListener
+other_rulings.tsv	https://www.courtlistener.com/opinion/1188541/maclean-v-first-northwest-industries-of-america-inc/	2027-01-02	d2467bd74bd52e4d475e4d908db0d9f29cf633cb5898a8fa272805323e098d22	96 Wn.2d 338, October 29, 1981, as amended November 25, 1981; text from the bulk data of CourtListener
+other_rulings.tsv	https://www.courtlistener.com/opinion/6497037/commonwealth-v-dobrinoff/	2027-01-02	18806e10ecfa8aec515bd89cd0d07a1c4c2e1dd28c3cbb4c6b37c2ae34a26cc5	80 Pa. Commonwealth Ct. 453, February 27, 1984; text from the bulk data of CourtListener

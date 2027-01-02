@@ -616,6 +616,30 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Coal miners killed in America: 104,944 from 1900 to 2025, 3,242 in 1907, 8 in 2025
+
+![Coal miners killed in the United States in every year from 1900 to 2025: 3,242 in 1907, 8 in 2025](figures/coal_miners_killed_104944_from_1900_to_2025_3242_in_1907_8_in_2025/CARD.png)
+
+From 1900 through 2025, 104,944 miners were killed in American coal mines, as many as Ohio State's football stadium had seats in 2014: 3,242 in 1907, one miner in 210, and 8 in 2025, one in 7,781. What speaks against a big reading: 96.7 percent of the deaths came before 1970, the federal table gives neither the cause nor the sex of the dead, and fewer miners and better machines are part of the fall.
+
+Folder: [figures/coal_miners_killed_104944_from_1900_to_2025_3242_in_1907_8_in_2025/](figures/coal_miners_killed_104944_from_1900_to_2025_3242_in_1907_8_in_2025/) · [LIMITS](figures/coal_miners_killed_104944_from_1900_to_2025_3242_in_1907_8_in_2025/LIMITS.md)
+
+#### California car washes charged men up to $4.79 and women $2.99 on "Ladies' Day", until a court ruled against it in 1985
+
+![The widest price gap in the ruling, 2.99 dollars for women and 4.79 dollars for men, and a cashier's words, I don't see you wearing a skirt](figures/ladies_day_car_wash_4_dollars_79_for_men_2_dollars_99_for_women/CARD.png)
+
+In 1979 California car washes charged men up to $4.79 and women $2.99 on "Ladies' Day", a cashier told a man who asked for the lower price "I don't see you wearing a skirt", and in 1985 all seven justices of California's highest court sided with him. What speaks against a big reading: the sums were small, the cashier's words are the man's own testimony, and Washington State's highest court allowed a "ladies' night" price in 1981.
+
+Folder: [figures/ladies_day_car_wash_4_dollars_79_for_men_2_dollars_99_for_women/](figures/ladies_day_car_wash_4_dollars_79_for_men_2_dollars_99_for_women/) · [LIMITS](figures/ladies_day_car_wash_4_dollars_79_for_men_2_dollars_99_for_women/LIMITS.md)
+
+#### About nine in ten hero medals went to men and boys
+
+![One hundred medals, 92 of them marked for men and boys, 8 for women and girls](figures/nine_in_ten_of_10615_carnegie_hero_medals_went_to_men_and_boys_1904_2026/CARD.png)
+
+Since 1904 the Carnegie Hero Fund has given 10,615 medals in the United States and Canada to people who risked their lives to save somebody else; in 400 award texts drawn by lot, 369 were on men and boys, 31 on women and girls, and about one rescuer in five died. What speaks against a big reading: the fund prints no number by sex, so the share is an estimate with a margin of about 3 points, people have to be nominated and about 11 percent of them get the medal, and it shows who was honored, not everybody who helped.
+
+Folder: [figures/nine_in_ten_of_10615_carnegie_hero_medals_went_to_men_and_boys_1904_2026/](figures/nine_in_ten_of_10615_carnegie_hero_medals_went_to_men_and_boys_1904_2026/) · [LIMITS](figures/nine_in_ten_of_10615_carnegie_hero_medals_went_to_men_and_boys_1904_2026/LIMITS.md)
+
 #### Home Repairs was the Scouts' No. 1 badge in 1950 and No. 111 in 2025. Young men who fix things: 10 in 100, then 6
 
 ![Of every 100 American men aged 15 to 34, those who fixed something on an average day went from 10 in 2003 to 2005 to 6 in 2023 to 2025, and those who played games from 16 to 34](figures/home_repairs_no_1_scout_badge_1950_no_111_in_2025_young_men_fixing_things_10_to_6_in_100/CARD.png)

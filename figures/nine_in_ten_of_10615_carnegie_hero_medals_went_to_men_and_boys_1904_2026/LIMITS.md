@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Honored, not helped.** The list has people whose names were sent in and whom the fund then chose. It gets about 800 names a year and gives the medal to about 11 percent of them. It doesn't say how many men and women were sent in, so it can't say whether one sex was passed over more often.
+- **Not a measure of courage.** Who is near when a mine fills with gas or a train comes depends on work, place and habit. 214 of the 400 deeds in the lot are from before 1970.
+- **An estimate by lot.** 369 of 400 is 92.2%, and the margin is 89.2% to 94.5%. "About nine in ten" holds at both ends. A separate lot of 91 award texts had 8 women and one unclear.
+- **First names alone.** They give 10% women among the clear names. Some mislead: in the lot a Shirley, a Marion and a Merida are men by the text.
+- **The list.** The fund's page list has 10,615 entries, as many as there are medals, but 146 addresses stand in it twice and 10,469 are different. The lot was drawn from the different ones. Who is missing isn't said there.
+- **Short texts.** Some award texts only point to another case ("See case of ..."). There the sex was read from "schoolboy", a job or the first name, and who was in danger is left out if the text gives no age.
+- **Child, woman, man.** A child is anybody under 18 by the age in the text. Without an age, "boy", "girl" or "child" in the text decided. Where several people were in danger, each kind counts once.
+- **Stranger or family.** The texts often don't say whether the two knew each other. So there is no count of strangers.
+- **Died.** The award text says in its first sentences that the rescuer died in the deed or of it. The fund's "about 20 percent" is for medals given after death.
+- **10,615 people.** The fund's own word is "individuals". A few people got the medal twice.
+- **The years.** The year is the year of the deed, not of the medal. The shares by period rest on 77 to 119 texts each.
+- **Jobs of helpers.** Police officers, firemen and others can get the medal only for what went beyond their duty.

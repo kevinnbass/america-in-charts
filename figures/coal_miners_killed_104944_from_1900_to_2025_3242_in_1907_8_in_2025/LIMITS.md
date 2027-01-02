@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **The total is a sum.** The agency's page prints the years, not the total. 104,944 is the 126 years added up, and it holds for the page as it stood on January 2, 2027. With the 10 coal deaths listed for 2026 it would be 104,954.
+- **Old years.** The counts of 1900 to 1914 are the same, digit for digit, as in the Bureau of Mines' own table of 1916 (`tables/5_two_federal_counts_1900_1914.tsv`). House Report 91-563 of 1969 gives 222 for 1967 and 311 for 1968, as the table does. The yearly reports for the other years weren't compared. An older fact sheet of the agency has 21 for 2011 and 19 for 2012, where the table has 20 and 20. The agency calls the number for 1907 an estimate.
+- **1907 may be too low.** The count rests on the reports of State inspectors. The States that reported had 99.14 percent of the miners in 1907, and in 1900 it was 96.40 percent.
+- **Deaths at the mine.** The table counts fatalities in and about coal mines. Black lung is another matter: the House report of 1969 names it beside the accidents and says that "countless thousands have suffered and died".
+- **Miners.** The word stands for everybody in the count, above and under ground. Since 1973 the number of miners also holds office workers, which makes the later numbers for every 10,000 miners look a little smaller.
+- **Not "American miners".** The table says nothing on where the miners were born.
+- **Men and boys.** The Census numbers are for 1910, 1920 and 1930 and for workers of 14 and older. They show who worked in coal mines, not who died there.
+- **The law of 1910.** A law of February 25, 1913 wrote it anew. The sentence that denied a right to inspect isn't in the new text, and neither is a right to inspect. By the agency's history, federal inspectors got the right of entry in 1941. So the sentence of 1910 didn't itself stand until 1941.
+- **Before 1941 there was one exception.** A law of 1891 set rules for mines in the Territories, which weren't States.
+- **After 1941.** An owner who refused to let the inspectors in could be fined. What the inspectors lacked until 1952 was the power to set and enforce safety rules.
+- **The stadium.** 104,944 is Ohio State's number of September 1, 2014. Other pages of the university give other numbers for other years, and a crowd can be larger than the number of seats.
+- **Single years.** In the last years a few deaths move the number for every 10,000 miners a lot: 5 killed in 2020, 11 in 2021.

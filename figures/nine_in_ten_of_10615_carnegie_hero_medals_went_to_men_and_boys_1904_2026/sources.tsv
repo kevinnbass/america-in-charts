@@ -1,0 +1,8 @@
+file_here	address	opened	sha256_of_the_page	what
+lot_400.tsv	https://www.carnegiehero.org/hero-search/	2027-01-02	one for each page, in the file	Carnegie Hero Fund Commission, 400 award texts drawn by lot: address, file number, year of the deed, kind of danger, and what was read in the text
+fund_words.tsv	https://www.carnegiehero.org/heroes/latest-award-announcements/	2027-01-02	0e26f2151d5127a4f82ad02dcf31d085806ccee39a9f05fe6f7d95ba39c75d6c	Carnegie Hero Fund Commission, the last announcement of 2026: 10,615 medals since 1904
+fund_words.tsv	https://www.carnegiehero.org/nominate/investigative-process/	2027-01-02	bde2f9b117caa110fc6d3fb997ced89a5c41d6b4c56b18a5dedd97338b6525dd	Carnegie Hero Fund Commission, the rules for the medal, about 800 names a year, about 11 percent
+fund_words.tsv	https://www.carnegiehero.org/about/mission/	2027-01-02	a27c6bf45eee4f2d1cf48ea92beabb8510c45a240d790f3834b69f57f7144db0	Carnegie Hero Fund Commission, the founding of 1904, about 20 percent after death
+fund_words.tsv	https://www.carnegiehero.org/about/history/historical-timeline/	2027-01-02	c891b0347052aeb8cdb00aaa0953ecf287a751486f35b1bc1522b07a5d1bfb8e	Carnegie Hero Fund Commission, the first female medalist, 1905, and the youngest person, a girl of 7
+fund_words.tsv	https://www.carnegiehero.org/heroes/search-heroes/	2027-01-02	d72de33aa86cc7f9bf391ab2006d7306b010b837b7c74cc0531d31f022da2097	Carnegie Hero Fund Commission, the search form for all who got the medal
+page_list.txt	https://www.carnegiehero.org/sitemap_index.xml	2027-01-02	a37bceedb904fd5db9847edcc80ac14858853b7fc31edf48c91c1ec00f087653	Carnegie Hero Fund Commission, page list of all who got the medal (hero-sitemap.xml to hero-sitemap11.xml): the 10,469 different last parts of the addresses, sorted
