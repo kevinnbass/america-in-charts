@@ -1,0 +1,9 @@
+sex	married_with	never_married_with	married_median	never_married_median	gap	gap_margin_90	married_full_time	never_married_full_time	gap_full_time	gap_full_time_margin_90	married_2025_second_survey	never_married_2025_second_survey
+men	No high school diploma	High school diploma	40610	25381	15229	1781	48732	48732	0	2985	40000	34000
+men	High school diploma	Some college or two-year degree	52793	40610	12183	2190	60915	57869	3046	2362	55000	40000
+men	Some college or two-year degree	Bachelor's degree	71068	60915	10153	2	79190	81220	-2030	2194	73575	62500
+men	Bachelor's degree	Master's or higher	102540	81220	21320	5636	116754	101525	15229	5063	100000	75000
+women	No high school diploma	High school diploma	10051	20305	-10254	1816	35534	40610	-5076	1106	4500	26000
+women	High school diploma	Some college or two-year degree	25381	35534	-10153	53	43656	49747	-6091	2670	28000	40000
+women	Some college or two-year degree	Bachelor's degree	36549	60915	-24366	1502	54824	76144	-21320	2080	40000	60000
+women	Bachelor's degree	Master's or higher	54824	81220	-26396	1903	81220	91494	-10274	4203	56000	84000

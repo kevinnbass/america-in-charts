@@ -1,0 +1,22 @@
+went_with	what	victim	race	factor	waves
+fewer	higher welfare payments (per $10)	married men	all	0.988	1-6
+fewer	higher welfare payments (per $10)	married men	African American	0.991	1-6
+fewer	higher welfare payments (per $10)	unmarried men	African American	0.983	1-6
+fewer	higher welfare payments (per $10)	unmarried men	white	0.984	1-6
+fewer	higher welfare payments (per $10)	unmarried women	African American	0.991	1-6
+fewer	arrest without a warrant	unmarried men	all	0.740	1-6
+fewer	arrest without a warrant	unmarried men	African American	0.682	1-6
+fewer	arrest without a warrant	unmarried women	white	0.594	1-5
+fewer	mandatory arrest law	married women	all	0.779	2-6
+fewer	police arrest policy index	unmarried men	all	0.787	1-6
+fewer	police arrest policy index	unmarried women	all	0.861	1-6
+fewer	police arrest policy index	unmarried women	African American	0.834	1-6
+fewer	legal help for battered women	married women	white	0.821	1-5
+more	index of penalties for breaking an order	unmarried women	all	1.315	4-6
+more	index of protection order rules	unmarried men	African American	1.388	5-6
+more	index of protection order rules	unmarried women	all	1.133	3-6
+more	police units and training	unmarried women	African American	1.359	3-6
+more	prosecutors willing to take cases	married women	white	1.945	1-5
+more	prosecutors willing to take cases	unmarried men	African American	1.448	1-6
+more	prosecutors willing to take cases	unmarried women	white	1.387	1-6
+more	prosecutors with special units	unmarried men	white	1.404	2-6

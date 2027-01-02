@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No cause.** The survey asks who is married and what they earn. It doesn't say whether the wedding changed the work or the work brought the wedding.
+- **Work explains much of it.** Among men who worked full time all year (at least 50 weeks, at least 35 hours usually), the husband with some college had $79,190 and the never-married man with a bachelor's $81,220, a gap inside its margin of about $2,200. On that count the lowest step is level too ($48,732 each), and on the other two steps the husband stays ahead.
+- **Only people with any earnings:** $75,128 for the husband with some college, $71,068 for the never-married man with a bachelor's.
+- **One step of schooling only.** All husbands without a bachelor's degree together had $56,854. That is less than the $60,915 of the never-married man with a bachelor's.
+- **Ages 45 to 54.** At 25 to 34 the never-married man with a bachelor's was ahead of the husband with some college. At 35 to 44 the two were level at $65,991.
+- **Never married isn't single.** Divorced men are a third group: $52,793 with some college and $81,220 with a bachelor's. Widowed and separated men are in none of the groups here. About 8 in 100 of the never-married men with a bachelor's lived with a partner.
+- **Married means married on the day of the survey,** also for a second time, also if the spouse lived elsewhere, and to a spouse of either sex.
+- **Earnings are wages and self-employment income before taxes.** A spouse's pay, pensions, rents and interest aren't in them.
+- **Everybody is counted,** also people in prisons, nursing homes and other institutions. Without those in institutions the main two numbers stay the same.
+- **Round sums.** People name round sums, and the bureau's factor of 1.015250 turns $60,000 into $60,915 and $70,000 into $71,068. So medians move in jumps, and the same number turns up for different groups.
+- **The published tables of the bureau can differ a little.** The person file is a sample of the survey's answers.
+- **The second survey is small in some groups.** Its order is the same on all four steps, its exact dollars are rough.
+- **Men of 45 to 54 in 2024 were born around 1970 to 1979.** Nothing here speaks for those who are boys now.
+- **The four papers are cited from their abstracts.**

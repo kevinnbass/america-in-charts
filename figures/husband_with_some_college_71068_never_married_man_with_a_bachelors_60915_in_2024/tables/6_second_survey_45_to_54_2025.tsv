@@ -1,0 +1,11 @@
+sex	schooling	married_median	married_asked	never_married_median	never_married_asked
+men	No high school diploma	40000	410	6000	164
+men	High school diploma	55000	1371	34000	444
+men	Some college or two-year degree	73575	1302	40000	281
+men	Bachelor's degree	100000	1466	62500	189
+men	Master's or higher	150000	1143	75000	95
+women	No high school diploma	4500	395	6000	142
+women	High school diploma	28000	1145	26000	355
+women	Some college or two-year degree	40000	1187	40000	321
+women	Bachelor's degree	56000	1607	60000	240
+women	Master's or higher	80000	1329	84000	168

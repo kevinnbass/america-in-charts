@@ -576,6 +576,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Killed by a partner: 1,304 men in 1976, 329 in 2005
+
+![Men and women killed by a partner in the United States every year from 1976 to 2005: men from 1,304 to 329, women from 1,587 to 1,181](figures/killed_by_a_partner_1304_men_in_1976_and_329_in_2005_women_1587_and_1181/CARD.png)
+
+In 1976, 1,304 men and 1,587 women in the United States were killed by a spouse, an ex-spouse, a boyfriend or a girlfriend; in 2005 it was 329 men and 1,181 women, 75 percent and 26 percent fewer, and several studies link help for battered women to the fall among men. What speaks against a big reading: no study proves the cause, the largest one, in 48 cities, is mixed, fewer marriages explain a part, and the newest counts are made another way and can't be joined to the line.
+
+Folder: [figures/killed_by_a_partner_1304_men_in_1976_and_329_in_2005_women_1587_and_1181/](figures/killed_by_a_partner_1304_men_in_1976_and_329_in_2005_women_1587_and_1181/) · [LIMITS](figures/killed_by_a_partner_1304_men_in_1976_and_329_in_2005_women_1587_and_1181/LIMITS.md)
+
 #### Britain counted 2.1 million men under "violence against women and girls" in the year to March 2026
 
 ![Britain files battered husbands under violence against women: 2.1 million men were counted in a single year, with the Home Office's answer of December 2025 on a separate strategy](figures/britain_counts_2_1_million_men_under_violence_against_women_and_girls_2026/CARD.png)
@@ -961,6 +969,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Husbands with some college: $71,068. Never-married men with a bachelor's: $60,915. 2024
+
+![Median earnings in 2024 of American men aged 45 to 54 by schooling, husbands and never married](figures/husband_with_some_college_71068_never_married_man_with_a_bachelors_60915_in_2024/CARD.png)
+
+American husbands aged 45 to 54 with some college or a two-year degree had median earnings of $71,068 in 2024, and never-married men of the same age with a bachelor's degree had $60,915; on all four steps of schooling the husband one step down was ahead. What speaks against a big reading: it shows who earned more and not why, among men who worked full time all year the two were about level ($79,190 and $81,220), at 25 to 34 the never-married graduate was ahead, and among women it ran the other way.
+
+Folder: [figures/husband_with_some_college_71068_never_married_man_with_a_bachelors_60915_in_2024/](figures/husband_with_some_college_71068_never_married_man_with_a_bachelors_60915_in_2024/) · [LIMITS](figures/husband_with_some_college_71068_never_married_man_with_a_bachelors_60915_in_2024/LIMITS.md)
 
 #### 56 jobs in America are at least 95% men, and 98 of 100 power line workers are
 
@@ -1803,6 +1819,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Poor white British boys in England: 13 in 100 in college by 19
+
+![Boys from poor families in England in college by 19, by group: Black African 55 in 100, Bangladeshi 52, white British 13](figures/poor_white_british_boys_in_england_13_in_100_in_college_by_19_in_2025/CARD.png)
+
+Of the boys on free school meals in England, 13 in 100 white British boys were in college by 19 in 2025, against 52 in 100 Bangladeshi and 55 in 100 Black African boys, and in 16 years of counting the white British boys never reached 14. What speaks against a big reading: the share rose from 9 in 100 in 2010, by age 25 it is 18 in 100, Irish Traveller boys stand lower, and the department says that earlier school results explain most of such differences.
+
+Folder: [figures/poor_white_british_boys_in_england_13_in_100_in_college_by_19_in_2025/](figures/poor_white_british_boys_in_england_13_in_100_in_college_by_19_in_2025/) · [LIMITS](figures/poor_white_british_boys_in_england_13_in_100_in_college_by_19_in_2025/LIMITS.md)
 
 #### Women outnumber men in college in 119 of 145 countries
 

@@ -1,0 +1,31 @@
+sex	status	schooling	full_time_all_year_percent	no_earnings_percent	median_full_time_all_year	median_with_earnings
+men	married	No high school diploma	67.0	11.7	48732	42640
+men	married	High school diploma	76.3	9.8	60915	58884
+men	married	Some college or two-year degree	80.1	7.7	79190	75128
+men	married	Bachelor's degree	84.3	4.5	116754	108632
+men	married	Master's or higher	85.5	3.2	147211	139089
+men	never married	No high school diploma	41.0	40.0	40610	33300
+men	never married	High school diploma	50.3	31.8	48732	40610
+men	never married	Some college or two-year degree	58.8	21.2	57869	50762
+men	never married	Bachelor's degree	69.8	12.5	81220	71068
+men	never married	Master's or higher	72.8	8.8	101525	91372
+men	divorced	No high school diploma	48.8	29.9	45686	40610
+men	divorced	High school diploma	61.6	20.8	56854	50762
+men	divorced	Some college or two-year degree	69.3	14.9	69037	60915
+men	divorced	Bachelor's degree	74.9	9.0	96449	86296
+men	divorced	Master's or higher	80.3	6.0	119800	110662
+women	married	No high school diploma	34.0	42.8	35534	28427
+women	married	High school diploma	49.9	28.1	43656	36549
+women	married	Some college or two-year degree	57.5	19.9	54824	45686
+women	married	Bachelor's degree	60.1	16.4	81220	65991
+women	married	Master's or higher	68.4	9.6	99494	87312
+women	never married	No high school diploma	31.7	45.3	32488	25381
+women	never married	High school diploma	45.2	34.1	40610	34315
+women	never married	Some college or two-year degree	60.5	18.8	49747	42640
+women	never married	Bachelor's degree	70.6	10.7	76144	68022
+women	never married	Master's or higher	74.2	6.8	91494	86296
+women	divorced	No high school diploma	40.9	33.5	35534	28529
+women	divorced	High school diploma	56.5	23.1	42844	36955
+women	divorced	Some college or two-year degree	63.3	16.7	52793	45686
+women	divorced	Bachelor's degree	74.3	7.6	76144	68022
+women	divorced	Master's or higher	76.8	5.1	91372	83250

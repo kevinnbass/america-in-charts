@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No cause.** The file counts who started higher education. It doesn't say why one group goes and another doesn't. That all these boys were poor shows only that being poor isn't the whole explanation.
+- **Free school meals are a rough measure of poor.** They depend on certain benefits and on the family claiming them. Two families on free meals can be poor in different ways and for different lengths of time. Since April 2018 pupils mostly keep the entitlement once they have it, so the newest classes on free meals are larger.
+- **England and its state schools.** Private schools aren't in the table. College may be anywhere in the United Kingdom, or a further education college in England.
+- **Started, not finished.** Counted is who entered higher education by 19, not who got a degree.
+- **Matched records.** The department calls the figures estimates, because school and college records are matched with each other.
+- **By 19 is early.** By 25 the share of poor white British boys was 18.0% for the class that was 15 in 2014/15. "Never reached 14" is true by 19, not by 25.
+- **Rounded.** The highest values are 13.8% (2023 and 2024). 14 in 100 was never reached, but 13.8 rounds to it.
+- **Years.** A class that was 15 in 2020/21 is counted by 19 in 2024/25; the page calls that 2025. The classes counted in 2022 to 2024 got higher exam grades than usual because of Covid, and the department says that more of them were accepted.
+- **Small groups swing.** 58 Irish Traveller boys and 64 Chinese boys are few. One boy more or less moves the share by more than a point.
+- **Older releases.** For white British boys four earlier releases (2020, 2022, 2024, 2025) differ from the newest by at most 0.1 point in every class. For Bangladeshi and Black African boys single classes differ by up to 0.9 and 1.2 points, the most in the class counted in 2015. The newest release is used throughout. The releases before 2020 aren't compared.
+- **White working class is not the same as this table.** The reports mostly mean white British children on free school meals when they write "white working class". The regulator's 11 targets are for white men from poorer backgrounds by each university's own definition.
+- **The 201 targets** are those on access, which means getting in, in the plans for 2020-21 to 2024-25 that were approved by October 31, 2019. For all stages, also finishing the degree and finding work, figure 1 has 489 such targets, 19 of them for poor white men. Paragraph 144a of the same paper prints "419 progression targets in total", which is the sum of the other two and doesn't fit its own figure. Targets in later plans aren't counted here.
+- **The title of 2021** is quoted from the government's answer to the report.

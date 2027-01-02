@@ -1,0 +1,41 @@
+age	sex	schooling	married_median	never_married_median	divorced_median
+25-34	men	No high school diploma	35534	16244	30153
+25-34	men	High school diploma	45686	30458	39595
+25-34	men	Some college or two-year degree	55839	37970	49138
+25-34	men	Bachelor's degree	81220	60915	65991
+25-34	men	Master's or higher	91372	71068	73098
+25-34	women	No high school diploma	0	4873	9137
+25-34	women	High school diploma	16244	21320	24366
+25-34	women	Some college or two-year degree	29239	30458	32488
+25-34	women	Bachelor's degree	50762	50762	54824
+25-34	women	Master's or higher	68022	62946	69037
+35-44	men	No high school diploma	38986	19087	29544
+35-44	men	High school diploma	50762	30458	40610
+35-44	men	Some college or two-year degree	65991	40610	50762
+35-44	men	Bachelor's degree	101525	65991	73098
+35-44	men	Master's or higher	121830	86296	91372
+35-44	women	No high school diploma	2437	8528	18274
+35-44	women	High school diploma	20305	22336	28427
+35-44	women	Some college or two-year degree	32488	35534	38580
+35-44	women	Bachelor's degree	52793	57869	60915
+35-44	women	Master's or higher	79190	79190	80205
+45-54	men	No high school diploma	40610	15229	26396
+45-54	men	High school diploma	52793	25381	40610
+45-54	men	Some college or two-year degree	71068	40610	52793
+45-54	men	Bachelor's degree	102540	60915	81220
+45-54	men	Master's or higher	131982	81220	101525
+45-54	women	No high school diploma	10051	5279	16650
+45-54	women	High school diploma	25381	20305	30458
+45-54	women	Some college or two-year degree	36549	35534	40610
+45-54	women	Bachelor's degree	54824	60915	63758
+45-54	women	Master's or higher	81220	81220	81220
+55-64	men	No high school diploma	32488	0	5076
+55-64	men	High school diploma	44671	6092	25381
+55-64	men	Some college or two-year degree	56854	22843	36955
+55-64	men	Bachelor's degree	88327	40610	60915
+55-64	men	Master's or higher	116754	65991	81220
+55-64	women	No high school diploma	0	0	1929
+55-64	women	High school diploma	13503	6092	20305
+55-64	women	Some college or two-year degree	25381	26396	33503
+55-64	women	Bachelor's degree	36549	48732	52793
+55-64	women	Master's or higher	60915	71068	70052

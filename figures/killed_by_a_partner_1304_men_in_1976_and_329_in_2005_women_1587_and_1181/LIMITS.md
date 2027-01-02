@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No proof of a cause.** The Bureau's table counts the dead and gives no reason. The studies compare places and years. None followed single couples, so "may" is the strongest word that fits.
+- **Which help, for whom.** The 1989 study is used here by its abstract. The California link is for Black men in urban counties, by shelters for Black women. The welfare link in the 48-city study lies between cities, and its authors ask for more research on it.
+- **Shelters alone.** In the 48-city study hotlines and legal help stand for services. Shelters are not one of its 11 measures.
+- **A later study may point the other way.** Reckdenwald and Parker, Journal of Criminal Justice 38, 2010, on American cities in 2000. An extract of it says that cities with more shelters for their women had more male victims.
+- **"Partner" is wider than wife.** The Bureau counts spouses, ex-spouses, boyfriends and girlfriends, and couples of the same sex are in it. So 1,304 is not the number of men killed by women.
+- **Who had been violent before** is not in the table.
+- **Unsolved murders.** In 35 percent of all murders from 1976 to 2005 the relationship is undetermined. Some of those victims were killed by a partner, and the count leaves them out.
+- **Weighted numbers.** About 91 percent of murders come with a detailed report. The Bureau weighted them to national totals. The table by race adds up to a few fewer, because race is missing for some.
+- **Numbers, not rates.** The population grew from 1976 to 2005, so for each 100,000 people the fall is larger than shown, for men and for women.
+- **The years in between.** Women's numbers stayed about level until 1993 and fell after that. All other murders of men rose to 18,536 in 1991 and fell again.
+- **After 2005.** A later Bureau report to 2008 gives shares: of murdered men whose relationship to the killer was known, 10.4 percent were killed by a partner in 1980 and 4.9 percent in 2008. For 2019 the FBI's table of reports, not weighted, has 85 husbands and 187 boyfriends, 482 wives and 505 girlfriends. The study by Fox and Fridel saw a rise from 2015 to 2017 for both sexes.
+- **2025 is made another way.** The newest report estimates from a different system and fills in missing answers. Its 6.9 percent of 11,130 murdered men would be about 770, and its 41.3 percent of 3,530 murdered women about 1,460. The two counts can't be joined to one line, and the reports don't say how much of the gap is method.
+- **Year by year reports of the FBI** were not compared with the Bureau's table. The Bureau says that its numbers may differ slightly from earlier ones.
