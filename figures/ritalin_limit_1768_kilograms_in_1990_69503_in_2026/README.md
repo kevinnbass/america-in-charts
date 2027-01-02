@@ -1,6 +1,6 @@
 # Washington let Ritalin's limit go from 1,768 kilograms in 1990 to 69,503 in 2026
 
-**The DEA sets how much of Ritalin's ingredient, methylphenidate, drug makers may produce in the United States each year. The limit was 1,768 kilograms in 1990 and 69,503 in 2026. It was highest from 2013 to 2015, at 96,750.**
+**The DEA sets how much of Ritalin's ingredient, methylphenidate, drug makers may produce for sale in the United States each year. The limit was 1,768 kilograms in 1990 and 69,503 in 2026. It was highest from 2013 to 2015, at 96,750.**
 
 ![The limit for every year from 1990 to 2026: 1,768 kilograms in 1990, 96,750 from 2013 to 2015, 69,503 in 2026](CARD.png)
 
@@ -82,7 +82,7 @@ Parents' answers in the National Health Interview Survey. The questionnaire was 
 ## What happened at school
 - **The pill as a condition.** On September 29, 2000, a mother from New York told a House subcommittee that near the end of first grade the principal said her son would be moved to a special education center for children with behavior problems unless she agreed to psychiatric drugs.
 - **The law.** A House committee wrote in May 2003: "Sometimes officials attempt to force parents into medicating their child in order for the child to continue going to school." Since December 2004, 20 U.S.C. 1412(a)(25) has States prohibit school staff from requiring a prescription for a controlled drug "as a condition of attending school". Teachers may still tell parents what they see and suggest an evaluation.
-- **Recess.** At the same hearing of 2000 a member of Colorado's state school board said that "some of the schools are taking away recess". In 2005, 7% of public elementary schools had no recess for first graders. Where at least 75% of the children could get free or cheaper lunch it was 18%, and where fewer than 35% could, it was 4%.
+- **Recess.** At the same hearing of 2000 a member of Colorado's state school board said that "some of the schools are taking away recess". In 2005, 7% of public elementary schools had no recess on the schedule for first graders. Where at least 75% of the children could get free or cheaper lunch it was 18%, and where fewer than 35% could, it was 4%.
 - **Birthdays.** In States where children must be five by September 1 to start kindergarten, 85.1 of 10,000 children born in August had an ADHD diagnosis, and 63.6 of 10,000 born in September (children born from 2007 to 2009, followed to the end of 2015). In British Columbia, boys born in December, usually the youngest in class, were 41% more likely to be given an ADHD drug than boys born in January. Among girls it was 77%.
 
 ## What the other side says

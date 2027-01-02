@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **The client isn't in the returns.** That the account was Neville Roy Singham's is what the House committee writes. The returns alone show a fund and a group.
+- **The five groups and one client.** The committee ties the sums for The People's Forum, Tricontinental and BreakThrough News to his account. For the Justice and Education Fund and CODEPINK the sums here are checks of the fund, and the returns don't say which client was behind each.
+- **Not money for Cuba.** The printed purposes are general. The Justice and Education Fund passed most of its grants to other groups, many of them abroad and not in Cuba.
+- **2017 and 2019.** The gifts that The People's Forum reported for these two years stand here as the next year's return prints them. Later returns print the same numbers.
+- **2018.** Part I of the return prints $4,411,800 in gifts, Schedule A $4,425,680. This page uses Part I. With the other number the share is 80.9% as well.
+- **2020.** The Justice and Education Fund lists $64,511 for The People's Forum in that year, and The People's Forum reports only $10,502 in gifts. The returns don't explain the gap.
+- **Everybody else** in the bars is the difference between two returns. It holds other foundations, too: United Community Fund lists $3,015,000 for The People's Forum in its year from October 2018 to September 2019.
+- **Dollars.** The bars show the dollars printed in each year, and each bar compares the fund with the gifts of the same year. Sums over the years in dollars of 2022 stand in the second table.
+- **The return with the program on Cuba** covers April 2022 to March 2023, and the check of $150,000 stands in the fund's return for the calendar year 2022.
+- **The sum in the committee's letter** comes from a Fox News report. The count here comes from the returns.
+- **The promise in Havana** is given in the words of Cuba's state press, which reports it without quotation marks.
+- **After the fund.** In 2024 The People's Forum got $5,000,000 from the People's Support Foundation, a private foundation whose return names Jodie Evans as president. A letter of the House committee of September 4, 2025 calls her a co-founder of CODEPINK and Singham's wife.

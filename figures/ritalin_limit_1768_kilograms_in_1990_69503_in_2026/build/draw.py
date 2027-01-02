@@ -25,7 +25,7 @@ class Card:
         s.i = s.i.crop((0, 0, W, y + 40)); s.h = y + 40
     def save(s, n): assert s.h <= 1.25 * W, s.h; s.i.save(f'{ROOT}/{n}', optimize=True)
 def card1():
-    c = Card(3750); c.head('United States, the DEA\'s yearly limit', ["Washington let Ritalin's limit go", 'from 1,768 kilograms to 69,503'], ["The most of Ritalin's ingredient that drug makers may produce", 'in a year, in kilograms, 1990 to 2026'])
+    c = Card(3750); c.head('United States, the DEA\'s yearly limit', ["Washington let Ritalin's limit go", 'from 1,768 kilograms to 69,503'], ["The most of Ritalin's ingredient that drug makers may produce", 'for sale in a year, in kilograms, 1990 to 2026'])
     x0, x1, y0, y1 = 330, R, 2960, 1230; w = (x1 - x0) / len(YEARS); Y = lambda v: y0 - v * (y0 - y1) / 100000
     for v in (0, 25000, 50000, 75000, 100000): c.d.rectangle([x0, Y(v) - 2, x1, Y(v) + 1], fill=LINE); c.t(x0 - 25, Y(v), f'{v:,}', 66, MUTE, 400, 'rm')
     for i, y in enumerate(YEARS):
@@ -35,7 +35,7 @@ def card1():
     c.t(x0 + 20, Y(33500), '1,768', 250, INK, 700, 'ls'); c.t(x0 + 30, Y(33500) + 110, 'kilograms in 1990', 92, INK2, 600, 'ls')
     c.t(R, Y(78500), '69,503', 190, ACCT, 700, 'rs'); c.t(R, Y(78500) + 92, 'in 2026', 80, INK2, 600, 'rs')
     c.t(mid(2012) - 40, Y(94000), '96,750 from 2013 to 2015', 78, INK2, 600, 'rs')
-    c.foot(3135, ['A limit, not what anybody swallowed. It covers adults and exports, too. Pale: read', 'off a DEA chart. Source: DEA, Federal Register; General Accounting Office.']); c.save('CARD.png')
+    c.foot(3135, ['A limit, not what anybody swallowed. It covers adults and exports, too. Since 2021 the', 'DEA counts apart what is turned into another drug, and that is not in the bars.', 'Pale: read off a DEA chart. Source: DEA, Federal Register; General Accounting Office.']); c.save('CARD.png')
 def card2():
     c = Card(3750); a, z = '1997-1999', '2016-2018'
     c.head('United States, National Health Interview Survey', ['One boy in ten had an ADHD', 'diagnosis. Then one in seven.'], ['Children whose parents said that a doctor or other health', 'professional had told them so'])

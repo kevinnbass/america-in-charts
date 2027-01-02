@@ -444,7 +444,7 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ![The limit for every year from 1990 to 2026: 1,768 kilograms in 1990, 96,750 from 2013 to 2015, 69,503 in 2026](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/CARD.png)
 
-The DEA's yearly limit on how much of Ritalin's ingredient drug makers may produce in the United States was 1,768 kilograms in 1990 and 69,503 in 2026, with a high of 96,750 from 2013 to 2015, while the share of boys with an ADHD diagnosis went from 9.6 percent in 1997 to 1999 to 14.6 percent in 2016 to 2018. What speaks against a big reading: the limit is a ceiling and not what was swallowed, it covers adults, girls and exports, it fell for years after 2015, five of the early years are read off a chart, and girls' diagnoses rose faster in proportion than boys'.
+The DEA's yearly limit on how much of Ritalin's ingredient drug makers may produce for sale in the United States was 1,768 kilograms in 1990 and 69,503 in 2026, with a high of 96,750 from 2013 to 2015, while the share of boys with an ADHD diagnosis went from 9.6 percent in 1997 to 1999 to 14.6 percent in 2016 to 2018. What speaks against a big reading: the limit is a ceiling and not what was swallowed, it covers adults, girls and exports, it fell for years after 2015, five of the early years are read off a chart, and girls' diagnoses rose faster in proportion than boys'.
 
 Folder: [figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/) · [LIMITS](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/LIMITS.md)
 
@@ -2215,6 +2215,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### The People's Forum got 81 cents of each gift dollar through a Goldman Sachs fund, 2017 to 2022
+
+![Gifts to The People's Forum by year, 2017 to 2022, with the part from the Goldman Sachs Philanthropy Fund](figures/the_peoples_forum_got_81_cents_of_each_gift_dollar_through_a_goldman_sachs_fund_2017_to_2022/CARD.png)
+
+The People's Forum, a left-wing center in New York whose co-director hosted an evening with Cuba's president in 2023, got $22.44 million of the $27.7 million in gifts that it reported for 2017 to 2022, 81 cents of each dollar, through one charity, the Goldman Sachs Philanthropy Fund, whose public return doesn't name the client. What speaks against a big reading: it was a client's money and not the bank's, no return says that it was given for Cuba, and the name of the client, Neville Roy Singham, comes from a letter of a House committee.
+
+Folder: [figures/the_peoples_forum_got_81_cents_of_each_gift_dollar_through_a_goldman_sachs_fund_2017_to_2022/](figures/the_peoples_forum_got_81_cents_of_each_gift_dollar_through_a_goldman_sachs_fund_2017_to_2022/) · [LIMITS](figures/the_peoples_forum_got_81_cents_of_each_gift_dollar_through_a_goldman_sachs_fund_2017_to_2022/LIMITS.md)
 
 #### The citizenship form asks about communism. The secrets form doesn't
 
