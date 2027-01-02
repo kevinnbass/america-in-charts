@@ -2,11 +2,19 @@
 
 **In April 2021 Minnesota's Department of Education told the FBI that it suspected fraud at the nonprofit Feeding Our Future. In August 2021, roughly four months later, it referred complaints about that nonprofit to the nonprofit. The state's legislative auditor calls that directing it "to investigate itself". In the fiscal year that began in July 2021, the state paid it $98.4 million.**
 
+![Minnesota told the FBI it suspected fraud, then paid the suspect again. Twelve bars: what Minnesota paid the nonprofit Feeding Our Future for the meals it claimed to have served in each month of 2021. January $18 million, February $21 million, March $30 million, April $32 million, May $20 million, June $8 million, July $9 million, August $11 million, September $11 million, October $19 million, November $17 million, December $3 million. Red from April on, the month when the state told the FBI. In August the state sent complaints about the nonprofit to the nonprofit.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the months as a table](tables/5_payments_by_month_of_the_meals.tsv) · [what this page does not show](LIMITS.md)
+
+The months are those of the meals, and payment came later. July to December add up to about $70 million. The $98.4 million is what the state paid from July 2021 until it stopped in January 2022, some of it for earlier meals. It had stopped once before, on March 31, 2021, and began again on April 30, after a judge called that "a real problem". The fall after April came from that stop and from the state's delays with over 100 sites, the auditor writes. These are payments, not losses.
+
+**The complaints, in the auditor's words:**
+
 ![A passage from the auditor's report with the key words marked: "investigate itself", "roughly four months after sharing its fraud concerns", "with the FBI"](CARD.png)
 
 Feeding Our Future was a sponsor: it got federal meal money through the state, and it oversaw the places, called sites, that were to feed children. The state ended that on January 20, 2022, the day the FBI searched the office. In March 2025 a federal jury found its director guilty.
 
-## The money
+## The money, by fiscal year
 
 ![Payments to Feeding Our Future: $4.8 million, $140.3 million and $98.4 million in the fiscal years 2020, 2021 and 2022](CARD_2.png)
 
@@ -17,7 +25,7 @@ Feeding Our Future was a sponsor: it got federal meal money through the state, a
 | July 2020 to June 2021 | $140.3 million | $335.7 million | 41.8% |
 | July 2021 to June 2022 | $98.4 million | $320.4 million | 30.7% |
 
-Dollars of each year, not adjusted for prices. The shares are worked out here from the rounded amounts. These are payments, not losses.
+Dollars of each year, not adjusted for prices. The shares are worked out here from the rounded amounts. These are payments, not losses. [The table as a file](tables/1_payments_2019_2022.tsv).
 
 ## Thirty complaints, and what the state did with them
 
@@ -65,7 +73,7 @@ Minnesota's Department of Human Services got three complaints that providers of 
 - The auditor agreed with most of the closings of autism complaints and with all seven completed investigations.
 - Since then the rules changed: a complaint procedure of May 2025, kickback laws of 2025, and a definition of fraud of May 27, 2026 that includes kickbacks.
 
-More in `LIMITS.md`.
+What this page does not show: [LIMITS.md](LIMITS.md).
 
 ## Sources
 
@@ -75,8 +83,8 @@ More in `LIMITS.md`.
 - Minnesota Office of the Legislative Auditor, "2026 OLA Recommendation Updates", January 30, 2026: https://www.auditor.leg.state.mn.us/ped/updates/2026/2026_Updates_Report.pdf
 - Minnesota Legislature, Chapter 121, May 27, 2026, article 4, section 25: https://www.revisor.mn.gov/laws/2026/0/121/#laws.4.25.0
 
-Pages without another name are those of the auditor's report of 2024. Days and checksums: `sources.tsv`.
+Both charts of the money and the passage on the complaints come from the first of these. Pages without another name are its pages. All five were opened on January 1, 2027. Checksums: [sources.tsv](sources.tsv).
 
 ## How to check
 
-`python3 build/count.py --check` counts the tables again from the passages in `sources/` and stops on any changed digit. Save the documents under the names in `sources.tsv` and run `python3 build/count.py --check --papers FOLDER`: it looks up every quotation on its page. `python3 build/draw.py card.json CARD.png` and `python3 build/draw.py card_2.json CARD_2.png` draw the cards (needs Pillow).
+`python3 build/count.py --check` counts the tables again from the passages in `sources/` and stops on any changed digit. Save the documents under the names in `sources.tsv` and run `python3 build/count.py --check --papers FOLDER`: it looks up every quotation on its page. `python3 build/draw.py card.json CARD.png` and `python3 build/draw.py card_2.json CARD_2.png` draw the passage and the chart by fiscal year, `python3 -IB build/draw_v2.py OUT.png` draws the chart by month and compares it with the one here (all need Pillow). `python3 -IB build/read_line.py fof.pdf` reads the line of the auditor's chart out of the PDF again.

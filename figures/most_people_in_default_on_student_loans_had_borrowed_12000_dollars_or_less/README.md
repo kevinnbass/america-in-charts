@@ -19,6 +19,28 @@ On September 30, 2026, Federal Student Aid (FSA), an office of the Education Dep
 
 "Left with no degree or certificate" in our short text means: out of school, without a degree or certificate, six years after starting. Students could go back later.
 
+## An earlier count: nearly two-thirds of defaults were on debts under $10,000
+
+![Five bars, the share of all defaults on federal student loans within three years, by debt when repayment began, borrowers who entered repayment in fiscal 2011: under $5,000 35%, $5,000 to $10,000 31%, $10,000 to $20,000 18%, $20,000 to $40,000 11%, over $40,000 4%. Another count, of the borrowers in default at the end of 2019: 63% had originally borrowed $12,000 or less. Sources: White House Council of Economic Advisers, July 2016, page 42; Education Department, Federal Register, January 11, 2023, page 1910.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the table behind it](tables/9_defaults_by_debt_when_repayment_began.tsv) · [what this page does not show](LIMITS.md)
+
+| Debt when repayment began | Share of all defaults within three years |
+|---|---:|
+| Under $5,000 | 35% |
+| $5,000 to $10,000 | 31% |
+| $10,000 to $20,000 | 18% |
+| $20,000 to $40,000 | 11% |
+| Over $40,000 | 4% |
+
+The first two, 35% and 31%, make 66%. The report says "nearly two-thirds of all defaults". The five shares are rounded and add up to 99%.
+
+These are borrowers who began to repay federal loans in fiscal 2011. The report gives two reasons: borrowers with small loans default more often, and there are more of them. It adds that they "are less likely to have completed their degrees".
+
+**The 63% is another count.** It takes everybody in default on December 31, 2019, by what they had first borrowed. In the Education Department's words: "By contrast, 63 percent of the borrowers in default had an original loan balance of $12,000 or less." The two counts measure different things, so side by side they show no rise or fall.
+
+Sources of this card, both opened on December 30, 2026: [White House Council of Economic Advisers, July 2016](https://obamawhitehouse.archives.gov/sites/default/files/page/files/20160718_cea_student_debt.pdf), Figure 27 on page 42, with pages 5, 41 and 55; [Federal Register, January 11, 2023](https://www.govinfo.gov/content/pkg/FR-2023-01-11/pdf/2022-28605.pdf), page 1910 with notes 43 and 44.
+
 ## The count of September 30, 2026
 
 It covers the loans that the Education Department manages: Direct Loans and the older guaranteed loans that it holds. FSA posted it on December 2, 2026. For a parent's loan it counts the student.
@@ -85,7 +107,7 @@ That counts all federal student loan borrowers, including those who weren't in d
 - FSA's notice of December 2, 2026: https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center
 - All borrowers by debt size: Federal Student Aid, Portfolio by Debt Size: https://studentaid.gov/sites/default/files/fsawg/datacenter/library/Portfolio-by-Debt-Size.xls
 - Where the students stood after six years: NCES 2011-151, table 1, and 2003-151, table 2.0-A: https://nces.ed.gov/pubs2011/2011151.pdf and https://nces.ed.gov/pubs2003/2003151.pdf
-- The class of fiscal 2011: White House Council of Economic Advisers, July 2016, pages 41 to 43: https://obamawhitehouse.archives.gov/sites/default/files/page/files/20160718_cea_student_debt.pdf
+- The class of fiscal 2011: White House Council of Economic Advisers, July 2016, pages 5, 41 to 43 and 55: https://obamawhitehouse.archives.gov/sites/default/files/page/files/20160718_cea_student_debt.pdf
 - In default in 2015: U.S. Department of Education, Federal Register, October 31, 2024, page 87140: https://www.govinfo.gov/content/pkg/FR-2024-10-31/pdf/2024-25067.pdf
 - The class of 2015 to 2017: College Scorecard, institution file of November 2, 2026: https://ed-public-download.scorecard.network/downloads/Most-Recent-Cohorts-Institution_11022026.zip
 - State populations, July 2026: Census Bureau: https://www2.census.gov/programs-surveys/popest/datasets/2020-2026/state/totals/NST-EST2026-ALLDATA.csv
@@ -99,11 +121,11 @@ python3 build/count.py --papers FOLDER
 sha256sum -c MANIFEST.sha256
 ```
 
-The first makes the tables again from the extracts in `sources/` and compares them with `tables/`. On this page it tests, word for word: every line above the first heading; the three days with the two paragraphs of numbers under them; the last three rows of the five counts; the table by degree with the paragraph that begins with 90%; the Scorecard range; the paragraph on the biggest debts; and the first, third and fourth points below. In `ALT.txt` it tests the percentages. It also adds up the six groups by degree and compares the sums with the printed totals. It covers nothing else.
+The first makes the tables again from the extracts in `sources/` and compares them with `tables/`. On this page it tests, word for word: every line above the first heading; the three days with the two paragraphs of numbers under them; the last three rows of the five counts; the table of the second card, its picture text and the line of sums under it; the table by degree with the paragraph that begins with 90%; the Scorecard range; the paragraph on the biggest debts; and the first, third and fourth points below. In `ALT.txt` and `ALT__v2.txt` it tests the percentages. It also adds up the six groups by degree and compares the sums with the printed totals. It covers nothing else.
 
-The second takes the extracts out of the original files again (needs pdftotext and the Python package xlrd). `python3 build/draw.py` draws the card from `tables/` (needs Pillow).
+The second takes the extracts out of the original files again (needs pdftotext and the Python package xlrd). `python3 build/draw.py` draws the first card from `tables/`, and `python3 -IB build/draw_v2.py OUT.png` draws the second and compares it with `CARD__v2.png`, pixel for pixel (both need Pillow).
 
-By hand: open the Federal Register of January 11, 2023, at page 1910 and read the sentence with "63 percent".
+By hand: open the Federal Register of January 11, 2023, at page 1910 and read the sentence with "63 percent". For the second card, open the report of July 2016 at page 42 (page 43 of the file): the shares stand in parentheses over the bars of Figure 27.
 
 ## What speaks against a big reading
 - The count by sum borrowed is of 2019. The table of 2026 doesn't split the 9.8 million by loan size, and the average balance in default is higher: $25,551 in September 2026 against $21,779 at the end of 2019.

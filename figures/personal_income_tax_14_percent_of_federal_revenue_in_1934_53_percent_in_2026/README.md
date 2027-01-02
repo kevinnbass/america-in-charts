@@ -1,4 +1,24 @@
-# Personal income tax: 14% of federal revenue in 1934, 53% in 2026
+# Personal income tax: 14% of federal revenue in 1934, 53% in 2026. In 2023, 8.4% of tax returns carried 68.3% of it
+
+**In tax year 2023, the returns with incomes of $200,000 or more were 8.4% of all returns and carried 68.3% of the federal income tax. They reported 45.1% of all adjusted gross income.**
+
+![Bar chart titled 8.4% of tax returns carried 68.3% of the federal income tax. All individual income tax returns for 2023, by size of income. Under $50,000: 49.5% of all returns, 2.8% of the tax. $50,000 to $100,000: 24.9% of all returns, 9.8% of the tax. $100,000 to $200,000: 17.2% of all returns, 19.1% of the tax. $200,000 to $500,000: 6.8% of all returns, 23.9% of the tax. $500,000 and more: 1.6% of all returns, 44.4% of the tax. The two highest, $200,000 or more, are orange; they reported 45.1% of all adjusted gross income. The tax is the income tax alone, without payroll taxes. IRS estimates from samples. Source: IRS, Statistics of Income, Table 1.1, March 2026.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [its table, with the dollars](tables/5_income_tax_by_size_of_income_2023.tsv) · [the IRS table behind it](https://www.irs.gov/pub/irs-soi/23in11si.xls) · [what this page does not show](LIMITS.md) · [how to check](#how-to-check)
+
+| Income on the return, 2023 | Returns | Percent of returns | Percent of income | Percent of the income tax |
+|---|---|---|---|---|
+| Under $50,000 | 79,553,369 | 49.5 | 11.3 | 2.8 |
+| $50,000 to $100,000 | 39,911,352 | 24.9 | 18.7 | 9.8 |
+| $100,000 to $200,000 | 27,602,755 | 17.2 | 25.0 | 19.1 |
+| $200,000 to $500,000 | 10,955,818 | 6.8 | 20.6 | 23.9 |
+| $500,000 and more | 2,578,814 | 1.6 | 24.5 | 44.4 |
+| $200,000 and more | 13,534,632 | 8.4 | 45.1 | 68.3 |
+| All returns | 160,602,107 | 100.0 | 100.0 | 100.0 |
+
+Each size of income begins at its first number and ends just under its second. "Income" is adjusted gross income, and "income tax" is the line "total income tax", without payroll taxes. The numbers are IRS estimates from samples.
+
+## From 14% to 53% of federal revenue, 1934 to 2026
 
 **In fiscal year 1934 the individual income tax brought in 14.2% of all federal receipts and excise taxes 45.8%. In fiscal year 2026 the individual income tax brought in 52.7% and excise taxes 2.0%. Most of the climb was over by 1948 (46.5%), and the largest step came from 1943 (27.1%) to 1944 (45.0%).**
 
@@ -107,6 +127,7 @@ All 93 years: `tables/1_shares_of_federal_receipts_1934_2026.tsv`. The dollars b
 ## What it means in plain words
 - **Federal receipts** are what the federal government takes in: taxes after refunds, customs duties and fees. Borrowed money isn't in it, and neither are state and local taxes.
 - **The individual income tax** is the tax on people's income: wages, and also business, investment and other income. Taxes on corporations are counted apart.
+- **Total income tax,** the line behind the 68.3%, is the income tax after credits plus the net investment income tax and the "tax on accumulation distribution of trusts" ([IRS Publication 1304](https://www.irs.gov/pub/irs-pdf/p1304.pdf), edition for 2022, page 27).
 - **Excise taxes** are taxes on certain goods and services, such as tobacco, alcohol, gasoline, tires or phone calls.
 - **Social insurance and retirement** is mostly the payroll tax for Social Security and Medicare. It also holds unemployment insurance and the retirement contributions of federal workers.
 - **These are shares of the government's revenue.** They aren't tax rates, and they don't say what part of anyone's pay goes to tax.
@@ -134,7 +155,7 @@ Individual income tax and social insurance receipts were 15.2% of federal receip
 
 ## What the other side says
 - **1934 was the Depression, so the start is unfair.** An early start does make the change larger. From 1948 (46.5%) to 2026 (52.7%) it is 6.2 points. Since 1944 the individual income tax has been the largest of the five kinds in every year.
-- **People with high incomes pay most of the income tax.** In tax year 2023, returns with $200,000 or more of adjusted gross income were 8.4% of all returns and carried 68.3% of the total income tax.
+- **People with high incomes pay most of the income tax.** In tax year 2023, returns with $200,000 or more of adjusted gross income were 8.4% of all returns and carried 68.3% of the total income tax. They also reported 45.1% of all adjusted gross income.
 - **Payroll taxes buy something.** They pay for Social Security, Medicare and unemployment benefits.
 
 ## What speaks against a big reading
@@ -144,16 +165,19 @@ Individual income tax and social insurance receipts were 15.2% of federal receip
 - **Customs duties** are in "Other". They were 5.1% of receipts in 1940 and 3.2% in 2026, after refunds (`tables/4_customs_duties_1940_2026.tsv`).
 - **No cause and no party.** The tables count money. The shares moved under presidents of both parties.
 
-More in `LIMITS.md`.
+More: [What this page does not show](LIMITS.md).
 
 ## Sources
 - Office of Management and Budget, Historical Tables, fiscal year 2027, April 3, 2026: Tables 2.1, 2.2, 2.4 and 2.5. https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/
 - U.S. Treasury, Combined Statement for fiscal year 2026, "Receipts by Source - Summary", page 2. https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_receipt.pdf
 - Commissioner of Internal Revenue, Annual Report for fiscal year 1934, October 15, 1934, pages 1, 18 and 87. https://www.irs.gov/pub/irs-soi/34dbfullar.pdf
 - Current Tax Payment Act of 1943, 57 Stat. 126. https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg126.pdf
-- Internal Revenue Service, Table 1.1, tax year 2023. https://www.irs.gov/pub/irs-soi/23in11si.xls
+- **The card on tax returns:** Internal Revenue Service, Statistics of Income, Table 1.1, tax year 2023, March 2026. https://www.irs.gov/pub/irs-soi/23in11si.xls
+- Internal Revenue Service, Publication 1304 for tax year 2022, page 27. https://www.irs.gov/pub/irs-pdf/p1304.pdf
 
-Addresses, days and checksums: `sources.tsv`.
+All were opened on January 1, 2027. Addresses, days and checksums: [sources.tsv](sources.tsv).
 
 ## How to check
-`python3 build/count.py --check` counts everything again from the files in `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. `python3 build/draw.py` draws the cards (needs Pillow).
+`python3 build/count.py --check` counts everything again from the files in `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. `python3 -IB build/draw_v2.py OUT.png` draws the card on tax returns and compares it with the one here, pixel for pixel; `python3 build/draw.py` draws the other two (both need Pillow).
+
+By hand: open the [IRS table](https://www.irs.gov/pub/irs-soi/23in11si.xls) and go to row 58, "$200,000 or more". It prints 8.4, 45.1 and 68.3 itself.

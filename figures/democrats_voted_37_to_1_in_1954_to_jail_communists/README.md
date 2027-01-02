@@ -1,6 +1,23 @@
 # Democrats voted 37 to 1 in 1954 to jail Communists
 
-**On August 17, 1954, the Senate voted 41 to 39 to make it a crime, with up to five years in prison, to belong knowingly to the Communist Party. Democrats voted 37 to 1 for it, Republicans 38 to 3 against it. In the House the same day, Democrats voted 151 to 1 to accept that clause. Two days later the crime of membership was dropped; the final law points to the penalties of an older one instead.**
+**On August 17, 1954, the Senate voted 41 to 39 to make it a crime, with up to five years in prison, to belong knowingly to the Communist Party. Democrats voted 37 to 1 for it, Republicans 38 to 3 against it. In the House the same day, Democrats voted 151 to 1 to accept that clause. Two days later the crime of membership was dropped; the final law points to the penalties of an older one instead. The House passed that final text 265 to 2: one Democrat and one Republican voted no.**
+
+## August 19, 1954: the House passes the Communist Control Act, 265 to 2
+
+![Title: Only one Democrat and one Republican voted against outlawing the Communist Party. Five bars for the House vote of August 19, 1954, 265 to 2 for the final text of the Communist Control Act. Yes: 143 Democrats, 121 Republicans, 1 independent. No: 1 Democrat, Abraham Multer of New York, and 1 Republican, Usher Burdick of North Dakota. 164 members didn't vote: 69 Democrats and 95 Republicans. Source: Congressional Record, August 19, 1954, pages 15236 and 15237. Parties: Voteview.](CARD__v2.png)
+
+| House, August 19, 1954, final text | Yes | No | Didn't vote |
+|---|---|---|---|
+| Democrats | **143** | **1** (Abraham Multer, New York) | 69 |
+| Republicans | **121** | **1** (Usher Burdick, North Dakota) | 95 |
+| Independent (Frazier Reams, Ohio) | 1 | 0 | 0 |
+| **All** | **265** | **2** | **164** |
+
+Source: [Congressional Record, August 19, 1954](https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-1.pdf), pages 15236 and 15237 (PDF pages 142 and 143), roll call 147. The bill's title there begins: "An Act to outlaw the Communist Party". The Senate passed the same text that day, 79 to 0 (page 15121).
+
+[The count as a table](tables/count_by_party_aug_19_1954.tsv) · [all 431 names with party and vote](tables/house_aug_19_1954.tsv) · [the card in words](ALT__v2.txt) · [what this page does not show](LIMITS.md) · [the Senate's names of that day](../39_democrats_and_39_republicans_voted_to_outlaw_the_communist_party_in_1954/)
+
+## August 17, 1954: the votes on the prison clause
 
 ![The Senate roll call of August 17, 1954: 37 Democrats for prison and 1 against, 3 Republicans for and 38 against, Morse, an independent, for](CARD.png)
 
@@ -58,4 +75,8 @@ Elizabeth Warren holds the seat that was Kennedy's (Massachusetts, class I). Chu
 The roll call page is in `sources/congressional_record_1954_page_14726.jpg`, the other quoted pages in `sources/congressional_record_1954_quoted_pages.pdf`. Addresses, days and checksums: `sources.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts both roll calls again and stops on any changed vote, party or number. `python3 build/count.py` writes the tables. `python3 build/draw.py` draws the cards (needs Pillow). By hand: take the 41 names under "YEAS" on page 14726 and strike Kuchel, Langer and Smith of Maine (Republicans) and Morse (independent). 37 are left.
+`python3 build/count.py --check` counts both roll calls again and stops on any changed vote, party or number. `python3 build/count.py` writes the tables. `python3 build/draw.py` draws the cards (needs Pillow).
+
+For the vote of August 19: `python3 -IB build/count_v2.py --check` counts the 431 names again, and `python3 -IB build/draw_v2.py OUT.png` draws CARD__v2.png. By hand: the two names under "NAYS" on page 15237, page 13 of `sources/congressional_record_1954_quoted_pages.pdf`.
+
+By hand for the Senate on August 17: take the 41 names under "YEAS" on page 14726 and strike Kuchel, Langer and Smith of Maine (Republicans) and Morse (independent). 37 are left.

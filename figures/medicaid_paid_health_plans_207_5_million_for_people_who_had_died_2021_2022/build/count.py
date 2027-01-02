@@ -12,6 +12,7 @@ num = lambda s: int(s) if s else ''
 BANDS = tsv('audit_sample_by_size_band.tsv'); TOTAL = BANDS.pop()
 EST = {r['what'].split(',')[0]: (int(r['total_dollars']), int(r['federal_dollars'])) for r in tsv('audit_estimate.tsv')}
 OUT = tsv('audit_outcome_of_the_100.tsv'); WHY = tsv('audit_reasons_for_the_49.tsv'); AUDITS = tsv('earlier_audits.tsv')
+STATES = tsv('audit_14_states.tsv'); ALL14 = STATES.pop(); FED14 = 'federal_dollars_not_collected_november_2022'; SUSTAINED = 166538141      # the 14 older state audits; the federal share that the federal office upheld, page 5, note 11
 WORDS = {r['key']: r['words'] for r in tsv('passages.tsv')}
 def project(col): return sum(int(b['payments_flagged']) / int(b['payments_drawn']) * int(b[col]) for b in BANDS)
 def room(): return sum(int(b['payments_flagged']) / int(b['payments_drawn']) * .5 for b in BANDS)
@@ -21,7 +22,8 @@ def tables():
          '2_the_100_payments.tsv': [['outcome', 'payments', 'dollars', 'federal_dollars']] + [[r['outcome'], r['payments'], r['dollars'], r['federal_dollars']] for r in OUT],
          '3_why_the_49_were_paid.tsv': [['reason', 'payments', 'dollars', 'federal_dollars']] + [[r['reason'], r['payments'], r['dollars'], r['federal_dollars']] for r in WHY],
          '4_from_49_payments_to_the_estimate.tsv': [['band', 'payments_flagged', 'payments_drawn', 'flagged_per_payment_drawn', 'dollars_used', 'projected_dollars']] + [[b['band'], b['payments_flagged'], b['payments_drawn'], f"{int(b['payments_flagged']) / int(b['payments_drawn']):.2f}", b['dollars_used'], f"{int(b['payments_flagged']) / int(b['payments_drawn']) * int(b['dollars_used']):.0f}"] for b in BANDS] + [['all', TOTAL['payments_flagged'], TOTAL['payments_drawn'], '', TOTAL['dollars_used'], f"{project('dollars_used'):.0f}"]],
-         '5_earlier_audits.tsv': [['place_audited', 'report_number', 'issued', 'kind', 'issued_before_july_2021']] + [[a['place_audited'], a['report_number'], a['issued'], a['kind'], 'yes' if a in before() else 'no'] for a in sorted(AUDITS, key=lambda a: a['issued'])]}
+         '5_earlier_audits.tsv': [['place_audited', 'report_number', 'issued', 'kind', 'issued_before_july_2021']] + [[a['place_audited'], a['report_number'], a['issued'], a['kind'], 'yes' if a in before() else 'no'] for a in sorted(AUDITS, key=lambda a: a['issued'])],
+         '6_14_states.tsv': [['state', 'report_number', 'first_year', 'last_year', 'period_audited', 'dollars', 'federal_dollars', FED14, 'federal_dollars_collected', 'estimate']] + [[s['state'], s['report'], s['period_from'][-4:], s['period_to'][-4:], f"{s['period_from']} to {s['period_to']}", s['dollars'], s['federal_dollars'], s[FED14], '', s['its_own_audit_says_estimate']] for s in STATES] + [['all 14', ALL14['report'], '', '', '', ALL14['dollars'], ALL14['federal_dollars'], ALL14[FED14], SUSTAINED - int(ALL14[FED14]), '']]}
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in T.items()}
 def check():
     bad = []
@@ -43,6 +45,17 @@ def check():
     ok('the 13 places', sorted(a['place_audited'] for a in before()), ['California', 'Florida', 'Georgia', 'Illinois', 'Indiana', 'Michigan', 'Minnesota', 'New York', 'North Carolina', 'Ohio', 'Tennessee', 'Texas', 'Wisconsin'])
     ok('earlier money and number of audits in the sentence', all(w in WORDS['earlier_money'] for w in ('18 audits', '$289 million', '$202 million'))); ok('Colorado, months between', (2019 - 2017) * 12 + 1 - 11 if 'November 2017' in WORDS['colorado_died'] and 'January 2019' in WORDS['colorado_died'] else None, 14)
     ok('status of the two recommendations', [r['status'] for r in tsv('recommendations_december_2026.tsv')], ['Closed Implemented', 'Open Unimplemented'])
+    # the card with 14 states, and the sentences about it
+    text = {k: ' '.join(open(f'{ROOT}/{k}', encoding='utf-8').read().split()) for k in ('README.md', 'LIMITS.md', 'ALT__v2.txt')}
+    for c in ('dollars', 'federal_dollars', FED14): ok('14 states add up to the printed total, ' + c, [len(STATES), sum(int(s[c]) for s in STATES)], [14, int(ALL14[c])])
+    ok('totals of the 14 as printed', [int(ALL14[c]) for c in ('dollars', 'federal_dollars', FED14)], [248573235, 171817215, 41003804])
+    ok('federal money collected, and its percent of the federal share', [SUSTAINED - int(ALL14[FED14]), round(100 * (SUSTAINED - int(ALL14[FED14])) / int(ALL14['federal_dollars']))], [125534337, 73]); ok('both sums stand in the note', all(f'${v:,}' in WORDS['federal_money_collected'] for v in (SUSTAINED, 125534337)))
+    ok('not upheld', int(ALL14['federal_dollars']) - SUSTAINED, 5279074); ok('still open in', [s['state'] for s in STATES if int(s[FED14])], ['Michigan', 'New York', 'Kansas'])
+    ok('sums that are estimates, and the three that are not', [sum(s['its_own_audit_says_estimate'] == 'yes' for s in STATES), [s['state'] for s in STATES if s['its_own_audit_says_estimate'] == 'no']], [11, ['North Carolina', 'Texas', 'Wisconsin']])
+    ok('the 14 are the 13 and Kansas', sorted(s['state'] for s in STATES), sorted([a['place_audited'] for a in before()] + ['Kansas'])); ok('the same report numbers', {s['report'] for s in STATES} <= {a['report_number'] for a in AUDITS})
+    ok('the four newer audits', sorted(a['place_audited'] for a in AUDITS if a['kind'] == 'audit' and a['report_number'] not in {s['report'] for s in STATES}), ['Colorado', 'Delaware', 'Puerto Rico', 'Virginia'])
+    for s in STATES: ok('ALT__v2 has the bar of ' + s['state'], f"{s['state']}, {s['period_from'][-4:]} to {s['period_to'][-4:]}: ${int(s['dollars']) / 1e6:.1f} million" in text['ALT__v2.txt'])
+    ok('README and LIMITS say so', all(w in text['README.md'] for w in ('$248,573,235', '$171,817,215', '$125,534,337', '$41,003,804', 'about 73 percent')) and all(w in text['LIMITS.md'] for w in ('$5,279,074', '$23.7 million', '$19 million')))
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' in sys.argv: sys.exit(check())

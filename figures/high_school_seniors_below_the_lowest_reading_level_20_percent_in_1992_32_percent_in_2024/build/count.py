@@ -66,6 +66,7 @@ def tables():
          '4_dropped_out_at_18_and_19.tsv': [['year', 'people_thousands', 'dropped_out_thousands', 'percent']] + [[y, *DROP[y], f'{rate(y):.1f}'] for y in sorted(DROP)],
          '5_if_every_kept_pupil_were_below_the_level.tsv': [['dropout_rate_of', 'percent_dropped_out', 'percent_dropped_out_2024', 'percent_below_basic_1992', 'most_this_could_explain_percent', 'percent_below_basic_2024']] + [[y, f'{rate(y):.1f}', f'{rate(2024):.1f}', f(ALL[A0]), f'{ceiling(y):.1f}', f(ALL[Z])] for y in (1991, 1993)],
          '6_spending_per_public_school_pupil.tsv': [['school_year', 'current_spending_per_pupil_2024_25_dollars']] + [[k, v] for k, v in MONEY.items()]}
+    T['7_each_test_since_1992.tsv'] = [['year', 'extra_help_for_disabled_pupils_and_english_learners', 'below_basic_percent', 'printed_on_the_chart']] + [[k[0], 'allowed' if k[1] == 'with' else 'not allowed', repr(ALL[k][0]), f'{ALL[k][0]:.0f}%'] for k in LINE]
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in T.items()}
 def check():
     bad = []
@@ -98,6 +99,12 @@ def check():
     ok('words of the Governing Board', 'about a third of 12th graders likely cannot draw general conclusions based on concepts presented explicitly in a text' in w('Governing Board, third takeaway'))
     ok('the department says the same of the percentiles', all(x in w('national trends, percentiles') for x in ('lower by 24 and 15 points', '8 points lower', '2 points lower')))
     ok('sample', '24,300 twelfth-graders from 1,500 schools' in w('samples, size') and '68 percent at grade 12' in w('samples, participation'))
+    with open(f'{ROOT}/ALT__v2.txt', encoding='utf-8') as f: v2 = f.read()
+    ok('the ten bars in ALT__v2.txt', ', '.join(f'{z(ALL[k])}% in {k[0]}' for k in LINE) in v2); ok('and above the first chart', v2.split(': ', 1)[1].strip() in md)
+    ok('the timeline has the same ten tests since 1992', [int(k[-4:]) for k in WORDS if k.startswith('timeline, ') and int(k[-4:]) >= 1992], [k[0] for k in LINE])
+    ok('each with reading and grade 12', all('reading' in w(k).lower() and '12)' in w(k) for k in WORDS if k.startswith('timeline, '))); ok('and one in 1990', 'timeline, 1990' in WORDS)
+    ok('the new test of 1992', 'a completely new, innovative assessment' in w('Reading In and Out of School, PDF page 8')); ok('1992 is the lowest of the ten', min(LINE, key=lambda k: ALL[k][0]), A0)
+    ok('charter and other public schools, 2024', [A['A34'][0], A['W7'][0][:4], f"{float(A['W34'][0]):.0f}", A['A35'][0], f"{float(A['W35'][0]):.0f}"], ['Charter', '2024', '38', 'Public, noncharter', '33'])
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' in sys.argv: sys.exit(check())

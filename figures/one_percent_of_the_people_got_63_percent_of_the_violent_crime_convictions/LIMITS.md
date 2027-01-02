@@ -1,7 +1,9 @@
-# Limits
+# What this page does not show
 - **Who is counted.** 2,393,765 people born in Sweden from 1958 to 1980 who lived there at 15. At the end of 2004 the youngest were 24 and the oldest 46. People who came to the country later aren't in it.
+- **Other countries.** The study has Sweden alone. Its authors write that the skew "may, to some extent, be context specific and could be less extreme in societies with a higher base prevalence of violent crime than Sweden" (page 568).
+- **Two cards, one table.** The bars and the curve are both drawn from table 2 of the study. They are one finding, not two.
 - **What is counted.** Homicide, manslaughter, assault, robbery, threats and violence against an officer, gross violation of a person's integrity, unlawful coercion and threat, kidnapping, illegal confinement, arson and intimidation, with attempts. Sexual crimes were left out by the authors. The register starts at 15 and has the lower courts only, without appeals.
-- **1% is 1.02%.** The share of exactly 1.00%, 23,938 people, is 62.7%, which is 63%, too.
+- **1% is 1.02%.** Those are the 24,342 people of the top bar, with 63.2%. The share of exactly 1.00%, 23,938 people, is 62.7%, which is 63%, too.
 - **The youngest had less time.** The authors compared the birth years: the shares in each group varied by less than seven percentage points. Another 100 to 150 of the youngest may have reoffended after 2004.
 - **The 32% is ours.** It is the number of convictions behind each person's third, and it assumes a stop that is complete, for life and at once. The study doesn't say whether two convictions came on the same day. If the third and fourth came together, a stop after the third could not prevent the fourth.
 - **The 32% is just over half of the 63%** because the first three convictions of 24,342 people, 73,026 in all, come before the stop.
@@ -12,4 +14,4 @@
 - **Chance.** The 15% assumes that each conviction falls on anybody with equal odds (a Poisson count with a mean of 0.098). Men and women, young and old don't have equal odds, so it is a plain yardstick and no model.
 - **Philadelphia** counts every police contact as a minor, also those without an arrest, for boys. The five or more offenses can be of any kind. A separate count of girls found the same direction, weaker: 1% of the girls had 27% of the girls' offenses.
 - **An older Philadelphia count,** boys born in 1945: 6% had 52% of the offenses, 71% of the homicides, 73% of the rapes and 82% of the robberies.
-- **A law is more than arithmetic.** The numbers don't show whether such a law scares people off or whether others take the place of those locked up.
+- **A law is more than arithmetic.** The numbers don't show whether such a law scares people off or whether others take the place of those locked up. The authors write of the "three strikes" laws in the United States: "This model, however, does not seem to have been as successful as was hoped when it was initiated in the mid-1990s" (page 567).

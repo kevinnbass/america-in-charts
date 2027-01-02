@@ -814,7 +814,7 @@ Folder: [figures/doctor_owned_hospitals_frozen_in_2010_7_hospitals_allowed_to_gr
 
 ![Six dollar numbers in federal law and how much of their value is left since the first year shown, in 2025 prices: donation limit 100%, tax-free home profit 50%, job discrimination award 42%, Social Security tax line 32%, stock losses 20%, the widow's payment 8%](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/CARD.png)
 
-Social Security's one-time payment after a death has been $255 at most since 1954 and has 8% of its value left in 2025 prices, while the most that one person may give a candidate for Congress went from $2,000 in 2003 to $3,500 for 2026 and kept 100%, because Congress tied it to prices after that limit had itself stood at $1,000 from 1976 to 2002. What speaks against a big reading: these are ten picked numbers and not a count of all dollar amounts in federal law, tax brackets and monthly Social Security checks are tied to prices, and the limit for big PACs is not.
+Social Security's one-time payment after a death has been $255 at most since 1954 and has 8% of its value left in 2025 prices, while the most that one person may give a candidate for Congress went from $2,000 in 2003 to $3,500 for 2026 and kept 100%, because Congress tied it to prices after that limit had itself stood at $1,000 from 1976 to 2002. What speaks against a big reading: these are ten picked numbers and not a count of all dollar amounts in federal law, tax brackets and monthly Social Security checks are tied to prices, and the limit for big PACs is not. A second card follows the $25,000 income line for taxing Social Security: in 2025 dollars it was worth $77,454 in 1984.
 
 Folder: [figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/) · [LIMITS](figures/congress_left_255_dollars_from_1954_and_tied_its_donation_limit_to_prices/LIMITS.md)
 
@@ -926,7 +926,7 @@ Folder: [figures/one_airport_told_383_refused_travelers_to_come_back_168_didnt/]
 
 ![Two lines, fiscal years 1934 to 2026: the individual income tax rises from 14% to 53% of federal revenue, excise taxes fall from 46% to 2%](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/CARD.png)
 
-The individual income tax brought in 14.2% of all federal receipts in fiscal year 1934 and 52.7% in fiscal year 2026, while excise taxes went from 45.8% to 2.0%. What speaks against a big reading: 1934 was in the Depression and most of the climb was over by 1948 (46.5%), the share fell in 37 of the 92 yearly steps and was higher in 2022 (53.7%), returns of $200,000 or more carried 68.3% of the income tax in 2023, and these are shares of federal revenue, not of anyone's pay.
+The individual income tax brought in 14.2% of all federal receipts in fiscal year 1934 and 52.7% in fiscal year 2026, while excise taxes went from 45.8% to 2.0%. What speaks against a big reading: 1934 was in the Depression and most of the climb was over by 1948 (46.5%), the share fell in 37 of the 92 yearly steps and was higher in 2022 (53.7%), returns of $200,000 or more carried 68.3% of the income tax in 2023 (they were 8.4% of all returns; another card has every size of income), and these are shares of federal revenue, not of anyone's pay.
 
 Folder: [figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/) · [LIMITS](figures/personal_income_tax_14_percent_of_federal_revenue_in_1934_53_percent_in_2026/LIMITS.md)
 
@@ -982,7 +982,7 @@ Folder: [figures/five_hospital_nights_can_count_as_zero_then_222_dollars_a_day_m
 
 ![A passage from the auditor's report with the key words marked: "investigate itself", "roughly four months after sharing its fraud concerns", "with the FBI"](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/CARD.png)
 
-In April 2021 Minnesota's education department told the FBI that it suspected fraud at the nonprofit Feeding Our Future, roughly four months later it referred complaints about that nonprofit back to it, and in the fiscal year from July 2021 it paid it $98.4 million. What speaks against a big reading: sending a sponsor complaints about its sites is often reasonable, for 17 of the 30 numbered complaints the auditor's timeline names another step or none, the department denied about 280 sites and faced a contempt ruling in court, and payments are not losses.
+In April 2021 Minnesota's education department told the FBI that it suspected fraud at the nonprofit Feeding Our Future, roughly four months later it referred complaints about that nonprofit back to it, and in the fiscal year from July 2021 it paid it $98.4 million; another card has the state's payments for the meals of each month of 2021. What speaks against a big reading: sending a sponsor complaints about its sites is often reasonable, for 17 of the 30 numbered complaints the auditor's timeline names another step or none, the department denied about 280 sites and faced a contempt ruling in court, and payments are not losses.
 
 Folder: [figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/) · [LIMITS](figures/minnesota_sent_fraud_complaints_to_the_suspect_4_months_after_telling_the_fbi/LIMITS.md)
 
@@ -1158,7 +1158,7 @@ Folder: [figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/]
 
 ![The estimate, $207,501,380, and the sentence of the audit that states it](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/CARD.png)
 
-For July 2021 through June 2022, Medicaid agencies paid health plans an estimated $207,501,380 ($138,645,710 of it federal) for people who had died before the month began. What speaks against a big reading: it is an estimate from 100 payments that death records had already flagged (90 percent range $170.9 to $244.1 million), agencies had recovered 50 of the 99 wrong ones before the auditors asked, some of the rest may have been recovered since, and the audit shows no fraud.
+For July 2021 through June 2022, Medicaid agencies paid health plans an estimated $207,501,380 ($138,645,710 of it federal) for people who had died before the month began; another card has older audits of 14 states, $248.6 million together, one bar a state. What speaks against a big reading: it is an estimate from 100 payments that death records had already flagged (90 percent range $170.9 to $244.1 million), agencies had recovered 50 of the 99 wrong ones before the auditors asked, some of the rest may have been recovered since, and the audit shows no fraud.
 
 Folder: [figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/) · [LIMITS](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/LIMITS.md)
 
@@ -1342,7 +1342,7 @@ Folder: [figures/a_nuclear_waste_plant_cost_five_times_its_first_estimate_and_wa
 
 ![One line, 1979 to 2026: of 100 hourly workers, how many were paid the federal minimum or less. 15 in 1980, 2.5 in 2005, 6 in 2010, 1 in 2026](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/CARD.png)
 
-In 1980, 15 of every 100 hourly workers in America were paid the federal minimum wage or less, in 2026 it was 1 (784,000 of 80.9 million, January to November, tips not counted). The chart shows every year since 1979. Congress's own research service wrote in 2006 what would follow if Congress took no action: the minimum "effectively repealed by attrition". Against it: 5.2 million were at or below a higher State minimum in 2026, a $17 federal minimum in 2029 could raise pay for up to 18.6 million, and Congress did raise the wage once more after the report, in steps from 2007 to 2009.
+In 1980, 15 of every 100 hourly workers in America were paid the federal minimum wage or less, in 2026 it was 1 (784,000 of 80.9 million, January to November, tips not counted). The chart shows every year since 1979, a second card every fifth year since 1980. Congress's own research service wrote in 2006 what would follow if Congress took no action: the minimum "effectively repealed by attrition". Against it: 5.2 million were at or below a higher State minimum in 2026, a $17 federal minimum in 2029 could raise pay for up to 18.6 million, and Congress did raise the wage once more after the report, in steps from 2007 to 2009.
 
 Folder: [figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/) · [LIMITS](figures/only_1_in_100_hourly_workers_is_paid_7_25_or_less/LIMITS.md)
 
@@ -1664,7 +1664,7 @@ Folder: [figures/california_community_colleges_administrators_up_45_percent_stud
 
 ![Ten bachelor's degrees with the highest parents' federal loans against first-year pay, from School of Visual Arts graphic communications, $123,495 against $18,327, to Manhattan School of Music drama, $142,690 against $31,407](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/CARD.png)
 
-At the School of Visual Arts, parents who took federal loans for a graphic communications graduate of 2020-21 or 2021-22 borrowed a median of $123,495, while the graduates who worked made a median of $18,327 one year out, the highest ratio of 5,536 bachelor's programs with both numbers published; in 1,281 of them the parents' median loan was larger than the first-year pay. What speaks against a big reading: in 4,255 programs it was not, the two medians come from two groups and not from matched families, the groups at the top are small, and earlier graduates of the same degree had reached $37,507 seven years out.
+At the School of Visual Arts, parents who took federal loans for a graphic communications graduate of 2020-21 or 2021-22 borrowed a median of $123,495, while the graduates who worked made a median of $18,327 one year out, the highest ratio of 5,536 bachelor's programs with both numbers published; in 1,281 of them the parents' median loan was larger than the first-year pay. Another card has the school's four degrees with both numbers: the loan is the larger one in all four. What speaks against a big reading: in 4,255 programs it was not, the two medians come from two groups and not from matched families, the groups at the top are small, and earlier graduates of the same degree had reached $37,507 seven years out.
 
 Folder: [figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/) · [LIMITS](figures/ten_arts_degrees_parents_loans_123495_first_year_pay_18327/LIMITS.md)
 
@@ -1784,7 +1784,7 @@ Folder: [figures/managers_and_other_professionals_overtook_professors_in_full_ti
 
 ![Two panels. In default at the end of 2019, by what they had borrowed: $12,000 or less 63%, more than $12,000 37%. Defaulted within 12 years, borrowers who started college in 2003-04, by where they stood six years later: out of school, no degree or certificate 45%, certificate 44%, still enrolled at a less-than-4-year school, no degree or certificate 31%, still enrolled at a 4-year school, no degree or certificate 28%, associate's degree 22%, bachelor's degree or higher 8%](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/CARD.png)
 
-Who is in default on federal student loans: at the end of 2019, 63% had borrowed $12,000 or less. Of borrowers who started college in 2003-04, 45% of those who left without a degree or certificate defaulted within 12 years, and 8% of those with a bachelor's degree. Against it: the count of September 2026, 9.8 million, has no loan sizes.
+Who is in default on federal student loans: at the end of 2019, 63% had borrowed $12,000 or less. Of borrowers who started college in 2003-04, 45% of those who left without a degree or certificate defaulted within 12 years, and 8% of those with a bachelor's degree. A second card has an earlier count: 66% of the defaults within three years were on debts under $10,000, for borrowers who began to repay in fiscal 2011. Against it: the count of September 2026, 9.8 million, has no loan sizes.
 
 Folder: [figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/) · [LIMITS](figures/most_people_in_default_on_student_loans_had_borrowed_12000_dollars_or_less/LIMITS.md)
 
@@ -1986,7 +1986,7 @@ Folder: [figures/most_of_new_yorks_council_wants_its_gang_database_destroyed/](f
 
 ![The most convicted 1% of the people hold 63% of the violent crime convictions, 4% hold all of them, 96% have none](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/CARD.png)
 
-Violent convictions of 2.4 million people born in Sweden from 1958 to 1980: 1% of them got 63%, and 96% had none. Against it: these are convictions, not crimes, and a stop after the third could have prevented at most 32%.
+Violent convictions of 2.4 million people born in Sweden from 1958 to 1980: 1% of them got 63%, and 96% had none; another card has the four groups as bars. Against it: these are convictions, not crimes, and a stop after the third could have prevented at most 32%.
 
 Folder: [figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/) · [LIMITS](figures/one_percent_of_the_people_got_63_percent_of_the_violent_crime_convictions/LIMITS.md)
 
@@ -2239,6 +2239,13 @@ Folder: [figures/laws_against_the_communist_party_kansas_1941_congress_1954_and_
 Four American Communist programs in their own words: the Progressive Labor Party would "abolish work for wages, money and profits", a draft constitution of 2010 by the Revolutionary Communist Party lets many owners keep a house "for a certain period" but not sell it unless the state's plan allows it, Freedom Road Socialist Organization's program of 2022 would take the banks, and the Communist Party USA's program of 2025 would end the private ownership of large corporations. What speaks against a big reading: these are small groups that publish openly under the First Amendment, the draft is of 2010, and the Communist Party USA says that it wants to win socialism peacefully and leave personal property alone.
 
 Folder: [figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/](figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/) · [LIMITS](figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/LIMITS.md)
+#### Past a yearly limit, Canada's tariff on American butter is 298.5%
+
+![Canada's regular 2027 rates on American dairy above its yearly limits: ghee 313.5 percent, butter 298.5, milk and cream over 6 percent fat 292.5, cheese 245.5, milk and cream up to 6 percent fat 241, milk powder 201.5, powdered whey 56.5. Last bar: the U.S. tariff on Canadian cars and core parts, as announced, 35 percent](figures/canadas_2027_tariff_on_american_butter_above_a_yearly_limit_298_5_percent/CARD.png)
+
+On December 31, 2026, Canada's prime minister called a U.S. tariff of 35 percent on Canadian cars and core parts "entirely unjustified"; Canada's own tariff for 2027 puts 298.5 percent on American butter above a yearly limit. What speaks against a big reading: up to the limit American butter enters free, the University of Wisconsin's Extension writes that the rates above the limits stop trade and aren't being paid, 298.5 percent is Canada's general rate and not one made for Americans, and the limit stands in the trade agreement that both countries signed.
+
+Folder: [figures/canadas_2027_tariff_on_american_butter_above_a_yearly_limit_298_5_percent/](figures/canadas_2027_tariff_on_american_butter_above_a_yearly_limit_298_5_percent/) · [LIMITS](figures/canadas_2027_tariff_on_american_butter_above_a_yearly_limit_298_5_percent/LIMITS.md)
 
 #### The American left and its Communists: nine cases from 1940 to 2026
 
@@ -2324,7 +2331,7 @@ Folder: [figures/communist_control_act_1954_named_by_congress_in_1993_never_repe
 
 ![The Senate roll call of August 17, 1954: 37 Democrats for prison and 1 against, 3 Republicans for and 38 against, Morse, an independent, for](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/CARD.png)
 
-On August 17, 1954, Senate Democrats voted 37 to 1 to make knowing membership in the Communist Party a crime with up to five years in prison, while Republicans voted 38 to 3 against it, and House Democrats voted 151 to 1 the same day to accept the clause. What speaks against a big reading: the crime of membership was dropped two days later, the Republicans feared for an older law that made Communists register, and McCarthy and Goldwater voted for a narrower bill with the same penalty on August 12 and for the whole bill minutes after this vote.
+On August 17, 1954, Senate Democrats voted 37 to 1 to make knowing membership in the Communist Party a crime with up to five years in prison, while Republicans voted 38 to 3 against it, and House Democrats voted 151 to 1 the same day to accept the clause; on August 19 the House passed the final text 265 to 2, with one Democrat and one Republican against. What speaks against a big reading: the crime of membership was dropped two days later, the Republicans feared for an older law that made Communists register, and McCarthy and Goldwater voted for a narrower bill with the same penalty on August 12 and for the whole bill minutes after this vote.
 
 Folder: [figures/democrats_voted_37_to_1_in_1954_to_jail_communists/](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/) · [LIMITS](figures/democrats_voted_37_to_1_in_1954_to_jail_communists/LIMITS.md)
 

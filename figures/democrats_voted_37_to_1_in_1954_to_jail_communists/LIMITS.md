@@ -11,3 +11,12 @@
 - **The Record prints names, not parties.** The parties come from the Senate Historical Office, congress-legislators and Voteview, which agree on every name. The Senate Historical Office gives Morse three parties over his years (R/I/D); in August 1954 he sat as an independent. Only the House Republicans' "99 to 56" is printed in the Record, in an editorial of the New York Herald Tribune (August 19, page 15111).
 - **A seat is not a person.** Warren and Schumer hold seats that Kennedy and Lehman held. That says nothing about what they think of the votes of 1954. The list of seats is that of December 15, 2026.
 - **No motive is shown.** Newspapers of the week called the vote partisanship (page 15111). The roll call shows who voted how, not why.
+
+## The House vote of August 19, 1954, 265 to 2
+- **"Only one Democrat and one Republican" is the House, that day, on the final text.** In the Senate a Democrat, Estes Kefauver, had voted no on an earlier text on August 17 (page 14729). On the final text he voted yes, and nobody in the Senate voted no (page 15121).
+- **164 members didn't vote,** 69 Democrats and 95 Republicans. The Record names many of them in pairs and doesn't print there how each would have voted (page 15237).
+- **"Outlawing" is the bill's own word:** "An Act to outlaw the Communist Party" (page 15236). What the final text did to a member was disputed the same day; see Butler and Dies above.
+- **The two votes of the House are two questions.** On August 17 Republicans voted 99 to 56 against accepting the Senate's clause. On August 19 they voted 121 to 1 for the text that came out of the conference.
+- **Voteview has 266 yes,** because it puts Thompson of Louisiana among them. The Record prints him under "NOT VOTING" and in a pair with Adair (page 15237). This page follows the Record.
+- **The list has 431 names, that of August 17 has 432.** Shafer isn't on the later one.
+- **That both parties knew what a Communist was is an opinion.** The roll call shows who voted how.

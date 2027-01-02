@@ -14,3 +14,5 @@
 - **States.** A high share can come from high tax rates, expensive homes or both. The table doesn't separate them, and it doesn't show exemptions for older owners.
 - **School money** is national, for 2022-23, and about all property taxes, not those of homes without a mortgage.
 - **Why** a household's costs took more than half of its income is not measured here.
+- **The groups of the bars are not equally wide.** $2,000 to $2,999 spans $1,000, $1,500 to $1,999 spans $500, and $3,000 or more has no upper end. Part of the long bar comes from that.
+- **Bills, not lost homes.** The table counts tax bills. It doesn't say how many owners fell behind, couldn't afford the bill or lost a home. The sentence from Tyler v. Hennepin County says what a state may do, not how often it happens.

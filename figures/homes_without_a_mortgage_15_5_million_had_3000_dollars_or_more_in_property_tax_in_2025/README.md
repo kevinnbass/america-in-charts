@@ -2,6 +2,12 @@
 
 **In 2025, 35,883,325 American homes were lived in by their owners and had no mortgage. 15,502,609 of them, 43.2%, had a property tax bill of $3,000 or more for the year. Separately, housing costs of every kind took more than half of the income in 2,672,340 of these households.**
 
+![Six bars: the 35.9 million American homes that had no mortgage and were lived in by their owners, by property tax bill for 2025. $3,000 or more: 15.5 million. $2,000 to $2,999: 4.9 million. $1,500 to $1,999: 2.8 million. $800 to $1,499: 4.7 million. Less than $800: 5.3 million. No property tax: 2.7 million.](CARD__v2.png)
+
+[This chart in words](ALT__v2.txt) · [the numbers as a table](tables/1_property_tax_by_size_of_the_bill_2025.tsv) · [what this page does not show](LIMITS.md) · [sources](#sources) · [how to check](#how-to-check)
+
+**The same homes by state: the share with a bill of $3,000 or more.**
+
 ![Share of homes without a mortgage that had property tax of $3,000 or more in 2025, every state: 88% in New Jersey and Connecticut, 3% in West Virginia](CARD.png)
 
 | Homes without a mortgage, 2025 | Homes | Share | Table of the Census Bureau |
@@ -102,7 +108,7 @@ The margin of error is in points, at the Census Bureau's 90 percent level. State
 - A bill of $3,000 or more can come with a valuable house. The share says nothing about tax rates.
 - Homes with a mortgage had a bill of $3,000 or more even more often: 57.0%.
 
-More in `LIMITS.md`.
+More in [What these numbers can't carry](LIMITS.md).
 
 ## Sources
 - **Property tax:** Census Bureau, American Community Survey 2025, table B25102, October 29, 2026: https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25102.dat
@@ -114,7 +120,7 @@ More in `LIMITS.md`.
 - **Unpaid property tax:** Supreme Court, Tyler v. Hennepin County, page 4 of the opinion: https://www.supremecourt.gov/opinions/22pdf/22-166_8n59.pdf
 - **School money:** National Center for Education Statistics, table 235.10, March 2026: https://nces.ed.gov/programs/digest/d25/tables/dt25_235.10.asp
 
-Every address, day and checksum: `sources.tsv`.
+All were opened on January 1, 2027. Every address, day and checksum: [sources.tsv](sources.tsv).
 
 ## How to check
-`python3 build/count.py --check` counts again from the official rows in `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand: in the official file of table B25102, line `0100000US`, the column `B25102_E009` is all homes without a mortgage and `B25102_E014` those with $3,000 or more.
+`python3 build/count.py --check` counts again from the official rows in `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the map and the chart of monthly costs, `python3 -IB build/card_v2/draw.py OUT.png` the bars by size of the bill (both need Pillow). By hand: in the official file of table B25102, line `0100000US`, the column `B25102_E009` is all homes without a mortgage and `B25102_E014` those with $3,000 or more.

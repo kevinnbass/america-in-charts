@@ -55,6 +55,7 @@ radiology	radiology2023.pdf	53.7 56.1 57.2
 foot	foot2024.abstract.txt	Among 216 responses, 109 (50.5%)
 cheng	cheng2023.abstract.txt	93% (224/240)
 casal	casal2023.pdf	rate of only 38.9%
+casal	casal2023.pdf	‘not sure’ responses counted as incorrect identification
 levin	levin2024.abstract.txt	300/600 (50%)
 levin	levin2024.abstract.txt	30 reviewers discriminated 20 abstracts
 gyn	gyn2024.abstract.txt	average accuracy of 49.7%
@@ -115,4 +116,6 @@ answers	guo2023.pdf	All 0.90 0.81 0.48
 answers	guo2023.pdf	All 0.93 0.86 0.54
 comments	strategies2026.html	detection accuracy was 43.7%
 comments	strategies2026.html	identified in 45.4% of judgments
+comments	strategies2026.html	4 = Neither AI nor human for certain
+comments	strategies2026.html	All other responses were categorized as “incorrect.”
 joke	toerr2026.abstract.txt	near chance accuracy (51.1%)

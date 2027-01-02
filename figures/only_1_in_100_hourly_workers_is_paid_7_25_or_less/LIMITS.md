@@ -1,5 +1,6 @@
-# Limits
+# What this page does not show
 
+- **A steady fall.** The bars show every fifth year and 2026. They leave out two rises that followed raises of the minimum: to 8.4 of 100 in 1991 and to 6.7 in 1997. The bar of 2010 shows the third, 6.0. The bars begin at the top: 1980 and 1981, two years with a raise, are the highest of the series, which starts in 1979 with 13.4. Every year is on the line chart and in [the table](tables/by_year.tsv).
 - **The federal minimum, not every minimum.** In 30 States and D.C. the law sets a higher one. 5.2 million hourly workers there were at it or below it in 2026, 10.5 of 100. In the 20 States where $7.25 is the law it's 375,000, 1.2 of 100.
 - **A higher federal minimum would reach many more people.** The Congressional Budget Office estimated in December 2023 that $17 by July 2029 could raise pay for up to 18.6 million: 8.9 million directly, and "many of the 9.7 million workers whose wages would otherwise be slightly above that wage rate". The Economic Policy Institute counts 22.2 million for $17 by 2030.
 - **Jobs.** This page takes no side on what a raise does to jobs. The budget office's average estimate for that $17 was about 700,000 fewer. A study of 138 State raises (Cengiz, Dube, Lindner and Zipperer) found the number of low-wage jobs "essentially unchanged". A review of the literature (Neumark and Shirley) counts 79.3% of the estimates as negative.

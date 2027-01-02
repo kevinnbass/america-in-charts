@@ -5,7 +5,7 @@
   python3 build/count.py --papers FOLDER   takes the extracts out of the original files once more and compares them with sources/
                                            (needs pdftotext and the Python package xlrd; file names and addresses: sources.tsv)
   python3 build/count.py --papers FOLDER --write   the same, and writes sources/"""
-import csv, io, os, re, subprocess, sys, zipfile
+import csv, html, io, os, re, subprocess, sys, zipfile
 from decimal import Decimal, ROUND_HALF_UP
 sys.dont_write_bytecode = True
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,7 +31,20 @@ PASSAGES = [('in_default_2019_by_loan', 'fr_2023_idr_nprm.pdf', 1910, '63 percen
  ('finished_or_not_at_every_size_2011_class', 'cea_20160718.pdf', '42-43', 'defaults are far less'),
  ('finished_or_not_at_every_size_continued', 'cea_20160718.pdf', 43, 'common among completers regardless of debt size'),
  ('finished_small_and_large_debt_2011_class', 'cea_20160718.pdf', 43, 'have similar likelihoods of defaulting as those who graduated with larger amounts of debt'),
- ('who_finished_2011_class', 'cea_20160718.pdf', 43, 'fewer than 1 in 6 undergraduate borrowers with only $5,000 of initial debt completed college, compared to nearly 2 in 3 borrowers with over $20,000 in debt')]
+ ('who_finished_2011_class', 'cea_20160718.pdf', 43, 'fewer than 1 in 6 undergraduate borrowers with only $5,000 of initial debt completed college, compared to nearly 2 in 3 borrowers with over $20,000 in debt'),
+ ('why_small_loans_2011_class', 'cea_20160718.pdf', 5, 'Defaults are concentrated among borrowers with small-volume loans, in large part because these borrowers are less likely to have completed their degrees'),
+ ('two_reasons_2011_class', 'cea_20160718.pdf', 42, 'The higher likelihood of default combined with greater numbers of borrowers with small loans means that loans of less than $10,000 accounted for nearly two-thirds of all defaults'),
+ ('debt_when_repayment_began', 'cea_20160718.pdf', 42, 'Loan size is based on balance of loan when entering repayment'),
+ ('federal_loans_only', 'cea_20160718.pdf', 55, 'it is limited to federal student loans')]
+
+def figure_27(folder):
+    """the five shares in parentheses in Figure 27 (printed page 42, page 43 of the file), each matched to the debt size that stands under it"""
+    t = subprocess.run(['pdftotext', '-bbox', '-f', '43', '-l', '43', f'{folder}/cea_20160718.pdf', '-'], capture_output=True, text=True, check=True).stdout
+    w = [(html.unescape(m[4]), (float(m[1]) + float(m[3])) / 2, float(m[2])) for m in re.finditer(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(.*?)</word>', t)]
+    a, b = (next(y for s, x, y in w if s == k) for k in ('27.', '28.')); w = [q for q in w if a < q[2] < b]
+    share = [(x, s.strip('(%)')) for s, x, y in w if re.fullmatch(r'\(\d+%\)', s)]; size = sorted((x, s) for s, x, y in w if re.fullmatch(r'[<>]?\d+K(-\d+K)?', s))
+    r = [min(share, key=lambda q: abs(q[0] - x)) for x, s in size]; assert len(size) == len(share) == len(set(r)) == 5, (size, share)
+    return out([['debt_size_as_printed', 'percent_of_all_defaults']] + [[s, q[1]] for (x, s), q in zip(size, r)])
 
 def from_papers(folder):
     import xlrd
@@ -49,7 +62,7 @@ def from_papers(folder):
     p = [['name', 'original_file', 'printed_page', 'words']]
     for n, f, page, w in PASSAGES:
         assert w in words(folder, f), ('these words are not in the file', n); p.append([n, f, page, w])
-    got['passages.tsv'] = out(p)
+    got['passages.tsv'] = out(p); got['cea_defaults_by_debt_size.tsv'] = figure_27(folder)
     t = words(folder, 'nces_2018410.pdf', True); num = lambda s: re.findall(r'(?<![\d.,])\d+\.\d+', s)
     part = lambda a, b: t[t.index(a):][:t[t.index(a):].index(b)]
     lab = ['Attained bachelor', 'Attained associate', 'Attained undergraduate cert', 'Never attained, enrolled at 4', 'Never attained, enrolled at less', 'Never attained, not enrolled']
@@ -115,10 +128,15 @@ def half(col, share):
 
 def halves(): return up(half('default_2004_class_12_years', 'percent_of_borrowers_2004_class_12_years')), up(half('default_1996_class_20_years', 'percent_of_borrowers_1996_class_20_years'))
 
+SIZES = {'<5K': 'under $5,000', '5K-10K': '$5,000 to $10,000', '10K-20K': '$10,000 to $20,000', '20K-40K': '$20,000 to $40,000', '>40K': 'over $40,000'}
+def by_debt():
+    """the bars of CARD__v2.png: (debt when repayment began, percent of all defaults)"""
+    r = rows('cea_defaults_by_debt_size.tsv'); assert [x['debt_size_as_printed'] for x in r] == list(SIZES); return [(SIZES[x['debt_size_as_printed']], int(x['percent_of_all_defaults'])) for x in r]
+
 def tables(f):
     t = {}; a, c = f['size']; h = halves()
     t['1_in_default_2019_by_sum_borrowed.tsv'] = out([['originally_borrowed', 'percent_of_people_in_default', 'how'], ['$12,000 or less', a, 'printed'], ['more than $12,000', c, 'the rest of 100']])
-    t['2_five_counts.tsv'] = out([['who', 'percent_of_defaulters', 'with_a_loan', 'how'], ['began to repay in fiscal 2011, defaulted within 3 years', 66, 'a debt under $10,000 when repayment began', 'figure 27, 35 and 31; the text says nearly two-thirds'],
+    t['2_five_counts.tsv'] = out([['who', 'percent_of_defaulters', 'with_a_loan', 'how'], ['began to repay in fiscal 2011, defaulted within 3 years', sum(v for k, v in by_debt()[:2]), 'a debt under $10,000 when repayment began', 'figure 27, 35 and 31; the text says nearly two-thirds'],
         ['in default in 2015', 'more than 50', 'under $10,000 owed', 'printed'], ['in default on December 31, 2019', a, '$12,000 or less originally borrowed', 'printed'],
         ['defaulters with undergraduate borrowing, started college in 2003-04, within 12 years', h[0], '$13,848 or less for undergraduate study', 'our arithmetic: the two lower quarters, with the borrower shares of NCES table C-6'],
         ['defaulters with undergraduate borrowing, started college in 1995-96, within 20 years', h[1], '$13,250 or less for undergraduate study', 'our arithmetic: the two lower quarters, with the borrower shares of NCES table C-6']])
@@ -131,6 +149,7 @@ def tables(f):
     t['6_default_by_sum_borrowed.tsv'] = read(f'{S}/nces_default_by_sum_borrowed.tsv')
     t['8_borrowers_by_quarter_of_sum_borrowed.tsv'] = read(f'{S}/nces_borrowers_by_quarter.tsv')
     t['7_scorecard_default_after_3_years.tsv'] = out([['undergraduates_who_began_to_repay_july_2015_to_june_2017', 'people_counted', 'lowest_possible_percent', 'highest_possible_percent', 'people_without_a_printed_rate']] + [[n, v[0], f'{v[1]:.1f}', f'{v[2]:.1f}', v[3]] for n, v in (('finished', f['score']['finished']), ('did not finish', f['score']['not_finished']))])
+    t['9_defaults_by_debt_when_repayment_began.tsv'] = out([['debt_when_repayment_began', 'percent_of_all_defaults_within_3_years']] + [list(x) for x in by_debt()])
     return t
 
 ORDER = [GROUPS[5], GROUPS[2], GROUPS[4], GROUPS[3], GROUPS[1], GROUPS[0]]
@@ -159,6 +178,9 @@ def readme_lines(f):
      f'- The count by sum borrowed is of 2019. The table of 2026 doesn\'t split the {n[1]:g} million by loan size, and the average balance in default is higher: ${mean(n):,.0f} in September 2026 against ${mean(z):,.0f} at the end of 2019.',
      f'- Does borrowing less itself cause default? These figures can\'t tell us. Among 2003-04 starters, {up(lo["default_2004_class_12_years"])}% of the quarter who borrowed least for undergraduate study defaulted within 12 years, against {up(hi["default_2004_class_12_years"])}% of the quarter who borrowed most. For 1995-96 starters, the two rates were {up(lo["default_1996_class_12_years"])}% and {up(hi["default_1996_class_12_years"])}% after 12 years and {up(lo["default_1996_class_20_years"])}% each after 20 years ({lo["default_1996_class_20_years"]}% and {hi["default_1996_class_20_years"]}%).',
      f'- Certificate holders among the 2003-04 starters defaulted about as often as those who were out of school without a degree or certificate: {d[GROUPS[2]][1]}% and {d[GROUPS[5]][1]}%. The wide gap is to people with a bachelor\'s degree, {d[GROUPS[0]][1]}%.']
+    b = by_debt(); cap = lambda s: s[0].upper() + s[1:]
+    l += [f'![{read(ROOT + "/ALT__v2.txt").strip()}](CARD__v2.png)', *(f'| {cap(k)} | {v}% |' for k, v in b),
+     f'The first two, {b[0][1]}% and {b[1][1]}%, make {b[0][1] + b[1][1]}%. The report says "nearly two-thirds of all defaults". The five shares are rounded and add up to {sum(v for k, v in b)}%.']
     assert up(lo['default_1996_class_20_years']) == up(hi['default_1996_class_20_years'])
     for g in ORDER: l.append(f'| {NAMES[g]} | {d[g][1]:.1f}% | {d[g][2]:.2f} | {e[g][1]:.1f}% | {d[g][3]:.0f}% |')
     return top, l
@@ -177,6 +199,7 @@ def check():
     for l in further: ok('README further down has: ' + l[:80], l in lines[first:], '\n     should be: ' + l)
     want = sorted([f['size'][0], f['size'][1], f['level'][1]] + [up(v[1]) for v in f['degree']['2004']['rows'].values()]); got = sorted(map(int, re.findall(r'(\d+)%', read(f'{ROOT}/ALT.txt'))))
     ok('ALT.txt has the percentages of the card, each once, and no other', got == want, f'{got} against {want}')
+    alt = read(f'{ROOT}/ALT__v2.txt'); b = by_debt(); ok('ALT__v2.txt has the five bars of the second card and the 63%, and no other percentage', all(f'{k} {v}%' in alt for k, v in b) and [int(x) for x in re.findall(r'(\d+)%', alt)] == [v for k, v in b] + [f['size'][0]], alt)
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 if __name__ == '__main__':

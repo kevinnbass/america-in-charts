@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Of 100 hourly workers in America, how many are paid the federal minimum wage or less.
-  python3 build/count.py --check          tests the tables, README.md, ALT.txt and the numbers on the card against each other
+  python3 build/count.py --check          tests the tables, README.md, ALT.txt, ALT__v2.txt and the numbers on the cards against each other
   python3 build/count.py --papers FOLDER  counts again from the Census Bureau's monthly files (jan26pub.zip or jan26.zip, or the same cut to .npz by --cut) and reads the report of 2006 (RL33401.txt)
   python3 build/count.py --cut IN.zip OUT.npz  takes the columns needed out of one monthly file
 The last line is count: PASS or count: FAIL. A count needs numpy, --check only the standard library."""
@@ -132,6 +132,11 @@ def check():
     ok('48 years', sorted(Y), list(range(1979, 2027))); ok('50 States and D.C.', len(S), 51)
     for y, v in ((1980, '15.1'), (2005, '2.5'), (2010, '6.0'), (2026, '1.0')):
         ok(f'the card and ALT.txt, {y}', [Y[y]['of_100_hourly_workers'], f'{v} in {y}' in A], [v, True])
+    five = [*range(1980, 2026, 5), 2026]; A2 = read(f'{ROOT}/ALT__v2.txt')
+    ok('ALT__v2.txt, eleven bars', re.findall(r'^(\d{4})[^:\n]*: (\d+\.\d)$', A2, re.M), [(str(y), Y[y]['of_100_hourly_workers']) for y in five])
+    ok('README, the bars in words', all(f"{Y[y]['of_100_hourly_workers']} in {y}" in M.split('](CARD__v2.png)')[0].split('![Bars')[1] for y in five))
+    ok('the rises of 1991, 1997 and 2010', [Y[y]['of_100_hourly_workers'] for y in (1991, 1997, 2010)] + ['8.4 in 1991, 6.7 in 1997 and 6.0 in 2010' in M], ['8.4', '6.7', '6.0', True])
+    ok('30 States have a higher minimum, and D.C.', [len([r for r in S if float(r['minimum_2026']) > 7.25 and r['state'] != 'District of Columbia']), [r['minimum_2026'] for r in S if r['state'] == 'District of Columbia']], [30, ['18.40']])
     ok('no year before is as low as 2026', min(Y.values(), key=lambda r: int(r['thousand_at_or_below']))['year'], '2026')
     for r in Y.values():
         ok(f"README, {r['year']}", f"| {r['year']} | {int(r['thousand_at_or_below']):,} | {r['of_100_hourly_workers']} |" in M)

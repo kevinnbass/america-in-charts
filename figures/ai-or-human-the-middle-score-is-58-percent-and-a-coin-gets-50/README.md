@@ -2,9 +2,17 @@
 
 58% is the middle score (the median) of 62 blind tests published from 2022 to 2026. The two middle scores average 57.59%, rounded to 58%.
 
-In 13 of them readers did worse than a coin. In 12 they got 70% or more. The 17 tests from 2026 have a middle score of 51%.
+In 13 of them the score was under 50%, and in at least two of these an undecided answer counted as wrong. In 12 it was 70% or more. The 17 tests from 2026 have a middle score of 51%.
+
+![Bar chart titled 'AI or human? Middle score: 58%. A coin gets 50%.' How many of 62 blind tests ended at each share of right guesses. 30 to 39% right: 2 tests, 40 to 49% right: 11 tests, 50 to 59% right: 22 tests, 60 to 69% right: 15 tests, 70 to 79% right: 8 tests, 80 to 89% right: 1 test, 90 to 100% right: 3 tests. The middle score lies in the step from 50 to 59%. In 13 tests, in orange, the score was under 50%.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [its bars as a table](tables/5_scores_by_ten_points.tsv) · [all the tests with their shares](tables/1_tests.tsv) · [what this page does not show](LIMITS.md) · [how to check](#how-to-check)
+
+**The same tests one by one, by kind of text.** One dot is one test. Orange means a score under 50%.
 
 ![62 dots, one for each test, by kind of text, next to a line for a coin at 50 percent and a line for the middle score at 58 percent](CARD.png)
+
+[The dots in words](ALT.txt) · [the groups as a table](tables/3_counts.tsv)
 
 | Kind of text | Tests | Middle score | Below 50% | Lowest to highest |
 |---|---:|---:|---:|---:|
@@ -63,7 +71,7 @@ The middle 95% of 20,000 redrawn middle scores ran from 53.2% to 61.6%. Each red
 - Most AI texts were used as the program gave them. People who edit them can make guessing harder.
 - Programs that detect AI are another question. This page counts people.
 
-More: [LIMITS.md](LIMITS.md).
+More: [What this page does not show](LIMITS.md).
 
 ## The 62 tests
 Right: share of right guesses. A blank stands where the source used here doesn't print the number.
@@ -133,16 +141,17 @@ Right: share of right guesses. A blank stands where the source used here doesn't
 | Letters | 2025 | readers of business letters | 36 | 54 | 74.1% | [Wilson and Rose: A Genre, Scoring, and Authorship Analysis of AI-Generated and Human-Written Refusal Emails](https://doi.org/10.1177/23294906251322890) |
 | Letters | 2025 | raters of a physical therapy program | 2 | 100 | 98.0% | [Goodman and others: Human or Machine? A Comparative Analysis of Artificial Intelligence-Generated Writing Detection in Personal Statements](https://doi.org/10.1097/jte.0000000000000396) |
 
-Tests without a dot, with the reason: `tables/4_tests_without_a_dot.tsv`. Ramos reviewed 30 studies of text, images and voices and also finds that guesses "generally clustered around chance": https://arxiv.org/abs/2604.03437. We counted the 62 text tests ourselves.
+Tests without a dot, with the reason: [tables/4_tests_without_a_dot.tsv](tables/4_tests_without_a_dot.tsv). Ramos reviewed 30 studies of text, images and voices and also finds that guesses "generally clustered around chance": https://arxiv.org/abs/2604.03437. We counted the 62 text tests ourselves.
 
-The saved sources with address, day and checksum: `sources.tsv`.
+Every source was opened on December 30, 2026. The saved files with address, day and checksum: [sources.tsv](sources.tsv).
 
 ## How to check
 ```
 python3 build/count.py --check
 python3 build/count.py --papers FOLDER
+python3 -IB build/draw_v2.py OUT.png
 sha256sum -c MANIFEST.sha256
 ```
-The first counts the shares, the groups and the middle score again from the column `what_the_paper_gives` of `tables/1_tests.tsv`. It compares them with `tables/1_tests.tsv`, with `tables/3_counts.tsv`, with `ALT.txt` and with the numbers above the second heading of this page. It also compares the list of the 62 tests on this page with `tables/1_tests.tsv`. The second looks up the passages of `tables/2_passages.tsv` in a folder with the saved papers. It shows that they stand there. `python3 build/draw.py CARD.png` draws the card (needs Pillow).
+The first counts the shares, the groups and the middle score again from the column `what_the_paper_gives` of `tables/1_tests.tsv`. It compares them with `tables/1_tests.tsv`, with `tables/3_counts.tsv`, with `tables/5_scores_by_ten_points.tsv`, with `ALT.txt` and `ALT__v2.txt` and with the numbers above the second heading of this page. It also compares the list of the 62 tests on this page with `tables/1_tests.tsv`. The second looks up the passages of `tables/2_passages.tsv` in a folder with the saved papers. It shows that they stand there. The third draws the first card again and compares it with `CARD__v2.png`, pixel for pixel. `python3 -IB build/draw.py OUT.png` draws the card with the dots. Both need Pillow.
 
 By hand: open five sources from the table and compare the share.

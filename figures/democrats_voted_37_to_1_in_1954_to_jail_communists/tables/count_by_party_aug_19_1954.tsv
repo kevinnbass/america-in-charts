@@ -1,0 +1,14 @@
+party	vote	members
+Democrat	yes	143
+Democrat	no	1
+Democrat	not voting	69
+Republican	yes	121
+Republican	no	1
+Republican	not voting	95
+Independent	yes	1
+Independent	no	0
+Independent	not voting	0
+All	yes	265
+All	no	2
+All	yes or no	267
+All	not voting	164

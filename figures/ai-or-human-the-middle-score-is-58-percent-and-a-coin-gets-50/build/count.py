@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Counts the share of right guesses in every test of tables/1_tests.tsv and the middle score of all.
 
-python3 build/count.py                 prints the counts and writes tables/3_counts.tsv
+python3 build/count.py                 prints the counts and writes tables/3_counts.tsv and tables/5_scores_by_ten_points.tsv
 python3 build/count.py --check         counts again and compares with tables/1_tests.tsv, tables/3_counts.tsv,
-                                       ALT.txt and README.md (what it covers there stands in "How to check"); ends with 1 on any difference
+                                       tables/5_scores_by_ten_points.tsv, ALT.txt, ALT__v2.txt and README.md (what it covers there stands in "How to check"); ends with 1 on any difference
 python3 build/count.py --papers FOLDER looks up each passage of tables/2_passages.tsv in the saved papers (needs pdftotext)
 
 How a share is made from what the paper gives (column what_the_paper_gives):
@@ -18,7 +18,7 @@ import csv, html, os, random, re, statistics, subprocess, sys
 from fractions import Fraction as F
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-T1, T2, T3 = (os.path.join(ROOT, 'tables', n) for n in ('1_tests.tsv', '2_passages.tsv', '3_counts.tsv'))
+T1, T2, T3, T5 = (os.path.join(ROOT, 'tables', n) for n in ('1_tests.tsv', '2_passages.tsv', '3_counts.tsv', '5_scores_by_ten_points.tsv'))
 
 
 def rows(path):
@@ -74,6 +74,18 @@ def counts(tests):
     return out
 
 
+def steps(tests):
+    """How many tests ended in each ten points of the share of right guesses, 30 to 100."""
+    s = [share(t['what_the_paper_gives']) for t in tests]
+    out = [(f'{lo} to {lo + 9 if lo < 90 else 100}%', sum(lo <= a < lo + 10 or lo == 90 and a == 100 for a in s)) for lo in range(30, 100, 10)]
+    assert sum(n for _, n in out) == len(s)
+    return out
+
+
+def steps_table(tests):
+    return 'share_right\ttests\n' + ''.join(f'{a}\t{n}\n' for a, n in steps(tests))
+
+
 def middle(tests):
     return statistics.median(share(t['what_the_paper_gives']) for t in tests)
 
@@ -110,6 +122,14 @@ def alt(tests):
             f'and {p[3]} of the {p[1]} on poems. {a[6]} lie at 70 percent or more.')
 
 
+def alt_v2(tests):
+    """The text of ALT__v2.txt."""
+    a = counts(tests)[0]
+    each = ', '.join(f"{k} right: {n} test{'' if n == 1 else 's'}" for k, n in steps(tests))
+    return (f"Bar chart titled 'AI or human? Middle score: {shown(middle(tests), 0)}%. A coin gets 50%.' How many of {a[1]} blind tests ended at each share "
+            f'of right guesses. {each}. The middle score lies in the step from 50 to 59%. In {a[3]} tests, in orange, the score was under 50%.')
+
+
 def check(tests):
     bad = []
     for t in tests:
@@ -118,6 +138,8 @@ def check(tests):
     want = HEAD + ''.join('\t'.join(map(str, r)) + '\n' for r in counts(tests))
     if open(T3, encoding='utf-8').read() != want:
         bad.append('tables/3_counts.tsv is not what the tests give')
+    if open(T5, encoding='utf-8').read() != steps_table(tests):
+        bad.append('tables/5_scores_by_ten_points.tsv is not what the tests give')
     c = {r[0]: r for r in counts(tests)}
     a, last = c['all tests'], c['2026']
     mid, mid26 = shown(middle(tests), 0), shown(middle([t for t in tests if t['year'] == '2026']), 0)
@@ -125,24 +147,26 @@ def check(tests):
     top = whole.split('\n## ')[0]
     for s in (f'# AI or human? Middle score: {mid}%. A coin gets 50%.', f'{a[1]} blind tests',
               f'The two middle scores average {shown(middle(tests), 2)}%, rounded to {mid}%.',
-              f'In {a[3]} of them readers did worse than a coin', f'In {a[6]} they got 70% or more',
+              f'In {a[3]} of them the score was under 50%', f'In {a[6]} it was 70% or more', f'![{alt_v2(tests)}](CARD__v2.png)',
               f'The {last[1]} tests from 2026 have a middle score of {mid26}%', f'![{a[1]} dots', f'the middle score at {mid} percent',
               *(f'| {k} | {c[k][1]} | {c[k][2]}% | {c[k][3]} | {c[k][7]}% to {c[k][8]}% |' for k in dict.fromkeys(t['kind'] for t in tests)),
               f'| All | {a[1]} | {a[2]}% | {a[3]} | {a[7]}% to {a[8]}% |'):
         if s not in top:
             bad.append('README.md, first part, does not say: ' + s)
-    allowed = {f'{mid}%', f'{shown(middle(tests), 2)}%', '50%', '70%', f'{mid26}%'} | {x + '%' for r in counts(tests)[:7] for x in (r[2], r[7], r[8])}
+    allowed = {f'{mid}%', f'{shown(middle(tests), 2)}%', '50%', '70%', f'{mid26}%'} | {x + '%' for r in counts(tests)[:7] for x in (r[2], r[7], r[8])} | {k.split()[2] for k, _ in steps(tests)}
     for g in sorted(set(re.findall(r'\d[\d,.]*%', top)) - allowed):
         bad.append('README.md, first part, a share that is not counted here: ' + g)
-    ints = {a[1], a[3], a[6], last[1], int(mid), 50, 2022, 2026} | {n for r in counts(tests)[1:7] for n in (r[1], r[3])}
-    for g in sorted(set(re.findall(r'(?<![\d.,])\d+(?![\d.,]*%)(?![.,]?\d)', top)) - {str(n) for n in ints}):
+    ints = {a[1], a[3], a[6], last[1], int(mid), 50, 2022, 2026} | {n for r in counts(tests)[1:7] for n in (r[1], r[3])} | {int(x) for k, n in steps(tests) for x in (k.split()[0], n)}
+    for g in sorted(set(re.findall(r'(?<![\d.,])\d+(?![\d.,]*%)(?![.,]?\d)', re.sub(r'\]\([^)]*\)', ']', top))) - {str(n) for n in ints}):
         bad.append('README.md, first part, a number that is not counted here: ' + g)
     lines = [z for z in whole.split('\n') if re.match(r'\| [^|]+ \| 20\d\d \| ', z)]
     if lines != listed(tests):
         bad.append('README.md, the list of the tests is not tables/1_tests.tsv')
     if open(os.path.join(ROOT, 'ALT.txt'), encoding='utf-8').read().strip() != alt(tests):
         bad.append('ALT.txt is not what the tests give: ' + alt(tests))
-    print('\n'.join('WRONG ' + b for b in bad) or f'OK: {len(tests)} tests, tables 1 and 3, ALT.txt, the first part of README.md and its list of tests agree')
+    if open(os.path.join(ROOT, 'ALT__v2.txt'), encoding='utf-8').read().strip() != alt_v2(tests):
+        bad.append('ALT__v2.txt is not what the tests give: ' + alt_v2(tests))
+    print('\n'.join('WRONG ' + b for b in bad) or f'OK: {len(tests)} tests, tables 1, 3 and 5, ALT.txt, ALT__v2.txt, the first part of README.md and its list of tests agree')
     return 1 if bad else 0
 
 
@@ -175,6 +199,7 @@ def main(a):
         raise SystemExit(__doc__)
     body = HEAD + ''.join('\t'.join(map(str, r)) + '\n' for r in counts(tests))
     open(T3, 'w', encoding='utf-8').write(body)
+    open(T5, 'w', encoding='utf-8').write(steps_table(tests))
     print(body + 'drawn again at random, the middle score lies at ' + spread(tests))
     return 0
 

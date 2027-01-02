@@ -42,6 +42,10 @@ def check():
     ok('fraud and other property are all property suspects', int(f[N]) + int(o[N]), int(g[N])); ok('property declined, as printed; worked out with fraud at 52.3; with fraud at 53.4', [g[DECL], prop(52.3), prop(53.4)], ['52.4', '51.4', '52.4']); ok('100 minus the two other shares', f'{100 - float(f[COURT]) - float(f[MAG]):.1f}', '53.4')
     ok('felony fraud defendants: number, convicted', [tsv('fjs24t06_row_fraud.tsv')[0][c] for c in ('defendants_adjudicated', 'convicted_percent')], ['6255', '91.3'])
     w = {r['reason']: r for r in tsv('fjs16_reasons_all_offenses.tsv')}; ok('reasons in 2016, all offenses', [w[k][c] for k in ('Total declinations', 'Insufficient evidence', 'Matter referred to another jurisdiction') for c in ('suspects', 'percent')], ['25486', '100', '16469', '64.6', '2642', '10.4']); ok('the reasons add up', sum(int(r['suspects']) for k, r in w.items() if k != 'Total declinations'), 25486)
+    short = {'Regulatory public order': 'regulatory'}; bars = ', '.join(f"{short.get(k, k.lower())} {KIND[k][DECL]}{' percent' if k == 'Fraud' else ''}" for k in PARTS)
+    for n in ('ALT__v2.txt', 'README.md'):
+        with open(f'{ROOT}/{n}', encoding='utf-8') as f: ok('the eight bars of CARD__v2.png in words, ' + n, bars in f.read())
+    ok('suspects behind the eight bars', sum(int(KIND[k][N]) for k in PARTS), 105480)
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' in sys.argv: sys.exit(check())

@@ -25,6 +25,15 @@ def money():
     return out
 GROUPS = ['sent, shared or referred to Feeding Our Future, or Feeding Our Future asked to look into it', 'Feeding Our Future contacted or asked for its answer',
           'complainant told to settle it with Feeding Our Future', 'something else, or the timeline names no step']
+MONTHS = 'January February March April May June July August September October November December'.split()
+def months():
+    """the dollars of each month: the height of the auditor's line between the ruled lines for $0 and $35 million, to the nearest $10,000"""
+    H = {r['what']: float(r['height_on_the_page']) for r in tsv('sources/reimbursements_line.tsv')}; low, high = H['$0 million'], H['$35 million']
+    out = [['year', 'month', 'dollars', 'on_the_card']]
+    for i in range(41):
+        y, m = 2018+(7+i)//12, MONTHS[(7+i) % 12]; v = round((H[f'{m} {y}']-low)/(high-low)*3500)*10000
+        out.append([str(y), m, str(v), f'${v/1e6:.0f} million' if y == 2021 else ''])
+    return out
 def groups():
     out = [['what_the_state_did', 'complaints', 'which']]
     for g in GROUPS:
@@ -36,7 +45,7 @@ ORDER = [('June 2018 to December 2021', 'at least 30'), ('April 2020', '30 child
   ('August 2021', 'at least part'), ('August 2021', 'in effect'), ('August 2021', 'four months'), ('December 2021', 'stop contacting'), ('January 20, 2022', 'FBI search'), ('March 2025', 'verdict'),
   ('2017 to February 2024', 'autism complaints'), ('2017 to February 2024', 'autism closed'), ('February 2026', 'autism still paid')]
 def record(): return [['when', 'exact_words', 'paper', 'page']]+[[w, Q[k]['exact_words'], Q[k]['paper'], Q[k]['page']] for w, k in ORDER]
-T = {'1_payments_2019_2022.tsv': money, '2_thirty_complaints_by_what_the_state_did.tsv': groups, '3_all_thirty_complaints.tsv': every, '4_the_record_in_order.tsv': record}
+T = {'1_payments_2019_2022.tsv': money, '2_thirty_complaints_by_what_the_state_did.tsv': groups, '3_all_thirty_complaints.tsv': every, '4_the_record_in_order.tsv': record, '5_payments_by_month_of_the_meals.tsv': months}
 if '--check' not in sys.argv:
     os.makedirs(f'{ROOT}/tables', exist_ok=True)
     for n, f in T.items():
@@ -56,6 +65,17 @@ ok('card 2: the bars', [f"{r['value']}" for r in two['bars']['rows']] == M and [
 R = flat(read('README.md'))
 for r in money()[1:]: ok(f'README: the row of {r[0]}', f'| July {int(r[0])-1} to June {r[0]} | ${r[2]} million | ${r[1]} million | {r[3]}% |' in R)
 for r in groups()[1:-1]: ok('README: '+r[0], f'| {r[0][0].upper()+r[0][1:]} | {r[1]} | {r[2]} |' in R)
+# the card with the months of 2021
+V = {(int(y), MONTHS.index(m)+1): int(v) for y, m, v, _ in months()[1:]}; Y = [r for r in months() if r[0] == '2021']; ALT, LIM = flat(read('ALT__v2.txt')), flat(read('LIMITS.md'))
+def span(a, b): return sum(v for k, v in V.items() if a <= k <= b)
+def near(a, b, room): return abs(a-b) <= room
+H = [float(r['height_on_the_page']) for r in tsv('sources/reimbursements_line.tsv')][:8]; ok('the eight ruled lines stand evenly', all(near(b-a, (H[7]-H[0])/7, .1) for a, b in zip(H, H[1:])))
+ok('the line: April 2021 is nearly $32 million, as printed', 31.5e6 <= V[2021, 4] < 32e6); ok('the line: April 2021 is the peak', max(V, key=V.get) == (2021, 4))
+ok('the line: the last five months of 2018 and of 2019, as printed', near(span((2018, 8), (2018, 12)), 307e3, 2e4) and near(span((2019, 8), (2019, 12)), 1.8e6, 5e4))
+paid = {int(r[0]): float(r[2])*1e6 for r in money()[1:]}; ok('the line: all 41 months against four fiscal years', near(sum(V.values()), sum(paid.values()), 1.5e6) and f'${sum(V.values())/1e6:.1f} million' in LIM and f'${sum(paid.values())/1e6:.1f} million' in LIM)
+half = span((2021, 7), (2021, 12)); before = span((2020, 7), (2021, 6)); ok('July to December 2021 add up to about $70 million', near(half, 70e6, .5e6) and sum(int(r[3].split()[0][1:]) for r in Y[6:]) == 70)
+ok('for earlier meals: about $28 million, both ways', round((paid[2022]-half)/1e6) == round((before-paid[2021])/1e6) == 28 and all(w in LIM for w in ('$28 million', f'${half/1e6:.1f} million', f'about ${before/1e6:.0f} million')))
+ok('ALT__v2: the twelve bars', len(Y) == 12 and all(f'{r[1]} {r[3]}' in ALT for r in Y)); ok('README: the twelve bars', all(f'{r[1]} {r[3]}' in R for r in Y))
 quoted = [q for q in re.findall(r'"([^"]*)"', R.split('## Sources')[0])]
 for q in quoted: ok('README quotes: '+q[:60], q.rstrip('.,') in words)
 ok('README: there are quotations to test', len(quoted) > 8)
@@ -65,6 +85,7 @@ if '--papers' in sys.argv:
         f = os.path.join(D, s['saved_as'])
         with open(f, 'rb') as h: b = h.read()
         ok('checksum '+s['saved_as'], hashlib.sha256(b).hexdigest() == s['sha256'])
+        if s['saved_as'] == 'fof.pdf': ok('the line once more out of the PDF', subprocess.run([sys.executable, '-IB', f'{ROOT}/build/read_line.py', f], capture_output=True).returncode == 0)
         if f.endswith('.pdf'):
             text[s['paper']] = [[flat(x) for x in subprocess.run(['pdftotext', *o, f, '-'], capture_output=True, check=True).stdout.decode('utf-8', 'replace').split('\f')] for o in (['-layout'], [])]
         else: text[s['paper']] = [flat(html.unescape(re.sub(r'<[^>]+>', ' ', b.decode('utf-8', 'replace'))))]

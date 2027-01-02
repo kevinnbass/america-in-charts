@@ -4,7 +4,8 @@
   python3 build/count.py --check           makes the tables again and compares them, tests the study's table against itself, counts the
                                            main numbers a second way, looks for the Philadelphia numbers in the saved sentences, and
                                            compares with the count: README.md (every number above the first table, the first two tables,
-                                           the line with the two sums, the chance number) and every number in ALT.txt. That is all.
+                                           the line with the two sums, the chance number) and every number in ALT.txt and
+                                           ALT__v2.txt. That is all.
   python3 build/count.py --papers FOLDER   compares the lines in sources/ with the saved papers (needs pdftotext; falk2014.pdf,
                                            ncj99854.pdf and ncj96012.pdf in FOLDER)
 Reads only this folder."""
@@ -46,6 +47,10 @@ def by_chance(q, total):
     for k in range(11, -1, -1): n = min(left, p[k]); got += n * k; left -= n
     return got
 
+def groups(st):
+    """the four bars of CARD__v2.png: (convictions a person, people, their convictions)"""
+    return [('0', EVERYBODY - st[0][2], 0), ('1', st[0][1], st[0][3] - st[1][3]), ('2', st[1][1], st[1][3] - st[2][3]), ('3 or more', st[2][2], st[2][3])]
+
 def tables():
     st = study(); all_ = st[0][3]; pc = lambda a, b=all_: f'{100 * a / b:.2f}'; t = {}
     t['1_people_and_convictions.tsv'] = [['convictions_a_person', 'people', 'people_with_that_many_or_more', 'percent_of_everybody', 'convictions_of_those_people', 'percent_of_all_convictions']] + [
@@ -62,6 +67,8 @@ def tables():
     t['5_the_one_percent.tsv'] = [['of_the_people_with_three_or_more', 'people', 'percent']] + [[k, sum(v), pc(sum(v), a)] for k, v in r1.items()]
     t['6_philadelphia_1958.tsv'] = [['what', 'number', 'percent']] + [['boys in the study', 13160, ''], ['boys with five or more offenses on file by 17', 982, pc(982, 13160)],
         ['their share of all recorded offenses', 9240, 61], ['their share of the homicides', '', 61], ['their share of the rapes', '', 75], ['their share of the robberies', '', 73], ['their share of the aggravated assaults', '', 65]]
+    t['7_four_groups.tsv'] = [['violent_convictions_a_person', 'people', 'percent_of_the_people', 'convictions', 'percent_of_the_convictions']] + [
+        [k, n, f'{100 * n / EVERYBODY:.4f}', c, f'{100 * c / all_:.4f}'] for k, n, c in groups(st) + [('all', EVERYBODY, all_)]]
     return {k: '\n'.join('\t'.join(map(str, r)) for r in v) + '\n' for k, v in t.items()}
 
 def check():
@@ -85,9 +92,11 @@ def check():
     ok('table 1: groups as in table 2', r1['all'], (st[2][2] - st[10][2], st[10][2]))
     p = lambda a, b=all_: f'{round(100 * a / b)}%'
     chance = p(by_chance(EVERYBODY / 100, all_)); f = lambda n: f'{n:,}'
-    R = read(f'{ROOT}/README.md'); A = read(f'{ROOT}/ALT.txt'); head = R.split('| Violent convictions a person')[0]
+    R = read(f'{ROOT}/README.md'); A = read(f'{ROOT}/ALT.txt'); A2 = read(f'{ROOT}/ALT__v2.txt').strip(); alt2 = A2.replace('"', "'")
+    ok('README: the card with bars has the words of ALT__v2.txt', f'![{alt2}](CARD__v2.png)' in R)
+    head = re.sub(r'\]\([^)]*\)', ']', R.split('| Violent convictions a person')[0].replace(alt2, ''))      # without the addresses of the links
     numbers = lambda t: re.findall(r'\d[\d,.]*\d%?|\d%?', t); T3, V, C, N = p(st[2][2], EVERYBODY), p(st[2][3]), p(after(3, st)), p(EVERYBODY - st[0][2], EVERYBODY); M = f'{EVERYBODY / 1e6:.1f}'
-    ok('README, every number above the first table, in order', numbers(head), [T3, V, '1958', '1980', '15', M, '1973', '2004', f(st[2][2]), T3, f(st[2][3]), f(all_), V, '2004', N, C, p(st[0][2]), T3, V, p(st[0][2], EVERYBODY), N])
+    ok('README, every number above the first table, in order', numbers(head), [T3, V, '1958', '1980', '15', M, '1973', '2004', f(st[2][2]), T3, f(st[2][3]), f(all_), V, '2004', N, C, p(st[0][2]), '568', T3, V, p(st[0][2], EVERYBODY), N])
     two = next((l for l in R.split('\n') if l.startswith('**The two sums:**')), '')
     ok('README, the line with the two sums, in order', numbers(two), [C, f(st[3][3]), '3', f(st[3][2]), f(after(3, st)), f(all_), p(st[2][4]), f(st[2][4]), f(all_), f(st[3][2])])
     def row(name, want):
@@ -99,6 +108,9 @@ def check():
     ok('README: chance', f'{chance} of the convictions' in R)
     sent = read(f'{S}/philadelphia_1958_sentences.txt'); ok('Philadelphia: numbers are in the sentences', all(x in sent for x in ('982', '7.5 percent', '9,240', '61 percent of all', '61 percent of homicides', '75 percent of rapes', '73 percent of robberies', '65 percent of aggravated', '13,160')))
     ok('ALT, every number in order', numbers(A), [T3, V, '1958', '1980', '15', M, T3, V, f'{100 * st[0][2] / EVERYBODY:.1f}%', N, C, '1973', '2004', '2014', '2', C])
+    G = groups(st); one = lambda a, b: f'{100 * a / b:.1f}%' if a else '0%'
+    ok('the four groups make all people and all convictions', (sum(g[1] for g in G), sum(g[2] for g in G)), (EVERYBODY, all_))
+    ok('ALT__v2, every number in order', numbers(A2), [T3, V, N, '1973', '2004', M, '1958', '1980', '15'] + [x for k in (3, 2, 1, 0) for x in (one(G[k][1], EVERYBODY), one(G[k][2], all_))] + [C, '2014', '2'])
     print('CHECK OK' if not bad else f'{bad} BAD'); return bad
 
 def papers(folder):

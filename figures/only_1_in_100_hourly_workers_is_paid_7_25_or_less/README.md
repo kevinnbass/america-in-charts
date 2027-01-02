@@ -2,9 +2,17 @@
 
 From January to November 2026, 784,000 of 80.9 million hourly workers in America were paid the federal minimum of $7.25 an hour or less. That's 1.0 of every 100. In 1980 it was 15.1.
 
+![Bars, every fifth year: of 100 hourly workers, how many were paid the federal minimum wage of the time or less. 15.1 in 1980, 9.9 in 1985, 5.1 in 1990, 5.3 in 1995, 3.7 in 2000, 2.5 in 2005, 6.0 in 2010 after the raise to $7.25, 3.3 in 2015, 1.5 in 2020, 1.0 in 2025, 1.0 in 2026](CARD__v2.png)
+
+[The table behind this chart](tables/by_year.tsv) · [The chart in words](ALT__v2.txt) · [What this page does not show](LIMITS.md)
+
+The share went up again with the raises of 1990 and 1991, 1996 and 1997, and 2007 to 2009: 8.4 in 1991, 6.7 in 1997 and 6.0 in 2010. Of these three only 2010 is among the bars. All three are on the line below.
+
+**Every year from 1979 to 2026:**
+
 ![One line, 1979 to 2026: of 100 hourly workers, how many were paid the federal minimum or less. 15 in 1980, 2.5 in 2005, 6 in 2010, 1 in 2026](CARD.png)
 
-This is about the federal minimum. State minimums are another matter: 5.2 million hourly workers were at or below a State minimum higher than $7.25 in 2026. More under [What speaks against a big reading](#what-speaks-against-a-big-reading) and in [LIMITS.md](LIMITS.md).
+This is about the federal minimum. State minimums are another matter: 5.2 million hourly workers were at or below a State minimum higher than $7.25 in 2026. More under [What speaks against a big reading](#what-speaks-against-a-big-reading) and in [What this page does not show](LIMITS.md).
 
 ## The forecast of 2006
 
@@ -161,12 +169,17 @@ As a table: [tables/what_speaks_against_it.tsv](tables/what_speaks_against_it.ts
 
 ## Check it
 
-`python3 build/count.py --check` tests tables and page. `python3 build/count.py --papers FOLDER` counts all years from 1998 again from the Census Bureau's monthly files and reads the report's sentences. `python3 build/draw_card.py CARD.png` draws the card.
+`python3 build/count.py --check` tests tables, page and the words of both charts. `python3 build/count.py --papers FOLDER` counts all years from 1998 again from the Census Bureau's monthly files and reads the report's sentences. `python3 -IB build/draw_v2.py OUT.png` draws the bars again and compares them with `CARD__v2.png`, pixel for pixel. `python3 build/draw_card.py OUT.png` draws the line, `CARD.png`. Both need Pillow.
+
+By hand: open the report, page 15, Table 4, and read the row 1980: 7,773 thousand, 15.1. For 2026 divide 784 thousand by 80,898 thousand: 0.97 of 100.
 
 ## Sources
 
+The bars come from the first two. All were opened on December 31, 2026, except the record layout (January 1, 2027) and the last one, a fact sheet dated April 7, 2025.
+
 - Congressional Research Service, "The Fair Labor Standards Act: Minimum Wage in the 109th Congress", RL33401, October 30, 2006, pages 15 and 16: https://www.everycrsreport.com/files/20061030_RL33401_be452fd08381ca9b1656d0b36329742d08d87185.pdf
 - Census Bureau, Current Population Survey, basic monthly files: https://www2.census.gov/programs-surveys/cps/datasets/
+- The survey's question on hourly pay, "excluding overtime pay, tips or commission", item PTERNH1C of the record layout for 2026: https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/2026_Basic_CPS_Public_Use_Record_Layout_plus_IO_Code_list.txt
 - Labor Department, Occupational Employment and Wage Statistics, May 2024, all occupations, by State: https://www.bls.gov/oes/special-requests/oesm24all.zip
 - Fair Minimum Wage Act of 2007, Public Law 110-28, section 8102: https://www.govinfo.gov/content/pkg/PLAW-110publ28/html/PLAW-110publ28.htm
 - The law today, 29 U.S.C. 206: https://www.law.cornell.edu/uscode/text/29/206
@@ -182,4 +195,4 @@ As a table: [tables/what_speaks_against_it.tsv](tables/what_speaks_against_it.ts
 - Executive Order 14236 of March 14, 2025: https://www.govinfo.gov/content/pkg/DCPD-202500358/html/DCPD-202500358.htm
 - Economic Policy Institute, fact sheet of April 7, 2025: https://files.epi.org/uploads/adoc-2025-03-26T130049.846.pdf
 
-All with their sums: [sources.tsv](sources.tsv).
+Addresses with days and checksums: [sources.tsv](sources.tsv).

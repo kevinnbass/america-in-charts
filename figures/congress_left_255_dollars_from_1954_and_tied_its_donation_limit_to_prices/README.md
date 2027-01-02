@@ -2,7 +2,25 @@
 
 **Social Security's one-time payment after a death has been $255 at most since 1954. In 2025 prices that number was worth about $3,051 when it was written, so 8% of its value is left. The most that one person may give a candidate for Congress went from $2,000 in 2003 to $3,500 for the elections of 2026, and kept 100%, because Congress tied it to prices.**
 
+**On this page too: [the $25,000 tax line on Social Security, and how prices ate two thirds of it](#the-social-security-tax-line-stayed-at-25000-while-prices-tripled).**
+
 ![Six dollar numbers in federal law and how much of their value is left since the first year shown, in 2025 prices: donation limit 100%, tax-free home profit 50%, job discrimination award 42%, Social Security tax line 32%, stock losses 20%, the widow's payment 8%](CARD.png)
+
+## The Social Security tax line stayed at $25,000 while prices tripled
+![Nine bars under the title Congress let inflation eat two thirds of the Social Security tax line. What the $25,000 income line for a single person was worth, in 2025 dollars: 1984 $77,454, 1990 $61,572, 1995 $52,805, 2000 $46,733, 2005 $41,206, 2010 $36,898, 2015 $33,956, 2020 $31,095, 2025 $25,000. The line in the law is $25,000 in every one of these years. Above it, part of the Social Security check can be taxed.](CARD__v2.png)
+
+**Before 1984 Social Security benefits were exempt from the federal income tax. Then Congress drew a line: $25,000 of income for a single person. Prices have tripled since, and the line is still $25,000.** In 2025 dollars it was worth $77,454 in 1984, so 68% of its worth is gone.
+
+- **What counts as income here:** other income, tax-free interest and half of the Social Security.
+- **Above the line, part of the check can be taxed.** From $25,000 to $34,000 at most half of it counts as taxable income, above $34,000 at most 85%.
+- **Congress reopened this part of the law in 1993.** It added the second line, $34,000, and kept the first one at $25,000.
+- **Neither line follows prices.** The Congressional Research Service wrote in 2020 that the thresholds "are not indexed for inflation or wage growth".
+
+All 42 years, 1984 to 2025: [the table](tables/3_social_security_tax_line_in_2025_dollars.tsv). [The card in words](ALT__v2.txt). [What this page does not show](LIMITS.md).
+
+Sources, all opened January 1, 2027: [26 U.S.C. 86 with its amendments](https://www.law.cornell.edu/uscode/text/26/86), Cornell; [yearly consumer price index](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-), Federal Reserve Bank of Minneapolis; [report RL32552 of June 12, 2020](https://www.everycrsreport.com/reports/RL32552.html), Congressional Research Service.
+
+Check it by hand: $25,000 x 321.9 / 103.9 = $77,454. The index stood at 103.9 in 1984 and at 321.9 in 2025. Draw the card again: `python3 -IB build/card_v2/draw.py OUT.png`.
 
 ## The numbers
 | What | First year | Dollars then | Dollars now | Then, in 2025 prices | Value left | Law |
@@ -89,4 +107,4 @@ Who has more than $10,000 in accounts abroad must report it. That line is a rule
 Every address, day and checksum: `sources.tsv`. The passages of the laws and rulings, word for word: `sources/passages.tsv`. The price index: `sources/price_index.tsv`. The tax returns with the place of every cell: `sources/tax_returns.tsv`.
 
 ## How to check
-`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws the cards (needs Pillow). By hand: $255 x 321.9 / 26.9 = $3,051.
+`python3 build/count.py --check` counts again from `sources/` and stops on any changed number. `python3 build/count.py` writes the tables. Both need Python alone. `python3 build/draw.py` draws CARD.png and CARD_2.png, `python3 -IB build/card_v2/draw.py OUT.png` draws CARD__v2.png (both need Pillow). By hand: $255 x 321.9 / 26.9 = $3,051.

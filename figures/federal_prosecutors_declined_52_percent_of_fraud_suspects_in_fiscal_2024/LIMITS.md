@@ -13,3 +13,6 @@
 - **Reasons** are for all offenses in fiscal 2016. They can't be carried over to fraud or to 2024.
 - **The conviction rate** of 91.3 percent is for felony defendants sorted by their most serious offense when the case ended. It can't be set against the suspects' table.
 - **No cause and no blame.** The tables name no administration and no motive.
+- **The length of a bar isn't the size of a group.** CARD__v2.png shows shares. Behind the 52.3 percent for fraud are 14,041 suspects, behind the 50.9 percent for regulatory offenses 2,870, and behind the 1.5 percent for immigration 32,218.
+- **What the card leaves out.** The eight bars hold 105,480 of the 105,518 suspects; 38 records have no kind of crime. The totals for property (52.4), public order (41.5) and all offenses (25.4) aren't bars, because they are made of the others.
+- **Fraud against drugs.** 52.3 and 23.4 percent are shares of two different groups of matters. The difference doesn't show that prosecutors care less about fraud, or that the evidence was equally good in both.
