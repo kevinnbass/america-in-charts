@@ -1,0 +1,201 @@
+report	entry	amount_no	store	dollars	counted	why
+2023-10-03	1	1	Circle K|Cabarrus|8501	845	yes	counted
+2023-10-03	2	1	Dollar General|Catawba|1125	1365	yes	counted
+2023-10-03	3	1	Walmart|Columbus|200	1530	yes	counted
+2023-10-03	4	1	Dollar General|New Hanover|1136	3480	yes	counted
+2023-10-03	5	1	Circle K|Surry|1309	2005	yes	counted
+2023-10-03	6	1	7-11|Union|304	4035	yes	counted
+2023-10-03	7	1	Walgreens|Vance|201	495	yes	counted
+2023-10-03	8	1	Dollar General|Warren|211	4245	yes	counted
+2024-01-04	1	1	Food Matters Market|Burke|210	555	yes	counted
+2024-01-04	2	1	Circle K|Cabarrus|8501	845	no	the same fine stands in another report and is counted there
+2024-01-04	3	1	Family Dollar|Forsyth|550	5000	no	inside the running total that is counted
+2024-01-04	3	2	Family Dollar|Forsyth|550	5000	no	inside the running total that is counted
+2024-01-04	3	3	Family Dollar|Forsyth|550	5000	no	inside the running total that is counted
+2024-01-04	4	1	Family Dollar|Forsyth|1425	12795	no	inside the running total that is counted
+2024-01-04	4	2	Family Dollar|Forsyth|1425	12795	no	inside the running total that is counted
+2024-01-04	4	3	Family Dollar|Forsyth|1425	4550	no	inside the running total that is counted
+2024-01-04	5	1	Family Dollar|Forsyth|2017	3110	yes	counted
+2024-01-04	6	1	Dollar General|Franklin|7794	4320	yes	counted
+2024-01-04	7	1	Dollar General|Guilford|600	1635	yes	counted
+2024-01-04	8	1	Family Dollar|Hertford|1216	15000	yes	counted
+2024-01-04	8	2	Family Dollar|Hertford|1216	15000	no	same sum named again in the same entry
+2024-01-04	8	3	Family Dollar|Hertford|1216	5000	owed	owed beside the paid sum, not counted
+2024-01-04	9	1	Family Dollar|Hertford|1678	5585	no	inside the running total that is counted
+2024-01-04	9	2	Family Dollar|Hertford|1678	5585	no	inside the running total that is counted
+2024-01-04	9	3	Family Dollar|Hertford|1678	3190	no	inside the running total that is counted
+2024-01-04	10	1	Family Dollar|Hertford|849	5000	yes	counted
+2024-01-04	11	1	Dollar General|Lee|2461	3330	yes	counted
+2024-01-04	12	1	Family Dollar|Mecklenburg|8500	7995	yes	counted
+2024-01-04	12	2	Family Dollar|Mecklenburg|8500	7995	no	same sum named again in the same entry
+2024-01-04	12	3	Family Dollar|Mecklenburg|8500	10485	owed	owed beside the paid sum, not counted
+2024-01-04	13	1	Family Dollar|Mecklenburg|4130	3045	yes	counted
+2024-01-04	13	2	Family Dollar|Mecklenburg|4130	3045	no	same sum named again in the same entry
+2024-01-04	13	3	Family Dollar|Mecklenburg|4130	3695	owed	owed beside the paid sum, not counted
+2024-01-04	14	1	Target|Mecklenburg|8120	14755	yes	counted
+2024-01-04	15	1	Advance Auto Parts|Montgomery|713	405	yes	counted
+2024-01-04	16	1	Family Dollar|Perquimans|206	15000	yes	counted
+2024-01-04	17	1	Family Dollar|Stanly|103	14790	yes	counted
+2024-01-04	17	2	Family Dollar|Stanly|103	14790	no	same sum named again in the same entry
+2024-01-04	17	3	Family Dollar|Stanly|103	5000	owed	owed beside the paid sum, not counted
+2024-01-04	18	1	Family Dollar|Union|7907	4680	no	inside the running total that is counted
+2024-01-04	18	2	Family Dollar|Union|7907	4680	no	inside the running total that is counted
+2024-01-04	18	3	Family Dollar|Union|7907	6905	no	inside the running total that is counted
+2024-07-03	1	1	Family Dollar|Alamance|2206	8370	yes	counted
+2024-07-03	2	1	Family Dollar|Forsyth|1425	37345	yes	counted
+2024-07-03	3	1	Family Dollar|Forsyth|550	52215	yes	counted
+2024-07-03	4	1	Walgreens|Forsyth|2912	2295	yes	counted
+2024-07-03	5	1	Family Dollar|Hertford|1678	13650	yes	counted
+2024-07-03	6	1	Family Dollar|Mecklenburg|4005	12610	yes	counted
+2024-07-03	6	2	Family Dollar|Mecklenburg|4005	5000	owed	owed beside the paid sum, not counted
+2024-07-03	7	1	Dollar General|Moore|4500	915	yes	counted
+2024-07-03	8	1	Target|Wake|3001	1350	yes	counted
+2024-07-03	9	1	Family Dollar|Union|7907	23575	no	inside the running total that is counted
+2024-07-03	9	2	Family Dollar|Union|7907	5000	no	inside the running total that is counted
+2024-11-12	1	1	Family Dollar|Forsyth|1425	10000	yes	counted
+2024-11-12	2	1	Circle K|Forsyth|1400	1140	yes	counted
+2024-11-12	3	1	Family Dollar|Mecklenburg|4455	4340	yes	counted
+2024-11-12	4	1	Advance Auto Parts|Moore|1800	495	yes	counted
+2024-11-12	4	2	Advance Auto Parts|Moore|1800	495	no	same sum named again in the same entry
+2025-01-09	1	1	Advance Auto Parts|Wake|7201	1005	yes	counted
+2025-01-09	2	1	Advance Auto Parts|Scotland|1216	420	yes	counted
+2025-01-09	3	1	Circle K|Forsyth|1400	1895	yes	counted
+2025-01-09	4	1	Dollar General|Lee|2650	1305	yes	counted
+2025-01-09	5	1	Dollar General|Hyde|34230	1710	yes	counted
+2025-01-09	6	1	Family Dollar|Forsyth|1425	5000	no	the same fine stands in another report and is counted there
+2025-01-09	7	1	Family Dollar|Union|7907	15000	no	inside the running total that is counted
+2025-01-09	7	2	Family Dollar|Union|7907	5000	no	inside the running total that is counted
+2025-01-09	8	1	Family Dollar|Mecklenburg|4005	8070	yes	counted
+2025-01-09	8	2	Family Dollar|Mecklenburg|4005	4070	no	part of a sum counted in the same entry
+2025-01-09	8	3	Family Dollar|Mecklenburg|4005	4000	no	part of a sum counted in the same entry
+2025-01-09	9	1	Family Dollar|Alamance|2206	6965	yes	counted
+2025-01-09	9	2	Family Dollar|Alamance|2206	3360	no	part of a sum counted in the same entry
+2025-01-09	9	3	Family Dollar|Alamance|2206	3605	no	part of a sum counted in the same entry
+2025-01-09	10	1	Family Dollar|Mecklenburg|4455	4575	no	the sum of the $1,895 and the $2,680 that follow; the $2,680 is counted
+2025-01-09	10	2	Family Dollar|Mecklenburg|4455	1895	no	may be inside another counted sum, not counted
+2025-01-09	10	3	Family Dollar|Mecklenburg|4455	2680	yes	counted
+2025-01-09	11	1	Family Dollar|Camden|115	2430	yes	counted
+2025-01-09	12	1	Family Dollar|Columbus|1138	6320	yes	counted
+2025-01-09	12	2	Family Dollar|Columbus|1138	2385	no	part of a sum counted in the same entry
+2025-01-09	12	3	Family Dollar|Columbus|1138	3935	no	part of a sum counted in the same entry
+2025-01-09	13	1	Family Dollar|Gaston|2559	3665	yes	counted
+2025-01-09	14	1	Speedway|Surry|912	1905	yes	counted
+2025-05-01	1	1	Speedway|Davidson|19	405	yes	counted
+2025-05-01	1	2	Speedway|Davidson|19	405	no	same sum named again in the same entry
+2025-05-01	2	1	Staples|Watauga|1275	1005	yes	counted
+2025-05-01	2	2	Staples|Watauga|1275	1005	no	same sum named again in the same entry
+2025-07-10	1	1	Circle K|Forsyth|1400	1810	yes	counted
+2025-07-10	1	2	Circle K|Forsyth|1400	3000	no	"""over $3,000"", no exact sum, its fines are counted from the reports of 2024"
+2025-07-10	2	1	Circle K|Mecklenburg|4923	1005	yes	counted
+2025-07-10	3	1	Dollar General|Transylvania|6751	1215	yes	counted
+2025-07-10	3	2	Dollar General|Transylvania|6751	2345	yes	counted
+2025-07-10	3	3	Dollar General|Transylvania|6751	3715	yes	counted
+2025-07-10	4	1	Dollar General|Brunswick|1745	3945	yes	counted
+2025-07-10	5	1	Family Dollar|Union|7907	15000	no	inside the running total that is counted
+2025-07-10	5	2	Family Dollar|Union|7907	53775	yes	counted
+2025-07-10	5	3	Family Dollar|Union|7907	5000	no	inside the running total that is counted
+2025-07-10	5	4	Family Dollar|Union|7907	5000	no	inside the running total that is counted
+2025-07-10	5	5	Family Dollar|Union|7907	5000	no	inside the running total that is counted
+2025-07-10	6	1	Family Dollar|Alamance|2206	3700	yes	counted
+2025-07-10	7	1	Family Dollar|Mecklenburg|4455	4920	yes	counted
+2025-07-10	8	1	Family Dollar|Gaston|2559	1535	no	may be inside another counted sum, not counted
+2025-07-10	9	1	Family Dollar|Forsyth|1019	1305	yes	counted
+2025-07-10	10	1	Family Dollar|Mecklenburg|2100	2790	yes	counted
+2025-07-10	11	1	Tractor Supply|Montgomery|527	585	yes	counted
+2025-11-03	1	1	Circle K|Mecklenburg|4923	3420	yes	counted
+2025-11-03	1	2	Circle K|Mecklenburg|4923	1445	no	part of a sum counted in the same entry
+2025-11-03	1	3	Circle K|Mecklenburg|4923	1975	no	part of a sum counted in the same entry
+2025-11-03	2	1	Family Dollar|Mecklenburg|2100	1670	yes	counted
+2025-11-03	3	1	Circle K|Lincoln|1627	1725	yes	counted
+2025-11-03	4	1	Dollar General|Montgomery|250	1155	yes	counted
+2025-11-03	5	1	Rural King|Burke|1227	2445	yes	counted
+2025-11-03	6	1	Target|Wake|4841	735	yes	counted
+2025-11-03	7	1	Target|New Hanover|4711	1140	yes	counted
+2026-02-11	1	1	Dollar General|Brunswick|1745	9300	yes	counted
+2026-02-11	1	2	Dollar General|Brunswick|1745	2600	no	part of a sum counted in the same entry
+2026-02-11	1	3	Dollar General|Brunswick|1745	3175	no	part of a sum counted in the same entry
+2026-02-11	1	4	Dollar General|Brunswick|1745	3525	no	part of a sum counted in the same entry
+2026-02-11	2	1	Rural King|Catawba|508	5000	yes	counted
+2026-02-11	3	1	Family Dollar|Gates|1001	4500	yes	counted
+2026-02-11	4	1	Family Dollar|Hertford|1216	8525	yes	counted
+2026-02-11	4	2	Family Dollar|Hertford|1216	4170	no	part of a sum counted in the same entry
+2026-02-11	4	3	Family Dollar|Hertford|1216	4355	no	part of a sum counted in the same entry
+2026-02-11	5	1	Circle K|Lincoln|1627	1025	yes	counted
+2026-02-11	6	1	Circle K|Mecklenburg|4923	1975	no	the same fine stands in another report and is counted there
+2026-02-11	7	1	Family Dollar|Mecklenburg|4500	1860	yes	counted
+2026-02-11	8	1	Dollar General|Richmond|3654	885	yes	counted
+2026-02-11	9	1	Dollar General|Transylvania|6751	3715	no	the same fine stands in another report and is counted there
+2026-02-11	9	2	Dollar General|Transylvania|6751	4055	yes	counted
+2026-02-11	10	1	Staples|Watauga|1275	4670	yes	counted
+2026-02-11	10	2	Staples|Watauga|1275	3645	no	part of a sum counted in the same entry
+2026-02-11	10	3	Staples|Watauga|1275	1025	no	part of a sum counted in the same entry
+2026-04-15	1	1	Dollar General|Beaufort|1810	915	yes	counted
+2026-04-15	2	1	Dollar General|Brunswick|1745	13245	no	inside the running total that is counted
+2026-04-15	2	2	Dollar General|Brunswick|1745	2900	yes	counted
+2026-04-15	3	1	Dollar General|Chowan|1503	3125	yes	counted
+2026-04-15	4	1	Dollar General|Chowan|413	5000	yes	counted
+2026-04-15	5	1	Family Dollar|Hertford|1216	3595	yes	counted
+2026-04-15	6	1	Family Dollar|Mecklenburg|4500	5235	yes	counted
+2026-04-15	6	2	Family Dollar|Mecklenburg|4500	2090	no	part of a sum counted in the same entry
+2026-04-15	6	3	Family Dollar|Mecklenburg|4500	3145	no	part of a sum counted in the same entry
+2026-04-15	7	1	Dollar General|Montgomery|176	1020	yes	counted
+2026-04-15	8	1	Family Dollar|Richmond|1002	3525	no	the same fine stands in another report and is counted there
+2026-04-15	9	1	Circle K|Union|1071	780	no	the same fine stands in another report and is counted there
+2026-04-15	10	1	Family Dollar|Vance|112	2820	yes	counted
+2026-04-15	11	1	Staples|Watauga|1275	1025	no	the same fine stands in another report and is counted there
+2026-07-15	1	1	Dollar General|Beaufort|1810	1490	yes	counted
+2026-07-15	2	1	Dollar General|Camden|917	6800	yes	counted
+2026-07-15	2	2	Dollar General|Camden|917	4470	no	part of a sum counted in the same entry
+2026-07-15	2	3	Dollar General|Camden|917	2330	no	part of a sum counted in the same entry
+2026-07-15	3	1	Dollar General|Chowan|1503	5000	yes	counted
+2026-07-15	4	1	Family Dollar|Craven|1405	1620	yes	counted
+2026-07-15	5	1	Family Dollar|Cumberland|6021	1890	yes	counted
+2026-07-15	6	1	Dollar General|Dare|26038	1515	yes	counted
+2026-07-15	7	1	Dollar General|Jones|1008	1155	yes	counted
+2026-07-15	8	1	Advance Auto Parts|Moore|1800	435	yes	counted
+2026-07-15	9	1	Dollar General|Onslow|550	3500	yes	counted
+2026-07-15	9	2	Dollar General|Onslow|550	1650	no	part of a sum counted in the same entry
+2026-07-15	9	3	Dollar General|Onslow|550	1850	no	part of a sum counted in the same entry
+2026-07-15	10	1	Family Dollar|Onslow|1419	1650	yes	counted
+2026-07-15	11	1	Family Dollar|Onslow|1122	1740	yes	counted
+2026-07-15	12	1	Dollar General|Perquimans|1035	1590	yes	counted
+2026-07-15	13	1	Family Dollar|Richmond|1002	5645	yes	counted
+2026-07-15	13	2	Family Dollar|Richmond|1002	3525	no	part of a sum counted in the same entry
+2026-07-15	13	3	Family Dollar|Richmond|1002	2120	no	part of a sum counted in the same entry
+2026-07-15	14	1	Carlie C's|Scotland|1688	1635	yes	counted
+2026-07-15	15	1	Dollar General|Scotland|24020	5330	yes	counted
+2026-07-15	15	2	Dollar General|Scotland|24020	3600	no	part of a sum counted in the same entry
+2026-07-15	15	3	Dollar General|Scotland|24020	1730	no	part of a sum counted in the same entry
+2026-07-15	16	1	Circle K|Union|1071	2525	yes	counted
+2026-07-15	16	2	Circle K|Union|1071	780	no	part of a sum counted in the same entry
+2026-07-15	16	3	Circle K|Union|1071	1745	no	part of a sum counted in the same entry
+2026-10-19	1	1	Dollar General|Beaufort|2448	2565	yes	counted
+2026-10-19	2	1	Dollar General|Buncombe|110	5345	yes	counted
+2026-10-19	2	2	Dollar General|Buncombe|110	2190	no	part of a sum counted in the same entry
+2026-10-19	2	3	Dollar General|Buncombe|110	3155	no	part of a sum counted in the same entry
+2026-10-19	3	1	Dollar General|Carteret|2410	3380	yes	counted
+2026-10-19	3	2	Dollar General|Carteret|2410	1530	no	part of a sum counted in the same entry
+2026-10-19	3	3	Dollar General|Carteret|2410	1850	no	part of a sum counted in the same entry
+2026-10-19	4	1	Dollar General|Craven|209	3195	yes	counted
+2026-10-19	4	2	Dollar General|Craven|209	2255	yes	counted
+2026-10-19	5	1	Family Dollar|Craven|1405	1655	yes	counted
+2026-10-19	5	2	Family Dollar|Craven|1405	5000	yes	counted
+2026-10-19	6	1	Publix|Craven|2004	1215	yes	counted
+2026-10-19	7	1	Family Dollar|Duplin|301	1125	yes	counted
+2026-10-19	8	1	Dollar General|Hertford|114	1845	yes	counted
+2026-10-19	8	2	Dollar General|Hertford|114	1845	no	same sum named again in the same entry
+2026-10-19	9	1	Family Dollar|Mecklenburg|8500	3615	yes	counted
+2026-10-19	10	1	Dollar General|Onslow|550	1850	no	the same fine stands in another report and is counted there
+2026-10-19	11	1	Dollar General|Pamlico|13860	1875	yes	counted
+2026-10-19	12	1	Dollar General|Pamlico|1403	2885	yes	counted
+2026-10-19	12	2	Dollar General|Pamlico|1403	1065	no	part of a sum counted in the same entry
+2026-10-19	12	3	Dollar General|Pamlico|1403	1820	no	part of a sum counted in the same entry
+2026-10-19	13	1	Family Dollar|Richmond|2229	3690	yes	counted
+2026-10-19	14	1	Auto Zone|Scotland|1203	390	yes	counted
+2026-10-19	15	1	Dollar General|Scotland|24020	1730	no	the same fine stands in another report and is counted there
+2026-10-19	15	2	Dollar General|Scotland|24020	3600	no	the same fine stands in another report and is counted there
+2026-10-19	15	3	Dollar General|Scotland|24020	1730	no	the same fine stands in another report and is counted there
+2026-10-19	16	1	Dollar General|Transylvania|6751	2550	yes	counted
+2026-10-19	17	1	Circle K|Union|1071	1705	yes	counted
+2026-10-19	18	1	Walmart|Wake|10050	3330	yes	counted
+2026-10-19	19	1	Walmart|Wake|3151	1170	yes	counted

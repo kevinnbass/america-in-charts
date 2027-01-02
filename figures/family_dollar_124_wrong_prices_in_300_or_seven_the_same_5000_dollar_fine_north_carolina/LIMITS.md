@@ -1,0 +1,26 @@
+# Limits
+
+- **Two inspections, not a sample.** New Bern (41.33 percent) is the worst rate in the twelve reports. Indian Trail (2.33 percent) is the lowest rate with a fine of $5,000. They were picked to show the range of one and the same fine.
+- **"Wrong prices"** means what the state calls overcharges: the register asked for more than the shelf price. Undercharges are reported to the state, too, but don't count against a store and are not in these numbers.
+- **The size of the overcharge** is not in the reports. They give how many items rang up too high, not by how many cents.
+- **The same fine, not the same case.** Indian Trail had failed about every other month since March 2023, New Bern at three earlier inspections in 2026. The law tells the commissioner to consider the harm. The reports don't say how each amount was set.
+- **"Willfully".** The law speaks of a person who "willfully violates" it. This page draws no conclusion from that word. The state speaks of errors.
+- **"For a violation".** The $5,000 is the limit for each violation. In the reports the fines go with single failed inspections.
+- **1991.** The $5,000 stands in the act of 1991 and in the law as it reads in 2026. The sentence on where the money goes was added later.
+- **Twelve reports.** The first quarter of 2024 is missing from this set, so the counts and the sums are at least that high. Reports before October 2023 are not in it either.
+- **Entries.** An entry is one store in one report. A store can come back in later reports, and a few entries only report that an older fine was paid. 88 of 129 is a share of the entries, not of the stores.
+- **The same store.** Stores are told apart by chain, county and street number. Two pairs that differ by one digit in the reports are taken as one store each: the Family Dollar in Indian Trail (7907 and 7909) and the Circle K in Concord (8501 and 8502).
+- **Fines.** Where a report gives a running total, only the total counts. Where a fine may already be inside another sum, it is left out. Sums named as still owed stand in a column of their own. Some entries say "was fined", others "paid"; both are counted as fines named.
+- **Left out of the $5,000 table:** the Family Dollar in Murfreesboro, whose entry names a fine of $5,000 but doesn't tie it clearly to one rate.
+- **Winston-Salem, July and September 2024:** the report names $10,000 for the two inspections together, and the next report names $5,000 for the one in September.
+- **The table of the highest rates** uses only inspections of 200 items or more with a printed count. Two entries give ranges instead: up to 25.67 percent in Winston-Salem and up to 19.33 percent in Charlotte. First inspections of 50 items or fewer reached 40 percent in Warrenton.
+- **A slip in a report.** The entry for New Bern calls the lot of July 2026 a "330-item lot", with 10 overcharges and 3.33 percent, which fits 300 items. The September lot is given as 300 items.
+- **No comparison of chains.** The reports give neither the number of inspections nor the number of stores of each chain. Dollar General had 1,150 stores in the state on February 27, 2026. A chain with many stores will have many entries.
+- **The lawsuit.** Its numbers are the plaintiffs' claims. States test in different ways, and the periods differ, so the rows can't be ranked. Tennessee, at 5 percent in 2025, is far lower than the others. Some rates count all pricing errors, overcharges and undercharges together: in Utah 63.9 percent of the errors were overcharges, in Columbus nearly three in four.
+- **30 states.** Attorneys general act for most of them. California is there through the counsel of Los Angeles County, Utah through its Division of Consumer Protection.
+- **Who shops there.** The 60 percent and the chief executive's words are the lawsuit's account of Dollar General. They say nothing about Family Dollar's customers.
+- **The black bars** are in the public copy of the lawsuit. This page makes no guess at what they cover.
+- **Family Dollar's order** settles claims without an admission. The 15 percent discount and the gift card are store credit, not cash.
+- **The gift card.** The order gives the fund of $40 million and the period of the purchases. The $5, the last day and the limits for each household are from a local news site that cites the FTC's alert and the administrator's answers. Claims can end early if the money runs out.
+- **Judgments in the post:** "the price on the shelf is a suggestion", "can't trust the price on the shelf" and "an insult".
+- **Quotations** are word for word; curly quotation marks are printed straight. The yellow on the second card is added.

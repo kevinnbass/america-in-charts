@@ -1170,6 +1170,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### At one Family Dollar 124 of 300 prices were wrong, at another seven. Each was fined $5,000 (North Carolina, 2025 and 2026)
+
+![300 marks for each of two stores: 124 in color for New Bern, seven in color for Indian Trail, and under each the same fine, $5,000](figures/family_dollar_124_wrong_prices_in_300_or_seven_the_same_5000_dollar_fine_north_carolina/CARD.png)
+
+In September 2026 state inspectors in North Carolina scanned 300 items at a Family Dollar and 124 rang up too high, in May 2025 another Family Dollar had seven of 300, and each was fined $5,000, the most the law has allowed for a violation since 1991; in twelve of the state's reports since October 2023, 88 of 129 entries are Family Dollar or Dollar General, with fines of at least $469,000. What speaks against a big reading: the store with seven had failed about every other month for two years, 124 is the worst case of all, smaller fines exist, and the reports name only fined stores, so they show no failure rate for a chain.
+
+Folder: [figures/family_dollar_124_wrong_prices_in_300_or_seven_the_same_5000_dollar_fine_north_carolina/](figures/family_dollar_124_wrong_prices_in_300_or_seven_the_same_5000_dollar_fine_north_carolina/) · [LIMITS](figures/family_dollar_124_wrong_prices_in_300_or_seven_the_same_5000_dollar_fine_north_carolina/LIMITS.md)
+
 #### In Nebraska a bar may not be called Barber Shop. The law allows three months in jail
 
 ![A red barber chair in a small brick room, beside it: 3 months in jail, at most, for using the name without a barber's license. Below, the sentence of the law, with the words barber or barber shop marked](figures/nebraska_a_bar_may_not_be_called_barber_shop_law_allows_3_months_in_jail/CARD.png)
