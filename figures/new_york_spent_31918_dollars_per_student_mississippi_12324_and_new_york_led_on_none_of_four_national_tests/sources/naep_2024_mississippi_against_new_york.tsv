@@ -1,0 +1,37 @@
+test	group	mississippi	new_york	mississippi_is
+fourth grade math	All students	239.175986882916	234.164922603209	HIGHER
+fourth grade math	Male	241.161638845984	236.024070759864	HIGHER
+fourth grade math	Female	237.254239557336	232.300020783763	HIGHER
+fourth grade math	White	250.504666868501	241.977908043373	HIGHER
+fourth grade math	Black	228.181850776664	216.616256924284	HIGHER
+fourth grade math	Hispanic	234.734882796542	221.778538562341	HIGHER
+fourth grade math	Asian/Pacific Islander	not shown	253.710499329948	not shown
+fourth grade math	American Indian/Alaska Native	not shown	not shown	not shown
+fourth grade math	Two or more races	244.322892041483	248.614516561691	EQUAL
+fourth grade reading	All students	218.501197673508	214.630140897987	EQUAL
+fourth grade reading	Male	214.540066948738	212.367615579799	EQUAL
+fourth grade reading	Female	222.316135060425	216.926043504104	HIGHER
+fourth grade reading	White	230.845964746194	222.597024475436	HIGHER
+fourth grade reading	Black	205.926850752967	200.238404003282	EQUAL
+fourth grade reading	Hispanic	214.845070465298	203.473959713983	HIGHER
+fourth grade reading	Asian/Pacific Islander	not shown	231.437899699503	not shown
+fourth grade reading	American Indian/Alaska Native	not shown	not shown	not shown
+fourth grade reading	Two or more races	224.166386879902	222.434134209615	EQUAL
+eighth grade math	All students	269.060485008035	270.851723995752	EQUAL
+eighth grade math	Male	267.923394364032	275.344182382175	LOWER
+eighth grade math	Female	270.234803999218	266.085798139247	EQUAL
+eighth grade math	White	283.509369238495	282.895687337598	EQUAL
+eighth grade math	Black	254.590135398617	257.102784173062	EQUAL
+eighth grade math	Hispanic	261.410649724222	252.963733324176	EQUAL
+eighth grade math	Asian/Pacific Islander	not shown	302.657815489841	not shown
+eighth grade math	American Indian/Alaska Native	not shown	not shown	not shown
+eighth grade math	Two or more races	275.370485405537	270.06236866817	EQUAL
+eighth grade reading	All students	253.466620687592	256.867847392969	EQUAL
+eighth grade reading	Male	248.533300571822	253.009890754769	EQUAL
+eighth grade reading	Female	258.637253429227	260.918010717081	EQUAL
+eighth grade reading	White	263.830545712001	264.750465366279	EQUAL
+eighth grade reading	Black	242.942790908928	248.444897323678	EQUAL
+eighth grade reading	Hispanic	246.070663709665	243.197822335485	EQUAL
+eighth grade reading	Asian/Pacific Islander	not shown	278.971360629413	not shown
+eighth grade reading	American Indian/Alaska Native	not shown	not shown	not shown
+eighth grade reading	Two or more races	261.819685685381	not shown	not shown

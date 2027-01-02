@@ -39,7 +39,7 @@ The printed reason helps the aides: they don't have to write it themselves. The 
 
 | Day | What | Paper |
 |---|---|---|
-| 2002 | A state law raises the accident pension to two thirds of the last pay "for certain members" | the fund's page on legislation |
+| 2002 | A state law raises the accident pension to two thirds of the final average pay "for certain members" | the fund's page on legislation |
 | June 18, 2026 | Letter of the fund to one of the aides: "We sincerely apologize for our error" | The City Reporter, August 6, 2026 |
 | July 2026 | The cut comes with the July check. Aides who ask can have it put off, at first until the check of January 2027 | the retirees' group's page |
 | November 17, 2026 | The teachers' union files its notice of claim | Chalkbeat and The City Reporter, November 19, 2026 |
@@ -72,7 +72,7 @@ The whole scene belongs to it. By the article of December 2, 2026, the trustees 
 ## What the other side says
 
 - **The fund:** "We are required by law to correct calculation errors including the amount of future retirement benefit payments for these retirees". It says the pensions were "calculated incorrectly due to statutory misinterpretation", and that it takes back three years at most, however long somebody was overpaid.
-- **The law does give an aide less.** Section 605 of the Retirement and Social Security Law gives two thirds of the last pay to a teacher who isn't covered by the workers' compensation law. An aide can get workers' compensation and is owed one third. A lawyer to whom many of the aides turned says that the law is clear on this, and calls what the fund does "very cruel".
+- **The law does give an aide less.** Section 605 of the Retirement and Social Security Law gives two thirds of the final average pay to a teacher who isn't covered by the workers' compensation law. An aide can get workers' compensation and is owed one third. A lawyer to whom many of the aides turned says that the law is clear on this, and calls what the fund does "very cruel".
 - **Workers' compensation:** one aide says that she got it for the first year only. Another gets none.
 
 ## What speaks against a big reading

@@ -1174,7 +1174,7 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ![Two bars from zero, $22,882 a year before the cut and $12,251 after it, above two pieces of the fund's appeal form: question 1 with the printed answer TRS CALCULATION ERROR, and the sentence The correction of your retirement allowance cannot be appealed](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/CARD.png)
 
-New York City's teachers' pension fund made a mistake for about 20 years, and the correction takes the average pension of 183 retired school aides who were hurt at work from $22,882 a year, by the teachers' union's count, to $12,251; its own appeal form of 2026 has the reason printed in, "TRS CALCULATION ERROR", and says that the correction "cannot be appealed". What speaks against a big reading: state law does give an aide one third of the last pay where a teacher gets two thirds, because aides can get workers' compensation, the cut is put off until February 28, 2027 for aides who asked, and the union's suit is open.
+New York City's teachers' pension fund made a mistake for about 20 years, and the correction takes the average pension of 183 retired school aides who were hurt at work from $22,882 a year, by the teachers' union's count, to $12,251; its own appeal form of 2026 has the reason printed in, "TRS CALCULATION ERROR", and says that the correction "cannot be appealed". What speaks against a big reading: state law does give an aide one third of the final average pay where a teacher gets two thirds, because aides can get workers' compensation, the cut is put off until February 28, 2027 for aides who asked, and the union's suit is open.
 
 Folder: [figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/) · [LIMITS](figures/injured_school_aides_pension_cut_22882_to_12251_after_20_years_of_fund_error/LIMITS.md)
 
@@ -2244,6 +2244,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### New York spent $31,918 per student, Mississippi $12,324. New York led on none of four national tests
+
+![Spending per student: New York $31,918, Mississippi $12,324. Four national tests of 2024, Mississippi against New York: higher in fourth grade math, equal in the other three](figures/new_york_spent_31918_dollars_per_student_mississippi_12324_and_new_york_led_on_none_of_four_national_tests/CARD.png)
+
+In fiscal year 2024 New York spent $31,918 on each public school student, the most of any state, and Mississippi $12,324, and on the four national tests of 2024 New York wasn't ahead in one: Mississippi was higher in fourth grade math (239 to 234) and the other three were equal by the government's own test. What speaks against a big reading: Mississippi is ahead in one test of four only, far more of its fourth graders are above the usual age (55.8 percent against 11.4), prices differ between the states, and two states show no cause.
+
+Folder: [figures/new_york_spent_31918_dollars_per_student_mississippi_12324_and_new_york_led_on_none_of_four_national_tests/](figures/new_york_spent_31918_dollars_per_student_mississippi_12324_and_new_york_led_on_none_of_four_national_tests/) · [LIMITS](figures/new_york_spent_31918_dollars_per_student_mississippi_12324_and_new_york_led_on_none_of_four_national_tests/LIMITS.md)
 
 #### New York City's schools have no record for one in six therapy sessions in a sample of 180 children, 2022 to 2025
 

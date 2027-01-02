@@ -1,0 +1,41 @@
+test	state	earlier_year	score_then	score_2024	2024_is
+fourth grade math	Mississippi	2022	233.6	239.2	HIGHER
+fourth grade math	Mississippi	2019	240.7	239.2	EQUAL
+fourth grade math	Mississippi	2013	231.1	239.2	HIGHER
+fourth grade math	Mississippi	2007	227.6	239.2	HIGHER
+fourth grade math	Mississippi	2003	222.9	239.2	HIGHER
+fourth grade math	New York	2022	227.1	234.2	HIGHER
+fourth grade math	New York	2019	236.7	234.2	EQUAL
+fourth grade math	New York	2013	240.3	234.2	LOWER
+fourth grade math	New York	2007	242.5	234.2	LOWER
+fourth grade math	New York	2003	235.9	234.2	EQUAL
+fourth grade reading	Mississippi	2022	217.2	218.5	EQUAL
+fourth grade reading	Mississippi	2019	219.3	218.5	EQUAL
+fourth grade reading	Mississippi	2013	208.5	218.5	HIGHER
+fourth grade reading	Mississippi	2007	207.8	218.5	HIGHER
+fourth grade reading	Mississippi	2003	205.5	218.5	HIGHER
+fourth grade reading	New York	2022	213.6	214.6	EQUAL
+fourth grade reading	New York	2019	219.6	214.6	LOWER
+fourth grade reading	New York	2013	223.8	214.6	LOWER
+fourth grade reading	New York	2007	223.8	214.6	LOWER
+fourth grade reading	New York	2003	222.2	214.6	LOWER
+eighth grade math	Mississippi	2022	265.6	269.1	EQUAL
+eighth grade math	Mississippi	2019	273.7	269.1	LOWER
+eighth grade math	Mississippi	2013	271.2	269.1	EQUAL
+eighth grade math	Mississippi	2007	264.9	269.1	HIGHER
+eighth grade math	Mississippi	2003	260.9	269.1	HIGHER
+eighth grade math	New York	2022	274.3	270.9	EQUAL
+eighth grade math	New York	2019	280.4	270.9	LOWER
+eighth grade math	New York	2013	281.8	270.9	LOWER
+eighth grade math	New York	2007	280.1	270.9	LOWER
+eighth grade math	New York	2003	279.7	270.9	LOWER
+eighth grade reading	Mississippi	2022	252.9	253.5	EQUAL
+eighth grade reading	Mississippi	2019	256.4	253.5	EQUAL
+eighth grade reading	Mississippi	2013	253.1	253.5	EQUAL
+eighth grade reading	Mississippi	2007	250.1	253.5	HIGHER
+eighth grade reading	Mississippi	2003	255.0	253.5	EQUAL
+eighth grade reading	New York	2022	261.7	256.9	EQUAL
+eighth grade reading	New York	2019	261.8	256.9	EQUAL
+eighth grade reading	New York	2013	266.3	256.9	LOWER
+eighth grade reading	New York	2007	263.5	256.9	LOWER
+eighth grade reading	New York	2003	265.3	256.9	LOWER

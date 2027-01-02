@@ -1,0 +1,37 @@
+test	group	mississippi	new_york	mississippi_is
+fourth grade math	All students	239.2	234.2	HIGHER
+fourth grade math	Male	241.2	236.0	HIGHER
+fourth grade math	Female	237.3	232.3	HIGHER
+fourth grade math	White	250.5	242.0	HIGHER
+fourth grade math	Black	228.2	216.6	HIGHER
+fourth grade math	Hispanic	234.7	221.8	HIGHER
+fourth grade math	Asian/Pacific Islander	not shown	253.7	not shown
+fourth grade math	American Indian/Alaska Native	not shown	not shown	not shown
+fourth grade math	Two or more races	244.3	248.6	EQUAL
+fourth grade reading	All students	218.5	214.6	EQUAL
+fourth grade reading	Male	214.5	212.4	EQUAL
+fourth grade reading	Female	222.3	216.9	HIGHER
+fourth grade reading	White	230.8	222.6	HIGHER
+fourth grade reading	Black	205.9	200.2	EQUAL
+fourth grade reading	Hispanic	214.8	203.5	HIGHER
+fourth grade reading	Asian/Pacific Islander	not shown	231.4	not shown
+fourth grade reading	American Indian/Alaska Native	not shown	not shown	not shown
+fourth grade reading	Two or more races	224.2	222.4	EQUAL
+eighth grade math	All students	269.1	270.9	EQUAL
+eighth grade math	Male	267.9	275.3	LOWER
+eighth grade math	Female	270.2	266.1	EQUAL
+eighth grade math	White	283.5	282.9	EQUAL
+eighth grade math	Black	254.6	257.1	EQUAL
+eighth grade math	Hispanic	261.4	253.0	EQUAL
+eighth grade math	Asian/Pacific Islander	not shown	302.7	not shown
+eighth grade math	American Indian/Alaska Native	not shown	not shown	not shown
+eighth grade math	Two or more races	275.4	270.1	EQUAL
+eighth grade reading	All students	253.5	256.9	EQUAL
+eighth grade reading	Male	248.5	253.0	EQUAL
+eighth grade reading	Female	258.6	260.9	EQUAL
+eighth grade reading	White	263.8	264.8	EQUAL
+eighth grade reading	Black	242.9	248.4	EQUAL
+eighth grade reading	Hispanic	246.1	243.2	EQUAL
+eighth grade reading	Asian/Pacific Islander	not shown	279.0	not shown
+eighth grade reading	American Indian/Alaska Native	not shown	not shown	not shown
+eighth grade reading	Two or more races	261.8	not shown	not shown

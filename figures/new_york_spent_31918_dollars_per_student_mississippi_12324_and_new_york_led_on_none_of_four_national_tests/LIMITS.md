@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **No cause.** The tables hold money and scores. They don't say why Mississippi climbed or why New York didn't.
+- **"Ahead" holds for fourth grade math only.** In fourth grade reading, eighth grade math and eighth grade reading the gap is too small to tell from chance. In the two eighth grade tests New York's printed average is the higher one, by 1.8 and 3.4 points.
+- **Samples.** The national tests are given to samples of students in public schools, so each score has a margin of error. The office tests the gaps with unrounded scores, and the verdicts here are its own.
+- **Day-to-day spending only.** The Census Bureau's "current spending" leaves out construction, debt and payments to other school systems. It isn't adjusted for prices.
+- **The students in the sum.** The money is that of fiscal year 2024. The Census Bureau divides it by the students counted in fall 2022, one year earlier, and the scores are of early 2024.
+- **Charter schools.** The spending leaves out charter schools whose charters are held by organizations outside government, with their students. The national tests cover students in public schools.
+- **A state average.** $31,918 is an average over all public school students of New York State, from prekindergarten to twelfth grade, city and country together. Within the state it differs: $35,796 in New York City.
+- **Thirteen years is arithmetic.** It is one year's gap times 13, at 2024's spending. Spending was lower in earlier years.
+- **Age.** Mississippi has many more fourth graders above the usual age, and it holds back third graders who can't read. That may explain a part of its lead. It was nearly as high in 2003, and eighth graders aren't compared by age here.
+- **Who is poor.** Each state makes its own list of economically disadvantaged students, and for 4.6 percent of New York's fourth graders the information is missing.
+- **The levels.** The office says that its levels (Basic, Proficient, Advanced) are used on a trial basis and should be read with caution.
+- **Prices.** The price levels for 2024 are those of the release of February 19, 2026. The office revised them on December 10, 2026. The new release names the three highest and three lowest states of 2025: California 111.3 at the top, and 86.1, 87.2 and 87.4 at the bottom, without Mississippi. The gap between California and Mississippi is at most 27 percent in that year, too.
+- **Small revisions.** The scores of 2003 (223 and 236) stand the same in the office's own state reports of 2003.
+- **The next results** of these four tests come out on February 25, 2027. Nothing here speaks for them.
+- **CARD_2 cuts both axes** so that 50 states can be read: scores from 222 to 248 and spending from $6,000.
