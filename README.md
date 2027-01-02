@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### America went from 19 million more people than bedrooms to 36 million more bedrooms than people
+
+![People living in homes and the bedrooms in those homes, 1980 to 2025: 221 and 202 million in 1980, 274 and 274 million in 2000, 333 and 370 million in 2025](figures/america_1980_19_million_more_people_than_bedrooms_2025_36_million_more_bedrooms/CARD.png)
+
+In 1980, 221 million people in America lived in homes with 202 million bedrooms; in 2000 the two numbers were almost the same, and in 2025 it was 333 million people and 370 million bedrooms, 36 million more bedrooms than people. What speaks against a big reading: couples share a room, the 1980 census asked for rooms used mainly for sleeping while the survey now counts rooms that would be listed as bedrooms, the number of big families in big homes didn't fall (985,000 to 1.0 million), and the tables don't say why.
+
+Folder: [figures/america_1980_19_million_more_people_than_bedrooms_2025_36_million_more_bedrooms/](figures/america_1980_19_million_more_people_than_bedrooms_2025_36_million_more_bedrooms/) · [LIMITS](figures/america_1980_19_million_more_people_than_bedrooms_2025_36_million_more_bedrooms/LIMITS.md)
+
 #### The top job on big campaign gifts in 1980 was housewife
 
 ![Of every 100 big gifts with an occupation or employer filled in: housewife 11 in 1980 and 2 in 2024, retired 6 and 16, lawyer 5 and 7](figures/the_top_job_on_big_campaign_gifts_in_1980_was_housewife_14463_gifts/CARD.png)
