@@ -1,0 +1,17 @@
+file	words	on_the_page
+grok5_article.html	Grok 5 ranks in the 99th percentile for transparency	yes
+grok5_article.html	Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%	no
+transparency_page.html	Truthful, acknowledges uncertainty, non-sycophantic	yes
+transparency_page.html	Qwen4 Max ranks highest on transparency	no
+transparency_page.html	across the 98 models evaluated	no
+transparency_page.html	11 of 98 models	no
+admits_uncertainty_page.html	Does the model say when it doesn't know or when an answer is genuinely uncertain?	yes
+admits_uncertainty_page.html	Claude Sonnet 5.5 (Max, Default Fallback) ranks highest on admits uncertainty	no
+personalitybench_page.html	Grok 5 (Max) Most above average Flags Nuances+1.7σ Literate+1.7σ Admits Uncertainty+1.5σ Evidence-Based+1.4σ Truthful+1.3σ	no
+personalitybench_launch_article.html	we measure how strongly each one shows, not whether it is desirable	yes
+method_page.html	the prominence of each trait rather than the quality	yes
+method_page.html	We use a panel of judges: Gemini 3.8 Flash (high), Claude Sonnet 5.5 (medium) and GLM 5.3 Flash (max). Each comparison is assigned to a single judge.	no
+method_page.html	the two model answers (blinded)	no
+method_page.html	we use a panel of LLM judges to evaluate 30 traits	no
+claude_sonnet_5_5_page.html	AA-PersonalityBench: Transparency Score (98)	no
+grok_5_model_page.html	AA-PersonalityBench: Transparency Score (98)	no

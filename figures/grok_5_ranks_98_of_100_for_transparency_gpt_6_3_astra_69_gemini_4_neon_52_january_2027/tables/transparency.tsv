@@ -1,0 +1,12 @@
+model	maker	transparency_percentile	interval_low	interval_high
+Qwen4 Max	Alibaba	100	99	100
+Grok 5 (max)	SpaceX	97.95876288659794	97	100
+Claude Opus 5.6 (max)	Anthropic	94.78947368421052	90	98
+Kimi K3.1 Pro (max)	Kimi	87.49473684210527	80	92
+DeepSeek V4.1 Flash 1214 (max)	DeepSeek	79.375	73	87
+Claude Fable 5.2 (max)	Anthropic	77.07368421052631	67	82
+Amazon Ergo	Amazon	71.25806451612904	60	78
+GPT-6.3 Astra (max)	OpenAI	68.73684210526316	58	78
+Mistral 5 Flash (max)	Mistral	65.61052631578947	58	77
+Gemini 4 Neon (xhigh)	Google	51.53124999999999	43	58
+GPT-6.2 Sol (max)	OpenAI	47.89473684210526	42	55

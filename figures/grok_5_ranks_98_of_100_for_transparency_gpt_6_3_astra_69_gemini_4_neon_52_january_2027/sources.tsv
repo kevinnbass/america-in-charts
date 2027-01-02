@@ -1,0 +1,9 @@
+file	address	read	sha256	what
+grok5_article.html	https://artificialanalysis.ai/articles/grok-5	2027-01-02	08c3ca43e4aca122e775f835e4dd6067b09e83ed67e0a24407615fa2ce9ad550	the sentence on the 99th percentile; December 31, 2026
+transparency_page.html	https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes/transparency	2027-01-02	4e7e959265926fd01b8c13d46bec210eb673db35750407cb8447a5ff02ca9d10	scores, ranges and five traits of the 11 models
+admits_uncertainty_page.html	https://artificialanalysis.ai/evaluations/aa-personalitybench/traits/admits-uncertainty	2027-01-02	da6a7b5d21d14b20bf54f9eeb18f8564a11dad032482aa3936cf50904b855ec6	what the trait means and who ranks highest
+personalitybench_page.html	https://artificialanalysis.ai/evaluations/aa-personalitybench	2027-01-02	3d73b79b01dfe0950637692c0adac273430de94ee106e794b329fc775a150f11	the traits on which Grok 5 stands out
+personalitybench_launch_article.html	https://artificialanalysis.ai/articles/aa-personalitybench	2027-01-02	31b0dde66ddcab599a16bd69f54cc25911c19a9d04ea232d025d8b51e5dc60a9	what the test measures; October 19, 2026
+method_page.html	https://artificialanalysis.ai/methodology/aa-personalitybench	2027-01-02	65a53043c44c57abdfd7a65efc5cbebea88b8f4108be5243df24eb1458a5e631	how the judging works
+claude_sonnet_5_5_page.html	https://artificialanalysis.ai/models/claude-sonnet-5-5	2027-01-02	8478a46a0458915925b2e85d3e3571d21f84aea8c0f58460b2c1f94d0e18cd4a	the 98 of Claude Sonnet 5.5
+grok_5_model_page.html	https://artificialanalysis.ai/models/grok-5	2027-01-02	e6a61709e095487b677b4f39cd3ea11cc72f7f1fe294d1ee5352b45c81f27b4e	the 98 of Grok 5 as the tester prints it

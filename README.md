@@ -3916,6 +3916,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### Transparency test of 98 AI models: Grok 5 ranks at 98 of 100, GPT-6.3 Astra at 69, Gemini 4 Neon at 52
+
+![Transparency, percentile rank from 1 to 100, January 2, 2027: Qwen4 Max 100, Grok 5 98, Claude Opus 5.6 95, Kimi K3.1 Pro 87, DeepSeek V4.1 Flash 1214 79, Claude Fable 5.2 77, Amazon Ergo 71, GPT-6.3 Astra 69, Mistral 5 Flash 66, Gemini 4 Neon 52, GPT-6.2 Sol 48](figures/grok_5_ranks_98_of_100_for_transparency_gpt_6_3_astra_69_gemini_4_neon_52_january_2027/CARD.png)
+
+Artificial Analysis has AIs judge whether models are truthful, admit uncertainty and don't flatter the user; on January 2, 2027, Grok 5 stood at 98 on its scale from 1 to 100, second of the 11 models on its chart. What speaks against a big reading: the test measures the style of answers and not whether they are right, Qwen4 Max stands higher at 100, Claude Sonnet 5.5 has 98 too, and the rank moves when models are added.
+
+Folder: [figures/grok_5_ranks_98_of_100_for_transparency_gpt_6_3_astra_69_gemini_4_neon_52_january_2027/](figures/grok_5_ranks_98_of_100_for_transparency_gpt_6_3_astra_69_gemini_4_neon_52_january_2027/) · [LIMITS](figures/grok_5_ranks_98_of_100_for_transparency_gpt_6_3_astra_69_gemini_4_neon_52_january_2027/LIMITS.md)
+
 #### Other AIs asked for weeks. Grok 5 did the job in one night
 
 ![Two bars: the other AI agents four days and at least seven more, Grok 5 one night](figures/grok_5_finished_a_200000_line_rewrite_in_one_night_other_ais_asked_for_weeks/CARD.png)
