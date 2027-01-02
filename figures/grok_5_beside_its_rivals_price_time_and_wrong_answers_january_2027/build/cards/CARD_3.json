@@ -1,0 +1,42 @@
+{
+ "title": "At full power, Grok 5 is done in *about half the time*",
+ "sub": "Average time per task on the Artificial Analysis Intelligence Index",
+ "bars": {
+  "head": "Minutes, each AI at its top setting. In brackets: the score",
+  "rows": [
+   {
+    "name": "Grok 5 (60)",
+    "value": 10,
+    "label": "10 min",
+    "red": true
+   },
+   {
+    "name": "GPT-6.3 Astra (61)",
+    "value": 19,
+    "label": "19 min",
+    "red": false
+   },
+   {
+    "name": "Gemini 4 Neon (59)",
+    "value": 22,
+    "label": "22 min",
+    "red": false
+   },
+   {
+    "name": "Claude Opus 5.6 (65)",
+    "value": 28,
+    "label": "28 min",
+    "red": false
+   },
+   {
+    "name": "Claude Fable 5.2 (62)",
+    "value": 52,
+    "label": "52 min",
+    "red": false
+   }
+  ]
+ },
+ "foot": [
+  "The five AIs with the highest scores, each at its top setting. At the setting \"high\" Grok 5 takes 5.0 minutes, and Claude Opus 5.6 takes 6.4 with a score of 61. Source: artificialanalysis.ai, read January 2, 2027."
+ ]
+}

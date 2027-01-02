@@ -1,0 +1,42 @@
+{
+ "title": "Grok 5 charges $6. Its top rivals *charge $15 to $40*.",
+ "sub": "What the makers charge for a million tokens that the AI writes",
+ "bars": {
+  "head": "The five AIs with the highest scores",
+  "rows": [
+   {
+    "name": "Grok 5",
+    "value": 6,
+    "label": "$6",
+    "red": true
+   },
+   {
+    "name": "Gemini 4 Neon",
+    "value": 15,
+    "label": "$15",
+    "red": false
+   },
+   {
+    "name": "Claude Opus 5.6",
+    "value": 20,
+    "label": "$20",
+    "red": false
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "value": 40,
+    "label": "$40",
+    "red": false
+   },
+   {
+    "name": "Claude Fable 5.2",
+    "value": 40,
+    "label": "$40",
+    "red": false
+   }
+  ]
+ },
+ "foot": [
+  "What a task costs also depends on how much an AI writes: on the Artificial Analysis index Claude Opus 5.6 at the setting \"high\" costs $2.20 a task, Grok 5 at \"high\" $2.98. Source: artificialanalysis.ai, read January 2, 2027."
+ ]
+}

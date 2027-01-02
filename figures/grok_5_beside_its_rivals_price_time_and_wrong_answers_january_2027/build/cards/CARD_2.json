@@ -1,0 +1,42 @@
+{
+ "title": "When Grok 5 doesn't know, it *says so*",
+ "sub": "How often an AI gave a wrong answer when it didn't have the right one",
+ "bars": {
+  "head": "Share of wrong answers among all that weren't right",
+  "rows": [
+   {
+    "name": "Grok 5",
+    "value": 6,
+    "label": "6%",
+    "red": true
+   },
+   {
+    "name": "Gemini 4 Neon",
+    "value": 14,
+    "label": "14%",
+    "red": false
+   },
+   {
+    "name": "Claude Opus 5.6",
+    "value": 31,
+    "label": "31%",
+    "red": false
+   },
+   {
+    "name": "Claude Fable 5.2",
+    "value": 59,
+    "label": "59%",
+    "red": false
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "value": 64,
+    "label": "64%",
+    "red": false
+   }
+  ]
+ },
+ "foot": [
+  "The five AIs are the top five by score on the Intelligence Index, each at its top setting. Two smaller Gemini models have 4 percent. Test: AA-Omniscience. Source: artificialanalysis.ai, read January 2, 2027."
+ ]
+}

@@ -3564,6 +3564,14 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### Grok 5 beside its rivals: price, time and wrong answers, January 2027
+
+![Price of a million tokens written: Grok 5 $6, Gemini 4 Neon $15, Claude Opus 5.6 $20, GPT-6.3 Astra $40, Claude Fable 5.2 $40](figures/grok_5_beside_its_rivals_price_time_and_wrong_answers_january_2027/CARD.png)
+
+On January 2, 2027, SpaceX charged $6 for a million tokens that Grok 5 writes, where the makers of the four other AIs in the top five of the Artificial Analysis Intelligence Index charged $15 to $40, and when Grok 5 at its top setting didn't have the right answer it gave a wrong one in 6.1 percent of the cases, the other four in 14.4 to 64.0 percent. What speaks against a big reading: three of the four score higher, at a lower setting Claude Opus 5.6 is cheaper per task than Grok 5, a low share of wrong answers isn't a high share of right ones, and the rocket test on the fourth card is SpaceX's own.
+
+Folder: [figures/grok_5_beside_its_rivals_price_time_and_wrong_answers_january_2027/](figures/grok_5_beside_its_rivals_price_time_and_wrong_answers_january_2027/) · [LIMITS](figures/grok_5_beside_its_rivals_price_time_and_wrong_answers_january_2027/LIMITS.md)
+
 #### In 1996 a bad word online could mean two years in prison: the law that the Supreme Court struck down in 1997
 
 ![The vote, the law's sentence with its prison term marked, and the Supreme Court's sentence](figures/two_years_in_prison_for_indecent_words_online_the_1996_law_the_court_struck_down_in_1997/CARD.png)

@@ -1,0 +1,5 @@
+file	address	read	sha256	what
+sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/grok-5	2027-01-02	e6a61709e095487b677b4f39cd3ea11cc72f7f1fe294d1ee5352b45c81f27b4e	six rows out of the page's own data
+-	https://artificialanalysis.ai/evaluations/omniscience	2027-01-02	3a660b842d409d912253da2674b876df195ad0194b1f4f56f4288fc774efe730	what the share of wrong answers means, and the two models with 4 percent
+sources/spacexsi_launch_page.tsv	https://spacexsi.com/news/grok-5	2027-01-02	407087ed5bb63c81325ce0467489e3b9331480c0d71c89c4725f998f09a98253	the rocket test and the sizes
+sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/claude-opus-5-6	2027-01-02	9d47b213c75281ed551f39d083a95d5ca44c6697eace2483f020b058ac0d0729	the row of Claude Opus 5.6 (high)

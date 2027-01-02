@@ -1,0 +1,6 @@
+what	value	words_on_the_page
+gnc_grok47_high	33.1	Grok 4.7 High 33.1% at 191k tokens
+gnc_grok5_high	94.8	Grok 5 Beta High 94.8% at 122k tokens
+gnc_what		real-world problems that SpaceX guidance, navigation, and control (GNC) engineers have had to solve in the design of reusable rockets
+size_grok47	2.1	Grok 4.7 (2.1T)
+size_grok5	1.8	Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.

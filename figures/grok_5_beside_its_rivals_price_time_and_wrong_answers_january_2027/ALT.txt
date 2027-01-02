@@ -1,0 +1,4 @@
+CARD.png: Grok 5 charges $6. Its top rivals charge $15 to $40. What the makers charge for a million tokens that the AI writes, the five AIs with the highest scores: Grok 5 $6; Gemini 4 Neon $15; Claude Opus 5.6 $20; GPT-6.3 Astra $40; Claude Fable 5.2 $40.
+CARD_2.png: When Grok 5 doesn't know, it says so. Share of wrong answers among all that weren't right: Grok 5 6%; Gemini 4 Neon 14%; Claude Opus 5.6 31%; Claude Fable 5.2 59%; GPT-6.3 Astra 64%.
+CARD_3.png: At full power, Grok 5 is done in about half the time. Minutes per task, each AI at its top setting: Grok 5 10; GPT-6.3 Astra 19; Gemini 4 Neon 22; Claude Opus 5.6 28; Claude Fable 5.2 52.
+CARD_4.png: Grok went from 33 to 95 percent on real rocket engineering, SpaceX's own test: Grok 4.7 33.1%; Grok 5 94.8%.

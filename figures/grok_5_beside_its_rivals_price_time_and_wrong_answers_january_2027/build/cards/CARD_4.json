@@ -1,0 +1,23 @@
+{
+ "title": "Grok went *from 33 to 95 percent* on real rocket engineering",
+ "sub": "SpaceX's own test: problems its engineers had to solve to build reusable rockets",
+ "bars": {
+  "head": "Score, in percent",
+  "rows": [
+   {
+    "name": "Grok 4.7",
+    "value": 33.1,
+    "label": "33.1%"
+   },
+   {
+    "name": "Grok 5",
+    "value": 94.8,
+    "label": "94.8%",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "The test is SpaceX's own and isn't public. Both at the setting \"high\". Grok 5 used 122,000 tokens on average, Grok 4.7 191,000. Source: spacexsi.com, \"Introducing Grok 5\", December 31, 2026."
+ ]
+}
