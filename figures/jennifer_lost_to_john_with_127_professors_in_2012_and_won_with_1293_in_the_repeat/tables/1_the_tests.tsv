@@ -1,0 +1,7 @@
+test	professors	measure	woman	man	unit	woman_against_man
+2012	127	pay offered for a student lab-manager job	26507.94	30238.10	dollars a year	-12.3%
+2015	363	ranked first for an assistant professor job	67.3	32.7	percent of professors	2.06 to 1
+repeat	1293	pay offered for a student lab-manager job	35550	34150	dollars a year	+4.1%
+repeat	1293	hireable, scale 1 to 7	4.84	4.39	points	+0.45 points
+repeat	1293	competent, scale 1 to 7	5.14	4.81	points	+0.33 points
+repeat	1293	mentoring, scale 1 to 7	5.23	4.97	points	+0.26 points

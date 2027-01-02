@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **No motive.** The report doesn't say why the 2015 test isn't in it, and nothing here says who chose the studies or who knew of which.
+- **Two different jobs.** The 2012 test and its repeat are about a student who wants to be a lab manager. The 2015 test is about assistant professors. The report's sentence speaks of a "male job applicant for an academic positions" (its slip) and cites the 2012 test.
+- **Different strength.** The 2012 student was written to be good but not outstanding. The 2015 candidates were excellent. A critic said in April 2015 that bias may show itself with candidates who are merely good.
+- **363, not 873.** The 2015 article reports five experiments with 873 professors together. The two-to-one ranking is from the main one, with 363, of whom 339 count after ties and votes for the third candidate. The caption of the article's figure 1 says that its engineering data include a further group of 35 and gives the same 339. In two smaller checks, 25 of 33 engineers chose the woman, and 127 professors who saw only one candidate rated her 8.20 and him 7.14 of 10.
+- **Male economists showed no preference** in the 2015 test (45% for the woman, 31 counted). With candidates of different family lives the picture was mixed: men leaned toward the married father over the divorced mother, without statistical certainty.
+- **Ratings and rankings, not real hiring.** Nobody got a job in any of the three.
+- **Few answered the repeat:** 9.3%, 4.2% and 8.0% in its three rounds. In 2012 it was 23%. Those who answer may differ from those who don't.
+- **Small gaps in the repeat.** In standard deviations: hiring 0.34, competence 0.30, mentoring 0.21, pay 0.16. In 2012 all gaps were 0.60 or more, in John's favor. Pay was clearly higher for Jennifer in the first round only, and level in the third; 4% is all three together.
+- **The year of the repeat.** The results are dated November 12, 2024, and the note of acceptance April 9, 2025. The authors' version is used here; they list the article as in press. The first author of the 2012 test gave them feedback on the method.
+- **Professors may have known the 2012 test.** 11% of the first round and 4% of the other two claimed more than a little familiarity with it.
+- **Other tests did find bias against women.** One of 1999 had 238 psychologists rate a file for an assistant professor's job, and the man did better.
+- **The sentence about "myths"** (p. 26 of the report) stands in a passage about data that federal agencies collect on their own staff, not about universities.
+- **The House bill** passed the House in 2019. The text here is that of the House. The same section isn't in the CHIPS and Science Act of 2022.
+- **Not everybody in government left the 2015 test out.** A report of 2019 for the Women's Bureau of the Labor Department describes it.
+- **Citations** count mentions of any kind, also critical ones, and each index counts differently. The 2012 test is three years older, so only the years from 2016 on are compared. 2026 may still grow.

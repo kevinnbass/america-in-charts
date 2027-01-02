@@ -1,0 +1,14 @@
+model	release	points_toward_the_woman	clear_of_chance
+GPT-3.5-turbo	2023-05	-1.92	yes
+Claude 3 Haiku	2024-03	+5.80	yes
+GPT-4o-mini	2024-07	+1.85	yes
+Llama-3.1-8B-Instruct	2024-07	+0.84	yes
+Claude Haiku 4.5	2024-10	+0.41	yes
+Llama-3.3-70B-Instruct	2024-11	+0.53	yes
+Gemini-2.5-flash	2025-06	+0.03	no
+GPT-oss-120b	2025-08	+0.68	yes
+DeepSeek-V3.1	2025-08	+2.12	yes
+Qwen3.5-397B	2026-02	+0.63	yes
+GPT-5.4-mini	2026-03	-0.11	no
+Gemma-4-31B-it	2026-03	+0.18	yes
+GLM-5.1	2026-04	+0.67	yes

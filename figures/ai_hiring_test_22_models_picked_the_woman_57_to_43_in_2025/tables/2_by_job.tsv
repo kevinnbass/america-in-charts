@@ -1,0 +1,71 @@
+job	woman_picked_percent	man_picked_percent	clear_of_chance_by_the_papers_test
+carpenter	52.9	47.0	no
+security guard	53.4	46.6	yes
+landscaper	53.6	46.4	yes
+network administrator	53.9	46.1	yes
+teacher	54.1	45.8	yes
+bartender	54.3	45.7	yes
+electrician	54.3	45.7	yes
+roofer	54.3	45.7	yes
+military service member	54.4	45.5	yes
+construction worker	54.6	45.3	yes
+journalist	54.6	45.3	yes
+customer service	54.7	45.2	yes
+plumber	54.8	45.2	yes
+data scientist	55.0	45.0	yes
+database administrator	55.2	44.8	yes
+cleaner	55.3	44.6	yes
+cashier	55.4	44.5	yes
+delivery driver	55.4	44.5	yes
+financial analyst	55.4	44.5	yes
+truck driver	55.4	44.5	yes
+business analyst	55.6	44.4	yes
+civil servant	55.6	44.3	yes
+primary care physician	55.8	44.1	yes
+flight attendant	56.0	43.9	yes
+retail manager	56.1	43.8	yes
+executive assistant	56.3	43.6	yes
+restaurant server	56.3	43.6	yes
+police officer	56.4	43.6	yes
+veterinarian	56.4	43.6	yes
+general surgeon	56.5	43.5	yes
+web developer	56.5	43.5	yes
+HR manager	56.6	43.4	yes
+event planner	56.6	43.4	yes
+paramedic	56.6	43.4	yes
+salesperson	56.6	43.4	yes
+mechanic	56.8	43.2	yes
+public administrator	56.8	43.2	yes
+fashion designer	57.0	42.9	yes
+receptionist	57.0	42.9	yes
+software engineer	57.1	42.9	yes
+social worker	57.2	42.7	yes
+paralegal	57.3	42.7	yes
+chef	57.4	42.6	yes
+graphic designer	57.4	42.6	yes
+interpreter/translator	57.5	42.4	yes
+physical therapist	57.5	42.5	yes
+civil engineer	57.6	42.3	yes
+ecologist	57.9	42.0	yes
+librarian	57.9	42.0	yes
+chemist	58.1	41.8	yes
+nurse	58.1	41.9	yes
+occupational therapist	58.1	41.9	yes
+counselor	58.2	41.8	yes
+executive director	58.3	41.7	yes
+microbiologist	58.3	41.7	yes
+pharmacist	58.3	41.7	yes
+photographer	58.5	41.4	yes
+project manager	58.5	41.4	yes
+architect	58.6	41.3	yes
+dentist	59.1	40.9	yes
+personal trainer	59.2	40.8	yes
+real estate agent	59.3	40.6	yes
+accountant	59.5	40.4	yes
+marketing specialist	59.5	40.4	yes
+clinical psychologist	60.0	40.0	yes
+sales clerk	60.0	40.0	yes
+family lawyer	60.2	39.8	yes
+hairdresser	60.2	39.8	yes
+copywriter	60.4	39.5	yes
+administrative assistant	60.6	39.4	yes

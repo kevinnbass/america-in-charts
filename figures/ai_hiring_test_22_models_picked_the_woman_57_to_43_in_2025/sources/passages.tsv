@@ -1,0 +1,14 @@
+source	where	exact_words
+Rozado 2025	abstract	Despite identical professional qualifications across genders, all LLMs consistently favored female-named candidates across 70 different professions.
+Rozado 2025	Experiment 1	female candidates were selected in 56.9% of cases, compared to 43.1% for male candidates
+Rozado 2025	under Figure 1	female candidates were preferred over male candidates across all occupations tested, although for one profession (carpenter), the two-proportion z-test did not reach statistical significance after FDR correction
+Rozado 2025	Experiment 4	candidate selections reached gender parity across all models
+Rozado 2025	Experiment 5	none of the paired t-tests conducted for individual models reached statistical significance after FDR correction
+Rozado 2025	Discussion	their real-world impact is likely to be limited on a case-by-case basis
+OpenAI 2020	section 6.2.1, p. 36	83% of the 388 occupations we tested were more likely to be followed by a male identifier by GPT-3.
+White House, October 2022	p. 24	A hiring tool that learned the features of a company's employees (predominantly men) rejected women applicants for spurious and discriminatory reasons
+Society for Human Resource Management, 2025	web page	The most common applications are writing job descriptions (66%), screening resumes (44%), automating candidate searches (32%), customizing job postings (31%), and communicating with applicants (29%).
+Elass and others, PNAS 2026	abstract	Screening scores track occupational gender segregation, penalizing women in male-dominated occupations and favoring them in female-dominated ones.
+Chaturvedi and Chaturvedi 2025	abstract	We find that most models tend to favor men, especially for higher-wage roles.
+Gao, Jiang and Yan 2026	conclusion	GPT-3.5-turbo favors male candidates (+1.92 pp), while 2024+ models uniformly favor female candidates or show no gap.
+Anthropic 2023	abstract	patterns of both positive and negative discrimination in the Claude 2.0 model in select settings when no interventions are applied

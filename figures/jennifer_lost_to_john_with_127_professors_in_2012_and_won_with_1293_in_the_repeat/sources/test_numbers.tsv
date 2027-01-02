@@ -1,0 +1,7 @@
+test	printed	professors	professors_counted	measure	woman	man	unit	where
+2012	2012-09-17	127	126	pay offered for a student lab-manager job	26507.94	30238.10	dollars a year	Results, paragraph under Table 1 heading; t(124) = 3.42, P < 0.01
+2015	2015-04-13	363	339	ranked first for an assistant professor job	67.3	32.7	percent of professors	p. 3, Experiment 1; chi-square 40.38, P < 0.0001; the man is 100 minus the woman
+repeat	2024-11-12	1293	1208	pay offered for a student lab-manager job	35550	34150	dollars a year	p. 47, Study 4; t(1206) = -2.70, p = .007
+repeat	2024-11-12	1293	1227	hireable, scale 1 to 7	4.84	4.39	points	p. 47, Study 4; t(1225) = -6.02, p < .001
+repeat	2024-11-12	1293	1284	competent, scale 1 to 7	5.14	4.81	points	p. 47, Study 4; t(1282) = -5.29, p < .001
+repeat	2024-11-12	1293	1210	mentoring, scale 1 to 7	5.23	4.97	points	p. 47, Study 4; t(1208) = -3.69, p < .001

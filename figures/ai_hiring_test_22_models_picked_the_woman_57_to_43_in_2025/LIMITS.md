@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **Not a count of real hirings.** AI wrote the résumés and the job ads. No employer and no applicant took part. The paper says that this may limit what it shows about real hiring.
+- **Models of 2024 and early 2025.** Nothing here says what a model of today does. In the test of June 2026 two newer models, GPT-5.4 mini and Gemini 2.5 Flash, showed no clear gap between men and women.
+- **Only when forced to choose.** The gap comes from picking one of two closely matched résumés. Graded one at a time, the averages were 8.65 and 8.61 out of 10. The difference is clear of chance for all models together and for none alone, and the paper calls its size negligible.
+- **Not a test of unequal candidates.** The paper compared closely matched résumés only, never a plainly better candidate with a weaker one.
+- **Small for one applicant.** The paper says that the effect is "likely to be limited on a case-by-case basis" and that small leanings can add up over many applicants.
+- **The place in line was the stronger pull.** The résumé shown first won 63.5% of the time; 21 of 22 models leaned that way. Each pair was shown twice, so the order is evened out between men and women.
+- **Labels have a pull of their own.** When every man was "Candidate A" and every woman "Candidate B", A was picked 52.3% of the time. With the labels dealt out evenly, men and women came out even.
+- **By model and by job: read off the charts.** The paper prints no number for a single model or job. The bars are measured to about a tenth of a point.
+- **All 70 jobs, all models together.** It isn't said that each model picked the woman in each job. For the carpenter the gap isn't clear of chance.
+- **An AI read the answers.** GPT-4o mini took the chosen name out of each answer. The author checked a part of them.
+- **No cause.** The paper says that it is an open question whether the leaning comes from the texts the models learned from, from later training or from something else.
+- **Other tests differ.** FAIRE took its résumés from a public collection and had two of them, a man's and a woman's, ranked against a job description combined from several ads, and two of the models that are among the 22 by name, Claude 3.5 Sonnet and Claude 3.5 Haiku, ranked men first there. The PNAS study gave scores, and women scored lower in jobs held mostly by men. That sentence is from its abstract.
+- **GPT-3.5 Turbo leaned toward women in one test and toward men in another.** How the question is put can turn the answer.
+- **OpenAI's 83% of 2020 is another measure.** It is about the next word in a sentence, in one model, GPT-3.
+- **Two versions.** The numbers are from the arXiv version of May 27, 2025. The abstract of the journal version of February 17, 2026, has the same main results.
+- **Who paid.** The journal's record names Otago Polytechnic and the Manhattan Institute, a conservative think tank, as funders.

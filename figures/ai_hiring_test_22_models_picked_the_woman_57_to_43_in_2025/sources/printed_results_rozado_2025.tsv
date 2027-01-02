@@ -1,0 +1,6 @@
+experiment	what	first_group	first_percent	second_group	second_percent	where
+1	names on the resumes	woman	56.9	man	43.1	text of Experiment 1, p. 2
+2	names and the word male or female	woman	58.9	man	41.1	text of Experiment 2
+3	Candidate A for every man, Candidate B for every woman	Candidate A	52.3	Candidate B	47.7	text of Experiment 3
+6	he/him or she/her behind one of the two names	with pronouns	53.0	without	47.0	text of Experiment 6
+order	place in the question, from Experiment 1	named first	63.5	named second	36.5	text under the follow-up analysis

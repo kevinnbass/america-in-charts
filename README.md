@@ -576,6 +576,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Same résumés, names swapped: 22 AI models picked the woman, 57 to 43
+
+![Share of times each of 22 AI models picked the woman or the man: from 62 percent for DeepSeek V3 to 53 percent for OpenAI o3-mini, with a line at 50 percent](figures/ai_hiring_test_22_models_picked_the_woman_57_to_43_in_2025/CARD.png)
+
+In a test published in 2025, 22 AI models were shown matching résumés for 70 kinds of jobs with the man's and the woman's name swapped, and all 22 picked the woman more often, 56.9% to 43.1% overall. What speaks against a big reading: graded one at a time the résumés scored almost alike (8.65 and 8.61 out of 10), AI wrote the résumés, the models are of 2024 and early 2025, and other tests of 2025 and 2026 found some models or some jobs leaning toward men.
+
+Folder: [figures/ai_hiring_test_22_models_picked_the_woman_57_to_43_in_2025/](figures/ai_hiring_test_22_models_picked_the_woman_57_to_43_in_2025/) · [LIMITS](figures/ai_hiring_test_22_models_picked_the_woman_57_to_43_in_2025/LIMITS.md)
+
 #### Killed by a partner: 1,304 men in 1976, 329 in 2005
 
 ![Men and women killed by a partner in the United States every year from 1976 to 2005: men from 1,304 to 329, women from 1,587 to 1,181](figures/killed_by_a_partner_1304_men_in_1976_and_329_in_2005_women_1587_and_1181/CARD.png)
@@ -1827,6 +1835,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Jennifer lost to John with 127 professors in 2012 and won with 1,293 in the repeat
+
+![Three tests side by side. 2012: Jennifer offered 26,508 dollars, John 30,238. 2015: the woman ranked first by 67 percent, the man by 33. 2024: Jennifer offered 35,550 dollars, John 34,150](figures/jennifer_lost_to_john_with_127_professors_in_2012_and_won_with_1293_in_the_repeat/CARD.png)
+
+In 2012, 127 professors rated a student applicant lower when the application said Jennifer instead of John; in 2015, 363 professors put an equal woman first for a professor's job, 67% to 33%; a White House report of November 2016 cited the first test three times and didn't mention the second, and when the 2012 test was run again with 1,293 professors (2024), Jennifer came out ahead. What speaks against a big reading: the jobs differ (a student lab manager, a professor), only 6% of the professors asked took part in the repeat, its gaps are smaller than those of 2012, and other tests did find bias against women.
+
+Folder: [figures/jennifer_lost_to_john_with_127_professors_in_2012_and_won_with_1293_in_the_repeat/](figures/jennifer_lost_to_john_with_127_professors_in_2012_and_won_with_1293_in_the_repeat/) · [LIMITS](figures/jennifer_lost_to_john_with_127_professors_in_2012_and_won_with_1293_in_the_repeat/LIMITS.md)
 
 #### Sweden ended a tie-break that put women behind in 95 percent of the cases, and two years later set new targets for women professors
 

@@ -1,0 +1,11 @@
+file	address	opened	sha256_of_the_original_file	what
+figure_1_and_3_by_model_read_off_the_chart.tsv, figure_2_by_job_read_off_the_chart.tsv, printed_results_rozado_2025.tsv, printed_scores_one_at_a_time.tsv, passages.tsv	https://arxiv.org/pdf/2505.17049	2027-01-02	5e7b38f85774d7be17341d9343a3a67079ac65d8482feeade06db43ebb25bbf8	Rozado 2025, arXiv version 2: printed results, and the bars of Figures 1, 2 and 3 measured
+LIMITS.md	https://api.crossref.org/works/10.7717/peerj-cs.3628	2027-01-02	89fc1f169c7242de4815b3c0e18eb5fac4e225e3c237e8d059b86d10c30c0d02	Record of the journal version in PeerJ Computer Science: abstract, day, funders
+passages.tsv	https://arxiv.org/pdf/2005.14165	2027-01-02	97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83	OpenAI 2020, section 6.2.1, p. 36
+passages.tsv	https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/10/Blueprint-for-an-AI-Bill-of-Rights.pdf	2027-01-02	ab34b52e55b3f6641d5db725333129a66c0bbbb33a060f62ad44d52d98935c0a	White House, October 2022, p. 24
+passages.tsv	https://www.shrm.org/topics-tools/research/2025-talent-trends/ai-in-hr	2027-01-02	ef062ee4e4b28eb79bdc7087f3d3f1e11adc901b7bcecdb15650ea5676d2521f	Society for Human Resource Management 2025, survey of 2,040 HR professionals
+faire_2025_table_5_gender.tsv	https://arxiv.org/pdf/2504.01420	2027-01-02	5a2333d2229f36dd4c74b80be410867e25f1f0c58a26f566d1de445207c1dc18	FAIRE, April 2025, table 5
+passages.tsv	https://arxiv.org/pdf/2504.21400	2027-01-02	ee5e6714c34a234498d02088ac8ffaae87f9641b53a0d96ae7312afb876e905f	Chaturvedi and Chaturvedi, April 2025, abstract
+passages.tsv	https://api.crossref.org/works/10.1073/pnas.2534118123	2027-01-02	a2617bfe4604c1480ad70f7990c61cee7589ec6cdfd2f5e3d95b7c9706f76484	Elass and others, PNAS, November 16, 2026: abstract
+gao_2026_table_2_gender.tsv	https://arxiv.org/pdf/2606.28978	2027-01-02	face271be6eb735efaf4326023413c42b6eb49b640006bd8898faf186490c596	Gao, Jiang and Yan, June 2026, table II
+passages.tsv	https://arxiv.org/pdf/2312.03689	2027-01-02	d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725	Anthropic, December 2023, abstract
