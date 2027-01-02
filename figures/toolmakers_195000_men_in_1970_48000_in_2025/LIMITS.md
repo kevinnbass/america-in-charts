@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Why the number fell:** these tables name no cause. Computer-run machines, closed factories, molds bought abroad and a new name for the same work can each have a part.
+- **Two counts for 1970.** The report of 1973 has 203,655 male toolmakers, at work or looking for work. The report of 1984 has 194,851 at work, sorted by the job list of 1980. The second one is used for the headline, because 2025 counts people at work, too. With the first one the fall is 76.7% instead of 75.6%.
+- **The job list changed.** Each census sorts jobs by its own list. Between 1990 and 2000 the line for toolmakers stayed whole. Between 1970 and 1980 it lost about 2% (203,655 and 199,485 men, at work or looking for work). The line for bricklayers was widened in 2000 to name blockmasons, so the number for 2025 takes in no fewer kinds of masons than the one for 1970.
+- **1990 is a wider count.** It has men looking for work in it, so the men at work were fewer than 141,769.
+- **2000 has no number for men here.** The printed table has men and women together, at work or looking for work.
+- **2021 to 2025 are estimates from a sample.** The margins are for 90% certainty. The steps from one of these years to the next are mostly smaller than the margins, so they show no clear trend for toolmakers after 2021.
+- **The monthly labor survey is lower.** The Current Population Survey, a smaller sample, has about 30,000 toolmakers and about 93,000 bricklayers for December 2025 to November 2026 (99 and 286 interviews, men and women). The Labor Department's number for toolmakers is higher: 56,700.
+- **The ages of 2024** rest on 501 men. The number under 30, 5,861, can be off by 1,922.
+- **"48,000 under 30" and "48,000 of any age"** compare two kinds of count: 48,224 men at work or looking for work in 1970, and 47,549 men at work in 2025, give or take 4,266. They are about the same, no more.
+- **Bricklayers** rose before they fell: 161,456 men at work in 1970, 164,102 in 1980, 195,165 at work or looking for work in 1990, 136,115 at work in 2010. Counted from 2000, the drop is steeper than counted from 1970. Bricklayers also build more than houses; the share of brick houses is for new single-family houses only and starts in 1973.
+- **No states, firms or kinds of factory** are in these tables.
+- **A few women** do this work as well: 1,249 toolmakers in 2025, and 2,656 at work in 1970.

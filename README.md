@@ -616,6 +616,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Home Repairs was the Scouts' No. 1 badge in 1950 and No. 111 in 2025. Young men who fix things: 10 in 100, then 6
+
+![Of every 100 American men aged 15 to 34, those who fixed something on an average day went from 10 in 2003 to 2005 to 6 in 2023 to 2025, and those who played games from 16 to 34](figures/home_repairs_no_1_scout_badge_1950_no_111_in_2025_young_men_fixing_things_10_to_6_in_100/CARD.png)
+
+From 1946 to 1957 Home Repairs was the merit badge that America's Boy Scouts earned most, and in 2025 it was number 111 of 141; on an average day 10 of every 100 men aged 15 to 34 fixed or looked after something at home in 2003 to 2005 and 6 in 2023 to 2025, while those who played games went from 16 to 34. What speaks against a big reading: men of 35 to 64 and women repair less, too, fewer people under 35 own a home, the diaries show what a man did and not what he can do, and neither count gives a cause.
+
+Folder: [figures/home_repairs_no_1_scout_badge_1950_no_111_in_2025_young_men_fixing_things_10_to_6_in_100/](figures/home_repairs_no_1_scout_badge_1950_no_111_in_2025_young_men_fixing_things_10_to_6_in_100/) · [LIMITS](figures/home_repairs_no_1_scout_badge_1950_no_111_in_2025_young_men_fixing_things_10_to_6_in_100/LIMITS.md)
+
 #### American men: third tallest of 200 countries for those born in 1896, 37th for those born in 1996
 
 ![Rank of American men by average height among 200 countries, by year of birth: 3rd for men born in 1896, 37th for men born in 1996](figures/american_men_3rd_tallest_born_1896_and_37th_born_1996/CARD.png)
@@ -1049,6 +1057,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Three of every four American toolmakers are gone since 1970
+
+![195,000 men at work as toolmakers in 1970 and 48,000 in 2025, one figure for 2,000 men](figures/toolmakers_195000_men_in_1970_48000_in_2025/CARD.png)
+
+In 1970, 194,851 men in the United States worked as tool and die makers, the men who make the molds and dies for factories; in 2025 it was 47,549, and bricklayers at work fell from 163,608 to 107,062 while the country grew by 139 million people. What speaks against a big reading: computer-run machines and their operators do part of the toolmaker's old work, the tables count people and not tools or imports, other counts of 2025 run from about 30,000 to 56,700, bricklayers rose until 2000 before they fell, and fewer new houses are built with brick (35% in 1973, 16% in 2025).
+
+Folder: [figures/toolmakers_195000_men_in_1970_48000_in_2025/](figures/toolmakers_195000_men_in_1970_48000_in_2025/) · [LIMITS](figures/toolmakers_195000_men_in_1970_48000_in_2025/LIMITS.md)
 
 #### A man's name in 13 hiring tests: men ahead in 3, women in 6, even in 3, split in 1
 

@@ -1,0 +1,14 @@
+file_here	address	opened	sha256_of_the_file	what
+badges_by_year.tsv	https://scoutmasterbucky.com/history/home-repairs/	2027-01-02	f7154ada82f7c9707449acc34c6690c1578b1f2090eea646f5b88da9384077b5	badge history: earned and rank by year
+badges_by_year.tsv	https://scoutmasterbucky.com/history/first-aid/	2027-01-02	ae4ad6e9813f8987ba36990ad7c9a7ba8d0cfc07f82dec2133d40079f633b94c	badge history: earned and rank by year
+badges_by_year.tsv	https://scoutmasterbucky.com/history/cooking/	2027-01-02	14357a0ea1d146707454b322210e1f3458e0367a0340aa7849731605c4e03419	badge history: earned and rank by year
+badges_by_year.tsv	https://scoutmasterbucky.com/history/swimming/	2027-01-02	6bf1b5315c1c2f2cf3bb69f7e953d9ccc425c471986c416ee8565555e9fe2661	badge history: earned and rank by year
+badges_ranked_2025.tsv	https://onscouting.org/2026/03/18/first-aid-is-first-again-2025-merit-badge-rankings-are-here/	2027-01-02	973fb66c6cd7529587c5795a8c21c5738c90c1f5488048004aa958d5991d6dad	On Scouting, The Full List; bold names are on the Eagle list
+(check for 2018)	https://blog.scoutingmagazine.org/2019/02/11/2018-merit-badge-rankings-a-deep-dive-into-the-official-numbers-from-1-to-137/	2027-01-02	62dcdec3b490bb872c8a945bc1627027dfc809e459f56632a882cd2642442543	the Scouts' magazine: Home Repairs 3,579, number 102
+eagle_badges_april_1950.tsv	https://eaglescout.org/history/1950_Apr.html	2027-01-02	8f815ea03837ce1555069f973e2e89978296f5b154324d32a69cd65e645229f5	Handbook for Boys, April 1950, page 426, copied out
+diaries_by_year_sex_age.tsv, diaries_men_15_to_34_more_groups.tsv	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/diaries/0c2dc37f1abf4858.bin	2027-01-02	0c2dc37f1abf48589a083e14b61225d4921ced3ad1e95635818273fd4847744e	all 258,954 diaries 2003 to 2025, packed; added up here by year, sex and age
+the same	https://raw.githubusercontent.com/sagarvarma1/american_data_time_survey/main/dist/data.js	2027-01-02	c428cb0f5d558f06a2b739ba4b2afca0a76ed2f6736acd875a690289845592b4	names and order of the columns in the packed file
+(groups of activities)	https://www.atusdata.org/atus-action/categories/documentation?id=278404	2027-01-02	55ae9a742cdfa03d22b27d9adde3138175eb68b53beae61717426ee55eddd9b6	rules and examples for work on vehicles
+home_ownership_under_35.tsv	https://www.census.gov/housing/hvs/data/histtab19.xlsx	2027-01-02	919d601c91789704ccdc646d0146ea10d9370963a86f94a0c20583034a4d4c17	Census Bureau, table 19, October 28, 2026
+flat_tire_september_2026.tsv	https://yougov.com/en-us/daily-results/20260909-d274f-1	2027-01-02	c4d6e854e72fedee04ec3839831952edacdbc4fff7f1b9b400a24bb4d6cf317a	YouGov, September 9, 2026, answers by age
+(the Bureau's own page of the original files)	https://www.bls.gov/tus/data/datafiles-0325.htm			the Bureau's page for the files that the public copy was made from

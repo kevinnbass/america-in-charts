@@ -1,0 +1,17 @@
+# What these numbers can't carry
+- **No cause.** Neither the badges nor the diaries say why. They don't show that games pushed out repairs, and they blame nobody.
+- **What he did, not what he can do.** A man who repaired nothing that day may be good at it.
+- **"Repairs and upkeep" is wide.** It takes in decorating a room, cleaning the outside of the house and washing the car. Without the groups for decorating inside and for cleaning outside it is 7.4% and 4.3%, the same picture. The group for decorating also holds repairs inside the home.
+- **"Work on a car" is wide, too.** The Bureau's examples for this group include changing oil and tires, washing and vacuuming a vehicle, fixing a bike and cleaning a boat, and since 2020 also charging an electric car.
+- **Small numbers for the car.** Only 38 young men in 2021 to 2025 had done such work that day. The shares are 2.0% (margin 0.9) and 5.8% (margin 1.0), so "more than twice" is the middle value, and the true ratio can be smaller or larger.
+- **Margins are approximate.** They come from the weights of the diaries and not from the Bureau's replicate weights, so the true ones are somewhat different.
+- **2020 is left out.** Collection stopped from March 18 to May 9 of that year. In 2025 it stopped from October 1 to November 12.
+- **Fewer people answer the survey than in 2003.** The Bureau's weights correct for age, sex and other traits, not for how handy somebody is.
+- **A public copy.** The diaries were counted from a public copy of the Bureau's files. The copy gives the checksums of the files that it was made from.
+- **Nothing between 1950 and 2003 from the diaries.** The badge and the diaries are two measures of two groups. They don't belong on one line.
+- **The badge ranks before 2024 come from a collector's history site,** which says that its totals come from official reports. The ranks of 2024 and 2025 stand in the Scouts' own magazine as well, and so do rank and number for 2018. For the other years that site is the one source.
+- **No yearly ranks** stand on the history page for 1982 to 1992, 1994, 1995 and 1997 to 1999. Counts haven't been published since 2020.
+- **Required or not.** The list of April 1950 is the one for Eagle. Whether Home Repairs helped toward a lower rank in those years isn't on that page.
+- **Scouts aren't all boys.** They chose to join, and far fewer do than in 1950. A rank doesn't depend on how many Scouts there are.
+- **Home ownership** is counted by householder, men and women together. Young people who live with their parents aren't householders, so the share of all young people who own is lower.
+- **The flat tire** is what people say of themselves. There is no earlier year to compare with.

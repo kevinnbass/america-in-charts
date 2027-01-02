@@ -1,0 +1,7 @@
+group	years	diaries	diaries_hit	weight	weight_hit	sum_of_squared_weights
+repairs, spouse in the home	2003-2005	2157	306	13249209116	1601373256	1.417601e+17
+repairs, spouse in the home	2023-2025	638	53	10007266485	694845852	2.397507e+17
+repairs, no spouse or partner in the home	2003-2005	3468	328	27921848106	2555700233	3.956211e+17
+repairs, no spouse or partner in the home	2023-2025	1338	88	33921521323	1909548718	1.528623e+18
+repairs without cleaning outside and without decorating	2003-2005	5945	496	43675673560	3232018705	5.695137e+17
+repairs without cleaning outside and without decorating	2023-2025	2196	107	48737877493	2087704252	1.925876e+18
