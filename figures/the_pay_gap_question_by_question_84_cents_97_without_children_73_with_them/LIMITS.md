@@ -1,0 +1,16 @@
+# Limits
+- **Children** means one's own children under 18 in the home. Parents whose children are grown or live with the other parent count as without children.
+- **Full time** is 35 hours a week or more for 50 weeks or more. Mothers who cut their hours further or stopped aren't in the 73 cents. Kleven's 31% and the couples' averages include people with no pay.
+- **Pay** is earnings before tax from jobs and self-employment. Middle pay is the median, found inside steps of $2,500.
+- **Hour for hour** is pay in the year divided by 52 times the usual hours a week, as people remember them. The median is found inside steps of 50 cents. The year's 86 cents has a margin of 1.3.
+- **Ages 25 to 44 without children, hour for hour**: 99.7, 99.5, 97.5, 97.0 and 99.4 cents in 2021 to 2025. Mothers and fathers: 82.6, 79.6, 77.4, 76.6 and 77.0.
+- **Ages 22 to 30 without children**: 91.0, 94.2, 91.6, 95.5 and 94.0 cents in 2021 to 2025. Hour for hour it was 93.6, 99.3, 93.6, 95.3 and 99.5.
+- **Table P-40** prints 80.6 for 2024, our count gives 80.9. In the other four years both print the same number.
+- **Boston** is one employer. The 89 cents are weekly earnings. The pension follows them.
+- **The couples' study** covers first births and pay records from 1978 to 2011. The couples were married when the survey asked them. In the year of the birth about 40 in 100 were married to each other, and the child can be another man's. So his "before" and "after" are those of the man she was married to later on. "Before" and "after" are plain averages. In the study's own model the woman's earnings fall at the birth and are back where they started when the child is 9 or 10.
+- **Kleven's 31%** compares women with men over the years 0 to 10 after a first birth, in surveys of the 2010s. His full period, 1968 to 2020, gives 33%. In the 1970s it was 70%. Children explain 90 to 100% of the gap in who has a job in the year, and about half of the gap in earnings, between mothers and fathers. It rests on matching parents to similar people without children.
+- **Blau and Kahn** use full-time workers aged 25 to 64 outside farming, in 2010. The 91.6% are averages, not medians. Their 14 industries and 20 occupations are broad. They left children and marriage out of the model; with them in, their results were "very similar".
+- **The 85 hiring tests** are from 26 countries and territories, 1976 to 2020. In women's jobs men had the worse chance. Single tests differ, and in jobs held almost only by men some still find the woman behind: [13 tests](../mens_names_in_13_hiring_tests_men_ahead_in_3_women_in_6_even_in_3).
+- **The test with mothers** sent 1,276 applications to 638 employers for marketing and business jobs in one large Northeastern city. The rates are 6.6% and 3.1%. Fathers were called back at a higher rate than men without children; that difference could be chance.
+- **The Equal Pay Act** was approved on June 10, 1963, and took effect a year later. It covers equal work in one establishment. It allows differences by seniority, merit, output or "any other factor other than sex".
+- **Danger, nights and weekends** have no row. The papers here don't give one number for what they pay men and women.

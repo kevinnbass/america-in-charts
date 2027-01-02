@@ -1098,6 +1098,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### The pay gap, question by question: 84 cents in all, 97 without children, 73 with them
+
+![Cents missing from her dollar when he makes a dollar: 16 in all, 11 for Boston's bus and train drivers, 14 hour for hour, 6 at ages 22 to 30 without children, 8 left unexplained in 2010, 3 without children and 27 between mothers and fathers](figures/the_pay_gap_question_by_question_84_cents_97_without_children_73_with_them/CARD.png)
+
+In 2025 American women who worked full time all year made 84 cents for every dollar men made; at ages 25 to 44 it was 97 cents between women and men without children at home and 73 cents between mothers and fathers, and every question of the quarrel has one number of a paper. What speaks against a big reading: women of 22 to 30 without children were behind too, at 94 cents, about 8 cents stayed unexplained in 2010 at the same schooling, experience and kind of job, and the 97 cents have a margin of 5.5.
+
+Folder: [figures/the_pay_gap_question_by_question_84_cents_97_without_children_73_with_them/](figures/the_pay_gap_question_by_question_84_cents_97_without_children_73_with_them/) · [LIMITS](figures/the_pay_gap_question_by_question_84_cents_97_without_children_73_with_them/LIMITS.md)
+
 #### If America's men called in sick: 15 jobs done by 6.7 million men, and 15 done by 15.7 million women
 
 ![Men out of every 100 workers in fifteen jobs, 2025: from 99 among heavy machine mechanics to 88 among garbage collectors, against 52 among all American workers](figures/if_men_called_in_sick_15_jobs_6_7_million_men_if_women_15_jobs_15_7_million_women_2025/CARD.png)

@@ -1,0 +1,15 @@
+saved_as	address	opened	sha256	what
+p40.xlsx	https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-income-people/p40.xlsx	2027-01-02	bb2099376c2d7a51bc29406c7bc829259b9ad88ed4a295216604b7e43781a5d4	table P-40, women's earnings as a percentage of men's
+cps2022.zip	https://www2.census.gov/programs-surveys/cps/datasets/2022/march/asecpub22csv.zip	2027-01-02	7338011adefca16dae30a4469ddaf0c01cef579b607b26b4bceec749376e4ac9	Current Population Survey, supplement of 2022, pay of the year before
+cps2023.zip	https://www2.census.gov/programs-surveys/cps/datasets/2023/march/asecpub23csv.zip	2027-01-02	d2e000250782adfbdd7f29c82b66d866591a30f0d330496698ec19f9c784ce11	Current Population Survey, supplement of 2023, pay of the year before
+cps2024.zip	https://www2.census.gov/programs-surveys/cps/datasets/2024/march/asecpub24csv.zip	2027-01-02	cdb39cdac34bef99dd0940ab28e306f692404c2eea44d85dfd634214872a0a09	Current Population Survey, supplement of 2024, pay of the year before
+cps2025.zip	https://www2.census.gov/programs-surveys/cps/datasets/2025/march/asecpub25csv.zip	2027-01-02	318845a2b5e0034eb2973898de1738f4df0025727de38499e7669cb9c0deef0b	Current Population Survey, supplement of 2025, pay of the year before
+cps2026.zip	https://www2.census.gov/programs-surveys/cps/datasets/2026/march/asecpub26csv.zip	2027-01-02	fe819d0d2fc4470c282e76c247b8aa8b6054811619730307e9f2fe6186707d93	Current Population Survey, supplement of 2026, pay of the year before
+bolotnyy2022.pdf	https://gwern.net/doc/economics/2022-bolotnyy.pdf	2027-01-02	4d82cac18f6038f358bf30767808cd49fa22b53800375d303b6e4d19b1ede27a	Bolotnyy and Emanuel, journal version, https://doi.org/10.1086/715835
+ces1768.pdf	https://www2.census.gov/ces/wp/2017/CES-WP-17-68.pdf	2027-01-02	462f7a6a77445ae7fbabf1f40a62744530acdf80803844bb54a7faf00ffc3b0f	The Parental Gender Earnings Gap in the United States
+kleven2025.pdf	https://www.henrikkleven.com/research/published/child_penalty_pseudo_es/ChildPenalties_US-Pseudo_Nov2025.pdf	2027-01-02	e231db575fbc1a8c7e1098d88e79f2396c9add7bbea2c318fe15e7d976e99512	The Geography of Child Penalties and Gender Norms
+bk.pdf	https://www.ifo.de/DocDL/cesifo1_wp5722.pdf	2027-01-02	2dd9207305ccfedcf78ed63c6299a475298c7c446de36df14ce657ba18ec7bc3	Blau and Kahn, working paper of the article of 2017
+schaerer.pdf	https://cmadan.com/papers/SchaEtal2023OBHDP.pdf	2027-01-02	0eec5031fefa9741c7c67e337e79cac5a13a5395fc38c736483de61ffd4a49ce	On the trajectory of discrimination
+correll.pdf	https://sociology.stanford.edu/sites/sociology/files/getting_a_job-_is_there_a_motherhood_penalty.pdf	2027-01-02	372f2b87306635bee634207379027ec99f80c253568801f07d77b11921304114	Getting a Job: Is There a Motherhood Penalty?
+uber.pdf	https://web.stanford.edu/~diamondr/UberPayGap.pdf	2027-01-02	5f60695efc009d8bf408e267673c550d3dcf8668f2ff22c22adddb62bebb1fc1	The Gender Earnings Gap in the Gig Economy
+epa.pdf	https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg56.pdf	2027-01-02	6cd6e9b8c0d712b696104a176b39f7586644f1aa5f4887a0e4e5f96b19cb0404	Equal Pay Act of 1963

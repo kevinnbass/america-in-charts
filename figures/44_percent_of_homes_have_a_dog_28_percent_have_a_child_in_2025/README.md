@@ -7,7 +7,7 @@
 | American homes | 2018 | 2025 |
 |---|---:|---:|
 | With a dog | 43.2% | 43.6% |
-| Homes asked about a dog, margin in points | 1,147, 3.1 | 1,043, 4.4 |
+| Homes asked about their pets, margin in points | 1,147, 3.1 | 1,043, 4.4 |
 | With somebody under 18 | 30.2% | 28.0% |
 
 The General Social Survey asks one adult in each home. To count homes and not people, each answer is weighted by the survey's weight divided by the number of adults in the home.

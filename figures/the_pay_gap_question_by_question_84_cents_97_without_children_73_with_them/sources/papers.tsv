@@ -1,0 +1,15 @@
+what	number	paper	where
+p40_2025	83.9	Census Bureau, table P-40	row 2025, all races
+boston_ratio	0.89	Bolotnyy and Emanuel 2022	abstract and introduction, weekly earnings, 2011 to 2017
+boston_overtime_hours	1.5	Bolotnyy and Emanuel 2022	introduction, men more per week (83%)
+boston_unpaid_hours	1.3	Bolotnyy and Emanuel 2022	introduction, men fewer per week (49%)
+men_before	30673.1	Chung, Downs, Sandler, Sienkiewicz 2017	table 3, dollars of 2011
+men_after	40970.8	Chung, Downs, Sandler, Sienkiewicz 2017	table 3, dollars of 2011
+women_before	18066.0	Chung, Downs, Sandler, Sienkiewicz 2017	table 3, dollars of 2011
+women_after	15840.6	Chung, Downs, Sandler, Sienkiewicz 2017	table 3, dollars of 2011
+kleven_2010s_earnings	31	Kleven, November 2025	pages 2 and 15, percent
+blau_kahn_adjusted_2010	91.6	Blau and Kahn 2016	page 7, full specification, percent
+hiring_tests	85	Schaerer and others 2023	abstract
+hiring_applications	361645	Schaerer and others 2023	abstract
+callback_childless_women	6.6	Correll, Benard and Paik 2007	table 6, percent
+callback_mothers	3.1	Correll, Benard and Paik 2007	table 6, percent

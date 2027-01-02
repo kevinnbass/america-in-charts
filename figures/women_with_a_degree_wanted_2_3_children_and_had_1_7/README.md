@@ -6,7 +6,7 @@
 
 | Women aged 45 and older | Bachelor's degree or more | No bachelor's degree |
 |---|---:|---:|
-| Asked | 159 | 183 |
+| Gave a number | 159 | 183 |
 | Would have liked, on average | 2.31 | 2.47 |
 | Had, on average | 1.72 | 2.31 |
 | Short by | 0.59 (margin 0.25) | 0.17 (margin 0.24) |
