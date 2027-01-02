@@ -1114,6 +1114,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Data centers, question by question: 17 billion gallons of water, $10 a month on the power bill
+
+![Nine questions about data centers, each with the one number that answers it: 17 billion gallons, a third, $10 a month, 4.7%, about 50, 1 in 10, 1 to 1,000, 60 to 85%, 1 year](figures/data_centers_17_billion_gallons_of_water_10_dollars_a_month_on_the_power_bill/CARD.png)
+
+In 2023 America's data centers used about 17 billion gallons of water in their own buildings, which the country draws in under two hours, and in the first nine months of 2026 they raised the wholesale cost of power on the grid from New Jersey to Illinois by 9.8%, about $10 a month for a home that uses 1,000 kilowatt-hours; nine questions of the quarrel have one number each. What speaks against a big reading: one company's data centers used a third of the water of The Dalles, Oregon, in 2024, the water total is from 2023 and counts water used up against water drawn, and how much of the $10 reaches a bill depends on the utility and the state.
+
+Folder: [figures/data_centers_17_billion_gallons_of_water_10_dollars_a_month_on_the_power_bill/](figures/data_centers_17_billion_gallons_of_water_10_dollars_a_month_on_the_power_bill/) · [LIMITS](figures/data_centers_17_billion_gallons_of_water_10_dollars_a_month_on_the_power_bill/LIMITS.md)
+
 #### The pay gap, question by question: 84 cents in all, 97 without children, 73 with them
 
 ![Cents missing from her dollar when he makes a dollar: 16 in all, 11 for Boston's bus and train drivers, 14 hour for hour, 6 at ages 22 to 30 without children, 8 left unexplained in 2010, 3 without children and 27 between mothers and fathers](figures/the_pay_gap_question_by_question_84_cents_97_without_children_73_with_them/CARD.png)
