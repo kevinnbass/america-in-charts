@@ -5,7 +5,7 @@
   python3 build/count.py KEY=FILE  looks up the passages of one source in a text that you saved yourself (keys: sources/passages.tsv)"""
 import csv, hashlib, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PIN = {'events.tsv': 'fbc5c2051cef3e0936cbbd26718b10d6354c3baf3d43ebb6e52f6128c6dec547', 'passages.tsv': 'd527681715ec392a2af8936eb31813ebd25a5f664a2cc368f84f51e3800e1284'}
+PIN = {'events.tsv': 'bb637533195208911aada8a046fde51bd8835f80f42aa23afe155b60235c6488', 'passages.tsv': 'd527681715ec392a2af8936eb31813ebd25a5f664a2cc368f84f51e3800e1284'}
 def read(n):
     with open(f'{ROOT}/sources/{n}', encoding='utf-8', newline='') as f: return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
 def table():

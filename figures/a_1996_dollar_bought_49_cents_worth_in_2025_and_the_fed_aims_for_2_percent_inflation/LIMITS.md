@@ -1,0 +1,15 @@
+# What these papers can't carry
+- **"Agreed" is the chairman's word.** There was no vote in July 1996. Several called 2 percent an interim step, and which price index the 2 percent meant stayed open. In January 2009 the minutes still say that the Fed "made no decisions" on a numerical goal.
+- **Greenspan's own number was zero**, if prices are properly measured. Greenspan summed up the room.
+- **The warning covers all leaks.** 2 percent is the one figure in it.
+- **It was not unknown until 2012.** Ben Bernanke named about 2 percent in a public speech in October 2003, and the Fed published longer-run projections of 1.7 to 2.0 percent in 2009. McDonough said in the meeting that a range of 1/2 to 2 percent had been in a public speech.
+- **Testimony.** The transcript and the minutes don't say what Greenspan answered to members of Congress in July 1996.
+- **The reason.** Jobs and pay cuts were Yellen's main argument. Yellen also named recessions, in which a little inflation lets interest rates fall below the rise in prices. Others had other reasons.
+- **The survey** is quoted from the transcript, which gives no number of people asked. Agreeing that a raise brings satisfaction even if prices rise as much is an answer about feeling. It doesn't show that people miscount.
+- **The pay slip** is an example. It doesn't say that real pay fell. Average pay after inflation rose 47 percent from 1996 to 2025 by the OECD's count, and an average is pulled up by high pay.
+- **49 cents** is the consumer price index, yearly averages, 1996 to 2025. Ended in 2024 it is 50 cents. The Fed's goal uses the price index for personal consumption expenditures, which is another measure.
+- **56 cents** is arithmetic: 29 years at exactly 2 percent. No such goal was official before 2012.
+- **Not faster than before.** From 1967 to 1996, also 29 years, a dollar fell to 21 cents' worth.
+- **Cash only.** The sum is for a dollar that lies still. It leaves out interest and wages.
+- **The law of 1978** is quoted from the edition of 2024. Its zero applied to the President's yearly Economic Report after 3 percent was reached, and the way there was not to get in the way of lower unemployment.
+- **Names.** The transcript spells the survey's author "Schiller". Yale's Robert Shiller is meant.

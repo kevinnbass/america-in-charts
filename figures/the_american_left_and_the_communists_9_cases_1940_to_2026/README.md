@@ -12,7 +12,7 @@
 | 1941 | United Auto Workers | Convention barred members of Communist, Fascist and Nazi organizations from office, as People's World tells it |
 | 1945 | Eleanor Roosevelt | Wrote that she would not trust American Communists, and that anyone has a right to be one |
 | 1948 | United Mine Workers | Constitution expelled any member who joined the Communist Party, the Klan, Nazi groups or the National Chamber of Commerce |
-| 1949 | CIO, union federation | Expelled its electrical workers' union as captured by the Communist Party, then investigated nine more unions |
+| 1949 | CIO, union federation | Expelled its electrical workers' union as captured by the Communist Party, then investigated ten more unions |
 | 1950 | NAACP | Told its board to expel, if necessary, any unit under Communist or other political control |
 | 1962 | Martin Luther King Jr. | Preached that no Christian can be a communist, and that Christians must love communists |
 | 1964 | Democratic Party | Platform condemned the extreme tactics of the Communist Party, the Klan and the John Birch Society in one sentence |

@@ -440,6 +440,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Six laws and rulings that had made up their mind about a man
+
+![Michigan Penal Code, section 750.532: any man who shall seduce and debauch any unmarried woman shall be guilty of a felony. 5 years in prison is the most](figures/what_six_laws_and_courts_said_about_a_man_1931_to_2027/CARD.png)
+
+Michigan's penal code, as shown on January 1, 2027, has up to 5 years in prison for "any man" who seduces an unmarried woman, a California court ruled in 1996 that a boy of 15 who was a victim of statutory rape was liable for child support, Kansas's highest court let an adoption stand in 2008 by 4 to 3 though the father "may be blameless", and Europe's human rights court accepted in 2017 by 10 to 7 that Russia has life in prison for men and forbids it for women. What speaks against a big reading: the six laws and rulings were picked and not counted, each had a reason such as the child's support or women's safety, and Russia spares the young and the old, too.
+
+Folder: [figures/what_six_laws_and_courts_said_about_a_man_1931_to_2027/](figures/what_six_laws_and_courts_said_about_a_man_1931_to_2027/) · [LIMITS](figures/what_six_laws_and_courts_said_about_a_man_1931_to_2027/LIMITS.md)
+
 #### Governments treat a man's body as public property
 
 ![The treaty of 1930 on who could still be forced to work, "Only adult able-bodied males", and four laws that asked something of men: Florida, a German town, the United States, Austria](figures/what_governments_asked_of_men_six_laws_1913_to_2027/CARD.png)
@@ -721,6 +729,30 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Four shops made 58% of Lotto Texas sales in April 2023
+
+![Lotto Texas sales by month in 2023: 13 to 27 million dollars in every month but April, when it was $55.0 million, $32.0 million of it from four shops](figures/four_shops_58_percent_of_lotto_texas_sales_in_april_2023/CARD.png)
+
+In April 2023, four of the 19,102 Texas shops that sold Lotto Texas made 58.2% of the game's sales in that month ($32,003,120 of $54,992,125), as one group bought nearly every number for the drawing of April 22 on machines that the Texas Lottery had supplied. What speaks against a big reading: it is one game in one whole month from unaudited state data (4.5% with all lottery games), the four are not the four biggest sellers, the lottery's later director says it didn't know what the machines were for, and the criminal case against the former commission and its former director, who denies the charge, is open.
+
+Folder: [figures/four_shops_58_percent_of_lotto_texas_sales_in_april_2023/](figures/four_shops_58_percent_of_lotto_texas_sales_in_april_2023/) · [LIMITS](figures/four_shops_58_percent_of_lotto_texas_sales_in_april_2023/LIMITS.md)
+
+#### Congress set the Social Security floor in 1996 and never raised it
+
+![Two lines, 1996 to 2026: the floor stays at $750 a month, the poverty line for one person rises from $645 to $1,330](figures/social_security_floor_750_dollars_since_1996_poverty_line_1330_in_2026/CARD.png)
+
+The part of a Social Security check that Washington can't cut over a federal student loan was set at $750 a month in 1996, 116% of the poverty line for one person, and is still $750 in 2026, 56% of it; about 155,000 people had their checks cut in 2013, about 105,000 of them on disability. What speaks against a big reading: no check is being cut for this now (all such collections have been on hold since January 16, 2026), the cut is at most 15% of the check, these borrowers had defaulted, and only about 36,000 of the 155,000 were 65 or older.
+
+Folder: [figures/social_security_floor_750_dollars_since_1996_poverty_line_1330_in_2026/](figures/social_security_floor_750_dollars_since_1996_poverty_line_1330_in_2026/) · [LIMITS](figures/social_security_floor_750_dollars_since_1996_poverty_line_1330_in_2026/LIMITS.md)
+
+#### A 1996 dollar bought 49 cents' worth in 2025, and the Federal Reserve aims for 2 percent inflation
+
+![Line chart: what a dollar of 1996 bought each year by consumer prices, 49 cents in 2025, beside a dollar if prices rose exactly 2 percent a year, 56 cents](figures/a_1996_dollar_bought_49_cents_worth_in_2025_and_the_fed_aims_for_2_percent_inflation/CARD.png)
+
+In July 1996 the leaders of the Federal Reserve agreed behind closed doors to aim for prices that rise 2 percent a year, which became the official goal in January 2012; by the consumer price index, a dollar of 1996 bought about 49 cents' worth in 2025, and at exactly 2 percent a year it would have bought 56. What speaks against a big reading: prices were rising about 3 percent a year in 1996, so 2 was a step down and some called it an interim step, the goal uses another price index, a dollar of 1967 had lost more by 1996, and average pay grew faster than prices from 1996 to 2025.
+
+Folder: [figures/a_1996_dollar_bought_49_cents_worth_in_2025_and_the_fed_aims_for_2_percent_inflation/](figures/a_1996_dollar_bought_49_cents_worth_in_2025_and_the_fed_aims_for_2_percent_inflation/) · [LIMITS](figures/a_1996_dollar_bought_49_cents_worth_in_2025_and_the_fed_aims_for_2_percent_inflation/LIMITS.md)
 
 #### Nuclear power got a safety agency. Then America stopped ordering reactors.
 
@@ -1492,6 +1524,22 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Washington lent to parents it rated at $0, and 39% of the 2007 group defaulted
+
+![Share of the 2007 group of parents with federal college loans that had ever defaulted by year 14: rated at $0, 39%; above $0 with a Pell Grant, 21%; no Pell Grant, 13%, 9% and 6%](figures/parents_rated_at_0_dollars_got_the_loan_and_39_percent_of_the_2007_group_defaulted/CARD.png)
+
+The federal aid formula expected $0 for college from some parents and Washington still lent to them: of the $0 parents in the 2007 group, 39% had ever defaulted by year 14, against 6% in the best-off group, by New America's reading of Education Department data. What speaks against a big reading: it is one group that went through the Great Recession, the Department didn't confirm the reading, and parents as a whole default less than students (7% against 21% for those who started in 2003-04, by 2015).
+
+Folder: [figures/parents_rated_at_0_dollars_got_the_loan_and_39_percent_of_the_2007_group_defaulted/](figures/parents_rated_at_0_dollars_got_the_loan_and_39_percent_of_the_2007_group_defaulted/) · [LIMITS](figures/parents_rated_at_0_dollars_got_the_loan_and_39_percent_of_the_2007_group_defaulted/LIMITS.md)
+
+#### Rockefeller's education board dreamed small for other people's children, and it paid toward 567 of 593 salaries on a federal farm list
+
+![The passage of 1913 with the docility sentence, the philosophers and the lawyers, doctors, preachers, politicians and statesmen marked in yellow; below it: 567 of 593 names on a federal farm list of 1914 had a monthly sum from Rockefeller's board beside them](figures/rockefellers_education_board_paid_toward_567_of_593_salaries_on_a_federal_farm_list_in_1914/CARD.png)
+
+In 1913 the chairman of Rockefeller's General Education Board wrote down a dream in which farm families "yield themselves with perfect docility to our molding hand", and on a list of 593 people in the Department of Agriculture's farm work in the South, sent to the Senate in April 1914, 567 have a monthly sum from that board beside their names. What speaks against a big reading: these papers don't show that the dream was carried out, the farm work began seven years before it and was controlled by the Department, many of the 567 were also paid by a state or a county, and only 321 of the 593 stand under girls' clubs.
+
+Folder: [figures/rockefellers_education_board_paid_toward_567_of_593_salaries_on_a_federal_farm_list_in_1914/](figures/rockefellers_education_board_paid_toward_567_of_593_salaries_on_a_federal_farm_list_in_1914/) · [LIMITS](figures/rockefellers_education_board_paid_toward_567_of_593_salaries_on_a_federal_farm_list_in_1914/LIMITS.md)
+
 #### Washington put $942 million into programs for women in science
 
 ![Bars by fiscal year, 1976 to 2025: awards through the Foundation's programs for women in science, 942 million dollars in all, in 2025 dollars](figures/national_science_foundation_942_million_dollars_for_women_in_science_1976_2025/CARD.png)
@@ -2080,6 +2128,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### Four American Communist programs on your pay, your house and the army
+
+![Piece of page 80 of a draft constitution, marked in yellow: "for a certain period", "they may not sell this land and related property", "the state may exercise the authority to acquire"](figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/CARD.png)
+
+Four American Communist programs in their own words: the Progressive Labor Party would "abolish work for wages, money and profits", a draft constitution of 2010 by the Revolutionary Communist Party lets many owners keep a house "for a certain period" but not sell it unless the state's plan allows it, Freedom Road Socialist Organization's program of 2022 would take the banks, and the Communist Party USA's program of 2025 would end the private ownership of large corporations. What speaks against a big reading: these are small groups that publish openly under the First Amendment, the draft is of 2010, and the Communist Party USA says that it wants to win socialism peacefully and leave personal property alone.
+
+Folder: [figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/](figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/) · [LIMITS](figures/four_american_communist_programs_on_your_pay_your_house_and_the_army/LIMITS.md)
+
 #### The American left and its Communists: nine cases from 1940 to 2026
 
 ![Six cases by year: American Civil Liberties Union 1940, United Mine Workers 1948, CIO 1949, NAACP 1950, Martin Luther King Jr. 1962, United Auto Workers 2026](figures/the_american_left_and_the_communists_9_cases_1940_to_2026/CARD.png)
@@ -2435,6 +2491,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Kodak got fallout maps in 1951. 15 of the 25 places with the highest estimated doses are in Montana
+
+![Two passages. 1951, what the government sent to Kodak: "daily maps showing possible contaminated areas in the United States were sent as promised". 1955, what people near the Nevada test site got: "Your best action is not to be worried about fall-out. If you are in fall-out area, you will be advised."](figures/kodak_got_fallout_maps_in_1951_and_15_of_the_25_highest_dose_places_are_in_montana/CARD.png)
+
+In 1951 the Atomic Energy Commission sent Kodak daily maps of where fallout might come down, in 1955 its booklet told people near the Nevada test site that "Your best action is not to be worried about fall-out", and of the 25 places with the highest estimated average thyroid doses from the Nevada tests, 15 are in Montana, which isn't in the law of 1990, last changed in 2025, that pays people who lived downwind. What speaks against a big reading: Kodak itself wrote that film is damaged by much smaller amounts than would be a medical hazard, the booklet promised advice if fallout came, the papers don't show that the commission knew about the way through milk in 1951, and the doses are estimates from models.
+
+Folder: [figures/kodak_got_fallout_maps_in_1951_and_15_of_the_25_highest_dose_places_are_in_montana/](figures/kodak_got_fallout_maps_in_1951_and_15_of_the_25_highest_dose_places_are_in_montana/) · [LIMITS](figures/kodak_got_fallout_maps_in_1951_and_15_of_the_25_highest_dose_places_are_in_montana/LIMITS.md)
 
 #### Women were the majority in every yearly count of the government's late-stage trials, 1995 to 2014
 

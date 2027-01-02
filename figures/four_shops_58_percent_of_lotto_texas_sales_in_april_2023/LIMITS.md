@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **Unaudited.** The state writes that its sales table "is not audited sales and reflects unadjusted sales data".
+- **The month, not the drawing.** The state's table has no sales by drawing. April 2023 also holds other drawings and ordinary customers. One of the four, Luck Zone, is an ordinary busy lottery shop.
+- **One game.** 58.2% is Lotto Texas. With all lottery games it is 4.5%.
+- **Which four.** They are the shops where the tickets were sold for which the winning company claimed prizes. They rank 1, 2, 3 and 5 by sales of Lotto Texas in April 2023.
+- **Other months.** The same four shops made 4.1% of Lotto Texas sales in March 2023 and 0.2% in May. Their sales in March were already far above January's.
+- **A high jackpot draws buyers everywhere.** The other 19,098 shops together sold less in April ($22,989,005) than the shops outside the four in March ($25,236,130).
+- **99%.** The state's tables don't give the share of combinations. It comes from the press and from the World Lottery Association. 289 prizes against 288 in a full set fits it, but isn't an exact measure: one combination can be held twice.
+- **Prizes.** The count holds the prizes on the state's list of claims on January 1, 2027. Prizes that were never claimed are not on it.
+- **How many terminals.** The papers differ: 40 more at the four shops (World Lottery Association), dozens (Texas Senate, Texas Tribune), almost two dozen (a lawsuit). Thirteen is the number at one shop on April 25, 2023.
+- **Who knew what.** The papers show that terminals were supplied. They don't settle who at the lottery knew what the terminals were for; the sellers and the later director say different things.
+- **The report** was published by Texas Scorecard, a news site that is a critic of the lottery. It found insufficient evidence that the tickets were bought on credit.
+- **The criminal case** is open. An indictment is a charge, not a finding.

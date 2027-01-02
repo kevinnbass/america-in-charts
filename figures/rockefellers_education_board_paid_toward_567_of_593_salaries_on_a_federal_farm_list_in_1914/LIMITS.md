@@ -1,0 +1,15 @@
+# Limits
+- **593** is every name on the farm demonstration list of April 1914. The lines marked "Do." belong to the name above them and aren't counted. One agent in South Carolina is printed twice and counts once.
+- **567** is the names with a sum in the column "Amount per month paid by General Education Board". The list's own title says "wholly or in part". Two agents in West Virginia have two such sums; the rows here give the first.
+- Outside the 593 stand the separate rural inquiry: the Harvard professor, four investigators, twelve more professors, two more helpers and seven clerks.
+- The sums are by the month, and the months differ from one to twelve a year. Adding them gives no yearly total. The added sum in `build/count.py` is only a control against a changed digit.
+- A few names have no $1 in the Department's column.
+- The list shows April 1914, not other years.
+- The rows were read by eye from page images. The count of 567 agrees with a separate count of the printed cells in the board's column: 569 cells, two of them second sums.
+- The General Education Board and the Rockefeller Foundation were two organizations. The senators sometimes spoke of them as one. The list and the paper of 1913 are about the board, and the Supreme Court's note names the Foundation.
+- Frederick T. Gates wrote the paper as chairman. It isn't a text by Rockefeller.
+- The corn clubs and the canning clubs are older than the paper. These papers don't show that they came out of the dream.
+- The law of June 30, 1914, puts its limit in the item on the cotton belt and the boll weevil. The item on the work outside the cotton belt has no such limit.
+- The ban of 1917 binds from July 1, 1919. The section that stands now has exceptions, among them special government employees and people who serve without pay.
+- The Commissioner of Education wrote in January 1917 that his bureau got no funds directly from such organizations, and that its $1 collaborators gave occasional service and were paid by their regular employers.
+- The Department's letter and the board's account are the words of the two partners in the arrangement.

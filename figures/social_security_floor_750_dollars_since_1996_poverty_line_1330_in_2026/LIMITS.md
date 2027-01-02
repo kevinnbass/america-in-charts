@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **The hold.** It rests on the notice of a state office in January 2026 and on a law firm's page as of December 15, 2026. It has no announced end. Whether it still stands on a later day is for studentaid.gov to say.
+- **June 2025.** That no check had been offset since May 5, 2025 is the Education Department's own statement. It covers the weeks up to June 3, 2025.
+- **Old counts.** 31,000 is calendar 2002 and 155,000 is calendar 2013. They count federal student loans in default only, and retirement, survivors' and disability benefits. SSI can't be cut.
+- **A newer count by somebody else.** The Consumer Financial Protection Bureau has a count for 2019. It is made in another way and isn't set beside GAO's numbers here.
+- **The first year.** The cuts began in mid-2001, so 2002 is the first full year.
+- **Disability.** GAO left out under 5% of the payments, which it couldn't sort by benefit or age. The 105,000 are 70.6% of the 149,200 people it could sort, not of all 155,000. What the official meant isn't in the record; the sentence doesn't fit GAO's count.
+- **Two poverty lines.** The card uses the guideline of the Department of Health and Human Services. GAO uses the Census threshold for one person of 65 and over, of which $750 was 81% in 2013. The 68% and the $94 million rest on GAO's line, counted from 1998.
+- **The year of the floor.** GAO and some senators date the floor to 1998, the year of the Treasury's rule. The $9,000 a year stands in the law of April 1996.
+- **Dollars.** Each year is in its own dollars. The comparison is between two sums of the same year.
+- **Whole income.** The floor protects part of a check. Somebody may have other income, or live with somebody who has. $750 a month is not what all of these people lived on.
+- **The woman in Florida.** Her story is what the committee's chairman told the hearing. Her loan papers are not part of the record.
+- **Six years and ten.** The six years are the limit of the student loan law before April 1991, the ten are the general limit for offsets. Some States' laws could differ before that.
+- **The 16 bills.** Bills of the 113th to 118th Congress with the matter in their titles. Wider bills on student loans are left out, so it is "at least". Bills of the 119th Congress are not counted.
+- **Other debts.** Other federal debts can be offset under the same floor. Back taxes and child support have rules of their own. Private lenders can't reach these checks.
+- **The reason** why Congress shielded student aid and never raised the floor is not in these papers.

@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **39% is New America's reading.** It writes that the Department released the data "with limited documentation" and did not answer when asked to confirm the reading. The percentages here are the ones printed in New America's chart; the Department's own counts are not part of this page.
+- **The years are an assumption.** The chart's note says that New America assumes that each numbered step in the Department's file is a year or a similar period. The text of its article says "almost 15 years".
+- **"The group of 2007".** The article speaks of "cohorts of parent borrowers from 2007 to 2019" and does not spell out which event puts a parent into a year.
+- **"Ever defaulted"** counts a parent who defaulted once, also if the loan was repaired later.
+- **The percentiles.** The chart names three groups without a Pell Grant by percentile: below the 50th, 50th to 75th, above the 75th. It doesn't say of whom. "Best-off" stands for the last one.
+- **No cause.** The groups differ in more than the rating. Nothing here shows what share of the defaults a check of income would have prevented, or how many students would have stayed away from college.
+- **17% in 2018 and 5% in 2000** are survey estimates for parents who took a federal parent loan. The rise is not all about the loan: $0 ratings grew among all students.
+- **400,000** are first refusals of parents since the change, not refusals caused by it. Many were approved later; more than 98% of the appeals decided by September 2013 had won.
+- **1,123,617 and about 370,000** are applications, graduate students included, in one school year. The second is an estimate against the stricter practice after November 2011. Against the practice before that, the rule of 2014 is not shown to be looser.
+- **$155 million** is UNCF's number for historically black colleges in one school year. It covers no other colleges.
+- **$116.9 billion** leaves out parent loans that were later consolidated, so the full sum is higher. The file counts students as recipients, not parents.
+- **Duncan's apology** was for the handling and the impact, not for having a check.
+- **Johnny Taylor's words of 2013** stand in the Atlanta Black Star, which quotes the Washington Times.
+- **The limit of 2026** doesn't bind parents of students who were enrolled on June 30, 2026 and already had a federal loan for the same program, their own or a parent's, for up to three years. The law of 2025 also ended the payment plan based on income for new parent loans.

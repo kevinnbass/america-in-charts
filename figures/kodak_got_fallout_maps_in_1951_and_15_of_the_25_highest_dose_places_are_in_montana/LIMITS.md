@@ -1,0 +1,18 @@
+# What these papers can't carry
+- **Two years, two groups.** The maps went to film makers in 1951, the booklet to people near the Nevada test site in 1955. The booklet wasn't written for Montana or for people who drank milk elsewhere.
+- **Which maps.** The daily maps from April 11 to June 11, 1951 were for tests in the Pacific. Those from October 24 to December 3, 1951 were for each Nevada test of that fall. In spring 1954 the film makers got "very little useful information", the commission's own office wrote.
+- **No cause between threat and maps.** The maps were arranged on March 8, 1951. Kodak's letter about claims is of March 12.
+- **The Confidential months.** What was classified was the place and the months of the fall tests. That there would be tests in Nevada was announced to the public the same day, August 28, 1951.
+- **No motive.** No passage here says why film makers got maps and others didn't.
+- **Milk.** The papers here don't show what the commission knew about milk in 1951. The word milk doesn't stand in the transcript of the 1955 booklet; other papers of the commission aren't counted here.
+- **The press release.** "No possibility of harm" is what "the reports from Rochester indicate", in the commission's words, not a finding of its own.
+- **Kodak's count.** 10,000 and 400 counts a minute are Kodak's numbers, sent by the trade group. For one day in the fall of 1951 a collecting tray of the Weather Bureau at Rochester's airport read far lower than Kodak's own measurement, the same report notes; otherwise Kodak's data agreed well with others.
+- **The booklet** is quoted from a transcript that was scanned from an original and corrected by hand, not from an official scan.
+- **The publicity sentence** is by a vice president of Ansco, about the industry. It isn't Kodak's.
+- **Estimates.** The institute had few measurements and had "to rely heavily on mathematical models". The average of 2 rads could be 1 or 4. The ranges in the table merge into one another, and the report sees no sharp lines between them.
+- **What is counted.** Iodine-131 from the Nevada tests, in the 48 states, dose to the thyroid. Other substances, tests elsewhere and other cancers aren't in these numbers. Neighboring countries aren't, either.
+- **25 entries, not 25 counties.** Three entries are parts of two Utah counties, so the table has 24 different counties, 15 of them in Montana. The report's map shows 23 counties at 9 rads and more, and another 245 at 6 to 9 rads.
+- **Averages over all ages.** Children got more, adults less: three to seven times the average, and about a third to a half. A single person's dose depends on age, place and milk.
+- **Cancers.** 11,000 to 212,000 is a range for thyroid cancers that "may develop". A Swedish study of 35,000 people found no significant rise, and a study in Utah, Nevada and Arizona found about three times the risk on few cases. Thyroid cancer is rarely deadly.
+- **The delay.** "Complete in 1994" is the testimony of the official in charge. Interim reports went to Congress in 1984, 1986 and 1991, and results were shown at scientific meetings in 1987 to 1990 and 1994 to 1995.
+- **The law.** "In the law" means the list for people who lived downwind of the Nevada tests (and of the 1945 test in New Mexico). Other parts of the law cover test participants, uranium workers and places with radioactive waste. The papers don't say why Montana isn't on the list. A Senate bill of 2005, S. 977, would have added the same 15 Montana counties. H.R. 10115 of August 17, 2026 would change the law; its last step in the file updated on October 23, 2026 is the referral to committees.
