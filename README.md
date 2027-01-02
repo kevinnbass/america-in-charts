@@ -754,6 +754,30 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Three zeros went missing, and it may have cost $166 million
+
+![A hospital's income of $755,497,000 above the same income as a federal contractor counted it, $755,497, with three empty boxes where the zeros are missing](figures/a_hospitals_755497000_dollars_became_755497_and_may_have_cost_166_million/CARD.png)
+
+In the COVID years a federal contractor counted a hospital's income of $755,497,000 as $755,497, and the hospital may have been paid $166,030,734 too much; at a second hospital the agency used $88,417,812 instead of the corrected $888,417,812, a potential overpayment of $137,637,092 (HHS Office of Inspector General, October 29, 2026), beside four other official mistakes with a number, a code or a unit from 1999 to 2017 and the IRS's 1,440,328 math error notices of fiscal year 2025. What speaks against a big reading: "potential" is the report's word, the wrong numbers stood in the hospitals' own applications, and single cases give no rate of mistakes.
+
+Folder: [figures/a_hospitals_755497000_dollars_became_755497_and_may_have_cost_166_million/](figures/a_hospitals_755497000_dollars_became_755497_and_may_have_cost_166_million/) · [LIMITS](figures/a_hospitals_755497000_dollars_became_755497_and_may_have_cost_166_million/LIMITS.md)
+
+#### 97 fresh strokes on paper. Inspectors confirmed none.
+
+![97 squares, one for each patient whose insurer was paid for a fresh stroke: 68 had an old stroke in the record, 25 had no valid record of a fresh one, and for 4 the insurer couldn't find the record](figures/97_fresh_strokes_on_paper_and_none_confirmed_medicare_insurers_2021/CARD.png)
+
+Federal inspectors drew 97 patients whose private Medicare insurers were paid in 2021 for a fresh stroke that a doctor had reported in 2020 and no hospital had, and the medical records confirmed none of them: 68 showed an old stroke, 25 held no valid record of a fresh one, and 4 couldn't be found. What speaks against a big reading: the 97 come from 240,401 patients picked because the code looked doubtful, so this is no rate for all strokes, an old stroke is real, a wrong code is no proof of intent, and the inspectors call the $462 million a potential overpayment.
+
+Folder: [figures/97_fresh_strokes_on_paper_and_none_confirmed_medicare_insurers_2021/](figures/97_fresh_strokes_on_paper_and_none_confirmed_medicare_insurers_2021/) · [LIMITS](figures/97_fresh_strokes_on_paper_and_none_confirmed_medicare_insurers_2021/LIMITS.md)
+
+#### The IRS gets ten years to collect, and you get three to ask and two to sue
+
+![Three bars: the IRS has 10 years to collect, the taxpayer 3 years to ask for a refund and 2 years to sue](figures/the_irs_gets_10_years_to_collect_you_get_3_to_ask_and_2_to_sue/CARD.png)
+
+The IRS generally has 10 years to collect a tax (6 until 1990), while a taxpayer generally has 3 years to ask for a refund and, since 1932, 2 years to sue after a refusal; an appeal stops the IRS's time to collect and doesn't stop the taxpayer's two years, except for claims received after December 28, 2027. What speaks against a big reading: the IRS also has a three-year limit for booking a tax in the first place, the three limits are for different steps, and no document here counts how many valid refunds are lost.
+
+Folder: [figures/the_irs_gets_10_years_to_collect_you_get_3_to_ask_and_2_to_sue/](figures/the_irs_gets_10_years_to_collect_you_get_3_to_ask_and_2_to_sue/) · [LIMITS](figures/the_irs_gets_10_years_to_collect_you_get_3_to_ask_and_2_to_sue/LIMITS.md)
+
 #### Not one Republican voted to raise the tax on Social Security in 1993
 
 ![Yes votes on the budget law of August 1993: House 217 Democrats and 0 Republicans, Senate 50 Democrats and 0 Republicans](figures/no_republican_voted_for_the_1993_law_that_taxed_more_of_social_security/CARD.png)

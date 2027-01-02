@@ -1,0 +1,12 @@
+kind	checked	not_supported_by_the_record	supported
+Acute stroke	20	20	0
+Heart attack	20	19	1
+Breast cancer	20	19	1
+Colon cancer	20	19	1
+Ovarian cancer	20	19	1
+Lung cancer	20	18	2
+Embolism	20	16	4
+Prostate cancer	20	16	4
+Sepsis	20	13	7
+Possible typing error	20	10	10
+Pressure ulcer	20	9	11

@@ -1,0 +1,31 @@
+source	page	what	value
+stroke	7	old_stroke_in_the_record	68
+stroke	8	nothing_in_the_record_supports_a_fresh_stroke	22
+stroke	8	record_not_legible	1
+stroke	8	old_stroke_with_one_sided_weakness_wrong_code	1
+stroke	9	record_signed_by_a_pharmacist	1
+stroke	5	record_not_located	4
+stroke	5	sampled	97
+stroke	5	patients_in_the_group	240401
+stroke	12	paid_for_the_stroke_codes_dollars	477460953
+stroke	10	estimated_potential_net_overpayment_dollars	461958186
+stroke	17	estimate_lower_limit_dollars	442231839
+stroke	17	estimate_upper_limit_dollars	477460953
+stroke	5	earlier_audits_checked	1185
+stroke	5	earlier_audits_not_supported	1146
+humana	10	Acute stroke	20
+humana	11	Heart attack	19
+humana	12	Embolism	16
+humana	12	Lung cancer	18
+humana	13	Breast cancer	19
+humana	14	Colon cancer	19
+humana	14	Prostate cancer	16
+humana	15	Ovarian cancer	19
+humana	16	Sepsis	13
+humana	16	Pressure ulcer	9
+humana	17	Possible typing error	10
+home	7	patients_with_one_home_visit_and_no_other_record_2022	14103
+home	7	estimated_payments_2023_dollars	60600000
+advisers	348	projected_extra_from_coding_2026_dollars	22000000000
+rates	79	add_on_records_without_a_visit_2023	88800000
+rates	79	not_matched_to_any_visit_percent	85

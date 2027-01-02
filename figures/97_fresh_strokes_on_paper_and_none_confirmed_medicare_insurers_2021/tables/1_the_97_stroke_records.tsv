@@ -1,0 +1,9 @@
+result	patients
+The record shows an old stroke, not a fresh one	68
+The record does not support a fresh stroke	22
+The record could not be read	1
+Weakness on one side from an old stroke, wrong code sent	1
+Record signed by a pharmacist, which does not count	1
+The insurer could not locate the record	4
+All	97
+Fresh stroke confirmed	0

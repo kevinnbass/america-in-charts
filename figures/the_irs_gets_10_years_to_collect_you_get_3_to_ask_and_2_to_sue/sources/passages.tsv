@@ -1,0 +1,34 @@
+key	source	place	words
+ten	collect	first paragraph	The IRS generally has 10 years – from the date your tax was assessed – to collect the tax and any associated penalties and interest from you.
+pause_irs	collect	Request an installment agreement	If you appeal the decision, the CSED is suspended throughout the appeal process.
+pause_irs_offer	collect	File an offer in compromise	If you appeal the rejection, it suspends the CSED until the appeal concludes.
+ten_law	law_collect	(a)(1)	within 10 years after the assessment of the tax
+six_to_ten	act_1990	section 11317(a), 104 Stat. 1388-458	by striking "6 years" in paragraph (1) and inserting "10 years"
+three	claim	first paragraph	3 years from the date you filed your federal income tax return, or
+two_paid	claim	first paragraph	2 years from the date you paid the tax.
+three_law	law_claim	(a)	within 3 years from the time the return was filed or 2 years from the time the tax was paid, whichever of such periods expires the later
+two	law_suit	(a)(1)	nor after the expiration of 2 years from the date of mailing by certified mail or registered mail by the Secretary to the taxpayer of a notice of the disallowance
+no_more	law_suit	(a)(4)	shall not operate to extend the period within which suit may be begun.
+history	history	page 225	In 1932, Congress eliminated the five-year, post-payment limitation
+history_same	history	page 226	The tax-specific statute of limitations has remained substantially
+appeal	form	page 1	Requesting an appeal does not extend the two-year period.
+signed	form	page 1	This agreement will not be effective until an authorized IRS employee signs this form on behalf of the Commissioner of Internal Revenue.
+erroneous	law_refund	(a)	A refund of any portion of an internal revenue tax shall be considered erroneous and a credit of any such portion shall be considered void
+erroneous_2	law_refund	(a)(2)	if the credit or refund was made after the expiration of the period of limitation for filing suit, unless within such period suit was begun by the taxpayer.
+letters	annual	page 13	In an informal review of 100 notices issued in the first ten months of FY 2025, TAS found that 30 (30%) were missing information on appeal rights, judicial review, Form 907, Agreement to Extend the Time to Bring Suit, or some combination of these items.
+days	objectives	page 40, note 2	the average time from a taxpayer’s request for an Appeals review to resolve a case was 337 days
+days_scope	objectives	page 40, note 2	These statistics are for non-docketed cases only.
+visits	audit	page 5	We did not receive the correct answers to our tax law questions during 28 of 61 (46 percent) visits where we received full assistance.
+visits_all	audit	page 3	During 30 of the 91 visits (33 percent), we received incomplete or inaccurate responses to our questions or did not receive assistance at all.
+memo_facts	memo_august	page 2	just after the 2-year period for filing a refund suit expired, Appeals determined that the taxpayer’s entire Year 1 refund claim is allowable and that most of the taxpayer’s Year 2 refund claim is allowable.
+memo_yes	memo_august	page 2	Yes. Appeals may allow a claim for refund after the 2-year period for filing a refund suit under section 6532 has expired.
+memo_no	memo_october	page 2	it becomes clear that the Service may not approve a claim for refund after the time for the taxpayer to file a suit for refund expires.
+memo_sue	memo_october	page 2	Were Appeals to approve such a refund, the Service could file suit for recovery of the refund.
+answer	answers	recommendation 1-7	Taxpayers may independently monitor this statutory deadline or consult with authorized representatives.
+pause_you	act_2026	section 2603(a), new 6402(l)(3)(A)	(and for 30 days thereafter), the 2-year period in paragraph (1) of such section for filing suit for refund after disallowance of a claim shall be suspended.
+pause_30	act_2026	section 2603(a), new 6402(l)(3)(A)	within 30 days after the date such disallowance is mailed (or, if mailed to an address outside of the United States, 90 days)
+pause_from	act_2026	section 2603(b)	shall apply to any claim for refund received after the date which is 12 months after the date of enactment of this Act.
+signed_2026	blog	opening	Signed into law on December 28, 2026
+couple_first	court	page 2	[i]f you decide to appeal our decision first, the 2-year period still begins from the date of this letter.
+couple_second	court	page 2	within 2 years from the mailing date of this letter.
+couple_amount	court	page 2	to recover $7,499, the amount withheld for Social Security and Medicare taxes

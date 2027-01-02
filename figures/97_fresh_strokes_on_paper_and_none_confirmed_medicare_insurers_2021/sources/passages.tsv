@@ -1,0 +1,34 @@
+source	page	words
+stroke	5	selected for audit a stratified random sample of 100 enrollees
+stroke	5	The MA organizations provided these medical records for 93 of the 97 sampled enrollees
+stroke	5	Our audit included 240,401 MA enrollees nationwide
+stroke	5	we focused on enrollees who received an acute stroke diagnosis that mapped to the Acute Stroke HCC on physician data records on one to five dates of service during the service year but did not have an acute stroke diagnosis on a corresponding inpatient or outpatient hospital data record
+stroke	5	we found that for 1,146 of 1,185 of the enrollees selected for review who received an acute stroke diagnosis, the acute stroke diagnoses were not supported by medical records
+stroke	7	For 68 enrollees, the associated medical records indicated that the enrollee had previously had a stroke; however, the records did not support an acute stroke diagnosis at the time of the physician's service.
+stroke	8	For 22 enrollees, the medical records did not support an acute stroke diagnosis.
+stroke	8	The patient was sent home and instructed to follow up in 12 months. If this were truly an acute condition, the patient would have been sent to the emergency [room].
+stroke	8	For one enrollee, the MA organization did not provide a legible medical record to support the acute stroke diagnosis
+stroke	8	This error resulted in an underpayment.
+stroke	9	For one enrollee, the medical record was signed and credentialed by a pharmacist.
+stroke	10	On the basis of our sample results, we estimated that CMS made $461,958,186 in potential net overpayments to MA organizations
+stroke	10	we do not recommend that CMS pursue recovery of the estimated $462 million in potential net overpayments
+stroke	12	MA organizations received $5,053,511,902 in payments from CMS for these enrollees in 2021, of which $477,460,953 was associated with the high-risk acute stroke diagnosis codes.
+humana	10	HumanaChoice incorrectly submitted diagnosis codes for acute stroke for all 20 of the sampled enrollee-years.
+humana	11	There is documentation of an acute myocardial contusion [diagnosis], as a result of a motor vehicle accident, which does not result in an HCC.
+humana	18	HumanaChoice received $669,237 in overpayments for 178 of the 220 sampled enrollee-years.
+humana	20	Humana did not agree with our findings for 69 of the 187 enrollee-years identified as errors in our draft report
+humana	20	reduced the recommended refund in our first recommendation from $134,651,888 to $130,922,653
+home	7	77 MA companies generated $60.6 million in payments for 14,103 enrollees who did not have an encounter record of receiving any tests, supplies, or services other than an in-home HRA.
+home	12	We did not determine whether diagnoses reported only on HRAs or HRA-linked chart reviews were supported by documentation in enrollees' medical records.
+rates	79	CMS analysis finds that a significant majority (approximately 85 percent) of the 88.8 million unlinked CRRs submitted in 2023 for 2024 payment could not be associated with any submitted encounter when matching on basic information like beneficiary, billing provider, and dates of service within three days.
+rates	79	CMS is finalizing the proposal to exclude diagnoses from unlinked CRRs with an exception for beneficiaries who switch between MA organizations from one year to the next.
+advisers	348	We estimate that those higher scores will result in $22 billion of the $76 billion in higher total payments to MA plans.
+report	8	In 2025, Medicare Advantage, Medicare's managed care program, served approximately 35 million enrollees
+matrix	web page	Matrix will pay $36.5 million to resolve claims in a qui tam action filed in the Southern District of New York.
+matrix	web page	there was not sufficient information to support the diagnoses
+matrix	web page	the conditions were frequently not diagnosed by any other healthcare provider who saw the beneficiary during the year in which the home visit occurred or in the preceding two years or subsequent two years
+matrix	web page	The claims resolved by the settlement are allegations only and there has been no determination of liability.
+kaiser	web page	have agreed to pay $556 million to resolve allegations that they violated the False Claims Act
+kaiser	web page	often months and sometimes over a year after visits
+kaiser	web page	The claims resolved by the settlement are allegations only and there has been no determination of liability.
+status	web page	26-A-02-067.01 to CMS - Open Unimplemented

@@ -1,0 +1,15 @@
+# What this can't carry
+- **General rules with exceptions.** Bankruptcy, a payment plan, an offer to settle, an appeal or a long stay abroad can lengthen the ten years. Disasters, service in a combat zone, bad debts and a written agreement can lengthen the three.
+- **The ten years run from the booking of the tax** (the assessment), not from the tax year or the return. Without a return or an assessment they haven't started. If the IRS sues in time, it can collect for longer.
+- **The IRS's limit for booking a tax** is generally three years from the return (26 U.S.C. 6501). That step is not in the card.
+- **The three years** are the general case. If two years from the payment end later, that date counts. Without a return it is two years from the payment.
+- **The two years** start with a formal refusal by certified or registered mail, or with a signed waiver of it. A return or claim that is still being processed doesn't start them.
+- **What saves a refund:** payment within the two years, a suit begun in time, or an extension in writing. One appeals court, the Eighth Circuit, held in 2003 that an extension signed after the two years can still count. The IRS doesn't follow that decision on this point.
+- **The law of December 28, 2026** (H.R. 11373, section 2603). The pause lasts while the appeal is open and 30 days more. It doesn't cover claims that the IRS calls frivolous. The act also gives the Tax Court refund cases of up to $100,000, by a law firm's summary. The public text used here is the enrolled bill.
+- **The memoranda of 2010** are advice inside the IRS and "may not be used or cited as precedent". Names and dates are blacked out. They don't say whether the man was paid, and the second one doesn't name his case. It was asked for twelve days after the first one was written.
+- **The couple's case.** The first letter was right and said that an appeal doesn't move the two years. The suit was dismissed for its date alone. Later filings in the case are not part of this page. In 2024 a federal court in California (No. 23-cv-03151, May 21, 2024) left open whether the two years can ever be stretched for fairness, and held that letters from the appeals office can't do it.
+- **30 of 100 letters.** A random sample that the Advocate calls an informal review. The report doesn't say how many letters lacked which item.
+- **28 of 61 visits.** Auditors chose the offices by where they had staff, so this is no national rate. At 30 more visits they got no full help. The three questions were on a share of a joint refund, the sale of a home and a college credit. None was on a deadline for refunds.
+- **337 days** is the average for all kinds of cases outside court, over eleven months, and not for refunds alone.
+- **Three years since when.** The tax code of 1954 has the limit in section 6511. Earlier laws had limits of their own that aren't traced here.
+- **No cause, no intent and no count of lost refunds** is in these documents. Congress wrote the limits.
