@@ -1,0 +1,10 @@
+rule	value	where
+highest percent	50	26 U.S.C. 21(a)(2)
+first step begins at income	15000	26 U.S.C. 21(a)(2)(A)
+first step, income for one point	2000	26 U.S.C. 21(a)(2)(A)
+floor of the first step	35	26 U.S.C. 21(a)(2)(A)
+second step begins at income, joint return	150000	26 U.S.C. 21(a)(2)(B)
+second step, income for one point, joint return	4000	26 U.S.C. 21(a)(2)(B)
+floor of the second step	20	26 U.S.C. 21(a)(2)(B)
+expenses that count, one child	3000	26 U.S.C. 21(c)(1)
+expenses that count, two or more children	6000	26 U.S.C. 21(c)(2)

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Keep your own child at home: no credit. Swap children with a neighbor and pay each other: up to $1,050 each
+
+![Two married mothers next door, $100,000 a family: each keeps her own child, credit $0; they swap children and pay each other, up to $1,050 each in 2026. The tax office's rule: you can't make payments to the parent of your qualifying person if your qualifying person is your child and under age 13. Married mothers with a child under five, 2025: 39 percent want a full-time job, 55 percent have one](figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/CARD.png)
+
+The child care tax credit can't go to the child's own parent: two mothers who each stay home with their own child get none of it, and if they swap children for real pay, each may claim up to $1,050 for one child at a family income of $100,000. What speaks against a big reading: the pay for the care is taxed, so the swap isn't free money, the child tax credit goes to both kinds of families, and most mothers want at least some work.
+
+Folder: [figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/](figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/) · [LIMITS](figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/LIMITS.md)
+
 #### Swedish women who won office divorced twice as often as women who lost
 
 ![Four bars: divorced within four years, women who lost 6 of 100, women who won 13, men who lost 7, men who won 7](figures/swedish_women_who_won_office_divorced_13_of_100_women_who_lost_6_men_7_either_way_1991_to_2010/CARD.png)
@@ -1033,6 +1041,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Women in ten jobs, 1970 and 2025: lawyers 5% to 42%, plumbers 1% to 2%
+
+![Women among every 100 people in the job, 1970 and 2025: veterinarians 6 and 66, pharmacists 12 and 61, lawyers 5 and 42, doctors 9 and 41, dentists 3 and 39, carpenters 1 and 3, electricians 2 and 3, plumbers 1 and 2, power linemen 1 and 2, bricklayers 1 and 1](figures/women_1970_to_2025_lawyers_5_to_42_percent_plumbers_1_to_2_percent/CARD.png)
+
+From 1970 to 2025, women went from 5 to 42 of every 100 American lawyers and from 6 to 66 of every 100 veterinarians, but only from 1 to 2 of every 100 plumbers and pipe fitters, by the 1970 Census and the American Community Survey 2025. What speaks against a big reading: the number of women plumbers more than tripled (4,142 to 13,531), women painters went from 4 to 11 of every 100, the two counts aren't made quite alike, and neither gives a cause.
+
+Folder: [figures/women_1970_to_2025_lawyers_5_to_42_percent_plumbers_1_to_2_percent/](figures/women_1970_to_2025_lawyers_5_to_42_percent_plumbers_1_to_2_percent/) · [LIMITS](figures/women_1970_to_2025_lawyers_5_to_42_percent_plumbers_1_to_2_percent/LIMITS.md)
 
 #### Pan Am said no to men: the 1970 ruling, and who flies and nurses now
 

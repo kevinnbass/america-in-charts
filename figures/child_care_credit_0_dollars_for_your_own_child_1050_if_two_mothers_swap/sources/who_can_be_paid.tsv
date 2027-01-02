@@ -1,0 +1,6 @@
+who	child_care_fund	tax_credit
+day care center	yes	yes
+licensed family or in-home provider	yes	yes
+grandparent or great-grandparent of the child	yes	yes, if not a dependent of the parents
+aunt or uncle of the child	yes	yes, if not a dependent of the parents
+the parent of the child, at home	no	no

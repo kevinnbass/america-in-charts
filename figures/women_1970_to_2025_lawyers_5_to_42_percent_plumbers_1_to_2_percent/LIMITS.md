@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **No cause.** The tables count men and women by job. They don't say whether choice, hiring, schooling, pay or treatment at work made the difference, and they blame nobody.
+- **Two counts, nothing between.** The straight lines on the card join 1970 and 2025. They don't show what happened in the years between.
+- **The two counts aren't made alike.** 1970 counts the "experienced civilian labor force": people at work and people out of work who had worked before. 2025 counts only people at work. That moves the shares little, but it lifts the heads of 1970 somewhat in trades with much unemployment.
+- **Both are samples.** The table of 1970 rests on 5 percent of the people. The 2025 margins at 90% stand in the tables.
+- **Small groups.** The 1,449 women bricklayers of 2025 have a margin of 822, and the 2,108 women among power linemen one of 868. For these two trades the change since 1970 is inside the margin.
+- **The names of some jobs changed.** "Plumbers and pipe fitters" became "plumbers, pipefitters, and steamfitters". "Electric power linemen and cablemen" became "electrical power-line installers and repairers". "Physicians, medical and osteopathic" is one line in 1970; in 2025 it is four, added up here: emergency medicine physicians, radiologists, surgeons and other physicians.
+- **Within the professions it isn't even.** Among surgeons, 22 of every 100 were women in 2025.
+- **Ten jobs, chosen.** The five trades are among the building and power trades with the fewest women. Painters and paperhangers moved more (4.0 to 10.6), and so did jobs outside building, letter carriers among them (7.9 to 37.2). The other building trades in the second table stood between 0.8 and 4.0 in 2025.
+- **The second survey is smaller for these trades.** It has 286 monthly answers for bricklayers and 433 for power linemen, and the same person can answer in several months.
+- **The law of 1992** is quoted for what Congress wrote then. What it cost and what it achieved isn't in these tables.
