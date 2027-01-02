@@ -1,0 +1,7 @@
+year	tests	applications	where_from	what	number	low	high	source_key	where
+2023	85	361645	26 countries and territories	all jobs: odds of a callback, a man for 1 of a woman	0.91	0.86	0.97	pool85	p. 8
+2023	85	361645	26 countries and territories	men's and mixed jobs: the same	0.97	0.91	1.03	pool85	p. 8
+2023	85	361645	26 countries and territories	women's jobs: the same	0.75	0.68	0.83	pool85	p. 8
+2023	57		world	points for a woman in a job with no women	-3.02			pool57	Table 1
+2023	57		world	points for a woman in a job with only women	5.13			pool57	Table 1
+2025	37	243202	United States	all jobs: no certain difference				pool37	abstract

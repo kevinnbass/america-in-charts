@@ -6,7 +6,7 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
-#### Keep your own child at home: no credit. Swap children with a neighbor and pay each other: up to $1,050 each
+#### Child care tax credit: $0 for your own child, up to $1,050 each if two mothers swap
 
 ![Two married mothers next door, $100,000 a family: each keeps her own child, credit $0; they swap children and pay each other, up to $1,050 each in 2026. The tax office's rule: you can't make payments to the parent of your qualifying person if your qualifying person is your child and under age 13. Married mothers with a child under five, 2025: 39 percent want a full-time job, 55 percent have one](figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/CARD.png)
 
@@ -616,6 +616,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### American men: third tallest of 200 countries for those born in 1896, 37th for those born in 1996
+
+![Rank of American men by average height among 200 countries, by year of birth: 3rd for men born in 1896, 37th for men born in 1996](figures/american_men_3rd_tallest_born_1896_and_37th_born_1996/CARD.png)
+
+Among men born in 1896, Americans were the third tallest of 200 countries; among men born in 1996 they rank 37th, at 5 ft 9.7 in, the same height as Americans born in 1952. What speaks against a big reading: the ranks come from a statistical model in which neighbors lie millimeters apart, American men did gain 2.4 inches over the century, and a later study by the same group shows little or no change in recent years instead of a fall.
+
+Folder: [figures/american_men_3rd_tallest_born_1896_and_37th_born_1996/](figures/american_men_3rd_tallest_born_1896_and_37th_born_1996/) · [LIMITS](figures/american_men_3rd_tallest_born_1896_and_37th_born_1996/LIMITS.md)
+
 #### The 2024 platforms of both parties: women 88 times, boys zero
 
 ![Bars for eight words in both platforms. Women 82 and 6, girls 6 and 1, mothers 5 and 1, men 4 and 5; boys, fathers, sons and husbands 0 and 0](figures/women_88_times_boys_zero_in_both_2024_party_platforms/CARD.png)
@@ -1041,6 +1049,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### A man's name in 13 hiring tests: men ahead in 3, women in 6, even in 3, split in 1
+
+![Thirteen hiring tests by year and who got the better chance: men in 1986, 1999 and 2012, women in six, even in three, split in one; 85 pooled tests: even in men's and mixed jobs, women in women's jobs](figures/mens_names_in_13_hiring_tests_men_ahead_in_3_women_in_6_even_in_3/CARD.png)
+
+In 13 hiring tests from 1986 to 2024, men clearly had the better chance in 3 and women in 6, 3 came out even and 1 was split, and 85 pooled tests with 361,645 applications showed no overall edge for men; meanwhile appeals courts for 20 states had backed extra proof from men who sued over their jobs, until June 5, 2025. What speaks against a big reading: the 13 are the tests gathered for these pages and not every test ever made, and in jobs held almost only by men some tests still find women behind.
+
+Folder: [figures/mens_names_in_13_hiring_tests_men_ahead_in_3_women_in_6_even_in_3/](figures/mens_names_in_13_hiring_tests_men_ahead_in_3_women_in_6_even_in_3/) · [LIMITS](figures/mens_names_in_13_hiring_tests_men_ahead_in_3_women_in_6_even_in_3/LIMITS.md)
 
 #### Women in ten jobs, 1970 and 2025: lawyers 5% to 42%, plumbers 1% to 2%
 

@@ -1,0 +1,19 @@
+# What these numbers can't carry
+- **Which tests.** The 13 are the single tests gathered for this page and the linked ones. They are no random draw and no complete list. The pooled study of 85 tests is the better guide to the whole.
+- **Missing, on both sides.** A review of 2023 names more. For women: 869 professors at two American universities (2020), and 775 professors in Iceland, Norway and Sweden (2020), who rated equal women as more competent and more hireable. On the other side it says that tests for jobs below the rank of professor "have often reported significant pro-male hiring advantages", and it groups a test of 2020 with the one of 2012. A pooled study of 2014 found men preferred in men's jobs when people judged made-up candidates.
+- **Overlap.** Some of the 13 are also among the 85. The last row of the card isn't a fourteenth test.
+- **Different things are measured:** callbacks, interviews, rankings, recommendations, pay offered, first job offers. The card only says who came out ahead.
+- **"Even" means no certain edge.** Men were ahead by 12.3 in 100 in Philadelphia in 1994 (130 applications; the second pooled study, which has the numbers, writes New York City, and a pooled study of 2025 names Philadelphia) and by 2.1 in 100 among American graduates in 2018. Both gaps could be chance.
+- **2010, United States, is a count.** The report says that the higher success of women doesn't "imply favoritism" and that perhaps only the strongest women applied. Men got 71 percent of those first offers, because most applicants were men. 17 percent of applicants is the average over the jobs, weighted by offers.
+- **2010, Australia,** tested four kinds of jobs held mostly by women.
+- **1986, 1994 and 1999** are taken from later studies that describe them. Of the Australian test of 2022, only the abstract is used.
+- **1986 and 1994** are the years of the tests. The other years are those of publication.
+- **The pooled study in one number.** Over all jobs a man's odds of a callback were 0.91 for a woman's 1.00 (range 0.86 to 0.97), so women were slightly ahead. In men's and mixed jobs it was 0.97 (0.91 to 1.03), which is even, and in women's jobs 0.75 (0.68 to 0.83). With three more factors taken into account, it is no longer certain that men were behind over all jobs. "No edge for men" is the safe reading.
+- **The closing of women's gap** in the pooled study leans on one large test of 1978.
+- **John and Jennifer.** In 2012, 23 percent of the professors asked took part, in the repeat 6 percent. The gaps in the repeat are smaller. The job was a student's lab job, in 2015 a professor's.
+- **Officials.** The report of 2016 doesn't name the test of 2015 and gives no reason.
+- **The congresswoman's sentence** was handed in for print and goes on to pay, which these tests don't settle.
+- **Extra proof.** The Supreme Court says that four of the five courts "held or suggested" it. A man with direct proof didn't need it, and some men passed the test. The rule of 1981 came from a white worker's case.
+- **Restaurants.** Men who were veterans or belonged to a listed minority could go first, too. In the end, 28,612 grants went to owners with none of the three boxes checked.
+- **Contracts.** $1,340 million is what was obligated in fiscal 2024 under the four codes for women's firms, in dollars of that year. A second copy of the contract records gives $1,320 million. The government spends hundreds of times as much on contracts of all kinds. The dollars by year are in `sources/contracts_held_for_womens_firms.tsv`, each in dollars of its own year, and aren't added up here. The program didn't end in 2024.
+- **Rules and tests.** The ruling of 1981 and the law of 2000 are older than most of these tests. These numbers name no cause for the rules.

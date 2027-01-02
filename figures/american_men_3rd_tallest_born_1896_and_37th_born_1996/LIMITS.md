@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **No exact rank.** The ranks are counted here from the study's estimates. Each estimate has its own uncertainty, and the country file used here carries none. For Dutch men born in 1996 the paper gives 182.5 cm with a range of 180.6 to 184.5. Ranks some places up or down are possible in every year.
+- **The early years lean more on the model.** 72 countries had any data on people born in 1920 or earlier. For the others the model borrows from neighbors and later years. The USA is one of six countries with data even on people born before 1896.
+- **200 countries and territories.** French Polynesia, ahead of American men born in 1996, is a territory.
+- **"The same as 1952" is an average.** 177.14 and 177.13 cm. Between the two, averages were up to 0.4 cm higher.
+- **The smallest gain of any high-income country** is the study's own sentence. Some countries outside that group gained less, among them Pakistan, India, South Africa and Nauru.
+- **No cause.** Height follows from food, illness, growth before birth, genes and more. Neither study separates them for America.
+- **Komlos 2025 compares the tallest birth years with the latest ones,** which makes a fall look as large as it can. For Hispanic men the significance column of his table says 0.10, while his text calls all six groups significant. His abstract gives a standard error of 0.50 for that group, his table 0.77.
+- **His sample holds white, Black and Hispanic Americans.** Asian Americans were left out because there were too few.
+- **Children of immigrants** born in America are in his sample.
+- **The two studies differ on recent years.** The worldwide study has the peak at the birth year 1978 and a fall of 0.4 cm by 1996. Komlos has larger falls from 1980-84. The worldwide group's study of 2020 has little or no change.
+- **Taller isn't better in every way.** The worldwide study ties greater height to less heart disease and to more of some cancers.
+- **Health spending.** "Twice the per-capita average of other wealthy countries" is Komlos's sentence. It names no year and isn't offered here as the reason for anybody's height.

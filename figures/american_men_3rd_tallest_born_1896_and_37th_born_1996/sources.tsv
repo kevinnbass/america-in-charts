@@ -1,0 +1,6 @@
+file_here	address	opened	sha256_of_the_fetched_file	what
+height_men_200_countries_born_1896_to_1996_cm.tsv	https://ourworldindata.org/grapher/average-height-of-men.csv	2027-01-02	0fe7d4ff5be390c881d093fed70a5b18b61bfcba754d1d3fa5537e0c24fb09d8	estimated average height of men, 200 countries, every birth year; every value kept, years set side by side, world regions left out; CC BY
+height_women_200_countries_born_1896_to_1996_cm.tsv	https://ourworldindata.org/grapher/average-height-of-women.csv	2027-01-02	0ec27974f398e2684dea971d97ac8c0c754932e352a9673719c1565571be262b	the same for women; CC BY
+passages.tsv	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4961475/fullTextXML	2027-01-02	064e93ac7692d20e1de772dabde6a677318504339e971cc3bcdb1cc7991765fd	NCD Risk Factor Collaboration, eLife, 2016: the study itself
+passages.tsv	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7658740/fullTextXML	2027-01-02	3bba59aa48ee60950110bfd39991b4304bb65c46291797225e81d585851ab63e	NCD Risk Factor Collaboration, The Lancet, 2020
+komlos_2025_table_2_men.tsv, passages.tsv	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12615308/fullTextXML	2027-01-02	abcd76a153f5ce2d776125f4a0eda21fd6ac8512b312c8c82300bc5dcf79c55d	Komlos, SSM - Population Health, 2025: table 2, rows for men, and passages

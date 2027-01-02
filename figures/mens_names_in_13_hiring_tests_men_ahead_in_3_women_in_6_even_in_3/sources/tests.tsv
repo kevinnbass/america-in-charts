@@ -1,0 +1,14 @@
+order	year	place	how_many	what_of	what_was_tested	man	woman	unit	chance	better	on_card	source_key	where
+1	1986	Australia	1982	résumés	invitations to interview, several jobs		-2.4	points for the woman; standard error 1.2	clear	men	Men got 2.4 more interviews per 100	pool57	text on the first studies
+2	1994	U.S.	130	restaurant applications	restaurant jobs in Philadelphia		-12.3	points for the woman; standard error 8.4	could be chance	neither	Men ahead by 12 in 100, could be chance	pool57; pool37	text on the first studies; the city from pool37
+3	1999	U.S.	238	psychologists	made-up candidate for a professor's job	more often	less often	recommended for the job	clear	men	The man was recommended more often	review2023	section on tenure-track hiring
+4	2010	U.S.	583	first offers in science	real jobs for new professors, 2002 to 2004, six fields		29 of offers, 17 of applicants	percent women	not a test	women	Women: 17% of applicants, 29% of offers	study2010	p. 7, Table S-2; Table 3-3; Table 3-6
+5	2010	Australia	3365	applications, women's jobs	waiter, data entry, customer service, sales	25	32	called back of 100	clear	women	Called back of 100: women 32, men 25	booth2010	Table 2
+6	2012	U.S.	127	professors	one student application for a lab job	30238	26508	dollars of pay offered	clear	men	Jennifer was offered 12% less than John	test2012	Results
+7	2015	U.S.	363	professors	equally strong candidates for a professor's job	32.7	67.3	percent ranked first	clear	women	Ranked first: woman 67%, man 33%	test2015	p. 3
+8	2017	Australia	2108	officials	16 made-up résumés for an executive job	-3.2	2.9	percent against no name	clear	women	Woman's name +2.9%, man's name −3.2%	australia2017	p. 13
+9	2018	U.S.	2106	graduate applications	jobs for new graduates	14.0	11.9	called back of 100	could be chance	neither	Called back of 100: men 14, women 12	grades2018	Table 2 and the text under Figure 1
+10	2021	Sweden	3254	applications	15 occupations	28.5	33.3	positive answers of 100	clear	women	Answered of 100: women 33, men 29	sweden2021	Table 1
+11	2022	U.S.	83000	applications, big companies	entry-level jobs at 108 of the largest companies		0.0184	points for the woman; standard error 0.3	could be chance	neither	Gap: 0.02 contacts per 100	usa2022	pp. 4, 18 and 19, Table II
+12	2022	Australia	12000	applications	12 occupations	around 50% more in men's jobs	men over 40% fewer in women's jobs	callbacks	clear	split	Men ahead in men's jobs, women in women's	australia2022	abstract
+13	2024	U.S.	1293	professors	the test of 2012 run again	34150	35550	dollars of pay offered	clear	women	Jennifer was offered 4% more than John	repeat2024	p. 47
