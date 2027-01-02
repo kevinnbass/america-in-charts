@@ -1,0 +1,6 @@
+Grok 5 went from first training day to beta in 19 days.
+SpaceX trained it on 220,000 Nvidia chips
+SpaceX, "Introducing Grok 5", December 31, 2026: "Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days." Marked yellow: "trained on 220,000 NVIDIA GPUs in 11 days".
+Days after training began on December 12, 2026: Length of the training run 11 days; Beta out, December 31 19 days.
+Both numbers are the company's own. Research and preparation came before December 12, and more training goes on.
+Sources: SpaceX, December 31, 2026; Elon Musk on X, December 31, 2026.

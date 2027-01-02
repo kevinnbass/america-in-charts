@@ -1,0 +1,4 @@
+what	value	words
+training began	2026-12-12	Grok 5 only started training on Dec 12
+length of the run	11	trained on 220,000 NVIDIA GPUs in 11 days
+beta	2026-12-31	We’re launching Grok 5 in beta

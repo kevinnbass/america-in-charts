@@ -1,0 +1,30 @@
+{
+ "title": "Grok 5 went from first training day to beta in *19 days*",
+ "sub": "SpaceX trained it on 220,000 Nvidia chips",
+ "passage": [
+  {
+   "label": "SpaceX, \"Introducing Grok 5\", December 31, 2026",
+   "text": "Grok 5 is the first model using our new C++ stack, ==trained on 220,000 NVIDIA GPUs in 11 days==."
+  }
+ ],
+ "bars": {
+  "head": "Days after training began on December 12, 2026",
+  "rows": [
+   {
+    "name": "Length of the training run",
+    "value": 11,
+    "label": "11 days"
+   },
+   {
+    "name": "Beta out, December 31",
+    "value": 19,
+    "label": "19 days",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "Both numbers are the company's own. Research and preparation came before December 12, and more training goes on.",
+  "Sources: SpaceX, December 31, 2026; Elon Musk on X, December 31, 2026."
+ ]
+}

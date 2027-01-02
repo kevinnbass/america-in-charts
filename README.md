@@ -3916,6 +3916,22 @@ Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/t
 
 ### Science
 
+#### Other AIs asked for weeks. Grok 5 did the job in one night
+
+![Two bars: the other AI agents four days and at least seven more, Grok 5 one night](figures/grok_5_finished_a_200000_line_rewrite_in_one_night_other_ais_asked_for_weeks/CARD.png)
+
+A programmer's other AI agents had worked four days on rewriting a program of 200,000 lines and asked for one to two weeks more; Grok 5 finished it overnight. What speaks against a big reading: it is one user's own account and no test, the other agents aren't named, and Grok 5 may have built on their four days.
+
+Folder: [figures/grok_5_finished_a_200000_line_rewrite_in_one_night_other_ais_asked_for_weeks/](figures/grok_5_finished_a_200000_line_rewrite_in_one_night_other_ais_asked_for_weeks/) · [LIMITS](figures/grok_5_finished_a_200000_line_rewrite_in_one_night_other_ais_asked_for_weeks/LIMITS.md)
+
+#### Grok 5 went from its first training day to its beta in 19 days
+
+![Two bars: the training run took 11 days, and the beta came out 19 days after training began on December 12, 2026](figures/grok_5_from_first_training_day_to_beta_in_19_days/CARD.png)
+
+Training of Grok 5 began on December 12, 2026, took 11 days on 220,000 Nvidia chips, and the beta came out on December 31, 19 days after the start. What speaks against a big reading: both numbers are the company's own, and research and preparation came before December 12.
+
+Folder: [figures/grok_5_from_first_training_day_to_beta_in_19_days/](figures/grok_5_from_first_training_day_to_beta_in_19_days/) · [LIMITS](figures/grok_5_from_first_training_day_to_beta_in_19_days/LIMITS.md)
+
 #### Fauci's diary of January 31, 2020, and his White House answer of April 17, 2020
 
 ![Above, the line of January 31, 2020, from Anthony Fauci's diary; below, his words at the White House on April 17, 2020](figures/fauci_wrote_january_31_2020_what_he_did_not_say_on_april_17_2020/CARD.png)

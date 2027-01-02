@@ -1,0 +1,30 @@
+{
+ "title": "Other AIs asked for weeks. Grok 5 did it in *one night*",
+ "sub": "One programmer's job: rewriting a program of 200,000 lines",
+ "passage": [
+  {
+   "label": "Matt Van Horn on X, January 1, 2027",
+   "text": "[...] my other agents had been working for four days and said it was going to take ==1 to 2 weeks to finish==. And I asked Grok to do it ==overnight, and it succeeded=="
+  }
+ ],
+ "bars": {
+  "head": "Days for the same job",
+  "rows": [
+   {
+    "name": "The other AI agents, at least",
+    "value": 11,
+    "label": "4 days done, 7 more asked"
+   },
+   {
+    "name": "Grok 5",
+    "value": 1,
+    "label": "1 night",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "One user's own account, not a test. The other agents aren't named, and \"1 to 2 weeks\" was their estimate. Grok 5 may have built on their four days.",
+  "Source: Matt Van Horn on X, January 1, 2027."
+ ]
+}
