@@ -6,6 +6,22 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### The same custody case: 56% of judges said yes to the mother, 42% to the father
+
+![Two fields of 100 dots: 56% of the judges said yes when the mother asked, 42% said yes when the father asked](figures/same_custody_case_56_percent_yes_to_the_mother_42_percent_to_the_father_355_judges/CARD.png)
+
+In a test published in 2021, 355 judges in the United States and Canada decided the same made-up custody case, and 56% said yes when the mother asked to move away with the children, 42% when the father did; in another test, published in 2018, 3% of 372 judges gave the father more time than the mother. What speaks against a big reading: these are made-up cases, family court judges came close to equal in the first test (30% and 26%), and the other 97% in the second include judges who split the time evenly.
+
+Folder: [figures/same_custody_case_56_percent_yes_to_the_mother_42_percent_to_the_father_355_judges/](figures/same_custody_case_56_percent_yes_to_the_mother_42_percent_to_the_father_355_judges/) · [LIMITS](figures/same_custody_case_56_percent_yes_to_the_mother_42_percent_to_the_father_355_judges/LIMITS.md)
+
+#### Car seat laws: 57 children saved, about 8,000 never born in 2017, an estimate
+
+![57 dark squares beside about 8,000 red squares, one for each child](figures/car_seat_laws_57_children_saved_8000_never_born_in_2017_an_estimate/CARD.png)
+
+Two economists estimated that State laws on child car seats saved 57 children from death in crashes in 2017 and that about 8,000 children were never born that year because many cars can't fit a third seat. What speaks against a big reading: it is one study and an estimate, another analysis is said to differ considerably, and 8,000 births are 0.2 percent of all births that year.
+
+Folder: [figures/car_seat_laws_57_children_saved_8000_never_born_in_2017_an_estimate/](figures/car_seat_laws_57_children_saved_8000_never_born_in_2017_an_estimate/) · [LIMITS](figures/car_seat_laws_57_children_saved_8000_never_born_in_2017_an_estimate/LIMITS.md)
+
 #### Two counties, two futures: Sumter in Florida and Utah County
 
 ![Everybody by age in two counties: Sumter County in Florida is widest at 75 to 79 with 16 percent of its people, Utah County is widest at 20 to 24 with 13 percent and has wide bars for every age of childhood](figures/sumter_county_7_old_people_for_a_child_utah_county_3_children_for_an_old_person/CARD.png)
@@ -520,6 +536,30 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### The breast cancer stamp raised $101 million, the prostate cancer stamp nothing
+
+![Money each stamp raised for research: breast cancer stamp $101 million, prostate cancer stamp $0](figures/breast_cancer_stamp_101_million_prostate_cancer_stamp_0_1998_to_2026/CARD.png)
+
+The breast cancer research stamp that Congress ordered in 1997 had raised more than $101 million by November 2026, while three bills for the same stamp for prostate cancer (1997, 1997, 1999) had no recorded action after committee, and the prostate cancer stamp of 1999 was sold at the plain price of a letter. What speaks against a big reading: most diseases have no fundraising stamp, the Postal Service long opposed all of them, breast cancer kills more people (42,140 against 36,320 estimated for 2026), and the $101 million isn't adjusted for inflation.
+
+Folder: [figures/breast_cancer_stamp_101_million_prostate_cancer_stamp_0_1998_to_2026/](figures/breast_cancer_stamp_101_million_prostate_cancer_stamp_0_1998_to_2026/) · [LIMITS](figures/breast_cancer_stamp_101_million_prostate_cancer_stamp_0_1998_to_2026/LIMITS.md)
+
+#### The law took the women out of the mine and left the men and the boys from ten up
+
+![Two passages, one above the other: the Supreme Court in 1905 on the hours of bakers, struck down, and in 1908 on the hours of women, upheld](figures/bakers_1905_women_1908_the_law_left_the_men_and_boys_down_the_mine/CARD.png)
+
+In 1842 Britain banned women and girls of every age from underground work in mines and boys only under ten; in 1905 the U.S. Supreme Court struck down a ten-hour limit for bakers, and in 1908 it upheld one for women. What speaks against a big reading: the Court had already upheld an eight-hour day for men in Utah's underground mines, and in 1917 it upheld a ten-hour law for men in mills and factories.
+
+Folder: [figures/bakers_1905_women_1908_the_law_left_the_men_and_boys_down_the_mine/](figures/bakers_1905_women_1908_the_law_left_the_men_and_boys_down_the_mine/) · [LIMITS](figures/bakers_1905_women_1908_the_law_left_the_men_and_boys_down_the_mine/LIMITS.md)
+
+#### Equality has fine print, and men are in it
+
+![Table of five countries with what the law says of a man and of a woman](figures/equal_by_constitution_5_countries_where_the_law_still_tells_a_man_from_a_woman_2027/CARD.png)
+
+In five countries the law still treats a man and a woman differently as of January 2, 2027: life in prison in Russia, a pension at 65 or 60 in Poland, a survivor's pension in Japan, a 3 percent tax in Switzerland and the vote for an equality officer in Germany, and the treaty of 1930 to end forced labor let it go on for a transition with "Only adult able-bodied males" from 18 to 45. What speaks against a big reading: the laws were picked because they name a sex and are no count of the world's laws, courts let most of them stand, the treaty's line has expired, Japan changes its rule in April 2028, and women have it worse in many countries.
+
+Folder: [figures/equal_by_constitution_5_countries_where_the_law_still_tells_a_man_from_a_woman_2027/](figures/equal_by_constitution_5_countries_where_the_law_still_tells_a_man_from_a_woman_2027/) · [LIMITS](figures/equal_by_constitution_5_countries_where_the_law_still_tells_a_man_from_a_woman_2027/LIMITS.md)
+
 #### Washington let Ritalin's limit go from 1,768 kilograms in 1990 to 69,503 in 2026
 
 ![The limit for every year from 1990 to 2026: 1,768 kilograms in 1990, 96,750 from 2013 to 2015, 69,503 in 2026](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/CARD.png)
@@ -833,6 +873,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### 56 jobs in America are at least 95% men, and 98 of 100 power line workers are
+
+![Men out of every 100 workers in fifteen jobs, 2025: from 99 among people who lay sewer and water pipes to 95 among firefighters, against 52 among all American workers](figures/56_jobs_at_least_95_percent_men_power_line_workers_98_percent_2025/CARD.png)
+
+In 2025 at least 95 of 100 workers were men in 56 of the 565 kinds of jobs that the Census Bureau counts, among them 98.4% of power line workers, whose median pay for full-time work all year was $101,093 against $92,170 for college graduates. What speaks against a big reading: the number of jobs depends on how finely they are cut, the pay comparison joins two surveys and isn't by the hour, men with a bachelor's degree or more made $105,800, and most of the 56 jobs pay far less than the power line.
+
+Folder: [figures/56_jobs_at_least_95_percent_men_power_line_workers_98_percent_2025/](figures/56_jobs_at_least_95_percent_men_power_line_workers_98_percent_2025/) · [LIMITS](figures/56_jobs_at_least_95_percent_men_power_line_workers_98_percent_2025/LIMITS.md)
 
 #### Margarine had to be pink in New Hampshire, and Washington taxed it from 1886 to 1950
 
@@ -1667,6 +1715,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Since 2004, 86 federal grant notices had girls in the title and 16 had boys
+
+![86 squares for notices with girls in the title, 16 for notices with boys, 14 of them marked](figures/federal_grant_titles_86_with_girls_16_with_boys_since_2004/CARD.png)
+
+From March 2004 to August 6, 2026, 86 of 83,337 federal grant notices had girls in the title and 16 had boys, 14 of them to enlist men and boys against violence, and a law of January 2002 said that girls take fewer math and science courses than boys, two years after the government's own report had called the courses similar. What speaks against a big reading: these are counts of titles and not of money, 48 of the 86 come from offices that work abroad, among them all 14 that name school or science, many grants without either word help boys, and a commission on Black men and boys became law in 2020.
+
+Folder: [figures/federal_grant_titles_86_with_girls_16_with_boys_since_2004/](figures/federal_grant_titles_86_with_girls_16_with_boys_since_2004/) · [LIMITS](figures/federal_grant_titles_86_with_girls_16_with_boys_since_2004/LIMITS.md)
 
 #### Title IX says no school must favor one sex to even out numbers. James Madison University cut seven men's teams to match them.
 

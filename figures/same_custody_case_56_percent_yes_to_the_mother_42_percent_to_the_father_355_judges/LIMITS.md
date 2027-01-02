@@ -1,0 +1,11 @@
+# What these numbers can't carry
+- **Made-up cases.** Judges read a short case on paper. They saw no parents, heard no witnesses and decided about no real child. The tests don't say how often real judges decide this way.
+- **Second-hand numbers.** The numbers of the first test are taken from a law professor's review of the article in Jotwell, which gives page references to it. Those of the second are taken from two press releases, by the society that stands behind the journal and by the researcher's university. The two articles themselves are named in sources.tsv.
+- **Equal time.** The releases say that 3% of the judges gave the father more time. They don't say how many split the time evenly. An average of half a day a week in favor of the mother is small enough that many judges may have split it evenly.
+- **Not one and the same judge.** In the first test each judge read one version. The comparison is between two halves of the group, not between two answers of one judge.
+- **Who took part.** The first group came from four conferences for judges in the United States and Canada, the second from the courts of one unnamed State. Neither is a sample of all American judges. In the first group the family court judges were at two of the conferences, in 2015 and 2019.
+- **Specialists.** In the first test the gap sits with the judges who were not family court specialists (70% and 48%). Among the specialists it was 30% and 26% and not statistically significant. The second test found more bias with more expertise in family law. The two tests don't agree on this.
+- **Male and female judges.** The gap was 18 points among men and 8 among women, and the authors note that this difference was not statistically significant.
+- **Two different questions.** The first test asks whether a parent may move away with the children, the second how their time is divided. The percentages can't be compared with each other.
+- **Why** the judges answered differently: the first test gives no reason. In the second, belief in traditional roles went along with more time for the mother.
+- **Our arithmetic.** 97% is 100 less 3. Two thirds of 70% and one third of 30% make 57%, and the same for the father makes 41%, close to the printed 56% and 42%.

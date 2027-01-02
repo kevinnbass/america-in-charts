@@ -1,0 +1,17 @@
+# Limits
+
+- **The first line of the post is an opinion.** So are "Old enough, for a boy" and "His was his own problem".
+- **The law of 1842 had two dates.** Girls under 18 had to be out within three months, all other women by March 1, 1843, as Lord Ashley told the House of Commons on May 16, 1843, when he also spoke of mines that broke it: https://api.parliament.uk/historic-hansard/commons/1843/may/16/mines-and-collieries-bill
+- **The text of the law of 1842 isn't quoted.** Its content stands here as the Home Secretary summed it up on August 6, 1842. The preamble in `sources/passages.tsv` comes from the bill of June 22, before the House of Lords changed it. That bill let boys stay who were nine and already at work in a mine.
+- **The ban was on work underground.** The bill left work above ground open to everybody.
+- **Conditions differed by district.** In South Staffordshire, Shropshire and Durham, among others, no women or girls worked below. Coal owners and some members said that the commissioners' report was overdrawn.
+- **Lord Ashley's sentence on the children is indirect speech**, as Hansard printed debates in 1842. The whole of it: "His reply was, that he could not help himself; and that he was disposed to sacrifice the children in order to save the women." The scan that we read has a misprint at "not". "The children" are boys here because the bill took out females of every age. The changes that he was asked to accept went beyond the age: the House of Lords also kept apprentices in the mines.
+- **The worry about the bend of the back** is a clergyman's, passed on by a member who said that the age was a matter to be discussed later.
+- **The Court's words of 1905 are about laws of that kind in general.** The case was about a bakery in Utica, New York, and a limit of ten hours a day and sixty a week.
+- **Paragraph numbers** are those of Cornell's Legal Information Institute.
+- **The masks.** The power company gave respirators to its engineers after seven or eight months of work. The men who dug worked for another firm, the contractor. Another witness saw two engineers with masks. The subcommittee found that the contractor's men had none. The number of about 2,000 men without masks is the same engineer's.
+- **Did the rules for mines cover the tunnel?** The sources differ. The West Virginia Encyclopedia says that the enforcement for miners did not apply, and a witness of the U.S. Bureau of Mines thought so too (page 185). The engineer told of inspections by the State's Bureau of Mines and of orders that were evaded (page 55). The post says only what he saw.
+- **The mother's testimony.** She gave the sons' ages as 23, 21 and 18. A social worker who spoke before her gave the youngest as 17 when he started and told the order of the deaths differently. The mother spoke of 13 months between the first death and the last, and the days that she named are 16 months apart. Lungs of two sons were examined, she said. What was found in them isn't in her testimony; the doctors had told her from the X-rays that the boys had silicosis (page 38).
+- **476** stands in the resolution that the subcommittee considered, not in its findings. Its report says "many died".
+- **About 20,000 men picked by the draw** is 43 percent of about 48,000, both rounded by the government in 2007. The others chose mining over the forces or volunteered from the forces.
+- **The badge** was announced on June 20, 2007, and the first was planned for March 2008.

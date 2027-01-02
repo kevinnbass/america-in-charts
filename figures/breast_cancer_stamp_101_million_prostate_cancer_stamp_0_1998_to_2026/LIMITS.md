@@ -1,0 +1,13 @@
+# What these numbers can't carry
+- **"At least three" bills.** The count is of House and Senate bills since 1993 whose official title asks for a fundraising stamp for prostate cancer. A bill that asked for one only inside its text isn't in it.
+- **Last action.** It is the last one in the Library of Congress's record of each bill. For all three prostate cancer bills it is a referral to a committee or subcommittee. The record gives no reason.
+- **Money raised.** The Postal Service prints "more than $101 million". Its reasonable costs come off before the money is passed on. By June 2007, $54.6 million had been raised, and $38.2 million and $16.4 million had been passed to the National Institutes of Health and the Defense Department.
+- **Dollars of each year.** The sums aren't adjusted for inflation. The Postal Service prints one total, not one for every year.
+- **About nine cents.** $101 million divided by 1.1 billion stamps, both rounded by the Postal Service. The extra was 8 cents in 1998 and has changed with the prices since.
+- **$0 for the stamp of 1999.** It was sold at 33 cents, the price of a letter since January 10, 1999, so it carried no extra for a cause. The bulletin says it was issued to raise awareness. "Sticker" stands for a self-adhesive stamp; the bulletin lists the gum as self-adhesive.
+- **The bulletin** is read from a scan kept by a stamp collectors' site, not from the Postal Service's own.
+- **The two stamps withdrawn** are counted as of June 2007, when both were off sale.
+- **Deaths.** The figures for 2026 are projections by the American Cancer Society, printed by the National Cancer Institute, not counts. Breast cancer is women only; some men die of it, too. The rates of 18.9 are averages of 2020 to 2024, adjusted for age.
+- **The page is about stamps, not about all money for research.** Congress pays for prostate cancer research in other ways: the Defense Department's program for it has run since 1997.
+- **The awards.** The 80 are those of the Defense Department's program alone. The stamp paid for 45 in full and part of 35.
+- **The law** lets the breast cancer stamp be sold through December 31, 2027. Bills to extend it were introduced in April 2026.

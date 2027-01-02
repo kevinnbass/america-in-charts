@@ -1,0 +1,38 @@
+key	place	language	words	translation
+treaty_aim	Article 1, paragraph 1	English	undertakes to suppress the use of forced or compulsory labour in all its forms within the shortest possible period.	
+treaty_transition	Article 1, paragraph 2	English	recourse to forced or compulsory labour may be had, during the transitional period, for public purposes only and as an exceptional measure	
+treaty_who	Article 11, paragraph 1	English	Only adult able-bodied males who are of an apparent age of not less than 18 and not more than 45 years may be called upon for forced or compulsory labour.	
+treaty_share	Article 11, paragraph 2	English	shall in no case exceed 25 per cent.	
+treaty_days	Article 12, paragraph 1	English	shall not exceed sixty days	
+protocol	Protocol of 2014, Article 7	English	The transitional provisions of Article 1, paragraphs 2 and 3, and Articles 3 to 24 of the Convention shall be deleted.	
+protocol_expired	Protocol of 2014, preamble	English	the transitional period provided for in the Convention has expired	
+russia_code	Criminal Code, Article 57, part 2	Russian	Пожизненное лишение свободы не назначается женщинам, а также лицам, совершившим преступления в возрасте до восемнадцати лет, и мужчинам, достигшим к моменту вынесения судом приговора шестидесятипятилетнего возраста.	Life imprisonment is not imposed on women, nor on persons who committed the crimes under the age of eighteen, nor on men who had reached the age of sixty-five when the court gave its sentence.
+russia_court_law	Judgment, paragraph 16	English	Life imprisonment may not be imposed on women, persons who were under eighteen years of age at the time they committed the offence or men who were sixty-five or older at the time the conviction was pronounced.	
+russia_court_vote	Judgment, operative part 2	English	Holds, by ten votes to seven, that there has been no violation of Article 14 of the Convention, taken in conjunction with Article 5, as regards the difference in treatment on account of sex.	
+russia_equal	Constitution of Russia, Article 19, paragraph 3	English text of constitution.ru	Man and woman shall enjoy equal rights and freedoms and have equal possibilities to exercise them.	
+swiss_tax	ch.ch	English	The tax is set at 3% of annual net income, but at least CHF 400 per year.	
+swiss_years	ch.ch	English	The exemption tax has to be paid for 11 years.	
+swiss_men	ch.ch	English	Swiss men who do not perform military or civilian service are required to pay Military Service Exemption Tax	
+swiss_equal	Federal Constitution, Article 8, paragraph 3	English	Men and women have equal rights.	
+swiss_duty	Federal Constitution, Article 59, paragraph 1	English	Every Swiss man is required to do military service.	
+swiss_women	Federal Constitution, Article 59, paragraph 2	English	Military service is voluntary for Swiss women.	
+swiss_levy	Federal Constitution, Article 59, paragraph 3	English	Any Swiss man who does not do military or alternative service is liable to pay a tax.	
+swiss_initiative	Decree of June 20, 2025, Article 1, new Article 59(1)	German	Jede Person mit Schweizer Bürgerrecht leistet einen Dienst zugunsten der Allgemeinheit und der Umwelt.	Every person with Swiss citizenship performs a service for the benefit of the community and the environment.
+swiss_vote	Decree of August 17, 2026, paragraph 1	German	die Volksinitiative ist vom Volk mit 2 014 886 Nein gegen 379 638 Ja und von allen Ständen abgelehnt worden	the initiative was rejected by the people with 2,014,886 no against 379,638 yes and by all the cantons
+swiss_court	Ruling 2C_1051/2016, section 3.4	German	Dies stellt eine in der Verfassung selber enthaltene Ausnahme von Art. 8 Abs. 2 und 3 BV dar.	This is an exception from Article 8, paragraphs 2 and 3, that the constitution itself contains.
+swiss_court_sum	Jusletter, April 23, 2018	German	im Widerspruch zu Art. 8 Abs. 2 und 3 BV steht	stands in contradiction to Article 8, paragraphs 2 and 3, of the constitution
+japan_husband	Employees' Pension Insurance Act, Article 59, paragraph 1, no. 1	Japanese	夫、父母又は祖父母については、五十五歳以上であること。	For a husband, parents or grandparents: being fifty-five or older.
+japan_wife	the same act, Article 63, paragraph 1, no. 5	Japanese	遺族厚生年金の受給権を取得した当時三十歳未満である妻	a wife who was under thirty when she acquired the right (only her claim ends after five years)
+japan_sixty	the same act, Article 65-2	Japanese	受給権者が六十歳に達するまでの期間、その支給を停止する。	payment is suspended until the person entitled reaches the age of sixty
+japan_idea	Paper 4, July 30, 2024, page 2	Japanese	夫は就労して生計を立てることが可能であるという考えの下	on the idea that a husband can work and earn his living
+japan_2028	Ministry page on the reform	Japanese	2028年４月	April 2028
+japan_equal	Constitution of Japan, Article 24	English text of the House of Representatives	with the equal rights of husband and wife as a basis.	
+germany_vote	Federal Equality Act, section 19, paragraph 4	German	Wahlberechtigt und wählbar sind die weiblichen Beschäftigten der Dienststelle.	The female employees of the office are entitled to vote and to be elected.
+germany_help	the same act, section 25, paragraph 2, no. 3	German	einzelne Beschäftigte bei Bedarf zu beraten und zu unterstützen	to advise and support individual employees where needed
+germany_equal	Basic Law, Article 3, paragraph 2	English text of the Federal Ministry of Justice	Men and women shall have equal rights.	
+poland_equal	Constitution, Article 33, paragraph 2	Polish	Kobieta i mężczyzna mają w szczególności równe prawo do kształcenia, zatrudnienia i awansów, do jednakowego wynagradzania za pracę jednakowej wartości, do zabezpieczenia społecznego oraz do zajmowania stanowisk	Women and men have in particular an equal right to education, employment and promotion, to the same pay for work of the same value, to social security and to hold offices
+poland_age	Pension act, Article 24, paragraph 1	Polish	co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn	at least 60 years for women and at least 65 years for men
+poland_court	K 63/07, operative part	Polish	jest zgodny z art. 32 i art. 33 Konstytucji Rzeczypospolitej Polskiej.	is consistent with Articles 32 and 33 of the Constitution of the Republic of Poland
+poland_complaint	K 63/07, reasons, I.1	Polish	skutkuje dyskryminacyjnym traktowaniem kobiet w zabezpieczeniu społecznym	results in discriminatory treatment of women in social security
+poland_men	World Bank, 2024	data	74.8	life expectancy at birth, male, years
+poland_women	World Bank, 2024	data	82.2	life expectancy at birth, female, years

@@ -1,0 +1,12 @@
+file_here	address	opened	sha256_of_the_saved_page	what
+passages.tsv	https://chicagounbound.uchicago.edu/jle/vol67/iss3/1/	2027-01-02	0a1f208abf9233f62e2b6546bd9da49e443f78944442db0aaf8e00126a05e448	abstract of the study, 2024
+none	https://www.jordannickerson.com/IA/IA_NS.pdf	2027-01-02	75db0d295467286d0537bf9fab2328151fc94c58e1e8f0877a86d6f7af18e9ef	the authors' Internet Appendix
+passages.tsv	https://reason.com/2020/12/14/are-car-seat-laws-driving-down-americas-birthrate/	2027-01-02	c3b896d3bc2cbd1a6bf5baf3434d8a7ae5cc6a24593eb04eca1765faec0a7ff6	Reason, December 14, 2020
+passages.tsv	https://ifstudies.org/blog/this-item-in-your-back-seat-might-reduce-the-number-of-kids-you-have	2027-01-02	059789c29f5fccb282abff3c874d7d943ed8faba675a272334a5e1edb7696fe5	Institute for Family Studies, October 5, 2020
+states.tsv	https://www.iihs.org/research-areas/seat-belts/seat-belt-law-table	2027-01-02	afc89348b68bed2ffb211094fa9f1a7ab5b047c590e7c6a8c545a6c80d3366d3	State laws, January 2027
+passages.tsv	https://www.iihs.org/research-areas/child-safety	2027-01-02	668d8cc5c1b698edeadb4fe5ebe3664cb64cb88473baa471c6b3324bcd993bdf	child safety, Insurance Institute for Highway Safety
+passages.tsv	https://www.govinfo.gov/content/pkg/PLAW-109publ59/html/PLAW-109publ59.htm	2027-01-02	fc0c9aa092fccc5cba180aaacb76a69d4e36cf77e9f1be7d375b34a6a5962cf9	Public Law 109-59, August 10, 2005
+passages.tsv	https://clerk.house.gov/evs/2005/roll453.xml	2027-01-02	c364e880db9e485e635e059878ca76b1021b36bc7b943b56cc8eae26e7c5d2d4	House Roll Call 453, July 29, 2005
+none	https://whatthefact.app	2027-01-02	5e996958bda63fcf8a991f62123a2841b056961c5fc590a3c3e586daf82f5061	What the Fact, "Is mandating car seats the fastest way to kill the birth rate?", November 26, 2026
+none	https://delcode.delaware.gov/title21/c048/index.html	2027-01-02	afcd95172bdc545f4e3424f6855e8d26fd950f6981a4ff34fb95f2feeea0b859	Delaware Code, title 21, section 4803
+passages.tsv	https://data.cdc.gov/d/e6fc-ccez	2027-01-02	row read from a database copy	births by year, row 2017

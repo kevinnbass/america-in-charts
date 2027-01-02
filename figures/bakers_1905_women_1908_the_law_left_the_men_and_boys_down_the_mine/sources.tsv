@@ -1,0 +1,14 @@
+file_here	address	opened	sha256_of_the_saved_page	what
+passages.tsv	https://api.parliament.uk/historic-hansard/commons/1842/jun/07/employment-of-women-and-children-in	2027-01-02	75fa314f8f1fb411024897b6e24ca5f91a45c4f73a81d6580c6027b5049521d1	House of Commons, June 7, 1842
+passages.tsv	https://api.parliament.uk/historic-hansard/commons/1842/jun/22/mines-and-collieries	2027-01-02	612ac8f62abb8ce20c6b85835702d187f4394c443014c450c0c681fbccf024eb	House of Commons, June 22, 1842
+passages.tsv	https://api.parliament.uk/historic-hansard/lords/1842/jul/14/mines-and-collieries	2027-01-02	21a795ee5023c89a7d3407c778bdc1d3b95976a2e8bf0c5378b716b5b4162a0e	House of Lords, July 14, 1842
+passages.tsv	https://api.parliament.uk/historic-hansard/commons/1842/aug/06/mines-and-collieries-bill	2027-01-02	ed5648768125341e664975fb29b808fd0a11582f65cecd3398263e401e9878e1	House of Commons, August 6, 1842
+passages.tsv	http://www.scottishmining.co.uk/388.html	2027-01-02	69dd24c3c153c9ce0011c0de0f9371fdacfc085797ad717e6450332a2a1d7da1	The bill as of June 22, 1842
+passages.tsv	https://www.law.cornell.edu/supremecourt/text/198/45	2027-01-02	ff73aa686637b9eb03bf36fe42ecbbc50af382479f51ad05ab1ecde1913cbc76	Lochner v. New York, 1905
+passages.tsv	https://www.law.cornell.edu/supremecourt/text/208/412	2027-01-02	1538a554522d5d9f6e00946f3a177cc9b9afa7fa253421b730b7ed5e97777bcd	Muller v. Oregon, 1908
+passages.tsv	https://www.law.cornell.edu/supremecourt/text/240/328	2027-01-02	cb81e373e8c066504b629571edf97069fbfb5a3d57b8e3be19f1348646423bd3	Butler v. Perry, 1916
+passages.tsv	https://www.law.cornell.edu/supremecourt/text/243/426	2027-01-02	c4fc5d1450e26699509b5450ca1f587b0110d01ed09c8b754ad6653c472fc0fa	Bunting v. Oregon, 1917
+passages.tsv	https://www.wvencyclopedia.org/entries/313	2027-01-02	3879312eee4369c72326aa26f1244b79585fd0e4bf2f98a6648853548436189e	The West Virginia Encyclopedia, Hawks Nest Tunnel Disaster
+passages.tsv	https://hawksnestnames.org/s/An_Investigation_Relating_to_Health_Cond.pdf	2027-01-02	b48b8538ccb5cfe0bac55684c15fc0d13a0d0b723f3cb69ea759a0cfc6c2c419	House Committee on Labor, hearings on H.J. Res. 449, 1936, 203 printed pages
+passages.tsv	https://api.parliament.uk/historic-hansard/commons/1943/dec/02/coalmining-compulsory-recruitment	2027-01-02	dc265afeeae1d16f8629ce2b373e81b52cea1bdf39ad59d0db3a2d4490fb908d	House of Commons, December 2, 1943
+passages.tsv	https://www.theyworkforyou.com/wms/?id=2007-06-20b.101WS.2	2027-01-02	3cb93fb9569789fa404d49702e33cfde454b3690f1835e922af19acf52511764	House of Commons, written statement, June 20, 2007

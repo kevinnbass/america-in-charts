@@ -1,0 +1,6 @@
+country	a_man	a_woman	passages
+Russia	Can get life in prison	Can't get life in prison	russia_code
+Poland	Can retire at 65	Can retire at 60	poland_age
+Japan	Widowed at 54: no survivor's pension	Widowed at 30: a pension for life	japan_husband, japan_wife
+Switzerland	Doesn't serve: pays a 3% tax	Doesn't serve: pays nothing	swiss_levy, swiss_women, swiss_tax
+Germany	Can't vote for the equality officer	Votes, and can be elected	germany_vote

@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **Estimates from a survey.** The American Community Survey asks a sample of households. The tables print the bureau's 90% margins. For the share of men the margin is worked out here with the bureau's formula, on the smaller of the two sexes.
+- **Near the line of 95.** 31 of the 56 jobs are at 95% or more even at the low end of their margin. The other 25 could be just under, and 34 jobs just under 95% could be just over. Small jobs move from year to year: crane operators were at 98.4% in 2024 and a hair under 95% in 2025, so they are not among the 56.
+- **How jobs are cut.** The table has 565 kinds of jobs. Roofers and carpenters are two jobs, all registered nurses are one. A finer or coarser list gives another number than 56.
+- **A second survey.** In the twelve months from December 2025 to November 2026 the Current Population Survey, with much smaller samples for each job, gives 99.6% men among line workers, 53 jobs with at least 95% men and 11 with at least 95% women.
+- **Who is counted.** Employed civilians 16 and older, by main job. Where people work in two jobs, only one counts.
+- **Two surveys in the pay comparison.** Line workers come from the American Community Survey 2025 (16 and older), college graduates from the Current Population Survey 2026, which asks for pay in 2025 (25 and older). Both are medians for people who worked full time all year. The American Community Survey asks all year round about the past 12 months, so part of its pay was earned in 2024.
+- **Within one survey.** In the person file of 2024 line workers had a median wage of $91,372. Everybody with a bachelor's degree or more had $86,296, those 25 and older $90,357, those with a bachelor's degree and no higher $81,220. So the lead was small in 2024 if only graduates of 25 and older are taken. On January 2, 2027, the newest person file was the one for 2024.
+- **By the year, not by the hour.** Line workers put in longer hours than most, and overtime is in their pay. No pay by the hour is given here.
+- **Margins for pay.** Line workers: $783 in 2025 and $2,310 in 2024. People name round numbers, which makes a median jump; the step from $91,979 to $101,093 doesn't prove a raise of that size. The workbook on pay by degree has its own standard errors.
+- **Men and women with a degree.** The median of all graduates lies between men's ($105,800) and women's ($81,000).
+- **Before 5 a.m.** Workers who travel to work, soldiers included, by the time they usually leave, from midnight to 4:59. People who work at home aren't in it, nor are those already on a night shift. Men are 53% of all who leave home for work.
+- **Why** so few women work in these jobs, or so few men in others, is not measured here.
+- **Paid jobs only.** Work for children and the home isn't in these tables.
