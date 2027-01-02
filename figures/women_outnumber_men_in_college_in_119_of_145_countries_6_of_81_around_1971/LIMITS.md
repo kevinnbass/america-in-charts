@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Heads, not chances.** The count says how many women and men are enrolled. It doesn't say how likely a young woman or a young man is to go. Where a country has more young men than young women, as India and China do, heads make women look further behind.
+- **Enrolled, not finished.** The rows count students, not degrees.
+- **Different years.** The newest count is from 2022 in 3 countries, 2023 in 10, 2024 in 72, 2025 in 52 and 2026 in 8.
+- **Which countries.** The 193 member states of the United Nations. Territories such as Hong Kong, Puerto Rico and Aruba and the observer state Palestine aren't in it. With them UNESCO's rows have 157 places and women ahead in 131.
+- **Missing countries.** 48 member states have no count for 2022 or later, among them Afghanistan, Ethiopia, Nigeria and Chad. In the older counts of those four, men were ahead.
+- **Around 1971.** The year is 1971 in 74 of the 81 countries, 1970 in 4 and 1972 in 3. The six countries where women led: Bahrain, Belize, Bulgaria, Fiji, the Philippines and Russia. With the first of the three years instead, women led in 5; with the last, in 6.
+- **81 isn't the world.** 101 of today's member states have a count around 1971; 81 of them also have one for 2022 or later.
+- **Rows with zero.** A few small countries report 0 women and 0 men, for years without a college of their own. Those years are left out.
+- **What counts as college changed.** UNESCO revised its classes of education in 1997 and 2011. The rows are one series, and a step between 1971 and now can hold a change of definition.
+- **Students abroad.** They count where they study, not where they come from.
+- **The UNESCO report on boys** is about school from first grade up, and its review covered policy papers of 19 chosen countries. It isn't a census of all countries. It was published in 2022; policies since then aren't in it.
+- **The goal of the United Nations** was written for girls' and women's sake, under the title "Promote gender equality and empower women". Its words are "gender disparity".
+- **America, 1974 and 2024.** These are survey numbers: people of 16 to 24 who finished high school that year and were in college in October. Standard errors: 1.8 and 1.9 points in 1974, 2.5 and 2.9 in 2024. The boys' lead of 3.5 points in 1974 is within the margin of error; in 1973 it was 6.6 and in 1972 6.7. The girls' lead jumps from year to year: 14.6 in 2021, 8.8 in 2022, 7.7 in 2023, 14.1 in 2024.
+- **The law of 1974** names unfair programs as its reason, not this gap, and says that men may take part in its programs.
+- **Why it turned:** the counts give no cause.

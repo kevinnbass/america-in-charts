@@ -6,6 +6,38 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Singapore: "stop at two" in 1972, "have three" in 1987, 0.87 births per woman in 2025
+
+![Births per woman in Singapore from 1960 to 2025 with the two slogans at 1972 and 1987](figures/singapore_stop_at_two_1972_have_three_1987_births_per_woman_0_87_in_2025/CARD.png)
+
+In 1972 Singapore told its people to stop at two children, and births per woman went from 3.04 that year to 2.07 in 1975; in 1987 the slogan became "Have three, or more if you can afford it", and births per woman went from 1.62 that year to 0.87 in 2025. What speaks against a big reading: births were falling before 1972 (5.76 in 1960), they fell in Hong Kong, South Korea and Thailand as well, they rose for a short time after 1987, and the numbers name no cause.
+
+Folder: [figures/singapore_stop_at_two_1972_have_three_1987_births_per_woman_0_87_in_2025/](figures/singapore_stop_at_two_1972_have_three_1987_births_per_woman_0_87_in_2025/) · [LIMITS](figures/singapore_stop_at_two_1972_have_three_1987_births_per_woman_0_87_in_2025/LIMITS.md)
+
+#### Baptisms and funerals: Catholic Church in Germany, 1953 to 2025, and three other churches
+
+![Baptisms and funerals in the Catholic Church in Germany, every year from 1953 to 2025: 513,500 baptisms and 259,700 funerals in 1964, 109,047 and 203,527 in 2025](figures/german_catholics_513500_baptisms_in_1964_109047_in_2025_while_funerals_went_259700_to_203527/CARD.png)
+
+In 1964 the Catholic Church in Germany counted 513,500 baptisms and 259,700 funerals, and in 2025 it counted 109,047 baptisms and 203,527 funerals, so almost two to one turned into almost one to two. What speaks against a big reading: 1964 was the top of the baby boom, 307,149 people left that church in 2025 alone, and the Catholic Church in America still has more baptisms than funerals.
+
+Folder: [figures/german_catholics_513500_baptisms_in_1964_109047_in_2025_while_funerals_went_259700_to_203527/](figures/german_catholics_513500_baptisms_in_1964_109047_in_2025_while_funerals_went_259700_to_203527/) · [LIMITS](figures/german_catholics_513500_baptisms_in_1964_109047_in_2025_while_funerals_went_259700_to_203527/LIMITS.md)
+
+#### A Chinese baby had about eleven cousins around 1950, has about two in the 2020s, and is expected to have one around 2095
+
+![Cousins of a Chinese newborn as small figures: eleven around 1950, two in the early 2020s, one expected around 2095](figures/chinese_baby_11_cousins_around_1950_2_in_the_2020s_1_expected_around_2095/CARD.png)
+
+An average Chinese newborn had about 11 cousins around 1950, has about 2 in the early 2020s and is expected to have 1 around 2095; an American woman aged 35 to 39 went from about 15 to about 10, with 6 expected (demographers' estimates for nearly every country, PNAS 2023). What speaks against a big reading: these are estimates from a model of births and deaths and the last number is a projection (0.7 to 1.5 for China), the start in 1950 rests on an assumption, and another team finds that grown Chinese of 2020 had more cousins than those of 1950, so that the loss falls on the children.
+
+Folder: [figures/chinese_baby_11_cousins_around_1950_2_in_the_2020s_1_expected_around_2095/](figures/chinese_baby_11_cousins_around_1950_2_in_the_2020s_1_expected_around_2095/) · [LIMITS](figures/chinese_baby_11_cousins_around_1950_2_in_the_2020s_1_expected_around_2095/LIMITS.md)
+
+#### The "catalogue of horrors" of 1967, and births per woman in America: 2.56 then, 1.63 in 2024
+
+![The passage of 1967 as printed in Science, page 739, with taxes and inflation, scarce homes, mothers forced to work and little child care marked in yellow](figures/catalogue_of_horrors_1967_births_per_woman_2_6_in_1967_1_6_in_2024/CARD.png)
+
+In 1967 a Berkeley professor listed in Science what it would take to lower the birth rate (taxes and inflation, scarce homes, mothers forced to work, little child care) and called it "a catalogue of horrors"; births per woman in America went from 2.56 that year to 1.63 in 2024. What speaks against a big reading: he rejected the list and expected no government to do it, nothing here shows a plan or a cause, and men's incomes and the number of homes did grow.
+
+Folder: [figures/catalogue_of_horrors_1967_births_per_woman_2_6_in_1967_1_6_in_2024/](figures/catalogue_of_horrors_1967_births_per_woman_2_6_in_1967_1_6_in_2024/) · [LIMITS](figures/catalogue_of_horrors_1967_births_per_woman_2_6_in_1967_1_6_in_2024/LIMITS.md)
+
 #### Japan: 10,847 newborns for each person of 100 in 1963, seven in 2025
 
 ![10,847 dots for the babies born in Japan in 1963 for each person of 100 or older, and seven dots for 2025](figures/japan_10847_newborns_per_person_of_100_in_1963_seven_in_2025/CARD.png)
@@ -543,6 +575,30 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Britain counted 2.1 million men under "violence against women and girls" in the year to March 2026
+
+![Britain files battered husbands under violence against women: 2.1 million men were counted in a single year, with the Home Office's answer of December 2025 on a separate strategy](figures/britain_counts_2_1_million_men_under_violence_against_women_and_girls_2026/CARD.png)
+
+Britain's government promised in December 2025 to halve violence against women and girls within ten years, and the count it measures that by held an estimated 2.1 million men and 3.2 million women in England and Wales in the year to March 2026, while it turned down calls for a separate strategy for men and boys. What speaks against a big reading: the count takes in every kind of domestic abuse, sexual victimization and stalking, not only beatings, women are victims more often, and since 2026 the government has a Minister for Men and Boys, with a first national summit planned for early 2027.
+
+Folder: [figures/britain_counts_2_1_million_men_under_violence_against_women_and_girls_2026/](figures/britain_counts_2_1_million_men_under_violence_against_women_and_girls_2026/) · [LIMITS](figures/britain_counts_2_1_million_men_under_violence_against_women_and_girls_2026/LIMITS.md)
+
+#### More American men and boys dead of overdoses than people in San Francisco
+
+![Deaths of men and boys by year, 1999 to 2024, with women and girls as the thin line](figures/more_men_and_boys_dead_of_overdoses_than_people_in_san_francisco_877716_from_1999_to_2024/CARD.png)
+
+Drug overdoses killed 877,716 men and boys in the United States from 1999 to 2024, more than the 826,079 people who lived in San Francisco in 2025, and the law on the federal drug treatment grant says "woman" or "women" 25 times and "man" or "men" not once. What speaks against a big reading: the money set aside for pregnant women and mothers is small and most of the grant is open to men, the count covers the words of one law and not who gets treated, and deaths have fallen since 2022.
+
+Folder: [figures/more_men_and_boys_dead_of_overdoses_than_people_in_san_francisco_877716_from_1999_to_2024/](figures/more_men_and_boys_dead_of_overdoses_than_people_in_san_francisco_877716_from_1999_to_2024/) · [LIMITS](figures/more_men_and_boys_dead_of_overdoses_than_people_in_san_francisco_877716_from_1999_to_2024/LIMITS.md)
+
+#### Four fathers the law put aside: Illinois 1972, Alabama 1981, New York 1983, California 1989
+
+![Six printed lines of the Supreme Court's ruling of 1983: By mailing a postcard to the putative father registry, he could have guaranteed that he would receive notice. Below, 5 weeks and 6 to 3](figures/four_fathers_the_law_put_aside_illinois_1972_alabama_1981_new_york_1983_california_1989/CARD.png)
+
+In 1979 a New York judge approved a girl's adoption by her stepfather five weeks after another man had sued to be named her father, and because that man wasn't on a State list, nobody had to tell him; the U.S. Supreme Court upheld it in 1983 by 6 to 3, and three more rulings show the law putting fathers aside in Illinois (until 1972), Alabama (until 1981) and California (upheld in 1989, 5 to 4, against a 98 percent blood test). What speaks against a big reading: these are four picked rulings and not a count, two of the rules were struck down, the New York man had never supported the girl and the postcard would have brought him a hearing and not a win, and California's husband was raising the child.
+
+Folder: [figures/four_fathers_the_law_put_aside_illinois_1972_alabama_1981_new_york_1983_california_1989/](figures/four_fathers_the_law_put_aside_illinois_1972_alabama_1981_new_york_1983_california_1989/) · [LIMITS](figures/four_fathers_the_law_put_aside_illinois_1972_alabama_1981_new_york_1983_california_1989/LIMITS.md)
 
 #### Saturday, 9 p.m.: young men with a friend went from 22% to 11%, in an empty room from 15% to 30%
 
@@ -1748,6 +1804,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Women outnumber men in college in 119 of 145 countries
+
+![One dot for each of 145 countries: men are more numerous in 26, women in 119](figures/women_outnumber_men_in_college_in_119_of_145_countries_6_of_81_around_1971/CARD.png)
+
+Around 1971, men outnumbered women among college students in 75 of 81 countries; in the newest counts women outnumber men in 62 of the same 81, and in 119 of all 145 United Nations member states with a count for 2022 or later. What speaks against a big reading: these are numbers of students and not chances, China and India still have slightly more men, 14 countries are within 3 percent of even, and 48 member states have no count since 2022.
+
+Folder: [figures/women_outnumber_men_in_college_in_119_of_145_countries_6_of_81_around_1971/](figures/women_outnumber_men_in_college_in_119_of_145_countries_6_of_81_around_1971/) · [LIMITS](figures/women_outnumber_men_in_college_in_119_of_145_countries_6_of_81_around_1971/LIMITS.md)
+
 #### A Chicago high school with 47 classrooms and 29 students, fall 2026
 
 ![47 boxes for the classrooms of Douglass Academy, each with 24 dots for seats. 29 dots are dark, one for each student](figures/29_students_47_classrooms_a_chicago_high_school_in_2026/CARD.png)
@@ -2069,6 +2133,14 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### Washington's 2012 pat-down rule for prisons covers women, and 93 percent of the prisoners were men
+
+![The rule's sentence with the words "of female inmates" marked; 93% of the people in prison were men; the Justice Department's reason: a ban for men "would impose significant financial costs and could limit employment opportunities for women"](figures/prison_pat_down_rule_of_2012_covers_women_not_the_93_percent_who_were_men/CARD.png)
+
+A federal rule of 2012 bans pat-downs of women in prisons and jails by male guards, except in an emergency, and has no such ban for men, who were 93 percent of the people in prison; the Justice Department wrote that a ban for men would bring "significant financial costs and could limit employment opportunities for women". What speaks against a big reading: women had far more often been abused before and were 31 percent of the victims of proven staff misconduct in 2021-22, strip searches by the other sex are banned for both, and a State may ban pat-downs of men by women on its own.
+
+Folder: [figures/prison_pat_down_rule_of_2012_covers_women_not_the_93_percent_who_were_men/](figures/prison_pat_down_rule_of_2012_covers_women_not_the_93_percent_who_were_men/) · [LIMITS](figures/prison_pat_down_rule_of_2012_covers_women_not_the_93_percent_who_were_men/LIMITS.md)
 
 #### On 49 of 49 felony charges in Chicago's Cook County, men were sent to prison more often than women
 

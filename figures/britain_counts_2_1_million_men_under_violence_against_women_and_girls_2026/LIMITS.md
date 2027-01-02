@@ -1,0 +1,13 @@
+# Limits
+- **The first and the last line of the post are opinion.** "Files under" is a picture for two facts: men stand in the number by which the promise on violence against women and girls is measured, and the Home Office applies the term to all victims of these crimes. The police don't write "woman" on a man's report.
+- **Domestic abuse is more than blows.** The law counts physical and sexual abuse, threats, control, economic and emotional abuse, by a partner, a former partner or a relative. The combined number doesn't say how many of the 2.1 million men were hit.
+- **Three things in one number.** A man stands in it with domestic abuse, sexual victimization or stalking. Somebody with two of them is counted once. For domestic abuse alone it was an estimated 1.8 million men (7.6%) and 2.8 million women (11.5%) in the same year.
+- **Who did it isn't in the number.** Part of the men were abused by men.
+- **England and Wales, aged 16 and over.** Scotland and Northern Ireland are not in it. Children under 16 are not in the survey, so girls and boys under 16 are not in the number.
+- **A survey, rounded.** "About 4 in 10" is arithmetic with numbers rounded to 0.1 million: 38.3% to 41.0%.
+- **No trend.** The statistics office says that the numbers of 2026 rest on new questions and can't be compared with those published before. The start of the promise, 11.3% in the year to March 2024, is from the older questions.
+- **The measure can be split.** The strategy says that it is also available for women and men separately. Three supporting measures stand beside it; one counts only women, killings of women.
+- **What was turned down.** The note speaks of "calls for a separate Strategy for men and boys" and doesn't say whose. It gives a reason: duplication, poor coordination and a weaker response for men and boys.
+- **What came later.** In November 2026 the Ministry of Justice wrote of the first Minister for Men and Boys and of plans for a first National Summit in early 2027. The written answers of October and November 2026 still place male victims inside the strategy of December 2025. A later decision can change that.
+- **Both parties.** The paper of 2022 is from a Conservative government, the strategy and the note of 2025 are from a Labour government. The note says that men and boys were recognized as victims in such plans over the past fifteen years.
+- **277 deaths.** The note names 277 male deaths related to domestic abuse from April 2020 to March 2024, suspected suicides included, 27% of all such deaths. They are not in the post.

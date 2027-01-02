@@ -1,0 +1,11 @@
+source_key	place	group	years	people	percent_male	percent_female
+ssv1618	Table 11	staff_misconduct	2016-18	1598	32.6	67.4
+ssv1920	Table 15	staff_misconduct	2019-20	1019	32.7	67.3
+ssv2122	Table 15	staff_misconduct	2021-22	1010	36.3	63.7
+ssv1618	Table 11	staff_harassment	2016-18	716	69.4	30.6
+ssv1920	Table 15	staff_harassment	2019-20	454	68.5	31.5
+ssv2122	Table 15	staff_harassment	2021-22	430	63.9	36.1
+ssv1618	Table 10	victims_of_staff_misconduct	2016-18	1705	71.3	28.5
+ssv1920	Table 14	victims_of_staff_misconduct	2019-20	1083	73.4	26.4
+ssv2122	Table 14	victims_of_staff_misconduct	2021-22	1060	67.8	31.0
+prisons2019	Table 9	security_staff_in_prisons	2019	240024	73.7	26.3

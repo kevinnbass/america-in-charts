@@ -1,0 +1,37 @@
+case	judge	side
+new_york	Stevens	majority
+new_york	Burger	majority
+new_york	Brennan	majority
+new_york	Powell	majority
+new_york	Rehnquist	majority
+new_york	O'Connor	majority
+new_york	White	dissent
+new_york	Marshall	dissent
+new_york	Blackmun	dissent
+california	Scalia	majority
+california	Rehnquist	majority
+california	O'Connor	majority
+california	Kennedy	majority
+california	Stevens	majority
+california	Brennan	dissent
+california	Marshall	dissent
+california	Blackmun	dissent
+california	White	dissent
+illinois	White	majority
+illinois	Brennan	majority
+illinois	Stewart	majority
+illinois	Marshall	majority
+illinois	Douglas	majority
+illinois	Burger	dissent
+illinois	Blackmun	dissent
+illinois	Powell	no part
+illinois	Rehnquist	no part
+alabama	Maddox	majority
+alabama	Faulkner	majority
+alabama	Jones	majority
+alabama	Shores	majority
+alabama	Embry	majority
+alabama	Beatty	majority
+alabama	Adams	majority
+alabama	Torbert	dissent
+alabama	Almon	no part

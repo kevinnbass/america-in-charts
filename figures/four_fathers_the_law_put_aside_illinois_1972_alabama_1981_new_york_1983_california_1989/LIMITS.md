@@ -1,0 +1,16 @@
+# What these papers can't carry
+- **"Over a postcard."** With a card on file the man would have been told of the adoption and could have spoken. That he would have won isn't said anywhere. He lost notice and a hearing, and the adoption then ended his own case.
+- **Was he her father?** No court decided it. The ruling calls him the "putative" father, the dissent calls him the biological father. The mother's side is in the ruling only as far as the judges tell it.
+- **He did learn of it.** Four days before the adoption was signed he learned of it from a notice in his own case. Nobody had sent him word of the adoption itself.
+- **Seven groups.** Notice also went to men named by a court, on the birth certificate, living openly with mother and child, named by the mother under oath, or married to her soon after the birth. He was in none of them. The list was the one he could join by himself.
+- **New York now.** The copy of section 111-a is the text of May 13, 2025. It has eight groups. A pending suit is not one of them. Section 111, on whose consent is needed, does count a suit in one setting: when the child was handed to an agency or given a guardian, and the man had filed in New York before that. So the post speaks only of a stepfather's adoption. A man in such a suit may still be in another group, and a judge may choose to tell him. The copy says nothing on later changes.
+- **California now.** The rule is told as it was in 1989.
+- **California, the limits of the rule.** It was for a wife living with a husband who was neither impotent nor sterile. A blood test had to be asked for within two years of the birth. The mother could ask only if the biological father had filed a paper acknowledging the child.
+- **98.07 percent** is the probability of paternity that the ruling reports from blood tests of 1981.
+- **Five to four, but not one opinion.** Justice Scalia wrote for four justices, two of them without one footnote. Justice Stevens agreed only with the result.
+- **Illinois, the children.** The case was about two of three children. The third had a case of her own.
+- **Illinois, how it ended.** An article of 2017 reports from a newspaper of September 14, 1973 that the juvenile court ruled the father unfit, and from a letter of his lawyer of March 23, 1976 that the State dropped the charges on appeal and returned his children. The court file is sealed.
+- **Illinois, what the Court held.** It held that the State must prove unfitness before it takes the children. It didn't hold that this father was fit, and it wrote that he might not be.
+- **Alabama.** The ruling sent the case back. Who got the boys in the end isn't in it.
+- **22 States** is the Alabama court's count in 1981, with Alabama in it. It found the rule abolished in 20 others.
+- **Names.** The cards and tables name no parent and no child. The titles of the cases do, because that is how they are found.

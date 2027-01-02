@@ -1,0 +1,14 @@
+# What this page can't carry
+- **"They planned it" can't be taken from it.** Davis described what hard measures would look like and turned them down. No paper here shows a government that followed the list.
+- **No cause.** Births, homes and incomes stand beside each other. The tables don't say what part any of them had in the fall of births.
+- **The card marks four of the seven items** of the list, and the words that name it. The whole passage stands on the card and in the README. Yellow marks are added.
+- **The copy of the article** is a scan of the journal's pages on a third party's site.
+- **Births per woman** is the number of children a woman would have if each age group kept having children as it did in that one year. It isn't the finished family size of real women. The series is the World Bank's and ends with 2024.
+- **The line of 2.1** is the usual rounded one. 2006 (2.108) and 2007 (2.120) lie just above it, 1990 (2.081) just below.
+- **Homes started** counts new privately owned houses and apartments. Mobile homes and public housing aren't in it. 1967 (1,291,600) was low for its time: 1972 had 2,356,600. Households are smaller than in 1967, so the same number of people needs more homes.
+- **Men's incomes** are the median total income, not only wages, of men who worked full time all year. They are in 2025 dollars by the Census Bureau's price indexes (R-CPI-U-RS before 2000, C-CPI-U from 2000). Up to the income of 1978 the table counts people from age 14, after that from age 15. Where the Census Bureau prints a year twice, the newer method is used. 1973 was a high point; from 1967 to 2025 the growth is 35%.
+- **The Population Bomb** is used in its revised edition. The tax and the prizes are ideas in a book, never a law. Ehrlich wanted essentials "available without penalty to the poor". He also named a prize for men who were sterilized before having more than two children.
+- **The stamp** is taken from a stamp dealer's page with its picture and day of issue.
+- **The cartoon** is taken from a study by two historians. They find that it mostly failed to reach its audience.
+- **The award of 1983.** The list of laureates gives names and countries and no reasons. The words on forced sterilization come from India's Press Information Bureau in 2025, under a government of another party than Gandhi's. They concern the Emergency of 1975 to 1977.
+- **Teachers trained:** the number is the group's own. The group teaches about the whole world and says that it wants students to think for themselves.
