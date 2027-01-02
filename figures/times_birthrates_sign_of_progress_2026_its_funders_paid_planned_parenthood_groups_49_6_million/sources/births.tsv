@@ -1,0 +1,11 @@
+what	period	value	source
+births	July 2006 to June 2007	4305000	Statistical Abstract 2012, table 4 (printed in thousands: 4,305)
+births	July 2020 to June 2021	3584459	NST-EST2026-ALLDATA, BIRTHS2021
+births	July 2021 to June 2022	3680380	NST-EST2026-ALLDATA, BIRTHS2022
+births	July 2022 to June 2023	3648896	NST-EST2026-ALLDATA, BIRTHS2023
+births	July 2023 to June 2024	3608832	NST-EST2026-ALLDATA, BIRTHS2024
+births	July 2024 to June 2025	3632833	NST-EST2026-ALLDATA, BIRTHS2025
+births	July 2025 to June 2026	3582967	NST-EST2026-ALLDATA, BIRTHS2026
+births per woman	2007	2.122	Statistical Abstract 2012, table 83 (2,122 per 1,000 women)
+births per woman that replace the parents		2.11	Statistical Abstract 2012, table 83, headnote (2,110 per 1,000 women)
+births per woman	2024	1.6265	World Bank, SP.DYN.TFRT.IN

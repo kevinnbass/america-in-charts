@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### The Times found a sign of progress in falling birthrates. Two of its team's funders paid Planned Parenthood groups $49.6 million.
+
+![The headline of February 4, 2026, who funds the team, and what the Ford and Hewlett foundations paid Planned Parenthood groups each year from 2016 to 2025: $49.6 million](figures/times_birthrates_sign_of_progress_2026_its_funders_paid_planned_parenthood_groups_49_6_million/CARD.png)
+
+On February 4, 2026, Headway, a team at The New York Times, ran the headline "Birthrates Are Down. That Can Be a Sign of Progress."; two of the foundations whose grants fund the team, Ford and Hewlett, paid Planned Parenthood groups $49.6 million from 2016 to 2025 by their own tax returns, and America had about 720,000 fewer babies in the year to June 2026 than in the year to June 2007. What speaks against a big reading: the story names its funders and says that they have no control over stories, no influence is shown, and more than half of the money was paid before the first grant to the team.
+
+Folder: [figures/times_birthrates_sign_of_progress_2026_its_funders_paid_planned_parenthood_groups_49_6_million/](figures/times_birthrates_sign_of_progress_2026_its_funders_paid_planned_parenthood_groups_49_6_million/) · [LIMITS](figures/times_birthrates_sign_of_progress_2026_its_funders_paid_planned_parenthood_groups_49_6_million/LIMITS.md)
+
 #### All the work of married parents: mothers 57.5 hours a week, fathers 55.4 (2023 to 2025)
 
 ![Hours of work a week of married parents, 2023 to 2025: mothers 24.0 paid, 18.6 housework, 14.9 children, 57.5 in all; fathers 35.7, 11.1, 8.6 and 55.4](figures/married_mothers_57_5_hours_of_work_a_week_fathers_55_4_in_2023_to_2025/CARD.png)

@@ -48,6 +48,7 @@ The Home Secretary told Parliament on June 16, 2025, that "organisations that sh
 ## What speaks against a big reading
 
 - **"After" isn't "because of".** The Times's sentence puts Musk's criticism before the reversal. Casey's audit stood between the two. The same article says that the issue was "brought back to public attention by the tech billionaire Elon Musk in vitriolic social media posts".
+- **It is a narrower inquiry than the last one.** The Home Secretary told Parliament on June 16, 2025, that Casey "is not recommending another overarching inquiry of the kind conducted by Professor Alexis Jay" and wants it limited in time.
 - **Musk wasn't alone.** The leader of the opposition, Kemi Badenoch, called for a full national inquiry in the same days. So had survivors.
 - **Right about one thing.** The post says that Musk was right that a national inquiry was needed. It doesn't say that each of his posts on British ministers was right.
 - **One is Opinion, one is news.** A columnist speaks for the column and not for the whole newspaper.

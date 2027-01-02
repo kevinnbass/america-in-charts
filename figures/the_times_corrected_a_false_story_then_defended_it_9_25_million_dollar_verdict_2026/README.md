@@ -37,6 +37,8 @@ A correction tells the readers that a story was wrong. A defense of "substantial
 
 The argument went like this. The article's first sentence said that members of the team were "involved" in the shooting. By the paper's reading only that sentence counted, and he was "involved". The judge wrote that a reasonable jury could find that he was not.
 
+At the trial the argument changed. By the paper's own report of August 20, 2026, its lawyers argued that the article was not defamatory because it "did not convey" that he had been involved in the shooting, even if it wrongly put him at the scene. The order has the other argument on pages 13 and 17. The two answer different questions, whether a story is true and whether it harms a name, and a defendant may use both.
+
 ## How the story came to print
 
 - For his presence the article cited one person, unnamed, who was familiar with the investigation.
