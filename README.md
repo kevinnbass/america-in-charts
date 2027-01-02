@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### New York's nursing home report had about 6,500 of about 10,000 dead. The same day, Governor Cuomo met with a publisher about his book
+
+![Two bars: about 10,000 dead residents in the draft, about 6,500 in the report published on July 6, 2020, about 3,500 left out. Below: $5.2 million guaranteed for the book](figures/new_york_report_had_6500_of_10000_nursing_home_dead_the_day_cuomo_met_a_publisher_2020/CARD.png)
+
+A draft of New York State's 2020 report on COVID-19 in nursing homes had about 10,000 dead residents, the report published on July 6, 2020 had about 6,500, and on that day Governor Andrew Cuomo met with a publisher about a book whose contract guaranteed him $5.2 million. What speaks against a big reading: the investigators for the State Assembly don't say that the number was cut for the book, they call its description "technically accurate", witnesses named other reasons for it, and their report is no court ruling.
+
+Folder: [figures/new_york_report_had_6500_of_10000_nursing_home_dead_the_day_cuomo_met_a_publisher_2020/](figures/new_york_report_had_6500_of_10000_nursing_home_dead_the_day_cuomo_met_a_publisher_2020/) · [LIMITS](figures/new_york_report_had_6500_of_10000_nursing_home_dead_the_day_cuomo_met_a_publisher_2020/LIMITS.md)
+
 #### Survey makers dropped the housewife from their list of jobs and kept the street corner drug dealer
 
 ![Titles crossed off for the survey of 2012: housewife, retiree, prostitute and four that the report doesn't name. Titles kept: street corner drug dealer and panhandler](figures/survey_makers_dropped_the_housewife_and_kept_the_street_corner_drug_dealer_860_jobs_2012/CARD.png)
@@ -1329,6 +1337,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Facebook tied 2,000 apps to misuse of people's data and told people about two
+
+![2,000 equal marks, one for each app tied to misuse; two are red, the apps whose users were told](figures/facebook_tied_2000_apps_to_misuse_and_told_people_about_2_a_judge_found_in_2026/CARD.png)
+
+In 2018 Facebook promised to tell people if an app had misused their data; a judge in New Mexico found in October 2026 that its own investigation (2018 to 2021) had tied at least 2,000 apps to misuse and that it told the users of two. What speaks against a big reading: most of the apps in the judge's list were only suspected, two apps can still mean millions of people, Facebook says it suspended tens of thousands of apps, and Meta has said it will appeal.
+
+Folder: [figures/facebook_tied_2000_apps_to_misuse_and_told_people_about_2_a_judge_found_in_2026/](figures/facebook_tied_2000_apps_to_misuse_and_told_people_about_2_a_judge_found_in_2026/) · [LIMITS](figures/facebook_tied_2000_apps_to_misuse_and_told_people_about_2_a_judge_found_in_2026/LIMITS.md)
 
 #### Detroit's cheapest homes were assessed at 18 times the legal limit in 2009
 
@@ -2863,6 +2879,22 @@ Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_p
 
 ### Crime and prison
 
+#### Hoover was ordered to drop the FBI's list in 1943. In 1954 it had 26,174 names
+
+![The Attorney General's order of 1943, the sentence on the new name, and the number 26,174](figures/hoover_was_ordered_to_drop_the_fbi_list_in_1943_it_had_26174_names_in_1954/CARD.png)
+
+In 1943 the Attorney General ordered the FBI to drop its list of citizens to lock up in an emergency; J. Edgar Hoover kept it, "changed its name" to Security Index, and by the end of 1954 it had 26,174 names. What speaks against a big reading: the report describes no arrest from the list, Hoover read the order as meaning only the Justice Department's own list, later Attorneys General backed the index, its size fell to 12,870 by mid-1958, and Soviet spying was real.
+
+Folder: [figures/hoover_was_ordered_to_drop_the_fbi_list_in_1943_it_had_26174_names_in_1954/](figures/hoover_was_ordered_to_drop_the_fbi_list_in_1943_it_had_26174_names_in_1954/) · [LIMITS](figures/hoover_was_ordered_to_drop_the_fbi_list_in_1943_it_had_26174_names_in_1954/LIMITS.md)
+
+#### One wrong digit, and New York threw out a sexual assault claim
+
+![The two dates in the claim, January 20, 2022 and June 9, 2022, beside the dates it should have had, January 20, 2023 and June 9, 2023, with the last digit marked, and the court's sentence that the result is harsh](figures/one_wrong_digit_2022_instead_of_2023_new_york_threw_out_his_sexual_assault_claim/CARD.png)
+
+A man in a New York prison said that a guard had sexually assaulted him twice; his claim gave the year as 2022 instead of 2023, the State opposed the correction, and the courts threw the whole claim out, in a ruling of April 16, 2026 that calls the result "harsh". What speaks against a big reading: the accusation has not been tried, a new law exempts some claims from custody though not his, and another appeals court let a wrong date be corrected in 2019, where the first notice had it right.
+
+Folder: [figures/one_wrong_digit_2022_instead_of_2023_new_york_threw_out_his_sexual_assault_claim/](figures/one_wrong_digit_2022_instead_of_2023_new_york_threw_out_his_sexual_assault_claim/) · [LIMITS](figures/one_wrong_digit_2022_instead_of_2023_new_york_threw_out_his_sexual_assault_claim/LIMITS.md)
+
 #### The Patriot Act's secret searches: 73 of 100 requests were for drugs, less than 1 for terrorism, 2007 to 2024
 
 ![Requests for secret search warrants in every fiscal year from 2007 to 2024: 135,783 for drugs, 1,328 for terrorism](figures/secret_searches_186847_requests_73_percent_drugs_less_than_1_percent_terrorism_2007_to_2024/CARD.png)
@@ -3385,6 +3417,30 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### India's Emergency: 8.25 million people sterilized in one year, and the World Bank president's notes
+
+![Two lines from Robert McNamara's typed notes, with the words "At long last" and "five million sterilizations" marked, above the events of November 6, 1976, in a village near Delhi](figures/india_emergency_8_25_million_sterilized_in_one_year_1976_world_bank_notes/CARD.png)
+
+In one year of India's Emergency, April 1976 to March 1977, 8.25 million people were sterilized, 6.2 million of them men, and the World Bank president's own notes of November 1976 set five million sterilizations under the sentence "At long last, India is moving to effectively address its population problem." What speaks against a big reading: many took a cash payment and weren't forced, the village that police surrounded on the day his visit began was an extreme case, nothing shows that he knew of it, and the health minister told him that he had urged "that no coercion be employed".
+
+Folder: [figures/india_emergency_8_25_million_sterilized_in_one_year_1976_world_bank_notes/](figures/india_emergency_8_25_million_sterilized_in_one_year_1976_world_bank_notes/) · [LIMITS](figures/india_emergency_8_25_million_sterilized_in_one_year_1976_world_bank_notes/LIMITS.md)
+
+#### Ten years in prison for a movie about 1776
+
+![The judge's sentence on history and the emergency, word for word, and under it "10 years in prison, later cut to three"](figures/10_years_in_prison_for_a_movie_about_1776_the_court_kept_the_film_in_1917/CARD.png)
+
+In 1917 the government seized "The Spirit of '76", a movie about the American Revolution that showed British soldiers killing women and children while Britain was America's ally; a judge wrote "History is history, and fact is fact" and kept it, and its maker was sentenced to ten years in prison, later cut to three. What speaks against a big reading: he had left the killing scenes out when officials came to check the movie and put them back for the public, and the ten years and the three stand in one book of 1920, not in the rulings.
+
+Folder: [figures/10_years_in_prison_for_a_movie_about_1776_the_court_kept_the_film_in_1917/](figures/10_years_in_prison_for_a_movie_about_1776_the_court_kept_the_film_in_1917/) · [LIMITS](figures/10_years_in_prison_for_a_movie_about_1776_the_court_kept_the_film_in_1917/LIMITS.md)
+
+#### Japanese Americans were kept from going home for 168 more days, until after the election of 1944
+
+![The Attorney General's sentence of May 26, 1944, with "without danger" and "before the election" marked, and below it November 10, 1944, 168 days later](figures/japanese_americans_kept_from_home_168_days_in_1944_until_after_the_election/CARD.png)
+
+On May 26, 1944, the departments of War, the Interior and Justice had agreed that Japanese Americans could go home to the West Coast "without danger to defense considerations", but "doubted the wisdom of doing it at this time before the election"; it was decided 168 days later, on November 10, at the first Cabinet meeting after the election, while 61,002 people had been in the camps other than Tule Lake on July 29. What speaks against a big reading: President Roosevelt's own written reason was "internal quiet", people cleared as loyal could already leave for other parts of the country, and coming Supreme Court decisions pressed in November, too.
+
+Folder: [figures/japanese_americans_kept_from_home_168_days_in_1944_until_after_the_election/](figures/japanese_americans_kept_from_home_168_days_in_1944_until_after_the_election/) · [LIMITS](figures/japanese_americans_kept_from_home_168_days_in_1944_until_after_the_election/LIMITS.md)
+
 #### The War Department struck one line on Japanese Americans and burned the drafts
 
 ![Two passages from the general's report: the line that was struck on page 9 and the line that was put in on page iii, with the date of the paper on the burning](figures/war_department_struck_one_line_on_112000_japanese_americans_and_burned_the_drafts_1943/CARD.png)
@@ -3803,6 +3859,14 @@ By the study of 2021 the ten worst carry less than a fifth of what rivers bring,
 Folder: [figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/) · [LIMITS](figures/ten_rivers_do_not_cause_95_percent_of_ocean_plastic/LIMITS.md)
 
 ### Science
+
+#### Fauci's diary of January 31, 2020, and his White House answer of April 17, 2020
+
+![Above, the line of January 31, 2020, from Anthony Fauci's diary; below, his words at the White House on April 17, 2020](figures/fauci_wrote_january_31_2020_what_he_did_not_say_on_april_17_2020/CARD.png)
+
+On January 31, 2020, scientists told Anthony Fauci that a piece of the new virus "could not have occurred naturally", by his own diary; 77 days later, asked at the White House about a laboratory in China, he cited a study that pointed to an animal and didn't say that four of its five authors had been on a call with him on February 1. What speaks against a big reading: the scientists raised a possibility and had changed their minds by March, he sent a reporter the paper two days later, and the origin of the virus isn't settled.
+
+Folder: [figures/fauci_wrote_january_31_2020_what_he_did_not_say_on_april_17_2020/](figures/fauci_wrote_january_31_2020_what_he_did_not_say_on_april_17_2020/) · [LIMITS](figures/fauci_wrote_january_31_2020_what_he_did_not_say_on_april_17_2020/LIMITS.md)
 
 #### A Grok 5 shooter takes under 1 MB. Call of Duty asks for 115 GB
 

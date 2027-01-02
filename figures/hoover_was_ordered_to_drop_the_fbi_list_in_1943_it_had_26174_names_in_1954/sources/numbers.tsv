@@ -1,0 +1,23 @@
+key	when	year_fraction	number	page	what
+idx_1946	early 1946	1946.16	10763	422	Security Index cards on Communists and members of the Nationalist Party of Puerto Rico (note 175)
+idx_1950	July 1950	1950.57	11930	441	names on the Security Index
+idx_1951a	early 1951	1951.03	13901	441	names on the Security Index
+idx_1951b	May 1951	1951.36	15390	443	names on the Security Index
+idx_1952	November 1952	1952.87	19577	445	people on the Security Index
+idx_1954	end of 1954	1954.94	26174	446	names on the Security Index
+idx_1958	mid-1958	1958.58	12870	446	names on the Security Index after the FBI narrowed its standards
+idx_1959	mid-1959	1959.63	11982	447	names on the Security Index
+idx_1962	1962	1962.50	11165	468	people on the Security Index
+idx_1963	late 1963	1963.90	10519	468	people on the Security Index
+priority_1954	end of 1954		11033	446	of the 26,174, marked for priority apprehension
+cp_1950	July 1950		11491	441	Communist Party, USA
+swp_1950	July 1950		308	441	Socialist Workers Party
+isl_1950	July 1950		45	441	Independent Socialist League
+pr_1950	July 1950		77	441	Nationalist Party of Puerto Rico
+ill_1950	July 1950		2	441	Independent Labor League
+rwl_1950	July 1950		1	441	Revolutionary Workers League
+pp_1950	July 1950		6	441	Proletarian Party of America
+born_1950	July 1950		9258	441	native born citizens
+naturalized_1950	July 1950		2281	441	naturalized citizens
+aliens_1950	July 1950		296	441	aliens
+unknown_1950	July 1950		95	441	of unknown nationality

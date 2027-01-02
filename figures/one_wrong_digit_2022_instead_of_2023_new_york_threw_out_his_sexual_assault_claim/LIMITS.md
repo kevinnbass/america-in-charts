@@ -1,0 +1,12 @@
+# What this can't carry
+- **Not whether it happened.** The assaults are an accusation. The claim was dismissed over its date, so this case never reached the question.
+- **Only this claim, against the State, for money.** The ruling doesn't speak of any other case, criminal or civil, over the same accusation, and not of what the prison did about it.
+- **The first and the last lines of the post are opinion.** The ruling gives no motive for the State's refusal.
+- **"The State" in the refusal is its lawyer.** His lawyer wrote to the State's lawyer and asked for an agreement to correct the year; the State declined and then opposed the motion.
+- **The State's defense came before the correction.** Its answer to the claim had already said that the claim was too vague on time, place and nature. Whether it had noticed the wrong year by then, the ruling doesn't say.
+- **Three months is counted in months.** The ruling gives November 2023 and February 2024 without days.
+- **The ruling doesn't say whether he could file a new claim** with the right year, and not whether he went to the state's highest court.
+- **"A wrong day counts as none" is the rule as this court states it.** One appeals court let a wrong date in a claim be corrected in 2019, because the notice before it had the right one. Another ruling says that "absolute exactness is not required" and that it depends on the claim.
+- **The other cases aren't a count.** They are rulings that this one names. In the case of the man's death the claim also gave the year of death once as 2013, and a second part of it was dismissed for being late. In the dental case the notice said "on or about". In the hip case the claim said "on or about May 20" and the days or weeks after, and it also named the wrong hip.
+- **"Harsh" is a quotation inside a quotation.** The judges of 2026 took the word from a ruling of 2025, which took the sentence from one of the state's highest court of 2007.
+- **The ruling can still be edited.** It is marked as uncorrected and subject to revision before it is printed in the official reports.

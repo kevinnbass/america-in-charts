@@ -1,0 +1,17 @@
+key	source	place	exact_words
+promise	facebook_2018	under "Tell people about data misuse"	We will tell people affected by apps that have misused their data.
+promise_2	facebook_2018	under "Tell people about data misuse"	Moving forward, if we remove an app for misusing data, we will tell everyone who used it.
+suspended	facebook_2019	fourth paragraph	To date, this investigation has addressed millions of apps. Of those, tens of thousands have been suspended for a variety of reasons while we continue to investigate.
+not_a_threat	facebook_2019	fifth paragraph	This is not necessarily an indication that these apps were posing a threat to people.
+not_confirmed	facebook_2019	sixth paragraph	We have not confirmed other instances of misuse to date other than those we have already notified the public about, but our investigation is not yet complete.
+23	judgment	finding 23, page 6	After a transition period ending May 2015, Facebook represented that an application would no longer be able to access a user's friends' detailed information
+27	judgment	finding 27, page 7	This investigation was known internally and externally as the "App Developer Investigation" or "ADI".
+32_two	judgment	finding 32, page 8	In fact, however, Facebook only notified users of two apps, out of the thousands that were found to have been misusing data.
+32_narrow	judgment	finding 32, pages 8 and 9	The decision was deliberately made to narrow Facebook's internal definition of data misuse so that Facebook would not have to notify as many people due to the operational burden of doing so.
+32_silent	judgment	finding 32, page 9	That decision was never communicated to users, despite the very public promise to notify in all cases of misuse.
+33	judgment	finding 33, page 9	Facebook's investigation identified at least 2,000 unique apps associated with data misuse that should have triggered a user notification but for the narrowing of the misuse definition.
+33_groups	judgment	finding 33, page 9	That total included 234 apps engaged in bulk friends' data collection during the deprecation period, 671 apps that retained access to friends' data after the May 2015 cutoff, 358 apps collecting data without a valid privacy policy, and 1,549 additional apps that ADI investigators appeared to suspect of data misuse but did not act upon.
+36_legal	judgment	finding 36, page 10	In September 2019, Facebook's own internal legal assessment concluded that Facebook was not in a position to say that it had fulfilled its public commitment concerning the ADI.
+36_end	judgment	finding 36, page 10	Facebook nevertheless shut down the ADI in March 2021 without publicly announcing to consumers that the investigation had ended.
+36_witness	judgment	finding 36, page 10	as far as the public is concerned, nobody else remembers the ADI.
+c15	judgment	conclusion 15, pages 18 and 19	secretly changed its own internal definition of "misuse" of data to confine "misuse" to mean a proven "sale" or "sharing" of data in order to avoid notifying users, and ultimately told users of only two applications that misuse had occurred.

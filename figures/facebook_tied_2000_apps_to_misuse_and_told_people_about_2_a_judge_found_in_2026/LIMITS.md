@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **A judge's findings, not a final word.** They come from one trial court in New Mexico. Meta has said it will appeal.
+- **"Tied to misuse" is not "misused".** Finding 33 says "associated with data misuse". 1,549 apps in its list are apps that investigators "appeared to suspect of data misuse but did not act upon". Findings 32 and 34 and conclusion 15 use stronger words; this page keeps to the weaker ones.
+- **At least 2,000.** The judgment gives no exact number and says that its list isn't complete. The card draws 2,000 marks, the lowest number that the finding allows.
+- **The groups add up to 2,812.** The judgment doesn't explain the difference to "at least 2,000 unique apps".
+- **The two red marks.** Finding 32 says two apps "out of the thousands". The judgment doesn't name the two, doesn't say how many people were told, and doesn't say if the two are counted in the 2,000 of finding 33.
+- **Who counted.** Finding 33 gives the number as the result of Facebook's investigation. Finding 34 speaks of the more than 2,000 apps as identified by a witness at the trial.
+- **"Told" means told by Facebook.** Facebook also named a few apps in public, in posts and in lawsuits. That is not the same as a message to the people whose data an app had.
+- **The narrower meaning.** The judgment says that the decision was made on purpose and gives the reason, the "operational burden". It doesn't give the day.
+- **The witness's sentence** is quoted as the judgment quotes it, in part. What stood before and after it in the testimony, the judgment doesn't say.
+- **The same judgment is also about other statements of the company.** This page is about the apps alone, and the penalty in the judgment is not a price for the apps.
+- **The first line of the post is an opinion.**

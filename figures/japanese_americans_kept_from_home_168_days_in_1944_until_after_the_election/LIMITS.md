@@ -1,0 +1,14 @@
+# Limits
+
+- **What the Attorney General's note is.** It's his own record of the Cabinet meeting of May 26, 1944, from his papers, as the commission prints it on page 228. The sentence quoted here is the second of two. The first says that the Secretary of War raised the question of canceling the exclusion orders and letting the people go home; it uses a slur for them and is told here in other words.
+- **Who doubted.** By the grammar of the note, the three departments that had agreed also doubted that it was wise before the election. The note doesn't say what the President answered.
+- **The President's reason.** What he wrote is "internal quiet". The link to the election rests on the Attorney General's note, on the letter of the Assistant Secretary of War from the end of October 1944 and on the commission.
+- **Kept from going home, not locked in without exception.** People cleared as loyal could get leave for other parts of the country. On July 29, 1944, 28,911 were on indefinite leave. Leave had conditions and had to be applied for.
+- **A few did go back before the order fell.** From the spring of 1944 the Army gave out "Certificates of Exemption" from the exclusion orders. At the end of 1944, by the commission's chapter 8 (pages 230 and 231), 1,485 people of Japanese descent lived in the western command by special exemption, most of them married to white residents. That is about 1 in 74 of the 110,000 who had been removed.
+- **95,000 isn't a count of the camps in May 1944.** It's the Attorney General's round number at the end of 1943, for people to be brought back into normal life. "Two thirds of them citizens" belongs to this number, not to the 61,002.
+- **61,002 is a count of July 29, 1944**, for the camps other than Tule Lake. The Supreme Court says that Tule Lake was meant for those "whose disloyalty was deemed to be established" and for those who refused to swear allegiance or to say that they would serve, together with their minor children. The three groups of that day aren't added up here.
+- **Not everybody was to go home.** The general wanted certain individuals kept out, and the proclamation of December 17, 1944, put individual exclusions from "sensitive" areas in the place of the mass orders.
+- **168 days** run from the Cabinet meeting of May 26 to that of November 10, 1944. To the proclamation of December 17 it's 205 days.
+- **The War Department's heads had held since the spring of 1943** that loyal citizens could go back, by page 15 of the summary. The commission counts a delay of eighteen to twenty months. This page counts only from the Cabinet meeting.
+- **The day of the election** isn't named here, because the pages used don't print it. They say "the Presidential election of November 1944".
+- **Small mends.** In `sources/passages.tsv`, words broken at the end of a printed line are joined, and long dashes are written as hyphens.

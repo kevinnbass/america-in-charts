@@ -1,0 +1,6 @@
+key	file_here	address	opened	sha256_of_the_file	what
+judgment	sources/passages.tsv, sources/finding_*.png	https://nmcourts.gov/wp-content/uploads/2026/10/Findings-and-Conclusions-21-Oct-26-D101CV202100132.pdf	2027-01-02	ca0672396bd6f02a7c7fd9928cb3c1d36332a662def2782ab5da3a9d51993522	the judgment of October 21, 2026, 20 pages, a scan
+facebook_2018	sources/passages.tsv	https://about.fb.com/news/2018/03/cracking-down-on-platform-abuse/	2027-01-02	5542883d977aefd4071eb28933b7b69610fb290631e6fe27b6e4466757e6eda3	Facebook, March 21, 2018: the promise
+facebook_2018_august	cited in README.md	https://about.fb.com/news/2018/08/update-on-app-investigation/	2027-01-02	504fdf714c6b49d16a0c7adb0912baa6b0eb4a3db407ef24ab11b3d4b2fa32b3	Facebook, August 22, 2018: myPersonality and its roughly 4 million users
+facebook_2019	sources/passages.tsv	https://about.fb.com/news/2019/09/an-update-on-our-app-developer-investigation/	2027-01-02	659a009f15b8a683c50c1818172e71307fc3e5d016a1fd6f9c6989013416ca5c	Facebook, September 20, 2019: the suspended apps
+appeal	cited in README.md	https://fortune.com/2026/10/21/new-mexico-took-on-meta-alone-and-won-a-25-billion-judgment-over-facebooks-privacy-violations/	2027-01-02	b3b703117612c46dad781fc50743bee3d4c0cc806f1ba99a1c7549ee9949bc24	Fortune and The Associated Press, October 21, 2026: the plan to appeal
