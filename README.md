@@ -6,6 +6,70 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Two counties, two futures: Sumter in Florida and Utah County
+
+![Everybody by age in two counties: Sumter County in Florida is widest at 75 to 79 with 16 percent of its people, Utah County is widest at 20 to 24 with 13 percent and has wide bars for every age of childhood](figures/sumter_county_7_old_people_for_a_child_utah_county_3_children_for_an_old_person/CARD.png)
+
+In July 2025, Sumter County in Florida had more than seven people aged 65 and older for every child under 18, and Utah County had more than three children for every person aged 65 and older; the country went from 133 children for every 100 old people in 2020 to 111. What speaks against a big reading: these are two extremes, people move to Sumter County to retire, Utah County has two big universities, and the country still has more children than old people.
+
+Folder: [figures/sumter_county_7_old_people_for_a_child_utah_county_3_children_for_an_old_person/](figures/sumter_county_7_old_people_for_a_child_utah_county_3_children_for_an_old_person/) · [LIMITS](figures/sumter_county_7_old_people_for_a_child_utah_county_3_children_for_an_old_person/LIMITS.md)
+
+#### 2025: 44% of American homes had a dog, 28% had a child
+
+![Two squares of 100 homes each: 44 of 100 American homes had a dog in 2025, 28 of 100 had a child under 18](figures/44_percent_of_homes_have_a_dog_28_percent_have_a_child_in_2025/CARD.png)
+
+In 2025, 44 percent of American homes had a dog and 28 percent had anybody under 18. What speaks against a big reading: many homes have both or neither, many homes without a child belong to older people whose children have moved out, and the two numbers come from two surveys.
+
+Folder: [figures/44_percent_of_homes_have_a_dog_28_percent_have_a_child_in_2025/](figures/44_percent_of_homes_have_a_dog_28_percent_have_a_child_in_2025/) · [LIMITS](figures/44_percent_of_homes_have_a_dog_28_percent_have_a_child_in_2025/LIMITS.md)
+
+#### Women 40 to 59 who never had a child: 8% at church every week, 22% never there
+
+![Share of American women aged 40 to 59 who never had a child, by decade: women who never go to services 8 percent in the 1970s, 9 in the 1980s, 20 in the 1990s and 22 in 2021 to 2024; women who go every week between 8 and 11 percent the whole time](figures/women_who_never_had_a_child_8_percent_at_church_weekly_22_percent_never/CARD.png)
+
+Of American women aged 40 to 59 who go to religious services every week, 8 percent never had a child in the surveys of 2021 to 2024, and of those who never go, 22 percent; in the 1980s it was 8 and 9 percent. What speaks against a big reading: it shows two things that go together and no cause, the rise came by the 1990s and has stood still since, about half of all women stand between weekly and never, and the margins are 4 and 5 points.
+
+Folder: [figures/women_who_never_had_a_child_8_percent_at_church_weekly_22_percent_never/](figures/women_who_never_had_a_child_8_percent_at_church_weekly_22_percent_never/) · [LIMITS](figures/women_who_never_had_a_child_8_percent_at_church_weekly_22_percent_never/LIMITS.md)
+
+#### Women 45 and older with a degree: wanted 2.3 children, had 1.7
+
+![American women aged 45 and older: with a college degree they would have liked 2.3 children and had 1.7, without one they would have liked 2.5 and had 2.3](figures/women_with_a_degree_wanted_2_3_children_and_had_1_7/CARD.png)
+
+American women aged 45 and older with a college degree would have liked 2.3 children and had 1.7; women without one would have liked 2.5 and had 2.3. What speaks against a big reading: it rests on 342 women, 56 percent of those with a degree had as many as they wanted or more, the wish is remembered afterwards, and nobody asked why they had fewer.
+
+Folder: [figures/women_with_a_degree_wanted_2_3_children_and_had_1_7/](figures/women_with_a_degree_wanted_2_3_children_and_had_1_7/) · [LIMITS](figures/women_with_a_degree_wanted_2_3_children_and_had_1_7/LIMITS.md)
+
+#### Mormon women at church every week: four or more children, 71%, then 37%
+
+![Mormon women aged 40 to 59 at church every week with four or more children: 71 percent in surveys from 1972 to 1998, 37 percent from 2000 to 2022; of all adults aged 30 and older in 2023-24, 35 percent of Mormons and 13 percent of Americans have had four or more](figures/weekly_mormon_women_with_four_or_more_children_71_percent_then_37_percent/CARD.png)
+
+Of Latter-day Saint women aged 40 to 59 at services every week, 71 percent had four or more children in surveys from 1972 to 1998 and 37 percent in surveys from 2000 to 2022; of all Latter-day Saints aged 30 and older it was 35 percent in 2023-24, against 13 percent of all Americans. What speaks against a big reading: the two groups are 47 and 45 women, the margins are 14 and 18 points, and Mormons still have much bigger families than the country.
+
+Folder: [figures/weekly_mormon_women_with_four_or_more_children_71_percent_then_37_percent/](figures/weekly_mormon_women_with_four_or_more_children_71_percent_then_37_percent/) · [LIMITS](figures/weekly_mormon_women_with_four_or_more_children_71_percent_then_37_percent/LIMITS.md)
+
+#### "My friends would tell me not to have more": 7% without children, 32% with four
+
+![Share who say that their friends would tell them not to have more babies, by number of children: none 7 percent, one 8, two 17, three 21, four 32, five 19, six or more 25](figures/friends_against_the_next_baby_7_percent_without_children_32_percent_with_four/CARD.png)
+
+In an online survey of 9,915 people in America and abroad in 2026, 7 percent of those without children and 32 percent of parents with four said that their friends would tell them not to have more babies. What speaks against a big reading: it's an online panel and no random sample, all countries stand together and China was among the worst, people said what they expect, and at five children it's 19 percent.
+
+Folder: [figures/friends_against_the_next_baby_7_percent_without_children_32_percent_with_four/](figures/friends_against_the_next_baby_7_percent_without_children_32_percent_with_four/) · [LIMITS](figures/friends_against_the_next_baby_7_percent_without_children_32_percent_with_four/LIMITS.md)
+
+#### South Korea 2023 to 2025: 20,332 more first babies, 922 fewer third and later ones
+
+![South Korea, 2025 against 2023: first babies up 20,332, second babies up 4,838, third and later babies down 922; below, third and later babies every year since 1981, from 221,000, one baby in four, to 16,000, one in 16](figures/south_koreas_babies_are_back_20332_more_first_babies_922_fewer_third/CARD.png)
+
+From 2023 to 2025, South Korea's first babies rose by 20,332 a year and second babies by 4,838, while third babies and later ones fell by 922; they were one baby in four in 1981 and are one in 16 now. What speaks against a big reading: the comeback is real and goes on in 2026, second babies are up, too, third babies rose by 86 in the last year, and a third child comes years after the first.
+
+Folder: [figures/south_koreas_babies_are_back_20332_more_first_babies_922_fewer_third/](figures/south_koreas_babies_are_back_20332_more_first_babies_922_fewer_third/) · [LIMITS](figures/south_koreas_babies_are_back_20332_more_first_babies_922_fewer_third/LIMITS.md)
+
+#### 2010 to 2020: the Amish grew by 30%, America by 7%
+
+![From 2010 to 2020 the Amish grew by 30 percent and all of America by 7 percent; at that pace the Amish double in 26 years, all of America in 100 years](figures/the_amish_grew_30_percent_from_2010_to_2020_the_country_7_percent/CARD.png)
+
+From 2010 to 2020 the Amish grew by 30 percent (246,377 to 320,625 people) and the whole country by 7 percent; at those paces the Amish double in 26 years and the country in 100. What speaks against a big reading: the Amish are about one American in 1,000, the counts rest on directories and estimates, and a pace isn't a forecast.
+
+Folder: [figures/the_amish_grew_30_percent_from_2010_to_2020_the_country_7_percent/](figures/the_amish_grew_30_percent_from_2010_to_2020_the_country_7_percent/) · [LIMITS](figures/the_amish_grew_30_percent_from_2010_to_2020_the_country_7_percent/LIMITS.md)
+
 #### Counties with more old people than children: 1,093 in 2020, 1,710 in 2025
 
 ![Map of every American county: 1,093 counties had more people aged 65 and older than children in 2020, 1,710 of 3,144 in 2025; the new ones lie in every part of the country](figures/more_people_over_65_than_children_1093_counties_in_2020_1710_in_2025/CARD.png)

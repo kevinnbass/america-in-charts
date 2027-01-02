@@ -1,0 +1,2 @@
+file_here	address	opened	sha256_of_the_official_file	what
+women_40_to_59.tsv.gz	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2027-01-02	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	General Social Survey, NORC at the University of Chicago, 1972-2024, Release 3a, July 2026 (the zip); every woman aged 40 to 59 with children and attendance on file, made with build/read_survey.py

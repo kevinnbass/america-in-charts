@@ -1,0 +1,3 @@
+file_here	address	opened	sha256_of_the_official_file	what
+women_45_and_older_wanted_and_had.tsv	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2027-01-02	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	General Social Survey, NORC at the University of Chicago, 1972-2024, Release 3a, July 2026 (the zip); women aged 45 and older of 2024 with an answer in the follow-up, made with build/read_survey.py
+(no file)	https://gss.norc.org/content/dam/gss/get-documentation/pdf/quex/GSS2024_NEXT.pdf	2027-01-02	5998006b9ca39358832cf05126de7d8f9465b6e4cee6201b2145e3320330d555	the questions of the follow-up of 2025

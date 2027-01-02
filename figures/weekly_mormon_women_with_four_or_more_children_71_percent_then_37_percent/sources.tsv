@@ -1,0 +1,4 @@
+file_here	address	opened	sha256_of_the_official_file	what
+latter_day_saint_women_40_to_59.tsv	https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip	2027-01-02	b93ef502efbd3fef9434ae764c50a1003511f9bdd00566cc045e2b49d8b59142	General Social Survey, NORC at the University of Chicago, 1972-2024, Release 3a, July 2026 (the zip); Latter-day Saint women aged 40 to 59, made with build/read_survey.py
+pew_children_ever_had_2023_2024.tsv	https://www.pewresearch.org/wp-json/prc-chart-builder/v1/charts/765331/data.csv	2027-01-02	2f253b603bbd5e15a565dfcfb461ff4ceb8e70d2ff2ff830f98fbb44825ba8e0	Pew Research Center, the data behind the chart in the article of December 11, 2026: two rows of it
+(no file)	https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/	2027-01-02	037cfba40d6968205f39be55f9b7f193ad5f90b8a4731ffb6528aa8156e06e19	the article

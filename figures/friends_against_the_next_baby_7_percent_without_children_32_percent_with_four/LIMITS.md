@@ -1,0 +1,11 @@
+# Limits
+- **An online panel, not a random sample.** People signed up for it. The report itself says that it isn't strictly representative for all countries.
+- **All countries together.** The report prints no such figure for America alone. It says that China had the highest share with the fear of discrimination and the second highest share with such friends.
+- **What people expect, not what friends said.**
+- **It isn't a straight line.** At five children it's 19 percent, at six or more 25. Families that large may have other friends. The report gives no number of people for each bar, and the groups with many children are small.
+- **Two thirds of the parents with four don't expect it.**
+- **It may not change how many children people have.** The report finds that supportive friends go with plans for a first child, and that they have "essentially no association at all with trying for a third to fifth child" (page 18).
+- **America does well.** Americans, Britons and Israelis report the most support from friends of all the places in the survey (page 12).
+- **Number five, not number four.** Parents with four were asked about their next baby. At three children, for number four, it's 21 percent.
+- **People differ in more than the number of children:** age, country and faith, for example. The figure only takes the country into account.
+- **The two institutes want more families to have children,** and say so.
