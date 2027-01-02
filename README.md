@@ -1146,6 +1146,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### A pregnant Amazon worker asked for a chair in April 2025. In June she was fired
+
+![The manager's words, cut from the complaint: No, because you don't have an accommodation. If I give you a chair, I have to give everybody else a chair. Below them four dates of 2025: April, she asks for a chair; June 16, out in a wheelchair, to a hospital; June 17, warned that she could be fired; June 22, fired](figures/a_pregnant_amazon_worker_asked_for_a_chair_in_april_2025_fired_june_22_2025/CARD.png)
+
+By her lawsuit, a pregnant worker at Amazon's warehouse in Rochester, New York, asked for a chair in April 2025 and was told "If I give you a chair, I have to give everybody else a chair"; on June 16 she was taken out in a wheelchair and on to a hospital, and on June 22 Amazon fired her. What speaks against a big reading: it is one side's account that no court has ruled on, Amazon says that the accounts "contain inaccuracies and omit important details", the reason given for the firing was her negative balance of unpaid hours, and by the lawsuit itself Amazon had approved her requests on paper.
+
+Folder: [figures/a_pregnant_amazon_worker_asked_for_a_chair_in_april_2025_fired_june_22_2025/](figures/a_pregnant_amazon_worker_asked_for_a_chair_in_april_2025_fired_june_22_2025/) · [LIMITS](figures/a_pregnant_amazon_worker_asked_for_a_chair_in_april_2025_fired_june_22_2025/LIMITS.md)
+
 #### Two women among 30 truck drivers was a case for Congress
 
 ![30 trucks, 2 for women and 28 for men, with the words of Congress that women are underrepresented in the truck-driving workforce, above 30 violins, 27 for women and 3 for men](figures/congress_on_2_women_in_30_truck_drivers_and_the_philharmonic_with_27_women_in_30_violinists/CARD.png)
