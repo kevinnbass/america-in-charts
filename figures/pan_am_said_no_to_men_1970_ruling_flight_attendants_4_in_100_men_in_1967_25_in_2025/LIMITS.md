@@ -7,6 +7,7 @@
 - **The survey.** The Air Transport Association, the airlines' group, ordered it. The judge didn't take it as exact in all particulars. The three answers on an emergency add up to 103 percent as printed.
 - **2025 is a survey, too.** Flight attendants: 25.3 percent men, give or take 2.3 points at the bureau's 90 percent level. Registered nurses alone: 12.7 percent.
 - **Two kinds of counts for nurses.** 1970 is the experienced labor force, fitted by the bureau to the job list of 1980. 2025 is people at work. In 1970 registered nurses were one class. In 2025 anesthetists, midwives and practitioners have lines of their own, so they are added here.
+- **An error in the 2025 survey.** The Census Bureau wrote on October 29, 2026 (Errata Note 153) that some answers for jobs that need much schooling were put under jobs that need less, registered nurses among them. That moves their number and hardly their share: by the same four lines, 12.8 of every 100 were men in the survey of 2024.
 - **No year between for flight attendants.** The census reports of 1970 and 1980 put them into one line with attendants on other transport.
 - **Bolton spoke of "many cases"** of nurses without nursing work, not of all.
 - **The law of 1955 opened the reserve.** The regular corps followed on September 30, 1966.

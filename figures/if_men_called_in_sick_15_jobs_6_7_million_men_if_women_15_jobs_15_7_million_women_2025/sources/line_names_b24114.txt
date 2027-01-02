@@ -1,0 +1,566 @@
+B24114|1.0|0|B24114_001|Total:|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|2.0|1|B24114_002|Chief executives|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|3.0|1|B24114_003|General and operations managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|4.0|1|B24114_004|Legislators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|5.0|1|B24114_005|Advertising and promotions managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|6.0|1|B24114_006|Marketing managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|7.0|1|B24114_007|Sales managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|8.0|1|B24114_008|Public relations and fundraising managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|9.0|1|B24114_009|Administrative services managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|10.0|1|B24114_010|Facilities managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|11.0|1|B24114_011|Computer and information systems managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|12.0|1|B24114_012|Financial managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|13.0|1|B24114_013|Compensation and benefits managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|14.0|1|B24114_014|Human resources managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|15.0|1|B24114_015|Training and development managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|16.0|1|B24114_016|Industrial production managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|17.0|1|B24114_017|Purchasing managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|18.0|1|B24114_018|Transportation, storage, and distribution managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|19.0|1|B24114_019|Farmers, ranchers, and other agricultural managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|20.0|1|B24114_020|Construction managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|21.0|1|B24114_021|Education and childcare administrators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|22.0|1|B24114_022|Architectural and engineering managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|23.0|1|B24114_023|Food service managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|24.0|1|B24114_024|Funeral home managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|25.0|1|B24114_025|Entertainment and recreation managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|26.0|1|B24114_026|Lodging managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|27.0|1|B24114_027|Medical and health services managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|28.0|1|B24114_028|Natural sciences managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|29.0|1|B24114_029|Postmasters and mail superintendents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|30.0|1|B24114_030|Property, real estate, and community association managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|31.0|1|B24114_031|Social and community service managers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|32.0|1|B24114_032|Emergency management directors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|33.0|1|B24114_033|Personal service managers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|34.0|1|B24114_034|Managers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|35.0|1|B24114_035|Agents and business managers of artists, performers, and athletes|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|36.0|1|B24114_036|Buyers and purchasing agents, farm products|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|37.0|1|B24114_037|Wholesale and retail buyers, except farm products|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|38.0|1|B24114_038|Purchasing agents, except wholesale, retail, and farm products|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|39.0|1|B24114_039|Claims adjusters, appraisers, examiners, and investigators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|40.0|1|B24114_040|Compliance officers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|41.0|1|B24114_041|Cost estimators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|42.0|1|B24114_042|Human resources workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|43.0|1|B24114_043|Compensation, benefits, and job analysis specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|44.0|1|B24114_044|Training and development specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|45.0|1|B24114_045|Logisticians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|46.0|1|B24114_046|Project management specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|47.0|1|B24114_047|Management analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|48.0|1|B24114_048|Meeting, convention, and event planners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|49.0|1|B24114_049|Fundraisers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|50.0|1|B24114_050|Market research analysts and marketing specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|51.0|1|B24114_051|Business operations specialists, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|52.0|1|B24114_052|Accountants and auditors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|53.0|1|B24114_053|Property appraisers and assessors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|54.0|1|B24114_054|Budget analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|55.0|1|B24114_055|Credit analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|56.0|1|B24114_056|Financial and investment analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|57.0|1|B24114_057|Personal financial advisors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|58.0|1|B24114_058|Insurance underwriters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|59.0|1|B24114_059|Financial examiners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|60.0|1|B24114_060|Credit counselors and loan officers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|61.0|1|B24114_061|Tax examiners and collectors, and revenue agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|62.0|1|B24114_062|Tax preparers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|63.0|1|B24114_063|Other financial specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|64.0|1|B24114_064|Computer and information research scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|65.0|1|B24114_065|Computer systems analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|66.0|1|B24114_066|Information security analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|67.0|1|B24114_067|Computer programmers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|68.0|1|B24114_068|Software developers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|69.0|1|B24114_069|Software quality assurance analysts and testers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|70.0|1|B24114_070|Web developers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|71.0|1|B24114_071|Web and digital interface designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|72.0|1|B24114_072|Computer support specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|73.0|1|B24114_073|Database administrators and architects|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|74.0|1|B24114_074|Network and computer systems administrators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|75.0|1|B24114_075|Computer network architects|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|76.0|1|B24114_076|Computer occupations, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|77.0|1|B24114_077|Actuaries|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|78.0|1|B24114_078|Mathematicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|79.0|1|B24114_079|Operations research analysts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|80.0|1|B24114_080|Statisticians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|81.0|1|B24114_081|Other mathematical science occupations|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|82.0|1|B24114_082|Architects, except landscape and naval|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|83.0|1|B24114_083|Landscape architects|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|84.0|1|B24114_084|Surveyors, cartographers, and photogrammetrists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|85.0|1|B24114_085|Aerospace engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|86.0|1|B24114_086|Agricultural engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|87.0|1|B24114_087|Bioengineers and biomedical engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|88.0|1|B24114_088|Chemical engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|89.0|1|B24114_089|Civil engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|90.0|1|B24114_090|Computer hardware engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|91.0|1|B24114_091|Electrical and electronics engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|92.0|1|B24114_092|Environmental engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|93.0|1|B24114_093|Industrial engineers, including health and safety|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|94.0|1|B24114_094|Marine engineers and naval architects|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|95.0|1|B24114_095|Materials engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|96.0|1|B24114_096|Mechanical engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|97.0|1|B24114_097|Mining and geological engineers, including mining safety engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|98.0|1|B24114_098|Nuclear engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|99.0|1|B24114_099|Petroleum engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|100.0|1|B24114_100|Engineers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|101.0|1|B24114_101|Architectural and civil drafters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|102.0|1|B24114_102|Other drafters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|103.0|1|B24114_103|Electrical and electronic engineering technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|104.0|1|B24114_104|Other engineering technologists and technicians, except drafters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|105.0|1|B24114_105|Surveying and mapping technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|106.0|1|B24114_106|Agricultural and food scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|107.0|1|B24114_107|Biological scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|108.0|1|B24114_108|Conservation scientists and foresters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|109.0|1|B24114_109|Medical scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|110.0|1|B24114_110|Life scientists, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|111.0|1|B24114_111|Astronomers and physicists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|112.0|1|B24114_112|Atmospheric and space scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|113.0|1|B24114_113|Chemists and materials scientists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|114.0|1|B24114_114|Environmental scientists and specialists, including health|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|115.0|1|B24114_115|Geoscientists and hydrologists, except geographers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|116.0|1|B24114_116|Physical scientists, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|117.0|1|B24114_117|Economists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|118.0|1|B24114_118|Survey researchers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|119.0|1|B24114_119|Clinical and counseling psychologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|120.0|1|B24114_120|School psychologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|121.0|1|B24114_121|Other psychologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|122.0|1|B24114_122|Sociologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|123.0|1|B24114_123|Urban and regional planners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|124.0|1|B24114_124|Miscellaneous social scientists and related workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|125.0|1|B24114_125|Agricultural and food science technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|126.0|1|B24114_126|Biological technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|127.0|1|B24114_127|Chemical technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|128.0|1|B24114_128|Environmental science and geoscience technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|129.0|1|B24114_129|Nuclear technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|130.0|1|B24114_130|Social science research assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|131.0|1|B24114_131|Other life, physical, and social science technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|132.0|1|B24114_132|Occupational health and safety specialists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|133.0|1|B24114_133|Substance abuse and behavioral disorder counselors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|134.0|1|B24114_134|Educational, guidance, and career counselors and advisors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|135.0|1|B24114_135|Marriage and family therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|136.0|1|B24114_136|Mental health counselors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|137.0|1|B24114_137|Rehabilitation counselors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|138.0|1|B24114_138|Counselors, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|139.0|1|B24114_139|Child, family, and school social workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|140.0|1|B24114_140|Healthcare social workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|141.0|1|B24114_141|Mental health and substance abuse social workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|142.0|1|B24114_142|Social workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|143.0|1|B24114_143|Probation officers and correctional treatment specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|144.0|1|B24114_144|Social and human service assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|145.0|1|B24114_145|Other community and social service specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|146.0|1|B24114_146|Clergy|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|147.0|1|B24114_147|Directors, religious activities and education|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|148.0|1|B24114_148|Religious workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|149.0|1|B24114_149|Lawyers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|150.0|1|B24114_150|Judicial law clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|151.0|1|B24114_151|Judges, magistrates, and other judicial workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|152.0|1|B24114_152|Paralegals and legal assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|153.0|1|B24114_153|Title examiners, abstractors, and searchers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|154.0|1|B24114_154|Legal support workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|155.0|1|B24114_155|Postsecondary teachers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|156.0|1|B24114_156|Preschool and kindergarten teachers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|157.0|1|B24114_157|Elementary and middle school teachers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|158.0|1|B24114_158|Secondary school teachers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|159.0|1|B24114_159|Special education teachers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|160.0|1|B24114_160|Tutors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|161.0|1|B24114_161|Other teachers and instructors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|162.0|1|B24114_162|Archivists, curators, and museum technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|163.0|1|B24114_163|Librarians and media collections specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|164.0|1|B24114_164|Library technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|165.0|1|B24114_165|Teaching assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|166.0|1|B24114_166|Other educational instruction and library workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|167.0|1|B24114_167|Artists and related workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|168.0|1|B24114_168|Commercial and industrial designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|169.0|1|B24114_169|Fashion designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|170.0|1|B24114_170|Floral designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|171.0|1|B24114_171|Graphic designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|172.0|1|B24114_172|Interior designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|173.0|1|B24114_173|Merchandise displayers and window trimmers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|174.0|1|B24114_174|Other designers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|175.0|1|B24114_175|Actors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|176.0|1|B24114_176|Producers and directors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|177.0|1|B24114_177|Athletes and sports competitors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|178.0|1|B24114_178|Coaches and scouts|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|179.0|1|B24114_179|Umpires, referees, and other sports officials|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|180.0|1|B24114_180|Dancers and choreographers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|181.0|1|B24114_181|Music directors and composers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|182.0|1|B24114_182|Musicians and singers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|183.0|1|B24114_183|Disc jockeys, except radio|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|184.0|1|B24114_184|Entertainers and performers, sports and related workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|185.0|1|B24114_185|Broadcast announcers and radio disc jockeys|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|186.0|1|B24114_186|News analysts, reporters, and journalists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|187.0|1|B24114_187|Public relations specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|188.0|1|B24114_188|Editors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|189.0|1|B24114_189|Technical writers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|190.0|1|B24114_190|Writers and authors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|191.0|1|B24114_191|Interpreters and translators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|192.0|1|B24114_192|Court reporters and simultaneous captioners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|193.0|1|B24114_193|Media and communication workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|194.0|1|B24114_194|Broadcast, sound, and lighting technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|195.0|1|B24114_195|Photographers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|196.0|1|B24114_196|Television, video, and film camera operators and editors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|197.0|1|B24114_197|Media and communication equipment workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|198.0|1|B24114_198|Chiropractors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|199.0|1|B24114_199|Dentists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|200.0|1|B24114_200|Dietitians and nutritionists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|201.0|1|B24114_201|Optometrists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|202.0|1|B24114_202|Pharmacists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|203.0|1|B24114_203|Emergency medicine physicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|204.0|1|B24114_204|Radiologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|205.0|1|B24114_205|Other physicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|206.0|1|B24114_206|Surgeons|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|207.0|1|B24114_207|Physician assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|208.0|1|B24114_208|Podiatrists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|209.0|1|B24114_209|Audiologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|210.0|1|B24114_210|Occupational therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|211.0|1|B24114_211|Physical therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|212.0|1|B24114_212|Radiation therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|213.0|1|B24114_213|Recreational therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|214.0|1|B24114_214|Respiratory therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|215.0|1|B24114_215|Speech-language pathologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|216.0|1|B24114_216|Exercise physiologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|217.0|1|B24114_217|Therapists, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|218.0|1|B24114_218|Veterinarians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|219.0|1|B24114_219|Registered nurses|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|220.0|1|B24114_220|Nurse anesthetists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|221.0|1|B24114_221|Nurse midwives|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|222.0|1|B24114_222|Nurse practitioners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|223.0|1|B24114_223|Acupuncturists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|224.0|1|B24114_224|Healthcare diagnosing or treating practitioners, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|225.0|1|B24114_225|Clinical laboratory technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|226.0|1|B24114_226|Dental hygienists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|227.0|1|B24114_227|Cardiovascular technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|228.0|1|B24114_228|Diagnostic medical sonographers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|229.0|1|B24114_229|Radiologic technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|230.0|1|B24114_230|Magnetic resonance imaging technologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|231.0|1|B24114_231|Nuclear medicine technologists and medical dosimetrists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|232.0|1|B24114_232|Emergency medical technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|233.0|1|B24114_233|Paramedics|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|234.0|1|B24114_234|Pharmacy technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|235.0|1|B24114_235|Psychiatric technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|236.0|1|B24114_236|Surgical technologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|237.0|1|B24114_237|Veterinary technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|238.0|1|B24114_238|Dietetic technicians and ophthalmic medical technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|239.0|1|B24114_239|Licensed practical and licensed vocational nurses|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|240.0|1|B24114_240|Medical records specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|241.0|1|B24114_241|Opticians, dispensing|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|242.0|1|B24114_242|Miscellaneous health technologists and technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|243.0|1|B24114_243|Other healthcare practitioners and technical occupations|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|244.0|1|B24114_244|Home health aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|245.0|1|B24114_245|Personal care aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|246.0|1|B24114_246|Nursing assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|247.0|1|B24114_247|Orderlies and psychiatric aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|248.0|1|B24114_248|Occupational therapy assistants and aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|249.0|1|B24114_249|Physical therapist assistants and aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|250.0|1|B24114_250|Massage therapists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|251.0|1|B24114_251|Dental assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|252.0|1|B24114_252|Medical assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|253.0|1|B24114_253|Medical transcriptionists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|254.0|1|B24114_254|Pharmacy aides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|255.0|1|B24114_255|Veterinary assistants and laboratory animal caretakers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|256.0|1|B24114_256|Phlebotomists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|257.0|1|B24114_257|Other healthcare support workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|258.0|1|B24114_258|First-line supervisors of correctional officers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|259.0|1|B24114_259|First-line supervisors of police and detectives|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|260.0|1|B24114_260|First-line supervisors of firefighting and prevention workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|261.0|1|B24114_261|First-line supervisors of security workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|262.0|1|B24114_262|First-line supervisors of protective service workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|263.0|1|B24114_263|Firefighters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|264.0|1|B24114_264|Fire inspectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|265.0|1|B24114_265|Bailiffs|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|266.0|1|B24114_266|Correctional officers and jailers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|267.0|1|B24114_267|Detectives and criminal investigators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|268.0|1|B24114_268|Fish and game wardens|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|269.0|1|B24114_269|Parking enforcement workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|270.0|1|B24114_270|Police officers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|271.0|1|B24114_271|Animal control workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|272.0|1|B24114_272|Private detectives and investigators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|273.0|1|B24114_273|Security guards and gambling surveillance officers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|274.0|1|B24114_274|Crossing guards and flaggers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|275.0|1|B24114_275|Transportation security screeners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|276.0|1|B24114_276|School bus monitors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|277.0|1|B24114_277|Other protective service workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|278.0|1|B24114_278|Chefs and head cooks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|279.0|1|B24114_279|First-line supervisors of food preparation and serving workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|280.0|1|B24114_280|Cooks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|281.0|1|B24114_281|Food preparation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|282.0|1|B24114_282|Bartenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|283.0|1|B24114_283|Fast food and counter workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|284.0|1|B24114_284|Waiters and waitresses|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|285.0|1|B24114_285|Food servers, nonrestaurant|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|286.0|1|B24114_286|Dining room and cafeteria attendants and bartender helpers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|287.0|1|B24114_287|Dishwashers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|288.0|1|B24114_288|Hosts and hostesses, restaurant, lounge, and coffee shop|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|289.0|1|B24114_289|Food preparation and serving related workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|290.0|1|B24114_290|First-line supervisors of housekeeping and janitorial workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|291.0|1|B24114_291|First-line supervisors of landscaping, lawn service, and groundskeeping workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|292.0|1|B24114_292|Janitors and building cleaners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|293.0|1|B24114_293|Maids and housekeeping cleaners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|294.0|1|B24114_294|Pest control workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|295.0|1|B24114_295|Landscaping and groundskeeping workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|296.0|1|B24114_296|Tree trimmers and pruners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|297.0|1|B24114_297|Other grounds maintenance workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|298.0|1|B24114_298|Supervisors of personal care and service workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|299.0|1|B24114_299|Animal trainers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|300.0|1|B24114_300|Animal caretakers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|301.0|1|B24114_301|Gambling services workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|302.0|1|B24114_302|Ushers, lobby attendants, and ticket takers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|303.0|1|B24114_303|Other entertainment attendants and related workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|304.0|1|B24114_304|Embalmers, crematory operators and funeral attendants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|305.0|1|B24114_305|Morticians, undertakers, and funeral arrangers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|306.0|1|B24114_306|Barbers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|307.0|1|B24114_307|Hairdressers, hairstylists, and cosmetologists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|308.0|1|B24114_308|Manicurists and pedicurists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|309.0|1|B24114_309|Skincare specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|310.0|1|B24114_310|Other personal appearance workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|311.0|1|B24114_311|Baggage porters, bellhops, and concierges|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|312.0|1|B24114_312|Tour and travel guides|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|313.0|1|B24114_313|Childcare workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|314.0|1|B24114_314|Exercise trainers and group fitness instructors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|315.0|1|B24114_315|Recreation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|316.0|1|B24114_316|Residential advisors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|317.0|1|B24114_317|Personal care and service workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|318.0|1|B24114_318|First-line supervisors of retail sales workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|319.0|1|B24114_319|First-line supervisors of non-retail sales workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|320.0|1|B24114_320|Cashiers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|321.0|1|B24114_321|Counter and rental clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|322.0|1|B24114_322|Parts salespersons|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|323.0|1|B24114_323|Retail salespersons|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|324.0|1|B24114_324|Advertising sales agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|325.0|1|B24114_325|Insurance sales agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|326.0|1|B24114_326|Securities, commodities, and financial services sales agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|327.0|1|B24114_327|Travel agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|328.0|1|B24114_328|Sales representatives of services, except advertising, insurance, financial services, and travel|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|329.0|1|B24114_329|Sales representatives, wholesale and manufacturing|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|330.0|1|B24114_330|Models, demonstrators, and product promoters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|331.0|1|B24114_331|Real estate brokers and sales agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|332.0|1|B24114_332|Sales engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|333.0|1|B24114_333|Telemarketers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|334.0|1|B24114_334|Door-to-door sales workers, news and street vendors, and related workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|335.0|1|B24114_335|Sales and related workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|336.0|1|B24114_336|First-line supervisors of office and administrative support workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|337.0|1|B24114_337|Switchboard operators, including answering service|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|338.0|1|B24114_338|Telephone operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|339.0|1|B24114_339|Communications equipment operators, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|340.0|1|B24114_340|Bill and account collectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|341.0|1|B24114_341|Billing and posting clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|342.0|1|B24114_342|Bookkeeping, accounting, and auditing clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|343.0|1|B24114_343|Gambling cage workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|344.0|1|B24114_344|Payroll and timekeeping clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|345.0|1|B24114_345|Procurement clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|346.0|1|B24114_346|Tellers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|347.0|1|B24114_347|Financial clerks, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|348.0|1|B24114_348|Brokerage clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|349.0|1|B24114_349|Correspondence clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|350.0|1|B24114_350|Court, municipal, and license clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|351.0|1|B24114_351|Credit authorizers, checkers, and clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|352.0|1|B24114_352|Customer service representatives|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|353.0|1|B24114_353|Eligibility interviewers, government programs|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|354.0|1|B24114_354|File clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|355.0|1|B24114_355|Hotel, motel, and resort desk clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|356.0|1|B24114_356|Interviewers, except eligibility and loan|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|357.0|1|B24114_357|Library assistants, clerical|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|358.0|1|B24114_358|Loan interviewers and clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|359.0|1|B24114_359|New accounts clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|360.0|1|B24114_360|Order clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|361.0|1|B24114_361|Human resources assistants, except payroll and timekeeping|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|362.0|1|B24114_362|Receptionists and information clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|363.0|1|B24114_363|Reservation and transportation ticket agents and travel clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|364.0|1|B24114_364|Information and record clerks, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|365.0|1|B24114_365|Cargo and freight agents|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|366.0|1|B24114_366|Couriers and messengers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|367.0|1|B24114_367|Public safety telecommunicators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|368.0|1|B24114_368|Dispatchers, except police, fire, and ambulance|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|369.0|1|B24114_369|Meter readers, utilities|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|370.0|1|B24114_370|Postal service clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|371.0|1|B24114_371|Postal service mail carriers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|372.0|1|B24114_372|Postal service mail sorters, processors, and processing machine operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|373.0|1|B24114_373|Production, planning, and expediting clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|374.0|1|B24114_374|Shipping, receiving, and inventory clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|375.0|1|B24114_375|Weighers, measurers, checkers, and samplers, recordkeeping|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|376.0|1|B24114_376|Executive secretaries and executive administrative assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|377.0|1|B24114_377|Legal secretaries and administrative assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|378.0|1|B24114_378|Medical secretaries and administrative assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|379.0|1|B24114_379|Secretaries and administrative assistants, except legal, medical, and executive|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|380.0|1|B24114_380|Data entry keyers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|381.0|1|B24114_381|Word processors and typists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|382.0|1|B24114_382|Desktop publishers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|383.0|1|B24114_383|Insurance claims and policy processing clerks|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|384.0|1|B24114_384|Mail clerks and mail machine operators, except postal service|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|385.0|1|B24114_385|Office clerks, general|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|386.0|1|B24114_386|Office machine operators, except computer|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|387.0|1|B24114_387|Proofreaders and copy markers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|388.0|1|B24114_388|Statistical assistants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|389.0|1|B24114_389|Office and administrative support workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|390.0|1|B24114_390|First-line supervisors of farming, fishing, and forestry workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|391.0|1|B24114_391|Agricultural inspectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|392.0|1|B24114_392|Animal breeders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|393.0|1|B24114_393|Graders and sorters, agricultural products|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|394.0|1|B24114_394|Miscellaneous agricultural workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|395.0|1|B24114_395|Fishing and hunting workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|396.0|1|B24114_396|Forest and conservation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|397.0|1|B24114_397|Logging workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|398.0|1|B24114_398|First-line supervisors of construction trades and extraction workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|399.0|1|B24114_399|Boilermakers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|400.0|1|B24114_400|Brickmasons, blockmasons, and stonemasons|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|401.0|1|B24114_401|Carpenters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|402.0|1|B24114_402|Carpet, floor, and tile installers and finishers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|403.0|1|B24114_403|Cement masons, concrete finishers, and terrazzo workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|404.0|1|B24114_404|Construction laborers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|405.0|1|B24114_405|Construction equipment operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|406.0|1|B24114_406|Drywall installers, ceiling tile installers, and tapers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|407.0|1|B24114_407|Electricians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|408.0|1|B24114_408|Glaziers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|409.0|1|B24114_409|Insulation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|410.0|1|B24114_410|Painters and paperhangers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|411.0|1|B24114_411|Pipelayers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|412.0|1|B24114_412|Plumbers, pipefitters, and steamfitters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|413.0|1|B24114_413|Plasterers and stucco masons|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|414.0|1|B24114_414|Reinforcing iron and rebar workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|415.0|1|B24114_415|Roofers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|416.0|1|B24114_416|Sheet metal workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|417.0|1|B24114_417|Structural iron and steel workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|418.0|1|B24114_418|Solar photovoltaic installers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|419.0|1|B24114_419|Helpers, construction trades|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|420.0|1|B24114_420|Construction and building inspectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|421.0|1|B24114_421|Elevator and escalator installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|422.0|1|B24114_422|Fence erectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|423.0|1|B24114_423|Hazardous materials removal workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|424.0|1|B24114_424|Highway maintenance workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|425.0|1|B24114_425|Rail-track laying and maintenance equipment operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|426.0|1|B24114_426|Septic tank servicers and sewer pipe cleaners|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|427.0|1|B24114_427|Miscellaneous construction and related workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|428.0|1|B24114_428|Derrick, rotary drill, and service unit operators, oil and gas|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|429.0|1|B24114_429|Excavating and loading machine and dragline operators, surface mining|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|430.0|1|B24114_430|Earth drillers, except oil and gas|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|431.0|1|B24114_431|Explosives workers, ordnance handling experts, and blasters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|432.0|1|B24114_432|Underground mining machine operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|433.0|1|B24114_433|Roustabouts, oil and gas|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|434.0|1|B24114_434|Other extraction workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|435.0|1|B24114_435|First-line supervisors of mechanics, installers, and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|436.0|1|B24114_436|Computer, automated teller, and office machine repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|437.0|1|B24114_437|Radio and telecommunications equipment installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|438.0|1|B24114_438|Avionics technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|439.0|1|B24114_439|Electric motor, power tool, and related repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|440.0|1|B24114_440|Electrical and electronics installers and repairers, transportation equipment|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|441.0|1|B24114_441|Electrical and electronics repairers, industrial and utility|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|442.0|1|B24114_442|Electronic equipment installers and repairers, motor vehicles|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|443.0|1|B24114_443|Audiovisual equipment installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|444.0|1|B24114_444|Security and fire alarm systems installers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|445.0|1|B24114_445|Aircraft mechanics and service technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|446.0|1|B24114_446|Automotive body and related repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|447.0|1|B24114_447|Automotive glass installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|448.0|1|B24114_448|Automotive service technicians and mechanics|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|449.0|1|B24114_449|Bus and truck mechanics and diesel engine specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|450.0|1|B24114_450|Heavy vehicle and mobile equipment service technicians and mechanics|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|451.0|1|B24114_451|Small engine mechanics|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|452.0|1|B24114_452|Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|453.0|1|B24114_453|Control and valve installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|454.0|1|B24114_454|Heating, air conditioning, and refrigeration mechanics and installers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|455.0|1|B24114_455|Home appliance repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|456.0|1|B24114_456|Industrial and refractory machinery mechanics|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|457.0|1|B24114_457|Maintenance and repair workers, general|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|458.0|1|B24114_458|Maintenance workers, machinery|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|459.0|1|B24114_459|Millwrights|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|460.0|1|B24114_460|Electrical power-line installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|461.0|1|B24114_461|Telecommunications line installers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|462.0|1|B24114_462|Precision instrument and equipment repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|463.0|1|B24114_463|Wind turbine service technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|464.0|1|B24114_464|Coin, vending, and amusement machine servicers and repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|465.0|1|B24114_465|Commercial divers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|466.0|1|B24114_466|Locksmiths and safe repairers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|467.0|1|B24114_467|Manufactured building and mobile home installers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|468.0|1|B24114_468|Riggers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|469.0|1|B24114_469|Helpers--installation, maintenance, and repair workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|470.0|1|B24114_470|Other installation, maintenance, and repair workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|471.0|1|B24114_471|First-line supervisors of production and operating workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|472.0|1|B24114_472|Aircraft structure, surfaces, rigging, and systems assemblers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|473.0|1|B24114_473|Electrical, electronics, and electromechanical assemblers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|474.0|1|B24114_474|Engine and other machine assemblers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|475.0|1|B24114_475|Structural metal fabricators and fitters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|476.0|1|B24114_476|Other assemblers and fabricators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|477.0|1|B24114_477|Bakers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|478.0|1|B24114_478|Butchers and other meat, poultry, and fish processing workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|479.0|1|B24114_479|Food and tobacco roasting, baking, and drying machine operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|480.0|1|B24114_480|Food batchmakers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|481.0|1|B24114_481|Food cooking machine operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|482.0|1|B24114_482|Food processing workers, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|483.0|1|B24114_483|Computer numerically controlled tool operators and programmers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|484.0|1|B24114_484|Forming machine setters, operators, and tenders, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|485.0|1|B24114_485|Cutting, punching, and press machine setters, operators, and tenders, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|486.0|1|B24114_486|Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|487.0|1|B24114_487|Other machine tool setters, operators, and tenders, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|488.0|1|B24114_488|Machinists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|489.0|1|B24114_489|Metal furnace operators, tenders, pourers, and casters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|490.0|1|B24114_490|Model makers and patternmakers, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|491.0|1|B24114_491|Molders and molding machine setters, operators, and tenders, metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|492.0|1|B24114_492|Tool and die makers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|493.0|1|B24114_493|Welding, soldering, and brazing workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|494.0|1|B24114_494|Other metal workers and plastic workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|495.0|1|B24114_495|Prepress technicians and workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|496.0|1|B24114_496|Printing press operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|497.0|1|B24114_497|Print binding and finishing workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|498.0|1|B24114_498|Laundry and dry-cleaning workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|499.0|1|B24114_499|Pressers, textile, garment, and related materials|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|500.0|1|B24114_500|Sewing machine operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|501.0|1|B24114_501|Shoe and leather workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|502.0|1|B24114_502|Tailors, dressmakers, and sewers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|503.0|1|B24114_503|Textile machine setters, operators, and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|504.0|1|B24114_504|Upholsterers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|505.0|1|B24114_505|Other textile, apparel, and furnishings workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|506.0|1|B24114_506|Cabinetmakers and bench carpenters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|507.0|1|B24114_507|Furniture finishers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|508.0|1|B24114_508|Sawing machine setters, operators, and tenders, wood|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|509.0|1|B24114_509|Woodworking machine setters, operators, and tenders, except sawing|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|510.0|1|B24114_510|Other woodworkers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|511.0|1|B24114_511|Power plant operators, distributors, and dispatchers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|512.0|1|B24114_512|Stationary engineers and boiler operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|513.0|1|B24114_513|Water and wastewater treatment plant and system operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|514.0|1|B24114_514|Miscellaneous plant and system operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|515.0|1|B24114_515|Chemical processing machine setters, operators, and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|516.0|1|B24114_516|Crushing, grinding, polishing, mixing, and blending workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|517.0|1|B24114_517|Cutting workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|518.0|1|B24114_518|Extruding, forming, pressing, and compacting machine setters, operators, and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|519.0|1|B24114_519|Furnace, kiln, oven, drier, and kettle operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|520.0|1|B24114_520|Inspectors, testers, sorters, samplers, and weighers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|521.0|1|B24114_521|Jewelers and precious stone and metal workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|522.0|1|B24114_522|Dental and ophthalmic laboratory technicians and medical appliance technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|523.0|1|B24114_523|Packaging and filling machine operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|524.0|1|B24114_524|Painting workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|525.0|1|B24114_525|Photographic process workers and processing machine operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|526.0|1|B24114_526|Adhesive bonding machine operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|527.0|1|B24114_527|Etchers and engravers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|528.0|1|B24114_528|Molders, shapers, and casters, except metal and plastic|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|529.0|1|B24114_529|Paper goods machine setters, operators, and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|530.0|1|B24114_530|Tire builders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|531.0|1|B24114_531|Helpers--production workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|532.0|1|B24114_532|Other production equipment operators and tenders|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|533.0|1|B24114_533|Other production workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|534.0|1|B24114_534|Supervisors of transportation and material moving workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|535.0|1|B24114_535|Aircraft pilots and flight engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|536.0|1|B24114_536|Air traffic controllers and airfield operations specialists|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|537.0|1|B24114_537|Flight attendants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|538.0|1|B24114_538|Ambulance drivers and attendants, except emergency medical technicians|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|539.0|1|B24114_539|Bus drivers, school|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|540.0|1|B24114_540|Bus drivers, transit and intercity|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|541.0|1|B24114_541|Driver/sales workers and truck drivers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|542.0|1|B24114_542|Shuttle drivers and chauffeurs|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|543.0|1|B24114_543|Taxi drivers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|544.0|1|B24114_544|Motor vehicle operators, all other|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|545.0|1|B24114_545|Locomotive engineers and operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|546.0|1|B24114_546|Railroad conductors and yardmasters|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|547.0|1|B24114_547|Other rail transportation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|548.0|1|B24114_548|Sailors and marine oilers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|549.0|1|B24114_549|Ship and boat captains and operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|550.0|1|B24114_550|Ship engineers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|551.0|1|B24114_551|Parking attendants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|552.0|1|B24114_552|Transportation service attendants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|553.0|1|B24114_553|Transportation inspectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|554.0|1|B24114_554|Passenger attendants|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|555.0|1|B24114_555|Other transportation workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|556.0|1|B24114_556|Crane and tower operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|557.0|1|B24114_557|Conveyor, dredge, and hoist and winch operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|558.0|1|B24114_558|Industrial truck and tractor operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|559.0|1|B24114_559|Cleaners of vehicles and equipment|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|560.0|1|B24114_560|Laborers and freight, stock, and material movers, hand|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|561.0|1|B24114_561|Machine feeders and offbearers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|562.0|1|B24114_562|Packers and packagers, hand|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|563.0|1|B24114_563|Stockers and order fillers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|564.0|1|B24114_564|Pumping station operators|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|565.0|1|B24114_565|Refuse and recyclable material collectors|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int
+B24114|566.0|1|B24114_566|Other material moving workers|Detailed Occupation for the Civilian Employed Population 16 Years and Over|Civilian employed population 16 years and over|int

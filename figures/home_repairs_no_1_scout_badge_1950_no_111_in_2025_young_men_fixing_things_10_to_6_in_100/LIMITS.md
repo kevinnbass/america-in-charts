@@ -2,6 +2,7 @@
 - **No cause.** Neither the badges nor the diaries say why. They don't show that games pushed out repairs, and they blame nobody.
 - **What he did, not what he can do.** A man who repaired nothing that day may be good at it.
 - **"Repairs and upkeep" is wide.** It takes in decorating a room, cleaning the outside of the house and washing the car. Without the groups for decorating inside and for cleaning outside it is 7.4% and 4.3%, the same picture. The group for decorating also holds repairs inside the home.
+- **Which lines of the survey are counted.** Groups 0203 and 0204 (repairs inside and outside the home), 0208 (appliances, tools and toys) and line 020701 (repairing a vehicle oneself). The leftover line 020799, "vehicles, other", isn't in it. With it the share would be 10.3% instead of 10.1% in 2003 to 2005, and 5.9% both ways in 2023 to 2025.
 - **"Work on a car" is wide, too.** The Bureau's examples for this group include changing oil and tires, washing and vacuuming a vehicle, fixing a bike and cleaning a boat, and since 2020 also charging an electric car.
 - **Small numbers for the car.** Only 38 young men in 2021 to 2025 had done such work that day. The shares are 2.0% (margin 0.9) and 5.8% (margin 1.0), so "more than twice" is the middle value, and the true ratio can be smaller or larger.
 - **Margins are approximate.** They come from the weights of the diaries and not from the Bureau's replicate weights, so the true ones are somewhat different.

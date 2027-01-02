@@ -1082,6 +1082,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### If America's men called in sick: 15 jobs done by 6.7 million men, and 15 done by 15.7 million women
+
+![Men out of every 100 workers in fifteen jobs, 2025: from 99 among heavy machine mechanics to 88 among garbage collectors, against 52 among all American workers](figures/if_men_called_in_sick_15_jobs_6_7_million_men_if_women_15_jobs_15_7_million_women_2025/CARD.png)
+
+In 2025 men were 93 of every 100 people who ran America's power plants and grid, 94 of 100 at the water and sewage plants and 91 of 100 truck and delivery drivers, and women were 97 of 100 preschool and kindergarten teachers and 87 of 100 registered nurses; fifteen jobs of each kind were done by 6.7 million men and 15.7 million women. What speaks against a big reading: the thirty jobs were chosen, the numbers are survey estimates, and the tables don't say why the work is split.
+
+Folder: [figures/if_men_called_in_sick_15_jobs_6_7_million_men_if_women_15_jobs_15_7_million_women_2025/](figures/if_men_called_in_sick_15_jobs_6_7_million_men_if_women_15_jobs_15_7_million_women_2025/) · [LIMITS](figures/if_men_called_in_sick_15_jobs_6_7_million_men_if_women_15_jobs_15_7_million_women_2025/LIMITS.md)
+
 #### Three of every four American toolmakers are gone since 1970
 
 ![195,000 men at work as toolmakers in 1970 and 48,000 in 2025, one figure for 2,000 men](figures/toolmakers_195000_men_in_1970_48000_in_2025/CARD.png)
