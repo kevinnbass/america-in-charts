@@ -1,0 +1,47 @@
+file_here	address	opened	sha256_of_the_file_as_opened	what
+federal_register_2026_22842.pdf	https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22842.pdf	2027-01-01	3e303afcb38a3b39ffc27b3747f4b0d65867ac23b20568bb23c37b99f11657bd	DEA, adjusted limits for 2026, whole notice
+passages.tsv	https://files.eric.ed.gov/fulltext/ED457448.pdf	2027-01-01	5b0baa5855a53431590fb4375e6f1300c4a51b94ab13bac63a72b3684017388e	General Accounting Office, GAO-01-1011, 2001
+quota_lines.tsv	https://www.pbs.org/wgbh/pages/frontline/shows/medicating/art/statsch1.gif	2027-01-01	d41bbffaf3ef11a4e837deb2cbc45cbbf4b6302acfd8709cd55b6eead025d931	DEA chart 1990 to 2000 as shown by PBS Frontline
+passages.tsv	https://www.govinfo.gov/content/pkg/FR-1994-08-04/html/94-19054.htm	2027-01-01	925550f861c5a25ae68047715ca257c41557a998fd519cbf7cb7a8f7da602521	DEA, proposed limits for 1995
+passages.tsv	https://www.govinfo.gov/content/pkg/FR-1994-10-20/html/94-25947.htm	2027-01-01	c0f389195a020821e1938b9bbdd3cad205a9887f9e4979190d63a21f758e8ca4	DEA, established limits for 1995
+passages.tsv	https://commdocs.house.gov/committees/edu/hedo&i6-130.000/hedo&i6-130.htm	2027-01-01	dc731c4d537900473c59ff2467c7100a5b211cbcc84612a418288da174441070	House hearing, September 29, 2000
+passages.tsv	https://nces.ed.gov/pubs2006/nutrition/tables/tab13.asp	2027-01-01	8644e387a614fdc830e83b7373cd1881146e504cee9ffe5c4e5898d73443b390	Recess by kind of school, 2005
+passages.tsv	https://www.govinfo.gov/content/pkg/CRPT-108hrpt121/html/CRPT-108hrpt121.htm	2027-01-01	269d8a293b65b5cc971b8c0ef1ba55441e5385eb6f1f9342cd9a0cd728099bf4	House Report 108-121
+passages.tsv	https://www.law.cornell.edu/uscode/text/20/1412	2027-01-01	669707be35f49d0290a389ff6be7a5e9998cdc44c8315fa09d8116146ec31f42	20 U.S.C. 1412, current text
+passages.tsv	https://pubmed.ncbi.nlm.nih.gov/30485780/	2027-01-01	74ae1e52ca80adf0ca1e299ba02165af036131808b06cb595820a2e0482d5f62	Study of 2018, abstract as delivered by Europe PMC
+passages.tsv	https://www.cmaj.ca/content/184/7/755	2027-01-01	dfbe8ab980a8e4efeaa023d10eaa6b25fc41569d727ed2a39be6521f0fe5a1b5	Study of 2012, abstract as delivered by Europe PMC
+survey_rows.tsv	https://data.cdc.gov/d/2m93-xvra	2027-01-01	rows only	Rows by sex, 1997 to 2018, from a database copy of the official table
+survey_rows.tsv	https://data.cdc.gov/d/7ctq-myvs	2027-01-01	rows only	Rows by sex, 2019 to 2024, from a database copy of the official table
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1994-04-13/html/94-8784.htm	2027-01-01	22c411814b9995c4265531569da09b28ac65463e5a3511a0e5b895024a8145c4	DEA notice with the limit for 1994
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1995-07-05/html/95-16321.htm	2027-01-01	d615c4e6192af25fb46c02942996857174216ec4da5ea29d9ef45c58b133163c	DEA notice with the limit for 1995
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1996-07-26/html/96-19019.htm	2027-01-01	43bc3a3374003ca523e22ff8c2cfcbbcf3f723c0fe9a8b5a2ad5b681c233f762	DEA notice with the limit for 1996
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1997-08-15/html/97-21587.htm	2027-01-01	33cd9a0c3012eb476e182726b15b75817851fdbb6fb52e889e2720c27502ee64	DEA notice with the limit for 1997
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1998-09-15/html/98-24621.htm	2027-01-01	34ad3c89db85cc0481ba23b937766e6d120bb6204d83f43e1095f51a205a3e9f	DEA notice with the limit for 1998
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-1998-12-23/html/98-33888.htm	2027-01-01	6bc14dd9d223507600134cf96f3a18e432f880b963178ea62e88bbfeea05dde7	DEA notice with the limit for 1999
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2000-09-25/html/00-24554.htm	2027-01-01	063b29c3579aa60f30510a2f004700c937d572c6b68a6e0be91dc7767f7a14cf	DEA notice with the limit for 2000
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2001-10-15/html/01-25761.htm	2027-01-01	49097476ad6a86f7a787f29235f99cf0a13597c36c0fb14313018dade9eddd44	DEA notice with the limit for 2001
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2002-09-20/html/02-23876.htm	2027-01-01	7354f9e59c5730951bcf0bca73d5bcd0a9cbe3b9e14a01e871171a8f6f412211	DEA notice with the limit for 2002
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2003-09-30/html/03-24653.htm	2027-01-01	66718bf87c1b6394c61de2a15941a83142f0dfbfe3ef6e3deb1c18ed6c43beea	DEA notice with the limit for 2003
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2004-11-16/html/04-25340.htm	2027-01-01	3cb29b53e7593161ff9476eb2545af399524278b97970cd8b9baa1cdefb1fe28	DEA notice with the limit for 2004
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2005-11-09/html/05-22287.htm	2027-01-01	1de693d956a2f0a12330b74055929cd89fd7b6a6e3d986a3c45a352f4a78e041	DEA notice with the limit for 2005
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2006-10-19/html/E6-17524.htm	2027-01-01	1acc713e87da0c5533d0942fca0ee91e1836fa2cab8b76afff2772eae3cea023	DEA notice with the limit for 2006
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2007-08-24/html/E7-16730.htm	2027-01-01	7c06188b1b59867ce8dc5d6532c340a13d54341cbacb82881175c9a57906b333	DEA notice with the limit for 2007
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2008-11-12/html/E8-26798.htm	2027-01-01	281bab0ce0f2897e76fc339345d43fe95700e479258fb9fbf669079e32a9809c	DEA notice with the limit for 2008
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2009-10-21/html/E9-25274.htm	2027-01-01	c32a01280f858710085c1c32ab11a374e711db53b19f00b250b8b9e02e6c6a39	DEA notice with the limit for 2009
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2010-09-14/html/2010-22785.htm	2027-01-01	2bcd7c806ec0f631ae986904eb951c788deb9889ebab02fabd4c76404f949cf0	DEA notice with the limit for 2010
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2011-12-09/html/2011-31621.htm	2027-01-01	eed8040e5595f8e5fefa23b3b9fc5a9fa4071e1cc4fa6d41795de8cb934c5b3f	DEA notice with the limit for 2011
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2012-09-10/html/2012-22128.htm	2027-01-01	740d64101e5bfac3a1ea7e1f7083964d6f97cfa2d392132c581cf653b040ed0a	DEA notice with the limit for 2012
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2013-08-07/html/2013-19046.htm	2027-01-01	b1b1843a1a23ab9a4a1cea5f8be6bdec01fb2bbcbb50e6a24b50e643cee2caac	DEA notice with the limit for 2013
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2014-08-25/html/2014-20137.htm	2027-01-01	28d0430880205589a42607a7e0b52de508a40c7fe4200e95b796deb65023c025	DEA notice with the limit for 2014
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2015-09-16/html/2015-23199.htm	2027-01-01	deadc5bea1ae675a09c0882ae671993a765a20f26e54598559a4c689cee4de8c	DEA notice with the limit for 2015
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2016-10-25/html/2016-25696.htm	2027-01-01	06215f10b6b40669887d8f1e34d6af69b2bf9e9d6959c265d5b14bffc430bf4e	DEA notice with the limit for 2016
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2017-11-03/html/2017-24009.htm	2027-01-01	708ad3114a91768c5fa748480dfc4d000be61247a7e00faa9e869d859884442e	DEA notice with the limit for 2017
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2018-12-10/html/2018-26587.htm	2027-01-01	481c5cf45719e72a193dadf41c52dffb7a378b80f210aedc30ec13c5524bfdd5	DEA notice with the limit for 2018
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2018-12-28/html/2018-28108.htm	2027-01-01	f4614653ca90291bac5648ed46df3c3df069bad0c190aaceccda2c58ab7fd716	DEA notice with the limit for 2019
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2020-12-01/html/2020-26443.htm	2027-01-01	da15e8c9c6c36d0f1133778101cb4a66df038c2297ef00831602594ffeaaea36	DEA notice with the limit for 2020
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2021-11-15/html/2021-24921.htm	2027-01-01	e79adf8333c8843030c47d4740f6c1de3a7a7d1f27083f560696f635b76cfb17	DEA notice with the limit for 2021
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2021-12-02/html/2021-26227.htm	2027-01-01	e519032bc788fc922d76f0f287f3a52eabb29a6fdae3639600fd989ec242ec44	DEA notice with the limit for 2022
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2023-10-03/html/2023-22059.htm	2027-01-01	8a270f35eec8209a64ba029d3d770ad49d7717fe386c6bde35e794f3acbc5fbb	DEA notice with the limit for 2023
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2024-12-17/pdf/2024-30019.pdf	2027-01-01	85b386ca7340aa3451492dc3497d6ddc7ebea997a108fdb18b5cb7589a2f4337	DEA notice with the limit for 2024
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2025-10-02/html/2025-19335.htm	2027-01-01	1102187c19cfeb56381d5c5f994e128c99ead29731a6c9870bbe8735a582fb78	DEA notice with the limit for 2025
+quota_lines.tsv	https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22842.pdf	2027-01-01	3e303afcb38a3b39ffc27b3747f4b0d65867ac23b20568bb23c37b99f11657bd	DEA notice with the limit for 2026

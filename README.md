@@ -440,6 +440,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Washington let Ritalin's limit go from 1,768 kilograms in 1990 to 69,503 in 2026
+
+![The limit for every year from 1990 to 2026: 1,768 kilograms in 1990, 96,750 from 2013 to 2015, 69,503 in 2026](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/CARD.png)
+
+The DEA's yearly limit on how much of Ritalin's ingredient drug makers may produce in the United States was 1,768 kilograms in 1990 and 69,503 in 2026, with a high of 96,750 from 2013 to 2015, while the share of boys with an ADHD diagnosis went from 9.6 percent in 1997 to 1999 to 14.6 percent in 2016 to 2018. What speaks against a big reading: the limit is a ceiling and not what was swallowed, it covers adults, girls and exports, it fell for years after 2015, five of the early years are read off a chart, and girls' diagnoses rose faster in proportion than boys'.
+
+Folder: [figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/) · [LIMITS](figures/ritalin_limit_1768_kilograms_in_1990_69503_in_2026/LIMITS.md)
+
 #### One young man in three was unfit to serve in 1964, and about three in four in 2020
 
 ![Two rows of twelve men: four of twelve colored for 1964, nine of twelve colored for 2020](figures/one_young_man_in_three_unfit_to_serve_in_1964_three_in_four_in_2020/CARD.png)
@@ -1640,7 +1648,7 @@ Folder: [figures/university_of_california_48_million_dollars_aid_to_undocumented
 
 ![Share of U.S. 12th graders below the lowest reading level in every test from 1992 to 2024: 20% in 1992, 32% in 2024](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/CARD.png)
 
-In 1992, 20% of American 12th graders scored below Basic, the lowest level of the national reading test; in 2024 it was 32%, and the weakest readers lost the most (down 24 points at the 10th percentile, no significant change at the 90th). What speaks against a big reading: 1992 is the lowest of all tests and the share was already 25% in 1994, it went down in three of the tests since, fewer pupils drop out now so more weak readers are tested, and the levels are used on a trial basis.
+In 1992, 20% of American 12th graders scored below Basic, the lowest level of the national reading test; in 2024 it was 32%, and the weakest readers lost the most (down 24 points at the 10th percentile, no significant change at the 90th). What speaks against a big reading: 1992 is the lowest of the ten tests since 1992 and the share was already 25% in 1994, it went down in three of the tests since, fewer pupils drop out now so more weak readers are tested, and the levels are used on a trial basis.
 
 Folder: [figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/) · [LIMITS](figures/high_school_seniors_below_the_lowest_reading_level_20_percent_in_1992_32_percent_in_2024/LIMITS.md)
 
@@ -2207,6 +2215,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### The citizenship form asks about communism. The secrets form doesn't
+
+![Form N-400 asks about "any Communist or totalitarian party" and has the words 2 times; Standard Form 86 asks about "violence or force to overthrow" and has them 0 times](figures/citizenship_form_has_communist_or_communism_2_times_security_clearance_form_0_times/CARD.png)
+
+Form N-400, the application for American citizenship (edition of January 30, 2026), has the words "Communist" or "communism" 2 times in 26 pages; Standard Form 86, the questionnaire for access to America's secrets (revised November 2016), has them 0 times in 136 pages. What speaks against a big reading: Standard Form 86 does ask about groups that want to overthrow the government by force, investigators look at more than a form, and the count doesn't show that any member of a Communist party holds a clearance.
+
+Folder: [figures/citizenship_form_has_communist_or_communism_2_times_security_clearance_form_0_times/](figures/citizenship_form_has_communist_or_communism_2_times_security_clearance_form_0_times/) · [LIMITS](figures/citizenship_form_has_communist_or_communism_2_times_security_clearance_form_0_times/LIMITS.md)
 
 #### Laws against the Communist Party: Kansas 1941, Congress 1954 and 1964, Louisiana 1965
 

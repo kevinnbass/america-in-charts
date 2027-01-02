@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **A limit, not use.** The DEA's number is the most that may be produced in a year. It also covers research, exports and reserve stocks.
+- **Not boys alone.** Adults, girls and buyers abroad are in it. "Boys take 39 times as much" would be wrong.
+- **Five years come from a chart.** 1991 to 1994 and 1999 are read off a bar chart of the DEA for 1990 to 2000. In the years that also have a printed number, the bars are off by up to about 300 kilograms. The first limit for 1994 was 5,300 kilograms, and that for 1999 was 14,442.
+- **1990 comes from a table.** The General Accounting Office printed it in 2001 with the DEA as its source.
+- **The last limit of the year.** The DEA often changes a limit during the year. The table takes the last one. For 2019 and 2022 it is the one set before the year began.
+- **"For sale" since 2021.** Since 2021 the notices list two amounts: for sale, and for conversion into another drug (15,300 kilograms in 2021 to 2023, 19,975 since 2024). The table and the card have the amount for sale alone. With both, 2026 is 89,478. Earlier notices have one line.
+- **A sister drug** with its own limit, dexmethylphenidate, is not in the numbers.
+- **2027.** The DEA proposed the same 69,503 kilograms for 2027 on November 10, 2026.
+- **The survey.** Parents say whether a doctor or other health professional ever told them that the child had ADHD. That is a report, not a test. The older table's age rows run from 5 to 17 years, the newer one's from 3 to 17. The years from 2019 on use a new questionnaire.
+- **The mother's story** is her own testimony. The school didn't speak at the hearing. She said that the charge of neglect was for not giving the medication and for not following a psychiatrist's advice to hospitalize. Her son had been on Ritalin and then also on an antidepressant.
+- **The 80 percent** of 2001 is for prescriptions of methylphenidate and amphetamines together.
+- **The DEA's review of 1995** is quoted in the auditors' words. It rested on studies of laboratory animals and humans, and isn't a statement about prescribed doses in children.
+- **The birthday studies** show differences between months of birth. They don't say which child was diagnosed wrongly, and they don't show that ADHD isn't real.
+- **The recess count** is one year, 2005. It doesn't show a decline by itself.
+- **The law of 2004** binds States that take federal money for special education, and covers drugs under the Controlled Substances Act, not every medicine.
