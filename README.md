@@ -978,6 +978,22 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### More men of 75 and older have a job than boys of 16 and 17
+
+![People with a job, every year from 2000 to 2026: men 75 and older from 0.46 to 1.26 million, boys 16 and 17 from 1.4 to 0.87 million, crossing in 2010](figures/working_men_75_and_older_1_26_million_working_boys_16_and_17_870000_in_2026/CARD.png)
+
+In the twelve months to November 2026, 1,258,000 American men of 75 and older had a job and 870,000 boys of 16 and 17; in 2000 it was 456,000 men and 1,405,000 boys, and the lines crossed in 2010. What speaks against a big reading: there are twice as many old men as in 2000 and the share of them at work rose only from 7.8% to 10.4%, a boy is still likelier to have a job (18.8%, down from 34.2%), and among people who work for an employer the boys are still ahead, 842,000 to 782,000.
+
+Folder: [figures/working_men_75_and_older_1_26_million_working_boys_16_and_17_870000_in_2026/](figures/working_men_75_and_older_1_26_million_working_boys_16_and_17_870000_in_2026/) · [LIMITS](figures/working_men_75_and_older_1_26_million_working_boys_16_and_17_870000_in_2026/LIMITS.md)
+
+#### Restaurant aid of 2021: of the first 70,657 grants, one went outside the priority groups
+
+![A field of 70,657 dots, one for each grant approved from May 7 to May 26, 2021, with a single dot marked: the husband who sued](figures/restaurant_aid_2021_first_70657_grants_one_outside_the_priority_groups/CARD.png)
+
+Of the first 70,657 grants in the federal restaurant aid file, approved May 7 to 26, 2021, exactly one went to an owner outside the three groups that the law put first (women, veterans, the socially and economically disadvantaged), and it was the man who had sued because he and his wife owned half each instead of 51 percent. What speaks against a big reading: men who were veterans or from a listed minority were in the first group too, owners outside it got 28,612 grants and $10.7 billion in the end, the 21 days were over when the court ruled, and 2,965 approved priority grants that were cancelled later are not in the file.
+
+Folder: [figures/restaurant_aid_2021_first_70657_grants_one_outside_the_priority_groups/](figures/restaurant_aid_2021_first_70657_grants_one_outside_the_priority_groups/) · [LIMITS](figures/restaurant_aid_2021_first_70657_grants_one_outside_the_priority_groups/LIMITS.md)
+
 #### Who gets the callback: scientists guessed twice the odds for men, the hiring tests said about even
 
 ![A man's odds of a callback for every 1.00 of a woman's, in men's jobs and mixed jobs, 2009 to 2020: 499 American adults guessed 3.03, 312 scientists guessed 2.05, the real hiring tests gave 0.95](figures/callbacks_men_odds_0_95_in_mens_and_mixed_jobs_scientists_guessed_2_05_from_2009_to_2020/CARD.png)
@@ -1851,6 +1867,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### England canceled its final exams, and girls shot ahead. The exams came back, and boys caught up.
+
+![Points by which girls or boys led in grades of A or A*, 2010 to 2026. Girls by 3.1 in 2020 and 4.8 in 2021, when teachers set the grades; 2.2 in 2022 with exams again; boys by 0.9 in 2026](figures/top_grades_girls_ahead_by_4_8_without_exams_in_2021_boys_by_0_9_with_exams_in_2026_england/CARD.png)
+
+At A level, England's final high school exams, 25.8 percent of boys' grades and 25.7 percent of girls' were an A or A* in 2019; in 2021, with the exams canceled and teachers setting the grades, girls were ahead by 4.8 points, and in 2026, with exams again, boys by 0.9. What speaks against a big reading: the exam regulator Ofqual calls the effects of the pandemic and of the new grading impossible to disentangle, girls also led with exams from 2010 to 2013, and within most single subjects girls are ahead with exams too.
+
+Folder: [figures/top_grades_girls_ahead_by_4_8_without_exams_in_2021_boys_by_0_9_with_exams_in_2026_england/](figures/top_grades_girls_ahead_by_4_8_without_exams_in_2021_boys_by_0_9_with_exams_in_2026_england/) · [LIMITS](figures/top_grades_girls_ahead_by_4_8_without_exams_in_2021_boys_by_0_9_with_exams_in_2026_england/LIMITS.md)
 
 #### Jennifer lost to John with 127 professors in 2012 and won with 1,293 in the repeat
 

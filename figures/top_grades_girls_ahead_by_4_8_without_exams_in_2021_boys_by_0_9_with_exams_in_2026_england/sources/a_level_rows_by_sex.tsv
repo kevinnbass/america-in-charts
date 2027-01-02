@@ -1,0 +1,1213 @@
+time_period	data_version	subject_name	characteristic_value	perc_astar_grade_achieved	perc_astar_a_grade_achieved	entry_count
+201718	Revised	Accounting and finance	All students	2.3	14.8	2218
+201819	Revised	Accounting and finance	All students	1.1	12.5	2152
+201920	Final	Accounting and finance	All students	5.2	21.9	2143
+202021	Final	Accounting and finance	All students	9.4	28.8	2190
+202122	Revised	Accounting and finance	All students	6.2	21.5	2220
+202223	Revised	Accounting and finance	All students	1.7	14.2	2150
+202324	Revised	Accounting and finance	All students	1.8	14.7	2329
+202425	Final	Accounting and finance	All students	1.8	14.5	2231
+202526	Provisional	Accounting and finance	All students	1.4	12.7	2671
+201718	Revised	Accounting and finance	Female	2.7	16.9	706
+201819	Revised	Accounting and finance	Female	1.5	14.8	650
+201920	Final	Accounting and finance	Female	6.9	24	638
+202021	Final	Accounting and finance	Female	11.5	32.3	710
+202122	Revised	Accounting and finance	Female	7.5	25.5	643
+202223	Revised	Accounting and finance	Female	2	16	586
+202324	Revised	Accounting and finance	Female	2.7	16.1	665
+202425	Final	Accounting and finance	Female	2.9	14.6	591
+202526	Provisional	Accounting and finance	Female	1.6	13.1	769
+201718	Revised	Accounting and finance	Male	2.1	13.8	1512
+201819	Revised	Accounting and finance	Male	0.9	11.5	1502
+201920	Final	Accounting and finance	Male	4.5	21	1505
+202021	Final	Accounting and finance	Male	8.4	27.1	1480
+202122	Revised	Accounting and finance	Male	5.7	19.8	1577
+202223	Revised	Accounting and finance	Male	1.5	13.6	1564
+202324	Revised	Accounting and finance	Male	1.4	14.2	1664
+202425	Final	Accounting and finance	Male	1.4	14.5	1640
+202526	Provisional	Accounting and finance	Male	1.4	12.6	1902
+201718	Revised	Art & design	All students	12.6	28.3	39456
+201819	Revised	Art & design	All students	12.3	27.9	39003
+201920	Final	Art & design	All students	17.4	41.3	38671
+202021	Final	Art & design	All students	21.5	46.5	39079
+202122	Revised	Art & design	All students	18.9	38.8	41793
+202223	Revised	Art & design	All students	13	31	40500
+202324	Revised	Art & design	All students	14.2	32.3	40630
+202425	Final	Art & design	All students	16.1	35.6	40146
+202526	Provisional	Art & design	All students	16.6	35.2	39409
+201718	Revised	Art & design	Female	13.3	30	29656
+201819	Revised	Art & design	Female	13.2	30	28951
+201920	Final	Art & design	Female	18.7	44.1	28914
+202021	Final	Art & design	Female	23	49.5	29058
+202122	Revised	Art & design	Female	20.4	41.7	30955
+202223	Revised	Art & design	Female	14.1	33.6	30315
+202324	Revised	Art & design	Female	15.1	34.5	30460
+202425	Final	Art & design	Female	17.1	38	30303
+202526	Provisional	Art & design	Female	17.7	37.5	29664
+201718	Revised	Art & design	Male	10.4	23.3	9800
+201819	Revised	Art & design	Male	9.8	21.9	10052
+201920	Final	Art & design	Male	13.6	32.9	9757
+202021	Final	Art & design	Male	17	37.7	10021
+202122	Revised	Art & design	Male	14.6	30.3	10838
+202223	Revised	Art & design	Male	9.7	23.2	10185
+202324	Revised	Art & design	Male	11.3	25.7	10167
+202425	Final	Art & design	Male	12.7	28.3	9843
+202526	Provisional	Art & design	Male	13.4	28.4	9745
+201718	Revised	Biology	All students	7.8	26.1	57043
+201819	Revised	Biology	All students	6.9	24.3	62558
+201920	Final	Biology	All students	12.9	36.7	60624
+202021	Final	Biology	All students	17.7	43.6	62835
+202122	Revised	Biology	All students	13.2	34.4	64325
+202223	Revised	Biology	All students	8.8	26.6	66827
+202324	Revised	Biology	All students	9.4	28.2	67071
+202425	Final	Biology	All students	9.4	28.8	63514
+202526	Provisional	Biology	All students	9.5	28.3	66063
+201718	Revised	Biology	Female	7.7	26.1	36131
+201819	Revised	Biology	Female	7.3	25.3	39338
+201920	Final	Biology	Female	13.2	37.8	38743
+202021	Final	Biology	Female	18.4	45.3	39985
+202122	Revised	Biology	Female	13.4	34.9	40940
+202223	Revised	Biology	Female	9	26.9	42444
+202324	Revised	Biology	Female	9.9	29.1	42486
+202425	Final	Biology	Female	9.7	29.3	40820
+202526	Provisional	Biology	Female	9.4	28.2	42823
+201718	Revised	Biology	Male	7.9	26.1	20911
+201819	Revised	Biology	Male	6.3	22.6	23220
+201920	Final	Biology	Male	12.4	34.8	21881
+202021	Final	Biology	Male	16.6	40.6	22850
+202122	Revised	Biology	Male	12.8	33.6	23383
+202223	Revised	Biology	Male	8.6	26.1	24383
+202324	Revised	Biology	Male	8.8	26.7	24577
+202425	Final	Biology	Male	8.9	27.9	22684
+202526	Provisional	Biology	Male	9.7	28.3	23237
+201718	Revised	Business studies	All students	3.4	15.2	29619
+201819	Revised	Business studies	All students	3.3	14.8	30198
+201920	Final	Business studies	All students	6.6	25.1	32871
+202021	Final	Business studies	All students	10.1	31.6	34722
+202122	Revised	Business studies	All students	7.5	25	38485
+202223	Revised	Business studies	All students	4	15.8	40592
+202324	Revised	Business studies	All students	4.3	16.2	40531
+202425	Final	Business studies	All students	4.4	16.9	41171
+202526	Provisional	Business studies	All students	4.2	16	42504
+201718	Revised	Business studies	Female	4	16.5	11821
+201819	Revised	Business studies	Female	3.9	16.5	11710
+201920	Final	Business studies	Female	8.1	28.1	13183
+202021	Final	Business studies	Female	12.5	35.7	14162
+202122	Revised	Business studies	Female	8.8	26.9	15484
+202223	Revised	Business studies	Female	4.8	17.9	16111
+202324	Revised	Business studies	Female	5.3	19.1	15872
+202425	Final	Business studies	Female	5.1	18.8	16249
+202526	Provisional	Business studies	Female	5	18.1	16999
+201718	Revised	Business studies	Male	3	14.3	17798
+201819	Revised	Business studies	Male	2.8	13.7	18488
+201920	Final	Business studies	Male	5.6	23	19688
+202021	Final	Business studies	Male	8.4	28.7	20560
+202122	Revised	Business studies	Male	6.7	23.7	23001
+202223	Revised	Business studies	Male	3.5	14.4	24481
+202324	Revised	Business studies	Male	3.6	14.4	24657
+202425	Final	Business studies	Male	4	15.8	24922
+202526	Provisional	Business studies	Male	3.7	14.5	25505
+201718	Revised	Chemistry	All students	8.5	31	49017
+201819	Revised	Chemistry	All students	7.5	29	53765
+201920	Final	Chemistry	All students	14	41.4	53288
+202021	Final	Chemistry	All students	18.5	46.8	54886
+202122	Revised	Chemistry	All students	14	38.6	53152
+202223	Revised	Chemistry	All students	9.3	31.7	55517
+202324	Revised	Chemistry	All students	9.9	33	56808
+202425	Final	Chemistry	All students	9.7	32.9	57248
+202526	Provisional	Chemistry	All students	9.6	32.6	59057
+201718	Revised	Chemistry	Female	7.4	29	25887
+201819	Revised	Chemistry	Female	6.6	27.6	28880
+201920	Final	Chemistry	Female	12.6	40.7	28972
+202021	Final	Chemistry	Female	17.8	47	29823
+202122	Revised	Chemistry	Female	12.7	36.9	29448
+202223	Revised	Chemistry	Female	7.7	29.2	30894
+202324	Revised	Chemistry	Female	9.1	31.8	31772
+202425	Final	Chemistry	Female	8.2	30.6	31936
+202526	Provisional	Chemistry	Female	8.1	30.3	33311
+201718	Revised	Chemistry	Male	9.7	33.3	23129
+201819	Revised	Chemistry	Male	8.6	30.5	24885
+201920	Final	Chemistry	Male	15.7	42.3	24316
+202021	Final	Chemistry	Male	19.4	46.6	25063
+202122	Revised	Chemistry	Male	15.6	40.8	23702
+202223	Revised	Chemistry	Male	11.2	34.8	24623
+202324	Revised	Chemistry	Male	10.9	34.5	25023
+202425	Final	Chemistry	Male	11.5	35.8	25304
+202526	Provisional	Chemistry	Male	11.4	35.6	25741
+201718	Revised	Chinese	All students	5.2	44	2816
+201819	Revised	Chinese	All students	4	38	1915
+201920	Final	Chinese	All students	27.3	79.4	1442
+202021	Final	Chinese	All students	55.1	89.3	1138
+202122	Revised	Chinese	All students	36.5	70.7	1120
+202223	Revised	Chinese	All students	4.1	45.9	1231
+202324	Revised	Chinese	All students	22.5	63.9	1464
+202425	Final	Chinese	All students	41.6	75	1460
+202526	Provisional	Chinese	All students	32.6	65.9	1467
+201718	Revised	Chinese	Female	7.3	53.5	1543
+201819	Revised	Chinese	Female	5.8	46	1038
+201920	Final	Chinese	Female	34.5	83.8	773
+202021	Final	Chinese	Female	63.6	92.8	629
+202122	Revised	Chinese	Female	45.1	79.5	594
+202223	Revised	Chinese	Female	5.2	54.6	658
+202324	Revised	Chinese	Female	28.4	71.7	814
+202425	Final	Chinese	Female	48.3	80.2	824
+202526	Provisional	Chinese	Female	39.6	71.9	825
+201718	Revised	Chinese	Male	2.7	32.5	1273
+201819	Revised	Chinese	Male	1.9	28.6	877
+201920	Final	Chinese	Male	19	74.3	669
+202021	Final	Chinese	Male	44.6	84.9	509
+202122	Revised	Chinese	Male	26.9	60.8	525
+202223	Revised	Chinese	Male	3	36	573
+202324	Revised	Chinese	Male	15.1	54.2	650
+202425	Final	Chinese	Male	32.8	68.1	634
+202526	Provisional	Chinese	Male	23.5	58.3	642
+201718	Revised	Classical greek	All students	25.6	76.9	234
+201819	Revised	Classical greek	All students	30.7	79.2	202
+201920	Final	Classical greek	All students	55.6	93	187
+202021	Final	Classical greek	All students	75.3	97.5	162
+202122	Revised	Classical greek	All students	58.8	93	187
+202223	Revised	Classical greek	All students	51.9	91.2	160
+202324	Revised	Classical greek	All students	56.1	91.5	189
+202425	Final	Classical greek	All students	52	88.8	196
+202526	Provisional	Classical greek	All students	46.5	81.5	157
+201718	Revised	Classical greek	Female	22.2	71.8	117
+201819	Revised	Classical greek	Female	28.4	80.4	102
+201920	Final	Classical greek	Female	49.5	91.4	93
+202021	Final	Classical greek	Female	84.6	98.7	78
+202122	Revised	Classical greek	Female	58.9	92.2	90
+202223	Revised	Classical greek	Female	44.6	89.2	74
+202324	Revised	Classical greek	Female	54.4	91.1	90
+202425	Final	Classical greek	Female	54.7	91.9	86
+202526	Provisional	Classical greek	Female	47.9	79.5	73
+201718	Revised	Classical greek	Male	29.1	82.1	117
+201819	Revised	Classical greek	Male	33	78	100
+201920	Final	Classical greek	Male	61.7	94.7	94
+202021	Final	Classical greek	Male	66.7	96.4	84
+202122	Revised	Classical greek	Male	58.8	93.8	97
+202223	Revised	Classical greek	Male	58.1	93	86
+202324	Revised	Classical greek	Male	57.6	91.9	99
+202425	Final	Classical greek	Male	50	86.4	110
+202526	Provisional	Classical greek	Male	45.2	83.3	84
+201718	Revised	Computer science	All students	3.4	18.1	9498
+201819	Revised	Computer science	All students	3.6	18.2	10379
+201920	Final	Computer science	All students	13.3	35.7	11875
+202021	Final	Computer science	All students	19.6	43.8	12940
+202122	Revised	Computer science	All students	14.6	35.2	15003
+202223	Revised	Computer science	All students	5.3	22.1	17205
+202324	Revised	Computer science	All students	6	24.3	19433
+202425	Final	Computer science	All students	6.4	25.5	18682
+202526	Provisional	Computer science	All students	6.6	25.8	19178
+201718	Revised	Computer science	Female	4.4	20.1	1114
+201819	Revised	Computer science	Female	3.9	19.2	1368
+201920	Final	Computer science	Female	17.8	44.2	1721
+202021	Final	Computer science	Female	25.1	51.4	1910
+202122	Revised	Computer science	Female	16.8	38.9	2273
+202223	Revised	Computer science	Female	6.1	24.6	2605
+202324	Revised	Computer science	Female	7	26.5	3394
+202425	Final	Computer science	Female	7.5	28	3487
+202526	Provisional	Computer science	Female	8	28.9	3643
+201718	Revised	Computer science	Male	3.3	17.9	8384
+201819	Revised	Computer science	Male	3.6	18	9011
+201920	Final	Computer science	Male	12.6	34.3	10153
+202021	Final	Computer science	Male	18.7	42.5	11030
+202122	Revised	Computer science	Male	14.2	34.6	12730
+202223	Revised	Computer science	Male	5.1	21.6	14600
+202324	Revised	Computer science	Male	5.8	23.8	16037
+202425	Final	Computer science	Male	6.1	24.9	15195
+202526	Provisional	Computer science	Male	6.3	25.1	15535
+201718	Revised	Design & technology	All students	5.1	18.6	9639
+201819	Revised	Design & technology	All students	4.6	16.4	9258
+201920	Final	Design & technology	All students	10.9	32.7	9298
+202021	Final	Design & technology	All students	18.4	42	8343
+202122	Revised	Design & technology	All students	12.9	30.7	9643
+202223	Revised	Design & technology	All students	5.8	17.5	9015
+202324	Revised	Design & technology	All students	6.8	19.9	9008
+202425	Final	Design & technology	All students	6.5	19.8	9013
+202526	Provisional	Design & technology	All students	6.4	19.8	9223
+201718	Revised	Design & technology	Female	6.7	24	3659
+201819	Revised	Design & technology	Female	5.6	20.5	2964
+201920	Final	Design & technology	Female	14.1	40.2	3029
+202021	Final	Design & technology	Female	26.5	54	2509
+202122	Revised	Design & technology	Female	17.2	39.1	2832
+202223	Revised	Design & technology	Female	8	23.6	2731
+202324	Revised	Design & technology	Female	8.7	25.7	2830
+202425	Final	Design & technology	Female	8.6	25.5	2983
+202526	Provisional	Design & technology	Female	8.8	25.1	3040
+201718	Revised	Design & technology	Male	4.1	15.3	5980
+201819	Revised	Design & technology	Male	4.2	14.5	6294
+201920	Final	Design & technology	Male	9.4	29.1	6269
+202021	Final	Design & technology	Male	15	36.8	5834
+202122	Revised	Design & technology	Male	11.2	27.3	6811
+202223	Revised	Design & technology	Male	4.9	14.8	6284
+202324	Revised	Design & technology	Male	5.9	17.3	6177
+202425	Final	Design & technology	Male	5.4	17	6030
+202526	Provisional	Design & technology	Male	5.3	17.2	6183
+201718	Revised	Drama	All students	4.6	18.4	10158
+201819	Revised	Drama	All students	4.4	18.4	9255
+201920	Final	Drama	All students	12.6	39.3	8692
+202021	Final	Drama	All students	20.4	48.4	8633
+202122	Revised	Drama	All students	15.3	39.2	8930
+202223	Revised	Drama	All students	5.7	21.6	8334
+202324	Revised	Drama	All students	6.4	22.9	7863
+202425	Final	Drama	All students	6.4	23.8	7372
+202526	Provisional	Drama	All students	6.5	23.7	6692
+201718	Revised	Drama	Female	5.4	21	7142
+201819	Revised	Drama	Female	4.9	20.4	6502
+201920	Final	Drama	Female	13.4	41.9	6255
+202021	Final	Drama	Female	21.9	51.5	6219
+202122	Revised	Drama	Female	16.3	41.5	6480
+202223	Revised	Drama	Female	6.1	23.4	6069
+202324	Revised	Drama	Female	7	24.7	5794
+202425	Final	Drama	Female	6.8	25	5470
+202526	Provisional	Drama	Female	6.7	24.3	4964
+201718	Revised	Drama	Male	2.7	12.5	3016
+201819	Revised	Drama	Male	3.3	13.8	2753
+201920	Final	Drama	Male	10.5	32.7	2437
+202021	Final	Drama	Male	16.4	40.4	2414
+202122	Revised	Drama	Male	12.6	33	2449
+202223	Revised	Drama	Male	4.7	16.6	2265
+202324	Revised	Drama	Male	4.5	17.9	2067
+202425	Final	Drama	Male	5.4	20.1	1902
+202526	Provisional	Drama	Male	6	22.2	1728
+201718	Revised	Economics	All students	7.7	31.2	29505
+201819	Revised	Economics	All students	7.1	29.8	29432
+201920	Final	Economics	All students	13.4	41	30591
+202021	Final	Economics	All students	18.5	46.5	32326
+202122	Revised	Economics	All students	14.2	39.1	35257
+202223	Revised	Economics	All students	8.1	30.4	37710
+202324	Revised	Economics	All students	8.6	31.8	38850
+202425	Final	Economics	All students	8.5	31.1	41008
+202526	Provisional	Economics	All students	7.9	30.7	45344
+201718	Revised	Economics	Female	9.2	34.4	9197
+201819	Revised	Economics	Female	8.1	32.3	8812
+201920	Final	Economics	Female	16.2	46.8	9448
+202021	Final	Economics	Female	23	52.9	9934
+202122	Revised	Economics	Female	16.7	42.3	10881
+202223	Revised	Economics	Female	9.3	33.1	11214
+202324	Revised	Economics	Female	10.2	35	11786
+202425	Final	Economics	Female	9.7	33.4	12419
+202526	Provisional	Economics	Female	8.8	32.9	13754
+201718	Revised	Economics	Male	7.1	29.7	20308
+201819	Revised	Economics	Male	6.7	28.7	20620
+201920	Final	Economics	Male	12.1	38.3	21143
+202021	Final	Economics	Male	16.6	43.6	22392
+202122	Revised	Economics	Male	13.2	37.6	24376
+202223	Revised	Economics	Male	7.6	29.2	26496
+202324	Revised	Economics	Male	7.9	30.4	27061
+202425	Final	Economics	Male	8	30.1	28589
+202526	Provisional	Economics	Male	7.5	29.7	31590
+201718	Revised	English language	All students	1.6	11.1	16141
+201819	Revised	English language	All students	1.8	11.6	13601
+201920	Final	English language	All students	5.1	21.7	14691
+202021	Final	English language	All students	7.7	27.4	14044
+202122	Revised	English language	All students	6.4	22.9	14046
+202223	Revised	English language	All students	2.5	12.8	12949
+202324	Revised	English language	All students	2.5	12.1	12811
+202425	Final	English language	All students	2.7	13.5	12219
+202526	Provisional	English language	All students	2.6	12.8	12752
+201718	Revised	English language	Female	1.8	12	11086
+201819	Revised	English language	Female	1.9	12.4	9781
+201920	Final	English language	Female	5.5	23.7	10572
+202021	Final	English language	Female	8.3	29.6	10183
+202122	Revised	English language	Female	6.9	24.6	10176
+202223	Revised	English language	Female	2.9	14.4	9149
+202324	Revised	English language	Female	2.7	13.1	9111
+202425	Final	English language	Female	3	14.8	9046
+202526	Provisional	English language	Female	2.8	13.6	9386
+201718	Revised	English language	Male	1.1	9.1	5055
+201819	Revised	English language	Male	1.7	9.5	3820
+201920	Final	English language	Male	4	16.6	4119
+202021	Final	English language	Male	6	21.6	3861
+202122	Revised	English language	Male	5	18.3	3870
+202223	Revised	English language	Male	1.6	8.8	3800
+202324	Revised	English language	Male	1.8	9.6	3700
+202425	Final	English language	Male	1.7	9.9	3173
+202526	Provisional	English language	Male	2	10.7	3366
+201718	Revised	English language & literature	All students	3	12.7	8760
+201819	Revised	English language & literature	All students	3.2	12.8	7385
+201920	Final	English language & literature	All students	6.7	23.5	7163
+202021	Final	English language & literature	All students	11.2	31	7084
+202122	Revised	English language & literature	All students	9.3	25.7	6680
+202223	Revised	English language & literature	All students	4.3	15.1	6624
+202324	Revised	English language & literature	All students	4.3	14.9	7021
+202425	Final	English language & literature	All students	4.2	15.9	6540
+202526	Provisional	English language & literature	All students	3.8	14.9	6535
+201718	Revised	English language & literature	Female	2.9	13.4	6315
+201819	Revised	English language & literature	Female	3.2	13.6	5453
+201920	Final	English language & literature	Female	6.9	24.8	5402
+202021	Final	English language & literature	Female	11.8	32.5	5285
+202122	Revised	English language & literature	Female	10.1	27	4949
+202223	Revised	English language & literature	Female	4.5	16.2	4866
+202324	Revised	English language & literature	Female	4.3	15.5	5323
+202425	Final	English language & literature	Female	4.4	16.7	4962
+202526	Provisional	English language & literature	Female	3.9	15.4	4999
+201718	Revised	English language & literature	Male	3.1	10.9	2445
+201819	Revised	English language & literature	Male	3.2	10.7	1932
+201920	Final	English language & literature	Male	6	19.8	1761
+202021	Final	English language & literature	Male	9.4	26.7	1799
+202122	Revised	English language & literature	Male	7.1	22	1731
+202223	Revised	English language & literature	Male	3.8	12.3	1758
+202324	Revised	English language & literature	Male	4.4	13	1698
+202425	Final	English language & literature	Male	3.7	13.5	1577
+202526	Provisional	English language & literature	Male	3.3	13.2	1536
+201718	Revised	English literature	All students	9.1	24.7	40267
+201819	Revised	English literature	All students	9.1	25.3	36922
+201920	Final	English literature	All students	15.1	37.7	38118
+202021	Final	English literature	All students	19.9	44	35788
+202122	Revised	English literature	All students	17.1	37.6	32361
+202223	Revised	English literature	All students	10.5	26.4	33450
+202324	Revised	English literature	All students	10.3	26.1	36491
+202425	Final	English literature	All students	10	26	34416
+202526	Provisional	English literature	All students	9.8	25.7	32299
+201718	Revised	English literature	Female	8.8	24.6	30830
+201819	Revised	English literature	Female	8.9	25.4	28654
+201920	Final	English literature	Female	15.2	38.5	29489
+202021	Final	English literature	Female	20.1	45	27705
+202122	Revised	English literature	Female	17.1	38.1	24958
+202223	Revised	English literature	Female	10.4	26.5	26064
+202324	Revised	English literature	Female	10.2	26.1	28953
+202425	Final	English literature	Female	9.8	25.9	27480
+202526	Provisional	English literature	Female	9.6	25.5	25587
+201718	Revised	English literature	Male	10.1	24.9	9437
+201819	Revised	English literature	Male	9.8	24.7	8268
+201920	Final	English literature	Male	14.6	34.9	8629
+202021	Final	English literature	Male	19.2	40.6	8082
+202122	Revised	English literature	Male	16.8	36.2	7403
+202223	Revised	English literature	Male	10.6	26	7386
+202324	Revised	English literature	Male	10.7	26.2	7531
+202425	Final	English literature	Male	10.7	26.5	6936
+202526	Provisional	English literature	Male	10.7	26.1	6712
+201718	Revised	French	All students	10.3	39.7	7741
+201819	Revised	French	All students	10	37	7504
+201920	Final	French	All students	20.1	53.5	7546
+202021	Final	French	All students	26.4	59.6	7544
+202122	Revised	French	All students	20.5	50.9	7293
+202223	Revised	French	All students	11.1	38.4	6370
+202324	Revised	French	All students	12.9	40.6	6887
+202425	Final	French	All students	12.2	40.4	6312
+202526	Provisional	French	All students	11.7	39.8	6336
+201718	Revised	French	Female	9.7	39.2	5406
+201819	Revised	French	Female	10.1	36.8	5251
+201920	Final	French	Female	19.7	53.6	5399
+202021	Final	French	Female	25.8	59.9	5397
+202122	Revised	French	Female	19.4	50	5152
+202223	Revised	French	Female	10.9	37.9	4419
+202324	Revised	French	Female	12.4	39.9	4776
+202425	Final	French	Female	11.8	39	4341
+202526	Provisional	French	Female	11.5	39.3	4332
+201718	Revised	French	Male	11.7	40.9	2335
+201819	Revised	French	Male	9.8	37.5	2253
+201920	Final	French	Male	21.2	53.2	2147
+202021	Final	French	Male	27.9	58.8	2147
+202122	Revised	French	Male	23	53.1	2140
+202223	Revised	French	Male	11.6	39.4	1951
+202324	Revised	French	Male	13.9	42	2110
+202425	Final	French	Male	13.1	43.3	1971
+202526	Provisional	French	Male	12	40.9	2004
+201718	Revised	Further mathematics	All students	29	59.1	14810
+201819	Revised	Further mathematics	All students	24.9	54	13438
+201920	Final	Further mathematics	All students	40.6	70.7	14211
+202021	Final	Further mathematics	All students	48.6	74.7	14684
+202122	Revised	Further mathematics	All students	40.5	67.8	14103
+202223	Revised	Further mathematics	All students	29.1	59	14025
+202324	Revised	Further mathematics	All students	29.4	59.3	16816
+202425	Final	Further mathematics	All students	29.6	59.2	18078
+202526	Provisional	Further mathematics	All students	29.2	59.5	19518
+201718	Revised	Further mathematics	Female	28.3	58.9	4233
+201819	Revised	Further mathematics	Female	22	51.3	3824
+201920	Final	Further mathematics	Female	40.7	71.6	4130
+202021	Final	Further mathematics	Female	49.7	76.5	4231
+202122	Revised	Further mathematics	Female	37.7	65.3	3978
+202223	Revised	Further mathematics	Female	25.3	55.6	3951
+202324	Revised	Further mathematics	Female	27.3	58.1	4551
+202425	Final	Further mathematics	Female	27.4	57	4875
+202526	Provisional	Further mathematics	Female	28.4	58	5154
+201718	Revised	Further mathematics	Male	29.3	59.2	10577
+201819	Revised	Further mathematics	Male	26	55.1	9614
+201920	Final	Further mathematics	Male	40.5	70.3	10081
+202021	Final	Further mathematics	Male	48.1	73.9	10453
+202122	Revised	Further mathematics	Male	41.6	68.8	10125
+202223	Revised	Further mathematics	Male	30.7	60.4	10074
+202324	Revised	Further mathematics	Male	30.2	59.8	12261
+202425	Final	Further mathematics	Male	30.4	60.1	13202
+202526	Provisional	Further mathematics	Male	29.5	60	14363
+201718	Revised	General studies	All students	3.3	11.8	3407
+201819	Revised	General studies	All students	4.9	12.2	41
+201718	Revised	General studies	Female	3.6	12.7	1675
+201819	Revised	General studies	Female	0	9.1	22
+201718	Revised	General studies	Male	2.9	10.9	1732
+201819	Revised	General studies	Male	10.5	15.8	19
+201718	Revised	Geography	All students	5.6	25.1	30768
+201819	Revised	Geography	All students	5.5	24.2	31792
+201920	Final	Geography	All students	11.6	35.8	27512
+202021	Final	Geography	All students	15.5	41.1	31789
+202122	Revised	Geography	All students	11.3	33.7	34064
+202223	Revised	Geography	All students	6.3	24.4	34651
+202324	Revised	Geography	All students	6.5	25.1	33493
+202425	Final	Geography	All students	6.6	25.1	31155
+202526	Provisional	Geography	All students	6	24.9	31099
+201718	Revised	Geography	Female	7.1	30.3	15825
+201819	Revised	Geography	Female	7.3	29.4	16228
+201920	Final	Geography	Female	15.4	44.1	13835
+202021	Final	Geography	Female	20.7	50.1	15732
+202122	Revised	Geography	Female	15.7	42.1	16119
+202223	Revised	Geography	Female	9	31.6	15878
+202324	Revised	Geography	Female	9.5	32.9	15323
+202425	Final	Geography	Female	9.1	31.8	14598
+202526	Provisional	Geography	Female	8.4	31.5	14169
+201718	Revised	Geography	Male	3.9	19.6	14943
+201819	Revised	Geography	Male	3.5	18.7	15564
+201920	Final	Geography	Male	7.8	27.5	13677
+202021	Final	Geography	Male	10.4	32.2	16057
+202122	Revised	Geography	Male	7.4	26.1	17944
+202223	Revised	Geography	Male	3.9	18.4	18773
+202324	Revised	Geography	Male	3.9	18.5	18165
+202425	Final	Geography	Male	4.5	19.2	16556
+202526	Provisional	Geography	Male	4	19.3	16930
+201718	Revised	German	All students	10.1	38.8	2783
+201819	Revised	German	All students	12.2	39.9	2778
+201920	Final	German	All students	22.7	57.9	2670
+202021	Final	German	All students	33.7	67.4	2473
+202122	Revised	German	All students	26.3	58	2614
+202223	Revised	German	All students	14.4	44.4	2160
+202324	Revised	German	All students	16.4	47.6	2225
+202425	Final	German	All students	16.5	47.6	2062
+202526	Provisional	German	All students	15.5	45.8	2137
+201718	Revised	German	Female	9.4	35.8	1683
+201819	Revised	German	Female	10.9	39.8	1681
+201920	Final	German	Female	22.2	57.8	1636
+202021	Final	German	Female	33.5	66.2	1500
+202122	Revised	German	Female	24.8	55.1	1546
+202223	Revised	German	Female	13.3	41.6	1314
+202324	Revised	German	Female	16.4	46.3	1308
+202425	Final	German	Female	15.5	46.9	1150
+202526	Provisional	German	Female	14.9	44.3	1234
+201718	Revised	German	Male	11.2	43.5	1100
+201819	Revised	German	Male	14.2	40	1097
+201920	Final	German	Male	23.6	58.2	1034
+202021	Final	German	Male	34.1	69.2	973
+202122	Revised	German	Male	28.6	62.2	1068
+202223	Revised	German	Male	16.1	48.8	846
+202324	Revised	German	Male	16.5	49.6	917
+202425	Final	German	Male	17.8	48.6	912
+202526	Provisional	German	Male	16.3	47.7	903
+201718	Revised	Government and politics	All students	8.2	28.6	16199
+201819	Revised	Government and politics	All students	7.2	26.9	18036
+201920	Final	Government and politics	All students	14	39.8	16227
+202021	Final	Government and politics	All students	19.4	46.2	16821
+202122	Revised	Government and politics	All students	15.8	40.3	18837
+202223	Revised	Government and politics	All students	8.7	28.6	20302
+202324	Revised	Government and politics	All students	9.3	29.6	20030
+202425	Final	Government and politics	All students	9	29.4	20373
+202526	Provisional	Government and politics	All students	8.2	27.6	22984
+201718	Revised	Government and politics	Female	8.8	30.4	7786
+201819	Revised	Government and politics	Female	8.1	28.2	8717
+201920	Final	Government and politics	Female	15.1	41.8	7797
+202021	Final	Government and politics	Female	21.1	49.6	8210
+202122	Revised	Government and politics	Female	16.7	41.3	9512
+202223	Revised	Government and politics	Female	9.4	30.2	10593
+202324	Revised	Government and politics	Female	9.6	30.6	10341
+202425	Final	Government and politics	Female	9.5	31	10518
+202526	Provisional	Government and politics	Female	8.5	28.6	11520
+201718	Revised	Government and politics	Male	7.6	27	8413
+201819	Revised	Government and politics	Male	6.3	25.6	9319
+201920	Final	Government and politics	Male	12.9	37.9	8430
+202021	Final	Government and politics	Male	17.8	43	8611
+202122	Revised	Government and politics	Male	14.8	39.2	9324
+202223	Revised	Government and politics	Male	8	26.9	9709
+202324	Revised	Government and politics	Male	8.9	28.6	9684
+202425	Final	Government and politics	Male	8.6	27.6	9855
+202526	Provisional	Government and politics	Male	7.9	26.5	11464
+201718	Revised	History	All students	5.6	24.1	44073
+201819	Revised	History	All students	5.2	23.4	46797
+201920	Final	History	All students	11.8	36.7	41036
+202021	Final	History	All students	16	42.9	41400
+202122	Revised	History	All students	12.5	35.5	42411
+202223	Revised	History	All students	5.9	25	43944
+202324	Revised	History	All students	6.2	25.2	42870
+202425	Final	History	All students	6.6	26.1	40384
+202526	Provisional	History	All students	6.1	25.2	42515
+201718	Revised	History	Female	5.9	25.4	24488
+201819	Revised	History	Female	5.5	24.7	26369
+201920	Final	History	Female	13.5	40.5	23259
+202021	Final	History	Female	18.3	47.7	23144
+202122	Revised	History	Female	13.6	38.7	22777
+202223	Revised	History	Female	6.6	26.8	23299
+202324	Revised	History	Female	6.7	27.1	23320
+202425	Final	History	Female	7.3	28.1	21840
+202526	Provisional	History	Female	6.7	27	23244
+201718	Revised	History	Male	5.3	22.6	19585
+201819	Revised	History	Male	4.8	21.7	20428
+201920	Final	History	Male	9.6	31.8	17777
+202021	Final	History	Male	13.1	36.9	18255
+202122	Revised	History	Male	11.2	31.8	19634
+202223	Revised	History	Male	5.1	22.9	20644
+202324	Revised	History	Male	5.5	23	19548
+202425	Final	History	Male	5.8	23.8	18544
+202526	Provisional	History	Male	5.4	23.1	19271
+201718	Revised	ICT	All students	1.7	9	3919
+201819	Revised	ICT	All students	0	4.2	48
+201718	Revised	ICT	Female	2.6	13.1	1135
+201819	Revised	ICT	Female	0	0	12
+201718	Revised	ICT	Male	1.3	7.3	2784
+201819	Revised	ICT	Male	0	5.6	36
+201718	Revised	Italian	All students	8.6	44.6	847
+201819	Revised	Italian	All students	38.9	73	727
+201920	Final	Italian	All students	38.9	75.2	638
+202021	Final	Italian	All students	52	81.2	621
+202122	Revised	Italian	All students	49.4	78.5	741
+202223	Revised	Italian	All students	38.2	71.6	735
+202324	Revised	Italian	All students	40.8	76.1	628
+202425	Final	Italian	All students	39	78.4	536
+202526	Provisional	Italian	All students	44.4	79.2	514
+201718	Revised	Italian	Female	10.6	49	508
+201819	Revised	Italian	Female	44.6	76.5	455
+201920	Final	Italian	Female	39.9	77	391
+202021	Final	Italian	Female	51.6	80.5	399
+202122	Revised	Italian	Female	47.8	78.7	464
+202223	Revised	Italian	Female	40.6	71.7	441
+202324	Revised	Italian	Female	39.4	76.3	358
+202425	Final	Italian	Female	43.2	79.6	324
+202526	Provisional	Italian	Female	46	81.5	324
+201718	Revised	Italian	Male	5.6	38.1	339
+201819	Revised	Italian	Male	29.4	67.3	272
+201920	Final	Italian	Male	37.2	72.5	247
+202021	Final	Italian	Male	52.7	82.4	222
+202122	Revised	Italian	Male	52	78.3	277
+202223	Revised	Italian	Male	34.7	71.4	294
+202324	Revised	Italian	Male	42.6	75.9	270
+202425	Final	Italian	Male	32.7	76.8	211
+202526	Provisional	Italian	Male	41.6	75.3	190
+201718	Revised	Latin	All students	25.2	67	1150
+201819	Revised	Latin	All students	25.1	65.4	1078
+201920	Final	Latin	All students	46.4	85.1	988
+202021	Final	Latin	All students	62.1	91	1020
+202122	Revised	Latin	All students	50.9	81.4	1023
+202223	Revised	Latin	All students	26.7	68.1	948
+202324	Revised	Latin	All students	27.2	66.7	938
+202425	Final	Latin	All students	26.1	67.5	941
+202526	Provisional	Latin	All students	25.9	66.3	825
+201718	Revised	Latin	Female	23.8	67.2	682
+201819	Revised	Latin	Female	24.3	66	639
+201920	Final	Latin	Female	46.2	86.4	587
+202021	Final	Latin	Female	62.1	91.7	599
+202122	Revised	Latin	Female	51.4	82.3	593
+202223	Revised	Latin	Female	25.3	65.6	553
+202324	Revised	Latin	Female	25	63.5	576
+202425	Final	Latin	Female	25	68.9	544
+202526	Provisional	Latin	Female	24.9	64.2	477
+201718	Revised	Latin	Male	27.4	66.9	468
+201819	Revised	Latin	Male	26.4	64.5	439
+201920	Final	Latin	Male	46.6	83.3	401
+202021	Final	Latin	Male	62	90	421
+202122	Revised	Latin	Male	50.2	80.2	430
+202223	Revised	Latin	Male	28.6	71.6	395
+202324	Revised	Latin	Male	30.7	71.8	362
+202425	Final	Latin	Male	27.7	65.5	397
+202526	Provisional	Latin	Male	27.3	69.3	348
+201718	Revised	Law	All students	4	18.1	10270
+201819	Revised	Law	All students	4.5	16.7	10982
+201920	Final	Law	All students	8.4	26.7	11106
+202021	Final	Law	All students	10.2	31.5	12680
+202122	Revised	Law	All students	8.2	25.1	13580
+202223	Revised	Law	All students	5	16.8	13856
+202324	Revised	Law	All students	4.9	17.1	14109
+202425	Final	Law	All students	5.1	17.3	14138
+202526	Provisional	Law	All students	4.9	17.2	15647
+201718	Revised	Law	Female	4.6	20.5	6673
+201819	Revised	Law	Female	5	18.9	7120
+201920	Final	Law	Female	9.4	29	7281
+202021	Final	Law	Female	11.7	35	8240
+202122	Revised	Law	Female	9.2	27.5	8901
+202223	Revised	Law	Female	5.5	18.2	8943
+202324	Revised	Law	Female	5.6	18.8	9046
+202425	Final	Law	Female	5.5	18.8	9049
+202526	Provisional	Law	Female	5.5	19	10124
+201718	Revised	Law	Male	2.9	13.6	3597
+201819	Revised	Law	Male	3.5	12.6	3862
+201920	Final	Law	Male	6.4	22.1	3825
+202021	Final	Law	Male	7.5	24.9	4440
+202122	Revised	Law	Male	6.2	20.6	4679
+202223	Revised	Law	Male	4.1	14.3	4913
+202324	Revised	Law	Male	3.7	14.1	5063
+202425	Final	Law	Male	4.3	14.7	5089
+202526	Provisional	Law	Male	3.6	13.7	5523
+201718	Revised	Maths	All students	16.8	44.1	85115
+201819	Revised	Maths	All students	16.9	41.4	82446
+201920	Final	Maths	All students	23.2	49.3	88036
+202021	Final	Maths	All students	28.3	54.3	88966
+202122	Revised	Maths	All students	23.3	47.9	86326
+202223	Revised	Maths	All students	17.1	41.9	87438
+202324	Revised	Maths	All students	17.4	42.5	97165
+202425	Final	Maths	All students	17.4	42.4	101082
+202526	Provisional	Maths	All students	17.9	42.7	104653
+201718	Revised	Maths	Female	14.3	42.9	33607
+201819	Revised	Maths	Female	14.2	39.4	31783
+201920	Final	Maths	Female	22.5	50.9	34491
+202021	Final	Maths	Female	28.3	56.6	34396
+202122	Revised	Maths	Female	21.8	48.2	32316
+202223	Revised	Maths	Female	15	40.5	32684
+202324	Revised	Maths	Female	15.4	41.5	35932
+202425	Final	Maths	Female	14.8	40.8	37613
+202526	Provisional	Maths	Female	15.1	40.4	38472
+201718	Revised	Maths	Male	18.4	44.9	51508
+201819	Revised	Maths	Male	18.6	42.6	50663
+201920	Final	Maths	Male	23.6	48.3	53544
+202021	Final	Maths	Male	28.2	52.9	54569
+202122	Revised	Maths	Male	24.3	47.8	54009
+202223	Revised	Maths	Male	18.3	42.7	54754
+202324	Revised	Maths	Male	18.6	43.1	61220
+202425	Final	Maths	Male	18.9	43.3	63456
+202526	Provisional	Maths	Male	19.6	44.1	66174
+201718	Revised	Media film tv	All students	1.7	11.6	17260
+201819	Revised	Media film tv	All students	1.3	10.7	13938
+201920	Final	Media film tv	All students	4.6	22	13746
+202021	Final	Media film tv	All students	7.1	27.7	13052
+202122	Revised	Media film tv	All students	5.6	22.2	13774
+202223	Revised	Media film tv	All students	1.9	12.1	14250
+202324	Revised	Media film tv	All students	2	12.4	13631
+202425	Final	Media film tv	All students	2.2	14.4	14092
+202526	Provisional	Media film tv	All students	2	14.3	13653
+201718	Revised	Media film tv	Female	2.1	15	9896
+201819	Revised	Media film tv	Female	1.7	13.4	7828
+201920	Final	Media film tv	Female	5.9	27.3	7832
+202021	Final	Media film tv	Female	9.5	34.6	7557
+202122	Revised	Media film tv	Female	7.6	27.5	7957
+202223	Revised	Media film tv	Female	2.7	16.3	8194
+202324	Revised	Media film tv	Female	2.8	16.1	7943
+202425	Final	Media film tv	Female	2.9	18.1	8689
+202526	Provisional	Media film tv	Female	2.7	17.9	8507
+201718	Revised	Media film tv	Male	1	7	7364
+201819	Revised	Media film tv	Male	0.8	7.2	6110
+201920	Final	Media film tv	Male	2.9	14.9	5914
+202021	Final	Media film tv	Male	3.8	18.3	5495
+202122	Revised	Media film tv	Male	2.9	14.8	5817
+202223	Revised	Media film tv	Male	0.8	6.6	6056
+202324	Revised	Media film tv	Male	0.9	7.3	5688
+202425	Final	Media film tv	Male	1.2	8.4	5403
+202526	Provisional	Media film tv	Male	0.9	8.3	5146
+201718	Revised	Other modern languages	All students	13.9	52.1	7842
+201819	Revised	Other modern languages	All students	17.7	52.1	6618
+201920	Final	Other modern languages	All students	32.6	73.7	4429
+202021	Final	Other modern languages	All students	51.6	82.4	4440
+202122	Revised	Other modern languages	All students	39.2	71.5	4690
+202223	Revised	Other modern languages	All students	23.1	60.3	5074
+202324	Revised	Other modern languages	All students	38.6	68.1	5538
+202425	Final	Other modern languages	All students	40.7	70.3	5792
+202526	Provisional	Other modern languages	All students	36.8	67.2	6057
+201718	Revised	Other modern languages	Female	15.5	56.3	4537
+201819	Revised	Other modern languages	Female	20.4	55.4	3888
+201920	Final	Other modern languages	Female	35.2	75.8	2571
+202021	Final	Other modern languages	Female	53.6	83.7	2631
+202122	Revised	Other modern languages	Female	40.9	73.3	2737
+202223	Revised	Other modern languages	Female	25.3	62.9	3033
+202324	Revised	Other modern languages	Female	41	71.2	3209
+202425	Final	Other modern languages	Female	42.7	72.3	3391
+202526	Provisional	Other modern languages	Female	38.1	69.1	3582
+201718	Revised	Other modern languages	Male	11.7	46.4	3305
+201819	Revised	Other modern languages	Male	13.9	47.5	2729
+201920	Final	Other modern languages	Male	29	70.7	1858
+202021	Final	Other modern languages	Male	48.7	80.6	1807
+202122	Revised	Other modern languages	Male	36.8	69	1952
+202223	Revised	Other modern languages	Male	19.8	56.3	2041
+202324	Revised	Other modern languages	Male	35.2	63.9	2329
+202425	Final	Other modern languages	Male	38	67.5	2398
+202526	Provisional	Other modern languages	Male	35	64.4	2473
+201718	Revised	Other sciences	All students	8.4	25.9	2580
+201819	Revised	Other sciences	All students	6	21.3	2591
+201920	Final	Other sciences	All students	11.6	32	2350
+202021	Final	Other sciences	All students	12.3	33.7	2566
+202122	Revised	Other sciences	All students	11.4	29.3	2600
+202223	Revised	Other sciences	All students	8.2	21.8	3049
+202324	Revised	Other sciences	All students	8.2	22.5	3492
+202425	Final	Other sciences	All students	7.7	21.3	3645
+202526	Provisional	Other sciences	All students	7.4	21.1	3719
+201718	Revised	Other sciences	Female	5.6	24.8	846
+201819	Revised	Other sciences	Female	4.2	17.6	859
+201920	Final	Other sciences	Female	10.3	30.5	866
+202021	Final	Other sciences	Female	12.4	34.5	966
+202122	Revised	Other sciences	Female	10.8	29	981
+202223	Revised	Other sciences	Female	6.8	19.7	1183
+202324	Revised	Other sciences	Female	7.5	21.2	1432
+202425	Final	Other sciences	Female	6.6	20.1	1512
+202526	Provisional	Other sciences	Female	6.3	19.6	1472
+201718	Revised	Other sciences	Male	9.9	26.4	1734
+201819	Revised	Other sciences	Male	6.9	23.2	1732
+201920	Final	Other sciences	Male	12.3	32.8	1484
+202021	Final	Other sciences	Male	12.2	33.2	1600
+202122	Revised	Other sciences	Male	11.7	29.5	1619
+202223	Revised	Other sciences	Male	9.1	23.2	1866
+202324	Revised	Other sciences	Male	8.7	23.4	2060
+202425	Final	Other sciences	Male	8.5	22.1	2133
+202526	Provisional	Other sciences	Male	8.1	22.1	2247
+201718	Revised	Physical education	All students	4.9	16.6	11306
+201819	Revised	Physical education	All students	4.6	16.6	10929
+201920	Final	Physical education	All students	10.7	32.4	11403
+202021	Final	Physical education	All students	18.5	43.3	11847
+202122	Revised	Physical education	All students	13.3	32.8	13105
+202223	Revised	Physical education	All students	5.6	18.4	12936
+202324	Revised	Physical education	All students	5.7	18.9	12860
+202425	Final	Physical education	All students	5.7	19	12687
+202526	Provisional	Physical education	All students	6	20.1	12447
+201718	Revised	Physical education	Female	7.4	22.4	5306
+201819	Revised	Physical education	Female	6.9	22.5	5034
+201920	Final	Physical education	Female	15.2	41.7	5486
+202021	Final	Physical education	Female	26.1	54.2	5641
+202122	Revised	Physical education	Female	19.5	42.8	6135
+202223	Revised	Physical education	Female	8.2	24.6	5738
+202324	Revised	Physical education	Female	8.4	26.3	5744
+202425	Final	Physical education	Female	8.7	25.5	5662
+202526	Provisional	Physical education	Female	9	27	5648
+201718	Revised	Physical education	Male	2.6	11.4	6000
+201819	Revised	Physical education	Male	2.6	11.6	5895
+201920	Final	Physical education	Male	6.5	23.8	5917
+202021	Final	Physical education	Male	11.6	33.4	6206
+202122	Revised	Physical education	Male	7.9	24	6970
+202223	Revised	Physical education	Male	3.4	13.4	7198
+202324	Revised	Physical education	Male	3.5	13	7115
+202425	Final	Physical education	Male	3.3	13.7	7025
+202526	Provisional	Physical education	Male	3.6	14.4	6798
+201718	Revised	Physics	All students	9.7	29.7	34284
+201819	Revised	Physics	All students	8.9	28.1	35513
+201920	Final	Physics	All students	16.6	40.4	35757
+202021	Final	Physics	All students	21.2	45.6	37209
+202122	Revised	Physics	All students	16.8	39	35899
+202223	Revised	Physics	All students	11.2	31.5	34834
+202324	Revised	Physics	All students	11.7	32.3	39516
+202425	Final	Physics	All students	11.9	33	40838
+202526	Provisional	Physics	All students	11.9	33	41398
+201718	Revised	Physics	Female	9.4	30.3	7578
+201819	Revised	Physics	Female	8.7	28.9	7940
+201920	Final	Physics	Female	19	44.5	8170
+202021	Final	Physics	Female	24.2	50.1	8559
+202122	Revised	Physics	Female	16.7	39.6	8231
+202223	Revised	Physics	Female	9.8	29.7	7874
+202324	Revised	Physics	Female	10.8	32	9097
+202425	Final	Physics	Female	10.4	31.5	9787
+202526	Provisional	Physics	Female	10.9	31.4	9672
+201718	Revised	Physics	Male	9.8	29.6	26705
+201819	Revised	Physics	Male	9	27.8	27573
+201920	Final	Physics	Male	15.9	39.2	27587
+202021	Final	Physics	Male	20.3	44.2	28650
+202122	Revised	Physics	Male	16.9	38.9	27668
+202223	Revised	Physics	Male	11.6	32.1	26960
+202324	Revised	Physics	Male	11.9	32.4	30413
+202425	Final	Physics	Male	12.3	33.4	31051
+202526	Provisional	Physics	Male	12.2	33.5	31725
+201718	Revised	Polish	All students	8.2	58	745
+201819	Revised	Polish	All students	12.6	59.4	769
+201920	Final	Polish	All students	24.9	63.6	497
+202021	Final	Polish	All students	38.9	77.6	535
+202122	Revised	Polish	All students	30.2	69.6	543
+202223	Revised	Polish	All students	12.3	53.5	620
+202324	Revised	Polish	All students	10.9	55	705
+202425	Final	Polish	All students	10.2	55.8	862
+202526	Provisional	Polish	All students	8.5	54.6	1006
+201718	Revised	Polish	Female	8.9	62.9	448
+201819	Revised	Polish	Female	14.9	64.8	489
+201920	Final	Polish	Female	28	70.1	304
+202021	Final	Polish	Female	42.7	80	335
+202122	Revised	Polish	Female	32.7	72.9	339
+202223	Revised	Polish	Female	15.2	55.6	401
+202324	Revised	Polish	Female	13.4	60.1	411
+202425	Final	Polish	Female	11.9	59.8	530
+202526	Provisional	Polish	Female	10.1	58.3	623
+201718	Revised	Polish	Male	7.1	50.5	297
+201819	Revised	Polish	Male	8.6	50	280
+201920	Final	Polish	Male	20.2	53.4	193
+202021	Final	Polish	Male	32.5	73.5	200
+202122	Revised	Polish	Male	26	64.2	204
+202223	Revised	Polish	Male	6.8	49.8	219
+202324	Revised	Polish	Male	7.5	48	294
+202425	Final	Polish	Male	7.5	49.4	332
+202526	Provisional	Polish	Male	6	48.6	383
+201718	Revised	Psychology	All students	4.7	18.1	56853
+201819	Revised	Psychology	All students	4.4	17	61532
+201920	Final	Psychology	All students	9	28.8	62925
+202021	Final	Psychology	All students	13.8	36.8	67431
+202122	Revised	Psychology	All students	10.6	29	74943
+202223	Revised	Psychology	All students	5.9	19.3	76539
+202324	Revised	Psychology	All students	6.1	19.9	74676
+202425	Final	Psychology	All students	6	19.9	72149
+202526	Provisional	Psychology	All students	6.1	20.4	75073
+201718	Revised	Psychology	Female	5.5	20.4	42728
+201819	Revised	Psychology	Female	5.2	19.3	45748
+201920	Final	Psychology	Female	10.5	32.3	46610
+202021	Final	Psychology	Female	16	41.1	49596
+202122	Revised	Psychology	Female	12.5	32.8	55121
+202223	Revised	Psychology	Female	6.8	21.9	55992
+202324	Revised	Psychology	Female	7.2	22.8	54878
+202425	Final	Psychology	Female	7.1	22.6	53186
+202526	Provisional	Psychology	Female	7.2	23.1	56623
+201718	Revised	Psychology	Male	2.4	11.4	14125
+201819	Revised	Psychology	Male	2.2	10.3	15784
+201920	Final	Psychology	Male	4.8	18.8	16315
+202021	Final	Psychology	Male	7.9	24.9	17835
+202122	Revised	Psychology	Male	5.4	18.6	19822
+202223	Revised	Psychology	Male	3.3	12.3	20546
+202324	Revised	Psychology	Male	3	11.8	19792
+202425	Final	Psychology	Male	3	12.4	18963
+202526	Provisional	Psychology	Male	2.9	12.3	18449
+201718	Revised	Religious studies	All students	4.7	22.9	16883
+201819	Revised	Religious studies	All students	4.4	21.9	16155
+201920	Final	Religious studies	All students	11.3	36	14581
+202021	Final	Religious studies	All students	16.4	43.6	15554
+202122	Revised	Religious studies	All students	12.7	36.2	15284
+202223	Revised	Religious studies	All students	6.1	25.9	14683
+202324	Revised	Religious studies	All students	6.2	26.1	14552
+202425	Final	Religious studies	All students	6.3	26.3	14210
+202526	Provisional	Religious studies	All students	6.2	25.7	13776
+201718	Revised	Religious studies	Female	4.4	22.8	11956
+201819	Revised	Religious studies	Female	4.2	21.7	11502
+201920	Final	Religious studies	Female	11.3	36.5	10626
+202021	Final	Religious studies	Female	16.4	44	11323
+202122	Revised	Religious studies	Female	13.2	36.9	10823
+202223	Revised	Religious studies	Female	6.1	26	10237
+202324	Revised	Religious studies	Female	6.2	26.1	10192
+202425	Final	Religious studies	Female	6.1	26.5	10034
+202526	Provisional	Religious studies	Female	6.2	25.6	9495
+201718	Revised	Religious studies	Male	5.3	23	4927
+201819	Revised	Religious studies	Male	5	22.4	4653
+201920	Final	Religious studies	Male	11.1	34.6	3955
+202021	Final	Religious studies	Male	16.5	42.3	4231
+202122	Revised	Religious studies	Male	11.5	34.3	4461
+202223	Revised	Religious studies	Male	6.3	25.6	4446
+202324	Revised	Religious studies	Male	6.4	26.1	4358
+202425	Final	Religious studies	Male	6.8	25.8	4176
+202526	Provisional	Religious studies	Male	6.4	25.9	4281
+201718	Revised	Russian	All students	35.6	89.4	982
+201819	Revised	Russian	All students	33.4	87.8	646
+201920	Final	Russian	All students	57.5	91.9	570
+202021	Final	Russian	All students	73.7	93.1	636
+202122	Revised	Russian	All students	59.5	90.8	649
+202223	Revised	Russian	All students	36.7	95.1	713
+202324	Revised	Russian	All students	86.4	95.5	914
+202425	Final	Russian	All students	85.9	94.4	993
+202526	Provisional	Russian	All students	84.2	94.9	1086
+201718	Revised	Russian	Female	40.4	91.6	513
+201819	Revised	Russian	Female	39.5	87.5	329
+201920	Final	Russian	Female	62.9	93.6	283
+202021	Final	Russian	Female	77.4	93.4	332
+202122	Revised	Russian	Female	62.4	89.6	327
+202223	Revised	Russian	Female	38.8	95.2	376
+202324	Revised	Russian	Female	87.3	96.5	481
+202425	Final	Russian	Female	85.7	94.5	525
+202526	Provisional	Russian	Female	85.8	95.7	577
+201718	Revised	Russian	Male	30.5	87	469
+201819	Revised	Russian	Male	27.2	88	316
+201920	Final	Russian	Male	52.3	90.2	287
+202021	Final	Russian	Male	69.7	92.8	304
+202122	Revised	Russian	Male	56.5	91.9	322
+202223	Revised	Russian	Male	34.4	95	337
+202324	Revised	Russian	Male	85.5	94.5	433
+202425	Final	Russian	Male	86.1	94.2	468
+202526	Provisional	Russian	Male	82.2	94.1	507
+201718	Revised	STEM subjects	All students	12.3	35.1	251978
+201819	Revised	STEM subjects	All students	11.3	32.5	258790
+201920	Final	STEM subjects	All students	18.5	44	264791
+202021	Final	STEM subjects	All students	23.5	49.6	272382
+202122	Revised	STEM subjects	All students	18.6	41.9	269557
+202223	Revised	STEM subjects	All students	12.6	34.4	276664
+202324	Revised	STEM subjects	All students	13.3	35.8	297710
+202425	Final	STEM subjects	All students	13.5	36.3	300533
+202526	Provisional	STEM subjects	All students	13.7	36.3	310980
+201718	Revised	STEM subjects	Female	10.5	33.4	109262
+201819	Revised	STEM subjects	Female	9.6	30.8	113375
+201920	Final	STEM subjects	Female	17.2	44.1	116551
+202021	Final	STEM subjects	Female	22.7	50.5	119180
+202122	Revised	STEM subjects	Female	16.6	40.5	117413
+202223	Revised	STEM subjects	Female	10.8	32.2	120714
+202324	Revised	STEM subjects	Female	11.8	34.4	127487
+202425	Final	STEM subjects	Female	11.5	34.1	128841
+202526	Provisional	STEM subjects	Female	11.5	33.6	133391
+201718	Revised	STEM subjects	Male	13.6	36.5	142713
+201819	Revised	STEM subjects	Male	12.6	33.7	145415
+201920	Final	STEM subjects	Male	19.5	44	148238
+202021	Final	STEM subjects	Male	24.2	49	153201
+202122	Revised	STEM subjects	Male	20.1	43.1	152139
+202223	Revised	STEM subjects	Male	14	36.1	155950
+202324	Revised	STEM subjects	Male	14.4	36.8	170177
+202425	Final	STEM subjects	Male	15	37.9	171660
+202526	Provisional	STEM subjects	Male	15.3	38.4	177572
+201718	Revised	Sociology	All students	5.1	18.8	32496
+201819	Revised	Sociology	All students	4.9	18.5	35518
+201920	Final	Sociology	All students	8.3	27.4	36710
+202021	Final	Sociology	All students	10.7	31.9	39217
+202122	Revised	Sociology	All students	8.8	26.5	42831
+202223	Revised	Sociology	All students	5.6	19	44849
+202324	Revised	Sociology	All students	5.4	18.4	41861
+202425	Final	Sociology	All students	5.6	19.5	41347
+202526	Provisional	Sociology	All students	5.5	19	40905
+201718	Revised	Sociology	Female	5.6	20.5	25052
+201819	Revised	Sociology	Female	5.5	20.2	27401
+201920	Final	Sociology	Female	9.3	29.9	28459
+202021	Final	Sociology	Female	12.1	35	29963
+202122	Revised	Sociology	Female	9.9	28.7	32575
+202223	Revised	Sociology	Female	6.3	20.9	33878
+202324	Revised	Sociology	Female	6.2	20.4	31778
+202425	Final	Sociology	Female	6.2	21.4	31365
+202526	Provisional	Sociology	Female	6.2	20.9	31484
+201718	Revised	Sociology	Male	3.2	13.1	7444
+201819	Revised	Sociology	Male	2.9	12.8	8117
+201920	Final	Sociology	Male	5	18.7	8251
+202021	Final	Sociology	Male	6.3	21.9	9254
+202122	Revised	Sociology	Male	5.4	19.4	10256
+202223	Revised	Sociology	Male	3.7	13.2	10971
+202324	Revised	Sociology	Male	3.2	11.9	10083
+202425	Final	Sociology	Male	3.4	13.3	9982
+202526	Provisional	Sociology	Male	3.4	12.6	9421
+201718	Revised	Spanish	All students	11.1	36.6	7398
+201819	Revised	Spanish	All students	10.5	35.4	7765
+201920	Final	Spanish	All students	21.9	54.1	8062
+202021	Final	Spanish	All students	31.3	63.1	8321
+202122	Revised	Spanish	All students	23	51.1	8440
+202223	Revised	Spanish	All students	10.7	36.1	7319
+202324	Revised	Spanish	All students	11.5	37.4	7542
+202425	Final	Spanish	All students	11	36.8	7644
+202526	Provisional	Spanish	All students	10.5	35	7742
+201718	Revised	Spanish	Female	11	36	5033
+201819	Revised	Spanish	Female	10.3	35.5	5200
+201920	Final	Spanish	Female	21.9	54.2	5589
+202021	Final	Spanish	Female	31.4	62.9	5799
+202122	Revised	Spanish	Female	22.5	50.9	5887
+202223	Revised	Spanish	Female	11	35.8	4960
+202324	Revised	Spanish	Female	11.6	37.3	5087
+202425	Final	Spanish	Female	10.8	37.3	5123
+202526	Provisional	Spanish	Female	11.2	35.1	5152
+201718	Revised	Spanish	Male	11.2	37.8	2365
+201819	Revised	Spanish	Male	10.8	35.3	2564
+201920	Final	Spanish	Male	22	53.9	2473
+202021	Final	Spanish	Male	31.2	63.4	2522
+202122	Revised	Spanish	Male	24	51.4	2553
+202223	Revised	Spanish	Male	10	36.8	2359
+202324	Revised	Spanish	Male	11.3	37.4	2454
+202425	Final	Spanish	Male	11.5	36	2521
+202526	Provisional	Spanish	Male	9.3	35	2590
+201718	Revised	Total Classical studies	All students	9.8	36.8	5308
+201819	Revised	Total Classical studies	All students	9.9	35.8	4820
+201920	Final	Total Classical studies	All students	21.6	53.1	4568
+202021	Final	Total Classical studies	All students	31.4	60.6	4468
+202122	Revised	Total Classical studies	All students	25.3	52.9	4711
+202223	Revised	Total Classical studies	All students	10.7	36.4	5688
+202324	Revised	Total Classical studies	All students	10.5	34.8	6188
+202425	Final	Total Classical studies	All students	10.3	35.5	6066
+202526	Provisional	Total Classical studies	All students	9.7	34	5466
+201718	Revised	Total Classical studies	Female	9.1	37.6	3315
+201819	Revised	Total Classical studies	Female	9.9	37.1	2950
+201920	Final	Total Classical studies	Female	22.2	56.2	2810
+202021	Final	Total Classical studies	Female	33.1	63.4	2739
+202122	Revised	Total Classical studies	Female	25.5	54.5	2963
+202223	Revised	Total Classical studies	Female	10.7	37.2	3618
+202324	Revised	Total Classical studies	Female	10.4	35.9	4095
+202425	Final	Total Classical studies	Female	9.8	36.1	3880
+202526	Provisional	Total Classical studies	Female	9.7	35.2	3430
+201718	Revised	Total Classical studies	Male	11	35.3	1993
+201819	Revised	Total Classical studies	Male	9.8	33.6	1870
+201920	Final	Total Classical studies	Male	20.6	48.1	1758
+202021	Final	Total Classical studies	Male	28.7	56	1729
+202122	Revised	Total Classical studies	Male	24.9	50.2	1748
+202223	Revised	Total Classical studies	Male	10.5	34.9	2070
+202324	Revised	Total Classical studies	Male	10.8	32.6	2092
+202425	Final	Total Classical studies	Male	11.1	34.4	2186
+202526	Provisional	Total Classical studies	Male	9.5	32.1	2036
+201718	Revised	Total English	All students	6.4	19.7	65168
+201819	Revised	Total English	All students	6.6	20.5	57908
+201920	Final	Total English	All students	11.6	32.1	59972
+202021	Final	Total English	All students	15.8	38.3	56916
+202122	Revised	Total English	All students	13.3	32.2	53087
+202223	Revised	Total English	All students	7.8	21.6	53023
+202324	Revised	Total English	All students	7.8	21.5	56323
+202425	Final	Total English	All students	7.6	21.9	53175
+202526	Provisional	Total English	All students	7.3	21.1	51586
+201718	Revised	Total English	Female	6.5	20.3	48231
+201819	Revised	Total English	Female	6.6	21	43888
+201920	Final	Total English	Female	12	33.4	45463
+202021	Final	Total English	Female	16.3	39.8	43173
+202122	Revised	Total English	Female	13.7	33.3	40083
+202223	Revised	Total English	Female	8	22.4	40079
+202324	Revised	Total English	Female	7.9	22.1	43387
+202425	Final	Total English	Female	7.7	22.4	41488
+202526	Provisional	Total English	Female	7.3	21.5	39972
+201718	Revised	Total English	Male	6.4	18.2	16937
+201819	Revised	Total English	Male	6.7	18.7	14020
+201920	Final	Total English	Male	10.5	27.9	14509
+202021	Final	Total English	Male	14.2	33.5	13742
+202122	Revised	Total English	Male	12	29	13004
+202223	Revised	Total English	Male	7	19.1	12944
+202324	Revised	Total English	Male	7.3	19.7	12929
+202425	Final	Total English	Male	7.3	20.2	11686
+202526	Provisional	Total English	Male	7.2	19.9	11614
+201718	Revised	Total Maths	All students	16.5	43.3	87326
+201819	Revised	Total Maths	All students	16.8	41.1	83137
+201920	Final	Total Maths	All students	23	49	89036
+202021	Final	Total Maths	All students	28.1	54	89828
+202122	Revised	Total Maths	All students	23.2	47.7	87075
+202223	Revised	Total Maths	All students	16.9	41.6	88256
+202324	Revised	Total Maths	All students	17.2	42.3	98066
+202425	Final	Total Maths	All students	17.2	42.1	102173
+202526	Provisional	Total Maths	All students	17.7	42.4	105766
+201718	Revised	Total Maths	Female	14	42.2	34319
+201819	Revised	Total Maths	Female	14.1	39.2	32025
+201920	Final	Total Maths	Female	22.3	50.6	34815
+202021	Final	Total Maths	Female	28.1	56.3	34672
+202122	Revised	Total Maths	Female	21.7	48	32543
+202223	Revised	Total Maths	Female	14.9	40.3	32946
+202324	Revised	Total Maths	Female	15.3	41.4	36187
+202425	Final	Total Maths	Female	14.7	40.6	37936
+202526	Provisional	Total Maths	Female	15	40.2	38788
+201718	Revised	Total Maths	Male	18	44	53007
+201819	Revised	Total Maths	Male	18.4	42.3	51112
+201920	Final	Total Maths	Male	23.4	47.9	54220
+202021	Final	Total Maths	Male	28	52.5	55155
+202122	Revised	Total Maths	Male	24.1	47.5	54531
+202223	Revised	Total Maths	Male	18.1	42.4	55310
+202324	Revised	Total Maths	Male	18.4	42.8	61866
+202425	Final	Total Maths	Male	18.7	43	64224
+202526	Provisional	Total Maths	Male	19.3	43.7	66971
+201718	Revised	Total Modern  languages	All students	11.6	42.5	25764
+201819	Revised	Total Modern  languages	All students	12.5	40.9	24665
+201920	Final	Total Modern  languages	All students	23.5	58.2	22707
+202021	Final	Total Modern  languages	All students	33.9	66.2	22778
+202122	Revised	Total Modern  languages	All students	25.9	56	23037
+202223	Revised	Total Modern  languages	All students	14.2	43.5	20923
+202324	Revised	Total Modern  languages	All students	19.2	47.1	22192
+202425	Final	Total Modern  languages	All students	19.8	47.8	21810
+202526	Provisional	Total Modern  languages	All students	18.5	46.2	22272
+201718	Revised	Total Modern  languages	Female	11.7	42.5	16659
+201819	Revised	Total Modern  languages	Female	12.8	41.2	16020
+201920	Final	Total Modern  languages	Female	23.4	58	15195
+202021	Final	Total Modern  languages	Female	33.5	65.8	15327
+202122	Revised	Total Modern  languages	Female	25	55	15322
+202223	Revised	Total Modern  languages	Female	14.4	43.1	13726
+202324	Revised	Total Modern  languages	Female	18.9	46.5	14380
+202425	Final	Total Modern  languages	Female	19.2	47.1	14005
+202526	Provisional	Total Modern  languages	Female	18.3	45.7	14300
+201718	Revised	Total Modern  languages	Male	11.5	42.4	9105
+201819	Revised	Total Modern  languages	Male	11.9	40.3	8643
+201920	Final	Total Modern  languages	Male	23.7	58.5	7512
+202021	Final	Total Modern  languages	Male	34.9	67	7449
+202122	Revised	Total Modern  languages	Male	27.6	57.8	7713
+202223	Revised	Total Modern  languages	Male	13.9	44.4	7197
+202324	Revised	Total Modern  languages	Male	19.7	48	7810
+202425	Final	Total Modern  languages	Male	20.8	49	7802
+202526	Provisional	Total Modern  languages	Male	18.7	47.1	7970
+201718	Revised	Total Music	All students	4.8	20.7	5439
+201819	Revised	Total Music	All students	4.6	20.1	5120
+201920	Final	Total Music	All students	13.6	41.2	5047
+202021	Final	Total Music	All students	24.1	54.5	5003
+202122	Revised	Total Music	All students	17.8	43.1	5249
+202223	Revised	Total Music	All students	6.8	24.3	4911
+202324	Revised	Total Music	All students	7.4	25.2	4967
+202425	Final	Total Music	All students	7.9	26.1	4817
+202526	Provisional	Total Music	All students	7.7	25.8	4574
+201718	Revised	Total Music	Female	4.5	20.8	2613
+201819	Revised	Total Music	Female	3.7	19	2453
+201920	Final	Total Music	Female	13.1	42.2	2413
+202021	Final	Total Music	Female	25.5	56.3	2346
+202122	Revised	Total Music	Female	16.4	42.1	2390
+202223	Revised	Total Music	Female	6.3	22.6	2111
+202324	Revised	Total Music	Female	6.2	23.3	2193
+202425	Final	Total Music	Female	6	23.1	2079
+202526	Provisional	Total Music	Female	7.7	23.7	1914
+201718	Revised	Total Music	Male	5	20.6	2826
+201819	Revised	Total Music	Male	5.5	21	2666
+201920	Final	Total Music	Male	14	40.4	2634
+202021	Final	Total Music	Male	22.8	52.9	2657
+202122	Revised	Total Music	Male	18.9	44	2859
+202223	Revised	Total Music	Male	7.1	25.5	2800
+202324	Revised	Total Music	Male	8.3	26.7	2773
+202425	Final	Total Music	Male	9.3	28.3	2738
+202526	Provisional	Total Music	Male	7.7	27.3	2660
+199596	Final	Total subjects	All students	z	16	620164
+199697	Final	Total subjects	All students	z	16	662163
+199798	Final	Total subjects	All students	z	17	681082
+199899	Final	Total subjects	All students	z	18	680048
+199900	Final	Total subjects	All students	z	18	672362
+200001	Final	Total subjects	All students	z	19	681553
+200102	Final	Total subjects	All students	z	20	645033
+200203	Final	Total subjects	All students	z	22	662670
+200304	Final	Total subjects	All students	z	22	675924
+200405	Final	Total subjects	All students	z	23	691371
+200506	Final	Total subjects	All students	z	24	715203
+200607	Final	Total subjects	All students	z	25	718756
+200708	Final	Total subjects	All students	z	26	741356
+200809	Final	Total subjects	All students	z	27	757696
+200910	Final	Total subjects	All students	8	27	783347
+201011	Final	Total subjects	All students	8	27	782771
+201112	Final	Total subjects	All students	8	27	779479
+201213	Final	Total subjects	All students	8	27	773645
+201314	Final	Total subjects	All students	9	27	742147
+201415	Final	Total subjects	All students	9	27	758625
+201516	Final	Total subjects	All students	8	26	744162
+201617	Final	Total subjects	All students	9	27	743726
+201718	Revised	Total subjects	All students	8.3	26.9	731866
+201819	Revised	Total subjects	All students	7.9	25.8	727415
+201920	Final	Total subjects	All students	14.2	37.9	725114
+202021	Final	Total subjects	All students	18.9	44	747655
+202122	Revised	Total subjects	All students	14.8	36.4	772597
+202223	Revised	Total subjects	All students	8.9	27.2	789275
+202324	Revised	Total subjects	All students	9.6	28.3	809181
+202425	Final	Total subjects	All students	9.9	29	802310
+202526	Provisional	Total subjects	All students	9.8	28.8	822813
+199596	Final	Total subjects	Female	z	16	323992
+199697	Final	Total subjects	Female	z	16	348913
+199798	Final	Total subjects	Female	z	17	361839
+199899	Final	Total subjects	Female	z	18	361709
+199900	Final	Total subjects	Female	z	18	359732
+200001	Final	Total subjects	Female	z	19	363146
+200102	Final	Total subjects	Female	z	22	345154
+200203	Final	Total subjects	Female	z	23	356620
+200304	Final	Total subjects	Female	z	23	363670
+200405	Final	Total subjects	Female	z	24	373693
+200506	Final	Total subjects	Female	z	25	386976
+200607	Final	Total subjects	Female	z	26	389523
+200708	Final	Total subjects	Female	z	27	400340
+200809	Final	Total subjects	Female	z	28	408670
+200910	Final	Total subjects	Female	8	28	421283
+201011	Final	Total subjects	Female	8	28	420709
+201112	Final	Total subjects	Female	8	28	421956
+201213	Final	Total subjects	Female	8	27	419956
+201314	Final	Total subjects	Female	8	27	404959
+201415	Final	Total subjects	Female	8	27	417620
+201516	Final	Total subjects	Female	8	26	410804
+201617	Final	Total subjects	Female	8	26	408644
+201718	Revised	Total subjects	Female	7.9	26.7	402421
+201819	Revised	Total subjects	Female	7.6	25.7	399616
+201920	Final	Total subjects	Female	14.2	39.3	400335
+202021	Final	Total subjects	Female	19.5	46.2	410389
+202122	Revised	Total subjects	Female	15	37.4	421397
+202223	Revised	Total subjects	Female	8.7	27.3	427225
+202324	Revised	Total subjects	Female	9.5	28.5	435363
+202425	Final	Total subjects	Female	9.5	28.9	431110
+202526	Provisional	Total subjects	Female	9.4	28.4	440552
+199596	Final	Total subjects	Male	z	17	296172
+199697	Final	Total subjects	Male	z	16	313250
+199798	Final	Total subjects	Male	z	17	319243
+199899	Final	Total subjects	Male	z	18	318339
+199900	Final	Total subjects	Male	z	18	312630
+200001	Final	Total subjects	Male	z	18	318407
+200102	Final	Total subjects	Male	z	19	299879
+200203	Final	Total subjects	Male	z	20	306050
+200304	Final	Total subjects	Male	z	21	312254
+200405	Final	Total subjects	Male	z	22	317678
+200506	Final	Total subjects	Male	z	23	328227
+200607	Final	Total subjects	Male	z	24	329233
+200708	Final	Total subjects	Male	z	25	341016
+200809	Final	Total subjects	Male	z	26	349026
+200910	Final	Total subjects	Male	8	26	362064
+201011	Final	Total subjects	Male	8	27	362062
+201112	Final	Total subjects	Male	8	26	357523
+201213	Final	Total subjects	Male	8	26	353689
+201314	Final	Total subjects	Male	9	27	337188
+201415	Final	Total subjects	Male	9	27	341005
+201516	Final	Total subjects	Male	9	26	333358
+201617	Final	Total subjects	Male	9	27	335082
+201718	Revised	Total subjects	Male	8.8	27.1	329442
+201819	Revised	Total subjects	Male	8.4	25.8	327796
+201920	Final	Total subjects	Male	14.1	36.2	324777
+202021	Final	Total subjects	Male	18.2	41.4	337261
+202122	Revised	Total subjects	Male	14.6	35.2	351190
+202223	Revised	Total subjects	Male	9.2	26.9	362048
+202324	Revised	Total subjects	Male	9.8	28.1	373727
+202425	Final	Total subjects	Male	10.3	29.2	371163
+202526	Provisional	Total subjects	Male	10.4	29.3	382240

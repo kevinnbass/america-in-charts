@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **A file of grants that were kept.** The agency describes it as data "on all disbursed RRF grants". Grants that were approved and then cancelled are not in it. Gothamist gives 2,965 such priority applicants in June 2021. They were all in the priority groups, so they would not add to the one.
+- **Boxes, not proof.** The three marks say what the owner checked on the application. The law asked for the owner's own word. "No box checked" does not say that no woman or veteran had a share in the place. This couple shows it: she owned half.
+- **The day is the day of approval** in the agency's file. The file doesn't give the day of payment.
+- **Why the one grant came on May 25 isn't in these papers.** The suit was running, and the dissent says that the agency had set aside the full amount for him. The page gives the order of events and no cause.
+- **The 21 days were ending anyway.** The agency told the appeals court that the priority period was over when the court ruled. The ruling alone did not open the line to everybody. Grants without a box begin in number on May 27, the day of the ruling.
+- **An order while the appeal ran, no final verdict.** It covered this couple's application. It left the priority for veterans in place. One of three judges dissented, and the trial court had ruled the other way.
+- **Two reasons in one line.** The husband and wife fell short both as a restaurant owned by a woman and as one owned by a Hispanic owner. The same 51 percent applies to both.
+- **Restaurants owned by men are not counted here.** The file has no box for men. 27,611 of the first 70,657 grants have no woman box. All but the one have the veteran box, the disadvantaged box or both, and the file does not give the sex of those owners.
+- **About 177,000 is a subtraction** of two rounded numbers of the agency, as of June 30, 2021: more than 278,000 eligible applications, about 101,000 approved. 177 grants in the file are dated later.
+- **The Government Accountability Office's report on the program is not used here.**
+- **"More dollars than any other single group"** compares the 28,612 grants without a box ($10.70 billion) with each box alone or with others: women $10.15 billion, disadvantaged $9.00 billion, veterans $1.63 billion. All three groups together got $17.91 billion.

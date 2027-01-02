@@ -1,0 +1,32 @@
+summer	who_set_the_grades	boys_A_or_A*_percent	girls_A_or_A*_percent	ahead	boys_A*_only	girls_A*_only	grades_boys	grades_girls	version
+1996	exams	17	16	boys by 1	z	z	296172	323992	final
+1997	exams	16	16	even	z	z	313250	348913	final
+1998	exams	17	17	even	z	z	319243	361839	final
+1999	exams	18	18	even	z	z	318339	361709	final
+2000	exams	18	18	even	z	z	312630	359732	final
+2001	exams	18	19	girls by 1	z	z	318407	363146	final
+2002	exams	19	22	girls by 3	z	z	299879	345154	final
+2003	exams	20	23	girls by 3	z	z	306050	356620	final
+2004	exams	21	23	girls by 2	z	z	312254	363670	final
+2005	exams	22	24	girls by 2	z	z	317678	373693	final
+2006	exams	23	25	girls by 2	z	z	328227	386976	final
+2007	exams	24	26	girls by 2	z	z	329233	389523	final
+2008	exams	25	27	girls by 2	z	z	341016	400340	final
+2009	exams	26	28	girls by 2	z	z	349026	408670	final
+2010	exams	26	28	girls by 2	8	8	362064	421283	final
+2011	exams	27	28	girls by 1	8	8	362062	420709	final
+2012	exams	26	28	girls by 2	8	8	357523	421956	final
+2013	exams	26	27	girls by 1	8	8	353689	419956	final
+2014	exams	27	27	even	9	8	337188	404959	final
+2015	exams	27	27	even	9	8	341005	417620	final
+2016	exams	26	26	even	9	8	333358	410804	final
+2017	exams	27	26	boys by 1	9	8	335082	408644	final
+2018	exams	27.1	26.7	boys by 0.4	8.8	7.9	329442	402421	revised
+2019	exams	25.8	25.7	boys by 0.1	8.4	7.6	327796	399616	revised
+2020	teachers	36.2	39.3	girls by 3.1	14.1	14.2	324777	400335	final
+2021	teachers	41.4	46.2	girls by 4.8	18.2	19.5	337261	410389	final
+2022	exams	35.2	37.4	girls by 2.2	14.6	15	351190	421397	revised
+2023	exams	26.9	27.3	girls by 0.4	9.2	8.7	362048	427225	revised
+2024	exams	28.1	28.5	girls by 0.4	9.8	9.5	373727	435363	revised
+2025	exams	29.2	28.9	boys by 0.3	10.3	9.5	371163	431110	final
+2026	exams	29.3	28.4	boys by 0.9	10.4	9.4	382240	440552	provisional

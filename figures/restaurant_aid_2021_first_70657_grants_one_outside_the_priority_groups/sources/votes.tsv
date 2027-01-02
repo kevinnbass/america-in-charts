@@ -1,0 +1,11 @@
+chamber	day	roll_call	vote	party	members
+Senate	2021-03-06	110	yes	all	50
+Senate	2021-03-06	110	yes	Democrats	48
+Senate	2021-03-06	110	yes	Independents	2
+Senate	2021-03-06	110	no	all	49
+Senate	2021-03-06	110	no	Republicans	49
+House	2021-03-10	72	yes	all	220
+House	2021-03-10	72	yes	Democrats	220
+House	2021-03-10	72	no	all	211
+House	2021-03-10	72	no	Democrats	1
+House	2021-03-10	72	no	Republicans	210

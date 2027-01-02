@@ -1,0 +1,7 @@
+file_here	address	opened	sha256_of_the_official_file	what
+monthly_survey_count.tsv	https://www2.census.gov/programs-surveys/cps/datasets/	2027-01-02	see monthly_files.tsv	Census Bureau, Current Population Survey, 322 basic monthly public files, January 2000 to November 2026, counted by build/read_monthly_files.py
+passages.tsv	https://gspp.berkeley.edu/archived/files/research/pdf/gelber_isen_kessler_051915.pdf	2027-01-02	1d4ed6b971723da97040fa0044a84b07fd7f5fdf404ee7053d46594afc0f740f	Gelber, Isen and Kessler, lottery for summer jobs in New York City, draft of May 2015
+passages.tsv	https://www.federalreserve.gov/pubs/feds/2011/201141/201141pap.pdf	2027-01-02	49762c34c80bf8af92b1fe1740d1c949dd8112a4edc2aa76719e8b6ec025c1a7	Christopher L. Smith, Federal Reserve Board working paper 2011-41, October 2011
+passages.tsv	https://files.eric.ed.gov/fulltext/ED505634.pdf	2027-01-02	401653387680252888b11eb0a854748c3c52ee09ad613386b8d9e1167a4825e3	Aaronson, Park and Sullivan, Chicago Fed Letter 234, January 2007
+passages.tsv	https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-part570.pdf	2027-01-02	17cb7952c63aa750800a1db5aa193fd93a7f045e4a07d4bc9f81f6db4477355f	Code of Federal Regulations, title 29, part 570, edition of July 1, 2025
+passages.tsv	https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/2026_Basic_CPS_Public_Use_Record_Layout_plus_IO_Code_list.txt	2027-01-02	0c1acfbe3a669c204d32d36a458a12972c6a41c3311f02d4ff7b84e4b2885017	Census Bureau, record layout of the basic monthly files of 2026

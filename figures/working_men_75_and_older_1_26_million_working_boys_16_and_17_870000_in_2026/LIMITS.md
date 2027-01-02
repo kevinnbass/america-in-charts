@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **It is a survey.** The twelve months to November 2026 rest on about 5,500 answers from men of 75 and older with a job and about 3,000 from boys of 16 and 17 with one; the same person can answer in several months. No margins of error are given here. In each of the twelve months more men than boys had a job, by 224,000 in the closest month.
+- **The crossing.** In 2010 the two are 688,000 and 675,000, too close to call. With the survey's plain final weight it is 696,000 and 697,000. From 2011 on the men are ahead with both weights. 2022 is close as well, 1,054,000 and 1,025,000.
+- **What a job is.** At least one hour of paid work in the survey week, work in one's own business, 15 hours or more without pay in a family business, or a job from which one was away. 567,000 of the 1,258,000 men usually work 35 hours or more.
+- **Who isn't counted.** Soldiers, people in prison and people in nursing homes. Nobody under 16 is in the count, so a boy of 14 or 15 with a job isn't either.
+- **Averages.** The numbers are averages of months, not adjusted for the season. 2025 has no October.
+- **Numbers of people.** New population totals come into the survey each January and can shift the number of people from one year to the next. The shares move less.
+- **Weights.** The composite weight, which the Bureau of Labor Statistics uses for its own figures. With the final weight the newest numbers are 1,293,000 and 907,000.
+- **In school in July.** The survey asks whether the person was enrolled in a high school, college or university in the week before. It doesn't say whether that was summer school, an early start of the year, or a program a family counts as school. The Federal Reserve paper names camps as one possibility.
+- **Looking for a job** means no job in the survey week, free to work, and having looked in the four weeks before.
+- **Why.** These numbers name no cause. The papers cited end around 2010. State rules on work permits aren't part of this page, and neither are sports.
+- **Old men and boys in the same jobs.** The count doesn't say that one took the place of the other. Of the working men, about 154,000 are in stores, 107,000 in construction and 96,000 in farming; of the working boys, 175,000 are in stores.
+- **The New York lottery** was for people of 14 to 21, many from families with low incomes, in one city, for about seven weeks in summer. Its effects are small in points: 0.10 and 0.08. They compare people who got a place with people who didn't. They say nothing on an ordinary job in a store.
+- **The draft and the printed paper.** The numbers here are those of the draft of May 2015; the printed version has 294,100 entries instead of 294,580 and slightly different estimates.
