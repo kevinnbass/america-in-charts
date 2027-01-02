@@ -3,6 +3,6 @@ CARD_2__v2.png: When Grok 5 doesn't know, it says so. Share of wrong answers amo
 CARD_3__v2.png: At full power, Grok 5 finishes in less than half the time. Minutes per task, each AI at its top setting: Grok 5 10; Gemini 4 Neon 22; Claude Opus 5.6 28; GPT-6.3 Astra 34; Claude Fable 5.2 52.
 CARD_4.png: Grok went from 33 to 95 percent on real rocket engineering, SpaceX's own test: Grok 4.7 33.1%; Grok 5 94.8%.
 NOT_A_COPY_OF_CLAUDE.png: Grok 5 beats every general-purpose rival in cybersecurity, 59% to 35%. Score on SemiAnalysis's cybersecurity test: Grok 5 59%; Muse Wonder Full (the next best) 35%.
-WORK_IT_HAD_NEVER_SEEN.png: Grok leaps almost 600 points on legal tasks nobody had published. Points on LAB 2.0, a test of real legal work by Harvey: Grok 4.7 1,590; GPT-6.3 Astra 1,996; Grok 5 2,186; Claude Opus 5.6 2,219.
+WORK_IT_HAD_NEVER_SEEN__v2.png: Grok leaps almost 600 points on a brand-new legal test. Points on LAB 2.0, a test of legal work by Harvey: Grok 4.7 1,590; GPT-6.3 Astra 1,996; Grok 5 2,186; Claude Opus 5.6 2,219.
 SMALLER_AND_FAR_BETTER.png: Grok got smaller, and its score went from 34 to 60. Grok 4.7 and Grok 5: size, and score on the Artificial Analysis index: Size, trillions of parameters: Grok 4.7 2.1; Grok 5 1.8. Score: Grok 4.7 34; Grok 5 60.
 FIRST_AND_STILL_A_BETA.png: Grok 5 leads FrontierSWE in about half the runner-up's time. Average hours for a task on FrontierSWE, a very hard software test: Grok 5 (first, score 71.9%) 8.6 hours; Claude Fable 5.2 (second, score 69.9%) 16.4 hours.

@@ -6,6 +6,8 @@ sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/c
 sources/artificial_analysis_page_data.tsv	https://artificialanalysis.ai/models/gpt-6-3-astra	2027-01-02	3850a29c793fb2c0e1754ff87c97b0aa41489ba3238644c8f94392e028808bfd	the row of GPT-6.3 Astra (persistent), its six settings
 sources/four_later_cards.tsv	https://x.com/SemiAnalysis_/status/2138743160742289667	2027-01-02	07ccf776fc62710461ed8173cf2a21bd592f4d0c2b60fbdf0b02ab029ad0cd3b	the cybersecurity test: the post, by api.fxtwitter.com
 sources/four_later_cards.tsv	https://x.com/asadovsky/status/2138764776553730174	2027-01-02	d2e83a686759a4b7a71bf34332cc0b024e4f2e8a07c5afaec0c479f6f2d15bde	the legal tasks weren't public: the post, by api.fxtwitter.com
+-	https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0	2027-01-02	f00a9df8f985b51a9742992f810537e9fee3f4f873f50e60021925799cc47c64	the two sample tasks: the page's own text
+-	https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0	2027-01-02	bd9a4e15a879630afc61dc762f6556d27d75373a0ac61ce6ca479a55e22ad1bd	the case files are synthetic
 sources/four_later_cards.tsv	https://spacexsi.com/news/grok-5	2027-01-02	407087ed5bb63c81325ce0467489e3b9331480c0d71c89c4725f998f09a98253	the scores on LAB 2.0, the more computing power
 sources/four_later_cards.tsv	https://artificialanalysis.ai/models/grok-4-7	2027-01-02	547b3fb11cabde5c43f3486a7717f901ff095b202c921b6046825469fe6bf27b	the score of Grok 4.7
 sources/four_later_cards.tsv	https://frontierswe.com	2027-01-02	d7a67ea22683d046d5c85d83dbaf2f8f81d3b64c4f8b07011e27b8c5566e8549	the leaderboard: scores, hours, rules

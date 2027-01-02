@@ -1,10 +1,10 @@
 card	ai	what	value
 NOT_A_COPY_OF_CLAUDE	Grok 5	Score on SemiAnalysis's cybersecurity test	59%
 NOT_A_COPY_OF_CLAUDE	Muse Wonder Full	Score on SemiAnalysis's cybersecurity test	35%
-WORK_IT_HAD_NEVER_SEEN	Grok 4.7	Points on LAB 2.0, a test of real legal work by Harvey	1,590
-WORK_IT_HAD_NEVER_SEEN	GPT-6.3 Astra	Points on LAB 2.0, a test of real legal work by Harvey	1,996
-WORK_IT_HAD_NEVER_SEEN	Grok 5	Points on LAB 2.0, a test of real legal work by Harvey	2,186
-WORK_IT_HAD_NEVER_SEEN	Claude Opus 5.6	Points on LAB 2.0, a test of real legal work by Harvey	2,219
+WORK_IT_HAD_NEVER_SEEN__v2	Grok 4.7	Points on LAB 2.0, a test of legal work by Harvey	1,590
+WORK_IT_HAD_NEVER_SEEN__v2	GPT-6.3 Astra	Points on LAB 2.0, a test of legal work by Harvey	1,996
+WORK_IT_HAD_NEVER_SEEN__v2	Grok 5	Points on LAB 2.0, a test of legal work by Harvey	2,186
+WORK_IT_HAD_NEVER_SEEN__v2	Claude Opus 5.6	Points on LAB 2.0, a test of legal work by Harvey	2,219
 SMALLER_AND_FAR_BETTER	Grok 4.7	Size, trillions of parameters	2.1
 SMALLER_AND_FAR_BETTER	Grok 5	Size, trillions of parameters	1.8
 SMALLER_AND_FAR_BETTER	Grok 4.7	Score	34

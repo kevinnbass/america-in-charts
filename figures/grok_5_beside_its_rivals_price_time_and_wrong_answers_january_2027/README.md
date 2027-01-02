@@ -53,7 +53,7 @@ SemiAnalysis calls Grok 5's result "the highest score of any general-purpose mod
 
 ### Legal work
 
-![Points on LAB 2.0, a test of real legal work: Grok 4.7 1,590, GPT-6.3 Astra 1,996, Grok 5 2,186, Claude Opus 5.6 2,219](WORK_IT_HAD_NEVER_SEEN.png)
+![Points on LAB 2.0, a test of legal work: Grok 4.7 1,590, GPT-6.3 Astra 1,996, Grok 5 2,186, Claude Opus 5.6 2,219](WORK_IT_HAD_NEVER_SEEN__v2.png)
 
 | AI | Points on LAB 2.0 |
 |---|---:|
@@ -62,7 +62,7 @@ SemiAnalysis calls Grok 5's result "the highest score of any general-purpose mod
 | Grok 5 | 2,186 |
 | Claude Opus 5.6 | 2,219 |
 
-LAB 2.0 comes from Harvey, a company that makes AI for lawyers. Its chief research officer, Adam Sadovsky, wrote on the day of the release that Harvey hadn't "shared the tasks publicly yet".
+LAB 2.0 comes from Harvey, a company that makes AI for lawyers. Its chief research officer, Adam Sadovsky, wrote on the day of the release that Harvey hadn't "shared the tasks publicly yet". Two [sample tasks](https://huggingface.co/datasets/harveyai/legalagentbenchmark-2.0) had been public since December 17, 2026, and the case files of the test are [made up](https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0). The [card before](WORK_IT_HAD_NEVER_SEEN.png) says "legal tasks nobody had published" and "real legal work".
 
 ### Size and score
 

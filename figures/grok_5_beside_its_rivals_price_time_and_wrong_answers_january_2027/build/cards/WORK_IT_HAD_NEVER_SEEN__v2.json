@@ -1,0 +1,33 @@
+{
+ "title": "Grok leaps *almost 600 points* on a brand-new legal test",
+ "sub": "Points on LAB 2.0, a test of legal work by Harvey",
+ "dots": {
+  "from": 1500,
+  "rows": [
+   {
+    "name": "Grok 4.7",
+    "value": 1590.0,
+    "label": "1,590"
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "value": 1996.0,
+    "label": "1,996"
+   },
+   {
+    "name": "Grok 5",
+    "value": 2186.0,
+    "label": "2,186",
+    "red": true
+   },
+   {
+    "name": "Claude Opus 5.6",
+    "value": 2219.0,
+    "label": "2,219"
+   }
+  ]
+ },
+ "foot": [
+  "The points are Elo points: they rank AIs against each other, they have no zero of their own and aren't a share of tasks solved. The lines start at 1,500. Harvey had published two sample tasks. Its research chief, Adam Sadovsky, on X: the tasks weren't public yet. Scores: spacexsi.com, \"Introducing Grok 5\". Both December 31, 2026."
+ ]
+}
