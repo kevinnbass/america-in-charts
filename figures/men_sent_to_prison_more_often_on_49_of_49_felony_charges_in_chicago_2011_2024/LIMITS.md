@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **No cause.** The files show a gap. They don't show why it is there, and they show no judge's reasons.
+- **No record in Cook County.** The file has no column for earlier convictions. Some charges rest on one: "weapon by a felon" can only be charged to somebody with a felony behind them, and there the gap is small (91% and 96% in class 2, 82% and 92% in class 3).
+- **Not the same deed.** The same title and class can cover a light and a grave act. The amount stolen, the injury, the weapon and the role aren't held equal beyond that.
+- **At least 50 of each sex.** With fewer people a share jumps about. At 30 of each sex it is 66 of 67 in Cook County, with one exception (prescription forms, 7 of 30 women and 9 of 40 men). Prostitution (class 4) had 526 women and only 24 men, so it isn't among the 49.
+- **Smaller groups.** Split by race, years or age, single charges can turn: among white defendants in Cook County men are higher on 18 of 20 charges, the other two being theft (class 1) and identity theft (class 3).
+- **Defendants, not persons.** In Cook County somebody sentenced in two cases counts twice. The file has no number that follows a person from case to case.
+- **Cook County's file stopped.** It ends with December 2024, has few sentences for that last month and isn't kept up any more. Lines with an impossible year of sentence (2025 to 2921) are left out.
+- **Guilty people only.** Who was charged, with what, and whose case was dropped comes before both counts. In Houston's main count 47% of the women's decided cases were dismissed or ended in acquittal and 39% of the men's, which isn't in the 41 and the 23.
+- **Houston: no earlier case in that county.** Cases in other counties and states, federal cases and juvenile cases don't show. Nor do cases before 1990, which is why only people who were 17 or younger on January 1, 1990 are in the main count. With all ages it is 43 of 44 charges; the exception is theft over $200,000 (48 of 85 women, 41 of 85 men).
+- **Houston: a day counts.** "Behind bars" takes in short county jail terms, which can be time already served. Without county jail terms it is 25% of men and 10% of women, and men are higher on all 32 charges.
+- **Houston: the charge at the end.** The charge is the one in the file at the end of the case, which can be a lesser one after a plea. By the charge as first filed men are higher on 53 of 54.
+- **Houston: suspended terms.** A sentence written as years in prison and years of probation counts as probation, because it is served outside.
+- **Houston's rows** come from a copy of the clerk's text files of April 2026. The clerk puts out newer versions.
+- **Two measures.** Chicago counts prison alone; Houston counts jail, state jail and prison. The percentages of the two aren't to be set against each other.
+- **On the same mix of charges** is arithmetic: the men's share on each charge, weighted by the number of women on it.

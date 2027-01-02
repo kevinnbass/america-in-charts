@@ -1,0 +1,22 @@
+study	place	measure	boys	girls	girls_minus_boys	interaction	n_boys	n_girls	n	where
+france	35 middle schools, grade 6	math, graded blind	0.072	-0.075	-0.147		2332	2158	4490	Terrier 2020, Table 1, p. 3
+france	35 middle schools, grade 6	math, teachers' grades	-0.083	0.087	0.170		2332	2158	4490	Terrier 2020, Table 1, p. 3
+france	35 middle schools, grade 6	French, graded blind	-0.211	0.223	0.434		2332	2158	4490	Terrier 2020, Table 1, p. 3
+france	35 middle schools, grade 6	French, teachers' grades	-0.224	0.236	0.460		2332	2158	4490	Terrier 2020, Table 1, p. 3
+france_first_term_model	35 middle schools, grade 6	math, both			-0.152	0.318			8329	Terrier 2020, Table A.2, column 1, p. 15 (observations)
+france_third_term_model	35 middle schools, grade 6	math, both			-0.045	0.259			7714	Terrier 2020, Table 4, column 1, p. 9 (observations)
+germany	national samples, grade 9	German			0.229	0.268			99096	Otten 2026, Table 1, p. 4 (observations)
+germany	national samples, grade 9	English			0.159	0.157			96630	Otten 2026, Table 1, p. 4 (observations)
+germany	national samples, grade 9	Math			-0.162	0.238			76000	Otten 2026, Table 1, p. 4 (observations)
+germany	national samples, grade 9	Biology			0.196	0.073			63180	Otten 2026, Table 1, p. 4 (observations)
+germany	national samples, grade 9	Chemistry			0.038	0.114			66836	Otten 2026, Table 1, p. 4 (observations)
+germany	national samples, grade 9	Physics			-0.021	0.102			64794	Otten 2026, Table 1, p. 4 (observations)
+germany_grade_points	national samples, grade 9	Math, teachers' grades, 6 is best	3.864	3.944						Otten 2026, Table A.1, p. A-1 (standard deviations 1.040 and 1.054)
+usa	kindergarten, white children	math test			-0.0627				6638	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+usa	kindergarten, white children	math, teachers' grades			0.121				6638	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+usa	kindergarten, black children	math test			0.0469				1387	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+usa	kindergarten, black children	math, teachers' grades			0.235				1387	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+usa	kindergarten, Hispanic children	math test			0.0795				1429	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+usa	kindergarten, Hispanic children	math, teachers' grades			0.158				1429	Cornwell, Mustard and Van Parys 2011, Table 4B, p. 31
+sweden	94 high schools, essays in Swedish	graded by own teacher	11.00816	12.94737			858	855	1713	Hinnerich, Höglin and Johannesson 2010, Table 1, p. 13
+sweden	94 high schools, essays in Swedish	same essays graded blind	9.481352	11.42105			858	855	1713	Hinnerich, Höglin and Johannesson 2010, Table 1, p. 13

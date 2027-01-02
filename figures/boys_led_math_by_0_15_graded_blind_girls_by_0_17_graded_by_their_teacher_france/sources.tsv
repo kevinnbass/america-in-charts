@@ -1,0 +1,8 @@
+file	address	opened	sha256_of_the_original	what
+scores_by_study.tsv, passages.tsv	https://gwern.net/doc/psychology/cognitive-bias/2020-terrier.pdf	2027-01-02	02ab1093a355e1b55f53ce12f6b990cf1359fa160a07ae9945a50b5ae645f400	Terrier 2020, the article as printed: Table 1, Table 4, Table A.2 and two passages
+scores_by_study.tsv, passages.tsv	https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/Ruhr_Economic_Papers/REP_26_1222.pdf	2027-01-02	f9ec0d779a02e705429bb68122f6e7b471415aeb1b59d95ccf3d6ce2623878ed	Otten, July 2026: Table 1, Table A.1 and two passages
+scores_by_study.tsv, american_grades_at_the_same_score.tsv, passages.tsv	https://d-nb.info/1015948006/34	2027-01-02	80b80d3aa8e4ea752c10a4fae4fb1549f7c1952c9e942a8bef7bbfd406d5b0c5	Cornwell, Mustard and Van Parys, September 2011: Tables 4B and 5B and one passage
+scores_by_study.tsv, passages.tsv	https://www.ifau.se/globalassets/pdf/se/2010/wp10-14-are-boys-discriminated-in-swedish-high-schools.pdf	2027-01-02	22c20d0ccec2082f40baebeb3746d9cdfeb7d726cda004edaed950b9480d1399	Hinnerich, Höglin and Johannesson 2010: Table 1 and one passage
+passages.tsv	https://ideas.repec.org/a/eee/pubeco/v92y2008i10-11p2083-2105.html	2027-01-02	db6533d72588a07b984c1710227355530142ff89e319780d193546d06ce9f485	Lavy 2008: the abstract
+passages.tsv	https://api.openalex.org/works/doi:10.1080/00313831.2026.2662241	2027-01-02	8e96778cd28b399fb9ac0c2d1a2d27f221225e1e780f247c43b10fd8298c4782	Krumsvik and Johansen 2026: the abstract, as a library index holds it
+passages.tsv	https://arxiv.org/pdf/2208.05826	2027-01-02	13c51fd9883f6141dc6933d090271344b1395c2c8b889b993adf2b8bf99856ca	Sievertsen 2022, a review: pages 12 to 15, on Denmark and India

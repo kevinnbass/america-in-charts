@@ -1668,6 +1668,30 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### Title IX says no school must favor one sex to even out numbers. James Madison University cut seven men's teams to match them.
+
+![A passage of Title IX with the words "preferential or disparate treatment to the members of one sex on account of an imbalance" marked, above two numbers from James Madison University: 39% of the students were men, and seven men's teams were voted out](figures/title_ix_seven_mens_teams_cut_at_a_university_39_percent_male_in_2006/CARD.png)
+
+In the fall of 2006 men were 39% of the students at James Madison University and 49.3% of its athletes, and its board voted to end seven of 13 men's teams and three of 15 women's teams to pass the numbers test of Title IX, whose own text has said since 1972 that no school is required to favor one sex "on account of an imbalance"; the page also has a boys' choir, father-son breakfasts, swimmers and wrestlers from 1976 to 1999. What speaks against a big reading: the test has two other ways to pass, appeals courts found no conflict with the law's text, which also lets such numbers count as evidence, football fills many men's places, women lost three teams there, too, and these are five cases, not a count of all colleges.
+
+Folder: [figures/title_ix_seven_mens_teams_cut_at_a_university_39_percent_male_in_2006/](figures/title_ix_seven_mens_teams_cut_at_a_university_39_percent_male_in_2006/) · [LIMITS](figures/title_ix_seven_mens_teams_cut_at_a_university_39_percent_male_in_2006/LIMITS.md)
+
+#### The law protects a prisoner better than a schoolboy
+
+![Prisoners in Arkansas: whipping banned, 1968. Schoolboys in Arkansas: 7,280 hit at public schools, school year 2017-18. The Supreme Court in 1977: The schoolchild has little need for the protection of the Eighth Amendment](figures/prisoners_may_not_be_whipped_since_1968_arkansas_schools_hit_7280_boys_in_2017_18/CARD.png)
+
+In 1968 a federal appeals court banned whipping in Arkansas's prisons, in 1977 the Supreme Court ruled by 5 to 4 that the ban on cruel and unusual punishment doesn't cover paddling in public schools, and in the school year 2017-18 Arkansas's public schools hit 7,280 boys and 1,652 girls. What speaks against a big reading: paddling has shrunk, from 70,348 pupils nationwide in 2017-18 to 19,851 in 2023-24, a family can still sue over excessive force, a wooden paddle isn't the prison strap, and the schools count themselves.
+
+Folder: [figures/prisoners_may_not_be_whipped_since_1968_arkansas_schools_hit_7280_boys_in_2017_18/](figures/prisoners_may_not_be_whipped_since_1968_arkansas_schools_hit_7280_boys_in_2017_18/) · [LIMITS](figures/prisoners_may_not_be_whipped_since_1968_arkansas_schools_hit_7280_boys_in_2017_18/LIMITS.md)
+
+#### Graded blind, boys led in math. Graded by their own teacher, girls did.
+
+![Average math scores of French sixth graders. Graded blind: boys 0.07 above the average, girls 0.08 below. Graded by their teacher: boys 0.08 below, girls 0.09 above](figures/boys_led_math_by_0_15_graded_blind_girls_by_0_17_graded_by_their_teacher_france/CARD.png)
+
+In 35 French middle schools boys led in math by 0.15 of a standard deviation on a test graded without names, and girls led by 0.17 in the grades from the same children's own teachers; in Germany (tests of 2012 and 2018) it went from boys by 0.16 to girls by 0.08, and among white children in American kindergartens from boys by 0.06 to girls by 0.12. What speaks against a big reading: teachers' grades can also hold homework and conduct, 1,713 Swedish essays graded with and without the name showed no bias against boys, teachers in Danish high schools graded boys more generously in math, and the gaps are modest.
+
+Folder: [figures/boys_led_math_by_0_15_graded_blind_girls_by_0_17_graded_by_their_teacher_france/](figures/boys_led_math_by_0_15_graded_blind_girls_by_0_17_graded_by_their_teacher_france/) · [LIMITS](figures/boys_led_math_by_0_15_graded_blind_girls_by_0_17_graded_by_their_teacher_france/LIMITS.md)
+
 #### 7,001 men trained to teach shop or a trade in 1971. In 2022 it was about 420.
 
 ![Men who earned a bachelor's degree to teach shop or a trade: 7,001 in 1971, 2,173 in 1992, about 420 in 2022](figures/men_who_trained_to_teach_shop_7001_in_1971_about_420_in_2022/CARD.png)
@@ -1949,6 +1973,22 @@ After inflation, public schools spent $6,741 per pupil in 1971 and $17,553 in 20
 Folder: [figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/) · [LIMITS](figures/school_spending_per_pupil_up_160_percent_reading_at_13_up_one_point/LIMITS.md)
 
 ### Crime and prison
+
+#### On 49 of 49 felony charges in Chicago's Cook County, men were sent to prison more often than women
+
+![49 rows, one for each charge, with a grey dot for women and a red dot for men; the red dot is to the right in every row](figures/men_sent_to_prison_more_often_on_49_of_49_felony_charges_in_chicago_2011_2024/CARD.png)
+
+From 2011 to 2024, 49 felony charges in Cook County (Chicago) had at least 50 men and 50 women found guilty, and on all 49 a larger share of the men was sent to prison; in Houston, among people with no earlier case on the county's file, 41% of men and 23% of women were locked up on the same mix of felony charges, with men higher on 35 of 35. What speaks against a big reading: Cook County's file doesn't show earlier convictions, the same charge isn't the same deed, Houston's file doesn't show cases elsewhere, at 30 of each sex one Chicago charge turns (66 of 67), and for prostitution in Houston women were locked up more often.
+
+Folder: [figures/men_sent_to_prison_more_often_on_49_of_49_felony_charges_in_chicago_2011_2024/](figures/men_sent_to_prison_more_often_on_49_of_49_felony_charges_in_chicago_2011_2024/) · [LIMITS](figures/men_sent_to_prison_more_often_on_49_of_49_felony_charges_in_chicago_2011_2024/LIMITS.md)
+
+#### On paper, a man couldn't be raped: the FBI until 2013, the military until 1992, Georgia in 2026
+
+![The FBI's old and new definitions of rape, one above the other, with "of a female" and "the victim" marked](figures/fbi_rape_definition_a_female_until_2013_military_until_1992_georgia_law_in_2026/CARD.png)
+
+For more than 80 years, until the end of 2012, the FBI's national count defined rape as "the carnal knowledge of a female forcibly and against her will"; American military law said "a female not his wife" until October 23, 1992, and Georgia's rape law still named only "a female" after the 2026 session. What speaks against a big reading: attacks on men were crimes under other names, the FBI's second system already took male victims, most rape victims are women, and three texts aren't all of American law.
+
+Folder: [figures/fbi_rape_definition_a_female_until_2013_military_until_1992_georgia_law_in_2026/](figures/fbi_rape_definition_a_female_until_2013_military_until_1992_georgia_law_in_2026/) · [LIMITS](figures/fbi_rape_definition_a_female_until_2013_military_until_1992_georgia_law_in_2026/LIMITS.md)
 
 #### In federal court the sentencing gap between men and women was over twice the gap between Black and white men
 

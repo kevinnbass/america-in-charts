@@ -1,0 +1,14 @@
+# What these papers can't carry
+- **"Better" is about one protection.** The verdict rests on the Eighth Amendment, the ban on cruel and unusual punishment. A schoolchild keeps others: State law against excessive force, and the Court of 1977 said that a paddling touches a liberty that the Constitution protects. It left open whether an extreme beating could break another part of the Constitution.
+- **The ruling of 1968** binds the federal courts of one circuit, Arkansas among its States. It came from an appeals court, not from the Supreme Court. Arkansas's prison board had voted on February 29, 1968, before the ruling, to abolish corporal punishment; the court ruled all the same.
+- **The boy's account is testimony.** The trial court made no finding on whether the pupils were believed. It took their words as true and ruled against them.
+- **Hit** means what the Education Department calls corporal punishment: "paddling, spanking, or other forms of physical punishment imposed on a student". The file doesn't say what was used or how hard.
+- **The schools count themselves.** Some entries may be wrong, and some schools may leave pupils out. Small counts in States that ban paddling are probably mistakes. The Arkansas sum includes two boys at one school marked as a juvenile justice facility.
+- **Pupils, not blows.** Each pupil counts once at a school. Arkansas's schools reported 13,330 times for 8,932 pupils.
+- **State sums are ours**, added up from the school file. The national sum by the same method equals the Department's published table.
+- **Preschool:** 691 boys among 784,901 enrolled. Texas and Oklahoma report 544 of them. The collection for 2023-24 no longer asks for the number of blows in preschool.
+- **2023-24:** the numbers are an outside reading of the Department's file, not a table of the Department. They include 380 pupils in New Jersey, which bans paddling; those are probably a mistake. Without them it is still about 16,000 boys.
+- **Rooms:** the count is of seclusion, "involuntary confinement of a student in a room or area, with or without adult supervision, from which the student is not permitted to leave". An adult may be there. 17,916 of the 25,042 boys were in special education. The wording was narrower in 2017-18, so the two years can't be compared.
+- **Exercise:** the rule covers special housing units in federal prisons. It isn't a rule for State prisons. A warden can take the hours away for a week at a time for safety. Recess in Florida is a minimum, too, and doesn't bind charter schools.
+- **Boys and girls:** the files don't say why boys are hit more often. They don't show whether boys and girls were punished differently for the same act.
+- **States that allow it:** other counts run from 14 to 17, and one says more than 20, because some States have no law either way.

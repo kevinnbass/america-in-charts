@@ -1,0 +1,14 @@
+# What these papers can't carry
+
+- **The choir.** The page rests on one news report of September 4, 1976, and on Senator Goldwater's words of August 26, 1976, who spoke of a ruling "last week" and didn't name Wethersfield. The case didn't end there: The Washington Post ran an item headlined "All-Boy Choir Approved" on April 14, 1977 (https://www.washingtonpost.com/archive/politics/1977/04/14/all-boy-choir-approved/5cf16816-67d7-4378-b5d0-d4a63155dac4/). Only the headline and its day are used here. So nothing on this page says that the ban lasted.
+- **The breakfasts.** The letter to Scottsdale answered a question and was "advisory in nature". It hit mothers and daughters in the same way. At the President's direction the department suspended the ruling within weeks, and it planned no enforcement during the review. The Senate vote of 88 to 0 was on an amendment that also covered the American Legion's Boys State and Girls State. Under the law a school that holds such an event for one sex must offer something comparable to the other.
+- **Senator Bayh** made the remark on the Scouts while arguing that an administrative ruling was enough and no new law was needed. He then voted for the amendment.
+- **Illinois.** The reason for cutting was a deficit. Men's swimming was picked for its weak history, few high school teams and few spectators, too. Women were 44% of the students and 23.4% of the athletes in 1993.
+- **Bakersfield.** The limit came from a consent decree after a suit by the California chapter of the National Organization for Women under a state law. The decree was modeled on the federal test. The school limited all men's teams and ended none of them under that plan. Four of the 25 places went unused. In 1992-93 men had 61% of the places on teams; in 1996 they were about 36% of the students.
+- **James Madison University.** It said that compliance was the "primary reason". For the three women's teams it also named other troubles: none played in the university's conference, and fencing had a hard time filling its team. It had added only one women's sport since 1990, and it ruled out adding more.
+- **Indoor and outdoor track** are counted as two teams, as the university counts them.
+- **Two of the opinions**, Illinois and Bakersfield, were read in the Free Law Project's text. The addresses lead to public copies of the same opinions.
+- **The law's sentence** is cut on the card after "imbalance". The whole of it, with the part on statistical evidence, is in `tables/the_sentences.tsv`.
+- **43% is of undergraduates** at colleges that grant degrees, in fall 2024, and that year is provisional. The same table of the year before gives nearly the same numbers for fall 2023.
+- **Team sports as a whole.** These cases say nothing on how many men's teams Title IX ended in America, and nothing on why other teams ended.
+- **"Turned on a boys' choir"** and the other verdicts are opinion.

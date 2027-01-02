@@ -1,0 +1,10 @@
+children	grade	test_only	test_and_behavior	n
+white	1	-0.0621	0.0452	5983
+white	3	-0.0823	0.0226	4338
+white	5	-0.149	-0.0290	2113
+black	1	-0.0687	0.0237	1094
+black	3	-0.254	-0.220	576
+black	5	-0.187	-0.0839	245
+Hispanic	1	-0.0940	-0.0479	1324
+Hispanic	3	-0.252	-0.169	879
+Hispanic	5	-0.136	0.0206	462

@@ -1,0 +1,25 @@
+key	source_key	exact_words	place
+fbi_old	fbi2012	the carnal knowledge of a female forcibly and against her will	first sentence
+fbi_men	fbi2012	Sexual attacks on males are counted as aggravated assaults or sex offenses, depending on the circumstances and the extent of any injuries.	Data collection
+fbi_new	fbi2013	Penetration, no matter how slight, of the vagina or anus with any body part or object, or oral penetration by a sex organ of another person, without the consent of the victim.	page 1
+fbi_first	fbi2013	For the first time in the more than 80-year history of the Uniform Crime Reporting (UCR) Program, the FBI has changed the definition of a Part 1 offense.	page 1
+fbi_both	fbi2013	the revised definition expands rape to include both male and female victims and offenders	page 1
+fbi_start	fbifaq	The new definition of Rape went into effect on January 1, 2013.	page 1
+mil_old	ucmj1950	an act of sexual intercourse with a female not his wife, by force and without her consent	Article 120(a)
+mil_other	ucmj1950	unnatural carnal copulation with another person of the same or opposite sex	Article 125(a)
+mil_struck	pl102484	by striking out "with a female not his wife"	section 1066(c)
+mil_1994	usc1994	an act of sexual intercourse, by force and without consent	subsection (a)
+ga_rape	ga2025	A female forcibly and against her will	16-6-1(a)(1), page 156
+ga_act	ga2025	Carnal knowledge in rape occurs when there is any penetration of the female sex organ by the male sex organ.	16-6-1(a), page 156
+ga_other	ga2025	A person convicted of the offense of aggravated sodomy shall be punished by imprisonment for life or by a split sentence that is a term of imprisonment for not less than 25 years	16-6-2(b)(2), page 161
+hb_new	hb1289	when he or she has forceful nonconsensual contact with another's vagina, penis, or anus with his or her vagina, penis, anus, or mouth	lines 10 and 11
+cdc_def	cdc	Made to penetrate (asked of males only) includes times when a victim was made to, or there was an attempt to make them, sexually penetrate someone without the victim's consent	page 5
+cdc_sum	cdc	Contact sexual violence is a combined measure that includes rape, being made to penetrate someone else (males only), sexual coercion, and/or unwanted sexual contact.	page 5
+ca_law	woods	services are to be provided to "women and their children."	page 664
+ca_told	woods	was told WEAVE did not accept men	page 663, as the father alleged
+ca_back	woods	returned to the house and the violence continued	page 663, as the father alleged
+ca_state	woods	defendants asserted that WEAVE and DVSAC provided domestic violence services to men	page 668
+ca_85	woods	Of the agencies funded by DHS, 85 percent offer services to men as well as women.	page 668
+ca_held	woods	extending the statutory benefits to men, whom the Legislature improperly excluded	page 662
+ca_equal	woods	that provide state funding of domestic violence programs that offer services only to women and their children, but not to men, violate equal protection.	page 676
+vawa	vawa2006	Nothing in this title shall be construed to prohibit male victims of domestic violence, dating violence, sexual assault, and stalking from receiving benefits and services under this title.	section 3, 119 Stat. 2970

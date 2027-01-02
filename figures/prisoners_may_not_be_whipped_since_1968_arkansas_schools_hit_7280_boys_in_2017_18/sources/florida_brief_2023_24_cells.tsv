@@ -1,0 +1,9 @@
+what	sex	group	hispanic	american_indian	asian	pacific_islander	black	white	two_or_more
+seclusion	boys	not served under IDEA	1179	81	223	14	1461	3642	526
+seclusion	boys	served under IDEA	2135	213	258	33	3179	10628	1470
+seclusion	girls	not served under IDEA	525	43	77	9	813	1501	298
+seclusion	girls	served under IDEA	422	52	76	6	799	2255	342
+corporal punishment	boys	without disabilities	1674	279	43	15	3341	7343	495
+corporal punishment	boys	served under IDEA	383	47	3	3	587	1825	106
+corporal punishment	girls	without disabilities	430	55	12	3	1208	1455	113
+corporal punishment	girls	served under IDEA	60	3	0	0	130	217	21
