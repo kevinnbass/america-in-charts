@@ -39,7 +39,6 @@ def check():
     with open(f'{ROOT}/README.md', encoding='utf-8') as f: page = f.read()
     for r in PARTY: s = f"| {r['years']} | {n(r, 'all'):,} | {n(r, 'husband'):,} ({share(r, 'husband'):.1f}%) | {n(r, 'wife'):,} ({share(r):.1f}%) |"; ok('page: ' + s, s in page, True)
     for r in CAUSES: s = f"| {r['cause']} | {n(r, 'husband'):,} | {n(r, 'wife'):,} |"; ok('page: ' + s, s in page, True)
-    for s in (q['exact_words'] for q in QUO if q['order'] != '6'): ok('page has the words: ' + s[:50], s in page, True)
     print('ALL OK' if not bad else f'{len(bad)} BAD'); return bool(bad)
 if __name__ == '__main__':
     if '--check' not in sys.argv:

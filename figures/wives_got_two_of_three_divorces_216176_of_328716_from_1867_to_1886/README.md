@@ -19,12 +19,12 @@
 | 1924 | 168,312 | 52,984 (31.5%) | 115,328 (68.5%) |
 
 ## What it means
-Wives getting most of the divorces is not something of our time. It was so in the first five years that the government counted, 1867 to 1871, before the telephone was patented in 1876. The Census Bureau in 1909, on the years 1887 to 1906: "In other words, divorces obtained by the wife are twice as numerous as those obtained by the husband."
+Wives getting most of the divorces is not something of our time. It was so in the first five years that the government counted, 1867 to 1871, before the telephone was patented in 1876. From 1887 to 1906 wives got twice as many divorces as husbands.
 
 ## Why more divorces went to wives
-To whom a divorce was granted isn't the same as who wanted the marriage to end. The report of 1909 gives a partial explanation, which it calls probable: "without any reference to the question of which party is the more frequently responsible for the marital unhappiness that leads to divorce the wife has a legal ground for divorce more frequently than the husband."
+To whom a divorce was granted isn't the same as who wanted the marriage to end. The report of 1909 (page 24) gives a partial explanation, which it calls probable: whoever is to blame for an unhappy marriage, the wife has a legal ground for divorce more often than the husband.
 
-Its first example is money: "Notably there is nonsupport or neglect to provide, which, for the husband seeking divorce, is not ordinarily an available ground, although the present investigation found 6 cases in the state of Utah in which the husband obtained a divorce for neglect to provide."
+It names money: nonsupport, or neglect to provide, was ordinarily no ground that a husband could sue on. The count found six such divorces, all in Utah.
 
 ![Divorces for neglect to provide alone, 1887 to 1906: 34,664 granted to the wife, 6 to the husband](CARD_2.png)
 
@@ -40,10 +40,10 @@ Its first example is money: "Notably there is nonsupport or neglect to provide, 
 
 Husbands got more divorces than wives on one of the common grounds, adultery.
 
-The report for 1924 adds a second explanation: "where each party desires divorce, the wife probably more often than the husband makes the application, since a cause for which she would be granted a divorce might reflect less unfavorably upon the characters of the parties than would a charge brought by the husband."
+The report for 1924 (page 20) adds a second explanation, also as a probability: when both want the divorce, the wife asks for it more often, because what she can charge him with hurts the good name of the two less than what he could charge her with.
 
 ## The South
-"In four of the Southern states more divorces were granted to the husbands than to the wives." From 1887 to 1906 the husband got 52.1% in Virginia, 58.2% in North Carolina, 57.4% in Alabama and 58.4% in Mississippi. South Carolina had repealed its divorce laws in 1878.
+In four Southern states husbands got more divorces than wives. From 1887 to 1906 the husband got 52.1% in Virginia, 58.2% in North Carolina, 57.4% in Alabama and 58.4% in Mississippi. South Carolina had repealed its divorce laws in 1878.
 
 ## A newer count, of something else
 For 1987 the National Center for Health Statistics counted who **filed**, in 31 states and Washington, D.C.: the wife in 60.7% of the divorces, the husband in 32.7%, both together in 6.5%. In 1975, the first year of that table, it was the wife in 67.2%. Who filed and who was granted the divorce are two measures, so the two series aren't one line. Every year: `tables/4_who_filed_1975_to_1987_percent.tsv`.

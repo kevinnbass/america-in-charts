@@ -45,7 +45,7 @@ def card1():
             c.t(x + b / 2, base - h - 28, f'{p:.0f}', 230 if k == 'wife' else 170, ink, 700, 'ms'); c.t(x + b / 2, base - 50, who, 84, PAPER if k == 'wife' else INK, 700, 'ms')
         c.t(mid, base + 35, y, 100, INK, 700, 'ma')
     c.d.rectangle([L, base, R, base + 5], fill=INK2)
-    y = c.quote(2700, 'The Census Bureau in 1909, on 1887 to 1906:', [[('"In other words, ', 0), ('divorces obtained by the wife', 1)], [('are twice as numerous', 1), (' as those obtained', 0)], [('by the husband."', 0)]])
+    y = c.quote(2700, 'State by state, 1887 to 1906:', [[('Husbands got more of the divorces', 0)], [('in ', 0), ('only four states', 1), (', all in the South.', 0)]])
     c.foot(y + 40, ['Who got the divorce, not who wanted the marriage to end. Who filed, in 1987, in', '31 states and Washington, D.C.: the wife in 61 of 100, the husband in 33.', 'Sources: Census Bureau, 1909 and 1924; Center for Health Statistics, 1990.']); c.save('CARD.png')
 def card2():
     q = cause('Neglect to provide'); w, h = n(q, 'wife'), n(q, 'husband')
@@ -54,6 +54,6 @@ def card2():
     for x, v, who, col, ink in ((L + 190, w, 'Granted to the wife', ACC, ACCT), (R - 190 - b, h, 'Granted to the husband', GREY, INK)):
         t = v / w * tall; c.d.rectangle([x, base - t, x + b, base], fill=col); c.t(x + b / 2, base - t - 60, f'{v:,}', 250, ink, 700, 'ms'); c.t(x + b / 2, base + 35, who, 96, INK, 700, 'ma')
     c.d.rectangle([L, base, R, base + 5], fill=INK2)
-    y = c.quote(2700, 'The Census Bureau in 1909, on nonsupport:', [[('"... which, for the husband seeking divorce,', 0)], [('is ', 0), ('not ordinarily an available ground', 1), (' ..."', 0)]])
+    y = c.quote(2700, 'The reason, by the Census report of 1909:', [[('Most of the time ', 0), ('the law gave a husband', 1)], [('no such ground', 1), (' to sue on.', 0)]])
     c.foot(y + 40, ['All six husbands were in Utah. Divorces on several grounds at once are not in it.', 'Source: Census Bureau, "Marriage and Divorce, 1867-1906", 1909, pages 24 to 28.']); c.save('CARD_2.png')
 if __name__ == '__main__': card1(); card2()
