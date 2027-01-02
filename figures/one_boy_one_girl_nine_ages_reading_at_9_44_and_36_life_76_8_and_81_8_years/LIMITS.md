@@ -1,0 +1,18 @@
+# What these numbers can't carry
+- **A chosen list.** The nine are points at which boys and men come off worse. They are no count of all measures. Women are paid less, and a girl can be behind on measures that aren't here.
+- **Groups, not one child.** No boy lives all nine rows. Most boys reach 30, most finish high school, and many read well.
+- **Different years.** Six rows are from 2024, one from 2025, one from 2026, and the judges' test was printed in 2021.
+- **Rates of one year.** A life table takes the death rates of one year and asks what would happen if they stayed. A child born now will live under the rates of later years.
+- **First year.** 5.9 of 1,000 boys and 5.2 of 1,000 girls. Rounded to 6 and 5 the gap looks a little larger than it is.
+- **Reading.** The test is given to a sample of fourth graders. "Below the lowest level" means below the level called Basic. It doesn't mean that a child can't read. Girls fell too, from 28 to 36 of 100 between 2015 and 2024. Boys went from 34 to 44. The gap was 5.7 points in 2022 and 7.6 in 2024.
+- **College.** A household survey, high school graduates of 2024, two-year and four-year colleges together. The standard errors are 2.9 points for boys and 2.5 for girls.
+- **Living with parents.** Ages 25 to 34, survey of 2026: 20.2 and 15.6 percent. It was 19.2 and 13.6 in 2025. The table gives no reason, and living with parents can be a choice.
+- **The judges.** 355 judges from the United States and Canada, at four conferences, decided a made-up case on paper. Each read one version. The parent asking had primary custody of two young children and wanted to move 200 miles away for work. Among family court judges the answers were 30 and 26 of 100, and that difference was not statistically significant. The numbers come from a law professor's review of the article.
+- **Work.** 4,657 and 413 are people, not a rate. Men work more hours and hold most of the jobs in the deadliest trades. Among the women killed a larger share were victims of homicide, 17 against 9 percent.
+- **Life expectancy for 2025** is taken from two news reports of the federal count. They agree: 76 years 10 months and 81 years 10 months, and 76.8 and 81.8. For 2024 the life tables give 76.5 and 81.4.
+- **Biology.** The study of nuns and monks is about Bavaria from 1890 to 1995, and it counts from young adulthood, not from birth. It says "no more than one year".
+- **America and Canada.** American girls also miss 65 more often than Canadian girls, 11.6 against 7.5 of 100. The World Bank's tables and the CDC's differ slightly: the CDC's table for 2024 gives 19.6 of 100 American boys, the World Bank's 19.0.
+- **Driving.** The Institute's sentence is about drivers, and it adds that men drive more miles. Its page doesn't say how much of the gap in deaths comes from behavior.
+- **Pay.** 83.9 is the middle pay of women who work full time all year for each 100 of men. It was 80.6 in 2024.
+- **Health offices.** The count is of the words of the law, all sections in force on December 17, 2026. An office in the law isn't always an office with staff. Nothing here shows that an office lengthens or shortens a life. The office for American Indian men is allowed, not ordered.
+- **No cause.** The tables don't say why boys and men come off worse. "Warning label" and "charging him for it" are the author's opinion.

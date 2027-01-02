@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Theories of the baby bust, and what happened where they were tried
+
+![Births per woman where each theory was tried: Sweden 1.87 in 1974 and 1.42 in 2025, Hungary 1.25, 1.61 and 1.31, Mongolia 3.0 and 2.4, Singapore 1.62 and 0.87, and a housing lottery in Brazil that helped the young](figures/theories_of_the_baby_bust_sweden_1_87_to_1_42_hungary_1_25_to_1_31_homes_in_brazil_one_third_more/CARD.png)
+
+Births per woman where governments tried to raise them: Sweden 1.87 in 1974 and 1.42 in 2025, Hungary 1.25 in 2010, 1.61 in 2021 and 1.31 in 2025, Mongolia 2.99 in 2019 and 2.40 in 2025, Singapore 1.62 in 1987 and 0.87 in 2025; in Brazil, among people who had joined a savings club at 20 to 25, winners of a home loan by lottery were about a third likelier to have a child. What speaks against a big reading: before and after is not proof, births fell in countries without these policies, too, births per woman stayed higher for ten years after new benefits in France, Australia and Russia, and only the lottery in Brazil has a fair comparison group.
+
+Folder: [figures/theories_of_the_baby_bust_sweden_1_87_to_1_42_hungary_1_25_to_1_31_homes_in_brazil_one_third_more/](figures/theories_of_the_baby_bust_sweden_1_87_to_1_42_hungary_1_25_to_1_31_homes_in_brazil_one_third_more/) · [LIMITS](figures/theories_of_the_baby_bust_sweden_1_87_to_1_42_hungary_1_25_to_1_31_homes_in_brazil_one_third_more/LIMITS.md)
+
 #### Child care tax credit: $0 for your own child, up to $1,050 each if two mothers swap
 
 ![Two married mothers next door, $100,000 a family: each keeps her own child, credit $0; they swap children and pay each other, up to $1,050 each in 2026. The tax office's rule: you can't make payments to the parent of your qualifying person if your qualifying person is your child and under age 13. Married mothers with a child under five, 2025: 39 percent want a full-time job, 55 percent have one](figures/child_care_credit_0_dollars_for_your_own_child_1050_if_two_mothers_swap/CARD.png)
@@ -615,6 +623,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### One boy, one girl, nine ages
+
+![Nine ages with a number for the boy and one for the girl, from the first year of life, 6 and 5 deaths of 1,000, to life expectancy, 76.8 and 81.8 years](figures/one_boy_one_girl_nine_ages_reading_at_9_44_and_36_life_76_8_and_81_8_years/CARD.png)
+
+At nine points of life, each in one table, American boys and men come off worse than girls and women: 44 and 36 of 100 fourth graders are below the lowest reading level (2024), 55 and 70 of 100 graduates are in college by October (2024), 13 and 5 of 1,000 die between 20 and 30 (rates of 2024), and life is 76.8 and 81.8 years long (2025). What speaks against a big reading: the nine were chosen because boys and men come off worse in them, women are paid less, some of the gaps are small, girls' reading fell too, and the custody numbers come from a made-up case that 355 judges decided on paper.
+
+Folder: [figures/one_boy_one_girl_nine_ages_reading_at_9_44_and_36_life_76_8_and_81_8_years/](figures/one_boy_one_girl_nine_ages_reading_at_9_44_and_36_life_76_8_and_81_8_years/) · [LIMITS](figures/one_boy_one_girl_nine_ages_reading_at_9_44_and_36_life_76_8_and_81_8_years/LIMITS.md)
 
 #### Coal miners killed in America: 104,944 from 1900 to 2025, 3,242 in 1907, 8 in 2025
 
