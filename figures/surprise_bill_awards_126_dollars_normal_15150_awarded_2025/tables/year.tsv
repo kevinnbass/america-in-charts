@@ -1,0 +1,11 @@
+what	q1	q2	q3	q4	year_2025
+lines	1128072	1647029	1587953	1419980	5783034
+lines that show both prices	886937	1236624	1200531	1081559	4405651
+awards of $1 million or more, left out of the next three rows	2	9	10	10	31
+under $1 million: awards, billion dollars	1.871	2.768	3.046	2.967	10.652
+under $1 million: normal price, billion dollars	0.445	0.613	0.634	0.569	2.261
+under $1 million: on top of the normal price, billion dollars	1.426	2.155	2.412	2.398	8.391
+without the largest tenth of a percent: awards, billion dollars	1.774	2.609	2.870	2.805	10.058
+without the largest tenth of a percent: normal price, billion dollars	0.436	0.597	0.617	0.559	2.209
+without the largest tenth of a percent: on top of the normal price, billion dollars	1.337	2.012	2.253	2.247	7.849
+cases, without air ambulances	454763	603751	591852	532542	2182908

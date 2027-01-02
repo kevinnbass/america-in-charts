@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### A $5,000 birth center in Georgia needed a hospital's signature. The three hospitals nearby didn't sign
+
+![Four bars from zero: her birth center $5,000, hospital A $7,371, hospital B $15,024, hospital C $22,552. Below them a sentence of her complaint, marked in yellow: getting permission from their direct competitors: hospitals](figures/georgia_birth_center_5000_dollars_needed_a_hospitals_signature_hospitals_7371_to_22552/CARD.png)
+
+A mother asked Georgia in August 2021 for a permit to open a birth center in Augusta with a planned charge of $5,000 for a simple birth, against $7,371, $15,024 and $22,552 at the three local hospitals by her complaint; the rules asked for a hospital's signature, none of the three signed, and the state said no in December 2021. What speaks against a big reading: it is mostly her side's account, the state named three other reasons, a judge dismissed her suit in 2023, and Georgia changed its law in 2024 and its birth center rules in 2026.
+
+Folder: [figures/georgia_birth_center_5000_dollars_needed_a_hospitals_signature_hospitals_7371_to_22552/](figures/georgia_birth_center_5000_dollars_needed_a_hospitals_signature_hospitals_7371_to_22552/) · [LIMITS](figures/georgia_birth_center_5000_dollars_needed_a_hospitals_signature_hospitals_7371_to_22552/LIMITS.md)
+
 #### The Times found a sign of progress in falling birthrates. Two of its team's funders paid Planned Parenthood groups $49.6 million.
 
 ![The headline of February 4, 2026, who funds the team, and what the Ford and Hewlett foundations paid Planned Parenthood groups each year from 2016 to 2025: $49.6 million](figures/times_birthrates_sign_of_progress_2026_its_funders_paid_planned_parenthood_groups_49_6_million/CARD.png)
@@ -1145,6 +1153,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Congress ended surprise medical bills and set no ceiling for the arbiters: $126 normal, $15,150 awarded, 2025
+
+![Six operations, two bars each: the normal price for the person who assists the surgeon, and the arbiter's award](figures/surprise_bill_awards_126_dollars_normal_15150_awarded_2025/CARD.png)
+
+The law that ended surprise medical bills lets a private arbiter pick the provider's price or the insurer's with no ceiling: in the government's case file for October to December 2025 the middle normal price for assisting at a gallbladder removal is $126 and the middle award $15,150 (30 cases), and in all of 2025 one award in five was ten times the normal price or more (846,250 of 4,396,412). What speaks against a big reading: marking an assistant is voluntary, half of the 1,080 marked cases are around New York, the groups are small, a federal appeals court called the normal prices "artificially low" in August 2026, and an award is no proof of payment.
+
+Folder: [figures/surprise_bill_awards_126_dollars_normal_15150_awarded_2025/](figures/surprise_bill_awards_126_dollars_normal_15150_awarded_2025/) · [LIMITS](figures/surprise_bill_awards_126_dollars_normal_15150_awarded_2025/LIMITS.md)
 
 #### Robbed of about $600,000, then billed about $225,000. The House voted 408 to 17 to change that, the Senate has no vote
 

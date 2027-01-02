@@ -1,0 +1,11 @@
+group	code	cases	middle_normal_price	middle_award	highest_award	won_by_provider	insurer_or_provider_did_not_take_part	new_york_area
+all marked assistants with both prices	all	1080	181.63	18000.00	230000.00	853	112	560
+the same, both sides took part	all	968	178.70	17838.07	195000.00	745	0	519
+breast reduction, both sides took part	19318	23	356.05	72000.00	195000.00	17	0	22
+back surgery (decompression), both sides took part	63047	34	243.07	69240.00	97519.95	28	0	12
+hernia repair (groin, by scope), both sides took part	49650	17	113.22	32217.65	175000.00	14	0	12
+gallbladder removal, both sides took part	47562	25	126.88	17800.00	55009.09	21	0	15
+knee replacement, both sides took part	27447	13	339.34	14500.00	91078.00	10	0	5
+appendix removal, both sides took part	44970	12	125.80	11700.00	41000.00	9	0	6
+lines with an assistant mark in the whole file		1734						
+of these surgery (codes 10004 to 69990)		1718						
