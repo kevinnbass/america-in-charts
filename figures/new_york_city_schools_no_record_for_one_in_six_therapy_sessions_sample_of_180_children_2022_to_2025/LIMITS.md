@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **No record isn't the same as no therapy.** The audit says that the sessions were either not recorded or not given. It doesn't say how many of each.
+- **A sample, not the city.** 180 sessions were drawn at random, 30 from each of the two systems for each of three years, and the children in them were then followed through the school year. The audit calls the tests "not projectable to their respective populations". 16.2 percent is the share in this sample. It is not a rate for all disabled children in New York City.
+- **Possibly fewer than 180 children.** Sessions were drawn, so one child could be drawn twice. The report doesn't say whether that happened.
+- **The two systems don't weigh alike.** EasyTrac, used by state-approved special schools, gave half of the sample but holds far fewer sessions than SESIS. The report doesn't give the share without a record for each.
+- **A child in the sample had at least one recorded session.** Children for whom nothing was ever recorded could not be drawn.
+- **Required sessions are a calculation.** The auditors take them from each child's plan. For the estimate of the money they count 36 weeks a school year.
+- **The three years are close together.** 15.9, 16.3 and 16.5 percent in a sample of this size are not a proven rise.
+- **The report's own numbers differ in places.** "Nearly 20%" stands on PDF pages 6 and 15, 15.9 percent for the whole in the cover letter, 16.2 percent with the count of 1,522 on page 32. The last one is used here.
+- **2021 isn't measured the same way.** The audit of 2021 estimated 189,026 sessions without a record in March 2018 and March 2019, by comparing plans with entries, and gives no percentage. The two can't be set side by side as a trend.
+- **A sentence of 2021 that is easily misread.** The schools then wrote that "it is impossible for the auditors to know whether these entries reflect sessions delivered or not." It is about what the auditors can know.
+- **The status of the repairs is the auditors' judgment.** They counted a repair as made only if they saw no issue in testing. The schools say that they asked for the criteria in writing and didn't get them, and that a dashboard and quarterly reports now compare plans with entries.
+- **The money is an estimate.** "Up to $431.6 million" is for city and state together and for three years. The $132.8 million for sessions without a record is part of it.
+- **No cause in politics.** The years run from July 2022 to June 2025, and sessions without a record stand in the audit of 2021 too. The reports name no person as the cause.
+- **The card's picture of the letter.** The sentence is cut from the page in four pieces and set in four lines; on the page it runs over two. No word is left out. The yellow was added.

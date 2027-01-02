@@ -1,0 +1,26 @@
+key	file	pdf_page	exact_words
+sample	follow_up_2026	13	based on a comparison of OT, PT, and ST services mandated for a sample of 180 Medicaid-enrolled students and the number of encounter sessions recorded by providers in SESIS and EasyTrac
+by_year	follow_up_2026	15	In FY2023, there are no records of 15.9% of mandated service encounters; in FY2024, there are no records of 16.3%; and in FY2025, there are no records of 16.5%.
+dashboard	follow_up_2026	32	Related Services Supervisors use a dashboard that combines and compares data from the SESIS Mandated Service Report and SESIS Encounter Attendance.
+under_60_percent	follow_up_2026	32	identify schools that are providing less than 60% of all mandates for one or more service type.
+not_ensured	follow_up_2026	32	it has not ensured that providers are recording session notes as required.
+all_years	follow_up_2026	32	the auditors found that 1,522 (16.2%) of required service sessions were not recorded in either EasyTrac or SESIS.
+same_students	follow_up_2026	32	Using the same students from the sample of 180 service encounters previously tested
+either_or	follow_up_2026	6	Either NYCPS simply did not provide a significant percentage of required therapy services
+necessary	follow_up_2026	6	children did not receive services that were considered medically necessary to thrive in their school environments
+absences_count_as_recorded	follow_up_2026	45	The auditors considered all related encounter statuses, including Delivered/Service Provided, Cancelled, Refused, Provider Absent, and Student Absent.
+random_sample	follow_up_2026	44	the auditors randomly selected 30 qualified service encounters from SESIS and 30 qualified service encounters from EasyTrac for each fiscal year
+not_projectable	follow_up_2026	46	The above tests, while not projectable to their respective populations wherever a sample was used, provided a reasonable basis for the auditors to evaluate NYCPS' implementation of the recommendations.
+sample_made_smaller	follow_up_2026	16	The auditors reduced the size of the sample in direct response to NYCPS' requests.
+clinical_review	follow_up_2026	16	the implications for students cannot be assessed without a clinical review
+letter_sample	follow_up_2026	55	The Report reviewed a limited, non-statistical sample representing approximately 0.08% of the relevant student population.
+letter_reasons	follow_up_2026	55	there may be reasons why fewer services are delivered and recorded.
+letter_no_conclusion	follow_up_2026	56	Given these limitations, it is inappropriate to draw conclusions regarding service occurrence based solely on the absence of a recorded service.
+letter_money	follow_up_2026	56	If a service was not provided, there is no Medicaid-claimable encounter and therefore, no foregone Medicaid revenue.
+letter_rule	follow_up_2026	59	NYCPS requires that all delivered service sessions be recorded in SESIS or EasyTrac, as applicable
+status_count	follow_up_2026	14	NYCPS has fully implemented only three recommendations and partially implemented eight others, leaving a total of 19 that were not acted upon.
+estimate	follow_up_2026	13	this increases the total estimated lost revenue by up to $132.8 million
+rule_19	audit_2021	80	Regularly compare students' IEP mandates and SESIS and EasyTrac provider assignment and encounter data to identify schools and providers that are not recording session notes as required.
+rule_20	audit_2021	80	Follow up with those schools and providers that are not recording session notes as required and take appropriate corrective action.
+letter_2021_possible	audit_2021	72	it is impossible for the auditors to know whether these entries reflect sessions delivered or not.
+before_2021	audit_2021	45	providers did not record session notes for 189,026 OT, PT, and Speech Therapy service encounters which appear to have taken place in March 2018 and March 2019

@@ -2237,6 +2237,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### New York City's schools have no record for one in six therapy sessions in a sample of 180 children, 2022 to 2025
+
+![One in six therapy sessions in the sample has no record: 15.9 percent in 2022-23, 16.3 percent in 2023-24, 16.5 percent in 2024-25. Below it the schools' sentence on the money, cut from their letter](figures/new_york_city_schools_no_record_for_one_in_six_therapy_sessions_sample_of_180_children_2022_to_2025/CARD.png)
+
+In a sample of 180 disabled children on Medicaid in New York City, the schools had no record for 1,522 required sessions of speech, physical and occupational therapy, 16.2 percent or about one in six, in the three school years from 2022 to 2025, and of 21 repairs that they agreed to in 2021, three were fully made. What speaks against a big reading: a missing record doesn't prove a missed session, the sample is small and by the audit's own words can't be projected to the city, and it was drawn from sessions, so a child could be in it twice.
+
+Folder: [figures/new_york_city_schools_no_record_for_one_in_six_therapy_sessions_sample_of_180_children_2022_to_2025/](figures/new_york_city_schools_no_record_for_one_in_six_therapy_sessions_sample_of_180_children_2022_to_2025/) · [LIMITS](figures/new_york_city_schools_no_record_for_one_in_six_therapy_sessions_sample_of_180_children_2022_to_2025/LIMITS.md)
+
 #### In Los Angeles a fifth grade class is set at 26 or 31.5 children, by the race of the neighbors
 
 ![Two bars from zero: a fifth grade class is set at 26 children on average where more than 70 percent of the area's students are non-white, and at 31.5 where the share is lower; below, the district's own table with the two rows marked](figures/los_angeles_class_of_26_or_31_5_by_the_neighbors_race_2024_2025/CARD.png)
