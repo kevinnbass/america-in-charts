@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Amish men averaged 18,425 steps a day, American adults 5,117
+
+![Steps a day by pedometer: Amish men 18,425, Amish women 14,196, American adults 5,117](figures/amish_men_18425_steps_a_day_american_adults_5117/CARD.png)
+
+Amish men in a farming community in Ontario, Canada averaged 18,425 steps a day and the women 14,196 (published 2004), and American adults averaged 5,117 in another study (2003); 48% of American children through eighth grade usually walked or biked to school in 1969 and about 10% in 2022. What speaks against a big reading: it is 98 people in one community and two separate studies, newer wrist devices give American adults 8,818 steps, and Amish adults in Pennsylvania weigh about as much for their height as other Americans of European descent.
+
+Folder: [figures/amish_men_18425_steps_a_day_american_adults_5117/](figures/amish_men_18425_steps_a_day_american_adults_5117/) · [LIMITS](figures/amish_men_18425_steps_a_day_american_adults_5117/LIMITS.md)
+
 #### Theories of the baby bust, and what happened where they were tried
 
 ![Births per woman where each theory was tried: Sweden 1.87 in 1974 and 1.42 in 2025, Hungary 1.25, 1.61 and 1.31, Mongolia 3.0 and 2.4, Singapore 1.62 and 0.87, and a housing lottery in Brazil that helped the young](figures/theories_of_the_baby_bust_sweden_1_87_to_1_42_hungary_1_25_to_1_31_homes_in_brazil_one_third_more/CARD.png)
@@ -623,6 +631,14 @@ In 2025: 641,300 babies at ages 35 to 39 and 586,771 at 20 to 24. The early twen
 Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/) · [LIMITS](figures/more_babies_in_their_late_thirties_than_in_their_early_twenties/LIMITS.md)
 
 ### Men and women
+
+#### Wives got two of every three American divorces in the 20 years after the Civil War
+
+![Of every 100 divorces, granted to the wife and to the husband: 66 and 34 in 1867 to 1886, 67 and 33 in 1887 to 1906, 69 and 31 in 1924](figures/wives_got_two_of_three_divorces_216176_of_328716_from_1867_to_1886/CARD.png)
+
+From 1867 to 1886, American courts granted 216,176 of 328,716 divorces to the wife, two of every three; it was 66.6% from 1887 to 1906 and 68.5% in 1924 (Census Bureau). What speaks against a big reading: to whom a divorce was granted isn't who wanted the marriage to end, wives had more legal grounds to sue on, in four Southern states husbands got more, and the newer count (1987, the wife in 60.7%) is of who filed, in 31 states and Washington, D.C.
+
+Folder: [figures/wives_got_two_of_three_divorces_216176_of_328716_from_1867_to_1886/](figures/wives_got_two_of_three_divorces_216176_of_328716_from_1867_to_1886/) · [LIMITS](figures/wives_got_two_of_three_divorces_216176_of_328716_from_1867_to_1886/LIMITS.md)
 
 #### One boy, one girl, nine ages
 

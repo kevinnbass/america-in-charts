@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **One Amish community.** 98 adults aged 18 to 75 in southern Ontario, Canada. They don't stand for all Amish, and the authors call the group a probable upper extreme for everyday activity in North America.
+- **Abstracts.** The two step studies, the two newer step studies and the calorie study are quoted from their abstracts. The abstract of the Amish study doesn't say how many of the 98 were men.
+- **Two studies side by side.** The Amish and the American steps come from different samples and years. The American figure is for men and women together; the abstract says men took more steps than women but gives no numbers for each.
+- **The device matters.** Accelerometers count more steps than pedometers. American adults averaged 9,676 in 2005-2006 with all steps counted, 6,540 with the lowest-effort steps left out, and 8,818 in 2011-2014 with a wrist device. The 5,117 is the national figure from a pedometer, and it is from 2003.
+- **Hours by own report.** The Amish filled out a questionnaire on their hours of activity. People often overstate such hours. The steps were counted by the device and written down by the participants.
+- **Weight.** Not one man in this group was obese, but 9% of the women were, and a quarter of both were overweight. Amish adults in Lancaster County, Pennsylvania had a mean body mass index of 26.9, against 26.5 for other Americans of European descent.
+- **Food.** TIME gives the foods, not amounts. Nothing here measures how many calories this group ate.
+- **Cause.** The Amish study says activity "may contribute" to the low obesity. The paper on jobs works with a model. Neither proves it.
+- **Jobs.** The effort of a job is an estimate for its whole industry: farms, mines, construction and factories count as moderate, all services as less. The same effort is used for all years. The jobs are private ones, and the series ends in 2008.
+- **The advice of 2008.** The federal recommendation was 150 minutes a week of moderate activity or 75 minutes of vigorous activity.
+- **The way to school.** The 48% is for walking and biking together; the share on foot alone isn't in the 1969 table. In 1969 and 2009 parents gave the usual way. The survey changed its methods over the years, and the 2022 survey is the smallest of the recent ones and fell in the pandemic's recovery.
+- **The count for 2022.** It takes children aged 5 to 14, the ages that the center uses for kindergarten through eighth grade, with the survey's person weights. Its rough standard error is 1.3 points, so 2017 and 2022 don't differ for certain. Scooters are not in it. Children taught at home were not asked.
+- **Most of the fall came before 2009.** Since 2001 the share has changed little, by the Federal Highway Administration's own brief of March 2019. Schools also stand farther from home: 41% of these children lived within a mile of school in 1969 and 31% in 2009.

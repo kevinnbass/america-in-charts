@@ -7,6 +7,6 @@ states.tsv	https://www.iihs.org/research-areas/seat-belts/seat-belt-law-table	20
 passages.tsv	https://www.iihs.org/research-areas/child-safety	2027-01-02	668d8cc5c1b698edeadb4fe5ebe3664cb64cb88473baa471c6b3324bcd993bdf	child safety, Insurance Institute for Highway Safety
 passages.tsv	https://www.govinfo.gov/content/pkg/PLAW-109publ59/html/PLAW-109publ59.htm	2027-01-02	fc0c9aa092fccc5cba180aaacb76a69d4e36cf77e9f1be7d375b34a6a5962cf9	Public Law 109-59, August 10, 2005
 passages.tsv	https://clerk.house.gov/evs/2005/roll453.xml	2027-01-02	c364e880db9e485e635e059878ca76b1021b36bc7b943b56cc8eae26e7c5d2d4	House Roll Call 453, July 29, 2005
-none	https://whatthefact.app	2027-01-02	5e996958bda63fcf8a991f62123a2841b056961c5fc590a3c3e586daf82f5061	What the Fact, "Is mandating car seats the fastest way to kill the birth rate?", November 26, 2026
+none	https://whatthefact.app/fact-checks/2026-11-26-katie-miller-california-car-seat-law-kills-birth-rate	2027-01-02	d6dfefff9641c383c899952878f7785e968eca906a8ce7fef577a04216db9517	What the Fact, "Is mandating car seats the fastest way to kill the birth rate?", November 26, 2026
 none	https://delcode.delaware.gov/title21/c048/index.html	2027-01-02	afcd95172bdc545f4e3424f6855e8d26fd950f6981a4ff34fb95f2feeea0b859	Delaware Code, title 21, section 4803
 passages.tsv	https://data.cdc.gov/d/e6fc-ccez	2027-01-02	row read from a database copy	births by year, row 2017

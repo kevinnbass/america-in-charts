@@ -46,7 +46,7 @@ The study is called "Marketing Pornography on the Information Superhighway". It 
 
 Senator Grassley's sentence joins the percentage of the second count to the size of the first.
 
-The study itself puts these newsgroups at about 3 percent of newsgroup messages, and all newsgroups at 11.5 percent of internet traffic.
+The study itself puts these newsgroups at about 3 percent of newsgroup messages and 22 percent by size, and all newsgroups at 11.5 percent of internet traffic.
 
 ## What the other side says
 

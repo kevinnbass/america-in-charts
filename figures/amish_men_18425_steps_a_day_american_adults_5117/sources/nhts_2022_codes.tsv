@@ -1,0 +1,19 @@
+SCHTRN1	meaning_in_the_codebook
+-1	Valid skip
+01	Car
+02	Van
+03	SUV/Crossover
+04	Pickup truck
+07	Motorcycle
+08	Public or commuter bus
+09	School bus
+10	Streetcar or trolley car
+11	Subway or elevated rail
+12	Commuter rail
+15	Taxicab or limo service
+16	Other ride-sharing service
+17	Paratransit/ Dial a ride
+18	Bicycle (including bikeshare, ebike, etc.)
+19	E-scooter
+20	Walked
+21	Other (specify)

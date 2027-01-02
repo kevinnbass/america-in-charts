@@ -1,0 +1,12 @@
+# What these numbers can't carry
+- **Granted, not wanted.** "Granted to the wife" means that the court gave the decree to her. It doesn't say who wanted the marriage to end, who left, or who was at fault. Couples who both wanted out had a reason to let her sue, as the report for 1924 says.
+- **The reason is the bureau's own, and careful.** The report of 1909 calls the wife's wider legal grounds "at least a partial explanation" and says "probably".
+- **Two measures.** Until 1924 the count is of who was granted the divorce. From 1975 to 1987 it is of who filed (petitioned). The two can differ, for example where the other side won on a counterclaim. 1987 is set beside the old numbers, not joined to them.
+- **Not the whole country in 1987.** 31 states and Washington, D.C. reported divorce records, with about 49% of the country's divorces, and the percentages come from a sample of those records.
+- **No national number for today is given here.**
+- **Lost records.** For 1867 to 1886 divorce returns came from 2,496 of 2,627 counties, about 95%. For 1887 to 1906 they came from all but 6 of 2,803 counties, though some counties lack single years. San Francisco's records burned in 1906.
+- **1916 and 1922 to 1924** leave out divorces without details: 3,334 in 1916, 1,040 in 1922, 617 in 1923 and 2,640 in 1924. The years 1907 to 1915 and 1917 to 1921 aren't in the table.
+- **Limited divorces** (a legal separation) are in the numbers of 1867 to 1906. The report puts them at fewer than 1 in 100.
+- **Neglect to provide** counts divorces in which that was the only ground. The same complaint together with others is under combinations: it was part of 38,073 more divorces granted to wives and 12 more granted to husbands, 72,737 and 18 in all (report of 1909, table 17, page 82). The laws mostly asked that the husband was able to support his wife and didn't. Not every state had this ground.
+- **South Carolina** repealed all its divorce laws in 1878 and has no percentage for 1887 to 1906, so "four Southern states" are four of those that granted divorces.
+- **The old reports are scans.** The numbers were typed from them. In every row the husband's and the wife's divorces add up to the printed total, and the 20 single years and the seven grounds add up to 945,625.

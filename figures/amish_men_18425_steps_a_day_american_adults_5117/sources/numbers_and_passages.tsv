@@ -1,0 +1,31 @@
+key	value	unit	source	passage
+amish_men_steps	18425	steps a day	Bassett and others 2004, abstract	The average number of steps per day was 18,425 for men versus 14,196 for women
+amish_women_steps	14196	steps a day	Bassett and others 2004, abstract	same sentence
+amish_adults	98	adults	Bassett and others 2004, abstract	Ninety-eight Amish adults (18-75 yr of age) in southern Ontario were studied.
+amish_men_vigorous	10.0	hours a week	Bassett and others 2004, abstract	Men reported 10.0 h.wk-1 of vigorous PA, 42.8 h.wk-1 of moderate PA, and 12.0 h.wk-1 of walking.
+amish_men_moderate	42.8	hours a week	Bassett and others 2004, abstract	same sentence
+amish_men_walking	12.0	hours a week	Bassett and others 2004, abstract	same sentence
+amish_women_vigorous	3.4	hours a week	Bassett and others 2004, abstract	Women reported 3.4 h.wk-1 of vigorous PA, 39.2 h.wk-1 of moderate PA, and 5.7 h.wk-1 of walking.
+amish_women_moderate	39.2	hours a week	Bassett and others 2004, abstract	same sentence
+amish_women_walking	5.7	hours a week	Bassett and others 2004, abstract	same sentence
+amish_men_overweight	25	percent	Bassett and others 2004, abstract	A total of 25% of the men and 27% of the women were overweight (BMI > or = 25), and 0% of the men and 9% of the women were obese (BMI > or = 30).
+amish_women_overweight	27	percent	Bassett and others 2004, abstract	same sentence
+amish_men_obese	0	percent	Bassett and others 2004, abstract	same sentence
+amish_women_obese	9	percent	Bassett and others 2004, abstract	same sentence
+us_adults_steps_pedometer	5117	steps a day	Bassett and others 2010, abstract	Adults reported taking an average of 5117 steps per day.
+us_adults_steps_wrist_2011_2014	8818	steps a day	Shreves and others 2026, abstract	averaged 8818 steps/d (95% CI: 8676-8961)
+us_adults_steps_hip_2005_2006_all	9676	steps a day	Tudor-Locke and others 2009, abstract	US adults took 9676 +/- 107 uncensored steps per day or 6540 +/- 106 censored steps per day.
+us_adults_steps_hip_2005_2006_censored	6540	steps a day	Tudor-Locke and others 2009, abstract	same sentence
+jobs_moderate_1960	48	percent of private jobs	Church and others 2011, results	the prevalence of moderate intensity physical activity occupations has decreased from 48% in 1960 to 20% in 2008
+jobs_moderate_2008	20	percent of private jobs	Church and others 2011, results	same sentence
+advice_2008	150	minutes a week	Church and others 2011, discussion	the 2008 federal physical activity recommendations of 150 minutes per week of moderate intensity activity or 75 minutes per week of vigorous intensity activity
+us_men_weight_1960_62	76.9	kg, men of 40 to 50	Church and others 2011, abstract	Given a baseline weight of 76.9 kg
+us_men_weight_2003_06	91.8	kg, men of 40 to 50	Church and others 2011, abstract	the mean NHANES weight of 91.8 kg in 2003-06
+calories_1971_75	1955	calories a day	Ford and Dietz 2013, abstract	Adjusted mean energy intake increased from 1955 kcal/d during 1971-1975 to 2269 kcal/d during 2003-2004 and then declined to 2195 kcal/d during 2009-2010
+calories_2003_04	2269	calories a day	Ford and Dietz 2013, abstract	same sentence
+calories_2009_10	2195	calories a day	Ford and Dietz 2013, abstract	same sentence
+pennsylvania_amish_bmi	26.9	kg/m2	Hairston and others 2013	the mean BMI of adult OOA (26.9 kg/m2) rivals that of the adult general U.S. population of European ancestry (26.5 kg/m2)
+us_white_bmi	26.5	kg/m2	Hairston and others 2013	same sentence
+school_1969	48	percent, K-8	National Center for Safe Routes to School 2011, figure 1	in 1969, 48 percent of K-8th grade students usually walked or bicycled to school
+school_2009	13	percent, K-8	National Center for Safe Routes to School 2011, figure 1	in 2009 when 13 percent usually walked or bicycled to school
+school_2017	11	percent, K-8	National Center for Safe Routes to School, trends sheet	In 2017, only 11 percent of students in grades K through eight walked or bicycled to school.
