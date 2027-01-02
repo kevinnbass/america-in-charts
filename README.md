@@ -6,6 +6,30 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Sisters who moved to Israel: ten years younger, nine points more likely to have three children
+
+![Sisters who came from the Soviet Union as girls, what changes by 35 for the one who was ten years younger: chance of three or more children up 9 points, chance of a husband born in Israel up 33 points, first child 1.7 years later; children per woman when they left: Soviet Union about 2, Israel about 3](figures/sisters_who_came_to_israel_younger_more_often_had_three_children/CARD.png)
+
+Girls who came to Israel from the Soviet Union are compared with their own sisters: ten years younger on arrival meant about nine points more with three children or more by 35, though the first child came 1.7 years later. What speaks against a big reading: it's a draft, the change is smaller when all the women are compared, families with four children didn't become more common, and much of it goes with learning Hebrew, by the study's own count.
+
+Folder: [figures/sisters_who_came_to_israel_younger_more_often_had_three_children/](figures/sisters_who_came_to_israel_younger_more_often_had_three_children/) · [LIMITS](figures/sisters_who_came_to_israel_younger_more_often_had_three_children/LIMITS.md)
+
+#### Iran 1.34 children per woman, Sweden 1.42, the ultra-Orthodox in Israel 6
+
+![Children per woman: Iran 1.34, Sweden 1.42, secular Jews in Israel 1.85, ultra-Orthodox Jews in Israel 6.0; below, Iranians who agree that religion must be separated from the state: 31 percent in 2015, 73 percent in 2023](figures/iran_1_34_children_per_woman_sweden_1_42_ultra_orthodox_israel_6/CARD.png)
+
+Iran's government puts the country at 1.34 children per woman, below Sweden's 1.42, while the ultra-Orthodox Jews in Israel are at about six; the share of Iranians who want religion separated from the state went from 31 to 73 percent. What speaks against a big reading: prices, sanctions, war and fewer weddings push Iran down, too, the same clerics once pushed birth control, the United Nations had a higher number for 2023, and no cause is shown.
+
+Folder: [figures/iran_1_34_children_per_woman_sweden_1_42_ultra_orthodox_israel_6/](figures/iran_1_34_children_per_woman_sweden_1_42_ultra_orthodox_israel_6/) · [LIMITS](figures/iran_1_34_children_per_woman_sweden_1_42_ultra_orthodox_israel_6/LIMITS.md)
+
+#### Equally good résumés, 320 jobs: 10 employers called the mother, 21 the woman without children
+
+![Employers who called back, two women and the same 320 jobs: mother 10, no children 21; two men and the same 318 jobs: father 16, no children 9](figures/equal_resumes_10_employers_called_the_mother_21_the_woman_without_children/CARD.png)
+
+Two made-up women with equally good résumés applied for the same 320 jobs: 10 employers called the mother back, 21 the woman without children; for two men and 318 jobs it was 16 for the father and nine for the man without children. What speaks against a big reading: the counts are small, a Swedish test of 2,144 jobs found nothing of the kind, people who grade profiles gave parents the better grades in 2025, and no cause of low births is shown.
+
+Folder: [figures/equal_resumes_10_employers_called_the_mother_21_the_woman_without_children/](figures/equal_resumes_10_employers_called_the_mother_21_the_woman_without_children/) · [LIMITS](figures/equal_resumes_10_employers_called_the_mother_21_the_woman_without_children/LIMITS.md)
+
 #### Singapore: "stop at two" in 1972, "have three" in 1987, 0.87 births per woman in 2025
 
 ![Births per woman in Singapore from 1960 to 2025 with the two slogans at 1972 and 1987](figures/singapore_stop_at_two_1972_have_three_1987_births_per_woman_0_87_in_2025/CARD.png)
