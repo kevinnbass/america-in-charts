@@ -1,0 +1,13 @@
+key	address	opened	sha256_of_the_saved_file	what
+sat	https://satsuite.collegeboard.org/testing-rules/sat	2027-01-02	fa4633a06672211b50200faac40106deba8b82352942cdfa8b6b88de9a83a37c	College Board, SAT Testing Rules (weekend), revised September 29, 2026
+satday	https://satsuite.collegeboard.org/testing-rules/sat-school-day	2027-01-02	4fef08728f7cec6ad09d8922a135ddb6a181bc8bd1116cf2cedfffeb8e53247a	College Board, SAT School Day Testing Rules, revised November 2, 2026
+psatnm	https://satsuite.collegeboard.org/testing-rules/psat-nmsqt	2027-01-02	96102025150204c0dc9cda3bb35488b7cb2a4accc070357bc41dbf7221c8371e	College Board, PSAT/NMSQT Testing Rules, revised September 9, 2026
+psat10	https://satsuite.collegeboard.org/testing-rules/psat-10	2027-01-02	af7a0c1642ba42c72d5a9e0ebaeeb0f2b4ad9f6dbbd5f7ebd8b5191c3ea9af8f	College Board, PSAT 10 Testing Rules, revised November 2, 2026
+psat89	https://satsuite.collegeboard.org/testing-rules/psat-8-9	2027-01-02	6e69b7f74729748276a12722ae825173c42661bc1e4538ccfd36747960c4a3c6	College Board, PSAT 8/9 Testing Rules, revised November 2, 2026
+sat2025	https://satsuite.collegeboard.org/media/pdf/sat-terms-archived-spring2025.pdf	2027-01-02	e28dcfa5c597fb706cdaa9c5152c8e23a86b94fd2846252ca9d821a46b3a04fa	College Board, SAT Testing Rules, weekend, spring 2025 (archived)
+act	https://www.act.org/the-act/terms	2027-01-02	53e97083fa89ed46d6fa12a42c2d9faafe92fa310f332545cc640fa7b88defec	ACT Education Corp., Examinee Terms and Conditions 2026-2027, version of June 9, 2026
+report	https://reports.collegeboard.org/media/pdf/2026-total-group-sat-suite-of-assessments-annual-report-ada.pdf	2027-01-02	a6294fbc8be7cd666a110b17e204ea9ba3b5b548a3beac1ce00b9359a33b7620	College Board, 2026 SAT Suite of Assessments Annual Report, Total Group
+mar25	https://newsroom.collegeboard.org/what-happened-march-8-9-weekend-sat-and-what-college-board-doing-about-it	2027-01-02	43694d83b1104305339fa883535a1ed3d430bcb853171c63208985d4e494f97c	College Board, statement of March 14, 2025, on the SAT of March 8 and 9, 2025
+usc	https://www.law.cornell.edu/uscode/text/28/1865	2027-01-02	26762bf79a7ecca08afe8316b5706408e87435052424fb48330573dfdc553cb3	United States Code, title 28, section 1865, who may serve on a federal jury
+doe1	https://www.courtlistener.com/opinion/9854416/doe-1-v-the-college-board/	2027-01-02	text read in the court opinions database, no file here	Doe v. The College Board, 19 Civ. 6660 (S.D.N.Y.), opinion and order, February 24, 2020
+doe2	https://www.courtlistener.com/opinion/9857055/doe-1-v-the-college-board/	2027-01-02	text read in the court opinions database, no file here	Doe v. The College Board, 19 Civ. 6660 (S.D.N.Y.), order, June 15, 2020

@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### Survey makers dropped the housewife from their list of jobs and kept the street corner drug dealer
+
+![Titles crossed off for the survey of 2012: housewife, retiree, prostitute and four that the report doesn't name. Titles kept: street corner drug dealer and panhandler](figures/survey_makers_dropped_the_housewife_and_kept_the_street_corner_drug_dealer_860_jobs_2012/CARD.png)
+
+For a national survey of 2012 on the social standing of 860 jobs, the makers started from 740 titles used in 1989, dropped seven that the Census Bureau doesn't classify as occupations, "housewife" among them, and kept two others with the same problem, "panhandler" and "street corner drug dealer", which came in second to last with 2.1 and last with 1.9 of 9. What speaks against a big reading: the list was built on the Census Bureau's occupations, retiree and prostitute went for the same reason as housewife, neither report says anything about what housewives are worth, and in a 1972 survey that did rate "housewife" it landed in the middle with 51 points.
+
+Folder: [figures/survey_makers_dropped_the_housewife_and_kept_the_street_corner_drug_dealer_860_jobs_2012/](figures/survey_makers_dropped_the_housewife_and_kept_the_street_corner_drug_dealer_860_jobs_2012/) · [LIMITS](figures/survey_makers_dropped_the_housewife_and_kept_the_street_corner_drug_dealer_860_jobs_2012/LIMITS.md)
+
 #### Australia's baby bonus: 500 births on June 30, 2004, and 1,005 on July 1
 
 ![Births a day in Australia from June 3 to July 28, 2004: 500 on June 30, 1,005 on July 1](figures/australia_500_births_on_june_30_2004_and_1005_on_july_1_for_the_baby_bonus/CARD.png)
@@ -744,6 +752,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Kids' TV laughed at Dad three times as often as Mom
+
+![Two bars: 19 of every 100 dads and 6 of every 100 moms were the butt of the joke](figures/kids_tv_2024_2025_dads_were_the_joke_19_of_100_moms_6_of_100/CARD.png)
+
+In American children's shows from 2024 and 2025, 19 of every 100 dads were the butt of the joke and 6 of every 100 moms, in 149 episodes counted by the Geena Davis Institute; in scenes with put-down jokes in 34 top family sitcoms, a dad who was parenting looked foolish 18% of the time in the 1980s and just over 50% from 2000 to 2017. What speaks against a big reading: about four in five dads weren't the joke, dads were about as warm as moms, and in the sitcoms the share of all jokes aimed at dads didn't change.
+
+Folder: [figures/kids_tv_2024_2025_dads_were_the_joke_19_of_100_moms_6_of_100/](figures/kids_tv_2024_2025_dads_were_the_joke_19_of_100_moms_6_of_100/) · [LIMITS](figures/kids_tv_2024_2025_dads_were_the_joke_19_of_100_moms_6_of_100/LIMITS.md)
+
+#### Federal judges: ten women in 188 years, 31 of 38 in 2021
+
+![Share of federal judgeships that went to women and men, each year from 1977 to 2026: 2021 stands out with 31 women and 7 men](figures/women_named_federal_judges_10_in_188_years_31_of_38_in_2021/CARD.png)
+
+From 1789 through 1976, ten women and 1,813 men were commissioned as U.S. federal judges with a seat for life; in 2021, 31 of the 38 seats filled went to women and 7 to men. What speaks against a big reading: 2021 is the most lopsided year toward women, in 2020 it was 10 women and 40 men and in 2023 33 women and 32 men, most judges in active service were still men, three of the 38 moved up from a lower federal court, and the file gives no cause.
+
+Folder: [figures/women_named_federal_judges_10_in_188_years_31_of_38_in_2021/](figures/women_named_federal_judges_10_in_188_years_31_of_38_in_2021/) · [LIMITS](figures/women_named_federal_judges_10_in_188_years_31_of_38_in_2021/LIMITS.md)
+
 #### Boys on gymnastics teams at American high schools: 19,844 in 1980, 986 in 2023
 
 ![Boys on high school gymnastics teams from 1979 to 2026, 19,844 in 1980 and 986 in 2023, and boys on video game teams, 20,001 in 2023](figures/american_high_schools_boys_on_gymnastics_teams_19844_in_1980_986_in_2023/CARD.png)
@@ -1305,6 +1329,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### Detroit's cheapest homes were assessed at 18 times the legal limit in 2009
+
+![Detroit, cheapest fifth of homes sold, assessment as a share of the sale price, average: 902 percent in 2009, 1,024 in 2010, 58 in 2011, 91 in 2012, 270 in 2013, 319 in 2014, 242 in 2015, against a legal limit of 50 percent](figures/detroit_cheapest_homes_at_18_times_the_legal_limit_2009_a_20000_dollar_home_taxed_as_46000/CARD.png)
+
+Detroit assessed the cheapest fifth of homes sold at 902 percent of the sale price on average in 2009, against a limit of 50 percent in Michigan's constitution, and stayed over that limit in every year to 2015; a couple with seven children who bought a home for $20,000 in 2012 were taxed as if it were worth $46,000 and lost it to a $500 tax auction in 2015. What speaks against a big reading: the researchers estimate that the illegal assessments caused about one in ten of the city's tax foreclosures (one in four among the cheapest homes), only homes that sold can be checked, the values by price group come from a 2016 draft, and the assessments have since come closer to the limit.
+
+Folder: [figures/detroit_cheapest_homes_at_18_times_the_legal_limit_2009_a_20000_dollar_home_taxed_as_46000/](figures/detroit_cheapest_homes_at_18_times_the_legal_limit_2009_a_20000_dollar_home_taxed_as_46000/) · [LIMITS](figures/detroit_cheapest_homes_at_18_times_the_legal_limit_2009_a_20000_dollar_home_taxed_as_46000/LIMITS.md)
 
 #### The VA told a veteran he was fine, then put a $210,000 debt on him
 
@@ -2404,6 +2436,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### The rules of the SAT, and of the PSAT for eighth graders, waive a jury trial
+
+![Section 11 of the SAT Testing Rules, revised September 29, 2026, with the words "waives any right to a jury trial" marked, and the cap of $100 or the test fee from section 12](figures/sat_and_psat_rules_waive_a_jury_428684_eighth_graders_2026/CARD.png)
+
+The testing rules of the SAT and of the PSAT 8/9, which 428,684 eighth graders took in the 2025-26 school year, have each side waive "any right to a jury trial" and cap what College Board can owe a student at the test fee or $100, whichever is more (rules of September and November 2026). What speaks against a big reading: small claims court stays open, College Board gives up the jury too, the cap ends where the law forbids it, such clauses are common, and minors can back out of many contracts.
+
+Folder: [figures/sat_and_psat_rules_waive_a_jury_428684_eighth_graders_2026/](figures/sat_and_psat_rules_waive_a_jury_428684_eighth_graders_2026/) · [LIMITS](figures/sat_and_psat_rules_waive_a_jury_428684_eighth_graders_2026/LIMITS.md)
 
 #### Kindergarten, 1998 and 2010: pretend play corners fell from 87 to 58 of 100 teachers, and 80 wanted most children to learn to read
 
@@ -3981,6 +4021,14 @@ In 2025 the federal Office of Research Integrity made 2 findings of research mis
 Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/) · [LIMITS](figures/federal_office_declined_82_misconduct_cases_and_made_2_findings_in_2025/LIMITS.md)
 
 ### Who wants to change your mind
+
+#### 80 feminist books for children: abortion from age five, and no baby
+
+![The entry for "Let's Talk About Abortion" on the 2026 list, for ages 5 to 10, and a sentence of the committee's rules](figures/feminist_book_list_2026_80_books_abortion_from_age_5_no_baby/CARD.png)
+
+A committee of the American Library Association picked 80 feminist books for children for 2026: one is the picture book "Let's Talk About Abortion", listed for ages 5 to 10, and in the committee's 80 descriptions pregnancy comes up in three more books, marriage in three and a baby in none. What speaks against a big reading: it's one committee's recommendation that no library has to follow, the count is of short descriptions and not of the books, and the list for 2022 did have a mother who gets ready for her new baby.
+
+Folder: [figures/feminist_book_list_2026_80_books_abortion_from_age_5_no_baby/](figures/feminist_book_list_2026_80_books_abortion_from_age_5_no_baby/) · [LIMITS](figures/feminist_book_list_2026_80_books_abortion_from_age_5_no_baby/LIMITS.md)
 
 #### Delete your Gmail over your views? Platforms' lawyer wouldn't rule it out
 

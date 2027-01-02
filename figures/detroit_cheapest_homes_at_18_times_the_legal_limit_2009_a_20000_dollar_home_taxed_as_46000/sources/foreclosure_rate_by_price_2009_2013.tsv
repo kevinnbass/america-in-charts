@@ -1,0 +1,7 @@
+price_group	sale_price	percent_foreclosed_if_assessed_at_the_limit	percent_foreclosed
+1	under $9,000	32.8	44.2
+2	$9,000 to $20,000	21.5	20.9
+3	$20,000 to $40,000	18.7	20.9
+4	$40,000 to $80,000	22.6	18.9
+5	over $80,000	23.0	26.3
+all	all	23.8	26.2

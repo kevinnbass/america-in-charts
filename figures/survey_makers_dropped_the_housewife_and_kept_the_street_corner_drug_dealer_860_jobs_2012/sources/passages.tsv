@@ -1,0 +1,14 @@
+report	page	passage
+124	1	We began with the 740 titles from the 1989 GSS prestige study (Nakao and Treas 1992), expecting to retain most of them.
+124	1	We dropped 99 titles, it turned out, for a variety of reasons.
+124	1	We retained “businessman,” “landlord,” and “policeman” to extend time series that go back at least to 1963-65.
+124	1	Third, we dropped seven titles that refer to activities that the Census Bureau does not classify as an occupation (e.g., “housewife,” “retiree,” and “prostitute”) but kept two (“panhandler” and “street corner drug dealer”).
+124	1-2	Fourth, of the three titles that refer to an occupation that varies among respondents (“my own occupation,” “the occupation my father had when I was growing up,” and “the occupation of my spouse”), we kept “my own occupation” but dropped the other two.
+124	2	Therefore, we dropped 22 more titles that had been used in 1989 and added 219 new titles.
+124	2	At the end of this process we had 860 titles to be rated by 2012 GSS respondents.
+122	3	A total of 860 occupations were rated.
+122	3	Of the 860 occupations, 851 were chosen to match specific 2010 occupation codes. The other nine were from titles used in previous occupational prestige studies that could not readily be coded into 2010 Census occupation codes
+122	3	occupations that the respondent could not place (usually because they were unfamiliar with the occupation) could be placed to the side and not rated.
+122	4	Two (Street Corner Drug Dealer and Panhandler) were not recognized occupations, My Own Occupation of course differed across respondents, and the other six were generally too broad to be codeable.
+70	3 of the file	Each respondent was asked to evaluate 110 occupations
+2004	250, note 2	A similar situation exists in studies of occupational prestige, which generally exclude housework.

@@ -1,0 +1,16 @@
+# What these numbers can't carry
+- **Only judges with a seat for life.** The Center's directory has the Supreme Court, the courts of appeals, the district courts, the old circuit courts and a few special courts such as the trade court. Magistrate judges, bankruptcy judges, immigration judges and State judges aren't in it.
+- **Ten or eight.** Two of the ten women, commissioned in 1928 and 1955, sat on the Customs Court, today's Court of International Trade. The Center counts that court, so they stand in the ten. Without it there are eight, and the first is from 1934. 2021 is 31 and 7 either way.
+- **The day that counts is the commission.** By the day of the Senate's vote, 2021 has 32 women and 8 men, and 2023 has 35 and 34.
+- **A seat for several districts counts once.** Some judges hold one seat that serves two or three districts, and the Center's file has a line for each district; here one commission of one judge counts once, whatever number of courts it names. Since 1977 that concerns 18 commissions with 22 extra lines.
+- **Commissions, not people, in the yearly table.** A judge who moves to another court counts again. In the table by president each person counts once a president.
+- **Judges moved by a law.** When Congress made, split or reordered courts, sitting judges were moved to another court without a new choice by a President. They count in the year of the move: 6 in 1979, 10 in 1980, 18 in 1981, 15 in 1982 and 1 in 1983. Without them the share of women in those five years is 17, 19, 5, 4 and 21 percent.
+- **Not for life, so not counted.** A recess appointment lets a judge serve for a short time without the Senate's vote. Two such judges have a commission date in the file and were never confirmed for that seat, one of 1948 and one of 2004, both men. They aren't in the yearly table or the table by president.
+- **Men before 1977.** 1,813 men had a commission for life. With those who served only on a recess appointment there are 1,832. Both are "more than 1,800".
+- **Small years.** Some years have about ten seats, such as 2009 with 5 and 5. Counting first seats only, 2009 has 4 women and 2 men, 67 percent, still below 2021.
+- **One year isn't a term.** From 2021 to January 2025 President Biden named 145 women and 85 men.
+- **No cause.** The file doesn't say who applied, who was turned down or why anybody was chosen. It doesn't show that a better candidate lost a seat, in 1960 or in 2021, and it says nothing about how anybody judges.
+- **The White House's words on diversity** speak of personal and professional backgrounds, not of women alone.
+- **Lawyers by sex are for 2024 only,** and the Census Bureau's group joins lawyers, judges and other judicial workers.
+- **The file changes.** The Center updates it nightly and corrects old entries. This is the file of January 2, 2027; its newest commission is from December 11, 2026.
+- **Sex as the file gives it,** in its column "Gender".

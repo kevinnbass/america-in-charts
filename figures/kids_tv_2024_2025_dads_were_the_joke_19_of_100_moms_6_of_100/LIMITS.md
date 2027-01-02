@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **Appearances, not different people.** The 162 dads and 157 moms are counted once an episode. They are 85 different dads and 81 different moms, so one dad can count more than once.
+- **Small numbers.** 19 of 100 stands for 31 dads and 6 of 100 for 9 moms. A gap that large would come up by luck about 3 times in 10,000 if each appearance stood alone. Some are the same dad again, so the true figure is less certain.
+- **Only shows with a parent in the regular cast.** That was 63 of the 251 American children's shows of those two years.
+- **Two years, no trend.** The report doesn't say whether children's shows got better or worse.
+- **One small mismatch in the report.** Its percentages for three groups of dads (white 24.1 of 58, of color 18.5 of 65, animals and the like 10.3 of 39) add up to 30 dads, and 19.1 percent of 162 is 31. A note under that table also says that each dad was counted once regardless of episodes, though its group sizes add up to 162 appearances. Neither changes the finding.
+- **Warm.** 58.0 percent of dads and 64.3 percent of moms were shown as warm. The report calls them equal because the gap is within what chance allows.
+- **Failing at care was rare for both.** Dads failed roughly four to five times as often as moms.
+- **Who paid.** The report was supported by a fund set up by the president of the American Institute for Boys and Men, who also wrote its foreword.
+- **The sitcom base is narrow.** The percentages cover only parenting moments inside scenes with put-down jokes, in two episodes each of 34 top-rated shows. They aren't shares of all scenes with a dad. How many moments stand behind each percentage isn't in the article.
+- **The sitcom count ends in 2017.** The 2000s and 2010s are given as one number, "just over 50%".
+- **What the paper's own summary says.** "No change occurred in proportion of humorous exchanges in which fathers were the butt of the joke." Dads shown as foolish overall changed by decade in a way that only came close to the usual test and wasn't a straight line. The percentages by decade come from the lead author's article. This page rests on that article and the paper's summary, not on the full paper.
+- **Loving all the same.** The lead author writes that the foolish moments "often took place in a wider context of a generally quite loving depiction".
+- **Real fathers' time.** "Nearly tripled" from 1965 to 2016 is what fathers reported, quoted by the lead author from the Pew Research Center.
+- **The two studies can't be joined.** They cover different shows, years and measures.

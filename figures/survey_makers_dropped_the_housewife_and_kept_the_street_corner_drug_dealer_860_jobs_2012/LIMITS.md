@@ -1,0 +1,11 @@
+# What this can't carry
+- **A list, not a verdict.** The reports describe how titles were chosen. They don't say that housewives rank below drug dealers, and the adults of 2012 weren't asked about housewives. The line that "it took experts" to do this is an opinion.
+- **"Crossed off" is our word.** The report says "dropped".
+- **Three of seven.** The report names housewife, retiree and prostitute as examples. The other four aren't named.
+- **What the Census Bureau counts is told by the two reports.** The Bureau's own alphabetical index of 2010, an aid for sorting survey answers, has the entries "Drug dealer" and "Drug pusher" and none for "housewife", "retiree" or "panhandler". It doesn't have "street corner drug dealer".
+- **Nine titles outside the Census list.** Besides the drug dealer and the panhandler, "my own occupation" and six broad titles such as "businessman" were on the list of 2012 without a Census code of their own.
+- **The mark of 1989 isn't here.** Report 70 prints marks by Census category, and "housewife" isn't in its tables. So this page doesn't say what the title got in 1989.
+- **Not everybody rated everything.** In 2012, 20 titles went to all. The other 840 were split into 12 packs of 70, and each adult got one pack. A card that somebody couldn't place went aside. In 1989 each adult got 110 of the 740 titles.
+- **Two kinds of marks.** The marks here are the plain averages of Report 122, to one decimal. Report 124 leaves out some raters and computes scores in another way.
+- **Small gaps mean little.** With about 80 raters for most titles, a few tenths can be chance. The day care aide and the bartender have the same printed average, which isn't proof that they stand exactly equal.
+- **1972 and 2012 can't be joined.** The scales and the people asked differ, so nothing here says that the standing of housewives rose or fell.

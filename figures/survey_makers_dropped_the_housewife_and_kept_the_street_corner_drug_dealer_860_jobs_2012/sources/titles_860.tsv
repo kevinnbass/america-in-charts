@@ -1,0 +1,861 @@
+title	cards	mean
+Accountant	1,2,3,4,5,6,7,8,9,10,11,12	5.7
+Actor	5	5.7
+Actress	6	5.5
+Actuary for an Insurance Company	3	5.0
+Acupuncturist	1	4.5
+Addressing-Machine Operator	11	3.5
+Administrative Assistant	2	4.8
+Advertising Executive	2	5.4
+Advertising Salesman	11	4.1
+Aerobics Instructor	8	3.9
+Aeronautical Engineer	8	6.9
+Agricultural Fruit Inspector for Insect Control	9	5.2
+Agricultural Research Director	5	6.0
+Agricultural Research Engineer	4	6.3
+Aide on a Land Survey Crew	1	3.7
+Air Conditioning Mechanic	11	4.6
+Air Traffic Controller	6	6.2
+Aircraft Electrician	2	5.7
+Aircraft Riveter	6	4.6
+Airline flight attendant	7	4.6
+Airline Flight Engineer	3	6.2
+Airline Ground Crew Chief	8	4.8
+Airline Pilot	5	6.6
+Airline Refueler	6	4.6
+Airline Ticket Agent	2	4.0
+Airplane Mechanic	3	5.5
+Airport Security Screener	12	4.4
+Ambulance Driver	8	4.6
+Animal Shelter Worker	10	4.1
+Animal Trapper	9	3.3
+Animal-Control Officer	6	4.1
+Apartment Building Manager	7	4.3
+App Designer	6	5.5
+Apprentice Electrician	5	4.6
+Apprentice Plumber	12	4.3
+Apprentice Sheet Metalsmith	4	3.8
+Apprentice to a Machinist	2	4.0
+Apprentice to a Master Craftsman	8	4.1
+Architect	6	6.7
+Army Private	5	4.9
+Artificial Limb Fitter	5	5.4
+Assembly Line Worker	1,2,3,4,5,6,7,8,9,10,11,12	3.7
+Astronaut	4	7.4
+Attendant in an Ice-Skating Rink	9	2.6
+Auctioneer	2	3.9
+Author	10	6.3
+Auto Wrecker	3	3.2
+Autobody Repairer	7	4.3
+Automobile Dealer	10	4.3
+Automobile Mechanic	5	4.7
+Automobile Painter	10	4.1
+Automobile Repairman	6	4.6
+Automobile Repairwoman	4	4.6
+Backhoe Operator	9	4.3
+Bail Bond Provider	10	4.2
+Bailing-Machine Operator	9	3.9
+Baker	11	4.6
+Ballet Dancer	9	4.9
+Bank Examiner	9	5.3
+Bank Teller	7	4.2
+Banker	1,2,3,4,5,6,7,8,9,10,11,12	6.1
+Barber	1,2,3,4,5,6,7,8,9,10,11,12	4.0
+Bartender	1,2,3,4,5,6,7,8,9,10,11,12	3.6
+Battery Assembler	10	3.8
+Beauty Operator	12	4.0
+Beer Maker	1	3.7
+Bell Boy in a Hotel	3	3.0
+Betting Clerk	12	2.9
+Bicycle Messenger	3	3.3
+Bicycle Repairer	10	3.3
+Bill Collector	2	3.0
+Billing Clerk	3	4.3
+Billing-Machine Operator	4	4.2
+Biologist	3	6.9
+Biomedical Engineer	5	6.9
+Blackjack Dealer	1	2.9
+Black-Top-Machine Operator	1	3.7
+Blast Furnace Helper in a Steel Mill	3	3.5
+Blasting Powder Carrier in a Mine	3	3.7
+Boardinghouse Keeper	2	3.2
+Boilermaker	4	3.9
+Bookbinding Machine Operator	7	3.6
+Bookkeeper	5	4.6
+Boom Operator at a Marine Loading Dock	6	4.7
+Border Patrol Agent	1	5.3
+Bottle Capping Machine Operator	11	3.0
+Bottled-Water Delivery Driver	11	3.1
+Bottle-Washing-Machine Operator	4	2.8
+Box-Folding-Machine Operator	11	3.2
+Branch Manager of a Bank	7	5.7
+Bricklayer	5	4.2
+Bridal Consultant	1	3.7
+Bridge Ironworker	5	4.8
+Brokerage Clerk	2	4.8
+Budget Examiner	6	4.9
+Building Contractor	3	5.4
+Bulldozer Mechanic	9	4.3
+Burglar Alarm Installer	5	4.1
+Bus Driver	1,2,3,4,5,6,7,8,9,10,11,12	3.9
+Business Entrepreneur	2	5.8
+Business Services Sales Representative	10	4.5
+Businessman	10	5.5
+Butcher in a Store	1	3.7
+Cabinet Maker	3	4.4
+Cable TV Installer	1	3.6
+Cafeteria Supervisor	10	4.1
+Camp Counselor	7	3.8
+Campaign Fundraiser	4	4.1
+Canal Barge Pilot	9	4.8
+Car Alarm Installer	4	3.5
+Car Rental Agent	1	3.0
+Cargo Router	6	3.9
+Cargo Supervisor for an Airline	11	4.3
+Carpenter's Helper	5	3.3
+Carpet Cutter for a Rug Manufacturer	6	3.3
+Carpet Cutter in a Rug Store	5	3.1
+Carpet Layer	9	3.5
+Car-Tester for an Automobile Factory	1	4.3
+Carwash Attendant	10	2.9
+Caseworker Aide	8	4.5
+Cash Register Repairman	12	3.8
+Cashier in a Supermarket	11	3.4
+Cashier Supervisor	8	3.8
+Casino Cashier	12	3.4
+Casino Manager	4	4.6
+Casino Slots Supervisor	7	3.7
+Cattle Brander	1	2.9
+Cattle Killer in a Slaughtering Plant	12	2.8
+Cattle Rancher	12	4.8
+Cement Finisher	10	4.1
+Ceramic-Tile Setter	8	3.6
+Cheese Maker	4	3.6
+Chemical Engineer	9	6.5
+Chemical Laboratory Technician	1	5.5
+Chemist	8	6.7
+Chief Technology Officer	9	5.8
+Chiropractic Assistant	10	5.1
+Chiropractor	3	5.9
+Cigarette-Making Machine Operator	7	3.0
+Cinematographer	5	5.1
+City Planning Aide	5	5.2
+Civil Engineer	11	6.4
+Claims Clerk	7	4.1
+Classified Ad Taker for a Newspaper	10	3.5
+Cleaning Woman in Private Homes	1	2.9
+Clergyman	12	5.8
+Clerk in an Office	12	3.8
+Clerk Opening New Accounts at Bank	4	4.3
+Clinical Audiologist	9	5.7
+Cloth Dyer	5	2.9
+Coal Hauler Operator	12	3.6
+Coal Miner	5	4.4
+College Admissions Officer	7	5.1
+College or University President	5	7.1
+College Professor	10	6.9
+Colonel in the Army	1	6.7
+Combination Machine Tool Operator	4	4.0
+Commercial Artist	1	4.7
+Commercial Fisher	8	3.9
+Community Organization Worker	10	5.0
+Comparison Shopper for a Grocery Store	3	3.5
+Computer Hardware Engineer	6	6.5
+Computer Helpdesk Technician	10	4.7
+Computer Network Engineer	1	5.8
+Computer Programmer	12	6.0
+Computer Repairer	8	4.9
+Computer Room Supervisor for a Business Firm	6	5.3
+Computer Scientist	11	6.4
+Computer Security Analyst	5	6.0
+Computer Software Developer	7	6.0
+Computer Systems Analyst	4	6.2
+Computer Tape Librarian	1	4.1
+Computer Technician	2	5.4
+Computing Machine Operator	3	4.8
+Construction Foreman	1	5.1
+Construction Laborer	11	4.1
+Construction Riveter	9	4.3
+Conveyor-Belt Operator	4	3.2
+Cook in a Private Home	12	3.9
+Cook in a Restaurant	1,2,3,4,5,6,7,8,9,10,11,12	3.9
+Copy Editor	3	4.6
+Corporate Financial Analyst	8	5.6
+Corporate Meeting Planner	2	5.2
+Corporate Trainer	12	5.2
+Corrections Officers Supervisor	4	5.5
+Correspondence Clerk	9	3.7
+Cost Analyst	5	5.4
+Cotton Picker	11	2.5
+Counter Clerk in a Auto Parts Store	3	3.4
+Counter Clerk in a Fast Food Place	2	2.8
+County Agricultural Agent	12	5.0
+County Sheriff	5	5.9
+Court Bailiff	11	4.4
+Court Clerk	10	5.0
+Court Transcriber	8	4.8
+Crane-Crew Supervisor at a Port Facility	1	4.9
+Crating and Moving Estimator	8	3.6
+Credit Manager	5	4.9
+Credit Risk Analyst	7	5.1
+Credit-Card Record Clerk for a Department Store	11	3.4
+Crop-Duster Pilot	2	4.5
+Crude Oil Tester in a Petroleum Refinery	9	4.7
+Crushing-Machine Operator	4	3.2
+Currency Sorter in a Bank	8	3.9
+Custom Seamstress	4	4.4
+Customer-Complaint Clerk	1	3.6
+Customs Inspector	2	4.9
+Cutting Machine Operator	6	3.5
+Dairy Scientist	2	5.5
+Dairy Technologist	10	5.0
+Data Entry Clerk	4	4.0
+Database Security Administrator	11	5.5
+Day Care Aide	6	3.6
+Day Laborer	1	3.0
+Debt Management Counselor	11	4.8
+Deck Engineer on a Ship	11	5.0
+Deck Officer on a Commercial Fishing Boat	8	4.3
+Deep-Sea Diver	10	5.0
+Delicatessen Counter Clerk in a Grocery Store	3	3.5
+Dental Crown and Bridge Maker	6	5.3
+Dental Hygienist	2	5.3
+Dentist	4	6.7
+Dentist's Attendant	2	4.8
+Department Head in a State Government	1,2,3,4,5,6,7,8,9,10,11,12	6.6
+Desk Clerk in a Hotel	6	3.5
+Desktop Publishing Specialist	11	4.8
+Development Technician in a Factory	11	4.7
+Dialysis Technician	7	5.5
+Die Grinder	12	3.9
+Diesel Motor Mechanic	7	4.4
+Dietary Technician	4	5.2
+Dietitian in a Hospital	5	5.4
+Dirt Shoveler in a Mine	6	3.5
+Disc Jockey	2	4.0
+Dishwasher	9	2.8
+Disposal Plant Operator	11	4.2
+Ditch Digger	12	2.7
+Dog Groomer	11	3.3
+Donut Machine Operator	8	2.8
+Door Fitter in an Automobile Production Line	9	4.2
+Door-to-Door Salesman	10	2.9
+Dormitory Counselor	6	3.9
+Draftsman	9	4.8
+Drama Therapist	11	4.4
+Drawbridge Tender	12	3.6
+Dredge Operator	8	4.1
+Drilling Machine Operator in a Mine	4	4.1
+Drill-Press Operator	10	4.3
+Driver'S License Examiner	10	4.1
+Driving School Teacher	7	4.2
+Drug or Alcohol Rehabilitation Counselor	8	4.8
+Druggist	7	5.8
+Dry Cleaner	8	3.0
+Dynamite Blaster	2	4.5
+Economic Research Assistant	6	5.4
+Economist	12	6.0
+Egg Crate Packer	7	2.6
+Eldercare Aide	5	4.9
+Electric Motor Repairer	11	4.2
+Electric power lineman	6	5.2
+Electric Power Station Attendant	1	4.2
+Electrical Engineer	12	6.7
+Electrical Technician	10	5.3
+Electrician	6	5.2
+Electric-Meter Installer	10	4.2
+Electrolysis Operator	1	3.9
+Elevator Operator in a Building	12	3.2
+Elevator Repairer	7	4.3
+Elevator Safety Inspector	6	4.9
+Eligibility Interviewer for a Social Welfare Agency	3	5.0
+Embalmer	3	4.5
+Emergency Services Coordinator	6	5.9
+Employee Benefits Director	11	5.2
+Employee Benefits Specialist	11	5.2
+Employee Development Director	12	5.7
+Employment Clerk	11	3.9
+Engineer	8	6.6
+Engineering Design Manager	1	5.9
+Engineer's Aide	12	5.0
+Enlisted Man in the Army	2	5.3
+Envelope Stuffer	5	2.5
+Environmental Compliance Inspector	9	5.4
+Environmental Scientist	11	6.5
+Equipment Purchasing Agent	8	4.4
+Event Planner	3	4.5
+Executive Chef	2	5.7
+Exercise Therapist	12	4.9
+Faith Healer	4	3.5
+Farm Foreman	7	4.7
+Farm Laborer	3	3.5
+Farm Manager	1	5.0
+Farm Owner and Operator	1,2,3,4,5,6,7,8,9,10,11,12	5.2
+Farm Produce Buyer	3	4.6
+Fashion Designer	3	5.4
+Fashion Model	6	5.3
+Fax Machine Operator	11	3.2
+Fence Installer	7	3.3
+Fiber Machine Tender	6	3.7
+File Clerk	5	3.5
+Filling Station Attendant	2	3.1
+Film Editor	4	5.2
+Fingerprinter	7	3.9
+Fire Alarm Installer	6	4.5
+Fire Department Lieutenant	6	6.2
+Fire Inspector	9	5.5
+Fireman	8	5.7
+First Aid Nurse	10	5.6
+Fitter in a Shipyard	8	3.8
+Floor Refinisher	7	3.7
+Flour Miller	3	3.2
+Foam Machine Operator	11	3.4
+Food Processing Worker	11	3.8
+Foot Doctor	8	6.3
+Foreign Language Translator	11	5.5
+Foreman in a Factory	6	4.9
+Forester's Aide	10	4.4
+Forge Operator in a Steel Mill	7	4.1
+Fork-Lift Driver	8	3.8
+Fortune Teller	12	2.6
+Foundry Equipment Mechanic	12	4.4
+Freight Checker	3	3.4
+Freight Elevator Operator	1	3.2
+Freight Shipping Agent	7	4.3
+Funeral Director	10	4.9
+Funeral Home Assistant	2	4.4
+Funeral Home Director	2	5.5
+Furniture Refinisher	4	3.9
+Game Warden	5	4.9
+Gang Boss for a Mining Company	3	4.2
+Garbage Collector	9	3.8
+Gardener	6	3.5
+General contractor	2	5.0
+General Manager of a Manufacturing Plant	7	5.4
+General Manager of a Moving and Storage Company	8	3.8
+Geological Technician	3	6.0
+Geologist	10	6.3
+Gift Wrapper in a Department Store	5	3.1
+Glass Engraver	5	4.2
+Government Meat Grader	8	4.3
+Grain Farmer	11	4.9
+Grocery Bagger	6	2.8
+Ground Crew Supervisor in a Public Park	11	3.9
+Guidedog Trainer	9	4.6
+Hair Stylist	11	3.8
+Hand Lace Maker	12	3.8
+Hazardous Materials Removal Worker	8	4.8
+Head Cook	1	4.0
+Head Usher	7	3.4
+Hearing Aid Technician	6	4.8
+Heat-Sealing-Machine Operator	9	4.3
+Heavy-Equipment Operator on a Road Construction Job	3	4.5
+High School Teacher	5	6.1
+Highway Engineer	10	6.0
+Highway Maintenance Person	8	4.3
+Hog Raiser	4	3.5
+Home Improvement Salesperson	4	3.7
+Home Products Demonstrator	5	3.4
+Home Refrigerator Repairer	12	3.9
+Home-Care Aide for the Elderly	9	5.1
+Horse Breaker	8	3.6
+Horse Breeder	1	4.3
+Horse Stable Attendant	7	3.1
+Hospital Administrator	3	6.6
+Hospital Attendant	10	4.6
+Hospital-Admissions Officer	4	5.6
+Hotel Chambermaid	12	2.8
+House Carpenter	6	4.6
+House Painter	9	3.9
+House Parent in Institution	7	4.4
+Housekeeper in a Private Home	1,2,3,4,5,6,7,8,9,10,11,12	3.5
+Houseparent in a State Reformatory	3	4.0
+Human Resources Consultant	2	5.4
+Human Services Coordinator	1	4.8
+Importer	5	4.6
+Income-Tax Preparer	9	5.1
+Infantry Unit Leader	3	5.9
+Information Technology Systems Director	10	5.7
+Instructor in a School for the Handicapped	6	5.6
+Insulation Installer	8	3.7
+Insurance Agent	1,2,3,4,5,6,7,8,9,10,11,12	4.8
+Insurance Application Evaluator	8	4.1
+Insurance Claims Investigator	7	4.7
+Insurance Policy Information Clerk	9	4.2
+Insurance Sales Supervisor	9	4.8
+Insurance Underwriter	7	4.5
+Interior Decorator	4	4.8
+Irrigation Pump Installer	4	3.9
+Janitor	1,2,3,4,5,6,7,8,9,10,11,12	3.0
+Jazz Musician	10	5.6
+Jewelry Maker	5	4.5
+Jewelry Repairman	4	4.3
+Job Counselor	9	4.6
+Journalist	4	5.5
+Justice of a Municipal Court	5	6.9
+Key Maker	11	3.1
+Kitchen Steward	5	3.7
+Laborer in a Commercial Fish Hatchery	2	3.4
+Landlord	9	4.7
+Lathe Operator	1	3.9
+Laundress	9	3.3
+Law Clerk For Judge	11	5.7
+Lawn Mower Engine Repairer	9	3.8
+Lawyer	1,2,3,4,5,6,7,8,9,10,11,12	6.4
+Leaflet Distributor	5	2.9
+Lens Grinder	7	4.3
+Library Book Shelver	7	3.2
+Library Circulation Technician	1	3.9
+Licensed Practical Nurse	5	6.5
+Life Science Taxonomist	8	4.8
+Lifeguard	12	4.1
+Lime Kiln Operator	10	4.1
+Loan Officer	10	4.5
+Loan Processor for a Bank	8	4.9
+Lobbyist	7	4.2
+Local Delivery Truck Driver	10	4.2
+Local Official of a Labor Union	11	4.5
+Locksmith	12	4.1
+Locomotive Electrician	3	5.5
+Locomotive Engineer	3	5.7
+Locomotive Repairman	8	4.9
+Logger	11	3.8
+Logistics Planner	1	5.0
+Longshoreman	11	3.8
+Loom Fixer in a Textile Mill	1	3.7
+Loom Operator	7	3.4
+Lost-and-Found Clerk in a Department Store	2	3.1
+Lumber Stacker	12	3.0
+Lunchroom Operator	8	3.4
+Machine Assembler	7	3.9
+Machine Attendant in a Factory	3	3.7
+Machine Feeder in a Manufacturing Plant	4	3.3
+Machine Oiler	3	3.4
+Machine Operator in a Factory	5	4.3
+Machine Operator in a Shoe Factory	2	3.5
+Machine Operator in a Textile Mill	2	3.8
+Machine Set-up Man in a Factory	3	4.1
+Machinist	3	4.4
+Magazine Editor	2	5.5
+Mailman	7	4.7
+Mail-Order Clerk	9	3.9
+Mailroom Clerk for a Private Company	10	3.7
+Mailroom Supervisor for a Private Company	9	4.2
+Maitre D'	4	3.6
+Management Consultant	1	4.9
+Manager	9	5.2
+Manager for a Fast Food Franchise	10	4.6
+Manager for a Motel Chain	12	5.0
+Manager of a Cement Factory	3	4.5
+Manager of a Commercial Bakery	11	4.7
+Manager of a Local TV Station	12	5.8
+Manager of a Mail Order House	10	4.2
+Manager of a Movie Theater	1	3.6
+Manager of a Pulp Mill	2	4.1
+Manager of a Real Estate Office	6	5.2
+Manager of a Supermarket	1,2,3,4,5,6,7,8,9,10,11,12	4.9
+Manager of an Automobile Plant	9	5.5
+Manager of an Escort Service	12	3.3
+Manager of United Way Charity	10	5.5
+Manicurist	4	3.5
+Manufacturer's Representative	2	4.6
+Marine Engineer	2	6.3
+Market Research Interviewer	3	5.0
+Market Research Investigator	3	5.6
+Marketing Representative for a Manufacturing Firm	3	5.2
+Massage Therapist	9	4.3
+Masseur	1	3.6
+Masseuse	12	3.7
+Material Lister for a Construction Company	9	4.0
+Mathematical Engineering Technician	3	6.2
+Mathematician	4	6.2
+Mayor of a Large City	1	7.2
+Meat Cutter in a Meat Cutting Plant	2	3.6
+Meat Grader	2	3.7
+Mechanical Engineer	4	6.6
+Mechanical Trouble Shooter	2	4.5
+Mechanic's Helper	2	3.4
+Medical Technician	1,2,3,4,5,6,7,8,9,10,11,12	5.7
+Medical Transcriber	11	4.9
+Medical-Record Librarian in a Hospital	6	4.9
+Member of a City Council	1	5.6
+Member of a Rock Band	11	4.1
+Member of the Board of Directors of a Large Corporation	3	6.9
+Merchandise Buyer for a Department Store	6	4.5
+Merchant Seaman	7	4.5
+Metal Caster in a Foundry	4	3.7
+Metal Engraver	6	4.3
+Metal Plater	11	3.7
+Metal Solderer	8	3.9
+Metallurgical Engineer	3	6.0
+Metal-Stamping-Machine Operator	9	4.2
+Meteorologist	7	5.9
+Meter Maid	7	3.2
+Meter Reader for a Gas or Electric Company	5	4.4
+Midwife	11	5.0
+Migrant Worker	5	2.7
+Milk Tester	11	3.7
+Milliner	1	3.5
+Milling Machine Operator	1	3.8
+Millwright	4	3.7
+Mining Engineer	5	5.8
+Minister	2	6.3
+Mobile Home Installer	4	4.0
+Mobile Home Park Manager	8	3.3
+Mold Maker in Foundry	2	4.0
+Molding Machine Operator	3	4.0
+Motel Owner	1	4.9
+Motion Picture Projectionist	6	4.1
+Museum Curator	8	5.3
+Museum Security Chief	7	4.2
+Musician in a Symphony Orchestra	1,2,3,4,5,6,7,8,9,10,11,12	5.6
+My Own Occupation	4	5.4
+Mystery Shopper	3	2.9
+Narcotics Investigator	12	5.6
+Natural Childbirth and Infant Care Instructor	8	4.9
+Network Administrator	12	5.8
+Network Support Technician	9	5.0
+Newspaper Peddler	9	2.9
+Newspaper Proofreader	4	4.5
+Nuclear Plant Operator	9	6.3
+Nuclear Technician	4	7.0
+Nurse Anesthetist	1	6.4
+Nurse Practitioner	12	6.6
+Nursery School Teacher	4	5.3
+Nut Roaster	3	2.9
+Obstetrician/Gynecologist	9	7.0
+Occupational Rehabilitation Aide	8	5.1
+Occupational Therapist	3	5.9
+Office Helper for a Hospital	1	4.3
+Office Supervisor	7	5.0
+Office Systems Analyst	12	5.2
+Oil Exploration Engineer	7	6.0
+Oil Refining Equipment Operator	12	4.9
+Oil Rig Worker	12	4.6
+Oil Well Pumper	10	4.4
+Oil-Well Driller	11	5.1
+Operations Analyst	2	5.1
+Optician	7	5.8
+Optometrist	6	6.6
+Orange Grove Picker	10	3.2
+Orange Grower	9	4.6
+Order Expediter for a Wholesale Business	8	4.5
+Ore Train Motorman	1	3.7
+Organizer for a Religious Crusade	3	4.0
+Orthopedic Brace Maker	8	5.3
+Owner of a Bowling Alley	4	4.5
+Owner of a Check Cashing Service	6	4.0
+Owner of a Computer Software Company	4	6.2
+Owner of a Day Care Center	6	4.9
+Owner of a Filling Station and Garage	12	4.8
+Owner of a Local Bus Company	7	5.1
+Owner of a Local Radio Station	11	5.0
+Owner of a Mail Order House	6	4.4
+Owner of a Manufacturing Plant	10	6.3
+Owner of an Apparel Factory	12	5.6
+Owner of an Art Gallery	9	5.5
+Owner-Operator of a Printing Shop	11	4.8
+Oxygen Therapist	5	5.9
+Packer in a Wholesale Vegetable Market	8	3.1
+Paid Campaign Staff Member	4	4.3
+Panhandler	5	2.1
+Paper Embossing Machine Operator	10	4.1
+Paper Tester in a Pulp Mill	10	3.7
+Paperhanger	10	3.5
+Paper-Making Machine Tender	12	3.7
+Para-Legal	6	5.1
+Paramedic	4	6.0
+Park Superintendent	8	4.6
+Parking Enforcement Officer	8	3.4
+Parking Lot Attendant	1	2.4
+Parole Officer	7	4.8
+Party Caterer	7	3.9
+Passenger Service Representative	12	3.9
+Pathology Technician	2	5.9
+Pattern Maker in a Metal Shop	5	4.9
+Payroll Clerk	6	4.3
+Payroll Supervisor	8	4.7
+Pedicab Operator	7	3.3
+Personal Financial Planner	6	6.0
+Personnel Director	8	5.2
+Personnel Recruiter	10	4.4
+Pharmaceutical Representative	3	5.7
+Pharmacist	8	6.7
+Pharmacist Technician	3	5.6
+Photo-Booth Operator	2	3.1
+Photocopying-Machine Operator	3	3.3
+Photoengraver	4	3.8
+Photograph Developer	2	3.9
+Photographer	2	4.8
+Physical Therapist	4	6.2
+Physical Therapy Assistant	11	5.4
+Physician	11	7.6
+Physician's Assistant	1	6.0
+Physicist	6	6.9
+Piano Tuner	8	3.7
+Pile-Driver Operator	3	3.9
+Pill Machine Operator in a Pharmaceutical Plant	6	4.4
+Plaster Mold Maker	8	3.3
+Plasterer	1	3.3
+Playground Director	5	4.2
+Playground Monitor	11	3.2
+Plumber	11	4.7
+Podiatrist	2	6.1
+Poker Room Supervisor	6	3.3
+Pole Climber for a Telephone Company	5	4.3
+Police Lieutenant	4	6.4
+Police Officer	3	5.9
+Policeman	4	6.0
+Pollution Control Engineer	7	5.8
+Post Office Clerk	6	4.6
+Post Office Mail Sorter	8	4.0
+Postmaster	5	5.8
+Potato Chip Fryer	9	2.9
+Potato-Chip-Sacking-Machine Operator	9	3.0
+Poultry Raiser	12	4.0
+Power Crane Operator	5	4.9
+Power Plant Operator	8	5.2
+Preparer of Clothing Patterns	10	4.3
+Prescription Clerk	12	4.5
+Priest	1	6.3
+Printing Press Operator	6	4.0
+Prison Guard	10	4.2
+Private Detective	7	5.0
+Professional Athlete	8	6.2
+Professional Babysitter	5	4.2
+Professionally Trained Forester	4	4.6
+Professionally Trained Health Therapist	7	5.9
+Professionally Trained Librarian	10	5.4
+Professor of Biology in a College or University	2	6.9
+Professor of Business Administration in a College or University	12	6.9
+Professor of English in a College or University	1	6.3
+Professor of History in a College or University	9	6.5
+Professor of Physics in a College or University	11	7.2
+Professor of Psychology in a College or University	3	7.0
+Proprietor of a Shoe Repair Shop	1	3.9
+Prosthetic Aide	3	4.9
+Psychiatrist	12	6.6
+Psychologist	2	6.4
+Public Grade School Teacher	1,2,3,4,5,6,7,8,9,10,11,12	5.8
+Public Health Analyst	5	6.0
+Public Health Educator in a Clinic	9	5.9
+Public Opinion Pollster	1	3.9
+Public Relations Director	8	5.1
+Public Relations specialist	8	5.1
+Public Safety Director	7	5.3
+Public-Address Announcer at a Train Station	3	3.4
+Pump Operator	11	3.4
+Pump-House Engineer	9	4.9
+Purchasing Clerk	1	3.9
+Purchasing Manager for a Business	4	5.0
+Pushcart Vendor	11	2.8
+Quality Checker in a Manufacturing Plant	3	4.7
+Quality Control Engineer	1	6.0
+Radiation Control Engineer in a Power Plant	6	6.3
+Radiation Therapist	10	6.2
+Radio operator	12	4.5
+Radio Tester	10	3.8
+Rail Track Repairer	9	4.4
+Railroad Conductor	6	5.1
+Railroad Detective	9	4.8
+Railroad Signal Mechanic	5	4.9
+Railroad Signal-Tower Operator	4	4.4
+Railroad Switchman	5	4.8
+Railroad Ticket Agent	1	3.4
+Railway Equipment Operator	3	4.8
+Real Estate Agent	7	4.9
+Real Estate Appraiser	5	5.4
+Rebar (Reinforcing Iron Bar) Worker	4	3.9
+Receptionist	12	4.1
+Record Keeper	4	4.4
+Refrigerating Machine Operator	1	3.8
+Regional Manager for a Bus Company	5	5.1
+Registered Nurse	9	6.5
+Resource Management Director	12	5.6
+Restaurant Critic for a Newspaper	5	4.6
+Restaurant Hostess	3	3.7
+Restaurant Owner	11	5.2
+Rolling Mill Operator in a Metal Shop	8	4.0
+Roof Bolter In Mine	11	4.0
+Roofer	2	3.9
+Rubber Mold Maker	9	3.8
+Rubber-Stamp Maker	8	2.8
+RV (Recreational Vehicle) Mechanic	11	4.2
+Sailor in Navy	6	5.8
+Salad Maker in a Hotel Kitchen	1	2.7
+Sales Clerk in a Store	5	3.7
+Sales Engineer	8	5.1
+Salesperson in a Furniture Store	7	3.6
+Salesperson in a Hardware Store	8	3.3
+Salesperson in a Shoe Store	10	3.3
+Salesperson in a Store	9	3.9
+Salesperson in an Appliance Store	4	3.5
+Saloonkeeper	9	3.6
+Sample Collector in a Chemical Plant	2	4.6
+Sample Collector in a Pulp Mill	12	3.5
+Sandfill Operator in a Mine	1	3.6
+Satellite Communications Operator	6	5.5
+Sausage Mixer	5	3.4
+Saw Sharpener	11	3.1
+Scaffold Builder	10	3.8
+Scale Attendant	10	3.7
+School Counselor	10	5.8
+School Principal	4	6.5
+School Superintendent	5	6.2
+School-Crossing Guard	9	4.1
+Scrap Sorter in a Shoe Factory	7	3.0
+Secret Service Agent	5	6.7
+Secretary	1,2,3,4,5,6,7,8,9,10,11,12	4.6
+Security Guard in a Bank	8	3.7
+Seed Analyst	11	4.2
+Seismic Observer of Earthquakes	2	6.3
+Semiconductor Assembler	12	4.1
+Semi-Skilled Worker	9	4.0
+Septic Tank Cleaner	10	3.4
+Sergeant	2	5.9
+Service Station Manager	10	4.4
+Sewing Machine Assembler	7	3.4
+Sewing Machine Operator	11	3.6
+Sheet-Metal Duct Installer	3	3.8
+Sheet-Rock Installer	4	3.8
+Shelf Stocker in a Grocery Store	1	2.8
+Ship Fitter Apprentice	5	4.2
+Ship Steward	5	4.4
+Shipping Clerk	10	3.9
+Ship's Captain	10	6.1
+Shoemaker	12	3.7
+Shoeshiner	9	2.6
+Short-Order Cook	11	3.3
+Sightseeing Guide	4	3.5
+Sign Painter	1	3.3
+Skilled Craftsman in a Factory	11	4.9
+Skilled Craftsman in a Metalworking Shop	2	4.9
+Skip-Hoist Operator	7	3.6
+Skycap	2	3.7
+Slot Machines Operations Director	3	3.9
+Social Scientist	5	6.2
+Social Security Administrator	4	5.7
+Social Worker	11	5.3
+Sociologist	3	6.1
+Soda Jerk	4	2.3
+Solar Panel Installer	6	4.4
+Soldier	7	6.1
+Sound Mixer in a Television Station	1	4.5
+Special Education Teacher	12	6.0
+Speech Therapist	6	5.7
+Spotlight Operator	7	3.3
+Spray Painter in a Manufacturing Plant	12	3.7
+Stapling-Machine Operator in a Furniture Factory	7	3.3
+Statistical Clerk	12	4.2
+Statistician	5	5.4
+Steam Boiler Fireman	10	4.7
+Steam Cleaner for a Used Car Lot	9	3.0
+Steam Presser in a Garment Factory	10	3.6
+Steam-Shovel Operator	2	4.3
+Steel Rigger on a Construction Job	1	4.5
+Steel Temperer	10	4.3
+Stencil Cutter	6	3.3
+Stenographer	7	4.3
+Stock and Bond Salesman	12	5.6
+Stock Taker in a Department Store	11	3.4
+Stockroom Attendant	12	3.0
+Stockroom Manager	6	4.0
+Street Corner Drug Dealer	3	1.9
+Street sweeper	12	3.0
+Street-Sweeper Operator	2	3.3
+Student Admissions Clerk	5	4.4
+Subway Operator	2	4.0
+Superintendent of a Construction Job	2	5.2
+Supervisor in a Auto Repair Shop	7	4.5
+Supervisor in a Logging Operation	6	5.0
+Supervisor in a Machine Shop	5	5.1
+Supervisor of a Branch Telephone Exchange	10	4.3
+Supervisor of a Janitorial Service	10	4.0
+Supervisor of a Truck Delivery Service	9	4.7
+Supervisor of Skilled Craftsmen	6	5.2
+Surgeon	10	7.7
+Surveyor	7	4.6
+Swap Meet Vendor	12	2.8
+Table Clearer in a Restaurant	8	2.3
+Tailor	3	4.4
+Tank Crew Member	4	4.1
+Tax Collector	8	4.1
+Taxicab Driver	12	3.2
+Teacher's Aide in an Elementary School	11	4.9
+Technician	6	5.1
+Technician Drawing Blood	2	5.1
+Telegraph Operator	1	3.8
+Telephone Installer	9	4.3
+Telephone Operator	12	3.6
+Telephone Solicitor	1,2,3,4,5,6,7,8,9,10,11,12	2.5
+Telephone-Answering-Service Operator	11	3.1
+Temporary Clerk in an Office	2	2.9
+Tenant Farmer	10	3.9
+Termite Exterminator	2	3.9
+Theater Usher	8	2.6
+Theatrical Agent	2	4.6
+Timber Buyer for a Pulp Mill	4	4.1
+Time-Motion Analyst	2	4.9
+Tire Retreader	1	2.8
+Tire-Mold Engraver	2	3.5
+Toll Bridge Collector	12	3.3
+Tombstone Carver	7	3.9
+Tool and Die Maker	7	4.1
+Tool Programmer in a Manufacturing Plant	6	5.1
+Tool Sharpener	1	2.8
+Toolroom Helper in a Chain Saw Factory	4	3.1
+Toy Manufacturer	1	4.4
+Trailer Truck Driver	9	4.4
+Train Attendant	4	4.2
+Transit Authority Police	10	5.0
+Trash Hauler	10	3.6
+Travel Agent	1	4.1
+Traveling Salesman for a Wholesale Concern	4	3.5
+Tree Surgeon	3	4.0
+Truck Dispatcher	4	3.7
+Truck Driver's Helper	2	3.4
+Turpentine Distiller	2	3.4
+TV Anchor	6	5.8
+TV Announcer	1	5.2
+TV Director	7	5.6
+TV Repairman	2	4.0
+Typesetter	5	3.9
+Typist	5	3.8
+Union Organizer	9	4.6
+Unskilled Worker in a Factory	7	2.8
+Upholsterer	11	3.8
+Urban Planner	4	5.5
+Used Car Salesman	6	3.5
+Vending Machine Coin Collector	9	3.1
+Veneer Glue Spreader	3	3.1
+Veterinarian	8	6.4
+Veterinarian Assistant	1	4.5
+Video Game Repairer in Arcade	3	3.4
+Waiter in a Restaurant	5	3.6
+Waitress in a Restaurant	6	3.6
+Warehouse Hand	11	3.2
+Watch Assembler	7	3.8
+Watch-Crystal Grinder	12	3.6
+Water Well Driller	1	4.4
+Water Well Drilling Roughneck	12	4.1
+Water-Pollution Specialist	9	5.5
+Web Designer	8	5.4
+Weight Station Operator	9	3.9
+Welder	1,2,3,4,5,6,7,8,9,10,11,12	4.2
+Wildlife Officer	6	5.0
+Wildlife Technician	12	4.8
+Wind Turbine Mechanic	2	4.9
+Window Display Artist	2	4.0
+Window Glass Installer	7	3.8
+Windshield Installer	8	3.1
+Wire Pulling Machine Operator	12	4.0
+Wood Carver	8	3.9
+Wood Lathe Operator	7	4.1
+Wood Miller	6	4.0
+Wood Technologist	9	4.4
+Wood-Model Maker	5	4.1
+Word Processor	6	4.2
+Writer of Technical Manuals	9	5.4
+X-ray Technician	3	5.7
+Yarn Spinner in a Textile Mill	8	3.0
+Yeast Maker	10	3.8

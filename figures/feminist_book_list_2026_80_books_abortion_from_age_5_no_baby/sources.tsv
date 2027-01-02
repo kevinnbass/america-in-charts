@@ -1,0 +1,10 @@
+key	file	address	day_opened	sha256_of_the_saved_page	what_it_is
+list	sources/list_2026.tsv	https://www.ala.org/srrt/2026-rise-feminist-book-project-list	2027-01-02	a169df0426a83a6c085d93232f592b840727289f3483a8854259145087029bed	American Library Association, 2026 Rise: A Feminist Book Project List, January 2026
+list_blog	(same list)	https://risefeministbooks.wordpress.com/current-booklist/	2027-01-02	91e56be71eaf775e35081d08bfe05ff53676fbad7eeb6cbc6dd3d51e466d114e	The committee's own page with the same 80 entries, January 19, 2026
+past_lists	(no file)	https://risefeministbooks.wordpress.com/previous-book-lists/	2027-01-02	8f91a647906273510b657e819bd4c99b277acf2255c2041975b188e9f65b04f3	One list for each year, 2002 to 2025
+criteria	sources/quotations.tsv	https://risefeministbooks.wordpress.com/criteria/	2027-01-02	e92e386a441f195ca4e696d75539df73152e31db92fcb40c321b3d473a8ec2f2	Rise Book Criteria, updated March 4, 2026
+policies	sources/quotations.tsv	https://risefeministbooks.wordpress.com/rise-policies-and-procedures/	2027-01-02	23ac58756fc350d54ae78de36bd39be18db616c74fdd837387d95015062c753b	Rise Policies and Procedures, last revised February 2026
+blurb	sources/quotations.tsv	https://www.lovereading4kids.co.uk/book/9781623716202/isbn/Lets-Talk-About-Abortion-by-Carly-Kol.html	2027-01-02	8a2600b7a9ad339e82832ca05129578016e7dafc4d72024bdd0865903acbc622	LoveReading4Kids, a bookseller, with the blurb of the book
+list2022	sources/quotations.tsv	https://risefeministbooks.wordpress.com/2022-rise-a-feminist-book-project-list/	2027-01-02	dbb204e51f8f8b4b597662808631c96917360c17c983d531d81a4dd8e384f88a	The list for 2022
+announcement	(no file)	https://www.ala.org/news/2026/01/2026-rise-book-project-presents-top-ten-feminist-books-young-readers	2027-01-02	1e226dc171fc444efbfed583659c769a74d3c9f54eda290fc3a3ab916a8b39c7	American Library Association, announcement of the 2026 Top Ten, January 2026
+brown_girl	(no file)	https://www.hachettebookgroup.com/titles/lesle-honore/brown-girl-brown-girl/9780316314039/	2027-01-02	c13c75cddd63eebe0f30a73dacf2b24675c3d20095a66ef92245c1566ef39fcd	Hachette Book Group, page of the book, Age Range 4-8
