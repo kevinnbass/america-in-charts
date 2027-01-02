@@ -41,7 +41,7 @@ The return for 2023 carries a new name: GS Donor Advised Philanthropy Fund for W
 - The committee's letters print no sum from that account for the Justice and Education Fund or for CODEPINK. The letter of May 4, 2026 calls the Justice and Education Fund one of the "channels linked to Mr. Singham".
 
 ## What the groups did that concerns Cuba
-- **The People's Forum.** A group that had traveled with it was among nearly 300 visitors who met President Miguel Díaz-Canel in Havana on May 1, 2023. Its co-director Manolo De Los Santos spoke there. The State Department's report of July 20, 2026, read in a copy on a journalist's site, calls the Forum an organizer of that trip. On September 23, 2023 De Los Santos was the host of an evening in New York at which Díaz-Canel spoke. The evening was given by the Let Cuba Live Coalition.
+- **The People's Forum.** A group that had traveled with it was among nearly 300 visitors who met President Miguel Díaz-Canel in Havana on May 1, 2023. Its co-director Manolo De Los Santos spoke there and, as Cuba's state press reports it, promised to "organize a different political project in the United States". The State Department's report of July 20, 2026, read in a copy on a journalist's site, calls the Forum an organizer of that trip. On September 23, 2023 De Los Santos was the host of an evening in New York at which Díaz-Canel spoke. The evening was given by the Let Cuba Live Coalition.
 - **CODEPINK.** Its tax return for April 2022 to March 2023 lists a program called "END THE CUBA BLOCKADE". The fund's return for 2022 gives the purpose of its $150,000 as "ENVIRONMENT & ANIMAL PROTECTION", and CODEPINK lists a program on war and the climate, too, "WAR IS NOT GREEN". Neither return says which program the money went to.
 - **Justice and Education Fund.** In 2018 it paid $48,479 for a ten-day workshop abroad "WITH AN EVALUATION OF THE OUTCOMES OF THE CUBAN REVOLUTION". De Los Santos was on its board in each return from 2018 to 2023.
 - **Tricontinental.** Its executive director spoke at the evening of September 23, 2023.
@@ -51,7 +51,7 @@ The return for 2023 carries a new name: GS Donor Advised Philanthropy Fund for W
 
 ## What the other side says
 - **Goldman Sachs**, as a letter of the National Institute for Workers' Rights of May 29, 2024 quotes its spokesperson: "Goldman Sachs has never contributed to the People's Forum", and the gifts were "not GS money". The institute disagrees: it says that the fund has control over the money.
-- **The People's Forum:** its lawyers told the House committee that the questions attack rights under the First Amendment and likened them to a "witch-hunt". The committee's letters of May 4 and July 21, 2026 report both points.
+- **The People's Forum:** its lawyers told the House committee that the questions attack rights under the First Amendment and likened them to a "witch-hunt". The committee's letters of May 4 and July 21, 2026 report the first point, the letter of July 21 the word.
 
 ## What speaks against a big reading
 - The checks are general money. No return says that they were given for Cuba, and the groups work on many subjects.

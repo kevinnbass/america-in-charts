@@ -1,0 +1,29 @@
+key	case	date	who	exact_words	place
+nyt2000	Los Alamos	2000-09-26	The New York Times, From the Editors	we could have pushed harder to uncover weaknesses in the F.B.I. case against Dr. Lee.	the note
+nyt2000	Los Alamos	2000-09-26	The New York Times, From the Editors	we remain proud	the note
+nyt2004	Iraq	2004-05-26	The New York Times, From the Editors	it looks as if we, along with the administration, were taken in. And until now we have not reported that to our readers.	the note, on the defector's story of December 20, 2001
+nyt2004	Iraq	2004-05-26	The New York Times, From the Editors	a number of instances of coverage that was not as rigorous as it should have been	the note, on its coverage of Iraq
+nyt2020	Caliphate	2020-12-18	The New York Times, editors' note	The Times should have pressed harder to verify	the note
+nyt2020	Caliphate	2020-12-18	The New York Times, editors' note	were too credulous	the note
+nyt2023	Gaza hospital	2023-10-23	The New York Times, editors' note	relied too heavily on claims by Hamas	the note
+nyt2023	Gaza hospital	2023-10-23	The New York Times, editors' note	left readers with an incorrect impression about what was known and how credible the account was	the note
+court2005	Los Alamos	1999-03-06	Court of Appeals on the Times article	did not identify Lee by name, but referred to a Chinese-American computer scientist working in nuclear weapons at Los Alamos	the facts
+court2005	Los Alamos	1999-03-09	Court of Appeals on the second article	On March 9 the Times published another article by [its reporter] that named Lee	the facts
+court2005	Los Alamos	1999-12-10	Court of Appeals on the charges	Ultimately the government indicted Lee on 59 counts of mishandling of classified computer files.	the facts
+judge2000	Los Alamos	2000-09-13	Judge James Parker	which is in solitary confinement all but one hour of the week, when he is permitted to visited his family	page 49, read out from his order of December 30, 1999
+judge2000	Los Alamos	2000-09-13	Judge James Parker	I feel I was led astray last December by the Executive Branch of our government through its Department of Justice, by its Federal Bureau of Investigation and by its United States Attorney for the District of New Mexico	page 55
+judge2000	Los Alamos	2000-09-13	Judge James Parker	I sincerely apologize to you, Dr. Lee, for the unfair manner you were held in custody by the Executive Branch.	page 58
+judge2000	Los Alamos	2000-09-13	Judge James Parker	the 278 days of confinement for your offense is not unjust	page 54
+whitehouse2002	Iraq	2002-09-12	The White House	In 2001, an Iraqi defector, Adnan Ihsan Saeed al-Haideri, said he had visited twenty secret facilities for chemical, biological and nuclear weapons.	page 8
+whitehouse2002	Iraq	2002-09-12	The White House	"Secret Sites: Iraqi tells of Renovations at Sites for Chemical and Nuclear Arms," The New York Times, December 20, 2001	page 8, footnote 1
+senate2006	Iraq	2006-09-08	Senate Intelligence Committee	In December 2001, [blacked out] Source One met with INC representatives who facilitated his travel to Asia and his introduction to the international media.	page 40
+senate2006	Iraq	2006-09-08	Senate Intelligence Committee	subject appeared stunned upon hearing that he was standing on the spot that he reported as the location of the facility, insisted that he had never been to that spot, and wanted to check a map.	page 51
+senate2006	Iraq	2006-09-08	Senate Intelligence Committee	No evidence was found to support intelligence assessments that the site may have been involved in nuclear related work.	pages 50 and 51
+senate2006	Iraq	2006-09-08	Senate Intelligence Committee	The ISG also visited several other sites identified by Source One and was able to confirm Source One's information pertaining to those facilities.	page 51
+senate2006	Iraq	2006-09-08	Senate Intelligence Committee	Press stories alleging that Source One failed a CIA polygraph in December 2001 are inaccurate.	page 41, footnote 121
+parliament2018	Caliphate	2018-05-11	House of Commons of Canada	Why is it not doing something about this despicable animal walking around the country?	question period
+parliament2018	Caliphate	2018-05-11	House of Commons of Canada	In fact, last night in the podcast, this individual described how he executed individuals	question period
+press2021	Caliphate	2021-10-10	Arab News, on the agreed statement	never entered Syria nor participated in ISIS (Daesh) operations anywhere in the world.	the article
+npr2023	Gaza hospital	2023-10-24	NPR	The original headline atop the paper's website and sent out in push alerts to millions of subscribers read: "Israeli Strike Kills Hundreds in Hospital, Palestinians say."	the article
+npr2023	Gaza hospital	2023-10-24	NPR	Israel's stance has since been backed by U.S. and Canadian intelligence assessments.	the article
+npr2023	Gaza hospital	2023-10-24	NPR	although it's still not clear what actually happened	the article

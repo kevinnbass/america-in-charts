@@ -2056,6 +2056,22 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The New York Times wrote the same confession four times: 2000, 2004, 2020, 2023
+
+![Time line from 2000 to 2023 with four sentences out of the newspaper's notes and whom it had believed each time](figures/the_new_york_times_wrote_the_same_confession_four_times_2000_to_2023/CARD.png)
+
+In four notes of its own, dated September 26, 2000, May 26, 2004, December 18, 2020 and October 23, 2023, The New York Times wrote that it "could have pushed harder", had been "taken in", "should have pressed harder to verify" and had "relied too heavily" on a claim; the notes came 570, 888, 953 and 6 days after the stories. What speaks against a big reading: these are four chosen notes, no rate and no comparison with other newspapers, the newspaper published all four itself, and the sentence of 2004 is about one story only.
+
+Folder: [figures/the_new_york_times_wrote_the_same_confession_four_times_2000_to_2023/](figures/the_new_york_times_wrote_the_same_confession_four_times_2000_to_2023/) · [LIMITS](figures/the_new_york_times_wrote_the_same_confession_four_times_2000_to_2023/LIMITS.md)
+
+#### New York State condemned land for The New York Times's tower. Six owners sued and lost in 2002
+
+![Two marked passages from the court ruling of June 20, 2002](figures/new_york_state_condemned_land_for_the_new_york_times_tower_six_owners_lost_in_2002/CARD.png)
+
+New York State condemned a site on Eighth Avenue for The New York Times's tower; six owners sued and lost on June 20, 2002, and under the deal of 2001 the Times and its builder were to put up $85.56 million and could buy the land after 29 years for $10. What speaks against a big reading: the court found the block blighted, the State's plan for Times Square dates from 1980, owners are paid by law, and the lease belonged to the Times and its builder together.
+
+Folder: [figures/new_york_state_condemned_land_for_the_new_york_times_tower_six_owners_lost_in_2002/](figures/new_york_state_condemned_land_for_the_new_york_times_tower_six_owners_lost_in_2002/) · [LIMITS](figures/new_york_state_condemned_land_for_the_new_york_times_tower_six_owners_lost_in_2002/LIMITS.md)
+
 #### The Times reported the Soviets finished or nearly finished 91 times
 
 ![Twelve bars, what The New York Times reported of the Soviets from November 1917 to November 1919: power on the wane 30 times, a serious counter-revolutionary menace 20, collapse in progress 14, certain to collapse 5, tottering 5, then in red Lenin and Trotsky planning to flee 4, a fall that was imminent 3, in red already fled 3, Lenin in prison 3, Lenin planning to retire 2, desertions from the Red army 1, in red Lenin killed 1](figures/new_york_times_reported_the_soviets_finished_or_nearly_finished_91_times_1917_to_1919/CARD.png)

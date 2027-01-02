@@ -43,7 +43,7 @@ No Social Security check is being cut for this now. Collections stopped with Cov
 The law says $9,000 a year, which is $750 a month. The poverty line is the guideline of the Department of Health and Human Services for one person in the 48 states, divided by 12. Each year is in its own dollars.
 
 ## What it means in plain words
-- **The time limit went first.** Until 1991 the student loan law gave the government six years to collect; for offsets, the word for cutting a federal payment to somebody who owes, the limit was ten. Congress struck both for federal student loans on April 9, 1991.
+- **The time limit went first.** Until 1991 the student loan law gave the government six years to sue; for offsets, the word for cutting a federal payment to somebody who owes, the limit was ten. Congress struck both for federal student loans on April 9, 1991.
 - **Then the checks were opened.** Social Security was protected from such collection until the Debt Collection Improvement Act of April 26, 1996. The same subsection says that payments of federal student aid "shall not be subject to administrative offset". The law gives no reason for that.
 - **The Supreme Court agreed with the government** on December 7, 2005, in Lockhart v. United States. Its words on what Congress "may not have foreseen" are a quotation from an older ruling, Union Bank v. Wolas (1991).
 - **The cut has two limits.** It is at most 15% of the check, and it never takes the check below $750. From $850 a month the rule takes $100. From $1,250 it takes $187.50.
