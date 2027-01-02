@@ -1,0 +1,21 @@
+group	measure	2000-2001	2024-2025	points
+men_18_29	very important	41	42	+1
+men_30_49	very important	51	42	-9
+men_50_64	very important	51	48	-3
+men_65_plus	very important	68	50	-18
+women_18_29	very important	53	29	-24
+women_30_49	very important	62	47	-15
+women_50_64	very important	68	53	-15
+women_65_plus	very important	73	64	-9
+men_18_29	services at least monthly	45	40	-5
+men_30_49	services at least monthly	50	36	-14
+men_50_64	services at least monthly	53	42	-11
+men_65_plus	services at least monthly	60	44	-16
+women_18_29	services at least monthly	52	39	-13
+women_30_49	services at least monthly	59	41	-18
+women_50_64	services at least monthly	62	44	-18
+women_65_plus	services at least monthly	69	51	-18
+republican_men_18_29	services at least monthly	55	52	-3
+democratic_men_18_29	services at least monthly	40	26	-14
+republican_women_18_29	services at least monthly	63	58	-5
+democratic_women_18_29	services at least monthly	50	31	-19

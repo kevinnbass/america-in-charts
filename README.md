@@ -656,6 +656,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### Faith changed sides among young Americans: the women left, the men came back
+
+![Two lines, ages 18 to 29, religion is very important: young women 53% in 2000-2001 and 29% in 2024-2025, young men 41% and 42%](figures/faith_changed_sides_young_women_53_to_29_percent_young_men_41_to_42_percent_2000_2025/CARD.png)
+
+In Gallup's polls of 2000-2001 religion was "very important" to 53% of American women aged 18 to 29 and 41% of the men; in 2024-2025 it was 29% of the women and 42% of the men, and the young women's lead at monthly services (52% to 45%) was gone (39% to 40%). What speaks against a big reading: the last figures rest on 145 young women and 295 young men with margins of 10 and 7 points, the men's rise is one step from 28% in 2022-2023, and the Pew Research Center finds young men and women about even on this question.
+
+Folder: [figures/faith_changed_sides_young_women_53_to_29_percent_young_men_41_to_42_percent_2000_2025/](figures/faith_changed_sides_young_women_53_to_29_percent_young_men_41_to_42_percent_2000_2025/) · [LIMITS](figures/faith_changed_sides_young_women_53_to_29_percent_young_men_41_to_42_percent_2000_2025/LIMITS.md)
+
 #### Wives got two of every three American divorces in the 20 years after the Civil War
 
 ![Of every 100 divorces, granted to the wife and to the husband: 66 and 34 in 1867 to 1886, 67 and 33 in 1887 to 1906, 69 and 31 in 1924](figures/wives_got_two_of_three_divorces_216176_of_328716_from_1867_to_1886/CARD.png)
