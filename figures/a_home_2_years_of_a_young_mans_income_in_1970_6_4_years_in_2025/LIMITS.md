@@ -1,0 +1,14 @@
+# What these numbers can't carry
+- **No cause.** The tables hold values and incomes. They don't say why homes went up, why old men's income rose or why young people marry later. The sentences on Social Security, the payroll tax and building rules come from a law, two tax tables and a White House report, and they stand beside the numbers, not behind them.
+- **The kind of home changed.** Until 2000 the census table counts "owner-occupied single-family housing units on less than 10 acres without a business or medical office on the property". From 2005 on the yearly survey counts every home that its owner lives in, condos and mobile homes too. The census of 2000 has both: $119,600 for single-family homes and $111,800 for all. The wider count is the lower one, so the change makes the rise look smaller, not larger.
+- **Value, not price.** Owners say what they think their home would sell for. It isn't a sale price and not the price of a new house.
+- **Not the same house.** New houses are larger than they were. The median new house sold had 1,650 square feet in 1978, the first year of that table, and 2,194 in 2025.
+- **Not what a buyer pays each month.** Interest, property tax and insurance aren't in it.
+- **Income, not wages, and before tax.** It counts pay, pensions, Social Security, interest and more. Only people who had any income are in the median. In 1970 that was 7.9 of 12.9 million women aged 25 to 34, and nearly all men of that age.
+- **"His and hers" is two medians added up,** not the median income of couples. Table P-8 doesn't show couples.
+- **A group, not a person.** The men of 25 to 34 in 1970 are others than those of 2025. The same holds for men of 65 and older.
+- **Breaks in the income survey.** The questions changed for 2013 and the processing for 2017. Table P-8 has two rows for each of these years, and the newer method is used here. In dollars of 2025 the two rows differ by $320 to $680 for young men and $490 to $700 for old men.
+- **Prices.** Dollars of 2025 are the Census Bureau's own, by the C-CPI-U from 2000 on and the R-CPI-U-RS before, with older indexes further back. Another index would move the 1970 figures.
+- **The payroll tax has a ceiling for Social Security.** In 1970 pay above $7,800 wasn't taxed. The rate was lower for a while in 2011 and 2012.
+- **Milestones.** "Working" means being in the labor force, and "had a child" means living with one. The office gives "less than a quarter" for 2024 in words.
+- **Years.** The value is set in the year of the census or survey, and the income is that of the same calendar year. 2020 is missing in the yearly survey.

@@ -970,6 +970,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### A home: two years of a young man's income in 1970, six in 2025
+
+![What the typical home was worth, in years of the middle income of men aged 25 to 34, 1950 to 2025: 2.1 in 1970, 6.4 in 2025](figures/a_home_2_years_of_a_young_mans_income_in_1970_6_4_years_in_2025/CARD.png)
+
+The median house in America was worth 2.1 years of the median income of men aged 25 to 34 in 1970, and the median home was worth 6.4 years of it in 2025, while that income stayed level after inflation and the median income of men of 65 and older rose from $21,310 to $44,720 in dollars of 2025. What speaks against a big reading: 1970 is the lowest of all the counts and most of the rise was there by 2007, homes are larger now, mortgage interest isn't in it, the later count takes in condos and mobile homes, and the tables name no cause.
+
+Folder: [figures/a_home_2_years_of_a_young_mans_income_in_1970_6_4_years_in_2025/](figures/a_home_2_years_of_a_young_mans_income_in_1970_6_4_years_in_2025/) · [LIMITS](figures/a_home_2_years_of_a_young_mans_income_in_1970_6_4_years_in_2025/LIMITS.md)
+
 #### Husbands with some college: $71,068. Never-married men with a bachelor's: $60,915. 2024
 
 ![Median earnings in 2024 of American men aged 45 to 54 by schooling, husbands and never married](figures/husband_with_some_college_71068_never_married_man_with_a_bachelors_60915_in_2024/CARD.png)
@@ -1819,6 +1827,14 @@ By the Census count it was 19.0% in 1964, 11.1% in 1973 and 10.2% in 2025, the l
 Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/) · [LIMITS](figures/poverty_fell_for_nine_years_then_got_stuck_for_52/LIMITS.md)
 
 ### Schools
+
+#### Sweden ended a tie-break that put women behind in 95 percent of the cases, and two years later set new targets for women professors
+
+![Sweden in 2010 and 2012: the tie-break that put women behind in 95 percent of the cases ends, and 36 universities and colleges get targets for women professors](figures/sweden_95_percent_put_behind_were_women_rule_ended_2010_targets_for_women_professors_48_percent_2021_2023/CARD.png)
+
+Swedish universities could break ties between equal applicants for the sex in short supply, which put a woman behind in 95 percent of 5,375 cases counted in 2009; the government ended that in August 2010, and in March 2012 the same prime minister's government set new targets for women among new professors at 36 universities and colleges, with an average of 48 percent by 2021-2023. What speaks against a big reading: the count comes from the law center that represented the women, courts had found one school's use of the tie-break illegal, and a target for a university isn't a tie-break between two persons.
+
+Folder: [figures/sweden_95_percent_put_behind_were_women_rule_ended_2010_targets_for_women_professors_48_percent_2021_2023/](figures/sweden_95_percent_put_behind_were_women_rule_ended_2010_targets_for_women_professors_48_percent_2021_2023/) · [LIMITS](figures/sweden_95_percent_put_behind_were_women_rule_ended_2010_targets_for_women_professors_48_percent_2021_2023/LIMITS.md)
 
 #### Poor white British boys in England: 13 in 100 in college by 19
 

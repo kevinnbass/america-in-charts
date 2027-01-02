@@ -1,0 +1,14 @@
+# What these papers can't carry
+- **No motive.** The papers don't say that the tie-break ended because those put behind were women. The minister did use that fact as an argument, and the government wrote of "unwanted effects". The headline is an opinion on the two decisions side by side.
+- **The courts.** On March 30, 2009 a district court and on December 21, 2009 the Svea Court of Appeal found the draw at the veterinary school to be illegal discrimination. They judged how the school used the tie-break, not every possible use. The Equality Ombudsman and the national student union advised against ending it altogether.
+- **The count of 2009.** 5,375 are cases in the admissions of spring and fall 2009. Ergo writes "cases", Kifinfo writes "persons". The law center also represented the women who sued. Ergo and Kifinfo print 35 universities and colleges, the Swedish Bar Association's page on the same report prints 36.
+- **Put behind, not shut out.** The cases are applicants whose chance was worse because of their sex. Not each of them would have got a place without the tie-break.
+- **Where it counted.** In most programs the tie-break normally decided only the last place. It decided more places where many applicants had the highest possible marks.
+- **A small group at the veterinary school.** The eight places were those for applicants with marks from a folk high school, a school for adults. The whole school had 85 places in 2006 and 100 in 2007. In 2008 women were 91 percent of the eligible first-choice applicants and 85 percent of those admitted.
+- **Not always men.** In 5 percent of the cases a man was put behind. An earlier trial plan of 1981 found women in short supply in most technical programs and men in most nursing and teaching programs.
+- **The Discrimination Act stayed.** It still allowed some measures for equality in admissions. What ended was the rule in the Higher Education Ordinance.
+- **Targets aren't quotas.** The targets name a share of women among newly hired professors. In 2021-2023 only 3 of 33 reached theirs; in 1997-1999 it was 10 of 16. In the last three periods a few art colleges had a range of 40 to 60 percent, as 18 universities and colleges had in 2005-2008.
+- **The averages.** They cover universities with one fixed number, weighted by hires. The plain average is 18.1 in 1997-1999 and 48.4 in 2021-2023. The universities with targets aren't the same in all periods.
+- **Hired shares are recomputed.** The authority used one method for all periods (adjunct professors included), so its shares can differ from older reports.
+- **Dates.** Kifinfo gives June 2, 2010 for parliament. Parliament's own page says that it decided on the committee's report on June 3, 2010. It took note of the government's paper without a count of votes.
+- **The quotation of the minister** is taken from Realtid, which quotes his article in Dagens Nyheter.

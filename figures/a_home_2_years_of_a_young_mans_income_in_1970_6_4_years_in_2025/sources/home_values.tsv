@@ -1,0 +1,29 @@
+year	median_value_dollars	margin_90_percent	homes	file
+1940	2938		single-family homes	values-unadj.txt
+1950	7354		single-family homes	values-unadj.txt
+1960	11900		single-family homes	values-unadj.txt
+1970	17000		single-family homes	values-unadj.txt
+1980	47200		single-family homes	values-unadj.txt
+1990	79100		single-family homes	values-unadj.txt
+2000	119600		single-family homes	values-unadj.txt
+2000	111800		all owner homes	h085.json
+2005	167500	322	all owner homes	acs2005_us0000131.zip
+2006	185200	489	all owner homes	acs2006_seq130.zip
+2007	194300	429	all owner homes	acs2007_seq135.zip
+2008	197600	453	all owner homes	acs2008_seq139.zip
+2009	185200	329	all owner homes	acs2009_seq150.zip
+2010	179900	292	all owner homes	dc_2010.json
+2011	173600	252	all owner homes	dc_2011.json
+2012	171900	257	all owner homes	dc_2012.json
+2013	173900	224	all owner homes	dc_2013.json
+2014	181200	337	all owner homes	dc_2014.json
+2015	194500	290	all owner homes	dc_2015.json
+2016	205000	467	all owner homes	dc_2016.json
+2017	217600	437	all owner homes	dc_2017.json
+2018	229700	366	all owner homes	dc_2018.json
+2019	240500	451	all owner homes	dc_2019.json
+2021	281400	452	all owner homes	sf_2021.dat
+2022	320900	622	all owner homes	sf_2022.dat
+2023	340200	571	all owner homes	sf_2023.dat
+2024	360600	618	all owner homes	acs2024_b25077.dat
+2025	371100	646	all owner homes	acs2025_b25077.dat

@@ -1,0 +1,15 @@
+key	value	source_key	place
+cases_2009	5375	ergo	paragraph on the count of the law center
+percent_women_among_cases	95	ergo	the same paragraph
+universities_in_the_count	35	ergo	the paragraph before
+universities_whose_rules_allowed_the_tie_break	29	kifinfo	section "Male applicants benefit the most"
+women_in_the_lawsuit	44	court	first lines
+places_2006	3	court	Bakgrund
+places_2007	5	court	Bakgrund
+damages_kronor_each	35000	court	end of the district court's judgment, upheld
+men_percent_of_applicants_vet_school_2006_2007	15	court	Bakgrund, "cirka 15 procent"
+men_chance_in_each_draw_percent	85	court	Bakgrund
+women_percent_of_eligible_first_choice_applicants_vet_school_2008	91	government_2010	p. 6
+women_percent_of_admitted_vet_school_2008	85	government_2010	p. 6
+men_percent_of_full_time_students_2023_24	39	uka_2025	chapter 2, section on full-time students
+lund_target_percent_women_2025_2028	48	lund_letter	p. 2, "Rekryteringsmål för professorer"
