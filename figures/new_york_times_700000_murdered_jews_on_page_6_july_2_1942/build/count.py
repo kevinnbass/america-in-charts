@@ -26,7 +26,7 @@ def check(files):
         print('OK ' if got == want else 'BAD', what, got, '' if got == want else f'wanted {want}'); got == want or bad.append(what)
     for n, f in T.items():
         with open(f'{ROOT}/tables/{n}.tsv', encoding='utf-8') as h: ok('table ' + n, h.read() == f(), True)
-    ok('quotations', len(QUO), 22); ok('sources', len(SRC), 22); ok('green cards', cuba(), 1570798)
+    ok('quotations', len(QUO), 22); ok('sources', len(SRC), 23); ok('green cards', cuba(), 1570798)
     ok('the numbers', [n for _, n, _ in NUMBERS], ['700000', '1186', '6', '6000000', '681692', '15', '20', None, '1700000', '21'])
     for n, w in ((9, '700,000 Jews appeared on page 6'), (7, '681,692'), (10, 'six front-page'), (13, '15 to 20 percent'), (18, '1.7 million'), (20, 'War Department')): ok(f'quotation {n} has {w}', w in words(n), True)
     for k, p in files:

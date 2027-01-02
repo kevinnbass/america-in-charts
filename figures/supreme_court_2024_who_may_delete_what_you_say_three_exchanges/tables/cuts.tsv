@@ -1,0 +1,6 @@
+film	part	film_from_second	case	recording_from	recording_to	transcript_from	transcript_to	words_left_out_at_the_end
+1	1	0.00	moody	1:02:30.15	1:03:11.10	69:25	70:17	
+1	2	43.93	moody	1:05:51.20	1:08:14.58	73:21	76:17	But, obviously, I
+1	3	190.30	moody	1:57:02.95	1:57:45.78	130:14	131:9	
+2	1	0.00	murthy	0:14:45.10	0:18:47.90	21:18	26:12	
+3	1	0.00	moody	1:57:02.95	1:59:21.30	130:14	133:10	

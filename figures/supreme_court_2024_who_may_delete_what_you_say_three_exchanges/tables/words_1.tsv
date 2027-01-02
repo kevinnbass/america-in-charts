@@ -1,0 +1,95 @@
+from_second	to_second	place_in_the_recording	speaker	page_line	caption
+0.00	2.92	1:02:30.15	Justice Alito	69:25	does the Florida law cover Gmail?
+3.43	5.69	1:02:33.58	Mr. Clement	70:2	The Florida law I think by
+5.69	7.75	1:02:35.84	Mr. Clement	70:2	its terms could cover Gmail.
+7.75	8.99	1:02:37.90	Justice Alito	70:4	All right.
+8.99	12.50	1:02:39.14	Justice Alito	70:4	So does Gmail have a First Amendment right
+12.50	15.82	1:02:42.65	Justice Alito	70:4	to delete, let’s say, Tucker Carlson’s
+15.82	19.08	1:02:45.97	Justice Alito	70:4	or Rachel Maddow’s Gmail accounts if they don’t
+19.08	23.14	1:02:49.23	Justice Alito	70:4	agree with her – his or her viewpoints?
+23.17	24.90	1:02:53.32	Mr. Clement	70:9	They might be able to do that, Your Honor.
+24.90	27.33	1:02:55.05	Mr. Clement	70:9	I mean, that’s obviously not something that has
+27.33	29.20	1:02:57.48	Mr. Clement	70:9	been the square focus of this litigation,
+29.20	30.66	1:02:59.35	Mr. Clement	70:9	but lower courts have looked –
+30.66	32.54	1:03:00.81	Justice Alito	70:14	Well, if they don’t, then how are we going
+32.54	36.75	1:03:02.69	Justice Alito	70:14	to judge whether this law satisfies
+36.75	40.93	1:03:06.90	Justice Alito	70:14	the requirements of either Salerno or overbreadth?
+44.10	47.03	1:05:51.37	Chief Justice Roberts	73:21	is there any aspect of the service that –
+47.03	50.09	1:05:54.30	Chief Justice Roberts	73:21	provided on the social platforms
+50.09	52.59	1:05:57.36	Chief Justice Roberts	73:21	that is not protected under the First Amendment
+52.59	55.89	1:05:59.86	Chief Justice Roberts	73:21	or that is plainly valid under the First Amendment?
+55.89	58.35	1:06:03.16	Mr. Clement	74:1	I think it’s all protected by the First Amendment.
+58.35	59.45	1:06:05.62	Mr. Clement	74:1	I mean, obviously –
+59.45	61.55	1:06:06.72	Chief Justice Roberts	74:4	Direct mess – direct messages?
+61.55	63.86	1:06:08.82	Mr. Clement	74:6	I think direct messages are protected
+63.86	64.95	1:06:11.13	Mr. Clement	74:6	under the First Amendment.
+64.95	66.70	1:06:12.22	Mr. Clement	74:6	I think that the courts that have looked
+66.70	68.79	1:06:13.97	Mr. Clement	74:6	at things like whether Gmail is a common
+68.79	70.94	1:06:16.06	Mr. Clement	74:6	carrier have actually held that – and there’s
+70.94	73.17	1:06:18.21	Mr. Clement	74:6	a case involving the RNC that has a specific
+73.17	75.97	1:06:20.44	Mr. Clement	74:6	holding that Gmail is not a common carrier.
+75.97	77.41	1:06:23.24	Mr. Clement	74:6	I think much of the logic of that would
+77.41	79.25	1:06:24.68	Mr. Clement	74:6	apply to direct messaging.
+79.25	82.04	1:06:26.52	Mr. Clement	74:6	Obviously, if this were a statute that tried
+82.04	85.07	1:06:29.31	Mr. Clement	74:6	to address my clients only to the extent
+85.07	87.88	1:06:32.34	Mr. Clement	74:6	that they operated a job board, this would be a lot
+87.88	90.59	1:06:35.15	Mr. Clement	74:6	closer to FAIR and I might have a harder case.
+90.59	92.73	1:06:37.86	Justice Gorsuch	74:20	So, Mr. Clement, the government says
+92.73	96.75	1:06:40.00	Justice Gorsuch	74:20	your brief sometimes errs in suggesting
+96.75	103.11	1:06:44.02	Justice Gorsuch	74:20	that conduit-type activity is always expressive.
+103.11	107.83	1:06:50.38	Justice Gorsuch	74:20	And direct messages, Gmail, I take it your view then
+107.83	111.52	1:06:55.10	Justice Gorsuch	74:20	is that providers can discriminate on the basis –
+111.52	115.75	1:06:58.79	Justice Gorsuch	74:20	political views, religious beliefs, maybe even race?
+115.75	116.83	1:07:03.02	Mr. Clement	75:2	So, Justice Gorsuch,
+116.83	119.01	1:07:04.10	Mr. Clement	75:2	I think you have to distinguish between two things.
+119.01	121.69	1:07:06.28	Mr. Clement	75:2	One is sort of a status-based discrimination,
+121.69	124.89	1:07:08.96	Mr. Clement	75:2	and the other is status as speaker.
+124.89	127.49	1:07:12.16	Mr. Clement	75:2	And so I don’t think that our clients could
+127.49	130.12	1:07:14.76	Mr. Clement	75:2	discriminate and say you can’t be on our service,
+130.12	131.08	1:07:17.39	Mr. Clement	75:2	you can’t even get access
+131.08	132.84	1:07:18.35	Mr. Clement	75:2	to our service on the basis of race.
+132.84	133.34	1:07:20.11	Justice Gorsuch	75:10	No, there’s –
+133.34	136.42	1:07:20.61	Justice Gorsuch	75:10	but in how they use it and their speech.
+136.42	136.92	1:07:23.69	Mr. Clement	75:13	So –
+136.92	138.08	1:07:24.19	Justice Gorsuch	75:14	I’m talking about the content of their speech.
+138.08	138.81	1:07:25.35	Mr. Clement	75:16	Yeah. I think, when it comes –
+138.81	141.00	1:07:26.08	Justice Gorsuch	75:18	That it has something to do with religion
+141.00	146.62	1:07:28.27	Justice Gorsuch	75:18	or politics or race, you can editorialize and use
+146.62	150.28	1:07:33.89	Justice Gorsuch	75:18	that editorial power to suppress that speech, right?
+150.28	152.22	1:07:37.55	Mr. Clement	75:22	So I think that gets to a very hard question.
+152.22	153.62	1:07:39.49	Mr. Clement	75:22	I think it would be speech,
+153.62	154.36	1:07:40.89	Mr. Clement	75:22	but like I think it’s the –
+154.36	157.79	1:07:41.63	Justice Gorsuch	75:25	So the answer is yes, we can delete emails,
+157.79	160.41	1:07:45.06	Justice Gorsuch	75:25	we can delete direct messages that we don’t
+160.41	163.80	1:07:47.68	Justice Gorsuch	75:25	agree with based on politics, religion, or race?
+163.80	166.32	1:07:51.07	Mr. Clement	76:4	Probably not in application, but I do think, look,
+166.32	168.73	1:07:53.59	Mr. Clement	76:4	a bookstore, if it wants to have a display this
+168.73	171.57	1:07:56.00	Mr. Clement	76:4	month to celebrate black history, can they limit
+171.57	174.48	1:07:58.84	Mr. Clement	76:4	that display just to African American authors?
+174.48	176.15	1:08:01.75	Mr. Clement	76:4	I think the answer is probably yes.
+176.15	178.37	1:08:03.42	Justice Gorsuch	76:10	And so it is here too, right?
+178.37	180.22	1:08:05.64	Mr. Clement	76:12	I think the answer is that there’s at least
+180.22	181.84	1:08:07.49	Mr. Clement	76:12	First Amendment activity going on there,
+181.84	183.31	1:08:09.11	Mr. Clement	76:12	and that – and then you would apply the equal
+183.31	185.22	1:08:10.58	Mr. Clement	76:12	protection clause to it, and then you would
+185.22	187.30	1:08:12.49	Mr. Clement	76:12	decide whether or not that’s permissible or not.
+190.30	193.26	1:57:02.95	Justice Alito	130:14	Could I just ask you to comment on a few
+193.26	195.21	1:57:05.91	Justice Alito	130:14	things I understood Mr. Clement to say.
+195.21	199.94	1:57:07.86	Justice Alito	130:14	So I understood him to say that an email –
+199.94	202.01	1:57:12.59	Justice Alito	130:14	that the email function could be denied
+202.01	203.90	1:57:14.66	Justice Alito	130:14	on the basis of – access to that could
+203.90	206.01	1:57:16.55	Justice Alito	130:14	be denied on the basis of viewpoint.
+206.01	207.80	1:57:18.66	Justice Alito	130:14	Direct messaging could be denied
+207.80	209.02	1:57:20.45	Justice Alito	130:14	on the basis of viewpoint.
+209.02	210.56	1:57:21.67	Justice Alito	130:14	Do you agree with that?
+210.56	211.65	1:57:23.21	General Prelogar	130:23	No, we disagree with that.
+211.65	213.83	1:57:24.30	General Prelogar	130:23	We think that both direct messaging
+213.83	216.34	1:57:26.48	General Prelogar	130:23	and email service seems a little more like
+216.34	218.35	1:57:28.99	General Prelogar	130:23	the pure transmission of communications,
+218.35	220.53	1:57:31.00	General Prelogar	130:23	so we would likely put those in the box
+220.53	222.66	1:57:33.18	General Prelogar	130:23	of the phone company, the telegraph company,
+222.66	224.42	1:57:35.31	General Prelogar	130:23	Internet service providers, and so forth.
+224.42	226.66	1:57:37.07	General Prelogar	130:23	We don’t think that that’s an inherently expressive
+226.66	228.94	1:57:39.31	General Prelogar	130:23	product in the same way as the main website
+228.94	231.05	1:57:41.59	General Prelogar	130:23	that has the news feed and that’s curating
+231.05	234.33	1:57:43.70	General Prelogar	130:23	the stories and deciding how to prioritize them.

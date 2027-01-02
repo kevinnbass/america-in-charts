@@ -30,7 +30,7 @@ In five cases the Times told its readers, in its own voice or in the voice of it
 ## What the Times put right, and where it told the truth
 
 - **The murder of the Jews.** It printed 1,186 stories. It hid nothing; the fault is the place. Frankel's article of 2001 stands in the Times itself.
-- **Hitler.** The article of 1922 also says: "The keynote of his propaganda in speaking and writing is violent anti-Semitism". On January 31, 1933, an editorial warned of "a perilous political adventure", as a student paper by David Rabie at the University of California, Santa Barbara, quotes it.
+- **Hitler.** The article of 1922 also says: "The keynote of his propaganda in speaking and writing is violent anti-Semitism". On January 31, 1933, an article warned of "a perilous political adventure", as [a student paper by David Rabie](https://marcuse.faculty.history.ucsb.edu/classes/133p/papers/096RabieUSMediaHitler1933JanFeb.htm) at the University of California, Santa Barbara, quotes it.
 - **Hiroshima.** The Times had reported radiation sickness a week before, on September 5, 1945. The story of September 12 was by another reporter, who had taken a job with the War Department in the spring of 1945, writing press releases on the bomb. The Times told its readers of that job on August 7, 1945.
 - **Cuba.** The Times's other reporter in Havana described "a Communist pattern" on April 23, 1959, and the Times printed it.
 - **Cambodia.** The reporter stayed when the city fell, against his paper's orders, and won a Pulitzer Prize for his reporting. He later wrote in the Times that he had been wrong.
@@ -52,4 +52,4 @@ More in `LIMITS.md`.
 
 ## Sources
 
-`sources.tsv` has all 22 with address and day.
+`sources.tsv` has all 23 with address and day.

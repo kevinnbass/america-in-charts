@@ -2829,6 +2829,14 @@ Folder: [figures/federal_office_declined_82_misconduct_cases_and_made_2_findings
 
 ### Who wants to change your mind
 
+#### Delete your Gmail over your views? Platforms' lawyer wouldn't rule it out
+
+![Page 70 of the Court's transcript: Alito's question on Gmail, and Clement's answer "They -- they might be able to do that, Your Honor" marked in yellow](figures/supreme_court_2024_who_may_delete_what_you_say_three_exchanges/CARD.png)
+
+In the Supreme Court on February 26, 2024, Justice Alito asked if Gmail has a First Amendment right to delete an account over its owner's viewpoints, and the lawyer for two trade groups whose members include Facebook and YouTube answered "They -- they might be able to do that, Your Honor"; the page has every spoken line of three short films from the Court's own recordings of that case and of Murthy v. Missouri (March 18, 2024), with its place in the recording and the transcript. What speaks against a big reading: the lawyer said that Gmail wasn't the focus of the case and later "Probably not in application", he didn't speak for Google, the Court left Gmail open on July 1, 2024, and in Murthy it did "not reach the merits"; that case ended in March 2026 in a settlement without an admission.
+
+Folder: [figures/supreme_court_2024_who_may_delete_what_you_say_three_exchanges/](figures/supreme_court_2024_who_may_delete_what_you_say_three_exchanges/) · [LIMITS](figures/supreme_court_2024_who_may_delete_what_you_say_three_exchanges/LIMITS.md)
+
 #### What Democrats said about communism in 1954
 
 ![Four Democrats of 1954 as the Congressional Record printed them: Mansfield, Kennedy, Humphrey and O'Neill](figures/what_democrats_said_about_communists_in_1954/CARD.png)
