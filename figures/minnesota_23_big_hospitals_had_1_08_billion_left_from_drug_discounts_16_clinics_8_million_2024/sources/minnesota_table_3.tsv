@@ -1,0 +1,7 @@
+group_in_the_report	in_plain_words	count	acquisition_costs	operational_costs	reimbursements	estimated_missing_reimbursements	net_revenue_printed
+General Acute Care Hospital (DSH)	Big general hospitals	23	1146283931	126256917	2321198531	33722213	1082379896
+Critical Access Hospital (CAH)	Small, mostly rural hospitals	70	128857966	22053951	272474863	13874864	135437811
+Other Hospital	Children's, rural referral and sole community hospitals	9	151053325	7562181	234487194	16430106	92301794
+Disease-Specific Federal Grantee	Clinics and centers for single diseases	63	94968939	4947795	121924660	0	22007925
+Safety Net Federal Grantee	Clinics for the poor	16	9392014	3931942	21467494	0	8143538
+Total	Total	181	1530556175	164752786	2971552742	64027183	1340270964

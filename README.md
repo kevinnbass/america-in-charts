@@ -6,6 +6,14 @@ The questions Americans always argue about, one chart each, from the public reco
 
 ### Home and family
 
+#### A city ordered a man to stop before about 12 guests could pray at his house
+
+![The passage on page 12 of the city's brief: a planning commissioner did not know why anyone would need a special use permit to invite 10 friends to pray with them, or how this would be different than his having friends over regularly for parties. Below it: about 12 people invited to pray, more than 3 hours of hearing about it](figures/a_city_ordered_a_man_to_stop_before_12_guests_could_pray_at_his_house_2021/CARD.png)
+
+In January 2021 a man in University Heights, near Cleveland, invited about 12 people to pray at his house; two days later the city's letter told him to "immediately cease and desist", he paid $400 to ask for a permit, and on February 18, 2022, 393 days after its letter, the city offered him a paper saying that regular private prayer with invited guests needs no permit. What speaks against a big reading: it is one case, his invitation spoke of a "shul" and asked people to spread the word, so the city took it for a new synagogue, and two courts held that he had sued too early.
+
+Folder: [figures/a_city_ordered_a_man_to_stop_before_12_guests_could_pray_at_his_house_2021/](figures/a_city_ordered_a_man_to_stop_before_12_guests_could_pray_at_his_house_2021/) · [LIMITS](figures/a_city_ordered_a_man_to_stop_before_12_guests_could_pray_at_his_house_2021/LIMITS.md)
+
 #### A $5,000 birth center in Georgia needed a hospital's signature. The three hospitals nearby didn't sign
 
 ![Four bars from zero: her birth center $5,000, hospital A $7,371, hospital B $15,024, hospital C $22,552. Below them a sentence of her complaint, marked in yellow: getting permission from their direct competitors: hospitals](figures/georgia_birth_center_5000_dollars_needed_a_hospitals_signature_hospitals_7371_to_22552/CARD.png)
@@ -1153,6 +1161,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### 23 big Minnesota hospitals had $1.08 billion left from discounted drugs in 2024. The 16 clinics for the poor had $8.1 million
+
+![Three bars for 23 big hospitals: $1.15 billion paid for the drugs, $126 million paid to run the program, $1.08 billion left after that; below, the words "no legal obligation to pass these discounts on to patients"](figures/minnesota_23_big_hospitals_had_1_08_billion_left_from_drug_discounts_16_clinics_8_million_2024/CARD.png)
+
+In Minnesota in 2024, 23 big hospitals had $1.08 billion left from drugs sold to them at a federal discount for places that treat the poor, after drug and running costs, and the 16 clinics for the poor had $8.1 million; in North Carolina, from 2020 to 2022, one cancer treatment with an average price of $12,090 cost a hospital with the discount an estimated $7,895. What speaks against a big reading: Minnesota's numbers are self-reported and not audited and don't say what the money was used for, and the gap to the clinics is above all one in size, since the hospitals bought 122 times as much in drugs.
+
+Folder: [figures/minnesota_23_big_hospitals_had_1_08_billion_left_from_drug_discounts_16_clinics_8_million_2024/](figures/minnesota_23_big_hospitals_had_1_08_billion_left_from_drug_discounts_16_clinics_8_million_2024/) · [LIMITS](figures/minnesota_23_big_hospitals_had_1_08_billion_left_from_drug_discounts_16_clinics_8_million_2024/LIMITS.md)
 
 #### Congress ended surprise medical bills and set no ceiling for the arbiters: $126 normal, $15,150 awarded, 2025
 

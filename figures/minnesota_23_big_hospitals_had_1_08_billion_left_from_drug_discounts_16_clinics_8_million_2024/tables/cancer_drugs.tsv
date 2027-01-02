@@ -1,0 +1,13 @@
+drug	hospitals	claims	paid_by_plan_and_patient	cost_to_the_hospital	difference	average_sales_price
+Bevacizumab	with the discount	296	7742	2607	5135	3992
+Daratumumab	with the discount	748	14979	5418	9561	8297
+Pembrolizumab	with the discount	1545	21512	7895	13617	12090
+Nivolumab	with the discount	894	16736	5992	10744	9176
+Pertuzumab	with the discount	1590	11317	3990	7327	6110
+Trastuzumab	with the discount	1039	9531	2710	6820	4151
+Bevacizumab	without the discount	229	4003	2318	1685	2318
+Daratumumab	without the discount	152	19810	8325	11485	8325
+Pembrolizumab	without the discount	528	24299	12563	11736	12563
+Nivolumab	without the discount	230	26006	11225	14781	11225
+Pertuzumab	without the discount	628	14761	6047	8714	6047
+Trastuzumab	without the discount	479	9219	2521	6698	2521

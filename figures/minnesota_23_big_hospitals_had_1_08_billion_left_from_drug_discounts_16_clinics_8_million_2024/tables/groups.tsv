@@ -1,0 +1,7 @@
+group	group_in_the_report	count	paid_for_the_drugs	running_the_program	payments_received	estimated_missing_payments	left	percent_of_the_state
+Big general hospitals	General Acute Care Hospital (DSH)	23	1146283931	126256917	2321198531	33722213	1082379896	80.8
+Small, mostly rural hospitals	Critical Access Hospital (CAH)	70	128857966	22053951	272474863	13874864	135437811	10.1
+Children's, rural referral and sole community hospitals	Other Hospital	9	151053325	7562181	234487194	16430106	92301794	6.9
+Clinics and centers for single diseases	Disease-Specific Federal Grantee	63	94968939	4947795	121924660	0	22007925	1.6
+Clinics for the poor	Safety Net Federal Grantee	16	9392014	3931942	21467494	0	8143538	0.6
+Total	Total	181	1530556175	164752786	2971552742	64027183	1340270964	100.0

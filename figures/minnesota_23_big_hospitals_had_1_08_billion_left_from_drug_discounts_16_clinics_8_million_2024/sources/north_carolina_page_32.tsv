@@ -1,0 +1,13 @@
+drug	hospital_has_the_discount	allowed_amount_paid	average_sales_price	estimated_cost_with_discount	claims
+Bevacizumab	yes	7741.99	3991.60	2606.52	296
+Daratumumab	yes	14978.95	8297.04	5417.97	748
+Pembrolizumab	yes	21512.18	12090.32	7894.98	1545
+Nivolumab	yes	16735.87	9176.33	5992.15	894
+Pertuzumab	yes	11316.94	6109.52	3989.52	1590
+Trastuzumab	yes	9530.92	4150.82	2710.49	1039
+Bevacizumab	no	4002.84	2318.25		229
+Daratumumab	no	19809.99	8324.79		152
+Pembrolizumab	no	24298.93	12563.20		528
+Nivolumab	no	26005.68	11224.85		230
+Pertuzumab	no	14761.20	6047.10		628
+Trastuzumab	no	9218.52	2520.80		479

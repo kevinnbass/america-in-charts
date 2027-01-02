@@ -1,0 +1,21 @@
+# Limits
+
+- **Two states, two things.** North Carolina's numbers are claims of one health plan for cancer drugs, 2020 to 2022. Minnesota's are all drugs bought under the discount in 2024. They aren't added or compared.
+- **"Left" is the report's net 340B revenue:** payments received, plus the hospitals' own estimate of missing payments, less the price of the drugs and the cost of running the program. It isn't the hospital's profit as a whole. The report's drawing of it assumes that without the discount nothing would be left on these drugs, and says that this is likely not the case.
+- **"Big hospitals" is the group "General Acute Care Hospitals (DSH)".** The report calls them "large hospitals" and says that the group includes many of the state's largest. Some are small: half of the 23 had about $17 million or less.
+- **"Clinics for the poor" is the group "Safety Net Federal Grantees":** federally funded community health centers, centers that meet the same rules without the federal money, and a tribal or urban Indian health center. There are 19 in the state, and 16 had enough data. One of them can have several sites. The 63 clinics and centers for single diseases, such as HIV, also serve many poor patients. They are a group of their own in the report.
+- **Not audited.** The department worked with those who reported on errors in over half of the submissions. It couldn't verify the numbers.
+- **2023 isn't compared with 2024.** The first report had $630 million for all, but most left out drugs given in the clinic.
+- **The list has 26 names, the report says 25.** Appendix Table 6.1 is introduced as 25 names. It prints 26, and only all 26 together make the printed sum of $1,152,403,307 (ours is one dollar higher, by rounding). Card and table show all 26.
+- **The list is without the estimated missing payments,** the table of groups is with them. So the hospitals of the list can't be added up to the $1.08 billion. Seventeen of the 26 belong to the group of 23. The others are children's hospitals, sole community hospitals, small rural hospitals and one center for blood disorders. For the 16 clinics both ways give the same number, since they reported no missing payments.
+- **Names on the card are shortened.** The full names stand beside them in `tables/hospitals.tsv`.
+- **$7,895 is an estimate** by the researchers: average sales price of $12,090 less 34.7 percent. The press release of the same day prints $7,985. The report's own pages 7, 17 and 32 and its difference of $13,617 give $7,895. The executive summary on page 2 repeats the slip.
+- **In the table on page 32 the column "Profit Spread" repeats the $21,512 for this drug.** The text on page 17 has $13,617, which is also what the two numbers give.
+- **$21,512 is the amount allowed by the plan,** which is what the plan and the patient paid together. The report uses "billed", "charged" and "paid" for it. The table doesn't say how much of it the patient paid. The patients are state employees, teachers among them, and their dependents.
+- **$13,617 is not the discount.** It is the difference between the payment and the estimated cost of the drug. The discount on this drug is about $4,195 by the same estimate. Storing and preparing the drug costs money, too, and that isn't taken off.
+- **The report's averages over all cancer drugs aren't used here,** because it measures the two kinds of hospitals against two different prices.
+- **The North Carolina report** was written by the State Health Plan, which pays these bills and wants lower ones. The claims were analyzed by an economist at Brown University.
+- **"No law makes them pass it on" is about the discount.** Hospitals can have other duties to poor patients, and Minnesota's hospital association names free medicine for uninsured patients among the uses of the money.
+- **A federal trial that was scheduled to begin on January 1, 2027, lets the makers of certain drugs pay the discount back later instead of giving it at once.** It is about how the hospital gets the discount. All numbers here are older.
+- **The verdicts in the titles are a judgment.**
+- **Quotations** are word for word; curly quotation marks are printed straight and long dashes as two hyphens. The yellow on the card is added.

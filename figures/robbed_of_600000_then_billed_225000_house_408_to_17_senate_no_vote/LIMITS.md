@@ -5,6 +5,8 @@
 - **The ruling is quoted from a tax newsletter** that prints long passages of it, not from the court's own file.
 - **"Nearly $2 million"** is the whole loss over about two years. The tax bill is for 2017 alone, and only part of that year's withdrawals went to the daughter. The two numbers should not be divided by each other.
 - **The couple paid first and learned of the fraud later**, in 2019. Their case was about a refund.
+- **The couple appealed** (Eleventh Circuit, No. 23-12423); the court heard the case on November 20, 2024.
+- **The quotations were compared with the text of the ruling.**
 - **"A law of 2017 ended that, with few exceptions"**: the exceptions are losses in a business, in a deal made for profit, in a declared disaster, and up to the amount of certain gains. Before 2018 the deduction also had limits: only the part above ten percent of income counted. The bill keeps that limit.
 - **The Taxpayer Advocate's page** is of May 2025 and speaks of the years 2018 to 2025. That the limit still stood in 2026 is from the Joint Committee on Taxation's paper of June 2026.
 - **The cost**, $6.5 billion over ten years, is for the bill as introduced. The House passed an amended text that reaches back to 2021.
