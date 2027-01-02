@@ -1,0 +1,14 @@
+key	source	date	address	day_opened	sha256_of_the_saved_file
+report	Gemini Research for the Connecticut Department of Mental Health and Addiction Services, Impacts of Legalized Gambling in Connecticut, 205 pages	2024-01-31	https://portal.ct.gov/-/media/DMHAS/Publications/2023-CT-FINAL-REPORT-Jan312024.pdf	2027-01-02	086e34da49d50e4f5e3c9f61f4c5d2e0ebb97d39fd57c9c0e0f60f96fe9b277a
+monthly	Connecticut Department of Consumer Protection, online casino gaming by month (sources/online_casino_monthly.csv)	months to 2026-11	https://data.ct.gov/resource/imqd-at3c.csv?$limit=5000	2027-01-02	6f019bbf10011ea1c849f2a402753607a7a4fd79725bc7489d4ac6debec6c430
+monthly_notes	The notes to the same file, note 5 on the rate	2026-12	https://data.ct.gov/api/views/imqd-at3c.json	2027-01-02	c7ad66e04a8a03b455c6448833abb944bf34c1bbbff64c753ec5f6f6244d7b2a
+act_2021	Public Act 21-23, section 17	2021	https://cga.ct.gov/2021/ACT/PA/pdf/2021PA-00023-R00HB-06451-PA.pdf	2027-01-02	24f551b30c3fe0836d45d99de205e8ca1693d86371079356d4d1fb1715b7f8dc
+statute	General Statutes of Connecticut, chapter 229b, 2026 supplement, section 12-863	2026	https://www.cga.ct.gov/2026/sup/chap_229b.htm	2027-01-02	8d0175f68a773425cd9ebbcb3fdf94594cf32018cddf2e23a12d8bae9dafd683
+regulation	Department of Consumer Protection, regulation 2021-024	2021	https://cga.ct.gov/2021/rrdata/pr/2021REG2021-024-SUB.PDF	2027-01-02	128ec9d7f2978fce7eb85f85493c982fa290ffbc23ce6bb9f9a29917c5207f88
+committee	General Law Committee, Joint Favorable Report, HB-5229	2026-03-18	https://cga.ct.gov/2026/JFR/H/PDF/2026HB-05229-R00GL-JFR.PDF	2027-01-02	48da4a697d85d3793318837c2115bb2aad23d2826b02f38acb568ecab174855c
+bill	The bill as reported by the committee, File No. 236	2026-03-30	https://cga.ct.gov/2026/FC/PDF/2026HB-05229-R000236-FC.PDF	2027-01-02	fcc6a89f2b09e1576e30770df24e72e617b051df397ce2e987df9c09219b02e1
+analysis_1	Office of Legislative Research, analysis of the bill	2026-03-30	https://www.cga.ct.gov/2026/ba/pdf/2026HB-05229-R000236-BA.pdf	2027-01-02	f3fd1fd5127e952f59f13df57de4708b6e94a2311c0b81fd44eb6fcb8341ef7e
+analysis_2	Office of Legislative Research, analysis of the bill as amended	2026-05-04	https://www.cga.ct.gov/2026/ba/pdf/2026HB-05229-R01-BA.pdf	2027-01-02	ad0c6a5af2d433d74d7134d502e3c03fdb41df84d3c91285b35a4d0af3e95c43
+act_2026	Public Act 26-53	2026-05-19	https://cga.ct.gov/2026/ACT/PA/PDF/2026PA-00053-R00HB-05229-PA.PDF	2027-01-02	39aebdd135f5c0abecc8d842be59d28936dec6cbeaaf0e3b0874969fa6c6b76c
+history	History of the bill	2026-05-19	https://cga.ct.gov/2026/cbs/H/pdf/HB-5229.pdf	2027-01-02	350b82f3306f5fa4d542eef39faa35a4c861643da377d95a2269fb63edafbb69
+newspaper	The Lakeville Journal, Connecticut's growing online gambling habit	2025-02-05	https://lakevillejournal.com/connecticuts-growing-online-gambling-habit	2027-01-02	2c65f4fab14c08d557a866b2630b1c1294ba65e18fc73a9016cee81ae76a8144

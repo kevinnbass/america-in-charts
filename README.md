@@ -672,6 +672,14 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### In Connecticut, 7 in 100 adults pay 71 cents of every gambling dollar (survey of 2023)
+
+![Two bars: 6.7 percent of the adults, 70.6 percent of the gambling money; below, the researchers' words on that share: "much too high"](figures/7_in_100_connecticut_adults_71_cents_of_every_gambling_dollar_2023/CARD.png)
+
+In a 2023 survey for the State of Connecticut, the 6.7 percent of adults who have a gambling problem or are at risk of one accounted for 70.6 percent of the gambling money, by what people said they spend; the state's hired researchers called that share "much too high" in January 2024, and the state's take from online casinos went from $71.9 million in the year to June 2024 to $116.2 million in the year to June 2026. What speaks against a big reading: it is a survey and not the companies' books, the reported spending adds up to far more than all legal gambling won, heavy play alone can put a person in the "at risk" group, and the state's money comes from all players, in other years than the survey.
+
+Folder: [figures/7_in_100_connecticut_adults_71_cents_of_every_gambling_dollar_2023/](figures/7_in_100_connecticut_adults_71_cents_of_every_gambling_dollar_2023/) · [LIMITS](figures/7_in_100_connecticut_adults_71_cents_of_every_gambling_dollar_2023/LIMITS.md)
+
 #### Faith changed sides among young Americans: the women left, the men came back
 
 ![Two lines, ages 18 to 29, religion is very important: young women 53% in 2000-2001 and 29% in 2024-2025, young men 41% and 42%](figures/faith_changed_sides_young_women_53_to_29_percent_young_men_41_to_42_percent_2000_2025/CARD.png)
@@ -1161,6 +1169,14 @@ When American parents live apart, 81% of the children lived with their mother in
 Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/) · [LIMITS](figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/LIMITS.md)
 
 ### Work and money
+
+#### In Nebraska a bar may not be called Barber Shop. The law allows three months in jail
+
+![A red barber chair in a small brick room, beside it: 3 months in jail, at most, for using the name without a barber's license. Below, the sentence of the law, with the words barber or barber shop marked](figures/nebraska_a_bar_may_not_be_called_barber_shop_law_allows_3_months_in_jail/CARD.png)
+
+In Nebraska nobody may use the title "barber or barber shop" without a barber's license, with at most three months in jail or a $500 fine or both; in February 2025 the state registered the name The Barber Shop Blackstone for a "bar that serves alcohol only", and two months later its barber board wrote that the name must go. What speaks against a big reading: it is one bar, three months is the most that the law allows and not what anybody was given, the state says that the name misleads people, and a first ruling in April 2026 agreed while the appeal runs.
+
+Folder: [figures/nebraska_a_bar_may_not_be_called_barber_shop_law_allows_3_months_in_jail/](figures/nebraska_a_bar_may_not_be_called_barber_shop_law_allows_3_months_in_jail/) · [LIMITS](figures/nebraska_a_bar_may_not_be_called_barber_shop_law_allows_3_months_in_jail/LIMITS.md)
 
 #### Crash with good credit: $3,517. Never crash, with poor credit: $3,942. Car insurance in 2026
 

@@ -1,0 +1,30 @@
+key	value	unit	printed_page	what
+problem_adults	1.8	percent of adults	12 and 118	Problem gamblers, weighted main survey
+atrisk_adults	4.9	percent of adults	12 and 118	At-risk gamblers, weighted main survey
+both_adults	6.7	percent of adults	20	The two groups together, as the report prints it
+problem_money	21.5	percent of self-reported spending	118, Table 39	All legalized gambling, from problem gamblers
+atrisk_money	49.1	percent of self-reported spending	118	All gambling, from at-risk gamblers
+both_money	70.6	percent of self-reported spending	20	The two groups together, as the report prints it
+lottery	12.4	percent of self-reported spending	118, Table 39	All lottery products, from problem gamblers
+online_casinos	21.4	percent of self-reported spending	118, Table 39	Online casinos, from problem gamblers
+land_casinos	36.6	percent of self-reported spending	118, Table 39	Land-based casinos, from problem gamblers
+sports	51.0	percent of self-reported spending	118, Table 39	Sports betting, from problem gamblers
+men_share	57.7	percent of 415 people	73, Table 15	Men among problem gamblers, both surveys together, unweighted
+age_18_34	51.0	percent of 415 people	73, Table 15	Ages 18 to 34, same people
+age_35_49	29.7	percent of 415 people	73, Table 15	Ages 35 to 49
+age_50_64	13.3	percent of 415 people	73, Table 15	Ages 50 to 64
+age_65	6.0	percent of 415 people	73, Table 15	Ages 65 and older
+rate_18_34	2.3	percent of the age group	73, Table 15	Problem gamblers, weighted main survey
+rate_35_49	2.2	percent of the age group	73, Table 15	the same
+rate_50_64	2.5	percent of the age group	73, Table 15	the same
+rate_65	0.3	percent of the age group	73, Table 15	the same
+adults_18_34	25.7	percent of adults	118, Table 38	Share of Connecticut adults, weighted
+adults_35_49	23.8	percent of adults	118, Table 38	the same
+adults_50_64	23.8	percent of adults	118, Table 38	the same
+adults_65	26.8	percent of adults	118, Table 38	the same
+n_recreational	1789387	adults	69, Table 13	Recreational gamblers, estimate for the state
+n_atrisk	138960	adults	69, Table 13	At-risk gamblers
+n_problem	51859	adults	69, Table 13	Problem (22,536) and pathological (29,323) gamblers
+spend_recreational	1314	dollars a year	74, Table 16	Average reported spending
+spend_atrisk	28724	dollars a year	74, Table 16	Average reported spending, standard deviation 152,380
+spend_problem	33184	dollars a year	74, Table 16	Average reported spending, standard deviation 124,216
