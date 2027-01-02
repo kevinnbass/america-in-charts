@@ -1,0 +1,15 @@
+# Limits
+- **Children for each woman** is the total fertility rate: the children a woman would have if she lived through the birth rates of that one year. The text and the cards say "on average".
+- **Early years differ by source.** For 1968 the World Bank has 4.51. A Population Council report of 1971 has 4.2. For 1983 the World Bank has 2.06 and the Korea Institute for Health and Social Affairs 2.08. Both are below 2.1.
+- **2025** is the final figure of South Korea's data ministry as printed by the Korea Times. The World Bank's series ends with 2024.
+- **Lowest of any country** in 2023. Macao, a territory of China, was lower, at 0.59.
+- **Who decided.** Korea's military government, on November 13, 1961. Korean doctors and officials had proposed it in the 1950s, and a plan of 1959 failed under the government before. Americans had looked at births in East Asia as early as 1948.
+- **Who paid.** The budget table of the World Bank's report of 1979 is in won of each year, without inflation, and so is the sum of 21%. Later years weigh more in it. The Council's own share isn't printed there.
+- **The Council's grant** of 1970 is printed as "more than $300,000". About $2.4 million in 2024 dollars counts $300,000 by consumer prices in the United States.
+- **The Council and Korea's loops.** Its president wrote that it "helped governments in South Korea" and other countries to establish local manufacturing. The 737,000 are insertions, not women still using a loop. Many gave it up within a year.
+- **The payments** of $45, $110 and $330 stand in a table of 1988 for the most recent year known to its authors, for men and women, only for people with low incomes. Counted from 1987 prices, $330 is $911 in 2024 dollars. Counted from 1988 it is $875. The report doesn't print the year in which they began or how many people took them.
+- **The reservists.** The 80,000 of 1984 and the excuse from training from 1982 are from one Korean newspaper in 2025.
+- **How the early fall divides.** By a study of 1970: later marriage 38.6%, abortion 29.4%, contraception 31.9%. By a survey of 1985: abortion 32.2%, contraception 50.3%. The World Bank's report of 1979 gives later marriage 38% and fewer births within marriage 61% for 1960 to 1976.
+- **The study of 1980** is used by its abstract. It is about rural Korea and the births of 1975.
+- **The grant of 2027** is for births from January 1, 2027, paid from July 1 in four quarterly parts. It takes the place of older benefits. A second child brings 12 million won and a third 15 million. Some regions pay more.
+- **Dollars today** are the newspapers' own conversions: 1 million won as $770 in December 2023, 10 million won as $7,500 in December 2026. Prices in South Korea aren't those in the United States, so the $330 and the $7,500 aren't a measure of what the money buys there.

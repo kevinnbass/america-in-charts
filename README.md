@@ -3033,6 +3033,14 @@ Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republic
 
 ### America and the world
 
+#### South Korea's births: six children for each woman in 1960, 0.72 in 2023, and $330 for the poor to stop at one
+
+![Line chart of children for each woman in South Korea, 5.99 in 1960, below 2.1 from 1983, 0.80 in 2025, with the years 1961, 1967, 1983 and 1996 marked](figures/south_korea_births_6_children_a_woman_in_1960_to_0_72_in_2023_sterilization_paid_330_dollars/CARD.png)
+
+South Korea went from 5.99 children for each woman in 1960 to 0.72 in 2023 and 0.80 in 2025, after a state program from 1961 to 1996 that the Population Council of New York helped with advice, money and training, and that in the 1980s paid people with low incomes $330 (about $900 in 2024 dollars) to be sterilized after one child. What speaks against a big reading: Korea's own government decided it, foreign donors paid 21% of the money from 1961 to 1978, a study of 1980 found that other causes lowered births in rural Korea more than the program did, and births fell in many countries.
+
+Folder: [figures/south_korea_births_6_children_a_woman_in_1960_to_0_72_in_2023_sterilization_paid_330_dollars/](figures/south_korea_births_6_children_a_woman_in_1960_to_0_72_in_2023_sterilization_paid_330_dollars/) · [LIMITS](figures/south_korea_births_6_children_a_woman_in_1960_to_0_72_in_2023_sterilization_paid_330_dollars/LIMITS.md)
+
 #### The People's Forum got 81 cents of each gift dollar through a Goldman Sachs fund, 2017 to 2022
 
 ![Gifts to The People's Forum by year, 2017 to 2022, with the part from the Goldman Sachs Philanthropy Fund](figures/the_peoples_forum_got_81_cents_of_each_gift_dollar_through_a_goldman_sachs_fund_2017_to_2022/CARD.png)

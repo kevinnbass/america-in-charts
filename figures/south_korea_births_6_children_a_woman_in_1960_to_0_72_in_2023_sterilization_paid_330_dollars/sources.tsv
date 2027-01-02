@@ -1,0 +1,22 @@
+saved_as	address	opened	sha256	what
+wb_tfr.json	https://api.worldbank.org/v2/country/KOR/indicator/SP.DYN.TFRT.IN?format=json&per_page=100	2027-01-02	f6bc123498b51737d751454d05c0185e03ce75d5f7e5ae62ce48c14e4a8acae2	children for each woman in South Korea, 1960 to 2024
+wb_tfr_all.json	https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000&date=1960:2025	2027-01-02	d964464d96947370a9bbee6e304b5a19b04e5de32c4ad84e42f40d3fc921f2c5	the same for every country
+wb_cpi.json	https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL?format=json&per_page=100	2027-01-02	3393b0ff27f3dd7cf6311f21684949fbc12a4f08a70af901add9c9bc41d1fb18	consumer prices in the United States
+wb_revol.pdf	https://documents1.worldbank.org/curated/en/259541468177850467/pdf/405350Familiy0101OFFICIAL0USE0ONLY1.pdf	2027-01-02	a69546d3005d466f3d4ce64904e4b866b24e32585cd4287f970d0494a8155e33	The Global Family Planning Revolution, 2007, chapter 11
+wb_kor_loan.pdf	https://documents1.worldbank.org/curated/en/736941468276334558/pdf/multi-page.pdf	2027-01-02	2be18605724c2e97cb4027ab8bb6a2fbaa7c85dff41588b258b3f228fc273e4c	World Bank report 2664-KO, November 16, 1979; budget in Annex 1
+wb_incent.pdf	https://documents1.worldbank.org/curated/en/874961468739324098/pdf/multi0page.pdf	2027-01-02	0684bebea6abfa86f75d37e305045693a518276252fd4de4fd2cc727972c4d5a	Costs, Payments, and Incentives in Family Planning Programs, September 1988
+eric.pdf	https://files.eric.ed.gov/fulltext/ED052044.pdf	2027-01-02	ed4cf3b0cb5272df166df67b22a23c1c29820205c601508c2170233428f92425	Situation Report: Republic of Korea, March 1971
+fa1967.html	https://www.foreignaffairs.com/articles/1967-10-01/population-crisis-reasons-hope	2027-01-02	2339f35de6162adc6dc0d548597c18a7c4d99d10d3bb4e58a8fe26c9acb4fa33	The Population Crisis: Reasons for Hope, October 1967
+ra.html	https://resource.rockarch.org/?p=26064	2027-01-02	bdbe65d12dfdccd070a92ac2a9f8966c8d64d0fec23ef0854e8a496c8de1ade8	the Ford Foundation and the Population Council
+notestein_enc.html	https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/notestein-frank-w	2027-01-02	ed17b60eea53fcabeacb31615789d966c4d65f9a8162e1a8c00481f609029a52	life of Frank Notestein
+kihasa2005.pdf	https://repository.kihasa.re.kr/bitstream/201002/20041/1/%ED%98%91%EB%8F%99%EC%97%B0%EA%B5%AC%202005-14-09.pdf	2027-01-02	c6c4e6b69cd0664422a518352d8a1c5eb92b7bd174ed5c2c9c2a6bd8e0301e45	Low Fertility in Korea, 2005
+kihasa2000.pdf	https://repository.kihasa.re.kr/bitstream/201002/296/1/00-01.pdf	2027-01-02	b554bae632c5b5cb727f91c7e009a8f1baa648f7deeb6a9595fc3e09a926b8fd	Low Fertility and Policy Responses in Korea, 2000; post of Nam-Hoon Cho
+cho.pdf	https://iussp.org/sites/default/files/event_call_for_papers/Extended_paper_Nam-Hoon_CHO.pdf	2027-01-02	93edbf2ecce0d95325fb7cd68e4e6cb6c96319da6b830ee04b19211b158b4919	Achievements and Challenges of the Population Policy in Korea
+synapse.html	https://synapse.koreamed.org/articles/1516080169	2027-01-02	d565b982610cd93a2cabcb6daf60e6b80ecd302f8af4539199c185fe507d6587	births in Korea over 100 years, slogans by year, 2022
+epmc_foreit.json	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:7394872&resultType=core&format=json	2027-01-02	cfef2e3dce4da96e6ce7e7f8409d02cddf30198677c8a3103478a1850e597763	abstract of the 1980 study
+eric91184.pdf	https://files.eric.ed.gov/fulltext/ED091184.pdf	2027-01-02	56b5c20d95289461fa9422b6f8a1f03b4f3c637488534b739faa62080736e5c7	report that quotes the Population Council in 1971
+segye.html	https://www.segye.com/newsView/20250205503903	2027-01-02	71736958a851d914fe97beb1fdf5629624309a9e303d3ad2b07749a7c414f96b	vasectomies of reservists
+kh_reversal.html	https://koreaherald.com/view.php?ud=20231220000834	2027-01-02	61375b1ccf5070f77cb6ac4e7b282f164ad3a2adc1a48f7560be1fa66cdb7bc7	cities that pay to undo a sterilization
+kt2025.html	https://www.koreatimes.co.kr/southkorea/society/20260826/koreas-births-rise-67-to-254300-in-2025	2027-01-02	6d2378874cbe0966fd02a30d83185853e1520cff1cc53aee219aeee3956e2ca0	births of 2025
+kt2027.html	https://www.koreatimes.co.kr/southkorea/society/20261231/new-policies-for-2027	2027-01-02	2bc3e304dd0fc562573ad2c90d4373772ce0a8fa4c5c072cdd24ded76fea81a4	the grant of 2027
+ajp_oct.html	https://www.ajupress.com/view/20261223133712316	2027-01-02	2dbe4c7e5c2b9927f89c71c0538c2c37fe3230921de3adf3abc64fbe669dc092	births of October 2026
