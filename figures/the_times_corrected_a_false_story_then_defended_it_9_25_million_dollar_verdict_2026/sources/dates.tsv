@@ -1,0 +1,8 @@
+date	what_happened	source_key	page
+2023-01-15	The shooting in Tuscaloosa	order2026	1
+2023-03-15	The Times publishes the story	order2025	2
+2023-03-17	The Times says that it stands by the story	order2025	3
+2023-05-30	He sues	order2025	4
+2023-06-02	He gives the Times an interview; the paper then acknowledges the error and corrects the article	order2025	3 and 4
+2026-05-28	The judge denies the Times a ruling without a trial	order2026	19
+2026-08-20	The jury finds defamation and awards $9.25 million	ap	

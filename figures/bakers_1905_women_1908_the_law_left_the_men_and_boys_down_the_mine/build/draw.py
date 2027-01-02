@@ -42,7 +42,7 @@ def card1():
         y = c.said(y, '"... ' + w(key) + '."' if key == 'muller' else '"' + w(key) + ' ..."', marks, 128) + 75
     c.foot(y, ["Bakers in New York; women in Oregon's factories and laundries. In 1917 the Court upheld", "a ten-hour law for men in Oregon's mills and factories. Sources: Lochner v. New York,", "1905, paragraph 15; Muller v. Oregon, 1908, paragraph 17."], 'CARD.png')
 def card2():
-    c = Card(); f = facts(); y = c.title(75, ['1842: Women and girls came', f'out. Boys went in at ten.'])
+    c = Card(); f = facts(); y = c.title(75, ['1842: The law took women and', f'girls out. Boys went in at ten.'])
     c.t(L, y, "Who could work underground in Britain's mines under the law of 1842", 84, INK2); y += 150
     for who, out in (('Women of every age', 1), ('Girls of every age', 1), (f'Boys under {f["got"]}', 1), (f'Boys of {f["got"]} and older', 0), ('Men', 0)):
         if not out: c.d.rectangle([L, y, R, y + 212], fill=MARK)

@@ -1,0 +1,15 @@
+# Limits
+
+- **One orchestra, one day, one law.** The page doesn't say how Congress or anybody else treats men and women in general.
+- **The four counts of 2022 are the newspaper's:** 45 women, 44 men, 30 violinists, 27 of them women. They aren't counted again here from a roster. The article isn't reprinted here; the counts and five words are taken from it.
+- **The paper did count the violins.** In the article with these counts The New York Times writes that some sections "remain noticeably divided by gender", and it names the 27 of 30 violinists itself. Nobody should read this page as if the newspaper had kept quiet about them.
+- **The title of the card and the first two lines of the post are a judgment.** "Too few men is just music" means that no law of the kind is shown here for violins; it isn't a finding that nobody ever raised it.
+- **Another count:** Slippedisc gave 44 women and 43 men on the same day, with 16 vacancies. With so many empty chairs the majority could turn.
+- **"Generally at zero" isn't "always zero".** A harpist, Stephanie Goldner, played in the orchestra from 1922 to 1932, and the bassist Orin O'Brien joined in 1966 (Interlude, December 22, 2024). The study gives shares from programs, not the number of women in a single year such as 1970.
+- **The screen.** The letter is about the violin auditions of 2017. It doesn't say how each of the 27 was hired, and the last part of the finals was held without the screen. Applicants could send a recording for the first round. The copy of the letter stands on a violinist's site, not on the orchestra's.
+- **What the screen did for women** is less certain than often told. The authors write that "some of our estimates have large standard errors and there is one persistent effect in the opposite direction", and that the weight of the evidence still speaks for the screen. They didn't name which orchestra used a screen in which round.
+- **The orchestra was in court over its auditions.** By the study an African-American cellist sued in 1968 because there was no screen. It was found not guilty of discriminating in hiring permanent musicians, and guilty in hiring substitutes.
+- **2 in 30 is rounded.** 6.6 percent of 30 is 1.98. Congress gives no year and no source for the 6.6 percent. The Census Bureau's survey, which counts driver/sales workers along with truck drivers, had 7.8 percent in 2022 (2.4 in 30) and 8.9 percent in 2025 (2.7 in 30).
+- **Two different things are compared:** a section of one orchestra and a trade of millions. Trucking has no audition behind a screen, and the law has the board look for barriers, any safety risks for women among them. The comparison is about how a small share is read, not about why it is small.
+- **The board advised.** It couldn't hire anybody. Its work is complete (Land Line, January 24, 2025).
+- **Quotations are short** and keep the words of their source. Curly quotation marks are printed straight, and words that the print divides at the end of a line are joined.

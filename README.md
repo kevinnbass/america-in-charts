@@ -1114,6 +1114,14 @@ Folder: [figures/when_parents_live_apart_4_of_5_children_live_with_their_mother/
 
 ### Work and money
 
+#### Two women among 30 truck drivers was a case for Congress
+
+![30 trucks, 2 for women and 28 for men, with the words of Congress that women are underrepresented in the truck-driving workforce, above 30 violins, 27 for women and 3 for men](figures/congress_on_2_women_in_30_truck_drivers_and_the_philharmonic_with_27_women_in_30_violinists/CARD.png)
+
+In the infrastructure law of 2021 Congress called women "underrepresented" among truck drivers, at 6.6 percent, about 2 in 30, and ordered an advisory board; in 2022 the New York Philharmonic had 30 violinists, and 27 of them were women. What speaks against a big reading: a section of one orchestra and a trade of millions are two different things, women had been shut out of this orchestra for decades, and The New York Times, which made the count, itself called some of its sections "noticeably divided by gender".
+
+Folder: [figures/congress_on_2_women_in_30_truck_drivers_and_the_philharmonic_with_27_women_in_30_violinists/](figures/congress_on_2_women_in_30_truck_drivers_and_the_philharmonic_with_27_women_in_30_violinists/) · [LIMITS](figures/congress_on_2_women_in_30_truck_drivers_and_the_philharmonic_with_27_women_in_30_violinists/LIMITS.md)
+
 #### Data centers, question by question: 17 billion gallons of water, $10 a month on the power bill
 
 ![Nine questions about data centers, each with the one number that answers it: 17 billion gallons, a third, $10 a month, 4.7%, about 50, 1 in 10, 1 to 1,000, 60 to 85%, 1 year](figures/data_centers_17_billion_gallons_of_water_10_dollars_a_month_on_the_power_bill/CARD.png)
@@ -2728,6 +2736,30 @@ Rifles 4,725, hands, fists and feet 10,322, handguns 91,724. A Supreme Court jus
 Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/) · [LIMITS](figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/LIMITS.md)
 
 ### The press
+
+#### Four finalists at The New York Times, and no white man among them, the government's complaint says
+
+![Four marks for four finalists and a large zero for the white men among them; point 79 of the complaint, marked in yellow; the two sentences of the Times of 2021](figures/none_of_four_finalists_was_a_white_man_new_york_times_complaint_2026/CARD.png)
+
+The U.S. government is suing The New York Times over a white man who was passed over for a promotion in early 2025; none of the four finalists was a white man, its complaint of May 5, 2026 says, and in 2021 the Times had written that 48 percent of its new hires of the year before were people of color and that "this progress has been incomplete". What speaks against a big reading: it is a charge that the Times denies and no court has ruled on, it is one shortlist, one of the four was a white woman, and 68 percent of the Times's leadership was white in 2024.
+
+Folder: [figures/none_of_four_finalists_was_a_white_man_new_york_times_complaint_2026/](figures/none_of_four_finalists_was_a_white_man_new_york_times_complaint_2026/) · [LIMITS](figures/none_of_four_finalists_was_a_white_man_new_york_times_complaint_2026/LIMITS.md)
+
+#### Young men turned to religion. A New York Times headline said no.
+
+![Share of men and women aged 18 to 29 at religious services at least once a month: young men 45% in 2000-2001, 33% in 2022-2023, 40% in 2024-2025](figures/young_men_religion_very_important_28_then_42_percent_and_a_times_headline_that_said_no_2026/CARD.png)
+
+In January 2026 an Opinion headline in The New York Times, over an interview, read "No, Young Men Are Not Returning to Church"; in April 2026 its news pages reported Gallup's count that 42% of men aged 18 to 29 call religion very important to them, up from 28% in 2022-2023, and the share at services at least monthly went from 33% to 40%. What speaks against a big reading: the 42% rests on 295 young men with a margin of 7 points, Gallup published it after the January headline, and Pew Research Center, which calls its own signals on young adults "mixed", sees no clear evidence that any birth group it can follow has become more religious.
+
+Folder: [figures/young_men_religion_very_important_28_then_42_percent_and_a_times_headline_that_said_no_2026/](figures/young_men_religion_very_important_28_then_42_percent_and_a_times_headline_that_said_no_2026/) · [LIMITS](figures/young_men_religion_very_important_28_then_42_percent_and_a_times_headline_that_said_no_2026/LIMITS.md)
+
+#### The Times corrected a false story, then defended it in court
+
+![A time line from the story of March 2023 to the verdict of August 2026, with two passages cut from the judge's order: the article was "substantially true" as a matter of law, and: were false, and this lawsuit followed](figures/the_times_corrected_a_false_story_then_defended_it_9_25_million_dollar_verdict_2026/CARD.png)
+
+In March 2023 The New York Times put a college freshman in a car at a deadly shooting, corrected the article in June 2023, days after he sued, and then argued in court that it was "substantially true"; on May 28, 2026, a federal judge wrote that the statements about him "were false", and in August 2026 a jury found defamation and awarded $9.25 million. What speaks against a big reading: it is one case, he had ridden in that car earlier the same night, the court has cut the sum under Alabama's cap, and motions against the verdict were open in November 2026.
+
+Folder: [figures/the_times_corrected_a_false_story_then_defended_it_9_25_million_dollar_verdict_2026/](figures/the_times_corrected_a_false_story_then_defended_it_9_25_million_dollar_verdict_2026/) · [LIMITS](figures/the_times_corrected_a_false_story_then_defended_it_9_25_million_dollar_verdict_2026/LIMITS.md)
 
 #### Unnamed officials and The New York Times: four cases, 2002 to 2017
 

@@ -1,0 +1,9 @@
+key	value	unit	year	what	source_key
+women	45	people	2022	women in the New York Philharmonic	nyt
+men	44	people	2022	men in the New York Philharmonic	nyt
+violinists	30	people	2022	violinists of the New York Philharmonic	nyt
+violinists_women	27	people	2022	women among the violinists	nyt
+law_truck_women	6.6	percent	2021	women's share of truck drivers, as Congress gives it	law
+law_workforce_women	47	percent	2021	women's share of the American workforce, as Congress gives it	law
+study_big5_ceiling	12	percent	until about 1980	women's share in each of the five highest-ranked orchestras: none had more than this	study
+study_nyphil	35	percent	about 2000	women's share in the New York Philharmonic when the study came out	study

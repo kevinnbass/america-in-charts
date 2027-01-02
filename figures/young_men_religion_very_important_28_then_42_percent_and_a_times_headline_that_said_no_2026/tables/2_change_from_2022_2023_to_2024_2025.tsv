@@ -1,0 +1,21 @@
+group	measure	2022-2023	2024-2025	points
+men_18_29	very important	28	42	+14
+men_30_49	very important	37	42	+5
+men_50_64	very important	45	48	+3
+men_65_plus	very important	50	50	+0
+women_18_29	very important	32	29	-3
+women_30_49	very important	47	47	+0
+women_50_64	very important	57	53	-4
+women_65_plus	very important	64	64	+0
+men_18_29	services at least monthly	33	40	+7
+men_30_49	services at least monthly	34	36	+2
+men_50_64	services at least monthly	41	42	+1
+men_65_plus	services at least monthly	46	44	-2
+women_18_29	services at least monthly	36	39	+3
+women_30_49	services at least monthly	39	41	+2
+women_50_64	services at least monthly	46	44	-2
+women_65_plus	services at least monthly	54	51	-3
+republican_men_18_29	services at least monthly	45	52	+7
+democratic_men_18_29	services at least monthly	23	26	+3
+republican_women_18_29	services at least monthly	50	58	+8
+democratic_women_18_29	services at least monthly	30	31	+1
