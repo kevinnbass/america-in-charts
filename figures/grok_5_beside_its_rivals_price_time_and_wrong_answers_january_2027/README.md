@@ -1,6 +1,6 @@
 # Grok 5 beside its rivals: price, time and wrong answers, January 2027
 
-**SpaceX charges $6 for a million tokens that Grok 5 writes. The makers of the four other AIs in the top five of the Artificial Analysis Intelligence Index charge $15 to $40. When Grok 5 at its top setting didn't have the right answer it gave a wrong one in 6.1% of the cases, and the other four in 14.4% to 64.0%. Three of the four score higher on the index.**
+**SpaceX charges $6 for a million tokens that Grok 5 writes. The makers of the four other AIs in the top five of the Artificial Analysis Intelligence Index charge $15 to $40. When Grok 5 at its top setting didn't have the right answer it gave a wrong one in 6.1% of the cases, and the other four, each at its top setting, in 14.4% to 66.3%. Three of the four score higher on the index.**
 
 ![Price of a million tokens written: Grok 5 $6, Gemini 4 Neon $15, Claude Opus 5.6 $20, GPT-6.3 Astra $40, Claude Fable 5.2 $40](CARD.png)
 
@@ -9,6 +9,7 @@
 | Grok 5 | high | 60 | $2 | $6 | $2.98 | 5.0 | 10.5% |
 | Grok 5 | max | 60 | $2 | $6 | $6.97 | 10.1 | 6.1% |
 | GPT-6.3 Astra | max | 61 | $8 | $40 | $9.33 | 18.7 | 64.0% |
+| GPT-6.3 Astra | persistent | 61 | $8 | $40 | $32.18 | 34.5 | 66.3% |
 | Claude Opus 5.6 | max | 65 | $4 | $20 | $11.54 | 27.9 | 31.0% |
 | Claude Opus 5.6 | high | 61 | $4 | $20 | $2.20 | 6.4 | 34.7% |
 | Claude Fable 5.2 | max | 62 | $8 | $40 | $32.67 | 51.9 | 59.3% |
@@ -20,13 +21,15 @@ Artificial Analysis is a company that tests AIs. It isn't a part of any of the m
 
 ## When an AI doesn't know
 
-![Share of wrong answers among all that weren't right: Grok 5 6%, Gemini 4 Neon 14%, Claude Opus 5.6 31%, Claude Fable 5.2 59%, GPT-6.3 Astra 64%](CARD_2.png)
+![Share of wrong answers among all that weren't right: Grok 5 6%, Gemini 4 Neon 14%, Claude Opus 5.6 31%, Claude Fable 5.2 59%, GPT-6.3 Astra 66%](CARD_2__v2.png)
 
-The test is called AA-Omniscience. By its makers the number "measures how often the model answers incorrectly when it should have refused or admitted to not knowing the answer". Two smaller Gemini models have 4 percent, less than Grok 5.
+The test is called AA-Omniscience. By its makers the number "measures how often the model answers incorrectly when it should have refused or admitted to not knowing the answer". Two other Gemini models have 4 percent, less than Grok 5.
 
 ## Time, each at its top setting
 
-![Minutes per task at the top setting: Grok 5 10, GPT-6.3 Astra 19, Gemini 4 Neon 22, Claude Opus 5.6 28, Claude Fable 5.2 52](CARD_3.png)
+![Minutes per task at the top setting: Grok 5 10, Gemini 4 Neon 22, Claude Opus 5.6 28, GPT-6.3 Astra 34, Claude Fable 5.2 52](CARD_3__v2.png)
+
+GPT-6.3 Astra's top setting is called "persistent". Two [older](CARD_2.png) [cards](CARD_3.png) show it at "max", the setting below: 64 percent and 19 minutes.
 
 ## SpaceX's own test
 

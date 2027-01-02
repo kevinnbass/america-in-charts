@@ -7,7 +7,7 @@
 - **Time per task** depends on the computers that the maker runs its AI on, and on how many people use it.
 - **"Wrong answers among those that weren't right"** leaves out the right answers. It shows how an AI behaves when it doesn't have the answer, and not how much it knows.
 - **The rocket test** is SpaceX's own, with its own tasks and its own grading.
-- **Names.** "High", "max" and "xhigh" are the makers' settings for how long an AI works on a task.
+- **Names.** "High", "max", "xhigh" and "persistent" are the makers' settings for how long an AI works on a task.
 - **Cybersecurity.** Grok 5 is first among the general-purpose models on SemiAnalysis's board. The specialist GPT-6.2 Cyber scores higher, 64.8%. SemiAnalysis says that safety filters block some models on cybersecurity, biology and alignment tasks, which lowers their scores; it doesn't name them. So a part of the lead can come from rivals that were blocked. Over all the fields of the same test, GDPx, Grok 5 is third, and without those three fields it is fourth at 27.8%, behind GPT-Ada (39.0%), Claude Opus 5.6 (37.1%) and GPT-6.3 Astra (34.9%). A high score doesn't prove how an AI was trained.
 - **Legal work.** The points are Elo points. They rank AIs against each other, zero has no meaning of its own, and they aren't a share of tasks solved. Claude Opus 5.6 scores 33 points more than Grok 5. The points stand on SpaceX's page, and Harvey's research chief confirmed a "really strong performance" without naming a number.
 - **Size and score.** The sizes are SpaceX's own figures. Smaller doesn't mean that less work went in: training took more computing power. Overall Grok 5 is fourth on the index when each AI counts once, at its best setting.

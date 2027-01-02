@@ -2,6 +2,7 @@ model	setting	score	usd_per_million_tokens_written	cost_per_task_usd	minutes_per
 Grok 5	high	60	6	2.98	5.0	10.5
 Grok 5	max	60	6	6.97	10.1	6.1
 GPT-6.3 Astra	max	61	40	9.33	18.7	64.0
+GPT-6.3 Astra	persistent	61	40	32.18	34.5	66.3
 Claude Opus 5.6	max	65	20	11.54	27.9	31.0
 Claude Opus 5.6	high	61	20	2.20	6.4	34.7
 Claude Fable 5.2	max	62	40	32.67	51.9	59.3
