@@ -440,6 +440,22 @@ Folder: [figures/more_babies_in_their_late_thirties_than_in_their_early_twenties
 
 ### Men and women
 
+#### One young man in three was unfit to serve in 1964, and about three in four in 2020
+
+![Two rows of twelve men: four of twelve colored for 1964, nine of twelve colored for 2020](figures/one_young_man_in_three_unfit_to_serve_in_1964_three_in_four_in_2020/CARD.png)
+
+In 1964 a President's task force said that one third of the young men turning 18 would be found unqualified for military service; in 2020 the Defense Department estimated that about three in four young men from 17 to 24 (75%) could not have enlisted without a waiver. What speaks against a big reading: these are two yardsticks and not one series, the draft's rules then and the rules for volunteers in 2020, both numbers are estimates, waivers let many in, and young women were lower still in 2020 (79% unfit).
+
+Folder: [figures/one_young_man_in_three_unfit_to_serve_in_1964_three_in_four_in_2020/](figures/one_young_man_in_three_unfit_to_serve_in_1964_three_in_four_in_2020/) · [LIMITS](figures/one_young_man_in_three_unfit_to_serve_in_1964_three_in_four_in_2020/LIMITS.md)
+
+#### Scouts of 1911 carried a person down a ladder, and in 2021 they got three steps
+
+![Two papers of the Boy Scouts of America: in 1911 "Carry a person down a ladder.", in 2021 ladders "limited to the first 3 steps only"](figures/scouts_of_1911_carried_a_person_down_a_ladder_and_in_2021_got_three_steps/CARD.png)
+
+In 1911 the Boy Scouts' handbook had the first aid test "Carry a person down a ladder.", in 2021 their chart for service projects stopped older Scouts at the first three steps, federal rules call it "oppressive child labor" when a 15-year-old runs a lawn mower for an employer, and 604,000 boys of 16 had a driver's license in 2024, against 1,059,000 in 1976. What speaks against a big reading: a badge test and a chart for service projects are two different papers, the federal rule goes back to 1939 and covers girls just the same, licenses for girls fell too, and 6,826 boys aged 13 to 19 died in crashes in 1976 against 2,106 in 2024.
+
+Folder: [figures/scouts_of_1911_carried_a_person_down_a_ladder_and_in_2021_got_three_steps/](figures/scouts_of_1911_carried_a_person_down_a_ladder_and_in_2021_got_three_steps/) · [LIMITS](figures/scouts_of_1911_carried_a_person_down_a_ladder_and_in_2021_got_three_steps/LIMITS.md)
+
 #### Six laws and rulings that had made up their mind about a man
 
 ![Michigan Penal Code, section 750.532: any man who shall seduce and debauch any unmarried woman shall be guilty of a felony. 5 years in prison is the most](figures/what_six_laws_and_courts_said_about_a_man_1931_to_2027/CARD.png)
@@ -1524,6 +1540,14 @@ Folder: [figures/poverty_fell_for_nine_years_then_got_stuck_for_52/](figures/pov
 
 ### Schools
 
+#### 7,001 men trained to teach shop or a trade in 1971. In 2022 it was about 420.
+
+![Men who earned a bachelor's degree to teach shop or a trade: 7,001 in 1971, 2,173 in 1992, about 420 in 2022](figures/men_who_trained_to_teach_shop_7001_in_1971_about_420_in_2022/CARD.png)
+
+In the school year 1970-71, 7,001 American men earned a bachelor's degree to teach shop or a trade, in 1991-92 it was 2,173 and in 2021-22 about 420, while the college departments that had trained shop teachers went from 8,218 teaching degrees and 894 others in 1970 to 2,490 and 7,063 in 1990. What speaks against a big reading: the list of subjects changed and the later numbers are sums of three lines, men earned fewer teaching degrees of every kind, trade teachers can come from a job without this degree in most States, and the tables give no cause.
+
+Folder: [figures/men_who_trained_to_teach_shop_7001_in_1971_about_420_in_2022/](figures/men_who_trained_to_teach_shop_7001_in_1971_about_420_in_2022/) · [LIMITS](figures/men_who_trained_to_teach_shop_7001_in_1971_about_420_in_2022/LIMITS.md)
+
 #### Washington lent to parents it rated at $0, and 39% of the 2007 group defaulted
 
 ![Share of the 2007 group of parents with federal college loans that had ever defaulted by year 14: rated at $0, 39%; above $0 with a Pell Grant, 21%; no Pell Grant, 13%, 9% and 6%](figures/parents_rated_at_0_dollars_got_the_loan_and_39_percent_of_the_2007_group_defaulted/CARD.png)
@@ -2016,6 +2040,62 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### In August 1933 The New York Times put the soft famine story on page 1 and four million dead on page 7
+
+![Two passages from The New York Times side by side: August 24, 1933, page 1, and August 25, 1933, page 7](figures/the_times_famine_exaggeration_page_1_four_million_dead_page_7_august_1933/CARD.png)
+
+On August 24, 1933, page 1 of The New York Times called any report of a famine in Russia "an exaggeration or malignant propaganda"; on August 25, 1933, page 7 had its Berlin correspondent write that an estimate of four million dead might be too low. What speaks against a big reading: the page-1 story also granted "heavy loss of life", the newspaper did print both, its words come here through a book of 1937, and two cases, the famine and Cuba, are no count of its coverage of communism.
+
+Folder: [figures/the_times_famine_exaggeration_page_1_four_million_dead_page_7_august_1933/](figures/the_times_famine_exaggeration_page_1_four_million_dead_page_7_august_1933/) · [LIMITS](figures/the_times_famine_exaggeration_page_1_four_million_dead_page_7_august_1933/LIMITS.md)
+
+#### A New York Times front page moved a cancer company's stock 330% on old news
+
+![Closing prices of EntreMed's stock: $11.88 and $15.25 around the discovery in November 1997, $12.06 and $51.81 around the front page in May 1998](figures/new_york_times_front_page_moved_a_cancer_stock_330_percent_on_old_news/CARD.png)
+
+After a discovery about cancer in mice on November 27, 1997, EntreMed's stock rose 28% by the next evening; after The New York Times put virtually the same information on its front page on Sunday, May 3, 1998, it rose 330% on Monday, from $12.06 to $51.81, as two researchers at Columbia University's business school showed in 2001. What speaks against a big reading: it is one company and one Sunday, the November rise includes the news reports of that day, the article quoted doubters, and by that Friday the price had fallen back to $33.25.
+
+Folder: [figures/new_york_times_front_page_moved_a_cancer_stock_330_percent_on_old_news/](figures/new_york_times_front_page_moved_a_cancer_stock_330_percent_on_old_news/) · [LIMITS](figures/new_york_times_front_page_moved_a_cancer_stock_330_percent_on_old_news/LIMITS.md)
+
+#### The New York Times lost 7 to 2 over its freelance writers' consent. 22 years later it sued OpenAI for using its articles "without permission"
+
+![Two dated passages: the Supreme Court on the Times and other publishers, June 25, 2001, and the Times on Microsoft and OpenAI, December 27, 2023](figures/the_times_lost_7_to_2_on_writers_consent_and_sued_openai_22_years_later/CARD.png)
+
+On June 25, 2001 the Supreme Court ruled 7 to 2 that The New York Times and other publishers had infringed the copyrights of freelance writers whose articles went into databases without their consent, and on December 27, 2023 the Times sued Microsoft and OpenAI for using its articles "without permission"; in between, it offered writers no pay to keep their articles in, and a settlement paid $9,456,000 to 2,494 writers in 2018. What speaks against a big reading: the two cases turn on different questions of law, other publishers lost with the Times, two justices dissented, and by mid-December 2026 no court had ruled on fair use in the Times's case.
+
+Folder: [figures/the_times_lost_7_to_2_on_writers_consent_and_sued_openai_22_years_later/](figures/the_times_lost_7_to_2_on_writers_consent_and_sued_openai_22_years_later/) · [LIMITS](figures/the_times_lost_7_to_2_on_writers_consent_and_sued_openai_22_years_later/LIMITS.md)
+
+#### Who sponsors The New York Times: Qatar Debate, Gilead, U.S. Bank, Saint-Gobain, Exxon
+
+![Five sponsors, what each sponsored or bought at The New York Times, and one public record on each](figures/new_york_times_sponsors_qatar_debate_gilead_us_bank_saint_gobain_exxon_2018_to_2026/CARD.png)
+
+"The New York Times Debate" on the program in Davos on January 22, 2025, with the motion "it is time for the U.S. to step aside", was sponsored by Qatar Debate; Gilead, U.S. Bank and Saint-Gobain have sponsored events of the Times since 2022, and an award entry for Exxon's $5 million campaign of 2018 says that working with the Times "ensured authenticity, credibility and relevance". What speaks against a big reading: every sponsor was named in public, Gilead two weeks before its $202 million settlement was announced, a debate has two sides, and it is not claimed that a sponsor changed a story.
+
+Folder: [figures/new_york_times_sponsors_qatar_debate_gilead_us_bank_saint_gobain_exxon_2018_to_2026/](figures/new_york_times_sponsors_qatar_debate_gilead_us_bank_saint_gobain_exxon_2018_to_2026/) · [LIMITS](figures/new_york_times_sponsors_qatar_debate_gilead_us_bank_saint_gobain_exxon_2018_to_2026/LIMITS.md)
+
+#### The New York Times was sure of itself, and wrong: eight cases, 1898 to 2021
+
+![Eight cases with the year, what the New York Times printed and what was true](figures/the_new_york_times_was_wrong_8_cases_1898_to_2021/CARD.png)
+
+From canals built by Martians (1911) and a Hitler "tamed" by prison (1924) to "virtually no danger" from atomic fallout (1957) and 900,000 hospitalized children (2021): eight things the New York Times printed between 1898 and 2021, and who settled that they were wrong. What speaks against a big reading: eight picked cases are no measure of how often the paper is wrong, and no comparison with other newspapers.
+
+Folder: [figures/the_new_york_times_was_wrong_8_cases_1898_to_2021/](figures/the_new_york_times_was_wrong_8_cases_1898_to_2021/) · [LIMITS](figures/the_new_york_times_was_wrong_8_cases_1898_to_2021/LIMITS.md)
+
+#### The Times told readers who it sues, not who sponsors its show
+
+![Two rows: OpenAI and Microsoft, whom the Times has sued, named in the article; Google Gemini, which presents a live show of the same company, not named as such in the article](figures/the_times_gemini_article_named_its_lawsuit_not_geminis_name_on_its_live_show_2026/CARD.png)
+
+On September 30, 2026 a New York Times article on Google's newest Gemini model told readers that the Times has sued OpenAI and Microsoft, and not that Google Gemini presents "The Athletic LIVE", a live show that the New York Times Company had announced 28 days earlier; the ethics handbook of the Times has rules on telling readers about outside writers' money and outside funding, and none for the company that owns the newspaper. What speaks against a big reading: it is one article, the company announced the show and its sponsor in public, the show is about sports, the newsroom and the advertising side are separate, and the article breaks no rule quoted here.
+
+Folder: [figures/the_times_gemini_article_named_its_lawsuit_not_geminis_name_on_its_live_show_2026/](figures/the_times_gemini_article_named_its_lawsuit_not_geminis_name_on_its_live_show_2026/) · [LIMITS](figures/the_times_gemini_article_named_its_lawsuit_not_geminis_name_on_its_live_show_2026/LIMITS.md)
+
+#### The Times sues over A.I. copying. It has printed some itself.
+
+![Two dated passages side by side: the Times on its lawsuits, December 29, 2026, and its editors' note on a book review, April 1, 2026](figures/ai_put_guardian_words_into_a_new_york_times_book_review_2026/CARD.png)
+
+On February 15, 2026 The New York Times, which has sued OpenAI, Microsoft and SpaceX over the copying of its news for A.I., printed a book review in which a freelance reviewer's A.I. tool had put language from The Guardian's review of the same book; in April 2026 it published two pictures made with A.I. tools, which its own policy rules out. What speaks against a big reading: the Times told its readers about both cases itself and called the review a clear violation of its standards, two cases are no rate, a freelancer's draft isn't the same thing in law as the use of news for A.I. systems, and OpenAI and Microsoft have denied the claims.
+
+Folder: [figures/ai_put_guardian_words_into_a_new_york_times_book_review_2026/](figures/ai_put_guardian_words_into_a_new_york_times_book_review_2026/) · [LIMITS](figures/ai_put_guardian_words_into_a_new_york_times_book_review_2026/LIMITS.md)
+
 #### The Times guide to Google's A.I. agent doesn't mention its Google deal
 
 ![Two dated passages: the company's announcement of its deal with Google, December 15, 2026, and the newspaper's guide to Google's agent, December 23, 2026](figures/the_times_guide_to_googles_agent_doesnt_mention_its_google_deal/CARD.png)
@@ -2127,6 +2207,14 @@ By the federal donation records for every election from 2004 to 2026, 91 editors
 Folder: [figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/) · [LIMITS](figures/91_editors_at_13_news_companies_gave_to_democrats_2_to_republicans/LIMITS.md)
 
 ### America and the world
+
+#### Laws against the Communist Party: Kansas 1941, Congress 1954 and 1964, Louisiana 1965
+
+![Bars from the year of each law to 2026: Kansas ballot law 1941, 85 years; Communist Control Act 1954, 72 years; Civil Rights Act 1964, 62 years; Louisiana register 1965, 61 years; between them Joe McCarthy from February 1950 to his death in 1957, 7 years](figures/laws_against_the_communist_party_kansas_1941_congress_1954_and_1964_louisiana_1965/CARD.png)
+
+Kansas has barred the Communist Party from its ballot by name since 1941, nine years before Senator Joe McCarthy became known, and the Communist Control Act of 1954, an exception in the Civil Rights Act of 1964 and Louisiana's register with yearly fingerprints, in words of 1965, also still stood in the code in 2026. What speaks against a big reading: the laws were picked and not counted, courts have struck down several like them, Nebraska and Washington State have repealed theirs, and none of the papers shows anybody charged under the laws as they now read.
+
+Folder: [figures/laws_against_the_communist_party_kansas_1941_congress_1954_and_1964_louisiana_1965/](figures/laws_against_the_communist_party_kansas_1941_congress_1954_and_1964_louisiana_1965/) · [LIMITS](figures/laws_against_the_communist_party_kansas_1941_congress_1954_and_1964_louisiana_1965/LIMITS.md)
 
 #### Four American Communist programs on your pay, your house and the army
 

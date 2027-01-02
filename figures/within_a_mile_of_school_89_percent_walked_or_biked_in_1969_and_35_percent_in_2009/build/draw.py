@@ -32,7 +32,7 @@ def card1():
         m = L + g * (i + .5); h = tall * p / 88.6
         c.d.rectangle([m - b / 2, base - h, m + b / 2, base], fill=col); c.t(m, base - h - 30, f'{p:.0f}%', 250, ink, 700, 'ms'); c.t(m, base + 30, str(yr), 104, INK, 700, 'ma')
     c.d.rectangle([L, base, R, base + 4], fill=GREY)
-    c.foot(3200, ['Source: federal travel survey. 1969 and 2009 as published in 2011, 2017 counted here', 'from the public file. In 2022 and 2025 the survey has only the miles of each trip:', 'of the trips to school under a mile, 35% were walked or biked in both years.']); c.save('CARD.png')
+    c.foot(3200, ['Source: federal travel survey. 1969 and 2009 as published in 2011, 2017 counted here', 'from the public file. In 2022 and 2025 the survey has only the miles of each trip: of the', 'trips from home to school under a mile, 35% were walked or biked in both years.']); c.save('CARD.png')
 def card2():
     c = Card(3750); a, z = ROAD[0], ROAD[-1]
     c.head('United States, children under 13', ['Traffic killed 1,632 children', 'on foot in 1975, 138 in 2024'], ['Children under 13 killed on foot in crashes with motor vehicles,', 'every year from 1975 to 2024'])

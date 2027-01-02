@@ -59,7 +59,7 @@ def card2():
         y += 60; b = c.t(L, y, big, 220, ACCT, 700); c.t(b[2] + 60, b[3], small, 96, INK2, 600, 'ls'); y = b[3] + 50
         p = marked(name, R - L - 120, marks); c.d.rectangle([L, y, R, y + p.height + 80], fill='white', outline=LINE, width=4); c.i.paste(p, (L + 60, y + 40)); y += p.height + 80
     assert '1989' in Q['montes_medal']
-    c.foot(y + 110, ['The date of the American award is blacked out. She was arrested in 2001 and pleaded', 'guilty in 2002. Source: Defense Department Inspector General, Report 05-INTEL-18,', 'June 16, 2005, pages 16 and 34.']); c.save('CARD_2.png')
+    c.foot(y + 110, ['The report gives 1997 as the year of the American award. She was arrested in 2001', 'and pleaded guilty in 2002. Source: Defense Department Inspector General, Report', '05-INTEL-18, June 16, 2005, pages 13, 16 and 34.']); c.save('CARD_2.png')
 M16 = [(1196, 48, 1586, 92), (30, 94, 636, 138)]  # "awarded a medal by the Cuban Intelligence Service."
 M34 = [(1218, 22, 1552, 66), (34, 70, 1088, 114), (772, 168, 1602, 212), (34, 216, 176, 260)]  # "the DCI awarded her the ... Certificate of Distinction", "one of the highest awards that the DCI can bestow"
 if __name__ == '__main__': card1(); card2()

@@ -1,0 +1,16 @@
+# What this page can't carry
+- **Laws, not cases.** The tables show what stands in codes and forms. They say nothing on how often a rule was used.
+- **Picked, not sampled.** The laws are here because they name the Communist Party or its members. They are no list of all States and no ranking.
+- **The bars.** Each bar runs from the year of the law to 2026, the year in which the code was shown with it. A bar doesn't say that a court would enforce the law today.
+- **McCarthy's seven years.** They run from February 1950, when he claimed to have a list, to 1957, the year of his death. He had come to the Senate earlier.
+- **Kansas.** The section bars parties affiliated with the Communist Party "by any means whatsoever". It also bars parties tied to any foreign party or government, and parties that teach overthrow by force. In 1974 the Supreme Court struck down Indiana's oath for parties; that ruling is on Indiana's law.
+- **Louisiana.** The words are those of Act 45 of 1965. An earlier form existed by 1962. The Supreme Court held two of its parts void on April 26, 1965. The code note gives the year of the new act and not its day.
+- **The Communist Control Act.** It makes knowing members subject to "all the provisions and penalties of the Internal Security Act of 1950, as amended". Congress repealed much of that older act by 1993.
+- **The order of December 31, 2026.** It asks the Attorney General first to determine whether the Act may apply, and then to give enforcement priority "as appropriate and consistent with applicable law, including all constitutional guarantees".
+- **Oklahoma.** The code file was made on December 21, 2019. The member must know the nature of the organization. A fine can take the place of prison.
+- **The festival.** There is one report, in a paper close to the party, and it prints the organizers' e-mail. It gives no other reason.
+- **California.** The page is a private copy of the State's code, marked as checked on December 28, 2026. A Senate paper of 2021 says that a law of 2017 removed the clause; the code page and the press reports of May 2017 speak against it. The oath that fell in 1967 stood in the State's constitution and spoke of overthrow by force, not of the party's name. The date 1953 on the page is that of the section's last change.
+- **Texas.** At most 235 students a year from other nations of the Americas can get the waiver. The code shown is that in force after the sessions of 2025.
+- **Arkansas.** The opinion is the attorney general's and not a court's. That the group consisted of Perot's supporters was an assumption stated in it.
+- **The citizenship form.** A yes doesn't always end an application. The law's bar reaches back ten years, with the exceptions quoted.
+- **Nobody living is called a Communist here,** and nothing here says that anybody is being prosecuted.

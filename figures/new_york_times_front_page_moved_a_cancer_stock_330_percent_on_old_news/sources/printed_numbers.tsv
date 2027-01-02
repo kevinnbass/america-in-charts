@@ -1,0 +1,28 @@
+key	value	unit	what	source	where
+nov26	11.875	dollars	closing price, November 26, 1997, the day before the report in Nature	study	page 390
+nov28	15.25	dollars	closing price, November 28, 1997	study	page 390
+up_discovery	28.4	percent	rise from November 26 to November 28, 1997	study	page 390
+low	9.875	dollars	lowest price between November 27, 1997 and May 3, 1998	study	page 391
+high	15.25	dollars	highest price between November 27, 1997 and May 3, 1998	study	page 391
+may1	12.063	dollars	closing price, Friday, May 1, 1998	study	page 391
+may4_open	85	dollars	opening price, Monday, May 4, 1998	study	page 391
+may4	51.81	dollars	closing price, Monday, May 4, 1998	study	page 391
+up_front_page	330	percent	rise from the Friday close to the Monday close	study	page 391
+may8	33.25	dollars	closing price, Friday, May 8, 1998	study	page 391
+nov11	32.625	dollars	closing price, November 11, 1998	study	page 388
+nov12	24.875	dollars	closing price, November 12, 1998, the day of the front page report in The Wall Street Journal	study	pages 388 and 391
+down_failed	24	percent	fall on November 12, 1998	study	page 391
+seven	75	percent	rise of the seven other biotech stocks that gained more than 25 percent, weighted by value, May 4, 1998	study	page 394
+index	7.5	percent	average rise of the 134 other stocks in the Nasdaq biotechnology index, May 4, 1998	study	page 392
+index_median	1.6	percent	median rise of those 134 stocks, May 4, 1998	study	page 392
+nasdaq	0.29	percent	rise of the whole Nasdaq, May 4, 1998	study	page 392
+bmy	3.12	percent	rise of Bristol-Myers Squibb, May 4, 1998	study	pages 394 and 395
+bmy_nov	0.40	percent	rise of Bristol-Myers Squibb, November 28, 1997	study	page 395
+bmy_money	3.3	billion dollars	rise in the market value of Bristol-Myers Squibb, May 4, 1998	study	page 394
+seven_money	185	million dollars	rise in the value of the seven stocks, May 4, 1998	study	page 394
+seven_kept	66	million dollars	part of that rise still there on Friday, May 15, 1998	study	page 394
+oct2004	1.80	dollars	price of the stock in October 2004, "about"	salon	October 12, 2004
+cpi1998	163.0	index	consumer prices, average of 1998	cpi	table
+cpi2004	188.9	index	consumer prices, average of 2004	cpi	table
+judged	40	patients	patients whose scans could be judged in the trial of endostatin published in 2006	trial	summary
+partial	0	patients	of these, with a partial response by the rules of the World Health Organization	trial	summary

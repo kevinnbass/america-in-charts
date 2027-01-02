@@ -1,0 +1,13 @@
+# What these papers can't carry
+- **Two different papers.** The handbook of 1911 lists tests for ranks and badges. The chart of 2021 gives guidelines for service projects. It says: "It is not intended to cover the use of tools integrated into advancement requirements (i.e., merit badges, handbooks, or adventures)." So the card shows two things that one organization wrote about boys and ladders, not the same test twice.
+- **A test isn't a count.** The handbook says what a boy had to do for a badge. It doesn't say how many did it, or under whose eyes.
+- **Copies.** The handbook is Project Gutenberg's text of the first edition. The chart of 2012 is a troop's copy, the chart of 2021 a regional council's. The Scouts' own blog repeats the age of 14 for wheel carts in 2015. Whether the national office has changed the chart of 2021 isn't shown by these papers.
+- **Guidelines.** The chart of 2012 says that its shaded areas "indicate age-appropriate use". It asks for training and adult supervision at any age. It allows boys under 14 a pocketknife, a handsaw and a shovel.
+- **Girls.** The Scouts have taken girls into the program for ages 11 to 17 since 2019. The chart of 2021 speaks of "any youth".
+- **The federal rule.** It covers employers. Volunteers may sell for a charity. Lifeguards of 15 may use the ladder of their chair. Farms and firms of a boy's own parents have rules of their own. The Labor Department's notice of 2010 says that power-driven mowers were already banned under the rule, which was first issued in 1939. New in 2010 was the ban on selling door to door for an employer.
+- **The stamp** praises newspaper boys, and newspaper delivery is exempt from the child labor section. So the rule didn't end the paper route.
+- **The license.** The table counts licenses, not the share of boys. In 2023 the share was 24.9 percent of boys of 16. Fewer licenses can come from State rules, from cost or from boys who don't want one. The table doesn't say why. For 2016 the printed numbers of boys (556,000) and girls (568,000) make 3,000 more than the printed total. The series from 1963 to 1995 is the same in the table of 1997 and in that of 2026.
+- **State laws.** The list of licensing laws is the insurance institute's, as of January 2027. Each State's rule differs.
+- **Crash deaths** count all deaths in motor vehicle crashes: drivers, passengers, people on foot. They fell among adults, too. They don't show how many lives the license rules saved.
+- **The Army's program** was for supervised training and competition. The text of 1994 rests on changes of earlier years, the last of November 30, 1993. It isn't shown how many rounds went to Scouts.
+- **"Make men", "trust" and "stopped"** are an opinion. No paper here measures trust.

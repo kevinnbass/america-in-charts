@@ -17,3 +17,4 @@
 - **Marriages per 1,000 people** end in 2023 on our page (6.1). The health statistics office has put out a provisional 6.3 for 2024, still below 7.9.
 - **Samples.** All but the censuses and the birth and death counts are surveys; moves of a point or two mean little.
 - **Why it happened** is not measured here. The headline is a verdict, not a count: 33.5 million American homes are raising a child.
+- **Homes raising a child, before and after 1980.** Since 1980 the Census Bureau counts a home here only if the parent is the head of the house. Before, it also counted families that lived in somebody else's home. Such a home adds to the older numbers.

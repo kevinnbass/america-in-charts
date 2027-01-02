@@ -1,0 +1,15 @@
+# What these numbers can't carry
+- **The words of the Times.** The sentences of its articles, its correction and its editor are given here as the study, ScienceWriters and TIME print them, not from the newspaper itself.
+- **"Virtually the same information"** is the judgment of the two authors. The article of May 3, 1998 had new quotations, Watson's among them. A Times spokeswoman called it broader than the stories of 1997.
+- **Two days, two kinds of market.** The November rise runs from Wednesday to Friday, with Thanksgiving between, and the May rise from Friday to Monday. EntreMed was a small, jumpy stock: it moved between $9.88 and $15.25 from November 27, 1997 to May 3, 1998.
+- **"More money"** is counted in dollars a share of EntreMed: $3.38 after the discovery, $39.75 after the front page. Dollars are those of the day, five months apart.
+- **The opening price.** The study prints $85, TIME's chart prints $83. The closing price is the same in both, $51.81. With $83 a buyer at the opening had lost 60% by Friday instead of 61%.
+- **The discovery's rise includes news reports.** The Times, Newsday, CNN and CNBC told of it on November 27, 1997.
+- **Bristol-Myers Squibb.** The gain of $3.3 billion is the whole day's gain. The study gives the article "at least part" of it.
+- **The seven stocks** were picked because they rose more than 25% that day. Their 75% is weighted by value. The median rise of the 134 stocks in the index was 1.6%.
+- **November 12, 1998.** The report that other laboratories had failed to repeat the results is told here as the study tells it. It doesn't say that they never could.
+- **The trial of 2006** covers one kind of cancer. A partial response is a set amount of shrinkage. Salon, citing an overview by EntreMed of February 2004, wrote that in a test of 42 patients growth stopped in 26 and tumors shrank in two. It tells of one patient whose tumors stopped growing on it.
+- **Endostar**, a changed form of endostatin, was tested in China with chemotherapy in 126 patients with lung cancer: a response in 39.3% against 23.0%, median survival 17.6 against 15.8 months, neither difference statistically significant (2011, https://pubmed.ncbi.nlm.nih.gov/21532504/).
+- **The 30 places** in the first trial, planned for October 1999, are the number of the science writer Robert Cooke. The report on the trial in Boston counts 15 patients treated.
+- **$1.80 in October 2004** is "about" and in dollars of 2004. In dollars of 1998 it is $1.55 (consumer prices, 163.0 in 1998 and 188.9 in 2004, Federal Reserve Bank of Minneapolis).
+- **No motive.** Nothing here says that the Times or its reporter gained by the rise.

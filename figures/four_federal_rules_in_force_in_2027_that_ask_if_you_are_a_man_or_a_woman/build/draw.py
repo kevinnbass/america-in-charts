@@ -44,7 +44,7 @@ q = lambda k, end='.': '"' + words(k).rstrip('.,') + end + '"'
 def one():
     c = Card(); y = c.title(70, ['Federal law still puts men second,', 'in black and white'], 236)
     y = c.rule(y, "Head of the Women's Bureau in Washington: a woman, since 1920", q('bureau_law'), 'a woman,', 109)
-    y = c.rule(y, 'Free sterilization under health plans: for her, not for him', q('plans_footnote').split(', which')[0] + '"', 'sterilization surgery for men"', 109)
+    y = c.rule(y, 'Free sterilization under most health plans: for her, not for him', q('plans_footnote').split(', which')[0] + '"', 'sterilization surgery for men"', 109)
     y = c.rule(y, 'No pat-downs in prison by the other sex: for women only', q('prison_rule'), 'of female inmates,', 109)
     y = c.rule(y, 'Child born abroad, parents unmarried: only he must promise', q('child_father_money', ''), 'the father', 109)
     c.foot(y, ["In force on January 1, 2027. The second is the guideline that the law makes plans follow.",

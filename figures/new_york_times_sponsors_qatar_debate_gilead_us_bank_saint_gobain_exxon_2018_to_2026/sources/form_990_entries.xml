@@ -1,0 +1,37 @@
+<!-- Part VII, Section B of two Forms 990 in the IRS archive: the entry on The New York Times in each -->
+<!-- file 202411359349308746 -->
+<ContractorCompensationGrp>
+        <ContractorName>
+          <BusinessName>
+            <BusinessNameLine1Txt>The New York Times Company</BusinessNameLine1Txt>
+          </BusinessName>
+        </ContractorName>
+        <ContractorAddress>
+          <USAddress>
+            <AddressLine1Txt>620 Eighth Avenue</AddressLine1Txt>
+            <CityNm>New York</CityNm>
+            <StateAbbreviationCd>NY</StateAbbreviationCd>
+            <ZIPCd>10018</ZIPCd>
+          </USAddress>
+        </ContractorAddress>
+        <ServicesDesc>Advertising</ServicesDesc>
+        <CompensationAmt>1288313</CompensationAmt>
+      </ContractorCompensationGrp>
+<!-- file 202133379349300803 -->
+<ContractorCompensationGrp>
+        <ContractorName>
+          <BusinessName>
+            <BusinessNameLine1Txt>NEW YORK TIMES DIGITAL</BusinessNameLine1Txt>
+          </BusinessName>
+        </ContractorName>
+        <ContractorAddress>
+          <USAddress>
+            <AddressLine1Txt>PO BOX 358010</AddressLine1Txt>
+            <CityNm>PITTSBURGH</CityNm>
+            <StateAbbreviationCd>PA</StateAbbreviationCd>
+            <ZIPCd>152515010</ZIPCd>
+          </USAddress>
+        </ContractorAddress>
+        <ServicesDesc>HALLOWEEN CAMPAIGN SERVICES</ServicesDesc>
+        <CompensationAmt>215466</CompensationAmt>
+      </ContractorCompensationGrp>

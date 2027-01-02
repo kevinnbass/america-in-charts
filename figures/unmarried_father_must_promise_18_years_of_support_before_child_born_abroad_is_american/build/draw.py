@@ -42,7 +42,7 @@ def card1():
         top = y; c.t(L + 75, y, who, 104, INK, 650); y += 125
         b = c.t(L + 75, y + 200, big, 250, col, 700, 'ls'); c.t(b[2] + 45, y + 200, small, 96, INK2, 500, 'ls'); y += 300
         y = c.marked(y, q, m, 112, L + 75); c.d.rectangle([L, top + 8, L + 16, y - 20], fill=ACC); y += 75
-    c.foot(y, ['Father or mother, the American also needs five years in the U.S. Military service', 'abroad counts. A father has to prove the blood tie, too, and needs one more step', 'before the child is 18. If he died before that, no promise is needed. Once all is', 'done, citizenship counts from birth.', 'Source: 8 U.S.C. 1409(a)(3) and (c), United States Code, 2024 Edition.'], 'CARD.png')
+    c.foot(y, ['Father or mother, the American also needs five years in the U.S. Honorable military', 'service abroad counts. A father has to prove the blood tie, too, and needs one more', 'step before the child is 18. If he died before that, no promise is needed. Once all', 'is done, citizenship counts from birth.', 'Source: 8 U.S.C. 1409(a)(3) and (c), United States Code, 2024 Edition.'], 'CARD.png')
 def card2():
     assert (both(), only_father()) == (2, 3)
     c = Card(); y = c.title(75, ['An unmarried father has three', 'extra steps. A mother has none.'])
@@ -59,5 +59,5 @@ def card2():
     y += 70
     c.t(L, y, 'The father can do the last two on one form: DS-5507.', 88, INK, 650); y += 118
     c.t(L, y, "Sign it before a consul or a notary, before the child's 18th birthday.", 84, INK, 400); y += 150
-    c.foot(y, ['For births since June 12, 2017. Military service abroad counts toward the five years.', 'If the father died before the child was 18, no promise is needed. Other papers can', 'count as the promise. Sources: 8 U.S.C. 1401(g) and 1409;', 'Citizenship and Immigration Services, Policy Manual; State Department, Form DS-5507.'], 'CARD_2.png')
+    c.foot(y, ['For births since June 12, 2017. Honorable military service abroad counts toward the', 'five years. If the father died before the child was 18, no promise is needed. Other', 'papers can count as the promise. Sources: 8 U.S.C. 1401(g) and 1409;', 'Citizenship and Immigration Services, Policy Manual; State Department, Form DS-5507.'], 'CARD_2.png')
 card1(); card2()

@@ -1,0 +1,16 @@
+order	date	who	where	kind	exact_words	source_key	page_in_source
+1	1932-11-30	Editorial of The New York Times, on collectivization	editorial page	printed	a ghastly failure	commission	169
+2	1933-03-31	Walter Duranty, Moscow	page 13	printed	There is no actual starvation or deaths from starvation, but there is widespread mortality from diseases due to malnutrition.	hungry	whole article
+3	1933-05-13	Gareth Jones, letter in The New York Times	page 12	printed	I stand by my statement that Soviet Russia is suffering from a severe famine.	jones	whole letter
+4	1933-08-13	Walter Duranty, Moscow	page 2	printed	deaths and actual starvation	commission	171
+5	1933-08-24	Walter Duranty, Moscow	page 1	printed	Any report of a famine in Russia is today an exaggeration or malignant propaganda. The food shortage which has affected almost the whole population in the last year and particularly in the grain-producing provinces—the Ukraine, North Caucasus, the lower Volga region—has, however, caused heavy loss of life.	lyons	573
+6	1933-08-24	Walter Duranty, Moscow, on deaths in some provinces	page 1	printed	at least trebled	lyons	573
+7	1933-08-25	Frederick T. Birchall, Berlin	page 7	printed	indicate that the recent estimate of four million deaths due indirectly to malnutrition in agricultural Russia in recent months may be rather an understatement than an exaggeration.	lyons	574
+8	1933-09	Walter Duranty to a British diplomat	not in the Times	private	Mr. Duranty thinks it quite possible that as many as 10 million people may have died directly or indirectly from lack of food in the Soviet Union during the past year.	commission	172
+9	1933-09	Walter Duranty at dinner, as Eugene Lyons recalled	not in the Times	private	But they're only Russians.	lyons	580
+10	no date given	Walter Duranty in the elevator of the Times, as John Chamberlain recalled	not in the Times	private	To a group in the Times elevator Duranty had almost casually mentioned that three million people had died in Russia in what amounted to a man-made famine.	commission	172
+11	1957-02	Herbert L. Matthews, on Fidel Castro	front page (testimony of Earl Smith)	printed	It amounts to a new deal for Cuba . . . radical, democratic, and therefore anti-Communist.	columbia	whole review
+12	1959, many months after January	Herbert L. Matthews, as Senator Dodd quoted him	not given	public	This is not a Communist revolution in any sense of the word, and there are no Communists in any positions of control.	cr1961	642
+13	by 1960-01-13	Reports of Ruby Hart Phillips, Havana, as a lecturer put it	not given	printed	the triumph of the extreme left in the Cuban Government	cr1960	412
+14	1960-08-30	Ambassador Earl E. T. Smith, asked if he was instructed to get a briefing from Herbert Matthews	Senate hearing	under oath	Yes; that is correct.	hearing	682
+15	1990	A member of the editorial board of the Times, on Duranty	review in the Times	printed	some of the worst reporting to appear in this newspaper	crimson	whole column

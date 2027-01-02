@@ -1,0 +1,12 @@
+# What these cases can't carry
+- **Picked, not counted.** Eight cases out of more than a century. They say nothing about a rate of errors, a slant or a motive, and nothing about other newspapers.
+- **Second hand.** Seven of the eight rest on papers that quote the New York Times: a magazine, a scholars' article, a radio interview, an essay, a dealer in old newspapers. Only the article of 1911 is the text itself, as copied out at Wikisource, where the copy is marked as incomplete.
+- **1898.** One source says February 6, another February 6 to 7. The wrong number ran from there to December 31, 1999: 101.9 years.
+- **1911.** The article itself says that one can scarcely imagine the Martians doing such work in two years. The headline has no such doubt.
+- **1924 and 1933.** "It is believed" gives the view of others. The sentence of January 31, 1933 is "The composition of the Cabinet leaves Herr Hitler no scope for gratification of any dictatorial ambition."; one source prints "for the gratification".
+- **1945.** The survey calls its shares a plausible estimate and says that no records give the exact causes. One witness in Washington had put radiation at 7 to 8 percent; the survey says that most medical investigators found this far too low. The shares are for Hiroshima and Nagasaki together. The headline "No Radioactivity in Hiroshima Ruin" is not counted as an error: little radioactivity was left in the ground.
+- **Who paid the reporter in 1945.** Three accounts exist. He said that the Army paid his salary for four months and that he was off the payroll of the Times. General Groves wrote that the Times went on paying him and the Army paid his expenses. Critics write that he was on both payrolls. He died in 1977.
+- **1957.** The tone of the article was playful, and the sentence was about visitors. The law pays people who may have gotten cancer from the tests; an approved claim isn't proof that fallout caused it. The 31,175 include people downwind of the test of July 16, 1945 in New Mexico, added in 2025, and survivors of the dead.
+- **1964.** The headline said 37, the text 38. The study of 2007 rests on court papers and doesn't say that everybody helped. Experiments on bystanders stand on their own.
+- **1992.** The story of the phone call and of the angry editor is told by the woman who made up the words.
+- **2021.** The two numbers cover different months, so dividing one by the other says nothing.

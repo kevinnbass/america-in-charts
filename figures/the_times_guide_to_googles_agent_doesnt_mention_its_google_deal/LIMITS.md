@@ -10,3 +10,5 @@
 - **The newspaper and the company.** The press release comes from The New York Times Company, the pieces come from the newsroom. That a writer knew of the deal is not claimed.
 - **No rule is claimed.** The page names no rule of the Times that asks for such a note, and compares no other newspaper.
 - Curly quotation marks are printed straight. The release's sentence begins with "Today," which is left off.
+- **About $100 million** is The Wall Street Journal's number of 2023 for an earlier deal, from people familiar with the matter and not from the company. Nothing here says what the deal of December 2026 is worth.
+- **The show** belongs to The Athletic, not to the newsroom that wrote the guide. "Presented by" is the release's wording, and it names no sum.

@@ -1,6 +1,6 @@
 # The Times guide to Google's A.I. agent doesn't mention its Google deal
 
-**On December 23, 2026, The New York Times ran a guide that shows readers how to give Google's new A.I. agent access to their Gmail and calls that agent "relatively safer to work with". Eight days earlier, The New York Times Company had announced a deal that licenses Times articles for Google's A.I. products. The guide doesn't mention the deal.**
+**On December 23, 2026, The New York Times ran a guide that shows readers how to give Google's new A.I. agent access to their Gmail and calls that agent "relatively safer to work with". Eight days earlier, The New York Times Company had announced a deal that licenses Times articles for Google's A.I. products. The guide doesn't mention the deal. It doesn't mention either that Google Gemini, the app in the guide, presents a live show of The Athletic, the sports site of the same company.**
 
 ![Two dated passages: the company's announcement of its deal with Google, December 15, 2026, and the newspaper's guide to Google's agent, December 23, 2026](CARD.png)
 
@@ -31,6 +31,12 @@ Eight more pieces, from December 21 to 30, are on a page of their own: [the_time
 
 The press release doesn't speak of money. Press Gazette, a trade site on the news business, wrote on December 17, 2026: "The New York Times is the latest publisher to announce it will get paid by Google for the use of its content in AI experiences". It gives no sum for this deal.
 
+An earlier deal between the two was worth about $100 million to the Times over three years, The Wall Street Journal reported on May 8, 2023, citing people familiar with the matter. Pixel Envy quotes the report.
+
+## Gemini's name on a show
+
+On September 2, 2026 The New York Times Company announced a live show of The Athletic. The release says: "'The Athletic LIVE' is presented by Google Gemini." Gemini is the app that the guide of December 23 tells readers to download. The guide doesn't mention the show. More on the show: [another page](https://github.com/kevinnbass/america-in-charts/tree/main/figures/the_times_gemini_article_named_its_lawsuit_not_geminis_name_on_its_live_show_2026).
+
 ## What the other side says
 
 - **The deal licenses news articles.** No paper here says that it covers the agent in the guide.
@@ -52,6 +58,8 @@ More in `LIMITS.md`.
 1. The New York Times Company, press release, December 15, 2026: https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/
 2. The New York Times, the two pieces in the table, read whole in saved copies, January 1, 2027.
 3. Press Gazette, December 17, 2026: https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/
+4. Pixel Envy, May 8, 2023, quoting The Wall Street Journal of that day: https://pxlnv.com/linklog/google-nyt-deal/
+5. The New York Times Company, press release, September 2, 2026: https://www.nytco.com/press/the-athletic-launches-the-athletic-live-its-first-youtube-live-show/
 
 Every address, day and checksum: `sources.tsv`.
 
