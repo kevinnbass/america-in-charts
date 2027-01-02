@@ -1,0 +1,4 @@
+year	who_paid	to_whom	dollars_of_that_year	source_key
+2000	State of New York	prisoners who were in the yard, or their estates	8000000	court_2000
+2000	State of New York	the prisoners' lawyers	4000000	court_2000
+2005	State of New York	surviving hostages and the families of dead prison employees, over six years	12000000	pln_2005

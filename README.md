@@ -2080,6 +2080,22 @@ Folder: [figures/fists_killed_more_people_than_rifles_every_year_2006_to_2019/](
 
 ### The press
 
+#### The New York Times printed slashed throats at Attica. All nine dead hostages had been shot
+
+![The editorial of September 14, 1971, with the sentence marked, and under it the medical examiner's finding: 0 of 9 dead hostages had died of a cut throat](figures/new_york_times_1971_attica_slashed_throats_all_9_dead_hostages_were_shot/CARD.png)
+
+On September 14, 1971, the New York Times wrote as a fact, in its news and in an editorial, that prisoners at Attica had slashed the throats of hostages, as state officials had said; the autopsies showed that all nine dead hostages had been shot and that 0 of 9 had died of a cut throat. What speaks against a big reading: it is one case, other papers and the Associated Press repeated the same officials, and the Times put the autopsies on page one the next day.
+
+Folder: [figures/new_york_times_1971_attica_slashed_throats_all_9_dead_hostages_were_shot/](figures/new_york_times_1971_attica_slashed_throats_all_9_dead_hostages_were_shot/) · [LIMITS](figures/new_york_times_1971_attica_slashed_throats_all_9_dead_hostages_were_shot/LIMITS.md)
+
+#### The New York Times on race, 1892 to 1919, and the 1619 Project of 2019
+
+![Three marked quotations from the New York Times: August 2, 1894, September 11, 1906 and October 6, 1919, each with what had happened](figures/the_new_york_times_on_race_1892_to_1919_and_the_1619_project_of_2019/CARD.png)
+
+Six texts that the New York Times printed about race between 1892 and 1919, from three lynched men called "ringleaders" to an Arkansas headline of "Planned Massacre of Whites Today" after a massacre of 200 or more Black people, set beside what had happened and beside the 1619 Project of August 2019. What speaks against a big reading: six chosen texts out of 27 years measure nothing about the whole paper and compare it with no other, three of them passed on what people on the spot said, and the Times also printed a denial from Arkansas a week later.
+
+Folder: [figures/the_new_york_times_on_race_1892_to_1919_and_the_1619_project_of_2019/](figures/the_new_york_times_on_race_1892_to_1919_and_the_1619_project_of_2019/) · [LIMITS](figures/the_new_york_times_on_race_1892_to_1919_and_the_1619_project_of_2019/LIMITS.md)
+
 #### The New York Times put 700,000 murdered Jews on page 6
 
 ![The passage from page 6 and the story on page 1 of July 2, 1942; below, the headline "Hitler Tamed by Prison" of 1924, a sentence on a Moscow trial of 1937 and a headline on Cambodia of 1975, each beside the number of the dead](figures/new_york_times_700000_murdered_jews_on_page_6_july_2_1942/CARD.png)
