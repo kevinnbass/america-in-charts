@@ -1,0 +1,11 @@
+finding	kind	indiana_of_100	colorado_of_100	both_of_200
+Any improper or potentially improper payment	both	100	100	200
+Notes did not fully describe the therapy	potentially improper	98	96	194
+At least one payment found improper outright	improper	97	93	190
+Notes or visit records broke the documentation rules	improper	95	93	188
+Possible meal, break or nap time billed as therapy	potentially improper	97	76	173
+Play, schoolwork or care that may not be covered	potentially improper	61	88	149
+Possible group activity billed as one-on-one	potentially improper	37	67	104
+Staff without the appropriate credentials	improper	26	18	44
+Session notes missing for one or more days	improper	17	26	43
+Required diagnostic evaluation or referral not documented	improper	22	7	29

@@ -1,0 +1,14 @@
+# What this page does not show
+- **Improper is not fraud.** The auditors "assessed only whether the State agency's FFS Medicaid ABA payments complied with Federal and State requirements" (Indiana, page 23; Colorado, page 28).
+- **It counts records, not payments.** All 200 records had a finding. That doesn't make each payment in them improper: $3,722 of the $1,578,227 was in order, and $951,425 was potentially improper, which the states were asked to settle.
+- **Not 200 children.** Some children were drawn with more than one month. Behind the 100 records there are 96 children in Indiana and 96 in Colorado.
+- **No share of all therapy.** The records were drawn at random in two groups by size of payment, 50 from each. Small months were left out: $2,500 or less in Indiana, under $1,000 in Colorado. Providers under investigation by the inspector general were left out, too. So the bars can't be read as percentages of Medicaid's payments.
+- **Two states, and not today.** Indiana's records are from 2019 and 2020, Colorado's from 2022 and 2023.
+- **Not whether the therapy helped or was needed.** The auditors did no medical review and didn't judge the quality of the therapy.
+- **Not only autism in Colorado.** Medicaid there covers this therapy for any diagnosis for which it is medically necessary. Most of the children have an autism diagnosis. The report doesn't say how many of the 100 records are for another one.
+- **The two states' findings aren't worded quite alike.** "Visit records" and "care" on the card come from Colorado's report alone. On evaluations and referrals, Indiana's report says that children "did not receive" them, Colorado's that there was no documentation of them. The card uses the milder words.
+- **Staff credentials in Colorado.** After the state objected, the auditors took out the payments for behavior technicians without credentials. The 18 records are what was left.
+- **Notes that the auditors didn't read.** For 2 records in Indiana and 4 in Colorado they did not review session notes, because the therapy had been billed to Medicaid in error or the provider gave them no notes. They counted these as potentially improper as well.
+- **Missing session notes** (17 and 26) have no column in Appendix D. That bar rests on the auditors' sentences alone. The other nine were counted both ways.
+- **Rounding.** Appendix D prints whole dollars. Added up, its rows differ from its printed totals by up to $6, and the reports say that this is rounding.
+- **The estimates.** "At least $56.5 million" and "at least $77.8 million" are the lower ends of 90 percent ranges. Colorado disputes the sample and the estimate.

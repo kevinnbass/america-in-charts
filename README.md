@@ -1731,6 +1731,14 @@ A California Medi-Cal driver with one vehicle on his enrollment papers claimed t
 
 Folder: [figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/](figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/) · [LIMITS](figures/one_vehicle_one_day_35_patients_3000_miles_billed_to_medi_cal/LIMITS.md)
 
+#### Auditors drew 200 monthly records of Medicaid autism therapy. All 200 had improper or potentially improper payments
+
+![Bars: of 200 records, 200 had an improper or potentially improper payment, 194 had notes that did not fully describe the therapy, 190 had a payment found improper outright, 188 broke the documentation rules, 173 had possible meal, break or nap time billed as therapy, 149 play, schoolwork or care that may not be covered, 104 possible group activity billed as one-on-one, 44 staff without the appropriate credentials, 43 missing session notes, 29 no documented evaluation or referral](figures/auditors_drew_200_medicaid_autism_therapy_records_all_200_had_improper_or_potentially_improper_payments/CARD.png)
+
+Federal auditors drew 100 monthly records of children's autism therapy paid by Indiana's Medicaid (2019 and 2020) and 100 paid by Colorado's (2022 and 2023): each of the 200 had at least one payment that was improper or potentially improper, and 190 had one that was improper outright. What speaks against a big reading: improper is not fraud, most findings are about documentation, one bad line is enough for a record to count, the auditors did no medical review, Colorado covers this therapy for other diagnoses, too, and disputes the sample, and small months were left out.
+
+Folder: [figures/auditors_drew_200_medicaid_autism_therapy_records_all_200_had_improper_or_potentially_improper_payments/](figures/auditors_drew_200_medicaid_autism_therapy_records_all_200_had_improper_or_potentially_improper_payments/) · [LIMITS](figures/auditors_drew_200_medicaid_autism_therapy_records_all_200_had_improper_or_potentially_improper_payments/LIMITS.md)
+
 #### Medicaid paid health plans an estimated $207.5 million for people who had already died
 
 ![The estimate, $207,501,380, and the sentence of the audit that states it](figures/medicaid_paid_health_plans_207_5_million_for_people_who_had_died_2021_2022/CARD.png)

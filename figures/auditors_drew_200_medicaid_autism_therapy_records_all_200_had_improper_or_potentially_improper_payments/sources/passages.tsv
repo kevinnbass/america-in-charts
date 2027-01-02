@@ -1,0 +1,54 @@
+key	report	report_page	pdf_page	words
+all_100	Indiana	7	11	all 100 sampled enrollee-months included payments for 1 or more claim lines that were improper or potentially improper.
+all_100	Colorado	8	12	all 100 sampled enrollee-months included payments for 1 or more claim lines that were improper or potentially improper.
+improper	Indiana	7	11	for 97 of the 100 sampled enrollee-months, the State agency made payments of $433,472 for at least 1 claim line that did not comply with the requirements.
+improper	Colorado	9	13	for 93 of the 100 sampled enrollee-months, the State agency made payments of $189,608 for at least 1 claim line that did not comply with the requirements.
+in_order	Indiana	7	11	For 17 of 100 sampled enrollee-months, the State agency made payments of $2,860 for at least 1 claim line that complied with the requirements.
+in_order	Colorado	9	13	For 9 of 100 sampled enrollee-months, the State agency made payments of $862 for 1 claim line in each enrollee-month that complied with the requirements.
+documentation	Indiana	7	11	did not meet documentation requirements (e.g., session notes did not support the CPT codes paid) (95 sampled enrollee-months).
+documentation	Colorado	9	13	did not meet documentation requirements (e.g., session notes did not support the CPT codes paid) (93 sampled enrollee-months).
+credentials	Indiana	7	11	ABA was provided by staff who did not have the appropriate credentials (26 sampled enrollee-months).
+credentials	Colorado	9	13	ABA was provided by staff who did not have the appropriate credentials (18 sampled enrollee-months).
+diagnosis_or_referral	Indiana	7	11	ABA was provided to children who did not receive the required diagnostic evaluations or treatment referrals for ABA (22 sampled enrollee-months).
+diagnosis_or_referral	Colorado	9	13	ABA was provided to children without documentation of a comprehensive diagnostic evaluation or treatment referral for ABA (7 sampled enrollee-months).
+not_fully_described	Indiana	8	12	Session notes did not fully disclose the extent of services provided or did not include a detailed statement describing the services provided (e.g., the ABA techniques used) and the duration of services provided (98 sampled enrollee-months).
+not_fully_described	Colorado	10	14	Session notes did not fully describe the services provided (e.g., the ABA techniques used) (96 sampled enrollee-months).
+nontherapy_time	Indiana	8	12	Session notes included potential nontherapy time (e.g., for meals, breaks, and naps) (97 sampled enrollee-months).
+nontherapy_time	Colorado	10	14	Session notes included potential nontherapy time (e.g., for meals, breaks, and naps) (76 sampled enrollee-months).
+activities_or_care	Indiana	8	12	Session notes referred to recreational or academic activities that may not have been allowable ABA activities (61 sampled enrollee-months).
+activities_or_care	Colorado	10	14	Session notes referred to recreational activities, academic activities, day care, or custodial care that may not have been allowable ABA activities (88 sampled enrollee-months).
+group_activities	Indiana	8	12	Session notes referred to group activities, but payments were made for individual ABA (37 sampled enrollee-months).
+group_activities	Colorado	10	14	Session notes referred to potential group activities, but payments were made for individual ABA (67 sampled enrollee-months).
+notes_missing	Indiana	11	15	In addition, session notes were missing for 17 sampled enrollee-months.
+notes_missing	Colorado	13	17	In addition, session notes were missing for 26 sampled enrollee-months.
+potentially_improper_all	Indiana	8	12	All 100 sampled enrollee-months had payments that were potentially improper.
+potentially_improper_all	Colorado	10	14	All 100 sampled enrollee-months had payments that were potentially improper.
+not_reviewed	Indiana	8	12	We did not review the session notes for 2 of the 100 sampled enrollee-months
+not_reviewed	Colorado	9	13	We did not review the session notes for 4 of the 100 sampled enrollee-months
+the_record	Indiana	6	10	An enrollee-month consisted of all FFS Medicaid claim lines for ABA for an individual enrollee for which the end date of each claim line fell within the month.
+the_record	Colorado	7	11	An enrollee-month consisted of all FFS Medicaid claim lines for ABA for an individual enrollee for which the end date of each claim line fell within the month.
+the_sample	Indiana	6	10	The 100 enrollee-months in our sample consisted of 41 unique ABA facilities and 96 unique enrollees.
+the_sample	Colorado	8	12	The 100 enrollee-months in our sample consisted of 47 unique ABA facilities and 96 unique enrollees.
+no_medical_review	Indiana	6	10	We did not conduct medical review to determine whether ABA was medically necessary.
+no_medical_review	Colorado	8	12	We did not conduct a medical review to determine whether ABA was medically necessary.
+only_the_rules	Indiana	23	27	we assessed only whether the State agency's FFS Medicaid ABA payments complied with Federal and State requirements.
+only_the_rules	Colorado	28	32	we assessed only whether the State agency's FFS Medicaid ABA payments complied with Federal and State requirements.
+left_out	Indiana	29	33	services furnished by providers that were not under investigation by the Office of Inspector General (OIG).
+left_out	Colorado	34	38	services furnished by providers that were not under investigation by the Office of Inspector General (OIG).
+smallest_payment	Indiana	6	10	Our audit included only enrollee-months with payments totaling more than $2,500.
+smallest_payment	Colorado	34	38	greater than or equal to $1,000 for services furnished by providers
+estimate_improper	Indiana	7	11	we estimated that the State agency made improper payments of at least $56.5 million ($39.4 million Federal share).
+estimate_improper	Colorado	9	13	we estimated that the State agency made improper payments of at least $77.8 million ($42.6 million Federal share).
+estimate_potentially	Indiana	8	12	we estimated that the State agency made $76.7 million ($53.2 million Federal share) of potentially improper ABA payments.
+estimate_potentially	Colorado	10	14	we estimated that the State agency made $207.4 million ($112.5 million Federal share) of potentially improper ABA payments.
+all_payments	Indiana	5	9	Our audit covered the State agency's FFS Medicaid payments of $151.1 million ($104.5 million Federal share) for 436,661 claim lines for ABA
+all_payments	Colorado	7	11	Our audit covered the State agency's FFS Medicaid payments of $289.5 million ($158.2 million Federal share) for 1,057,164 claim lines for ABA
+growth	Indiana	summary	2	payments for ABA in 2017 were $14.4 million, and by 2020 these payments had increased to $101.8 million
+growth	Colorado	summary	2	payments for ABA in 2019 were $60.1 million, and by 2023 these payments had increased to $163.5 million.
+other_diagnoses	Colorado	1	5	in Colorado, Medicaid covers ABA for children with any diagnosis for which ABA is medically necessary. Most children who receive ABA in Colorado have an autism diagnosis.
+nap	Indiana	12	16	the child took a 45-minute nap (3 units), which was not deducted from the time billed.
+state_answer	Indiana	22	26	the State agency did not indicate concurrence or nonconcurrence with our recommendations but detailed steps it has taken and plans to take in response to our recommendations.
+state_answer	Colorado	25	29	it cannot validate the reliability of the sample or the extrapolated estimate
+state_answer_2	Colorado	25	29	it cannot assess whether certain determinations invalidate a payment
+auditors_answer	Colorado	26	30	we maintain that our findings and recommendations are valid.
+technicians	Colorado	28	32	we have removed the improper payments associated with ABA provided by noncredentialed behavior technicians and adjusted the estimated overpayment accordingly.
